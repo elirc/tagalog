@@ -1,0 +1,457 @@
+# Generated from 405-focus-actor.yaml. Review pass 6 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: focus-actor-review-06
+title: Actor focus verbs - Review 6
+section: grammar-core
+description: "Review actor focus verbs. Recommended interval: one month later."
+tip: Answer from memory before using choices or hints. This durable recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: focus-actor-6-review-06
+    title: Talking about your day - Durable recall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: gumising
+            en: woke up
+          - tl: naligo
+            en: took a bath
+          - tl: nagtrabaho
+            en: worked
+          - tl: natulog
+            en: slept
+      - type: translate
+        prompt_en: I woke up early and drank coffee.
+        answer_tl: Gumising ako nang maaga at uminom ng kape.
+        extra_words:
+          - ang
+          - gabi
+          - tubig
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: A friend asks 'Anong ginawa mo kanina?' A natural actor-focus reply is...
+        answer: Naglinis ako ng kwarto.
+        distractors:
+          - Nilinis ang kwarto ko.
+          - Sa kwarto ako.
+          - Kwarto ko iyon.
+      - type: fill_blank
+        sentence: Natulog ako ___ alas-onse kagabi.
+        translation: I slept at eleven last night.
+        answer: nang
+        options:
+          - nang
+          - ng
+          - sa
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: Which reply keeps the focus on you, the doer?
+        answer: Kumain ako sa labas kahapon.
+        distractors:
+          - Kinain ko ang pagkain kahapon.
+          - Sa labas ang pagkain kahapon.
+          - Pagkain ko iyon kahapon.
+      - audio: gumising_ako_nang_maaga
+        type: listen
+        answer_tl: Gumising ako nang maaga
+        extra_words:
+          - natulog
+          - gabi
+        grading:
+          ng_nang: true
+      - audio: nag_usap_kami_sa_telepono
+        type: translate
+        prompt_tl: Nag-usap kami ng kaibigan ko sa telepono.
+        answer_en: My friend and I talked on the phone.
+        extra_words:
+          - wrote
+          - letter
+          - yesterday
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Pagkatapos, nagluto ___ ng hapunan para sa pamilya.
+        translation: Afterwards, I cooked dinner for the family.
+        answer: ako
+        options:
+          - ako
+          - ko
+          - akin
+        grading:
+          ng_nang: true
+  - id: focus-actor-1-review-06
+    title: The doer takes ang - Durable recall
+    xp: 10
+    exercises:
+      - audio: uminom_ang_guro_ng_kape
+        type: listen
+        answer_tl: Uminom ang guro ng kape
+        extra_words:
+          - bata
+          - tubig
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: The dog ran.
+        answer_tl: Tumakbo ang aso.
+        extra_words:
+          - ng
+          - sa
+          - pusa
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Kumanta ___ bata sa harap.
+        translation: The child sang in front.
+        answer: ang
+        options:
+          - ang
+          - ng
+          - sa
+        grading:
+          ng_nang: true
+      - audio: uminom_ang_guro_ng_kape
+        type: translate
+        prompt_tl: Uminom ang guro ng kape.
+        answer_en: The teacher drank coffee.
+        extra_words:
+          - child
+          - cooked
+          - water
+      - type: choice
+        prompt: In 'Kumain ang bata', who is in the focused slot?
+        answer: the child, the doer
+        distractors:
+          - the food
+          - the place
+          - nobody
+      - type: match
+        pairs:
+          - tl: kumain
+            en: ate (actor focus)
+          - tl: uminom
+            en: drank (actor focus)
+          - tl: bumili
+            en: bought (actor focus)
+          - tl: nagluto
+            en: cooked (actor focus)
+      - type: fill_blank
+        sentence: Naglakad ___ tatay papuntang palengke.
+        translation: Dad walked to the market.
+        answer: ang
+        options:
+          - ang
+          - ng
+          - kay
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: Which sentence is actor focus?
+        answer: Nagluto si Nanay ng adobo.
+        distractors:
+          - Niluto ni Nanay ang adobo.
+          - Iniluto para sa amin ang adobo.
+          - Nilutuan ni Nanay ang bisita.
+  - id: focus-actor-2-review-06
+    title: The object takes ng - Durable recall
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: Why is 'Kumain ang bata ang mangga' wrong?
+        answer: A sentence can only have one ang phrase
+        distractors:
+          - "'kumain' is not a real verb"
+          - "'mangga' cannot be eaten"
+          - "'bata' should come last"
+      - audio: nagbasa_ako_ng_libro_kagabi
+        type: listen
+        answer_tl: Nagbasa ako ng libro kagabi
+        extra_words:
+          - sulat
+          - umaga
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: My sibling cooked rice.
+        answer_tl: Nagluto ang kapatid ko ng kanin.
+        extra_words:
+          - sa
+          - kay
+          - tinapay
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Kumuha siya ___ tubig sa kusina.
+        translation: She got water from the kitchen.
+        answer: ng
+        options:
+          - ng
+          - ang
+          - sa
+        grading:
+          ng_nang: true
+      - type: match
+        pairs:
+          - tl: ng tinapay
+            en: some bread
+          - tl: ng gatas
+            en: some milk
+          - tl: ng kanin
+            en: some rice
+          - tl: ng ulam
+            en: some viand
+      - audio: nagbasa_ako_ng_libro_kagabi
+        type: translate
+        prompt_tl: Nagbasa ako ng libro kagabi.
+        answer_en: I read a book last night.
+        extra_words:
+          - wrote
+          - letter
+          - morning
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: "'Bumili ako ___ tinapay.' Which marker?"
+        answer: ng
+        distractors:
+          - ang
+          - sa
+          - kay
+      - type: fill_blank
+        sentence: Nanood kami ___ pelikula.
+        translation: We watched a movie.
+        answer: ng
+        options:
+          - ng
+          - ang
+          - nang
+        grading:
+          ng_nang: true
+  - id: focus-actor-3-review-06
+    title: Pronouns as the doer - Durable recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Nagtrabaho ___ buong araw.
+        translation: They worked all day.
+        answer: sila
+        options:
+          - sila
+          - nila
+          - kanila
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: Which is correct?
+        answer: Nagluto siya ng pansit.
+        distractors:
+          - Nagluto niya ng pansit.
+          - Nagluto kaniya ng pansit.
+          - Nagluto ang siya ng pansit.
+      - audio: umalis_na_siya_kanina
+        type: listen
+        answer_tl: Umalis na siya kanina
+        extra_words:
+          - dumating
+          - bukas
+      - type: translate
+        prompt_en: We are drinking coffee.
+        answer_tl: Umiinom kami ng kape.
+        extra_words:
+          - ang
+          - sa
+          - tubig
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Naglinis ___ ng bahay kahapon.
+        translation: I cleaned the house yesterday.
+        answer: ako
+        options:
+          - ako
+          - ko
+          - akin
+        grading:
+          ng_nang: true
+      - audio: umalis_na_siya_kanina
+        type: translate
+        prompt_tl: Umalis na siya kanina.
+        answer_en: He left earlier.
+        extra_words:
+          - arrived
+          - tomorrow
+          - we
+      - audio: kumain_ka_na_ba
+        audio_text: Kumain ka na ba?
+        type: choice
+        prompt: "'Kumain ___ na ba?' means 'Have you eaten already?'"
+        answer: ka
+        distractors:
+          - ako
+          - siya
+          - kami
+      - type: match
+        pairs:
+          - tl: ako
+            en: I
+          - tl: ka
+            en: you
+          - tl: siya
+            en: he / she
+          - tl: kami
+            en: we (not you)
+  - id: focus-actor-4-review-06
+    title: Places and people around the action - Durable recall
+    xp: 10
+    exercises:
+      - audio: bumili_ako_ng_gulay_sa_palengke
+        audio_text: Bumili ako ng gulay sa palengke.
+        type: choice
+        prompt: "'Bumili ako ng gulay sa palengke.' What does 'sa palengke' add?"
+        answer: where the buying happened
+        distractors:
+          - what was bought
+          - who bought it
+          - when it happened
+      - type: fill_blank
+        sentence: Sumulat ako ng liham ___ lola ko.
+        translation: I wrote a letter to my grandmother.
+        answer: sa
+        options:
+          - sa
+          - ng
+          - kay
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: Which marker goes before a person's name as a destination?
+        answer: kay
+        distractors:
+          - sa
+          - ni
+          - si
+      - audio: bumili_ako_ng_gulay_sa_palengke
+        type: listen
+        answer_tl: Bumili ako ng gulay sa palengke
+        extra_words:
+          - tindahan
+          - prutas
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: The children played in the street.
+        answer_tl: Naglaro ang mga bata sa kalye.
+        extra_words:
+          - ng
+          - kay
+          - bahay
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Nag-aral kami ___ silid-aklatan.
+        translation: We studied in the library.
+        answer: sa
+        options:
+          - sa
+          - ng
+          - ang
+        grading:
+          ng_nang: true
+      - type: match
+        pairs:
+          - tl: sa palengke
+            en: at the market
+          - tl: sa paaralan
+            en: at school
+          - tl: kay Ana
+            en: to Ana
+          - tl: sa bahay
+            en: at home
+      - audio: nagbigay_siya_ng_regalo_sa_kaibigan_ko
+        type: translate
+        prompt_tl: Nagbigay siya ng regalo sa kaibigan ko.
+        answer_en: He gave a gift to my friend.
+        extra_words:
+          - bought
+          - sister
+          - market
+        grading:
+          ng_nang: true
+  - id: focus-actor-5-review-06
+    title: Mixed practice - Durable recall
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: Pick the actor-focus sentence with an object.
+        answer: Kumuha si Ana ng tubig.
+        distractors:
+          - Kinuha ni Ana ang tubig.
+          - Umuwi si Ana.
+          - Kinuhanan ni Ana ang bata.
+      - type: match
+        pairs:
+          - tl: Tumakbo ang aso.
+            en: The dog ran.
+          - tl: Nagluto ako ng kanin.
+            en: I cooked rice.
+          - tl: Umuwi si Ben.
+            en: Ben went home.
+          - tl: Bumili kami ng gatas.
+            en: We bought milk.
+      - type: fill_blank
+        sentence: Nagturo ang guro ___ Ingles sa amin.
+        translation: The teacher taught us English.
+        answer: ng
+        options:
+          - ng
+          - sa
+          - ang
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: Which one is NOT actor focus?
+        answer: Binili ko ang bahay.
+        distractors:
+          - Bumili ako ng bahay.
+          - Naglinis ako ng bahay.
+          - Umuwi ako sa bahay.
+      - audio: naghugas_si_nanay_ng_plato
+        type: listen
+        answer_tl: Naghugas si Nanay ng plato
+        extra_words:
+          - kanin
+          - nagluto
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: I am waiting for my friend at the corner.
+        answer_tl: Naghihintay ako ng kaibigan ko sa kanto.
+        extra_words:
+          - ang
+          - bukas
+          - bahay
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Nagdala ___ mga bata ng pagkain sa piknik.
+        translation: The children brought food to the picnic.
+        answer: ang
+        options:
+          - ang
+          - ng
+          - sa
+        grading:
+          ng_nang: true
+      - audio: naghugas_si_nanay_ng_plato_pagkatapos_kumain
+        type: translate
+        prompt_tl: Naghugas si Nanay ng plato pagkatapos kumain.
+        answer_en: Mom washed the dishes after eating.
+        extra_words:
+          - cooked
+          - before
+          - sleeping
+        grading:
+          ng_nang: true

@@ -1,0 +1,411 @@
+# Generated from 550-food-culture.yaml. Review pass 8 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: food-culture-review-08
+title: Food culture - Review 8
+section: culture-and-media
+description: "Review food culture. Recommended interval: three months later."
+tip: Answer from memory before using choices or hints. This long-term retention pass changes the exercise
+  order between reviews.
+lessons:
+  - id: food-culture-2-review-08
+    title: Tastes - Long-term retention
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: maalat
+            en: salty
+          - tl: maasim
+            en: sour
+          - tl: matamis
+            en: sweet
+          - tl: maanghang
+            en: spicy
+      - type: translate
+        prompt_tl: Matabang ang sabaw kaya nilagyan ko ng patis.
+        answer_en: The broth was bland so I added fish sauce.
+        extra_words:
+          - sweet
+          - removed
+          - sugar
+      - audio: matabang
+        audio_text: Matabang.
+        type: choice
+        prompt: "'Matabang' means..."
+        answer: Bland
+        distractors:
+          - Rich
+          - Burnt
+          - Spicy
+      - audio: matamis_ang_halo_halo
+        type: listen
+        answer_tl: Matamis ang halo-halo
+        extra_words:
+          - maalat
+          - sabaw
+      - type: translate
+        prompt_en: I cannot handle spicy food.
+        answer_tl: Hindi ko kaya ang maanghang na pagkain.
+        extra_words:
+          - matamis
+          - gusto
+          - sila
+      - type: fill_blank
+        sentence: Sobrang ___ ang adobo, konting kanin pa.
+        translation: The adobo is very salty, a bit more rice please.
+        answer: maalat
+        options:
+          - maalat
+          - matamis
+          - maanghang
+      - type: translate
+        prompt_tl: Maasim ang sinigang at masarap.
+        answer_en: The sinigang is sour and delicious.
+        extra_words:
+          - sweet
+          - cold
+          - rice
+      - audio: maasim
+        audio_text: Maasim.
+        type: choice
+        prompt: "'Maasim' means..."
+        answer: Sour
+        distractors:
+          - Salty
+          - Bitter
+          - Bland
+  - id: food-culture-3-review-08
+    title: Merienda and pulutan - Long-term retention
+    xp: 10
+    exercises:
+      - audio: merienda
+        audio_text: Merienda.
+        type: choice
+        prompt: "'Merienda' usually happens..."
+        answer: Between meals, often at three
+        distractors:
+          - Right after breakfast only
+          - At midnight only
+          - Instead of dinner
+      - type: match
+        pairs:
+          - tl: merienda
+            en: mid-afternoon snack
+          - tl: pulutan
+            en: food eaten with drinks
+          - tl: baon
+            en: packed food taken along
+          - tl: pasalubong
+            en: gift brought home from a trip
+      - type: translate
+        prompt_tl: Tuwing alas-tres ang merienda namin sa opisina.
+        answer_en: Our snack at the office is at three o'clock.
+        extra_words:
+          - morning
+          - lunch
+          - never
+      - type: choice
+        prompt: "'Merienda cena' is..."
+        answer: A heavy late-afternoon snack that replaces dinner
+        distractors:
+          - A breakfast buffet
+          - A dessert only
+          - A morning coffee
+      - audio: merienda_muna_tayo
+        type: listen
+        answer_tl: Merienda muna tayo
+        extra_words:
+          - hapunan
+          - bukas
+      - type: translate
+        prompt_en: I brought pasalubong for my officemates.
+        answer_tl: May dala akong pasalubong para sa mga katrabaho ko.
+        extra_words:
+          - wala
+          - bukas
+          - pamilya
+      - type: fill_blank
+        sentence: Bumili sila ng ___ bago uminom.
+        translation: They bought pulutan before drinking.
+        answer: pulutan
+        options:
+          - pulutan
+          - baon
+          - merienda
+      - type: translate
+        prompt_tl: May baon akong kanin at itlog.
+        answer_en: I have packed rice and egg with me.
+        extra_words:
+          - bought
+          - bread
+          - none
+  - id: food-culture-4-review-08
+    title: Eating together - Long-term retention
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_tl: Kamayan kami sa handaan kahapon.
+        answer_en: We ate with our hands at the feast yesterday.
+        extra_words:
+          - spoons
+          - tomorrow
+          - cooked
+      - audio: kamayan
+        audio_text: Kamayan.
+        type: choice
+        prompt: "'Kamayan' means..."
+        answer: Eating with clean hands
+        distractors:
+          - Eating standing up
+          - Cooking outdoors
+          - Serving guests first
+      - type: match
+        pairs:
+          - tl: kamayan
+            en: eating with the hands
+          - tl: salu-salo
+            en: a shared meal
+          - tl: handaan
+            en: a feast
+          - tl: bisita
+            en: guest
+      - type: translate
+        prompt_tl: Laging may sobrang pagkain para sa dumadating.
+        answer_en: There is always extra food for whoever arrives.
+        extra_words:
+          - never
+          - small
+          - cooked
+      - audio: salamat_busog_pa_ako
+        audio_text: Salamat, busog pa ako.
+        type: choice
+        prompt: Someone offers food but you are full. What do you say?
+        answer: Salamat, busog pa ako
+        distractors:
+          - Ayoko ng luto mo
+          - Wala akong pera
+          - Hindi ako kumakain
+      - audio: kain_tayo_wag_kang_mahiya
+        type: listen
+        answer_tl: Kain tayo, wag kang mahiya
+        extra_words:
+          - bisita
+          - bukas
+      - type: translate
+        prompt_en: The guests eat first.
+        answer_tl: Ang mga bisita ang unang kumakain.
+        extra_words:
+          - huli
+          - bata
+          - hindi
+      - type: fill_blank
+        sentence: ___ tayo, marami pang pagkain.
+        translation: Let's eat, there is still plenty of food.
+        answer: Kain
+        options:
+          - Kain
+          - Alis
+          - Tulog
+  - id: food-culture-5-review-08
+    title: Cooking at home - Long-term retention
+    xp: 15
+    exercises:
+      - type: fill_blank
+        sentence: Kulang ang isang ___ sa recipe.
+        translation: One ingredient is missing from the recipe.
+        answer: sangkap
+        options:
+          - sangkap
+          - kaldero
+          - tira
+      - type: translate
+        prompt_tl: Nagluluto si nanay ng adobo tuwing Linggo.
+        answer_en: Mom cooks adobo every Sunday.
+        extra_words:
+          - buys
+          - father
+          - Monday
+      - type: match
+        pairs:
+          - tl: magluto
+            en: to cook
+          - tl: sangkap
+            en: ingredient
+          - tl: kaldero
+            en: pot
+          - tl: tira
+            en: leftovers
+      - audio: lutong_bahay
+        audio_text: Lutong bahay.
+        type: choice
+        prompt: "'Lutong bahay' means..."
+        answer: Home cooking
+        distractors:
+          - Restaurant food
+          - Street food
+          - Instant noodles
+      - type: translate
+        prompt_tl: Mas masarap ang adobo kinabukasan.
+        answer_en: Adobo tastes better the next day.
+        extra_words:
+          - worse
+          - cold
+          - cooked
+      - audio: tira
+        audio_text: Tira.
+        type: choice
+        prompt: "'Tira' at the dinner table means..."
+        answer: Leftovers
+        distractors:
+          - The recipe
+          - A helping spoon
+          - A dessert
+      - audio: ano_ang_lulutuin_natin_mamaya
+        type: listen
+        answer_tl: Ano ang lulutuin natin mamaya
+        extra_words:
+          - kanina
+          - sino
+      - type: translate
+        prompt_en: Reheat the leftovers for breakfast.
+        answer_tl: Initin mo ang tira para sa almusal.
+        extra_words:
+          - hapunan
+          - bili
+          - huwag
+  - id: food-culture-6-review-08
+    title: At someone's table - Long-term retention
+    xp: 15
+    exercises:
+      - type: fill_blank
+        sentence: Pahingi po ng isa pang ___.
+        translation: May I have one more plate, please.
+        answer: plato
+        options:
+          - plato
+          - kutsara
+          - kanin
+      - type: translate
+        prompt_tl: Gutom na gutom ako pagkatapos ng trabaho.
+        answer_en: I am very hungry after work.
+        extra_words:
+          - full
+          - sleepy
+          - school
+      - type: match
+        pairs:
+          - tl: gutom
+            en: hungry
+          - tl: busog
+            en: full
+          - tl: plato
+            en: plate
+          - tl: kutsara
+            en: spoon
+      - audio: sige_po_konti_lang
+        audio_text: Sige po, konti lang.
+        type: choice
+        prompt: The host says 'Kain pa.' What is a warm reply if you want more?
+        answer: Sige po, konti lang
+        distractors:
+          - Ayoko na po talaga
+          - Hindi po ako gutom kailanman
+          - Wala po akong plato kahapon
+      - type: translate
+        prompt_en: Thank you, the food was delicious.
+        answer_tl: Salamat po, masarap ang pagkain.
+        extra_words:
+          - mahal
+          - hindi
+          - bukas
+      - type: translate
+        prompt_en: Come over and eat at our house next time.
+        answer_tl: Dumalaw kayo at kumain sa bahay namin sa susunod.
+        extra_words:
+          - kahapon
+          - hindi
+          - opisina
+      - audio: ang_galing_niyong_magluto
+        audio_text: Ang galing niyong magluto.
+        type: choice
+        prompt: Which sentence praises the cook?
+        answer: Ang galing niyong magluto
+        distractors:
+          - Mahal ang pagkain
+          - Marami ang tao
+          - Malamig ang bahay
+      - audio: busog_na_busog_ako_salamat_po
+        type: listen
+        answer_tl: Busog na busog ako, salamat po
+        extra_words:
+          - gutom
+          - bukas
+  - id: food-culture-1-review-08
+    title: Rice and ulam - Long-term retention
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I mix vinegar and soy sauce.
+        answer_tl: Hinahalo ko ang suka at toyo.
+        extra_words:
+          - asukal
+          - kanin
+          - hindi
+      - audio: pahingi_po_ng_kanin
+        audio_text: Pahingi po ng kanin.
+        type: choice
+        prompt: How do you ask for more rice politely?
+        answer: Pahingi po ng kanin
+        distractors:
+          - Wala pong kanin
+          - Ayaw ko po ng kanin
+          - Kanin po ba ito
+      - audio: masarap_ang_sabaw
+        type: listen
+        answer_tl: Masarap ang sabaw
+        extra_words:
+          - kanin
+          - malamig
+      - type: fill_blank
+        sentence: Kulang ang ___ para sa lahat.
+        translation: There is not enough rice for everyone.
+        answer: kanin
+        options:
+          - kanin
+          - ulam
+          - sabaw
+      - type: translate
+        prompt_tl: Ano ang ulam natin ngayon?
+        answer_en: What is our dish today?
+        extra_words:
+          - rice
+          - tomorrow
+          - who
+      - audio: sawsawan
+        audio_text: Sawsawan.
+        type: choice
+        prompt: "'Sawsawan' is..."
+        answer: A dipping sauce you mix yourself
+        distractors:
+          - A serving spoon
+          - A rice cooker
+          - A soup bowl
+      - audio: ulam
+        audio_text: Ulam.
+        type: choice
+        prompt: "'Ulam' means..."
+        answer: The main dish eaten with rice
+        distractors:
+          - Cooked rice itself
+          - Dessert
+          - A drink
+      - type: match
+        pairs:
+          - tl: kanin
+            en: cooked rice
+          - tl: ulam
+            en: the dish eaten with rice
+          - tl: sabaw
+            en: broth
+          - tl: sawsawan
+            en: dipping sauce

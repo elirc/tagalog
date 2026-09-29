@@ -1,0 +1,420 @@
+# Generated from 306-describing-appearance.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: describing-appearance-review-02
+title: Describing appearance - Review 2
+section: people-and-work
+description: "Review describing appearance. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: describing-appearance-2-review-02
+    title: Hair and skin - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Mahaba ang buhok ko.
+        answer_en: My hair is long.
+        extra_words:
+          - short
+          - eyes
+          - her
+      - audio: kulot_ang_buhok_niya
+        audio_text: Kulot ang buhok niya.
+        type: choice
+        prompt: "'Kulot ang buhok niya' means..."
+        answer: Her hair is curly
+        distractors:
+          - Her hair is straight
+          - Her hair is long
+          - Her hair is black
+      - type: match
+        pairs:
+          - tl: buhok
+            en: hair
+          - tl: kulot
+            en: curly
+          - tl: tuwid
+            en: straight
+          - tl: kulay
+            en: color
+      - type: translate
+        prompt_tl: Kayumanggi ang balat ko.
+        answer_en: My skin is brown.
+        accept:
+          - I have brown skin
+        extra_words:
+          - hair
+          - pale
+          - dark
+      - audio: balat
+        audio_text: Balat.
+        type: choice
+        prompt: "'Balat' means..."
+        answer: Skin
+        distractors:
+          - Hair
+          - Eye
+          - Face
+      - audio: maitim_ang_buhok_niya
+        type: listen
+        answer_tl: Maitim ang buhok niya
+        extra_words:
+          - maputi
+          - balat
+      - type: fill_blank
+        sentence: ___ ang balat niya.
+        translation: Her skin is fair.
+        answer: Maputi
+        options:
+          - Maputi
+          - Maitim
+          - Mahaba
+      - type: translate
+        prompt_en: His hair is short.
+        answer_tl: Maikli ang buhok niya.
+        extra_words:
+          - mahaba
+          - kulot
+          - ko
+  - id: describing-appearance-3-review-02
+    title: Face and features - Guided recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Matangos ang ___ niya.
+        translation: He has a high-bridged nose.
+        answer: ilong
+        options:
+          - ilong
+          - mata
+          - buhok
+      - type: translate
+        prompt_en: He has a nice smile.
+        answer_tl: Maganda ang ngiti niya.
+        extra_words:
+          - mukha
+          - mata
+          - ko
+      - audio: malaki_ang_mata_niya
+        audio_text: Malaki ang mata niya.
+        type: choice
+        prompt: "'Malaki ang mata niya' means..."
+        answer: She has big eyes
+        distractors:
+          - She has a big nose
+          - She has a big smile
+          - She has long hair
+      - type: match
+        pairs:
+          - tl: mukha
+            en: face
+          - tl: mata
+            en: eye
+          - tl: ilong
+            en: nose
+          - tl: ngiti
+            en: smile
+      - audio: may_taling_siya
+        audio_text: May taling siya.
+        type: choice
+        prompt: How do you say she has a beauty mark?
+        answer: May taling siya
+        distractors:
+          - May salamin siya
+          - May ngiti siya
+          - May mukha siya
+      - type: translate
+        prompt_tl: May salamin siya.
+        answer_en: He wears glasses.
+        accept:
+          - He has glasses
+        extra_words:
+          - hat
+          - hair
+          - smile
+      - audio: bilog_ang_mukha_niya
+        type: listen
+        answer_tl: Bilog ang mukha niya
+        extra_words:
+          - haba
+          - mata
+      - hint: It is a compliment about the nose.
+        type: choice
+        prompt: "'Matangos' describes..."
+        answer: A high-bridged nose
+        distractors:
+          - A wide smile
+          - Dark eyes
+          - A round face
+  - id: describing-appearance-4-review-02
+    title: Pointing someone out - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Siya iyong matangkad na naka-itim.
+        answer_en: He is the tall one wearing black.
+        extra_words:
+          - short
+          - white
+          - sitting
+      - type: fill_blank
+        sentence: Nasa ___ siya ng pinto.
+        translation: He is to the left of the door.
+        answer: kaliwa
+        options:
+          - kaliwa
+          - kanan
+          - harap
+      - type: translate
+        prompt_en: The one wearing a white shirt.
+        answer_tl: Iyong nakaputing damit.
+        extra_words:
+          - itim
+          - sapatos
+          - ako
+      - audio: nakaasul_siya
+        audio_text: Nakaasul siya.
+        hint: '"Naka-" plus a color means dressed in that color.'
+        type: choice
+        prompt: "'Nakaasul siya' means..."
+        answer: She is wearing blue
+        distractors:
+          - She likes blue
+          - She bought blue
+          - She is blue
+      - type: match
+        pairs:
+          - tl: iyong
+            en: that one
+          - tl: naka-
+            en: wearing
+          - tl: kaliwa
+            en: left
+          - tl: kanan
+            en: right
+      - type: translate
+        prompt_en: The woman on the right is my mother.
+        answer_tl: Ang babae sa kanan ay nanay ko.
+        extra_words:
+          - lalaki
+          - kaliwa
+          - tatay
+      - audio: sino_iyong_sinasabi_mo
+        audio_text: Sino iyong sinasabi mo?
+        type: choice
+        prompt: Which asks which person someone means?
+        answer: Sino iyong sinasabi mo?
+        distractors:
+          - Ano ang pangalan mo?
+          - Nasaan ang bahay?
+          - Kailan siya dumating?
+      - audio: siya_iyong_may_salamin
+        type: listen
+        answer_tl: Siya iyong may salamin
+        extra_words:
+          - walang
+          - sumbrero
+  - id: describing-appearance-5-review-02
+    title: Putting it together - Guided recall
+    xp: 10
+    exercises:
+      - audio: mukhang_bata_pa_siya
+        type: listen
+        answer_tl: Mukhang bata pa siya
+        extra_words:
+          - matanda
+          - hindi
+      - type: translate
+        prompt_en: She has curly hair and big eyes.
+        answer_tl: Kulot ang buhok niya at malaki ang mata niya.
+        extra_words:
+          - tuwid
+          - ilong
+          - maliit
+      - type: fill_blank
+        sentence: ___ siya ng tatay niya.
+        translation: He looks like his father.
+        answer: Kamukha
+        options:
+          - Kamukha
+          - Kaibigan
+          - Kasama
+      - audio: kamukha_mo_ang_nanay_mo
+        audio_text: Kamukha mo ang nanay mo.
+        type: choice
+        prompt: "'Kamukha mo ang nanay mo' means..."
+        answer: You look like your mother
+        distractors:
+          - You miss your mother
+          - You called your mother
+          - You resemble your father
+      - type: translate
+        prompt_tl: Matangkad at payat ang kapatid ko.
+        answer_en: My sibling is tall and thin.
+        extra_words:
+          - short
+          - heavy
+          - mother
+      - type: match
+        pairs:
+          - tl: maputi
+            en: fair-skinned
+          - tl: maitim
+            en: dark
+          - tl: mahaba
+            en: long
+          - tl: maikli
+            en: short in length
+      - type: translate
+        prompt_tl: Medyo pandak siya pero malakas.
+        answer_en: He is a bit short but strong.
+        extra_words:
+          - tall
+          - weak
+          - thin
+      - audio: mukhang_bata_pa_siya_2
+        audio_text: Mukhang bata pa siya.
+        type: choice
+        prompt: "'Mukhang bata pa siya' means..."
+        answer: He still looks young
+        distractors:
+          - He is still a child
+          - He looks tired
+          - He looks familiar
+  - id: describing-appearance-6-review-02
+    title: Who is that? - Guided recall
+    xp: 10
+    exercises:
+      - audio: nakatayo_siya_sa_tabi_ng_pinto
+        audio_text: Nakatayo siya sa tabi ng pinto.
+        type: choice
+        prompt: "'Nakatayo siya sa tabi ng pinto' means..."
+        answer: He is standing beside the door
+        distractors:
+          - He is sitting near the door
+          - He is waiting outside
+          - He closed the door
+      - audio: nakaupo_siya_sa_kanan
+        type: listen
+        answer_tl: Nakaupo siya sa kanan
+        extra_words:
+          - nakatayo
+          - kaliwa
+      - type: match
+        pairs:
+          - tl: sumbrero
+            en: hat
+          - tl: salamin
+            en: glasses
+          - tl: damit
+            en: clothes
+          - tl: sapatos
+            en: shoes
+      - type: translate
+        prompt_en: She is the one wearing glasses.
+        answer_tl: Siya iyong may salamin.
+        extra_words:
+          - sumbrero
+          - wala
+          - ako
+      - type: fill_blank
+        sentence: Hindi ko siya ___ dahil marami ang tao.
+        translation: I can't spot him because there are a lot of people.
+        answer: makita
+        options:
+          - makita
+          - marinig
+          - mabili
+      - audio: iyong_matangkad_na_may_mahabang_buhok
+        audio_text: Iyong matangkad na may mahabang buhok.
+        type: choice
+        prompt: A friend asks 'Sino si Ana?' You point her out with...
+        answer: Iyong matangkad na may mahabang buhok
+        distractors:
+          - Iyong bahay sa kanto
+          - Iyong kotse sa labas
+          - Iyong pagkain sa mesa
+      - type: translate
+        prompt_tl: Sino iyong babaeng nakapula?
+        answer_en: Who is that woman in red?
+        extra_words:
+          - man
+          - blue
+          - sitting
+      - type: translate
+        prompt_tl: Ay, siya pala! Kamukha niya ang pinsan ko.
+        answer_en: Oh, so that's him. He looks like my cousin.
+        accept:
+          - Oh it's him. He looks like my cousin
+        extra_words:
+          - sister
+          - tall
+          - again
+  - id: describing-appearance-1-review-02
+    title: Height and build - Guided recall
+    xp: 10
+    exercises:
+      - audio: matangkad
+        audio_text: Matangkad.
+        type: choice
+        prompt: "'Matangkad' means..."
+        answer: Tall
+        distractors:
+          - Thin
+          - Short
+          - Heavy
+      - type: match
+        pairs:
+          - tl: matangkad
+            en: tall
+          - tl: pandak
+            en: short in height
+          - tl: payat
+            en: thin
+          - tl: mataba
+            en: heavy
+      - type: translate
+        prompt_en: I am a little heavy.
+        answer_tl: Medyo mataba ako.
+        extra_words:
+          - payat
+          - siya
+          - matangkad
+      - hint: '"Medyo" means somewhat.'
+        type: choice
+        prompt: Which word softens a description?
+        answer: medyo
+        distractors:
+          - sobra
+          - hindi
+          - lahat
+      - audio: pandak_ako
+        type: listen
+        answer_tl: Pandak ako
+        extra_words:
+          - matangkad
+          - siya
+      - type: fill_blank
+        sentence: ___ ang bata.
+        translation: The child is thin.
+        answer: Payat
+        options:
+          - Payat
+          - Mataba
+          - Matangkad
+      - type: translate
+        prompt_tl: Matangkad ang kuya ko.
+        answer_en: My older brother is tall.
+        extra_words:
+          - short
+          - sister
+          - thin
+      - audio: payat_siya
+        audio_text: Payat siya.
+        type: choice
+        prompt: "'Payat siya' means..."
+        answer: She is thin
+        distractors:
+          - She is tall
+          - She is heavy
+          - She is short

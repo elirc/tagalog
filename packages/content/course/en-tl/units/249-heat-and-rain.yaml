@@ -1,0 +1,270 @@
+id: heat-and-rain
+title: Heat and rain
+section: out-and-about
+description: Describe today's weather, complain about heat or downpours, and plan around them.
+tip: >-
+  Weather adjectives take "ma-": "mainit" (hot), "maulan" (rainy), "mahangin"
+  (windy). To say it is doing something right now, use the verb: "Umuulan." =
+  It's raining. "Ang init!" and "Ang lakas ng ulan!" are the normal spoken
+  complaints; "sobrang" intensifies anything: "Sobrang init ngayon."
+lessons:
+  - id: heat-and-rain-1
+    title: Today's weather
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: mainit, en: hot }
+          - { tl: malamig, en: cold }
+          - { tl: maulan, en: rainy }
+          - { tl: mahangin, en: windy }
+      - type: choice
+        prompt: "'Sobrang init ngayon' means..."
+        answer: It's extremely hot today
+        distractors: [It's a bit cool today, It's raining hard today, It's windy today]
+        audio: sobrang_init_ngayon
+        audio_text: Sobrang init ngayon.
+      - type: choice
+        prompt: "'Umuulan' means..."
+        answer: It's raining
+        distractors: [It's clearing up, It's about to rain, It stopped raining]
+        audio: umuulan
+        audio_text: Umuulan.
+      - type: translate
+        prompt_tl: Maulan ngayong linggo.
+        answer_en: It's rainy this week.
+        extra_words: [sunny, month, cold]
+      - type: fill_blank
+        sentence: "___ sa labas, magdala ka ng payong."
+        translation: "It's raining outside, bring an umbrella."
+        answer: Umuulan
+        options: [Umuulan, Mainit, Mahangin]
+      - type: listen
+        audio: ang_init_ng_panahon
+        answer_tl: Ang init ng panahon
+        extra_words: [lamig, ulan]
+      - type: choice
+        prompt: "'Maaliwalas ngayon' means..."
+        answer: It's clear and bright today
+        distractors: [It's overcast today, It's stormy today, It's humid today]
+        audio: maaliwalas_ngayon
+        audio_text: Maaliwalas ngayon.
+      - type: translate
+        prompt_en: It's cool this morning.
+        answer_tl: Malamig ngayong umaga.
+        extra_words: [mainit, gabi, ulan]
+  - id: heat-and-rain-2
+    title: Coping with heat
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: pawis, en: sweat }
+          - { tl: lilim, en: shade }
+          - { tl: bentilador, en: electric fan }
+          - { tl: uhaw, en: thirsty }
+      - type: choice
+        prompt: "'Pinapawisan ako' means..."
+        answer: I'm sweating
+        distractors: [I'm shivering, I'm dizzy, I'm sunburned]
+        audio: pinapawisan_ako
+        audio_text: Pinapawisan ako.
+      - type: translate
+        prompt_en: Let's stay in the shade.
+        answer_tl: Sa lilim na lang tayo.
+        extra_words: [araw, bukas, tubig]
+      - type: fill_blank
+        sentence: "Buksan mo ang ___, ang init dito."
+        translation: "Turn on the fan, it's hot here."
+        answer: bentilador
+        options: [bentilador, bintana, ilaw]
+      - type: translate
+        prompt_tl: Uhaw na uhaw ako.
+        answer_en: I'm very thirsty.
+        extra_words: [hungry, tired, later]
+      - type: listen
+        audio: uminom_ka_ng_maraming_tubig
+        answer_tl: Uminom ka ng maraming tubig
+        extra_words: [kaunti, kape]
+      - type: choice
+        prompt: "Which sentence warns about heat stroke?"
+        answer: Mag-ingat sa heat stroke sa tanghali
+        distractors: [Mag-ingat sa lamig sa gabi, Mag-ingat sa baha sa umaga, Mag-ingat sa hangin sa hapon]
+        audio: mag_ingat_sa_heat_stroke_sa_tanghali
+        audio_text: Mag-ingat sa heat stroke sa tanghali.
+      - type: translate
+        prompt_en: Don't go out at noon.
+        answer_tl: Huwag kang lumabas sa tanghali.
+        extra_words: [umaga, pumasok, malamig]
+  - id: heat-and-rain-3
+    title: Rain gear
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: payong, en: umbrella }
+          - { tl: kapote, en: raincoat }
+          - { tl: tsinelas, en: slippers }
+          - { tl: basa, en: wet }
+      - type: choice
+        prompt: "'May dala kang payong?' means..."
+        answer: Did you bring an umbrella?
+        distractors: [Did you buy an umbrella?, Where is the umbrella?, Is the umbrella broken?]
+        audio: may_dala_kang_payong
+        audio_text: May dala kang payong?
+      - type: translate
+        prompt_tl: Nabasa ako sa ulan.
+        answer_en: I got wet in the rain.
+        extra_words: [dry, umbrella, later]
+      - type: fill_blank
+        sentence: "Magsuot ka ng ___ kung mag-momotor ka."
+        translation: "Wear a raincoat if you're riding a motorbike."
+        answer: kapote
+        options: [kapote, payong, tsinelas]
+      - type: translate
+        prompt_en: Take off your wet shoes.
+        answer_tl: Hubarin mo ang basang sapatos mo.
+        extra_words: [isuot, tuyo, bukas]
+      - type: listen
+        audio: sumilong_muna_tayo
+        answer_tl: Sumilong muna tayo
+        extra_words: [lumabas, ulan]
+      - type: choice
+        prompt: "'Sumilong' means..."
+        answer: To take shelter
+        distractors: [To run home, To open an umbrella, To wait in line]
+        audio: sumilong
+        audio_text: Sumilong.
+      - type: translate
+        prompt_tl: Patuyuin mo muna ang damit bago tiklupin.
+        answer_en: Dry the clothes first before folding them.
+        extra_words: [wash, rain, later]
+  - id: heat-and-rain-4
+    title: Talking about rain
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: ambon, en: drizzle }
+          - { tl: buhos, en: downpour }
+          - { tl: tila, en: to let up }
+          - { tl: putik, en: mud }
+      - type: choice
+        prompt: "'Tumila na ang ulan' means..."
+        answer: The rain has let up
+        distractors: [The rain got heavier, The rain started, The rain is cold]
+        audio: tumila_na_ang_ulan
+        audio_text: Tumila na ang ulan.
+      - type: translate
+        prompt_en: The rain is very heavy.
+        answer_tl: Napakalakas ng ulan.
+        extra_words: [mahina, bukas, hangin]
+      - type: fill_blank
+        sentence: "___ lang, hindi malakas."
+        translation: "It's only drizzling, not heavy."
+        answer: Umaambon
+        options: [Umaambon, Bumubuhos, Umiihip]
+      - type: translate
+        prompt_tl: Baka umulan mamayang hapon.
+        answer_en: It might rain this afternoon.
+        extra_words: [morning, sunny, yesterday]
+      - type: listen
+        audio: buong_gabi_umulan
+        answer_tl: Buong gabi umulan
+        extra_words: [umaga, tumila]
+      - type: choice
+        prompt: "Which sentence says the rain stopped an hour ago?"
+        answer: Tumigil ang ulan isang oras na ang nakalipas
+        distractors: [Magsisimula ang ulan sa isang oras, Umulan nang isang oras, Isang oras pa bago umulan]
+        audio: tumigil_ang_ulan_isang_oras_na_ang_nakalipas
+        audio_text: Tumigil ang ulan isang oras na ang nakalipas.
+      - type: translate
+        prompt_en: Let's wait for the rain to stop.
+        answer_tl: Hintayin natin tumigil ang ulan.
+        extra_words: [umalis, bukas, payong]
+  - id: heat-and-rain-5
+    title: Planning around it
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: forecast, en: forecast }
+          - { tl: kanselahin, en: to cancel }
+          - { tl: ipagpaliban, en: to postpone }
+          - { tl: ituloy, en: to push through }
+      - type: choice
+        prompt: "'Ituloy natin' means..."
+        answer: Let's go ahead with it
+        distractors: [Let's cancel it, Let's postpone it, Let's ask about it]
+        audio: ituloy_natin
+        audio_text: Ituloy natin.
+      - type: translate
+        prompt_tl: Kanselahin natin dahil sa ulan.
+        answer_en: Let's cancel because of the rain.
+        extra_words: [continue, sunny, tomorrow]
+      - type: fill_blank
+        sentence: "___ na lang natin sa Sabado."
+        translation: "Let's just postpone it to Saturday."
+        answer: Ipagpaliban
+        options: [Ipagpaliban, Ituloy, Kalimutan]
+      - type: translate
+        prompt_en: What does the forecast say?
+        answer_tl: Ano ang sabi ng forecast?
+        extra_words: [magkano, saan, kahapon]
+      - type: listen
+        audio: maulan_daw_sa_buong_linggo
+        answer_tl: Maulan daw sa buong linggo
+        extra_words: [mainit, bukas]
+      - type: choice
+        prompt: "'Umaga na lang tayo, mas malamig' means..."
+        answer: Let's do it in the morning, it's cooler
+        distractors: ["Let's do it at noon, it's warmer", "Let's cancel, it's too cold", "Let's go tonight instead"]
+        audio: umaga_na_lang_tayo_mas_malamig
+        audio_text: Umaga na lang tayo, mas malamig.
+      - type: translate
+        prompt_tl: Kung hindi uulan, tuloy tayo bukas.
+        answer_en: If it doesn't rain, we'll go ahead tomorrow.
+        extra_words: [cancel, morning, umbrella]
+  - id: heat-and-rain-6
+    title: Small talk
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "A neighbour says 'Ang init no?' The natural reply is..."
+        answer: Oo nga, sobra
+        distractors: [Hindi po ako taga-rito, Magkano po iyan?, Bukas na po ako aalis]
+        audio: oo_nga_sobra
+        audio_text: Oo nga, sobra.
+      - type: translate
+        prompt_en: It's been hot like this for a week.
+        answer_tl: Isang linggo nang ganito kainit.
+        extra_words: [malamig, bukas, ulan]
+      - type: match
+        pairs:
+          - { tl: oo nga, en: I agree }
+          - { tl: parang, en: it seems like }
+          - { tl: sana, en: hopefully }
+          - { tl: kahapon, en: yesterday }
+      - type: translate
+        prompt_tl: Parang uulan mamaya.
+        answer_en: It looks like it will rain later.
+        extra_words: [sunny, yesterday, cancel]
+      - type: fill_blank
+        sentence: "___ lumamig na bukas."
+        translation: "Hopefully it cools down tomorrow."
+        answer: Sana
+        options: [Sana, Kaya, Kaso]
+      - type: listen
+        audio: mas_mainit_pa_kahapon
+        answer_tl: Mas mainit pa kahapon
+        extra_words: [malamig, bukas]
+      - type: choice
+        prompt: "Which sentence says you prefer the cool season?"
+        answer: Mas gusto ko ang malamig na panahon
+        distractors: [Mas gusto ko ang mainit na panahon, Ayoko ng panahon dito, Wala akong paki sa panahon]
+        audio: mas_gusto_ko_ang_malamig_na_panahon
+        audio_text: Mas gusto ko ang malamig na panahon.
+      - type: translate
+        prompt_en: Take care, the sun is strong.
+        answer_tl: Ingat ka, matapang ang araw.
+        extra_words: [mahina, ulan, bukas]

@@ -1,0 +1,413 @@
+# Generated from 115-laundry.yaml. Review pass 3 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: laundry-review-03
+title: Doing the laundry - Review 3
+section: everyday
+description: "Review doing the laundry. Recommended interval: three days later."
+tip: Answer from memory before using choices or hints. This active recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: laundry-3-review-03
+    title: Hanging clothes out - Active recall
+    xp: 10
+    exercises:
+      - audio: tuyo_na_ang_damit
+        type: listen
+        answer_tl: Tuyo na ang damit
+        extra_words:
+          - basa
+          - marumi
+      - type: translate
+        prompt_en: The sun is strong, the clothes will dry quickly.
+        answer_tl: Mainit ang araw, mabilis matutuyo ang damit.
+        extra_words:
+          - ulan
+          - mabagal
+          - gabi
+      - type: translate
+        prompt_tl: Isampay mo sa labas.
+        answer_en: Hang it outside.
+        extra_words:
+          - inside
+          - fold
+          - wash
+      - type: match
+        pairs:
+          - tl: magsampay
+            en: to hang out to dry
+          - tl: sampayan
+            en: clothesline
+          - tl: basa
+            en: wet
+          - tl: tuyo
+            en: dry
+      - audio: nagsasampay_siya_ng_damit
+        audio_text: Nagsasampay siya ng damit.
+        type: choice
+        prompt: "'Nagsasampay siya ng damit' means..."
+        answer: She is hanging clothes out to dry
+        distractors:
+          - She is folding clothes
+          - She is washing clothes
+          - She is ironing clothes
+      - type: translate
+        prompt_tl: Basa pa ang damit.
+        answer_en: The clothes are still wet.
+        extra_words:
+          - dry
+          - dirty
+          - clean
+      - type: fill_blank
+        sentence: Puno na ang ___.
+        translation: The clothesline is full.
+        answer: sampayan
+        options:
+          - sampayan
+          - timba
+          - aparador
+      - audio: uulan_na_tanggalin_mo_ang_sampay
+        audio_text: Uulan na, tanggalin mo ang sampay.
+        type: choice
+        prompt: It's about to rain. What do you say?
+        answer: Uulan na, tanggalin mo ang sampay
+        distractors:
+          - Uulan na, isampay mo pa
+          - Mainit ngayon, tanggalin mo ang sampay
+          - Tuyo na, labhan mo ulit
+  - id: laundry-4-review-03
+    title: Folding and putting away - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Namamalantsa si Nanay ng uniporme.
+        answer_en: Mom is ironing a uniform.
+        extra_words:
+          - folding
+          - washing
+          - shirt
+      - type: translate
+        prompt_en: My shirt has a stain.
+        answer_tl: May mantsa ang kamiseta ko.
+        extra_words:
+          - malinis
+          - bago
+          - pantalon
+      - type: match
+        pairs:
+          - tl: magtupi
+            en: to fold
+          - tl: mamalantsa
+            en: to iron
+          - tl: plantsa
+            en: iron
+          - tl: itago
+            en: to put away
+      - audio: nagtutupi_ako_ng_damit
+        audio_text: Nagtutupi ako ng damit.
+        type: choice
+        prompt: "'Nagtutupi ako ng damit' means..."
+        answer: I'm folding clothes
+        distractors:
+          - I'm ironing clothes
+          - I'm hanging clothes
+          - I'm buying clothes
+      - type: translate
+        prompt_en: Please fold the towels.
+        answer_tl: Pakitupi ang mga tuwalya.
+        extra_words:
+          - labhan
+          - damit
+          - mamaya
+      - type: fill_blank
+        sentence: ___ mo sa aparador ang mga damit.
+        translation: Put the clothes away in the cabinet.
+        answer: Itago
+        options:
+          - Itago
+          - Isampay
+          - Labhan
+      - audio: kulubot_ang_damit
+        audio_text: Kulubot ang damit.
+        type: choice
+        prompt: "'Kulubot ang damit' means..."
+        answer: The clothes are wrinkled
+        distractors:
+          - The clothes are torn
+          - The clothes are wet
+          - The clothes are new
+      - audio: pakitupi_ang_mga_tuwalya
+        type: listen
+        answer_tl: Pakitupi ang mga tuwalya
+        extra_words:
+          - labhan
+          - damit
+  - id: laundry-5-review-03
+    title: A full wash day - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Punit na ang medyas ko.
+        answer_en: My socks are torn.
+        extra_words:
+          - clean
+          - shoes
+          - new
+      - type: match
+        pairs:
+          - tl: mantsa
+            en: stain
+          - tl: kulubot
+            en: wrinkled
+          - tl: mabango
+            en: fragrant
+          - tl: punit
+            en: torn
+      - audio: naglaba_ako_nagsampay_tapos_nagtupi
+        audio_text: Naglaba ako, nagsampay, tapos nagtupi.
+        type: choice
+        prompt: Which sentence orders wash day correctly?
+        answer: Naglaba ako, nagsampay, tapos nagtupi
+        distractors:
+          - Nagtupi ako, naglaba, tapos nagsampay
+          - Nagsampay ako, nagtupi, tapos naglaba
+          - Nagtupi ako, nagsampay, tapos naglaba
+      - type: translate
+        prompt_tl: Mabango ang damit pagkatapos labhan.
+        answer_en: The clothes smell good after washing.
+        extra_words:
+          - before
+          - dirty
+          - wet
+      - type: fill_blank
+        sentence: May ___ ang pantalon ko, mahirap tanggalin.
+        translation: My pants have a stain, it's hard to remove.
+        answer: mantsa
+        options:
+          - mantsa
+          - tubig
+          - sabon
+      - audio: hindi_pa_tapos_ang_labada
+        audio_text: Hindi pa tapos ang labada.
+        type: choice
+        prompt: How do you say the laundry isn't done yet?
+        answer: Hindi pa tapos ang labada
+        distractors:
+          - Tapos na ang labada
+          - Wala akong labada
+          - Marami akong damit
+      - audio: mabango_ang_damit
+        type: listen
+        answer_tl: Mabango ang damit
+        extra_words:
+          - mabaho
+          - marumi
+      - type: translate
+        prompt_en: I do the laundry twice a week.
+        answer_tl: Naglalaba ako ng dalawang beses sa isang linggo.
+        extra_words:
+          - tatlong
+          - buwan
+          - nagluluto
+  - id: laundry-6-review-03
+    title: Talking about laundry - Active recall
+    xp: 10
+    exercises:
+      - audio: tuwing_sabado_ng_umaga
+        audio_text: Tuwing Sabado ng umaga.
+        type: choice
+        prompt: Someone asks 'Kailan ka naglalaba?' Answer naturally.
+        answer: Tuwing Sabado ng umaga
+        distractors:
+          - Sa banyo lang
+          - Dalawang tasa
+          - Mainit ang panahon
+      - type: match
+        pairs:
+          - tl: labandera
+            en: laundry woman
+          - tl: bayad
+            en: payment
+          - tl: kilo
+            en: kilo
+          - tl: kunin
+            en: to pick up
+      - type: translate
+        prompt_en: How much per kilo?
+        answer_tl: Magkano ang kada kilo?
+        extra_words:
+          - saan
+          - damit
+          - bayad
+      - type: translate
+        prompt_tl: Kukunin ko ang labada bukas ng hapon.
+        answer_en: I'll pick up the laundry tomorrow afternoon.
+        extra_words:
+          - morning
+          - wash
+          - fold
+      - type: fill_blank
+        sentence: Nagpapalaba kami sa ___ tuwing Miyerkules.
+        translation: We have the laundry woman do our washing every Wednesday.
+        answer: labandera
+        options:
+          - labandera
+          - tindera
+          - drayber
+      - audio: magkano_ang_kada_kilo
+        type: listen
+        answer_tl: Magkano ang kada kilo
+        extra_words:
+          - saan
+          - bayad
+      - audio: salamat_bago_ang_sabon_ko
+        audio_text: Salamat, bago ang sabon ko.
+        type: choice
+        prompt: A neighbor says 'Ang bango ng damit mo.' What fits?
+        answer: Salamat, bago ang sabon ko
+        distractors:
+          - Wala akong labada
+          - Bukas na lang ako maglalaba
+          - Punit ang medyas ko
+      - type: translate
+        prompt_en: I hang the clothes out before I leave for work.
+        answer_tl: Nagsasampay ako ng damit bago ako umalis papasok.
+        extra_words:
+          - pagkatapos
+          - natutulog
+          - gabi
+  - id: laundry-1-review-03
+    title: Laundry words - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Naglalaba ako ngayon.
+        answer_en: I'm doing laundry now.
+        extra_words:
+          - cooking
+          - later
+          - folding
+      - type: fill_blank
+        sentence: Marami akong ___ ngayon.
+        translation: I have a lot of laundry today.
+        answer: labada
+        options:
+          - labada
+          - basura
+          - pinggan
+      - audio: naglalaba_ako_ngayon
+        type: listen
+        answer_tl: Naglalaba ako ngayon
+        extra_words:
+          - bukas
+          - nagluluto
+      - audio: marumi_ang_damit
+        audio_text: Marumi ang damit.
+        type: choice
+        prompt: "'Marumi ang damit' means..."
+        answer: The clothes are dirty
+        distractors:
+          - The clothes are dry
+          - The clothes are new
+          - The clothes are wet
+      - type: translate
+        prompt_en: Where is the detergent?
+        answer_tl: Nasaan ang sabong panlaba?
+        extra_words:
+          - timba
+          - damit
+          - tubig
+      - type: match
+        pairs:
+          - tl: maglaba
+            en: to do laundry
+          - tl: labada
+            en: the laundry
+          - tl: sabong panlaba
+            en: laundry detergent
+          - tl: timba
+            en: bucket
+      - audio: maglaba
+        audio_text: Maglaba.
+        type: choice
+        prompt: "'Maglaba' means..."
+        answer: To do laundry
+        distractors:
+          - To fold clothes
+          - To hang clothes
+          - To iron clothes
+      - audio: labada
+        audio_text: Labada.
+        type: choice
+        prompt: "'Labada' means..."
+        answer: The laundry
+        distractors:
+          - The detergent
+          - The bucket
+          - The clothesline
+  - id: laundry-2-review-03
+    title: Sorting and washing - Active recall
+    xp: 10
+    exercises:
+      - audio: ginagamit_ko_ang_washing_machine
+        audio_text: Ginagamit ko ang washing machine.
+        type: choice
+        prompt: How do you say you're using the washing machine?
+        answer: Ginagamit ko ang washing machine
+        distractors:
+          - Naglalaba ako sa timba
+          - Nagsasampay ako ng damit
+          - Nagtutupi ako ng damit
+      - audio: labhan_mo_muna_ang_damit
+        type: listen
+        answer_tl: Labhan mo muna ang damit
+        extra_words:
+          - tupiin
+          - mamaya
+      - type: translate
+        prompt_tl: Kulang ang sabon para sa labada.
+        answer_en: There isn't enough detergent for the laundry.
+        extra_words:
+          - water
+          - clothes
+          - clean
+      - type: translate
+        prompt_tl: Huwag mong ihalo ang puti at ang kulay.
+        answer_en: Don't mix the whites and the colors.
+        extra_words:
+          - wash
+          - dry
+          - fold
+      - type: match
+        pairs:
+          - tl: ihiwalay
+            en: to separate
+          - tl: puti
+            en: white
+          - tl: may kulay
+            en: colored clothes
+          - tl: banlawan
+            en: to rinse
+      - audio: ihiwalay_mo_ang_puti
+        audio_text: Ihiwalay mo ang puti.
+        type: choice
+        prompt: "'Ihiwalay mo ang puti' means..."
+        answer: Separate the whites
+        distractors:
+          - Rinse the whites
+          - Fold the whites
+          - Hang the whites
+      - type: translate
+        prompt_en: Wash the clothes first.
+        answer_tl: Labhan mo muna ang damit.
+        extra_words:
+          - tupiin
+          - mamaya
+          - sampayan
+      - type: fill_blank
+        sentence: ___ mo ng malinis na tubig.
+        translation: Rinse it with clean water.
+        answer: Banlawan
+        options:
+          - Banlawan
+          - Tupiin
+          - Sampayin

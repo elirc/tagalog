@@ -1,0 +1,411 @@
+# Generated from 320-office-life.yaml. Review pass 8 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: office-life-review-08
+title: Office life - Review 8
+section: people-and-work
+description: "Review office life. Recommended interval: three months later."
+tip: Answer from memory before using choices or hints. This long-term retention pass changes the exercise
+  order between reviews.
+lessons:
+  - id: office-life-2-review-08
+    title: Around the desk - Long-term retention
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: kompyuter
+            en: computer
+          - tl: papel
+            en: paper
+          - tl: bolpen
+            en: ballpen
+          - tl: kuryente
+            en: electricity
+      - type: translate
+        prompt_en: I need to restart it.
+        answer_tl: Kailangan ko itong i-restart.
+        extra_words:
+          - ibenta
+          - bukas
+          - sila
+      - audio: nag_hang_ang_kompyuter_ko_2
+        audio_text: Nag-hang ang kompyuter ko.
+        type: choice
+        prompt: "'Nag-hang ang kompyuter ko' means..."
+        answer: My computer froze
+        distractors:
+          - My computer is new
+          - My computer is fast
+          - My computer is missing
+      - audio: nag_hang_ang_kompyuter_ko
+        type: listen
+        answer_tl: Nag-hang ang kompyuter ko
+        extra_words:
+          - mabilis
+          - bukas
+      - type: translate
+        prompt_tl: Pakisalpak nga ang charger ko.
+        answer_en: Please plug in my charger.
+        extra_words:
+          - buy
+          - remove
+          - tomorrow
+      - type: fill_blank
+        sentence: Wala ___ ang wifi kanina.
+        translation: The wifi was down earlier.
+        answer: signal
+        options:
+          - signal
+          - papel
+          - mesa
+      - type: translate
+        prompt_en: The printer isn't working.
+        answer_tl: Sira ang printer.
+        extra_words:
+          - maganda
+          - bago
+          - siya
+      - audio: pahiram_nga_ng_bolpen
+        audio_text: Pahiram nga ng bolpen.
+        type: choice
+        prompt: "'Pahiram nga ng bolpen' means..."
+        answer: Can I borrow a pen
+        distractors:
+          - Where is my pen
+          - This pen is broken
+          - Buy me a pen
+  - id: office-life-3-review-08
+    title: Small requests - Long-term retention
+    xp: 10
+    exercises:
+      - audio: paki_check_mo_nga_ang_email_ko
+        audio_text: Paki-check mo nga ang email ko.
+        type: choice
+        prompt: "'Paki-check mo nga ang email ko' means..."
+        answer: Please check my email
+        distractors:
+          - Please delete my email
+          - Please write my email
+          - Please forward my email
+      - type: match
+        pairs:
+          - tl: paki-check
+            en: please check
+          - tl: i-send
+            en: to send
+          - tl: i-print
+            en: to print
+          - tl: sandali
+            en: a moment
+      - type: translate
+        prompt_en: I'll do it after lunch.
+        answer_tl: Gagawin ko pagkatapos ng lunch.
+        extra_words:
+          - bago
+          - kahapon
+          - sila
+      - audio: na_forward_ko_na_sa_iyo
+        audio_text: Na-forward ko na sa iyo.
+        type: choice
+        prompt: "'Na-forward ko na sa iyo' means..."
+        answer: I've already forwarded it to you
+        distractors:
+          - I'll forward it later
+          - I deleted it
+          - I can't find it
+      - audio: pwede_mo_ba_akong_tulungan_dito
+        type: listen
+        answer_tl: Pwede mo ba akong tulungan dito
+        extra_words:
+          - huwag
+          - bukas
+      - type: translate
+        prompt_tl: Sandali lang, tinatapos ko pa ito.
+        answer_en: Just a moment, I'm still finishing this.
+        extra_words:
+          - started
+          - tomorrow
+          - again
+      - type: fill_blank
+        sentence: Pakiprint ___ nga ng tatlong kopya.
+        translation: Please print three copies.
+        answer: mo
+        options:
+          - mo
+          - ka
+          - siya
+      - type: translate
+        prompt_en: Please send it to me today.
+        answer_tl: Pakisend mo sa akin ngayon.
+        extra_words:
+          - bukas
+          - huwag
+          - siya
+  - id: office-life-4-review-08
+    title: Breaks and lunch - Long-term retention
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Saan tayo kakain ng tanghalian?
+        answer_en: Where should we have lunch?
+        extra_words:
+          - when
+          - sleep
+          - work
+      - audio: lunch_na_tayo
+        audio_text: Lunch na tayo.
+        type: choice
+        prompt: "'Lunch na tayo' means..."
+        answer: Let's go to lunch
+        distractors:
+          - Lunch is over
+          - I brought lunch
+          - Lunch is expensive
+      - type: match
+        pairs:
+          - tl: tanghalian
+            en: lunch
+          - tl: merienda
+            en: snack
+          - tl: pahinga
+            en: rest
+          - tl: kantina
+            en: canteen
+      - type: translate
+        prompt_tl: Balik tayo sa alas-una.
+        answer_en: Let's be back at one.
+        extra_words:
+          - leave
+          - two
+          - tomorrow
+      - type: choice
+        prompt: "'May baon ako' means..."
+        answer: I brought food from home
+        distractors:
+          - I'm on a diet
+          - I forgot my wallet
+          - I'll order delivery
+      - audio: merienda_muna_bago_meeting
+        type: listen
+        answer_tl: Merienda muna bago meeting
+        extra_words:
+          - pagkatapos
+          - hindi
+      - type: translate
+        prompt_en: I brought food from home.
+        answer_tl: May baon akong pagkain.
+        extra_words:
+          - wala
+          - bumili
+          - sila
+      - type: fill_blank
+        sentence: Mag-___ muna tayo, pagod na ako.
+        translation: Let's take a break first, I'm tired.
+        answer: pahinga
+        options:
+          - pahinga
+          - trabaho
+          - print
+  - id: office-life-5-review-08
+    title: Getting things done - Long-term retention
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ ang proyekto dahil sa kulang na datos.
+        translation: The project is delayed because of missing data.
+        answer: Naantala
+        options:
+          - Naantala
+          - Natapos
+          - Nabenta
+      - type: translate
+        prompt_tl: Ginagawa ko pa ang report.
+        answer_en: I'm still working on the report.
+        extra_words:
+          - finished
+          - sent
+          - tomorrow
+      - audio: hindi_pa
+        audio_text: Hindi pa.
+        type: choice
+        prompt: "'Tapos na ba?' is answered 'not yet' by..."
+        answer: Hindi pa
+        distractors:
+          - Tapos na
+          - Oo naman
+          - Bukas na
+      - type: match
+        pairs:
+          - tl: tapos na
+            en: already done
+          - tl: hindi pa
+            en: not yet
+          - tl: ginagawa
+            en: in progress
+          - tl: naantala
+            en: delayed
+      - type: translate
+        prompt_tl: Ipapasa ko bago mag-alas-singko.
+        answer_en: I'll submit it before five.
+        extra_words:
+          - after
+          - yesterday
+          - never
+      - audio: naghihintay_pa_ako_ng_approval
+        audio_text: Naghihintay pa ako ng approval.
+        type: choice
+        prompt: "'Naghihintay pa ako ng approval' means..."
+        answer: I'm still waiting for approval
+        distractors:
+          - I already got approval
+          - I don't need approval
+          - I gave the approval
+      - audio: na_approve_na_ng_boss
+        type: listen
+        answer_tl: Na-approve na ng boss
+        extra_words:
+          - hindi
+          - bukas
+      - type: translate
+        prompt_en: I'll follow up with them.
+        answer_tl: Magfo-follow up ako sa kanila.
+        extra_words:
+          - kalimutan
+          - kahapon
+          - ako
+  - id: office-life-6-review-08
+    title: End of the day - Long-term retention
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: uwi
+            en: going home
+          - tl: bukas
+            en: tomorrow
+          - tl: natitira
+            en: what's left
+          - tl: shift
+            en: shift
+      - type: translate
+        prompt_en: See you tomorrow.
+        answer_tl: Kita tayo bukas.
+        extra_words:
+          - kahapon
+          - hindi
+          - sila
+      - type: fill_blank
+        sentence: ___ na ako, bukas na lang ang natitira.
+        translation: I'm clocking out, the rest can wait until tomorrow.
+        answer: Uwi
+        options:
+          - Uwi
+          - Pasok
+          - Kain
+      - audio: ingat_ka_sa_uwi
+        audio_text: Ingat ka sa uwi.
+        type: choice
+        prompt: A colleague leaves for the day. You say...
+        answer: Ingat ka sa uwi
+        distractors:
+          - Bakit ka aalis?
+          - Wala kang trabaho
+          - Huwag kang uuwi
+      - type: translate
+        prompt_tl: Uuwi ka na ba? Sabay na tayo.
+        answer_en: Are you heading home? Let's go together.
+        extra_words:
+          - tomorrow
+          - eat
+          - work
+      - type: translate
+        prompt_tl: Ang haba ng araw, pero natapos din natin ang lahat.
+        answer_en: It was a long day, but we finished everything.
+        accept:
+          - Long day, but we got everything done
+        extra_words:
+          - short
+          - never
+          - money
+      - audio: bukas_na_natin_tapusin
+        audio_text: Bukas na natin tapusin.
+        type: choice
+        prompt: "'Bukas na natin tapusin' means..."
+        answer: Let's finish it tomorrow
+        distractors:
+          - Let's finish it now
+          - Let's cancel it
+          - Let's start over
+      - audio: salamat_sa_tulong_mo_ngayon
+        type: listen
+        answer_tl: Salamat sa tulong mo ngayon
+        extra_words:
+          - bukas
+          - hindi
+  - id: office-life-1-review-08
+    title: Arriving - Long-term retention
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Nasa opisina na ako.
+        answer_en: I'm at the office now.
+        extra_words:
+          - home
+          - tomorrow
+          - still
+      - audio: pasensya_po_na_traffic_ako
+        audio_text: Pasensya po, na-traffic ako.
+        type: choice
+        prompt: You arrive late. You say...
+        answer: Pasensya po, na-traffic ako
+        distractors:
+          - Maaga po ako ngayon
+          - Umuwi na po ako
+          - Wala po akong trabaho
+      - audio: nahuli_ako_sa_traffic
+        type: listen
+        answer_tl: Nahuli ako sa traffic
+        extra_words:
+          - maaga
+          - bukas
+      - type: translate
+        prompt_en: Good morning everyone.
+        answer_tl: Magandang umaga sa inyong lahat.
+        extra_words:
+          - gabi
+          - hindi
+          - ako
+      - type: fill_blank
+        sentence: Nasa ___ ko lang ang laptop.
+        translation: My laptop is just on my desk.
+        answer: mesa
+        options:
+          - mesa
+          - bahay
+          - kotse
+      - type: translate
+        prompt_tl: Pumapasok ako ng alas-otso.
+        answer_en: I start work at eight.
+        extra_words:
+          - leave
+          - nine
+          - tomorrow
+      - audio: anong_oras_ka_pumapasok
+        audio_text: Anong oras ka pumapasok?
+        type: choice
+        prompt: "'Anong oras ka pumapasok?' asks..."
+        answer: What time do you come in to work?
+        distractors:
+          - What time do you leave?
+          - What time do you eat?
+          - What time do you sleep?
+      - type: match
+        pairs:
+          - tl: opisina
+            en: office
+          - tl: mesa
+            en: desk
+          - tl: pasok
+            en: reporting for work
+          - tl: kasamahan
+            en: colleague

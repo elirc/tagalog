@@ -1,0 +1,414 @@
+# Generated from 160-watching-tv.yaml. Review pass 9 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: watching-tv-review-09
+title: Watching TV - Review 9
+section: everyday
+description: "Review watching tv. Recommended interval: at the mastery checkpoint."
+tip: Answer from memory before using choices or hints. This mastery check pass changes the exercise order
+  between reviews.
+lessons:
+  - id: watching-tv-2-review-09
+    title: What are you watching? - Mastery check
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Nasaan ang remote?
+        answer_en: Where is the remote?
+        extra_words:
+          - what
+          - television
+          - news
+      - type: translate
+        prompt_en: I'm watching the last episode.
+        answer_tl: Pinapanood ko ang huling kabanata.
+        extra_words:
+          - balita
+          - bukas
+          - palabas
+      - type: fill_blank
+        sentence: ___ channel ba ito?
+        translation: What channel is this?
+        answer: Anong
+        options:
+          - Anong
+          - Sinong
+          - Saang
+      - audio: anong_channel_ba_ito
+        type: listen
+        answer_tl: Anong channel ba ito
+        extra_words:
+          - palabas
+          - remote
+      - type: choice
+        prompt: Which asks who is watching?
+        answer: Sino ang nanonood?
+        distractors:
+          - Ano ang nanonood?
+          - Saan ang nanonood?
+          - Kailan ang nanonood?
+      - type: translate
+        prompt_tl: Nanonood kami ng pelikula sa bahay.
+        answer_en: We're watching a movie at home.
+        extra_words:
+          - school
+          - news
+          - tomorrow
+      - type: match
+        pairs:
+          - tl: pinapanood
+            en: being watched
+          - tl: channel
+            en: channel
+          - tl: remote
+            en: remote control
+          - tl: kabanata
+            en: episode
+      - audio: anong_pinapanood_mo
+        audio_text: Ano'ng pinapanood mo?
+        type: choice
+        prompt: "'Ano'ng pinapanood mo?' means..."
+        answer: What are you watching?
+        distractors:
+          - Where are you watching?
+          - Who is watching?
+          - When do you watch?
+  - id: watching-tv-1-review-09
+    title: The TV at home - Mastery check
+    xp: 10
+    exercises:
+      - audio: palabas
+        audio_text: Palabas.
+        type: choice
+        prompt: "'Palabas' means..."
+        answer: Show
+        distractors:
+          - Screen
+          - Channel
+          - Advertisement
+      - audio: balita
+        audio_text: Balita.
+        type: choice
+        prompt: "'Balita' means..."
+        answer: News
+        distractors:
+          - Movie
+          - Song
+          - Remote
+      - type: translate
+        prompt_tl: Nanonood ako ng balita.
+        answer_en: I'm watching the news.
+        extra_words:
+          - reading
+          - movie
+          - tomorrow
+      - type: fill_blank
+        sentence: Nanonood si Nanay ng ___.
+        translation: Mom is watching a teleserye.
+        answer: teleserye
+        options:
+          - teleserye
+          - balita
+          - kanta
+      - audio: nanonood_ako_ng_teleserye
+        type: listen
+        answer_tl: Nanonood ako ng teleserye
+        extra_words:
+          - balita
+          - palabas
+          - bukas
+      - audio: bukas_ang_telebisyon
+        audio_text: Bukas ang telebisyon.
+        type: choice
+        prompt: How do you say the TV is on?
+        answer: Bukas ang telebisyon
+        distractors:
+          - Sara ang telebisyon
+          - Wala ang telebisyon
+          - Mabilis ang telebisyon
+      - type: translate
+        prompt_en: The show is good.
+        answer_tl: Maganda ang palabas.
+        extra_words:
+          - balita
+          - pangit
+          - ito
+      - type: match
+        pairs:
+          - tl: telebisyon
+            en: television
+          - tl: palabas
+            en: show
+          - tl: teleserye
+            en: TV drama series
+          - tl: balita
+            en: news
+  - id: watching-tv-6-review-09
+    title: On the sofa - Mastery check
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: Which invites someone to watch with you?
+        answer: Manood ka na dito sa amin
+        distractors:
+          - Umalis ka na dito sa amin
+          - Patayin mo na ang TV
+          - Wala akong panahon
+      - type: translate
+        prompt_tl: Mamaya na lang tayo manood, tapusin ko muna ito.
+        answer_en: Let's watch later, let me finish this first.
+        extra_words:
+          - now
+          - movie
+          - again
+      - audio: anong_panonoorin_natin
+        audio_text: Ano'ng panonoorin natin?
+        type: choice
+        prompt: Someone asks 'Ano'ng panonoorin natin?' What are they asking?
+        answer: What are we going to watch?
+        distractors:
+          - What did we watch?
+          - Who is watching?
+          - Where will we watch?
+      - type: translate
+        prompt_en: Let's watch a movie instead.
+        answer_tl: Manood na lang tayo ng pelikula.
+        extra_words:
+          - balita
+          - bukas
+          - huli
+      - type: match
+        pairs:
+          - tl: mamaya
+            en: later
+          - tl: sandali lang
+            en: just a moment
+          - tl: sige
+            en: okay
+          - tl: ako na
+            en: I'll do it
+      - type: translate
+        prompt_tl: Ako na ang bahala sa remote.
+        answer_en: I'll take care of the remote.
+        accept:
+          - I'll handle the remote
+        extra_words:
+          - screen
+          - later
+          - news
+      - type: fill_blank
+        sentence: Sandali lang, hindi ___ tapos ang patalastas.
+        translation: Just a moment, the ad isn't over yet.
+        answer: pa
+        options:
+          - pa
+          - na
+          - ba
+      - audio: manood_muna_tayo_ng_balita
+        type: listen
+        answer_tl: Manood muna tayo ng balita
+        extra_words:
+          - teleserye
+          - mamaya
+  - id: watching-tv-5-review-09
+    title: TV night mix - Mastery check
+    xp: 10
+    exercises:
+      - audio: masyadong_malakas_ang_tunog
+        type: listen
+        answer_tl: Masyadong malakas ang tunog
+        extra_words:
+          - mahina
+          - iskrin
+      - audio: sobrang_liwanag_ng_iskrin
+        audio_text: Sobrang liwanag ng iskrin.
+        type: choice
+        prompt: How do you say the screen is too bright?
+        answer: Sobrang liwanag ng iskrin
+        distractors:
+          - Sobrang dilim ng iskrin
+          - Sobrang liit ng iskrin
+          - Sobrang lakas ng tunog
+      - type: translate
+        prompt_en: We watch the news every night.
+        answer_tl: Nanonood kami ng balita tuwing gabi.
+        extra_words:
+          - umaga
+          - teleserye
+          - bukas
+      - type: match
+        pairs:
+          - tl: tunog
+            en: sound
+          - tl: iskrin
+            en: screen
+          - tl: patalastas
+            en: advertisement
+          - tl: umulit
+            en: to repeat
+      - type: translate
+        prompt_en: What time does the news start?
+        answer_tl: Anong oras nagsisimula ang balita?
+        extra_words:
+          - natapos
+          - palabas
+          - bukas
+      - audio: patalastas
+        audio_text: Patalastas.
+        type: choice
+        prompt: "'Patalastas' means..."
+        answer: Advertisement
+        distractors:
+          - Episode
+          - Subtitle
+          - Volume
+      - type: fill_blank
+        sentence: Ang dami ___ patalastas.
+        translation: There are so many ads.
+        answer: ng
+        options:
+          - ng
+          - nang
+          - sa
+      - type: translate
+        prompt_tl: Panoorin natin ulit ang unang kabanata.
+        answer_en: Let's watch the first episode again.
+        extra_words:
+          - last
+          - tomorrow
+          - news
+  - id: watching-tv-4-review-09
+    title: Reacting to a show - Mastery check
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Sobrang ___ ng episode kagabi.
+        translation: Last night's episode was so funny.
+        answer: nakakatawa
+        options:
+          - nakakatawa
+          - nakakaiyak
+          - nakakainis
+      - audio: paborito_ko_ang_palabas_na_ito
+        type: listen
+        answer_tl: Paborito ko ang palabas na ito
+        extra_words:
+          - teleserye
+          - kabanata
+      - type: choice
+        prompt: Which says you're hooked on the show?
+        answer: Adik na ako sa palabas na 'yan
+        distractors:
+          - Ayaw ko sa palabas na 'yan
+          - Wala akong TV
+          - Bago ang palabas na 'yan
+      - type: translate
+        prompt_tl: Hindi ko pa napapanood ang huling kabanata.
+        answer_en: I haven't watched the last episode yet.
+        extra_words:
+          - already
+          - movie
+          - news
+      - type: match
+        pairs:
+          - tl: nakakaiyak
+            en: makes you cry
+          - tl: nakakabitin
+            en: leaves you hanging
+          - tl: kakaiba
+            en: unusual
+          - tl: paborito
+            en: favorite
+      - audio: nakakabitin_ang_ending
+        audio_text: Nakakabitin ang ending.
+        type: choice
+        prompt: "'Nakakabitin ang ending' means..."
+        answer: The ending leaves you hanging
+        distractors:
+          - The ending is happy
+          - The ending is long
+          - The ending is boring
+      - type: translate
+        prompt_tl: Nakakaiyak ang palabas kagabi.
+        answer_en: Last night's show was a tearjerker.
+        accept:
+          - The show last night made me cry
+        extra_words:
+          - funny
+          - boring
+          - morning
+      - type: translate
+        prompt_en: This is my favorite series.
+        answer_tl: Ito ang paborito kong teleserye.
+        extra_words:
+          - balita
+          - pelikula
+          - huling
+  - id: watching-tv-3-review-09
+    title: Turning it on and off - Mastery check
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Pakihinaan naman ang tunog.
+        answer_en: Please turn the volume down.
+        accept:
+          - Please lower the volume
+        extra_words:
+          - up
+          - screen
+          - channel
+      - type: fill_blank
+        sentence: Paki___ nga ang channel.
+        translation: Please change the channel.
+        answer: palit
+        options:
+          - palit
+          - patay
+          - kanta
+      - audio: patayin_mo_na_ang_telebisyon
+        type: listen
+        answer_tl: Patayin mo na ang telebisyon
+        extra_words:
+          - buksan
+          - remote
+      - audio: pakilakasan_ang_tunog
+        audio_text: Pakilakasan ang tunog.
+        type: choice
+        prompt: How do you ask someone to turn up the volume?
+        answer: Pakilakasan ang tunog
+        distractors:
+          - Pakihinaan ang tunog
+          - Pakipatay ang tunog
+          - Pakibili ang tunog
+      - type: translate
+        prompt_tl: Nasira ang remote namin.
+        answer_en: Our remote is broken.
+        extra_words:
+          - new
+          - television
+          - loud
+      - type: match
+        pairs:
+          - tl: buksan
+            en: turn on
+          - tl: patayin
+            en: turn off
+          - tl: hinaan
+            en: turn down
+          - tl: lakasan
+            en: turn up
+      - audio: patayin_mo_ang_tv
+        audio_text: Patayin mo ang TV.
+        type: choice
+        prompt: "'Patayin mo ang TV' means..."
+        answer: Turn off the TV
+        distractors:
+          - Turn on the TV
+          - Fix the TV
+          - Move the TV
+      - type: translate
+        prompt_en: Please turn on the TV.
+        answer_tl: Pakibuksan ang telebisyon.
+        extra_words:
+          - patayin
+          - remote
+          - balita

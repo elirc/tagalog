@@ -1,0 +1,267 @@
+id: riding-the-jeepney
+title: Riding the jeepney
+section: out-and-about
+description: Board a jeepney, pass your fare, ask about the route, and call for your stop.
+tip: >-
+  Two words do most of the work on a jeepney. "Para" tells the driver to stop —
+  "Para po sa tabi." = Please stop at the side. And "bayad" is your fare, which
+  you hand forward with "Bayad po." Passengers relay money for each other, so
+  "Pakiabot po ng bayad." = Please pass my fare along.
+lessons:
+  - id: riding-the-jeepney-1
+    title: Words on the jeepney
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: bayad, en: fare }
+          - { tl: pasahero, en: passenger }
+          - { tl: barya, en: coins }
+          - { tl: ruta, en: route }
+      - type: choice
+        prompt: "'Bayad' means..."
+        answer: Fare
+        distractors: [Change, Seat, Route]
+        audio: bayad
+        audio_text: Bayad.
+      - type: choice
+        prompt: "'Pasahero' means..."
+        answer: Passenger
+        distractors: [Driver, Conductor, Neighbor]
+        audio: pasahero
+        audio_text: Pasahero.
+      - type: translate
+        prompt_tl: Bayad po.
+        answer_en: Here is my fare.
+        accept: ["My fare, please"]
+        extra_words: [change, seat, driver]
+      - type: fill_blank
+        sentence: "Wala akong ___ , piso lang."
+        translation: "I have no coins, only a one-peso piece."
+        answer: barya
+        options: [barya, ruta, bayad]
+      - type: listen
+        audio: bayad_po
+        answer_tl: Bayad po
+        extra_words: [barya, salamat]
+      - type: choice
+        prompt: "'Ano ang ruta nito?' means..."
+        answer: What route is this?
+        distractors: [How much is the fare?, Where is the driver?, Is this seat taken?]
+        audio: ano_ang_ruta_nito
+        audio_text: Ano ang ruta nito?
+      - type: translate
+        prompt_en: There are many passengers.
+        answer_tl: Maraming pasahero.
+        extra_words: [barya, drayber, konti]
+  - id: riding-the-jeepney-2
+    title: Getting on
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: sumakay, en: to get on }
+          - { tl: bumaba, en: to get off }
+          - { tl: upuan, en: seat }
+          - { tl: sakay, en: on board }
+      - type: choice
+        prompt: "You want to get off. You say..."
+        answer: Para po.
+        distractors: [Bayad po., Sakay po., Tuloy po.]
+        audio: para_po
+        audio_text: Para po.
+      - type: translate
+        prompt_tl: Sumakay ako ng jeep sa kanto.
+        answer_en: I got on a jeep at the corner.
+        extra_words: [walked, bus, home]
+      - type: translate
+        prompt_en: I will get off at the church.
+        answer_tl: Bababa ako sa simbahan.
+        extra_words: [sasakay, palengke, jeep]
+      - type: fill_blank
+        sentence: "May bakanteng ___ pa po ba?"
+        translation: "Is there still an empty seat?"
+        answer: upuan
+        options: [upuan, bayad, ruta]
+      - type: listen
+        audio: para_po_sa_tabi
+        answer_tl: Para po sa tabi
+        extra_words: [bayad, kanto]
+      - type: choice
+        prompt: "'Sakay po kayo' means..."
+        answer: Come aboard
+        distractors: [Please pay, Get off here, Move to the back]
+        audio: sakay_po_kayo
+        audio_text: Sakay po kayo.
+      - type: translate
+        prompt_tl: Bumaba siya sa susunod na kanto.
+        answer_en: She got off at the next corner.
+        extra_words: [boarded, waited, station]
+  - id: riding-the-jeepney-3
+    title: Passing the fare
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: pakiabot, en: please pass }
+          - { tl: sukli, en: change }
+          - { tl: kulang, en: short }
+          - { tl: sapat, en: enough }
+      - type: translate
+        prompt_en: Please pass my fare forward.
+        answer_tl: Pakiabot po ng bayad.
+        extra_words: [sukli, barya, upuan]
+        hint: '"Paki-" turns a verb into a polite request.'
+      - type: choice
+        prompt: "'Kulang ang bayad mo' means..."
+        answer: Your fare is short
+        distractors: [Your fare is exact, You already paid, Keep the change]
+        audio: kulang_ang_bayad_mo
+        audio_text: Kulang ang bayad mo.
+      - type: fill_blank
+        sentence: "Pakiabot po ng ___ ko."
+        translation: "Please pass my change to me."
+        answer: sukli
+        options: [sukli, ruta, upuan, bayad]
+      - type: translate
+        prompt_tl: Dalawa po kami.
+        answer_en: There are two of us.
+        accept: ["We are two"]
+        extra_words: [three, alone, together]
+      - type: listen
+        audio: pakiabot_po_ng_bayad
+        answer_tl: Pakiabot po ng bayad
+        extra_words: [sukli, salamat]
+      - type: choice
+        prompt: "How do you ask for your change politely?"
+        answer: Pakiabot po ng sukli ko.
+        distractors: [Bayad po ako., Para po sa sukli., Wala pong sukli.]
+      - type: translate
+        prompt_en: Sorry, I have no change.
+        answer_tl: Pasensya na po, wala akong barya.
+        extra_words: [sukli, marami, bayad]
+  - id: riding-the-jeepney-4
+    title: Asking the route
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: dumadaan, en: passes by }
+          - { tl: hanggang, en: as far as }
+          - { tl: babalik, en: will come back }
+          - { tl: sunod, en: next }
+      - type: choice
+        prompt: "'Dumadaan po ba ito sa palengke?' means..."
+        answer: Does this pass by the market?
+        distractors: [Is the market closed?, How far is the market?, Do you sell at the market?]
+        audio: dumadaan_po_ba_ito_sa_palengke
+        audio_text: Dumadaan po ba ito sa palengke?
+      - type: translate
+        prompt_en: This jeep only goes as far as the terminal.
+        answer_tl: Hanggang terminal lang ang jeep na ito.
+        extra_words: [simbahan, babalik, malayo]
+      - type: fill_blank
+        sentence: "___ po ba ito sa ospital?"
+        translation: "Does this pass by the hospital?"
+        answer: Dumadaan
+        options: [Dumadaan, Bumababa, Sumasakay]
+      - type: translate
+        prompt_tl: Sa sunod na kanto na po ako bababa.
+        answer_en: I will get off at the next corner.
+        extra_words: [first, market, waiting]
+      - type: listen
+        audio: hanggang_saan_po_ito
+        answer_tl: Hanggang saan po ito
+        extra_words: [dumadaan, ruta]
+      - type: choice
+        prompt: "The driver says 'Lipat kayo sa kabila.' He means..."
+        answer: Transfer to the one across
+        distractors: [Sit at the back, Pay the exact fare, Get off right here]
+        audio: lipat_kayo_sa_kabila
+        audio_text: Lipat kayo sa kabila.
+      - type: translate
+        prompt_en: I am going as far as the university.
+        answer_tl: Hanggang unibersidad po ako.
+        extra_words: [palengke, bababa, ruta]
+  - id: riding-the-jeepney-5
+    title: A crowded ride
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: siksikan, en: packed }
+          - { tl: usog, en: move over }
+          - { tl: likod, en: back }
+          - { tl: tabi, en: side }
+      - type: choice
+        prompt: "'Siksikan sa jeep' means..."
+        answer: The jeep is packed
+        distractors: [The jeep is empty, The jeep is broken, The jeep is new]
+        audio: siksikan_sa_jeep
+        audio_text: Siksikan sa jeep.
+      - type: translate
+        prompt_tl: Pausog po kayo nang konti.
+        answer_en: Please move over a little.
+        extra_words: [stand, faster, fare]
+      - type: fill_blank
+        sentence: "Sa ___ po ako bababa."
+        translation: "I will get off at the side."
+        answer: tabi
+        options: [tabi, likod, upuan]
+      - type: translate
+        prompt_en: The jeep is full already.
+        answer_tl: Puno na ang jeep.
+        extra_words: [bakante, pasahero, mabilis]
+      - type: listen
+        audio: puno_na_po
+        answer_tl: Puno na po
+        extra_words: [bakante, siksikan]
+      - type: choice
+        prompt: "Someone asks you to hold their bag. They say..."
+        answer: Pakihawak po ng bag ko.
+        distractors: [Pakiabot po ng bayad., Para po sa tabi., Sakay po kayo.]
+      - type: translate
+        prompt_tl: Mainit sa loob ng jeep.
+        answer_en: It is hot inside the jeep.
+        extra_words: [cold, outside, seat]
+  - id: riding-the-jeepney-6
+    title: A short ride
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Bayad po." , en: "Here is my fare." }
+          - { tl: "Para po." , en: "Stop, please." }
+          - { tl: "Salamat po." , en: "Thank you." }
+          - { tl: "Isa lang po." , en: "Just one." }
+      - type: choice
+        prompt: "You board and hand your money forward. What do you say first?"
+        answer: Bayad po.
+        distractors: [Para po., Sukli po., Tabi po.]
+        audio: bayad_po_isa_lang
+        audio_text: Bayad po, isa lang.
+      - type: translate
+        prompt_en: Just one fare, and here are the coins.
+        answer_tl: Isang bayad lang po, eto po ang barya.
+        extra_words: [sukli, dalawa, kulang]
+      - type: fill_blank
+        sentence: "___ po sa tabi, salamat."
+        translation: "Stop at the side, please, thank you."
+        answer: Para
+        options: [Para, Bayad, Sakay]
+      - type: translate
+        prompt_tl: Malapit na po ako, sa kanto na lang.
+        answer_en: I am close now, just at the corner.
+        extra_words: [far, later, market]
+      - type: listen
+        audio: salamat_po_kuya
+        answer_tl: Salamat po kuya
+        extra_words: [bayad, para]
+      - type: choice
+        prompt: "The driver hands back money. You say..."
+        answer: Salamat po sa sukli.
+        distractors: [Kulang po ang bayad., Para po sa tabi., Puno na po.]
+      - type: translate
+        prompt_en: Thank you, driver.
+        answer_tl: Salamat po, kuya.
+        extra_words: [bayad, para, sukli]

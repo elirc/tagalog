@@ -1,0 +1,413 @@
+# Generated from 242-hospital-emergency.yaml. Review pass 7 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: hospital-emergency-review-07
+title: At the hospital - Review 7
+section: out-and-about
+description: "Review at the hospital. Recommended interval: six weeks later."
+tip: Answer from memory before using choices or hints. This interleaved practice pass changes the exercise
+  order between reviews.
+lessons:
+  - id: hospital-emergency-6-review-07
+    title: Getting seen - Interleaved practice
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Puwede po bang makita agad ang ___?
+        translation: Could we see the doctor right away?
+        answer: doktor
+        options:
+          - doktor
+          - nars
+          - kuwarto
+      - audio: umupo_po_muna_kayo_diyan
+        type: listen
+        answer_tl: Umupo po muna kayo diyan
+        extra_words:
+          - tumayo
+          - pila
+      - audio: magkano_po_ang_babayaran_namin
+        audio_text: Magkano po ang babayaran namin?
+        type: choice
+        prompt: Which sentence asks about the cost?
+        answer: Magkano po ang babayaran namin?
+        distractors:
+          - Sino po ang doktor namin?
+          - Kailan po kami uuwi?
+          - Saan po ang x-ray?
+      - type: translate
+        prompt_en: Thank you, we feel much better now.
+        answer_tl: Salamat po, mas magaan na po ang pakiramdam namin.
+        extra_words:
+          - masama
+          - bukas
+          - mahal
+      - audio: tulong_po_may_maysakit_kaming_kasama
+        audio_text: Tulong po, may maysakit kaming kasama.
+        type: choice
+        prompt: You arrive at the ER with a friend who is unwell. Say...
+        answer: Tulong po, may maysakit kaming kasama
+        distractors:
+          - Magkano po ang kuwarto?
+          - Bukas po ba kayo bukas?
+          - Saan po ang kainan?
+      - type: translate
+        prompt_en: This is an emergency.
+        answer_tl: Emergency po ito.
+        extra_words:
+          - hindi
+          - bukas
+          - mura
+      - type: match
+        pairs:
+          - tl: emergency
+            en: emergency
+          - tl: pila
+            en: queue
+          - tl: kuwarto
+            en: room
+          - tl: bayad
+            en: payment
+      - type: translate
+        prompt_tl: Gaano po katagal ang hintayan?
+        answer_en: How long is the wait?
+        extra_words:
+          - price
+          - doctor
+          - room
+  - id: hospital-emergency-5-review-07
+    title: Tests and treatment - Interleaved practice
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Heto po ang ___, bilhin ninyo sa botika.
+        translation: Here is the prescription, buy it at the pharmacy.
+        answer: reseta
+        options:
+          - reseta
+          - resibo
+          - iniksyon
+      - type: translate
+        prompt_en: How many times a day should I take it?
+        answer_tl: Ilang beses po sa isang araw ito iinumin?
+        extra_words:
+          - magkano
+          - saan
+          - kailan
+      - audio: tatlong_beses_sa_isang_araw
+        type: listen
+        answer_tl: Tatlong beses sa isang araw
+        extra_words:
+          - isang
+          - gabi
+      - audio: pagkatapos_kumain_po
+        audio_text: Pagkatapos kumain po.
+        type: choice
+        prompt: "'Pagkatapos kumain po' tells you to take the medicine..."
+        answer: After eating
+        distractors:
+          - Before eating
+          - With water only
+          - On an empty stomach
+      - type: translate
+        prompt_tl: Magpahinga po kayo ng dalawang araw.
+        answer_en: Rest for two days.
+        extra_words:
+          - work
+          - medicine
+          - tomorrow
+      - type: match
+        pairs:
+          - tl: doktor
+            en: doctor
+          - tl: iniksyon
+            en: injection
+          - tl: x-ray
+            en: x-ray
+          - tl: reseta
+            en: prescription
+      - audio: kukunan_po_namin_kayo_ng_dugo
+        audio_text: Kukunan po namin kayo ng dugo.
+        type: choice
+        prompt: "'Kukunan po namin kayo ng dugo' means..."
+        answer: We'll take a blood sample
+        distractors:
+          - We'll give you blood
+          - We'll take your temperature
+          - We'll give you an injection
+      - type: translate
+        prompt_tl: Kailangan po ng x-ray sa braso.
+        answer_en: The arm needs an x-ray.
+        extra_words:
+          - leg
+          - tomorrow
+          - medicine
+  - id: hospital-emergency-4-review-07
+    title: The nurse's questions - Interleaved practice
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I'm allergic to penicillin.
+        answer_tl: Allergic po ako sa penicillin.
+        extra_words:
+          - hindi
+          - gamot
+          - bukas
+      - type: fill_blank
+        sentence: May iniinom po ba kayong ___?
+        translation: Are you taking any medicine?
+        answer: gamot
+        options:
+          - gamot
+          - tubig
+          - pagkain
+      - type: translate
+        prompt_tl: Wala po akong allergy sa kahit ano.
+        answer_en: I'm not allergic to anything.
+        extra_words:
+          - medicine
+          - tomorrow
+          - blood
+      - audio: kumain_na_po_ba_kayo_ngayon
+        type: listen
+        answer_tl: Kumain na po ba kayo ngayon
+        extra_words:
+          - uminom
+          - gamot
+      - audio: o_po_ang_dugo_ko
+        audio_text: O po ang dugo ko.
+        type: choice
+        prompt: Which sentence gives your blood type?
+        answer: O po ang dugo ko
+        distractors:
+          - O po ang edad ko
+          - O po ang kuwarto ko
+          - O po ang gamot ko
+      - type: translate
+        prompt_en: I have high blood pressure.
+        answer_tl: Mataas po ang presyon ko.
+        extra_words:
+          - mababa
+          - gamot
+          - bukas
+      - type: match
+        pairs:
+          - tl: allergy
+            en: allergy
+          - tl: gamot
+            en: medicine
+          - tl: buntis
+            en: pregnant
+          - tl: dugo
+            en: blood
+      - audio: may_allergy_po_ba_kayo
+        audio_text: May allergy po ba kayo?
+        type: choice
+        prompt: "'May allergy po ba kayo?' asks..."
+        answer: Do you have any allergies?
+        distractors:
+          - Are you taking medicine?
+          - Have you eaten?
+          - Are you insured?
+  - id: hospital-emergency-3-review-07
+    title: Injuries - Interleaved practice
+    xp: 10
+    exercises:
+      - audio: dumudugo_ang_sugat
+        audio_text: Dumudugo ang sugat.
+        type: choice
+        prompt: "'Dumudugo ang sugat' means..."
+        answer: The wound is bleeding
+        distractors:
+          - The wound is healing
+          - The wound is infected
+          - The wound is deep
+      - type: translate
+        prompt_tl: Nadapa po ako sa hagdan.
+        answer_en: I fell on the stairs.
+        extra_words:
+          - burned
+          - tomorrow
+          - hospital
+      - type: fill_blank
+        sentence: Baka ___ po ang braso niya.
+        translation: His arm might be broken.
+        answer: bali
+        options:
+          - bali
+          - sugat
+          - paso
+      - type: translate
+        prompt_en: I burned my hand on the pot.
+        answer_tl: Napaso po ang kamay ko sa kaldero.
+        extra_words:
+          - binti
+          - bukas
+          - tubig
+      - audio: malalim_po_ang_sugat
+        type: listen
+        answer_tl: Malalim po ang sugat
+        extra_words:
+          - mababaw
+          - dugo
+      - audio: hindi_ko_po_maigalaw
+        audio_text: Hindi ko po maigalaw.
+        type: choice
+        prompt: "'Hindi ko po maigalaw' means..."
+        answer: I can't move it
+        distractors:
+          - I can't feel it
+          - I can't see it
+          - I can't reach it
+      - type: translate
+        prompt_tl: Namamaga po ang paa ko.
+        answer_en: My foot is swollen.
+        extra_words:
+          - bleeding
+          - arm
+          - yesterday
+      - type: match
+        pairs:
+          - tl: sugat
+            en: wound
+          - tl: dugo
+            en: blood
+          - tl: bali
+            en: fracture
+          - tl: paso
+            en: burn
+  - id: hospital-emergency-2-review-07
+    title: Symptoms - Interleaved practice
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: lagnat
+            en: fever
+          - tl: ubo
+            en: cough
+          - tl: sipon
+            en: cold
+          - tl: pagsusuka
+            en: vomiting
+      - audio: may_lagnat_po_siya
+        audio_text: May lagnat po siya.
+        type: choice
+        prompt: "'May lagnat po siya' means..."
+        answer: She has a fever
+        distractors:
+          - She has a cough
+          - She is vomiting
+          - She is bleeding
+      - type: translate
+        prompt_en: I have been vomiting since this morning.
+        answer_tl: Nagsusuka po ako mula kaninang umaga.
+        extra_words:
+          - gabi
+          - bukas
+          - ubo
+      - type: fill_blank
+        sentence: May ___ po ako at masakit ang lalamunan.
+        translation: I have a cough and my throat hurts.
+        answer: ubo
+        options:
+          - ubo
+          - lagnat
+          - sipon
+      - type: translate
+        prompt_tl: Kanina pa po masakit.
+        answer_en: It has been hurting for a while.
+        extra_words:
+          - tomorrow
+          - better
+          - fever
+      - audio: hindi_po_ako_makatulog_sa_sakit
+        type: listen
+        answer_tl: Hindi po ako makatulog sa sakit
+        extra_words:
+          - lagnat
+          - gamot
+      - audio: gaano_na_po_katagal
+        audio_text: Gaano na po katagal?
+        type: choice
+        prompt: Which question asks how long you've had the symptoms?
+        answer: Gaano na po katagal?
+        distractors:
+          - Gaano po kalayo?
+          - Gaano po kalaki?
+          - Gaano po kamahal?
+      - type: translate
+        prompt_en: It started two days ago.
+        answer_tl: Nagsimula po dalawang araw na ang nakalipas.
+        extra_words:
+          - bukas
+          - isang
+          - gabi
+  - id: hospital-emergency-1-review-07
+    title: Where it hurts - Interleaved practice
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: My leg hurts a lot.
+        answer_tl: Sobrang sakit po ng binti ko.
+        extra_words:
+          - kamay
+          - bukas
+          - malamig
+      - type: match
+        pairs:
+          - tl: ulo
+            en: head
+          - tl: tiyan
+            en: stomach
+          - tl: dibdib
+            en: chest
+          - tl: likod
+            en: back
+      - audio: masakit_ang_ulo_ko
+        audio_text: Masakit ang ulo ko.
+        type: choice
+        prompt: "'Masakit ang ulo ko' means..."
+        answer: I have a headache
+        distractors:
+          - My stomach hurts
+          - My back hurts
+          - I feel dizzy
+      - audio: dibdib
+        audio_text: Dibdib.
+        type: choice
+        prompt: "'Dibdib' means..."
+        answer: Chest
+        distractors:
+          - Shoulder
+          - Throat
+          - Hip
+      - type: translate
+        prompt_tl: Masakit po ang tiyan ko.
+        answer_en: My stomach hurts.
+        extra_words:
+          - head
+          - back
+          - tomorrow
+      - type: fill_blank
+        sentence: Masakit ang ___ ko kapag humihinga ako.
+        translation: My chest hurts when I breathe.
+        answer: dibdib
+        options:
+          - dibdib
+          - paa
+          - kamay
+      - audio: masakit_po_ang_likod_ko
+        type: listen
+        answer_tl: Masakit po ang likod ko
+        extra_words:
+          - ulo
+          - tiyan
+      - audio: nahihilo_ako
+        audio_text: Nahihilo ako.
+        type: choice
+        prompt: "'Nahihilo ako' means..."
+        answer: I feel dizzy
+        distractors:
+          - I feel hungry
+          - I feel cold
+          - I feel sleepy

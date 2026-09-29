@@ -1,0 +1,266 @@
+id: karaoke
+title: Karaoke
+section: everyday
+description: Take your turn at videoke, ask for a song, and praise or tease a singer.
+tip: >-
+  At a home videoke session you queue songs by number, so "Ano'ng number ng
+  kanta mo?" is a real question. "Sino'ng susunod?" = Who's next? Encourage
+  people with "Sige, kanta ka naman." Teasing about being off-key ("sintunado")
+  is affectionate here, but keep it to friends and family.
+lessons:
+  - id: karaoke-1
+    title: Videoke words
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: videoke, en: karaoke machine }
+          - { tl: mikropono, en: microphone }
+          - { tl: kanta, en: song }
+          - { tl: numero, en: number }
+      - type: choice
+        prompt: "'Mikropono' means..."
+        answer: Microphone
+        distractors: [Speaker, Song, Screen]
+        audio: mikropono
+        audio_text: Mikropono.
+      - type: choice
+        prompt: "'Numero' means..."
+        answer: Number
+        distractors: [Name, Song, Turn]
+        audio: numero
+        audio_text: Numero.
+      - type: translate
+        prompt_tl: Nasaan ang mikropono?
+        answer_en: Where is the microphone?
+        extra_words: [song, machine, who]
+      - type: fill_blank
+        sentence: "Ano'ng ___ ng kanta mo?"
+        translation: "What's the number of your song?"
+        answer: numero
+        options: [numero, pangalan, oras]
+      - type: listen
+        audio: kumakanta_sila_ng_videoke
+        answer_tl: Kumakanta sila ng videoke
+        extra_words: [mikropono, numero]
+      - type: choice
+        prompt: "How do you say let's sing?"
+        answer: Kumanta tayo
+        distractors: [Sumayaw tayo, Kumain tayo, Umuwi tayo]
+        audio: kumanta_tayo
+        audio_text: Kumanta tayo.
+      - type: translate
+        prompt_en: I like this song.
+        answer_tl: Gusto ko ang kantang ito.
+        extra_words: [ayaw, videoke, bukas]
+  - id: karaoke-2
+    title: Whose turn is it?
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: susunod, en: next }
+          - { tl: turno, en: turn }
+          - { tl: ako muna, en: me first }
+          - { tl: ikaw naman, en: your turn now }
+      - type: choice
+        prompt: "'Sino'ng susunod?' means..."
+        answer: Who's next?
+        distractors: [Who sang?, What's next?, Where next?]
+        audio: sinong_susunod
+        audio_text: "Sino'ng susunod?"
+      - type: translate
+        prompt_tl: Ikaw naman, kanta ka na.
+        answer_en: Your turn now, go ahead and sing.
+        extra_words: [later, dance, mine]
+      - type: translate
+        prompt_en: It's my turn after you.
+        answer_tl: Turno ko pagkatapos mo.
+        extra_words: [bago, kanta, susunod]
+      - type: fill_blank
+        sentence: "___ muna ako, isang kanta lang."
+        translation: "Let me go first, just one song."
+        answer: Ako
+        options: [Ako, Ikaw, Siya]
+      - type: listen
+        audio: turno_mo_na_daw
+        answer_tl: Turno mo na daw
+        extra_words: [susunod, kanta]
+      - type: choice
+        prompt: "Which offers the mic to someone?"
+        answer: Sa'yo na ang mikropono
+        distractors: [Akin na ang mikropono, Wala nang mikropono, Nasira ang mikropono]
+        audio: sayo_na_ang_mikropono
+        audio_text: "Sa'yo na ang mikropono."
+      - type: translate
+        prompt_tl: Isang kanta na lang, pagod na ako.
+        answer_en: Just one more song, I'm tired.
+        extra_words: [hungry, two, first]
+  - id: karaoke-3
+    title: Cheering and teasing
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: sintunado, en: off-key }
+          - { tl: ang galing, en: so good }
+          - { tl: magaling, en: skilled }
+          - { tl: hiyang-hiya, en: very shy }
+      - type: choice
+        prompt: "'Sintunado ka' means..."
+        answer: You're off-key
+        distractors: [You're loud, You're fast, You're shy]
+        audio: sintunado_ka
+        audio_text: Sintunado ka.
+      - type: translate
+        prompt_en: You sing well.
+        answer_tl: Magaling kang kumanta.
+        extra_words: [sintunado, sayaw, bukas]
+        hint: '"Magaling" plus "-ng" links to the verb.'
+      - type: translate
+        prompt_tl: Ang galing mo naman.
+        answer_en: You're really good.
+        accept: ["Wow, you're so good"]
+        extra_words: [bad, loud, tired]
+      - type: fill_blank
+        sentence: "Sige na, huwag kang ___."
+        translation: "Come on, don't be shy."
+        answer: mahiya
+        options: [mahiya, matulog, magalit]
+      - type: listen
+        audio: ang_ganda_ng_boses_mo
+        answer_tl: Ang ganda ng boses mo
+        extra_words: [sintunado, kanta]
+      - type: choice
+        prompt: "Which is a friendly tease, not an insult?"
+        answer: Sintunado ka pero masaya
+        distractors: [Tumigil ka na, Ayaw ka naming pakinggan, Umalis ka na]
+      - type: translate
+        prompt_en: Your voice is beautiful.
+        answer_tl: Maganda ang boses mo.
+        extra_words: [pangit, kanta, malakas]
+  - id: karaoke-4
+    title: Working the machine
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: i-type, en: to type in }
+          - { tl: kanselahin, en: to cancel }
+          - { tl: iskor, en: score }
+          - { tl: tono, en: key or pitch }
+      - type: choice
+        prompt: "'Ilan ang iskor mo?' means..."
+        answer: What was your score?
+        distractors: [What is your number?, Which song is yours?, Who sang with you?]
+        audio: ilan_ang_iskor_mo
+        audio_text: "Ilan ang iskor mo?"
+      - type: translate
+        prompt_en: Please type in my number.
+        answer_tl: Pakitype ang numero ko.
+        extra_words: [kanselahin, kanta, mamaya]
+      - type: translate
+        prompt_tl: Kanselahin mo na 'yang kanta.
+        answer_en: Go ahead and cancel that song.
+        extra_words: [start, type, number]
+      - type: fill_blank
+        sentence: "Mataas masyado ang ___ ng kantang ito."
+        translation: "This song's key is too high."
+        answer: tono
+        options: [tono, iskor, numero]
+      - type: listen
+        audio: siyamnapu_ang_iskor_ko
+        answer_tl: Siyamnapu ang iskor ko
+        extra_words: [tono, kanta]
+      - type: choice
+        prompt: "How do you say the machine isn't working?"
+        answer: Ayaw gumana ng videoke
+        distractors: [Bago ang videoke, Malakas ang videoke, Mahal ang videoke]
+        audio: ayaw_gumana_ng_videoke
+        audio_text: Ayaw gumana ng videoke.
+      - type: translate
+        prompt_en: Lower the key a little.
+        answer_tl: Hinaan mo nang konti ang tono.
+        extra_words: [lakasan, iskor, bukas]
+  - id: karaoke-5
+    title: Videoke night mix
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: duet, en: duet }
+          - { tl: sabay, en: together }
+          - { tl: lyrics, en: lyrics }
+          - { tl: kabisado, en: memorized }
+      - type: translate
+        prompt_en: Let's sing together.
+        answer_tl: Sabay tayong kumanta.
+        extra_words: [mag-isa, bukas, kanta]
+      - type: choice
+        prompt: "'Kabisado ko ang kanta' means..."
+        answer: I know the song by heart
+        distractors: [I wrote the song, I hate the song, I chose the song]
+        audio: kabisado_ko_ang_kanta
+        audio_text: Kabisado ko ang kanta.
+      - type: fill_blank
+        sentence: "Hindi ko makita ang ___ sa iskrin."
+        translation: "I can't see the lyrics on the screen."
+        answer: lyrics
+        options: [lyrics, iskor, numero]
+      - type: translate
+        prompt_tl: Duet tayo sa susunod na kanta.
+        answer_en: Let's do a duet on the next song.
+        extra_words: [alone, last, dance]
+      - type: listen
+        audio: sabay_tayo_sa_chorus
+        answer_tl: Sabay tayo sa chorus
+        extra_words: [duet, kanta]
+      - type: choice
+        prompt: "Which says you don't know the words?"
+        answer: Hindi ko kabisado ang lyrics
+        distractors: [Kabisado ko ang lyrics, Maganda ang lyrics, Mahaba ang lyrics]
+      - type: translate
+        prompt_en: One more song and then we'll eat.
+        answer_tl: Isang kanta pa tapos kakain na tayo.
+        extra_words: [uuwi, dalawa, mamaya]
+  - id: karaoke-6
+    title: A turn at the mic
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "Someone says 'Sige, kanta ka naman.' What are they doing?"
+        answer: Encouraging you to sing
+        distractors: [Asking you to stop, Asking for the remote, Telling you to go home]
+        audio: sige_kanta_ka_naman
+        audio_text: Sige, kanta ka naman.
+      - type: translate
+        prompt_en: I'll pass, I'm shy.
+        answer_tl: Pass muna ako, nahihiya ako.
+        extra_words: [magaling, kanta, bukas]
+      - type: match
+        pairs:
+          - { tl: baka mamaya, en: maybe later }
+          - { tl: sige na, en: come on }
+          - { tl: isa pa, en: one more }
+          - { tl: tama na, en: that's enough }
+      - type: translate
+        prompt_tl: Isa pa, request ko naman.
+        answer_en: One more, it's my request.
+        extra_words: [enough, last, next]
+      - type: fill_blank
+        sentence: "___ na, gabi na, matutulog pa ang mga bata."
+        translation: "That's enough, it's late and the kids still need to sleep."
+        answer: Tama
+        options: [Tama, Sige, Isa]
+      - type: listen
+        audio: baka_mamaya_na_lang_ako_kakanta
+        answer_tl: Baka mamaya na lang ako kakanta
+        extra_words: [ngayon, sige]
+      - type: choice
+        prompt: "Which thanks the host after a videoke night?"
+        answer: Salamat sa videoke, ang saya
+        distractors: [Sintunado kayong lahat, Ayaw ko na bumalik, Wala akong narinig]
+      - type: translate
+        prompt_tl: Salamat, ang saya ng gabi na 'to.
+        answer_en: Thanks, tonight was so much fun.
+        extra_words: [morning, boring, song]

@@ -1,0 +1,411 @@
+# Generated from 139-haggling.yaml. Review pass 6 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: haggling-review-06
+title: Haggling - Review 6
+section: everyday
+description: "Review haggling. Recommended interval: one month later."
+tip: Answer from memory before using choices or hints. This durable recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: haggling-6-review-06
+    title: A full haggle - Durable recall
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_en: Alright, four hundred fifty and I'll take it.
+        answer_tl: Sige po, apat na raan at limampu, kunin ko na.
+        extra_words:
+          - tatlo
+          - bukas
+          - mahal
+      - audio: apat_na_raan_na_lang_po
+        audio_text: Apat na raan na lang po.
+        type: choice
+        prompt: The vendor replies "Limang daan po." You want it for 400. You say...
+        answer: Apat na raan na lang po
+        distractors:
+          - Limang daan din po
+          - Anim na raan po
+          - Wala po akong pera
+      - type: translate
+        prompt_tl: Magkano po ang bag na ito?
+        answer_en: How much is this bag?
+        extra_words:
+          - where
+          - shoes
+          - cheap
+      - type: translate
+        prompt_tl: Salamat po kahit hindi ako nakabili.
+        answer_en: Thank you even though I didn't buy anything.
+        extra_words:
+          - because
+          - price
+          - discount
+      - audio: sige_po_iisipin_ko_muna
+        audio_text: Sige po, iisipin ko muna.
+        type: choice
+        prompt: How do you walk away politely without buying?
+        answer: Sige po, iisipin ko muna
+        distractors:
+          - Ang mahal mo naman
+          - Wala kang tawad
+          - Bibili na lang ako sa iba mo
+      - audio: deal_na_po_tayo
+        type: listen
+        answer_tl: Deal na po tayo
+        extra_words:
+          - tawad
+          - salamat
+      - type: match
+        pairs:
+          - tl: limang daan
+            en: five hundred
+          - tl: apat na raan
+            en: four hundred
+          - tl: limampu
+            en: fifty
+          - tl: sampu
+            en: ten
+      - type: fill_blank
+        sentence: ___ po, deal na tayo.
+        translation: Alright, we have a deal.
+        answer: Sige
+        options:
+          - Sige
+          - Hindi
+          - Ayaw
+  - id: haggling-1-review-06
+    title: Asking for a discount - Durable recall
+    xp: 10
+    exercises:
+      - audio: mahal_po_yata
+        type: listen
+        answer_tl: Mahal po yata
+        extra_words:
+          - mura
+          - presyo
+      - type: fill_blank
+        sentence: Puwede po bang ___ nang kaunti?
+        translation: Could you lower it a little?
+        answer: bawasan
+        options:
+          - bawasan
+          - dagdagan
+          - balutin
+      - type: translate
+        prompt_tl: Magkano ang huling presyo?
+        answer_en: What's your final price?
+        extra_words:
+          - first
+          - buy
+          - market
+      - audio: mahal_po_masyado
+        audio_text: Mahal po masyado.
+        type: choice
+        prompt: "'Mahal po masyado' means..."
+        answer: That's too expensive
+        distractors:
+          - That's very cheap
+          - That's beautiful
+          - That's the last one
+      - audio: tawad_naman_po
+        audio_text: Tawad naman po.
+        type: choice
+        prompt: "'Tawad naman po' means..."
+        answer: Could you give me a discount
+        distractors:
+          - I'll pay in full
+          - Where is the price
+          - I'm sorry about that
+      - type: match
+        pairs:
+          - tl: tawad
+            en: discount
+          - tl: presyo
+            en: price
+          - tl: mahal
+            en: expensive
+          - tl: mura
+            en: cheap
+      - type: translate
+        prompt_en: Can you give me a discount?
+        answer_tl: Puwede po bang tawaran?
+        extra_words:
+          - mahal
+          - bukas
+          - bayad
+      - audio: wala_pong_tawad
+        audio_text: Wala pong tawad.
+        type: choice
+        prompt: "'Wala pong tawad' means..."
+        answer: The price is fixed
+        distractors:
+          - There's a big discount
+          - It's free
+          - It's sold out
+  - id: haggling-2-review-06
+    title: Making an offer - Durable recall
+    xp: 10
+    exercises:
+      - audio: sige_po_kunin_ko_na
+        type: listen
+        answer_tl: Sige po kunin ko na
+        extra_words:
+          - ayaw
+          - mamaya
+      - type: choice
+        prompt: How do you offer to buy more for a better price?
+        answer: Kukuha po ako ng tatlo, mura naman sana
+        distractors:
+          - Isa lang po ang kukunin ko
+          - Hindi po ako bibili ngayon
+          - Babalik na lang po ako bukas
+      - type: fill_blank
+        sentence: Kung dalawa po ang kukunin ko, may ___ ba?
+        translation: If I take two, is there a discount?
+        answer: tawad
+        options:
+          - tawad
+          - bayad
+          - sukli
+      - type: translate
+        prompt_tl: Hanggang isang daan lang po ang budget ko.
+        answer_en: My budget is only up to a hundred.
+        extra_words:
+          - thousand
+          - price
+          - market
+      - type: translate
+        prompt_en: Make it eighty pesos instead.
+        answer_tl: Walumpu na lang po.
+        extra_words:
+          - siyamnapu
+          - mahal
+          - bukas
+      - audio: isang_daan_na_lang_po
+        audio_text: Isang daan na lang po.
+        type: choice
+        prompt: "'Isang daan na lang po' means..."
+        answer: Make it just a hundred
+        distractors:
+          - Add a hundred more
+          - I have one peso
+          - A hundred pieces please
+      - type: match
+        pairs:
+          - tl: na lang
+            en: just make it
+          - tl: dagdagan
+            en: to add
+          - tl: bawasan
+            en: to reduce
+          - tl: sige
+            en: alright
+      - type: translate
+        prompt_tl: Sobra pa rin po sa budget ko.
+        answer_en: That's still over my budget.
+        extra_words:
+          - under
+          - cheap
+          - tomorrow
+  - id: haggling-3-review-06
+    title: The vendor answers - Durable recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Mahal po ang bilihan ngayon kaya ganiyan.
+        answer_en: Goods are expensive now, that's why it's like that.
+        accept:
+          - Prices are high now so that's why
+        extra_words:
+          - cheap
+          - before
+          - market
+      - audio: hindi_na_po_puwede
+        type: listen
+        answer_tl: Hindi na po puwede
+        extra_words:
+          - sige
+          - mura
+      - audio: sige_po_para_sa_inyo
+        audio_text: Sige po, para sa inyo.
+        type: choice
+        prompt: "'Sige po, para sa inyo' means..."
+        answer: Alright, for you I'll do it
+        distractors:
+          - Sorry, I can't
+          - Come back tomorrow
+          - That's not for sale
+      - type: fill_blank
+        sentence: Kayo na po ang bahala, ___ na po iyan.
+        translation: It's up to you, that's the last price.
+        answer: huling presyo
+        options:
+          - huling presyo
+          - unang presyo
+          - walang presyo
+      - type: translate
+        prompt_en: I can only take off ten pesos.
+        answer_tl: Sampu lang po ang mababawas.
+        extra_words:
+          - daan
+          - dagdag
+          - bukas
+      - type: translate
+        prompt_tl: Presyong puhunan na po iyan.
+        answer_en: That's already my cost price.
+        extra_words:
+          - profit
+          - expensive
+          - discount
+      - audio: lugi_na_po_ako_niyan
+        audio_text: Lugi na po ako niyan.
+        type: choice
+        prompt: The vendor says "Lugi na po ako niyan." She means...
+        answer: She'd be losing money at that price
+        distractors:
+          - She's making a big profit
+          - She has no stock
+          - She'll wrap it up now
+      - type: match
+        pairs:
+          - tl: puhunan
+            en: capital
+          - tl: kita
+            en: profit
+          - tl: lugi
+            en: at a loss
+          - tl: talaga
+            en: really
+  - id: haggling-4-review-06
+    title: Closing the deal - Durable recall
+    xp: 15
+    exercises:
+      - type: match
+        pairs:
+          - tl: kunin
+            en: to take
+          - tl: balutin
+            en: to wrap
+          - tl: deal
+            en: agreed
+          - tl: salamat
+            en: thank you
+      - type: translate
+        prompt_tl: Suki na po kayo sa akin mula ngayon.
+        answer_en: You're my regular seller from now on.
+        extra_words:
+          - never
+          - price
+          - cheap
+      - audio: salamat_po_sa_tawad
+        type: listen
+        answer_tl: Salamat po sa tawad
+        extra_words:
+          - presyo
+          - bukas
+      - audio: babalik_po_ako_sa_susunod
+        audio_text: Babalik po ako sa susunod.
+        type: choice
+        prompt: How do you say you'll come back for more next time?
+        answer: Babalik po ako sa susunod
+        distractors:
+          - Hindi na po ako babalik
+          - Bumalik po ako kanina
+          - Wala na po akong pera
+      - type: fill_blank
+        sentence: Heto po ang ___, salamat.
+        translation: Here's the payment, thank you.
+        answer: bayad
+        options:
+          - bayad
+          - sukli
+          - tawad
+      - type: translate
+        prompt_tl: Salamat po sa tawad.
+        answer_en: Thank you for the discount.
+        extra_words:
+          - price
+          - sorry
+          - market
+      - type: translate
+        prompt_en: Alright, wrap it up please.
+        answer_tl: Sige po, pakibalot na.
+        extra_words:
+          - bayad
+          - bukas
+          - mahal
+      - audio: sige_po_kunin_ko_na
+        audio_text: Sige po, kunin ko na.
+        type: choice
+        prompt: "'Sige po, kunin ko na' means..."
+        answer: Alright, I'll take it
+        distractors:
+          - Alright, I'll pass
+          - Wait for me
+          - Bring it tomorrow
+  - id: haggling-5-review-06
+    title: When to haggle - Durable recall
+    xp: 15
+    exercises:
+      - type: match
+        pairs:
+          - tl: tiangge
+            en: bazaar
+          - tl: grocery
+            en: grocery store
+          - tl: nakapaskil
+            en: posted
+          - tl: fixed
+            en: not negotiable
+      - audio: sa_palengke_at_tiangge
+        audio_text: Sa palengke at tiangge.
+        type: choice
+        prompt: Where is haggling normal?
+        answer: Sa palengke at tiangge
+        distractors:
+          - Sa grocery
+          - Sa mall
+          - Sa restaurant
+      - type: translate
+        prompt_tl: Kahit maliit na tawad, malaki na ang tulong.
+        answer_en: Even a small discount helps a lot.
+        extra_words:
+          - nothing
+          - expensive
+          - price
+      - audio: puwede_po_bang_tumawad
+        type: listen
+        answer_tl: Puwede po bang tumawad
+        extra_words:
+          - bumili
+          - mura
+      - type: choice
+        prompt: Which is the polite way to open a haggle?
+        answer: Tawad naman po, suki
+        distractors:
+          - Bakit ang mahal mo
+          - Mandaraya ka yata
+          - Wala kang kuwentang tindera
+      - type: fill_blank
+        sentence: Sa ___ puwedeng tumawad, sa mall hindi.
+        translation: You can haggle at the market, not at the mall.
+        answer: palengke
+        options:
+          - palengke
+          - grocery
+          - restaurant
+      - type: translate
+        prompt_en: You can't haggle at the mall.
+        answer_tl: Hindi puwedeng tumawad sa mall.
+        extra_words:
+          - palengke
+          - mura
+          - bukas
+      - type: translate
+        prompt_tl: Sa grocery, nakapaskil na ang presyo.
+        answer_en: At the grocery, the price is already posted.
+        extra_words:
+          - market
+          - hidden
+          - cheap

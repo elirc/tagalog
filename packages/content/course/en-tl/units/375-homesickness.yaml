@@ -1,0 +1,270 @@
+id: homesickness
+title: Homesickness
+section: people-and-work
+description: Name and talk about missing home, and offer or receive comfort.
+tip: >-
+  "Namimiss ko" is the everyday Taglish for I miss; the deeper Tagalog verb is
+  "nangungulila": "Nangungulila ako sa pamilya ko." For loneliness itself, use
+  "lungkot": "Nalulungkot ako tuwing gabi." To comfort someone, "Kaya mo yan"
+  and "Nandito lang ako" are the two lines you will hear most.
+lessons:
+  - id: homesickness-1
+    title: Missing home
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: namimiss, en: missing someone }
+          - { tl: tahanan, en: home }
+          - { tl: lungkot, en: sadness }
+          - { tl: mag-isa, en: alone }
+      - type: choice
+        prompt: "'Namimiss ko ang bahay namin' means..."
+        answer: I miss our house
+        distractors: [I found our house, I sold our house, I built our house]
+        audio: namimiss_ko_ang_bahay_namin
+        audio_text: Namimiss ko ang bahay namin.
+      - type: choice
+        prompt: "'Mag-isa' means..."
+        answer: Alone
+        distractors: [Together, Again, Early]
+        audio: mag_isa
+        audio_text: Mag-isa.
+      - type: translate
+        prompt_tl: Nalulungkot ako tuwing gabi.
+        answer_en: I feel sad every night.
+        extra_words: [morning, happy, tomorrow]
+      - type: fill_blank
+        sentence: "Malayo ako sa ___ ko."
+        translation: "I'm far from my home."
+        answer: tahanan
+        options: [tahanan, lungkot, gabi]
+      - type: listen
+        audio: namimiss_ko_ang_pamilya_ko
+        answer_tl: Namimiss ko ang pamilya ko
+        extra_words: [tahanan, bukas]
+      - type: choice
+        prompt: "'Mag-isa ako dito' means..."
+        answer: I'm alone here
+        distractors: [I'm busy here, I'm new here, I'm happy here]
+        audio: mag_isa_ako_dito
+        audio_text: Mag-isa ako dito.
+      - type: translate
+        prompt_en: I miss my friends.
+        answer_tl: Namimiss ko ang mga kaibigan ko.
+        extra_words: [ayaw, tahanan, sila]
+  - id: homesickness-2
+    title: What you miss
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: luto ni Nanay, en: Mom's cooking }
+          - { tl: simbahan, en: church }
+          - { tl: kapitbahay, en: neighbor }
+          - { tl: tanawin, en: view }
+      - type: choice
+        prompt: "'Namimiss ko ang luto ni Nanay' means..."
+        answer: I miss my mother's cooking
+        distractors: [I miss my mother's house, I cook like my mother, My mother misses me]
+        audio: namimiss_ko_ang_luto_ni_nanay
+        audio_text: Namimiss ko ang luto ni Nanay.
+      - type: translate
+        prompt_tl: Namimiss ko ang ingay ng mga kapitbahay namin.
+        answer_en: I miss the noise of our neighbors.
+        extra_words: [silence, city, tomorrow]
+      - type: fill_blank
+        sentence: "Namimiss ko ang ___ ng dagat sa amin."
+        translation: "I miss the view of the sea back home."
+        answer: tanawin
+        options: [tanawin, simbahan, lungkot]
+      - type: translate
+        prompt_en: I miss going to church with them.
+        answer_tl: Namimiss kong sumimba kasama sila.
+        extra_words: [mag-isa, tahanan, bukas]
+      - type: listen
+        audio: namimiss_ko_ang_luto_ni_nanay
+        answer_tl: Namimiss ko ang luto ni Nanay
+        extra_words: [kapitbahay, bukas]
+      - type: choice
+        prompt: "Which small thing do people most often miss?"
+        answer: Ang almusal sa umaga kasama ang buong pamilya
+        distractors: [Ang mahabang pila sa opisina, Ang init ng trapiko, Ang bayad sa upa]
+        audio: ang_almusal_kasama_ang_buong_pamilya
+        audio_text: Ang almusal kasama ang buong pamilya.
+      - type: translate
+        prompt_tl: Iba pa rin ang amoy ng ulan sa Pilipinas.
+        answer_en: The smell of rain in the Philippines is still different.
+        extra_words: [same, sun, tomorrow]
+  - id: homesickness-3
+    title: Talking about feelings
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: umiyak, en: to cry }
+          - { tl: matibay, en: strong }
+          - { tl: nahihirapan, en: having a hard time }
+          - { tl: nasanay, en: got used to it }
+      - type: choice
+        prompt: "'Nahihirapan ako ngayon' means..."
+        answer: I'm having a hard time right now
+        distractors: [I'm working hard now, I'm resting now, I'm arriving now]
+        audio: nahihirapan_ako_ngayon
+        audio_text: Nahihirapan ako ngayon.
+      - type: translate
+        prompt_tl: Umiiyak ako minsan kapag mag-isa lang ako.
+        answer_en: I cry sometimes when I'm alone.
+        extra_words: [laugh, always, tomorrow]
+      - type: fill_blank
+        sentence: "___ na rin ako pagkatapos ng ilang buwan."
+        translation: "I got used to it after a few months."
+        answer: Nasanay
+        options: [Nasanay, Umiyak, Umalis]
+      - type: translate
+        prompt_en: I try to be strong.
+        answer_tl: Sinusubukan kong maging matibay.
+        extra_words: [mahina, umiyak, sila]
+      - type: listen
+        audio: nahihirapan_ako_ngayon
+        answer_tl: Nahihirapan ako ngayon
+        extra_words: [masaya, bukas]
+      - type: choice
+        prompt: "Which is honest without being dramatic?"
+        answer: Okay naman ako, may mga araw lang talagang mabigat
+        distractors: [Wala akong nararamdaman kailanman, Perpekto ang lahat dito, Ayaw ko na sa buhay]
+        audio: may_mga_araw_lang_talagang_mabigat
+        audio_text: May mga araw lang talagang mabigat.
+      - type: translate
+        prompt_tl: Unti-unti, nagiging mas magaan ang pakiramdam ko.
+        answer_en: Little by little, I'm feeling lighter.
+        extra_words: [heavier, never, home]
+  - id: homesickness-4
+    title: Comforting someone
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: nandito lang ako, en: I'm right here }
+          - { tl: kaya mo yan, en: you can do this }
+          - { tl: magdasal, en: to pray }
+          - { tl: kumapit, en: to hold on }
+      - type: choice
+        prompt: "Which comforts a homesick friend best?"
+        answer: Nandito lang ako, kausapin mo ako kahit anong oras
+        distractors: [Tumigil ka na sa kaartehan, Umuwi ka na lang agad, Wala akong panahon]
+        audio: nandito_lang_ako_kausapin_mo_ako
+        audio_text: Nandito lang ako, kausapin mo ako.
+      - type: translate
+        prompt_tl: Kumapit ka lang, lilipas din ito.
+        answer_en: Just hold on, this will pass too.
+        extra_words: [give up, forever, tomorrow]
+      - type: fill_blank
+        sentence: "___ ka lang, kaya mo yan."
+        translation: "Just hold on, you can do this."
+        answer: Kumapit
+        options: [Kumapit, Umalis, Umiyak]
+      - type: translate
+        prompt_en: You are not alone.
+        answer_tl: Hindi ka nag-iisa.
+        extra_words: [mag-isa, lungkot, sila]
+      - type: listen
+        audio: hindi_ka_nag_iisa
+        answer_tl: Hindi ka nag-iisa
+        extra_words: [malungkot, bukas]
+      - type: choice
+        prompt: "'Iyak ka lang kung kailangan mo' means..."
+        answer: Go ahead and cry if you need to
+        distractors: [Stop crying now, Don't call me crying, Crying is not allowed]
+        audio: iyak_ka_lang_kung_kailangan_mo
+        audio_text: Iyak ka lang kung kailangan mo.
+      - type: translate
+        prompt_tl: Salamat, malaking tulong ang kausap ka.
+        answer_en: Thanks, talking to you helps a lot.
+        extra_words: [little, sad, tomorrow]
+  - id: homesickness-5
+    title: Coping
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: kababayan, en: fellow Filipino }
+          - { tl: magluto, en: to cook }
+          - { tl: pasyal, en: outing }
+          - { tl: gawi, en: routine }
+      - type: choice
+        prompt: "'Kababayan' means..."
+        answer: A fellow countryman
+        distractors: [A neighbor abroad, A relative, A landlord]
+        audio: kababayan
+        audio_text: Kababayan.
+      - type: translate
+        prompt_tl: Nagluluto kami ng adobo tuwing Linggo.
+        answer_en: We cook adobo every Sunday.
+        extra_words: [buy, Monday, tomorrow]
+      - type: fill_blank
+        sentence: "May bagong ___ ako dito tuwing umaga."
+        translation: "I have a new routine here every morning."
+        answer: gawi
+        options: [gawi, pasyal, lungkot]
+      - type: translate
+        prompt_en: I met other Filipinos here.
+        answer_tl: Nakilala ko ang ibang Pilipino dito.
+        extra_words: [nawala, kababayan, sila]
+      - type: listen
+        audio: nagluluto_kami_ng_adobo
+        answer_tl: Nagluluto kami ng adobo
+        extra_words: [bumibili, bukas]
+      - type: choice
+        prompt: "Which is a healthy way to cope?"
+        answer: Nagsimula akong maglakad tuwing hapon at nakatulong iyon
+        distractors: [Natutulog na lang ako buong araw, Hindi ako kumakain, Hindi ako nakikipag-usap kaninuman]
+        audio: nagsimula_akong_maglakad_tuwing_hapon
+        audio_text: Nagsimula akong maglakad tuwing hapon.
+      - type: translate
+        prompt_tl: Nakatutulong ang pakikipag-usap sa kababayan ko dito.
+        answer_en: Talking with my fellow Filipinos here helps.
+        extra_words: [hurts, alone, tomorrow]
+  - id: homesickness-6
+    title: A message home
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "Mother: 'Malungkot ka ba diyan, anak?' Best honest reply..."
+        answer: Minsan po, pero kaya ko naman, huwag po kayong mag-alala
+        distractors: [Wala po akong nararamdaman, Ayaw ko na pong makausap kayo, Bukas po ang alis ko]
+        audio: minsan_po_pero_kaya_ko_naman
+        audio_text: Minsan po, pero kaya ko naman.
+      - type: translate
+        prompt_tl: Naaalala ko kayo tuwing kumakain ako mag-isa.
+        answer_en: I remember you whenever I eat alone.
+        extra_words: [forget, together, tomorrow]
+      - type: match
+        pairs:
+          - { tl: naaalala, en: remember }
+          - { tl: larawan, en: photo }
+          - { tl: sulat, en: letter }
+          - { tl: pag-uwi, en: coming home }
+      - type: fill_blank
+        sentence: "Tinitingnan ko ang ___ ninyo bago matulog."
+        translation: "I look at your photo before sleeping."
+        answer: larawan
+        options: [larawan, sulat, gawi]
+      - type: listen
+        audio: naaalala_ko_kayo_lagi
+        answer_tl: Naaalala ko kayo lagi
+        extra_words: [nakalimutan, bukas]
+      - type: translate
+        prompt_en: I'm counting the days until I come home.
+        answer_tl: Binibilang ko ang araw hanggang sa pag-uwi ko.
+        extra_words: [buwan, larawan, sila]
+      - type: choice
+        prompt: "Which is a steady closing to a homesick message?"
+        answer: Mahal ko kayo, magkikita rin tayo sa tamang panahon
+        distractors: [Hindi na ako uuwi kailanman, Kalimutan na ninyo ako, Wala akong sasabihin]
+        audio: magkikita_rin_tayo_sa_tamang_panahon
+        audio_text: Magkikita rin tayo sa tamang panahon.
+      - type: translate
+        prompt_tl: Salamat sa pagtitiis ninyo para sa amin.
+        answer_en: Thank you for enduring this for us.
+        extra_words: [sorry, home, tomorrow]

@@ -1,0 +1,290 @@
+id: ka-forms
+title: ka- forms
+section: mastery
+description: >-
+  Use ka-, kasing-, magka- and ka- -an to talk about counterparts, likeness,
+  shared states and abstract qualities.
+tip: >-
+  The ka- family is about pairing and sharing. Alone, ka- names the other half
+  of a relationship: "kaklase" is a classmate, "katrabaho" a workmate. With
+  magka- two people come to share something: "Magkaibigan sila." Kasing- makes
+  a comparison of equals: "Kasingtaas ko siya." And ka- -an builds abstract
+  nouns from adjectives and roots: "ganda" gives "kagandahan", "bayan" gives
+  "kabayanan".
+lessons:
+  - id: ka-forms-1
+    title: The other half
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: kaklase, en: classmate }
+          - { tl: katrabaho, en: workmate }
+          - { tl: kapitbahay, en: neighbour }
+          - { tl: kasama, en: companion }
+      - type: choice
+        prompt: "'Kausap ko siya kanina' means..."
+        answer: I was talking with her earlier
+        distractors: [I heard about her earlier, I saw her earlier, I called her name earlier]
+        audio: kausap_ko_siya_kanina
+        audio_text: Kausap ko siya kanina.
+      - type: choice
+        prompt: "What does ka- add to a root like 'trabaho'?"
+        answer: The idea of a partner in that activity
+        distractors: [Past tense, Politeness, Plurality only]
+        hint: "katrabaho is the person you work with."
+      - type: fill_blank
+        sentence: "Si Ana ang ___ ko sa kwarto sa dorm."
+        translation: "Ana is my roommate in the dorm."
+        answer: kakuwarto
+        options: [kakuwarto, kaklase, katrabaho]
+      - type: translate
+        prompt_tl: Kababata ko siya kaya kilala ko ang buong pamilya niya.
+        answer_en: She is my childhood friend, so I know her whole family.
+        accept: ["He is a childhood friend of mine, so I know his entire family"]
+        extra_words: [stranger, half, tomorrow, bought]
+        audio: kababata_ko_siya
+      - type: translate
+        prompt_en: My seatmate on the bus was very quiet.
+        answer_tl: Tahimik na tahimik ang katabi ko sa bus.
+        extra_words: [maingay, kaklase, bukas]
+      - type: listen
+        audio: kausap_ko_siya_kanina
+        answer_tl: Kausap ko siya kanina
+        extra_words: [katabi, bus, tahimik]
+      - type: choice
+        prompt: "Which word names the person you share a meal with?"
+        answer: kasalo
+        distractors: [kainuman, kabahayan, kaharap]
+        hint: "Kasalo comes from salo, to share a meal."
+  - id: ka-forms-2
+    title: magka- and shared states
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: magkaibigan, en: friends with each other }
+          - { tl: magkapatid, en: siblings }
+          - { tl: magkakilala, en: acquainted }
+          - { tl: magkasama, en: together }
+      - type: choice
+        prompt: "'Magkakilala kami' means..."
+        answer: We know each other
+        distractors: [We are strangers, We are relatives, We work together]
+        audio: magkakilala_kami
+        audio_text: Magkakilala kami.
+      - type: fill_blank
+        sentence: "___ sila mula pa noong elementarya."
+        translation: "They have been friends since grade school."
+        answer: Magkaibigan
+        options: [Magkaibigan, Kaibigan, Nakipagkaibigan]
+      - type: translate
+        prompt_en: The two of them are siblings, not cousins.
+        answer_tl: Magkapatid silang dalawa, hindi magpinsan.
+        extra_words: [magkaibigan, tatlo, oo]
+      - type: choice
+        prompt: "How does 'magkasama' differ from 'kasama'?"
+        answer: magkasama describes the pair, kasama names one companion
+        distractors:
+          - "magkasama is the past form"
+          - "kasama is only used for family"
+          - "They cannot appear in the same sentence"
+      - type: translate
+        prompt_tl: Magkasama kami sa isang proyekto noong nakaraang taon.
+        answer_en: We worked together on one project last year.
+        accept: ["We were on the same project together last year"]
+        extra_words: [alone, next, refused, cooked]
+        audio: magkasama_kami_sa_isang_proyekto
+      - type: listen
+        audio: magkakilala_kami
+        answer_tl: Magkakilala kami
+        extra_words: [magkaibigan, hindi, sila]
+      - type: fill_blank
+        sentence: "___ kaming nagkasakit noong isang linggo."
+        translation: "We got sick at the same time last week."
+        answer: Magkasabay
+        options: [Magkasabay, Magkaibigan, Magkapatid]
+  - id: ka-forms-3
+    title: kasing- for equals
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Kasingtaas ko siya' means..."
+        answer: He is as tall as I am
+        distractors: [He is taller than me, He is shorter than me, He stands beside me]
+        audio: kasingtaas_ko_siya
+        audio_text: Kasingtaas ko siya.
+      - type: match
+        pairs:
+          - { tl: kasingganda, en: as beautiful as }
+          - { tl: kasinglaki, en: as big as }
+          - { tl: kasingbilis, en: as fast as }
+          - { tl: kasingtanda, en: as old as }
+      - type: fill_blank
+        sentence: "___ ng kapatid ko ang bagong estudyante."
+        translation: "The new student is as old as my sibling."
+        answer: Kasingtanda
+        options: [Kasingtanda, Mas matanda, Pinakamatanda]
+      - type: translate
+        prompt_en: This mango is as sweet as the one from Guimaras.
+        answer_tl: Kasingtamis ng galing sa Guimaras ang manggang ito.
+        extra_words: [kasingasim, saging, bukas]
+      - type: choice
+        prompt: "To say 'not as fast as', you would say..."
+        answer: Hindi kasingbilis ng
+        distractors: [Mas kasingbilis ng, Pinakakasingbilis, Kasingbilis hindi]
+        hint: Negate the whole comparison with hindi in front.
+      - type: translate
+        prompt_tl: Hindi kasinglamig ng Baguio ang Tagaytay pero malamig pa rin.
+        answer_en: Tagaytay is not as cold as Baguio, but it is still cool.
+        accept: ["Tagaytay is less cold than Baguio, but it is cool anyway"]
+        extra_words: [hotter, beach, never, bought]
+        audio: hindi_kasinglamig_ng_baguio_ang_tagaytay
+      - type: listen
+        audio: kasingtaas_ko_siya
+        answer_tl: Kasingtaas ko siya
+        extra_words: [kasingtanda, mas, hindi]
+      - type: fill_blank
+        sentence: "Magkasing___ ang dalawang bag kaya mahirap piliin."
+        translation: "The two bags are the same size, so it is hard to choose."
+        answer: laki
+        options: [laki, taas, tamis]
+  - id: ka-forms-4
+    title: ka- -an nouns
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: kagandahan, en: beauty }
+          - { tl: katahimikan, en: quiet }
+          - { tl: kalayaan, en: freedom }
+          - { tl: kalusugan, en: health }
+      - type: choice
+        prompt: "ka- -an around an adjective usually makes..."
+        answer: An abstract noun
+        distractors: [A command, A past-tense verb, A comparison]
+        hint: "malinis gives kalinisan, cleanliness."
+      - type: fill_blank
+        sentence: "Mahalaga ang ___ ng katawan bago ang lahat."
+        translation: "The health of the body matters before everything else."
+        answer: kalusugan
+        options: [kalusugan, malusog, lumusog]
+      - type: translate
+        prompt_en: We celebrate freedom every June.
+        answer_tl: Ipinagdiriwang namin ang kalayaan tuwing Hunyo.
+        extra_words: [kagandahan, Enero, hindi]
+      - type: choice
+        prompt: "Which word means 'the whole town centre'?"
+        answer: kabayanan
+        distractors: [kabahayan, kabundukan, kalsada]
+        hint: "ka- -an also gathers many of something into one area."
+      - type: translate
+        prompt_tl: Nakita namin ang kagandahan ng kabundukan mula sa bintana.
+        answer_en: We saw the beauty of the mountains from the window.
+        accept: ["From the window we could see how beautiful the mountains were"]
+        extra_words: [ugliness, sea, refused, tomorrow]
+        audio: nakita_namin_ang_kagandahan_ng_kabundukan_mula_sa
+      - type: listen
+        audio: nakita_namin_ang_kagandahan_ng_kabundukan
+        answer_tl: Nakita namin ang kagandahan ng kabundukan
+        extra_words: [katahimikan, bintana, aming]
+      - type: fill_blank
+        sentence: "Ang ___ ng gabi ang gusto ko sa probinsiya."
+        translation: "The quiet of the night is what I like about the province."
+        answer: katahimikan
+        options: [katahimikan, tahimik, tumahimik]
+  - id: ka-forms-5
+    title: ka- with just happened
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Kararating ko lang' means..."
+        answer: I just arrived
+        distractors: [I will arrive soon, I arrived long ago, I never arrived]
+        audio: kararating_ko_lang
+        audio_text: Kararating ko lang.
+      - type: match
+        pairs:
+          - { tl: kakain, en: just ate }
+          - { tl: kaaalis, en: just left }
+          - { tl: kagigising, en: just woke up }
+          - { tl: katatapos, en: just finished }
+      - type: fill_blank
+        sentence: "___ lang niya, baka maabutan mo pa sa kanto."
+        translation: "He just left, you might still catch him at the corner."
+        answer: Kaaalis
+        options: [Kaaalis, Aalis, Umalis]
+      - type: translate
+        prompt_en: I just woke up, give me five minutes.
+        answer_tl: Kagigising ko lang, bigyan mo ako ng limang minuto.
+        extra_words: [natulog, oras, bukas]
+        grading: { ng_nang: true }
+      - type: choice
+        prompt: "This ka- pattern always pairs with..."
+        answer: A doubled first syllable of the root and usually 'lang'
+        distractors: [The particle ba, The prefix mag-, A question word]
+        hint: "kararating, kakakain, katatapos — all recent past."
+      - type: translate
+        prompt_tl: Katatapos lang ng pulong kaya pagod pa ang lahat.
+        answer_en: The meeting just ended, so everyone is still tired.
+        accept: ["The meeting has only just finished, so everyone is tired"]
+        extra_words: [started, rested, tomorrow, quickly]
+        audio: katatapos_lang_ng_pulong
+      - type: listen
+        audio: kararating_ko_lang
+        answer_tl: Kararating ko lang
+        extra_words: [kaaalis, siya, kanina]
+      - type: fill_blank
+        sentence: "___ pa lang namin ng hapunan nang dumating sila."
+        translation: "We had only just eaten dinner when they arrived."
+        answer: Kakakain
+        options: [Kakakain, Kumain, Kinakain]
+        grading: { ng_nang: true }
+  - id: ka-forms-6
+    title: Talking about people
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "Introducing a colleague at a party, you say:"
+        answer: Katrabaho ko po siya sa opisina.
+        distractors:
+          - "Kapatid ko po siya sa opisina."
+          - "Kaklase ko po siya sa opisina."
+          - "Kaaway ko po siya sa opisina."
+        audio: katrabaho_ko_po_siya_sa_opisina
+        audio_text: Katrabaho ko po siya sa opisina.
+      - type: match
+        pairs:
+          - { tl: "Magkakilala ba kayo?", en: Do you two know each other? }
+          - { tl: "Oo, kababata ko siya.", en: "Yes, we grew up together." }
+          - { tl: "Kasama mo ba siya?", en: Is she with you? }
+          - { tl: "Susunod na lang siya.", en: She will follow later. }
+      - type: translate
+        prompt_en: My workmate and I are the same age.
+        answer_tl: Magkasingtanda kami ng katrabaho ko.
+        extra_words: [magkapatid, bata, hindi]
+      - type: fill_blank
+        sentence: "___ ko siya noong high school, ngayon lang kami nagkita ulit."
+        translation: "He was my classmate in high school, and we only met again now."
+        answer: Kaklase
+        options: [Kaklase, Katrabaho, Kapitbahay]
+      - type: translate
+        prompt_tl: Magkaibigan sila pero magkaiba ang ugali nila.
+        answer_en: They are friends, but their personalities are different.
+        accept: ["They are friends even though they have different temperaments"]
+        extra_words: [enemies, same, tomorrow, bought]
+        audio: magkaibigan_sila_pero_magkaiba_ang_ugali_nila
+      - type: choice
+        prompt: "'Magkaiba' is built the same way as 'magkasama'. It means..."
+        answer: Different from each other
+        distractors: [Together, The same age, Related by blood]
+      - type: listen
+        audio: magkaibigan_sila_pero_magkaiba
+        answer_tl: Magkaibigan sila pero magkaiba
+        extra_words: [magkasama, ugali, nila]
+      - type: fill_blank
+        sentence: "Ang ___ ng dalawang bayan ay limang kilometro lang."
+        translation: "The distance between the two towns is only five kilometres."
+        answer: layo
+        options: [layo, lapit, taas]
+        hint: '"Layo ng A sa B" is the plain way to state a distance.'

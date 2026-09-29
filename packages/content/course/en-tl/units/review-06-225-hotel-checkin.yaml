@@ -1,0 +1,403 @@
+# Generated from 225-hotel-checkin.yaml. Review pass 6 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: hotel-checkin-review-06
+title: Checking into a hotel - Review 6
+section: out-and-about
+description: "Review checking into a hotel. Recommended interval: one month later."
+tip: Answer from memory before using choices or hints. This durable recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: hotel-checkin-6-review-06
+    title: A full check-in - Durable recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Two nights, one room for two people.
+        answer_tl: Dalawang gabi po, isang kuwarto para sa dalawa.
+        extra_words:
+          - tatlo
+          - susi
+          - banyo
+      - audio: reyes_po_may_reserbasyon_ako
+        audio_text: Reyes po, may reserbasyon ako.
+        type: choice
+        prompt: The clerk says 'Pangalan po?' You answer...
+        answer: Reyes po, may reserbasyon ako.
+        distractors:
+          - Dalawang gabi po.
+          - Anong oras ang check-out?
+          - Wala po akong bagahe.
+      - type: match
+        pairs:
+          - tl: May reserbasyon po ako.
+            en: I have a reservation.
+          - tl: Pangalan po?
+            en: Name, please?
+          - tl: Dalawang gabi po.
+            en: Two nights.
+          - tl: Eto po ang susi.
+            en: Here is the key.
+      - type: translate
+        prompt_en: Thank you, we will go up now.
+        answer_tl: Salamat po, aakyat na kami.
+        extra_words:
+          - bababa
+          - susi
+          - kuwarto
+      - type: choice
+        prompt: You are handed the key. A natural reply is...
+        answer: Salamat po, saan po ang elevator?
+        distractors:
+          - May reserbasyon po ako.
+          - Anong pangalan po?
+          - Wala po akong susi.
+      - audio: eto_po_ang_susi
+        type: listen
+        answer_tl: Eto po ang susi
+        extra_words:
+          - kuwarto
+          - palapag
+      - type: translate
+        prompt_tl: Almusal po ay alas-sais hanggang alas-diyes.
+        answer_en: Breakfast is from six until ten.
+        extra_words:
+          - dinner
+          - room
+          - night
+      - type: fill_blank
+        sentence: Nasa ikaapat na ___ po ang kuwarto ninyo.
+        translation: Your room is on the fourth floor.
+        answer: palapag
+        options:
+          - palapag
+          - kuwarto
+          - banyo
+  - id: hotel-checkin-1-review-06
+    title: At the front desk - Durable recall
+    xp: 10
+    exercises:
+      - audio: may_reserbasyon_po_ako
+        type: listen
+        answer_tl: May reserbasyon po ako
+        extra_words:
+          - susi
+          - kuwarto
+      - type: fill_blank
+        sentence: Eto po ang ___ ng kuwarto ninyo.
+        translation: Here is your room key.
+        answer: susi
+        options:
+          - susi
+          - bisita
+          - resibo
+      - type: translate
+        prompt_tl: Nasa ikatlong palapag ang kuwarto ninyo.
+        answer_en: Your room is on the third floor.
+        extra_words:
+          - second
+          - key
+          - guest
+      - audio: may_reserbasyon_po_ako
+        audio_text: May reserbasyon po ako.
+        type: choice
+        prompt: "'May reserbasyon po ako' means..."
+        answer: I have a reservation
+        distractors:
+          - I want to check out
+          - I lost my key
+          - I need a taxi
+      - audio: resepsyon
+        audio_text: Resepsyon.
+        type: choice
+        prompt: "'Resepsyon' means..."
+        answer: Front desk
+        distractors:
+          - Room
+          - Lobby cafe
+          - Lift
+      - type: match
+        pairs:
+          - tl: kuwarto
+            en: room
+          - tl: susi
+            en: key
+          - tl: resepsyon
+            en: front desk
+          - tl: bisita
+            en: guest
+      - type: translate
+        prompt_en: I booked under the name Reyes.
+        answer_tl: Nagpa-book po ako sa pangalang Reyes.
+        extra_words:
+          - kuwarto
+          - susi
+          - gabi
+      - audio: ilang_gabi_po_kayo
+        audio_text: Ilang gabi po kayo?
+        type: choice
+        prompt: The clerk asks 'Ilang gabi po kayo?' She wants to know...
+        answer: How many nights you are staying
+        distractors:
+          - How many guests you are
+          - What time you arrived
+          - Which room you prefer
+  - id: hotel-checkin-2-review-06
+    title: The room - Durable recall
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: You want a quiet room. You ask...
+        answer: Meron po bang mas tahimik na kuwarto?
+        distractors:
+          - Meron po bang mas mahal na kuwarto?
+          - Nasaan po ang resepsyon?
+          - Anong oras ang check-out?
+      - audio: may_tanaw_po_ba_sa_dagat
+        type: listen
+        answer_tl: May tanaw po ba sa dagat
+        extra_words:
+          - banyo
+          - kama
+      - type: translate
+        prompt_tl: Malamig ang aircon sa kuwarto.
+        answer_en: The air-conditioning in the room is cold.
+        extra_words:
+          - hot
+          - broken
+          - quiet
+      - type: fill_blank
+        sentence: May sariling ___ po ba ang kuwarto?
+        translation: Does the room have its own bathroom?
+        answer: banyo
+        options:
+          - banyo
+          - susi
+          - tanaw
+      - type: translate
+        prompt_en: We want a room with two beds.
+        answer_tl: Gusto po namin ng kuwartong may dalawang kama.
+        extra_words:
+          - isa
+          - banyo
+          - susi
+      - audio: may_tanaw_po_ba_sa_dagat
+        audio_text: May tanaw po ba sa dagat?
+        type: choice
+        prompt: "'May tanaw po ba sa dagat?' means..."
+        answer: Does it have a sea view?
+        distractors:
+          - Is it near the beach?
+          - Is breakfast included?
+          - Is the room quiet?
+      - type: match
+        pairs:
+          - tl: kama para sa dalawa
+            en: double bed
+          - tl: banyo sa kuwarto
+            en: private bathroom
+          - tl: tanaw sa dagat
+            en: sea view
+          - tl: aircon sa kuwarto
+            en: room air-conditioning
+      - type: translate
+        prompt_en: Is breakfast included?
+        answer_tl: Kasama po ba ang almusal?
+        extra_words:
+          - hapunan
+          - kuwarto
+          - bayad
+  - id: hotel-checkin-3-review-06
+    title: Rates and nights - Durable recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Is there a discount for a long stay?
+        answer_tl: May diskwento po ba kapag matagal?
+        extra_words:
+          - gabi
+          - buwis
+          - susi
+      - type: choice
+        prompt: You want to stay one more night. You say...
+        answer: Pwede po bang dagdagan ng isang gabi?
+        distractors:
+          - Pwede po bang mag-check-out ngayon?
+          - Pwede po bang palitan ang susi?
+          - Pwede po bang tumawag ng taksi?
+      - audio: magkano_po_kada_gabi
+        type: listen
+        answer_tl: Magkano po kada gabi
+        extra_words:
+          - buwis
+          - deposito
+      - type: translate
+        prompt_tl: May deposito pong isang libo.
+        answer_en: There is a one thousand peso deposit.
+        extra_words:
+          - refund
+          - night
+          - key
+      - type: fill_blank
+        sentence: Kasama na po ba ang ___ sa presyo?
+        translation: Is the tax included in the price?
+        answer: buwis
+        options:
+          - buwis
+          - susi
+          - almusal
+      - type: translate
+        prompt_en: We are staying two nights.
+        answer_tl: Dalawang gabi po kami.
+        extra_words:
+          - tatlo
+          - kuwarto
+          - susi
+      - audio: magkano_po_kada_gabi
+        audio_text: Magkano po kada gabi?
+        type: choice
+        prompt: "'Magkano po kada gabi?' means..."
+        answer: How much is it per night?
+        distractors:
+          - How many nights can I stay?
+          - When is check-out?
+          - Is there a discount?
+      - type: match
+        pairs:
+          - tl: bayad kada gabi
+            en: nightly rate
+          - tl: dalawang gabi
+            en: two nights
+          - tl: deposito sa hotel
+            en: hotel deposit
+          - tl: buwis at service charge
+            en: tax and service charge
+  - id: hotel-checkin-4-review-06
+    title: Services - Durable recall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: wifi
+            en: wifi
+          - tl: labahan
+            en: laundry
+          - tl: room service
+            en: room service
+          - tl: bagahe sa lobby
+            en: luggage in the lobby
+      - type: translate
+        prompt_en: Can someone help with our bags?
+        answer_tl: May pwede po bang tumulong sa bag namin?
+        extra_words:
+          - wifi
+          - labahan
+          - kuwarto
+      - type: choice
+        prompt: You want extra towels. You call and say...
+        answer: Pahingi po ng dagdag na tuwalya.
+        distractors:
+          - Pahingi po ng dagdag na susi.
+          - Pahingi po ng resibo.
+          - Pahingi po ng mapa.
+      - audio: may_labahan_po_ba_kayo
+        type: listen
+        answer_tl: May labahan po ba kayo
+        extra_words:
+          - wifi
+          - bagahe
+      - type: translate
+        prompt_tl: Anong oras ang almusal sa umaga?
+        answer_en: What time is breakfast in the morning?
+        extra_words:
+          - dinner
+          - room
+          - key
+      - type: fill_blank
+        sentence: Pwede po bang iwan ang ___ sa lobby?
+        translation: Can I leave my luggage in the lobby?
+        answer: bagahe
+        options:
+          - bagahe
+          - susi
+          - buwis
+      - type: translate
+        prompt_en: Do you have a laundry service?
+        answer_tl: May labahan po ba kayo?
+        extra_words:
+          - wifi
+          - kuwarto
+          - susi
+      - audio: ano_po_ang_password_ng_wifi
+        audio_text: Ano po ang password ng wifi?
+        type: choice
+        prompt: "'Ano po ang password ng wifi?' asks for..."
+        answer: The wifi password
+        distractors:
+          - The room number
+          - The check-out time
+          - The breakfast hours
+  - id: hotel-checkin-5-review-06
+    title: Checking out - Durable recall
+    xp: 10
+    exercises:
+      - audio: anong_oras_ang_check_out
+        audio_text: Anong oras ang check-out?
+        type: choice
+        prompt: "'Anong oras ang check-out?' means..."
+        answer: What time is check-out?
+        distractors:
+          - Where do I check out?
+          - Can I check out late?
+          - Is check-out free?
+      - type: match
+        pairs:
+          - tl: mag-check-out
+            en: to check out
+          - tl: bayarin
+            en: the bill
+          - tl: singil sa kuwarto
+            en: room charge
+          - tl: taksi mula sa hotel
+            en: taxi from the hotel
+      - type: translate
+        prompt_en: Here is the key, thank you for everything.
+        answer_tl: Eto po ang susi, salamat sa lahat.
+        extra_words:
+          - bayarin
+          - kuwarto
+          - bukas
+      - type: choice
+        prompt: You need a taxi to the airport. You ask...
+        answer: Pwede po bang ipatawag ng taksi papuntang paliparan?
+        distractors:
+          - Pwede po bang mag-check-in ngayon?
+          - Pwede po bang dagdagan ng gabi?
+          - Pwede po bang gamitin ang wifi?
+      - audio: anong_oras_ang_check_out
+        type: listen
+        answer_tl: Anong oras ang check-out
+        extra_words:
+          - almusal
+          - bayarin
+      - type: translate
+        prompt_tl: Wala po kaming ininom sa ref.
+        answer_en: We did not drink anything from the fridge.
+        extra_words:
+          - ate
+          - paid
+          - room
+      - type: fill_blank
+        sentence: Pakitingnan po ang ___ namin.
+        translation: Please check our bill.
+        answer: bayarin
+        options:
+          - bayarin
+          - susi
+          - bagahe
+      - type: translate
+        prompt_en: Can we check out later than noon?
+        answer_tl: Pwede po bang mag-check-out pagkatapos ng tanghali?
+        extra_words:
+          - umaga
+          - kuwarto
+          - susi

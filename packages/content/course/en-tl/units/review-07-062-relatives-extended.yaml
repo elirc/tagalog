@@ -1,0 +1,410 @@
+# Generated from 062-relatives-extended.yaml. Review pass 7 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: relatives-extended-review-07
+title: Extended family - Review 7
+section: foundations
+description: "Review extended family. Recommended interval: six weeks later."
+tip: Answer from memory before using choices or hints. This interleaved practice pass changes the exercise
+  order between reviews.
+lessons:
+  - id: relatives-extended-6-review-07
+    title: Introducing relatives - Interleaved practice
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Ipapakilala ko po ang aking ___.
+        translation: I will introduce my mother-in-law.
+        answer: biyenan
+        options:
+          - biyenan
+          - bayaw
+          - inaanak
+          - apo
+      - type: choice
+        prompt: Someone says 'Inaanak ko siya.' They are...
+        answer: The godparent
+        distractors:
+          - The godchild
+          - The in-law
+          - The cousin
+      - audio: kilala_ko_ang_tiyo_niya
+        type: listen
+        answer_tl: Kilala ko ang tiyo niya
+        extra_words:
+          - tiya
+          - pinsan
+      - type: translate
+        prompt_en: My relatives are coming tomorrow.
+        answer_tl: Darating bukas ang mga kamag-anak ko.
+        extra_words:
+          - ngayon
+          - kaibigan
+          - bahay
+      - audio: siya_po_ang_tiya_ko
+        audio_text: Siya po ang tiya ko.
+        type: choice
+        prompt: How do you introduce someone as your aunt?
+        answer: Siya po ang tiya ko
+        distractors:
+          - Siya po ang tiyo ko
+          - Ako po ang tiya niya
+          - Tiya po ba kayo?
+      - type: match
+        pairs:
+          - tl: Siya si Tita Cora.
+            en: This is Aunt Cora.
+          - tl: Kilala mo ba siya?
+            en: Do you know her?
+          - tl: Kamag-anak namin siya.
+            en: She is our relative.
+          - tl: Taga-Bicol sila.
+            en: They are from Bicol.
+      - type: translate
+        prompt_en: This is my cousin, Ana.
+        answer_tl: Siya ang pinsan ko, si Ana.
+        extra_words:
+          - tiya
+          - kaibigan
+          - apo
+      - type: translate
+        prompt_tl: Kamag-anak ko po sila.
+        answer_en: They are my relatives.
+        extra_words:
+          - friends
+          - neighbors
+          - teachers
+  - id: relatives-extended-5-review-07
+    title: Mixing relatives - Interleaved practice
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Nagkikita kami tuwing Pasko.
+        answer_en: We see each other every Christmas.
+        extra_words:
+          - birthday
+          - rarely
+          - cousins
+      - type: fill_blank
+        sentence: May ___ kami sa Disyembre.
+        translation: We have a family reunion in December.
+        answer: reunion
+        options:
+          - reunion
+          - binyag
+          - kasal
+          - pista
+      - audio: pinsan_ko_sa_tatay
+        audio_text: Pinsan ko sa tatay.
+        type: choice
+        prompt: How do you say 'my cousin on my father's side'?
+        answer: pinsan ko sa tatay
+        distractors:
+          - pinsan ko sa nanay
+          - tiyo ko sa tatay
+          - apo ko sa tatay
+      - audio: magkikita_kami_sa_reunion
+        type: listen
+        answer_tl: Magkikita kami sa reunion
+        extra_words:
+          - bahay
+          - Pasko
+      - type: choice
+        prompt: Which is NOT a blood relative?
+        answer: ninang
+        distractors:
+          - pinsan
+          - apo
+          - pamangkin
+      - type: match
+        pairs:
+          - tl: pamilya sa nanay
+            en: mother's side
+          - tl: pamilya sa tatay
+            en: father's side
+          - tl: reunion
+            en: family reunion
+          - tl: taga-probinsya
+            en: from the province
+      - type: choice
+        prompt: "'Sa panig ng nanay ko' means..."
+        answer: On my mother's side
+        distractors:
+          - On my father's side
+          - In my mother's house
+          - With my mother's help
+      - type: translate
+        prompt_en: All my relatives are from the province.
+        answer_tl: Taga-probinsya ang lahat ng kamag-anak ko.
+        extra_words:
+          - Maynila
+          - pinsan
+          - malapit
+  - id: relatives-extended-4-review-07
+    title: In-laws - Interleaved practice
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: Your husband's sister is your...
+        answer: hipag
+        distractors:
+          - bayaw
+          - biyenan
+          - manugang
+      - type: translate
+        prompt_tl: Mabait ang biyenan ko.
+        answer_en: My mother-in-law is kind.
+        accept:
+          - My father-in-law is kind.
+        extra_words:
+          - strict
+          - cousin
+          - nephew
+      - type: translate
+        prompt_en: My brother-in-law is a driver.
+        answer_tl: Drayber ang bayaw ko.
+        extra_words:
+          - hipag
+          - guro
+          - biyenan
+      - type: fill_blank
+        sentence: Nakatira kami sa bahay ng aking ___.
+        translation: We live at my parents-in-law's house.
+        answer: biyenan
+        options:
+          - biyenan
+          - manugang
+          - bayaw
+      - audio: hipag_ko_siya
+        type: listen
+        answer_tl: Hipag ko siya
+        extra_words:
+          - bayaw
+          - manugang
+      - type: choice
+        prompt: "'Balae' refers to..."
+        answer: The parents of your child's spouse
+        distractors:
+          - Your own parents-in-law
+          - Your godparents
+          - Your cousins
+      - type: match
+        pairs:
+          - tl: biyenan
+            en: parent-in-law
+          - tl: manugang
+            en: child-in-law
+          - tl: bayaw
+            en: brother-in-law
+          - tl: hipag
+            en: sister-in-law
+      - audio: manugang
+        audio_text: Manugang.
+        type: choice
+        prompt: "'Manugang' means..."
+        answer: Son-in-law or daughter-in-law
+        distractors:
+          - Father-in-law
+          - Brother-in-law
+          - Sister-in-law
+  - id: relatives-extended-3-review-07
+    title: Godparents - Interleaved practice
+    xp: 10
+    exercises:
+      - audio: inaanak
+        audio_text: Inaanak.
+        type: choice
+        prompt: "'Inaanak' means..."
+        answer: Godchild
+        distractors:
+          - Godparent
+          - Adopted child
+          - Stepchild
+      - type: translate
+        prompt_en: She is my godmother.
+        answer_tl: Ninang ko siya.
+        extra_words:
+          - ninong
+          - tiya
+          - inaanak
+      - type: translate
+        prompt_tl: Marami siyang inaanak.
+        answer_en: She has many godchildren.
+        extra_words:
+          - few
+          - cousins
+          - uncles
+      - type: fill_blank
+        sentence: Sino po ang ___ ninyo sa binyag?
+        translation: Who was your godfather at the baptism?
+        answer: ninong
+        options:
+          - ninong
+          - ninang
+          - inaanak
+          - apo
+      - audio: binyag
+        audio_text: Binyag.
+        type: choice
+        prompt: "'Binyag' means..."
+        answer: Baptism
+        distractors:
+          - Wedding
+          - Birthday
+          - Funeral
+      - audio: ninong_ko_si_tito_ben
+        type: listen
+        answer_tl: Ninong ko si Tito Ben
+        extra_words:
+          - ninang
+          - pinsan
+      - type: choice
+        prompt: A godchild greets a godparent by asking for...
+        answer: mano po
+        distractors:
+          - salamat po
+          - tabi po
+          - paalam po
+      - type: match
+        pairs:
+          - tl: ninong
+            en: godfather
+          - tl: ninang
+            en: godmother
+          - tl: inaanak
+            en: godchild
+          - tl: binyag
+            en: baptism
+  - id: relatives-extended-2-review-07
+    title: Grandparents and grandchildren - Interleaved practice
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: apo
+            en: grandchild
+          - tl: lolo sa tuhod
+            en: great-grandfather
+          - tl: kamag-anak
+            en: relative
+          - tl: angkan
+            en: clan
+      - audio: apo
+        audio_text: Apo.
+        type: choice
+        prompt: "'Apo' means..."
+        answer: Grandchild
+        distractors:
+          - Grandparent
+          - Godchild
+          - Nephew
+      - type: translate
+        prompt_tl: Tatlo ang apo ni Lola.
+        answer_en: Grandma has three grandchildren.
+        extra_words:
+          - two
+          - cousins
+          - aunts
+      - type: translate
+        prompt_en: My great-grandmother is ninety.
+        answer_tl: Siyamnapu ang lola ko sa tuhod.
+        extra_words:
+          - walumpu
+          - apo
+          - tiya
+      - type: fill_blank
+        sentence: Ako ang unang ___ nila.
+        translation: I am their first grandchild.
+        answer: apo
+        options:
+          - apo
+          - pinsan
+          - anak
+      - type: choice
+        prompt: "'Kamag-anak' means..."
+        answer: A relative
+        distractors:
+          - A neighbor
+          - A classmate
+          - A godparent
+      - audio: kamag_anak_ko_siya
+        type: listen
+        answer_tl: Kamag-anak ko siya
+        extra_words:
+          - kaibigan
+          - pinsan
+      - audio: lolo_at_lola
+        audio_text: Lolo at lola.
+        type: choice
+        prompt: How do you say 'grandpa and grandma'?
+        answer: lolo at lola
+        distractors:
+          - tiyo at tiya
+          - nanay at tatay
+          - apo at anak
+  - id: relatives-extended-1-review-07
+    title: Aunts and uncles - Interleaved practice
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I have many cousins.
+        answer_tl: Marami akong pinsan.
+        extra_words:
+          - pamangkin
+          - tiya
+          - dalawa
+      - type: match
+        pairs:
+          - tl: tiyo
+            en: uncle
+          - tl: tiya
+            en: aunt
+          - tl: pinsan
+            en: cousin
+          - tl: pamangkin
+            en: niece or nephew
+      - audio: tiya
+        audio_text: Tiya.
+        type: choice
+        prompt: "'Tiya' means..."
+        answer: Aunt
+        distractors:
+          - Uncle
+          - Cousin
+          - Grandmother
+      - audio: pinsan
+        audio_text: Pinsan.
+        type: choice
+        prompt: "'Pinsan' means..."
+        answer: Cousin
+        distractors:
+          - Nephew
+          - In-law
+          - Godchild
+      - type: translate
+        prompt_tl: Tiyo ko siya.
+        answer_en: He is my uncle.
+        extra_words:
+          - aunt
+          - cousin
+          - brother
+      - type: fill_blank
+        sentence: Nars ang ___ ko sa Cebu.
+        translation: My aunt in Cebu is a nurse.
+        answer: tiya
+        options:
+          - tiya
+          - tiyo
+          - pinsan
+      - audio: pinsan_ko_sila
+        type: listen
+        answer_tl: Pinsan ko sila
+        extra_words:
+          - tiyo
+          - kapatid
+      - type: choice
+        prompt: Which pair means 'uncle and aunt'?
+        answer: tiyo at tiya
+        distractors:
+          - lolo at lola
+          - ninong at ninang
+          - bayaw at hipag

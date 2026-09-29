@@ -1,0 +1,293 @@
+id: numbers-time
+title: Numbers & time
+section: foundations
+description: Count to ten and talk about your day.
+tip: >-
+  Filipinos mix systems daily: native numbers (isa, dalawa) for counting,
+  Spanish ones (alas-dos) for telling time and often for prices.
+lessons:
+  - id: numbers-1
+    title: One to five
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: isa, en: one }
+          - { tl: dalawa, en: two }
+          - { tl: tatlo, en: three }
+          - { tl: apat, en: four }
+          - { tl: lima, en: five }
+      - type: choice
+        prompt: "'Tatlo' means..."
+        answer: Three
+        distractors: [Two, Four, Five]
+        audio: tatlo
+      - type: listen
+        audio: lima
+        answer_tl: Lima
+        extra_words: [apat, dalawa]
+      - type: fill_blank
+        sentence: "isa, dalawa, ___, apat"
+        translation: "one, two, three, four"
+        answer: tatlo
+        options: [tatlo, lima, isa]
+      - type: translate
+        prompt_tl: Dalawang itlog.
+        answer_en: Two eggs.
+        extra_words: [three, rice, water]
+        hint: Numbers take a "-ng" linker before nouns.
+      - type: choice
+        prompt: "How many is 'apat'?"
+        answer: "4"
+        distractors: ["2", "3", "5"]
+        audio: apat
+      - type: translate
+        prompt_en: One coffee, please.
+        answer_tl: Isang kape po.
+        accept: ["Isang kape, po"]
+        extra_words: [dalawa, tubig, salamat]
+      - type: listen
+        audio: dalawa
+        answer_tl: Dalawa
+        extra_words: [tatlo, walo]
+  - id: numbers-2
+    title: Six to ten
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: anim, en: six }
+          - { tl: pito, en: seven }
+          - { tl: walo, en: eight }
+          - { tl: siyam, en: nine }
+          - { tl: sampu, en: ten }
+      - type: choice
+        prompt: "'Walo' means..."
+        answer: Eight
+        distractors: [Six, Seven, Nine]
+        audio: walo
+      - type: listen
+        audio: sampu
+        answer_tl: Sampu
+        extra_words: [siyam, pito]
+      - type: fill_blank
+        sentence: "anim, pito, ___, siyam"
+        translation: "six, seven, eight, nine"
+        answer: walo
+        options: [walo, sampu, lima]
+      - type: choice
+        prompt: "How many is 'siyam'?"
+        answer: "9"
+        distractors: ["7", "8", "10"]
+        audio: siyam
+      - type: translate
+        prompt_tl: Sampung tao.
+        answer_en: Ten people.
+        extra_words: [nine, six, houses]
+      - type: fill_blank
+        sentence: "siyam, ___"
+        translation: "nine, ten"
+        answer: sampu
+        options: [sampu, walo, anim]
+      - type: listen
+        audio: pito
+        answer_tl: Pito
+        extra_words: [walo, apat]
+      - type: translate
+        prompt_en: Eight eggs.
+        answer_tl: Walong itlog.
+        extra_words: [pito, siyam, kanin]
+        hint: Numbers take a "-ng" linker before nouns.
+  - id: time-1
+    title: Today and tomorrow
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: ngayon, en: today }
+          - { tl: bukas, en: tomorrow }
+          - { tl: kahapon, en: yesterday }
+      - type: choice
+        prompt: "'Bukas' means..."
+        answer: Tomorrow
+        distractors: [Yesterday, Today, Tonight]
+        audio: bukas
+      - type: translate
+        prompt_tl: Kumain ako kahapon.
+        answer_en: I ate yesterday.
+        extra_words: [tomorrow, today, drank]
+      - type: fill_blank
+        sentence: "Magandang araw ___!"
+        translation: "It's a beautiful day today!"
+        answer: ngayon
+        options: [ngayon, kahapon, gabi]
+      - type: listen
+        audio: bukas
+        answer_tl: Bukas
+        extra_words: [ngayon, kahapon]
+      - type: translate
+        prompt_en: See you tomorrow!
+        answer_tl: Kita tayo bukas!
+        accept: ["Magkita tayo bukas"]
+        extra_words: [ngayon, paalam, kahapon]
+      - type: choice
+        prompt: "'Araw' can mean both..."
+        answer: Day and sun
+        distractors: [Day and night, Sun and moon, Morning and evening]
+        audio: araw
+      - type: translate
+        prompt_tl: Araw-araw umiinom ako ng kape.
+        answer_en: I drink coffee every day.
+        accept: ["Every day I drink coffee"]
+        extra_words: [ate, yesterday, water]
+        grading: { hyphens: true }
+        # own ref, not the bare "araw_araw" vocab word: the first text registered
+        # for a ref wins, so sharing it made the phrasebook speak this whole
+        # sentence for the entry "araw-araw"
+        audio: araw_araw_umiinom_ako_ng_kape
+  - id: numbers-3
+    title: How many?
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: ilan, en: how many }
+          - { tl: tao, en: person }
+          - { tl: kayo, en: you (plural) }
+          - { tl: lahat, en: all }
+      - type: choice
+        prompt: "'Ilan kayo?' asks..."
+        answer: "How many are you?"
+        distractors: ["Who are you?", "Where are you?", "How are you?"]
+        audio: ilan_kayo
+        audio_text: Ilan kayo?
+      - type: translate
+        prompt_tl: Ilan ang anak mo?
+        answer_en: How many children do you have?
+        accept: ["How many kids do you have?"]
+        extra_words: [siblings, who, where]
+        hint: 'Literally "how many are your children?".'
+        audio: ilan_ang_anak_mo
+      - type: translate
+        prompt_en: There are four of us.
+        answer_tl: Apat kami.
+        extra_words: [lima, tayo, tao]
+      - type: fill_blank
+        sentence: "___ ang itlog?"
+        translation: "How many eggs are there?"
+        answer: Ilan
+        options: [Ilan, Ano, Sino]
+      - type: listen
+        audio: lima_kami_lahat
+        answer_tl: Lima kami lahat
+        extra_words: [apat, sila]
+      - type: choice
+        prompt: "'Ilang tao?' means..."
+        answer: "How many people?"
+        distractors: ["Which people?", "Whose people?", "What people?"]
+        audio: ilang_tao
+        audio_text: Ilang tao?
+        hint: '"ilan" takes the "-ng" linker before a noun: "ilang tao".'
+      - type: translate
+        prompt_tl: Dalawa ang anak ko.
+        answer_en: I have two children.
+        accept: ["I have two kids", "My children are two"]
+        extra_words: [three, siblings, one]
+        audio: dalawa_ang_anak_ko
+  - id: time-2
+    title: What time is it?
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: oras, en: hour }
+          - { tl: alas-dos, en: two o'clock }
+          - { tl: alas-tres, en: three o'clock }
+          - { tl: alas-sais, en: six o'clock }
+      - type: choice
+        prompt: "'Anong oras na po?' asks..."
+        answer: "What time is it?"
+        distractors: ["What day is it?", "What is your name?", "Where are you now?"]
+        audio: anong_oras_na_po
+        audio_text: Anong oras na po?
+        hint: 'Clock hours use Spanish numbers after "alas-".'
+      - type: translate
+        prompt_tl: Alas-otso na.
+        answer_en: It is eight o'clock.
+        accept: ["It's eight o'clock", "It is eight o'clock now", "It's eight o'clock now"]
+        extra_words: [six, three, morning]
+        hint: '"alas-otso" = eight o''clock; "na" = now or already.'
+        audio: alas_otso_na
+      - type: translate
+        prompt_en: It is six o'clock.
+        answer_tl: Alas-sais na.
+        accept: ["Alas-sais."]
+        extra_words: [alas-dos, oras, ako]
+      - type: fill_blank
+        sentence: "Anong ___ na?"
+        translation: "What time is it?"
+        answer: oras
+        options: [oras, araw, gabi]
+      - type: listen
+        audio: alas_tres_na_po
+        answer_tl: Alas-tres na po
+        extra_words: [alas-dos, oras]
+      - type: choice
+        prompt: "It is 2 o'clock. You say:"
+        answer: Alas-dos na
+        distractors: [Alas-tres na, Alas-sais na, Alas-otso na]
+        audio: alas_dos_na
+        audio_text: Alas-dos na.
+      - type: translate
+        prompt_tl: Anong oras ang almusal?
+        answer_en: What time is breakfast?
+        extra_words: [lunch, day, now]
+        audio: anong_oras_ang_almusal
+  - id: time-3
+    title: Parts of the day
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: tanghali, en: noon }
+          - { tl: mamaya, en: later }
+          - { tl: kanina, en: earlier }
+          - { tl: ngayong gabi, en: tonight }
+      - type: choice
+        prompt: "'Kita tayo mamaya' means..."
+        answer: See you later
+        distractors: [See you tomorrow, See you tonight, See you at noon]
+        audio: kita_tayo_mamaya
+        audio_text: Kita tayo mamaya.
+      - type: translate
+        prompt_tl: Kumain ako kanina.
+        answer_en: I ate earlier.
+        accept: ["I ate a while ago"]
+        extra_words: [later, tomorrow, drank]
+        audio: kumain_ako_kanina
+      - type: translate
+        prompt_en: See you tonight!
+        answer_tl: Kita tayo ngayong gabi!
+        accept: ["Magkita tayo ngayong gabi!"]
+        extra_words: [bukas, mamaya, umaga]
+        hint: '"ngayong gabi" = tonight (this evening).'
+      - type: fill_blank
+        sentence: "Kumain kami sa ___."
+        translation: "We ate at noon."
+        answer: tanghali
+        options: [tanghali, kanina, mamaya]
+      - type: listen
+        audio: kita_tayo_mamaya
+        answer_tl: Kita tayo mamaya
+        accept: ["Kita tayo mamaya!"]
+        extra_words: [bukas, kanina]
+      - type: choice
+        prompt: "'Kanina' refers to..."
+        answer: Earlier today
+        distractors: [Later today, Yesterday, Tomorrow]
+      - type: translate
+        prompt_tl: Kita tayo bukas ng umaga.
+        answer_en: See you tomorrow morning.
+        extra_words: [tonight, later, noon]
+        hint: '"bukas ng umaga" = tomorrow morning.'
+        audio: kita_tayo_bukas_ng_umaga

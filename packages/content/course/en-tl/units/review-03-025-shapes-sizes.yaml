@@ -1,0 +1,415 @@
+# Generated from 025-shapes-sizes.yaml. Review pass 3 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: shapes-sizes-review-03
+title: Shapes and sizes - Review 3
+section: foundations
+description: "Review shapes and sizes. Recommended interval: three days later."
+tip: Answer from memory before using choices or hints. This active recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: shapes-sizes-3-review-03
+    title: Shapes - Active recall
+    xp: 10
+    exercises:
+      - audio: tatsulok
+        audio_text: Tatsulok.
+        type: choice
+        prompt: Which shape has three sides?
+        answer: tatsulok
+        distractors:
+          - bilog
+          - parisukat
+          - rektanggulo
+      - type: translate
+        prompt_en: The bread is round.
+        answer_tl: Bilog ang tinapay.
+        extra_words:
+          - parisukat
+          - mesa
+          - maliit
+      - type: translate
+        prompt_tl: Rektanggulo ang pintuan.
+        answer_en: The door is a rectangle.
+        extra_words:
+          - circle
+          - window
+          - wide
+      - type: match
+        pairs:
+          - tl: bilog
+            en: circle
+          - tl: parisukat
+            en: square
+          - tl: tatsulok
+            en: triangle
+          - tl: hugis
+            en: shape
+      - audio: hugis_bilog
+        audio_text: Hugis bilog.
+        type: choice
+        prompt: "'Hugis bilog' means..."
+        answer: Round in shape
+        distractors:
+          - Square in shape
+          - Long in shape
+          - Flat in shape
+      - type: translate
+        prompt_tl: Bilog ang mesa namin.
+        answer_en: Our table is round.
+        extra_words:
+          - square
+          - small
+          - wooden
+      - type: fill_blank
+        sentence: ___ ang hugis ng bintana.
+        translation: The window is square.
+        answer: Parisukat
+        options:
+          - Parisukat
+          - Bilog
+          - Tatsulok
+      - audio: hugis_tatsulok
+        type: listen
+        answer_tl: Hugis tatsulok
+        extra_words:
+          - bilog
+          - parisukat
+  - id: shapes-sizes-4-review-03
+    title: Thick, thin, wide - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: The blanket is thick.
+        answer_tl: Makapal ang kumot.
+        extra_words:
+          - manipis
+          - kama
+          - malamig
+      - type: translate
+        prompt_tl: Masyadong makitid ang pasilyo.
+        answer_en: The hallway is too narrow.
+        extra_words:
+          - wide
+          - short
+          - dark
+      - type: match
+        pairs:
+          - tl: makapal
+            en: thick
+          - tl: manipis
+            en: thin
+          - tl: malapad
+            en: wide
+          - tl: makitid
+            en: narrow
+      - audio: makitid_ang_daan
+        audio_text: Makitid ang daan.
+        type: choice
+        prompt: "'Makitid ang daan' means..."
+        answer: The road is narrow
+        distractors:
+          - The road is wide
+          - The road is long
+          - The road is closed
+      - type: translate
+        prompt_tl: Makapal ang libro.
+        answer_en: The book is thick.
+        extra_words:
+          - thin
+          - heavy
+          - new
+      - type: fill_blank
+        sentence: ___ ang papel na ito.
+        translation: This paper is thin.
+        answer: Manipis
+        options:
+          - Manipis
+          - Makapal
+          - Malapad
+      - audio: malapad_ang_ilog
+        type: listen
+        answer_tl: Malapad ang ilog
+        extra_words:
+          - makitid
+          - daan
+      - audio: malapad
+        audio_text: Malapad.
+        type: choice
+        prompt: Which word fits a wide river?
+        answer: malapad
+        distractors:
+          - makitid
+          - manipis
+          - maikli
+  - id: shapes-sizes-5-review-03
+    title: Comparing - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Pinakamahaba ang ilog na iyon.
+        answer_en: That river is the longest.
+        extra_words:
+          - widest
+          - shortest
+          - this
+      - type: match
+        pairs:
+          - tl: mas
+            en: more
+          - tl: kaysa
+            en: than
+          - tl: pinakamalaki
+            en: biggest
+          - tl: kasing laki
+            en: as big as
+      - audio: mas_malaki_ito_kaysa_diyan
+        audio_text: Mas malaki ito kaysa diyan.
+        type: choice
+        prompt: "'Mas malaki ito kaysa diyan' means..."
+        answer: This is bigger than that
+        distractors:
+          - This is as big as that
+          - That is bigger than this
+          - This is the biggest
+      - type: translate
+        prompt_tl: Mas mataas siya kaysa sa akin.
+        answer_en: He is taller than me.
+        accept:
+          - She is taller than me
+        extra_words:
+          - shorter
+          - same
+          - brother
+      - type: fill_blank
+        sentence: ___ ang bahay nila sa buong kalye.
+        translation: Their house is the biggest on the whole street.
+        answer: Pinakamalaki
+        options:
+          - Pinakamalaki
+          - Mas malaki
+          - Kasing laki
+      - audio: mas_maliit_ito
+        type: listen
+        answer_tl: Mas maliit ito
+        extra_words:
+          - malaki
+          - kaysa
+      - audio: kasing_laki_nito_iyan
+        audio_text: Kasing laki nito iyan.
+        type: choice
+        prompt: Which says two things are equally big?
+        answer: Kasing laki nito iyan
+        distractors:
+          - Mas malaki iyan
+          - Pinakamalaki iyan
+          - Maliit iyan kaysa dito
+      - type: translate
+        prompt_en: This bag is smaller.
+        answer_tl: Mas maliit ang bag na ito.
+        extra_words:
+          - malaki
+          - mahal
+          - iyan
+  - id: shapes-sizes-6-review-03
+    title: Describing an object - Active recall
+    xp: 10
+    exercises:
+      - audio: maliit_at_bilog_na_puting_plato
+        audio_text: Maliit at bilog na puting plato.
+        type: choice
+        prompt: You describe a small round white plate. Which fits?
+        answer: Maliit at bilog na puting plato
+        distractors:
+          - Malaki at mahabang itim na plato
+          - Makapal na parisukat na plato
+          - Mataas at makitid na plato
+      - type: match
+        pairs:
+          - tl: plato
+            en: plate
+          - tl: baso
+            en: glass
+          - tl: kahon
+            en: box
+          - tl: bagay
+            en: thing
+      - type: translate
+        prompt_tl: Anong hugis ng kahon?
+        answer_en: What shape is the box?
+        extra_words:
+          - size
+          - color
+          - price
+      - type: fill_blank
+        sentence: Mataas at ___ ang baso.
+        translation: The glass is tall and narrow.
+        answer: makitid
+        options:
+          - makitid
+          - malapad
+          - mababa
+      - audio: anong_hugis_ng_kahon
+        type: listen
+        answer_tl: Anong hugis ng kahon
+        extra_words:
+          - sukat
+          - kulay
+      - type: translate
+        prompt_en: It is a big square box.
+        answer_tl: Malaki at parisukat na kahon ito.
+        extra_words:
+          - maliit
+          - bilog
+          - plato
+      - audio: anong_sukat_nito
+        audio_text: Anong sukat nito?
+        type: choice
+        prompt: Which question asks about size, not shape?
+        answer: Anong sukat nito?
+        distractors:
+          - Anong hugis nito?
+          - Anong kulay nito?
+          - Ano ito?
+      - type: translate
+        prompt_tl: Kasya ba ito sa kahon?
+        answer_en: Does this fit in the box?
+        extra_words:
+          - heavy
+          - size
+          - open
+  - id: shapes-sizes-1-review-03
+    title: Big and small - Active recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ lang ang kwarto ko.
+        translation: My room is just small.
+        answer: Maliit
+        options:
+          - Maliit
+          - Malaki
+          - Mahaba
+      - audio: malaki_ang_bahay_nila
+        type: listen
+        answer_tl: Malaki ang bahay nila
+        extra_words:
+          - maliit
+          - kwarto
+      - audio: katamtamang_sukat_po
+        audio_text: Katamtamang sukat po.
+        type: choice
+        prompt: How do you ask for a medium size?
+        answer: Katamtamang sukat po
+        distractors:
+          - Malaking sukat po
+          - Maliit na sukat po
+          - Mahabang sukat po
+      - type: translate
+        prompt_en: The bag is too small.
+        answer_tl: Masyadong maliit ang bag.
+        extra_words:
+          - malaki
+          - mahal
+          - damit
+      - type: translate
+        prompt_tl: Ano pong sukat ang meron kayo?
+        answer_en: What sizes do you have?
+        extra_words:
+          - color
+          - price
+          - want
+      - type: match
+        pairs:
+          - tl: malaki
+            en: big
+          - tl: maliit
+            en: small
+          - tl: sukat
+            en: size
+          - tl: katamtaman
+            en: medium
+      - audio: maliit
+        audio_text: Maliit.
+        type: choice
+        prompt: "'Maliit' means..."
+        answer: Small
+        distractors:
+          - Big
+          - Long
+          - Heavy
+      - type: translate
+        prompt_tl: Malaki ang bahay nila.
+        answer_en: Their house is big.
+        extra_words:
+          - small
+          - ours
+          - new
+  - id: shapes-sizes-2-review-03
+    title: Long and short - Active recall
+    xp: 10
+    exercises:
+      - audio: maikli_ang_lubid
+        type: listen
+        answer_tl: Maikli ang lubid
+        extra_words:
+          - mahaba
+          - mataas
+      - audio: mababang_mesa
+        audio_text: Mababang mesa.
+        type: choice
+        prompt: Which describes a low table?
+        answer: mababang mesa
+        distractors:
+          - mataas na mesa
+          - mahabang mesa
+          - maliit na mesa
+      - type: translate
+        prompt_en: My brother is tall.
+        answer_tl: Mataas ang kapatid ko.
+        extra_words:
+          - maliit
+          - nanay
+          - mahaba
+      - type: translate
+        prompt_tl: Maikli lang ang lakad natin.
+        answer_en: Our walk is short.
+        extra_words:
+          - long
+          - slow
+          - road
+      - type: match
+        pairs:
+          - tl: mahaba
+            en: long
+          - tl: maikli
+            en: short
+          - tl: mataas
+            en: tall
+          - tl: mababa
+            en: low
+      - audio: mataas_ang_puno
+        audio_text: Mataas ang puno.
+        type: choice
+        prompt: "'Mataas ang puno' means..."
+        answer: The tree is tall
+        distractors:
+          - The tree is short
+          - The tree is old
+          - The tree is wide
+      - type: translate
+        prompt_tl: Mahaba ang buhok niya.
+        answer_en: Her hair is long.
+        accept:
+          - His hair is long
+        extra_words:
+          - short
+          - black
+          - curly
+      - type: fill_blank
+        sentence: ___ ang biyahe papuntang Baguio.
+        translation: The trip to Baguio is long.
+        answer: Mahaba
+        options:
+          - Mahaba
+          - Maikli
+          - Mababa

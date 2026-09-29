@@ -1,0 +1,574 @@
+# Generated from 303-university-life.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: university-life-review-01
+title: University life - Review 1
+section: people-and-work
+description: "Review university life. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: university-life-1-review-01
+    title: Course and year - Recognition
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: kurso
+            en: degree program
+          - tl: unibersidad
+            en: university
+          - tl: taon
+            en: year
+      - audio: ikalawang_taon_ako_sa_inhinyeriya
+        type: translate
+        prompt_tl: Ikalawang taon ako sa inhinyeriya.
+        answer_en: I am a second year in engineering.
+        accept:
+          - I'm in my second year in engineering
+        extra_words:
+          - first
+          - teacher
+          - school
+      - type: fill_blank
+        sentence: Nag-aaral ako sa ___ ng Pilipinas.
+        translation: I study at the University of the Philippines.
+        answer: Unibersidad
+        options:
+          - Unibersidad
+          - Paaralan
+          - Opisina
+      - type: translate
+        prompt_en: I am taking nursing.
+        answer_tl: Nursing ang kurso ko.
+        accept:
+          - Kumukuha ako ng nursing
+        extra_words:
+          - taon
+          - guro
+          - klase
+      - audio: anong_kurso_mo
+        type: listen
+        answer_tl: Ano'ng kurso mo
+        accept:
+          - Ano'ng kurso mo?
+          - Ano ang kurso mo?
+        extra_words:
+          - taon
+          - saan
+      - hint: English year-level terms are common in university Taglish.
+        type: choice
+        prompt: A freshman is a...
+        answer: first year
+        distractors:
+          - second year
+          - graduating
+          - teacher
+      - hint: '"susunod na taon" = next year; note the linker "na".'
+        type: fill_blank
+        sentence: Magtatapos ako sa ___ taon.
+        translation: I will graduate next year.
+        answer: susunod na
+        options:
+          - susunod na
+          - nakaraang
+          - tuwing
+      - audio: anong_kurso_mo
+        audio_text: Ano'ng kurso mo?
+        hint: "\"Ano'ng\" is the contraction of \"ano ang\"."
+        type: choice
+        prompt: "'Ano'ng kurso mo?' asks..."
+        answer: What's your degree program?
+        distractors:
+          - What class is this?
+          - Which school are you from?
+          - What year is it?
+  - id: university-life-2-review-01
+    title: Enrollment - Recognition
+    xp: 10
+    exercises:
+      - audio: nag_enroll_ako_kahapon_pero_puno_na_ang
+        type: translate
+        prompt_tl: Nag-enroll ako kahapon pero puno na ang klase.
+        answer_en: I enrolled yesterday but the class is already full.
+        extra_words:
+          - tomorrow
+          - empty
+          - teacher
+      - type: fill_blank
+        sentence: Mahal ang ___ sa pribadong unibersidad.
+        translation: Tuition is expensive at a private university.
+        answer: matrikula
+        options:
+          - matrikula
+          - pila
+          - kurso
+      - type: translate
+        prompt_en: I will enroll tomorrow morning.
+        answer_tl: Mag-eenroll ako bukas ng umaga.
+        extra_words:
+          - kahapon
+          - pila
+          - klase
+        grading:
+          ng_nang: true
+          hyphens: true
+      - audio: nag_enroll_ako_kahapon
+        type: listen
+        answer_tl: Nag-enroll ako kahapon
+        extra_words:
+          - bukas
+          - klase
+        grading:
+          hyphens: true
+      - audio: nag_drop_ako_ng_subject
+        audio_text: Nag-drop ako ng subject.
+        type: choice
+        prompt: You drop a subject. In campus Taglish you say...
+        answer: Nag-drop ako ng subject
+        distractors:
+          - Nag-enroll ako ng subject
+          - Bumagsak ako
+          - Pumasa ako
+      - hint: '"kailangan" takes the linker "na" before a verb.'
+        type: fill_blank
+        sentence: Kailangan ko ___ pumila nang maaga.
+        translation: I need to line up early.
+        answer: na
+        options:
+          - na
+          - ng
+          - sa
+      - type: match
+        pairs:
+          - tl: mag-enroll
+            en: to enroll
+          - tl: matrikula
+            en: tuition
+          - tl: pila
+            en: line / queue
+      - audio: ang_haba_ng_pila_sa_enrollment
+        audio_text: Ang haba ng pila sa enrollment!
+        hint: '"Ang + adjective root + ng X" is the exclamation pattern: how long the line is!'
+        type: choice
+        prompt: "'Ang haba ng pila sa enrollment' means..."
+        answer: The enrollment line is so long
+        distractors:
+          - Enrollment is closed
+          - Enrollment is cheap
+          - Enrollment is tomorrow
+  - id: university-life-3-review-01
+    title: Classes and schedule - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Bakante ako ___ Biyernes ng hapon.
+        translation: I am free on Friday afternoon.
+        answer: tuwing
+        options:
+          - tuwing
+          - ng
+          - na
+      - type: translate
+        prompt_en: My schedule this semester is heavy.
+        answer_tl: Mabigat ang iskedyul ko ngayong semester.
+        extra_words:
+          - magaan
+          - klase
+          - bukas
+      - audio: wala_akong_klase_sa_hapon
+        type: listen
+        answer_tl: Wala akong klase sa hapon
+        extra_words:
+          - may
+          - umaga
+      - hint: '"cutting" = cutting class; a very common campus Taglish verb.'
+        type: choice
+        prompt: "'Nag-cutting siya kanina' means..."
+        answer: He skipped class earlier
+        distractors:
+          - He was early to class
+          - He got a haircut
+          - He passed the exam
+      - type: fill_blank
+        sentence: Kanselado ang klase kasi ___ ang prof.
+        translation: The class is cancelled because the prof is absent.
+        answer: absent
+        options:
+          - absent
+          - maaga
+          - mabait
+      - audio: wala_akong_klase_sa_hapon
+        audio_text: Wala akong klase sa hapon.
+        type: choice
+        prompt: "'Wala akong klase sa hapon' means..."
+        answer: I have no class in the afternoon
+        distractors:
+          - I have class in the afternoon
+          - My class ended early
+          - I skipped class
+      - audio: magkasunod_ang_klase_namin
+        type: translate
+        prompt_tl: Magkasunod ang klase namin kaya walang pahinga.
+        answer_en: Our classes are back to back so there is no break.
+        extra_words:
+          - morning
+          - teacher
+          - easy
+      - type: match
+        pairs:
+          - tl: iskedyul
+            en: schedule
+          - tl: pahinga
+            en: break / rest
+          - tl: bakante
+            en: free / vacant
+  - id: university-life-4-review-01
+    title: Org life - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: We are organizing an event next month.
+        answer_tl: Nag-oorganisa kami ng event sa susunod na buwan.
+        extra_words:
+          - kahapon
+          - pulong
+          - klase
+        grading:
+          ng_nang: true
+          hyphens: true
+      - audio: may_pulong_kami_ng_samahan
+        type: listen
+        answer_tl: May pulong kami ng samahan
+        extra_words:
+          - wala
+          - bukas
+        grading:
+          ng_nang: true
+      - hint: '"sobrang" + adjective is the everyday intensifier: sobrang init, sobrang sarap.'
+        type: choice
+        prompt: "'Sobrang busy ako sa org' means..."
+        answer: I am extremely busy with the org
+        distractors:
+          - I am free from the org
+          - I quit the org
+          - I like the org
+      - type: fill_blank
+        sentence: Ako ang ___ ng samahan namin.
+        translation: I am the president of our org.
+        answer: presidente
+        options:
+          - presidente
+          - kasapi
+          - pulong
+      - type: match
+        pairs:
+          - tl: samahan
+            en: organization
+          - tl: kasapi
+            en: member
+          - tl: pulong
+            en: meeting
+      - audio: sumali_ako_sa_org
+        audio_text: Sumali ako sa org.
+        type: choice
+        prompt: "'Sumali ako sa org' means..."
+        answer: I joined the org
+        distractors:
+          - I left the org
+          - I run the org
+          - I made an org
+      - audio: may_pulong_kami_ng_samahan_mamayang_gabi
+        type: translate
+        prompt_tl: May pulong kami ng samahan mamayang gabi.
+        answer_en: We have an org meeting later tonight.
+        extra_words:
+          - yesterday
+          - class
+          - teacher
+      - type: fill_blank
+        sentence: ___ ako ng dalawang org ngayong taon.
+        translation: I am a member of two orgs this year.
+        answer: Kasapi
+        options:
+          - Kasapi
+          - Pulong
+          - Bakante
+  - id: university-life-5-review-01
+    title: Thesis season - Recognition
+    xp: 10
+    exercises:
+      - audio: ipinasa_na_namin_ang_unang_kabanata
+        type: listen
+        answer_tl: Ipinasa na namin ang unang kabanata
+        extra_words:
+          - bukas
+          - tagapayo
+      - audio: puyat_ako
+        audio_text: Puyat ako.
+        type: choice
+        prompt: "'Puyat ako, tatlong araw akong hindi natulog.' The speaker is..."
+        answer: Exhausted from lack of sleep
+        distractors:
+          - Very well rested
+          - Sick with a fever
+          - On vacation
+      - hint: In object focus the doer takes "ng"; the one advised takes "ang/ako".
+        type: fill_blank
+        sentence: Pinayuhan ako ___ tagapayo ko.
+        translation: My adviser gave me advice.
+        answer: ng
+        options:
+          - ng
+          - ang
+          - sa
+        grading:
+          ng_nang: true
+      - hint: '"puyat" = sleep-deprived; "magpuyat" = to stay up late.'
+        type: choice
+        prompt: "'Nagpupuyat ako para sa thesis' means..."
+        answer: I am staying up late for the thesis
+        distractors:
+          - I am sleeping early for the thesis
+          - I finished my thesis
+          - I dropped my thesis
+      - type: match
+        pairs:
+          - tl: pananaliksik
+            en: research
+          - tl: tagapayo
+            en: adviser
+          - tl: depensa
+            en: defense
+      - audio: ipinasa_na_namin_ang_unang_kabanata_sa_tagapayo
+        type: translate
+        prompt_tl: Ipinasa na namin ang unang kabanata sa tagapayo.
+        answer_en: We already submitted the first chapter to the adviser.
+        extra_words:
+          - tomorrow
+          - teacher
+          - class
+      - type: fill_blank
+        sentence: Sa susunod na linggo ang ___ ko.
+        translation: My defense is next week.
+        answer: depensa
+        options:
+          - depensa
+          - pulong
+          - pila
+      - type: translate
+        prompt_en: I am doing research for my thesis.
+        answer_tl: Gumagawa ako ng pananaliksik para sa thesis ko.
+        extra_words:
+          - kahapon
+          - klase
+          - guro
+        grading:
+          ng_nang: true
+  - id: university-life-6-review-01
+    title: Dorms and living away - Recognition
+    xp: 10
+    exercises:
+      - hint: Here, "probinsya" refers to the speaker's home province outside the city where they study.
+        type: choice
+        prompt: "'Uuwi ako sa probinsya tuwing sembreak.' When do they go home?"
+        answer: Every semestral break
+        distractors:
+          - Every weekend
+          - Every night
+          - Never
+      - type: fill_blank
+        sentence: Namimiss ko ang luto ___ nanay ko.
+        translation: I miss my mom's cooking.
+        answer: ng
+        options:
+          - ng
+          - ang
+          - sa
+        grading:
+          ng_nang: true
+      - type: match
+        pairs:
+          - tl: dormitoryo
+            en: dormitory
+          - tl: kasama
+            en: roommate / companion
+          - tl: upa
+            en: rent
+      - audio: nakatira_ako_sa_dorm
+        audio_text: Nakatira ako sa dorm.
+        type: choice
+        prompt: "'Nakatira ako sa dorm' means..."
+        answer: I live in the dorm
+        distractors:
+          - I visit the dorm
+          - I built the dorm
+          - I left the dorm
+      - audio: mababa_ang_upa
+        type: translate
+        prompt_tl: Mababa ang upa pero maliit ang kwarto.
+        answer_en: The rent is low but the room is small.
+        extra_words:
+          - expensive
+          - big
+          - house
+      - type: fill_blank
+        sentence: Tatlo kami sa isang ___.
+        translation: There are three of us in one room.
+        answer: kwarto
+        options:
+          - kwarto
+          - upa
+          - pila
+      - type: translate
+        prompt_en: My roommate cooks every night.
+        answer_tl: Nagluluto ang kasama ko sa kwarto tuwing gabi.
+        extra_words:
+          - umaga
+          - upa
+          - dorm
+      - audio: nakatira_ako_sa_dorm
+        type: listen
+        answer_tl: Nakatira ako sa dorm
+        extra_words:
+          - bahay
+          - kwarto
+  - id: university-life-7-review-01
+    title: Money and part-time work - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Nag-ipon ako ___ pera para sa libro.
+        translation: I saved money for books.
+        answer: ng
+        options:
+          - ng
+          - ang
+          - sa
+        grading:
+          ng_nang: true
+      - audio: baon
+        audio_text: baon
+        hint: '"Baon" is anything you bring from home — money or food.'
+        type: choice
+        prompt: "'Baon' in student talk means..."
+        answer: Allowance / packed food
+        distractors:
+          - Tuition
+          - Textbook
+          - Dormitory
+      - audio: kulang_ang_baon_ko_ngayong_linggo
+        type: translate
+        prompt_tl: Kulang ang baon ko ngayong linggo.
+        answer_en: My allowance is not enough this week.
+        extra_words:
+          - enough
+          - tomorrow
+          - teacher
+      - type: match
+        pairs:
+          - tl: baon
+            en: allowance
+          - tl: iskolarship
+            en: scholarship
+          - tl: part-time
+            en: part-time job
+      - type: fill_blank
+        sentence: May ___ ako kaya libre ang matrikula ko.
+        translation: I have a scholarship so my tuition is free.
+        answer: iskolarship
+        options:
+          - iskolarship
+          - baon
+          - upa
+      - type: translate
+        prompt_en: I work part-time on weekends.
+        answer_tl: Nagtatrabaho ako part-time tuwing weekend.
+        extra_words:
+          - klase
+          - baon
+          - gabi
+      - audio: kulang_ang_baon_ko
+        type: listen
+        answer_tl: Kulang ang baon ko
+        extra_words:
+          - sobra
+          - linggo
+      - hint: '"tipid" = thrifty; "tipid mode" is everyday Taglish.'
+        type: choice
+        prompt: "'Tipid mode ako ngayon' means..."
+        answer: I'm cutting back on spending
+        distractors:
+          - I'm spending a lot
+          - I got a raise
+          - I lost my wallet
+  - id: university-life-8-review-01
+    title: Graduation - Recognition
+    xp: 15
+    exercises:
+      - audio: magtatapos_na_ako_sa_susunod_na_marso
+        type: translate
+        prompt_tl: Magtatapos na ako sa susunod na Marso.
+        answer_en: I will graduate this coming March.
+        accept:
+          - I am graduating next March
+        extra_words:
+          - yesterday
+          - class
+          - teacher
+      - hint: Reduplication of the first syllable of the root marks progressive aspect.
+        type: choice
+        prompt: "'Nagtapos' and 'nagtatapos' differ how?"
+        answer: nagtapos = graduated; nagtatapos = graduating
+        distractors:
+          - Both mean graduated
+          - Both mean will graduate
+          - nagtapos = will graduate
+      - type: match
+        pairs:
+          - tl: pagtatapos
+            en: graduation
+          - tl: diploma
+            en: diploma
+          - tl: toga
+            en: graduation gown
+      - type: fill_blank
+        sentence: Dumalo sa ___ ang buong pamilya ko.
+        translation: My whole family attended the graduation.
+        answer: pagtatapos
+        options:
+          - pagtatapos
+          - pulong
+          - klase
+      - type: translate
+        prompt_en: Thank you for everything, Mom and Dad.
+        answer_tl: Salamat sa lahat, Nanay at Tatay.
+        accept:
+          - Salamat po sa lahat, Nanay at Tatay
+        extra_words:
+          - diploma
+          - guro
+          - bukas
+      - audio: magtatapos_na_ako_sa_susunod_na_marso
+        type: listen
+        answer_tl: Magtatapos na ako sa susunod na Marso
+        extra_words:
+          - kahapon
+          - klase
+      - audio: para_sa_iyo_ito_nanay
+        audio_text: Para sa iyo ito, Nanay.
+        type: choice
+        prompt: "'Para sa iyo ito, Nanay.' means..."
+        answer: This is for you, Mom.
+        distractors:
+          - Where is Mom?
+          - Mom made this.
+          - Thank you, Mom.
+      - hint: '"kita" is a single word fusing "ko" + "ikaw" — I ... you.'
+        type: fill_blank
+        sentence: Ipinagmamalaki ___.
+        translation: I am proud of you.
+        answer: kita
+        options:
+          - kita
+          - mo
+          - niya

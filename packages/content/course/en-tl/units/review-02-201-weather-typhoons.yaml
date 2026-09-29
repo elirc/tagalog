@@ -1,0 +1,612 @@
+# Generated from 201-weather-typhoons.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: weather-typhoons-review-02
+title: Typhoons & storms - Review 2
+section: out-and-about
+description: "Review typhoons & storms. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: weather-typhoons-2-review-02
+    title: Storm signals - Guided recall
+    xp: 10
+    exercises:
+      - audio: nakataas_ang_signal_number_dalawa_dito
+        type: translate
+        prompt_tl: Nakataas ang signal number dalawa dito.
+        answer_en: Signal number two is raised here.
+        accept:
+          - We are under signal number two
+        extra_words:
+          - three
+          - tomorrow
+          - gone
+      - type: match
+        pairs:
+          - tl: babala
+            en: warning
+          - tl: senyales
+            en: signal
+          - tl: ulat panahon
+            en: weather report
+      - audio: signal_number_tatlo
+        audio_text: Signal number tatlo.
+        hint: Signals run 1 to 5 — the higher the number, the stronger the winds.
+        type: choice
+        prompt: "'Signal number tatlo' means the storm is..."
+        answer: Strong and dangerous
+        distractors:
+          - Over
+          - Very far away
+          - Only a light drizzle
+      - type: fill_blank
+        sentence: ___ sa lupa ang bagyo bukas ng hapon.
+        translation: The typhoon will make landfall tomorrow afternoon.
+        answer: Tatama
+        options:
+          - Tatama
+          - Aalis
+          - Matatapos
+        grading:
+          ng_nang: true
+      - audio: malapit_na_ang_bagyo
+        audio_text: Malapit na ang bagyo.
+        type: choice
+        prompt: "'Malapit na ang bagyo' means..."
+        answer: The typhoon is near now
+        distractors:
+          - The typhoon passed
+          - The typhoon is weak
+          - There is no typhoon
+      - audio: mag_ingat_kayo_diyan
+        type: listen
+        answer_tl: Mag-ingat kayo diyan
+        accept:
+          - Mag-ingat kayo diyan.
+        extra_words:
+          - bukas
+          - tayo
+        grading:
+          hyphens: true
+      - hint: "\"tayo\" = let's (you and me)."
+        type: translate
+        prompt_en: Let's watch the weather report.
+        answer_tl: Manood tayo ng ulat panahon.
+        extra_words:
+          - babala
+          - bukas
+          - bagyo
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: May ___ ang PAGASA tungkol sa bagyo.
+        translation: PAGASA has a warning about the typhoon.
+        answer: babala
+        options:
+          - babala
+          - handaan
+          - regalo
+  - id: weather-typhoons-3-review-02
+    title: Floods - Guided recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Lubog sa ___ ang mga sasakyan.
+        translation: The vehicles are submerged in water.
+        answer: tubig
+        options:
+          - tubig
+          - hangin
+          - araw
+      - audio: hanggang_tuhod_ang_baha_sa_kalye
+        hint: '"hanggang" = up to — hanggang tuhod, hanggang baywang.'
+        type: translate
+        prompt_tl: Hanggang tuhod ang baha sa kalye.
+        answer_en: The flood on the street is knee-deep.
+        accept:
+          - The flood is knee-deep on the street
+        extra_words:
+          - waist
+          - dry
+          - river
+      - audio: bumaha_sa_amin_kagabi
+        audio_text: Bumaha sa amin kagabi.
+        type: choice
+        prompt: "'Bumaha sa amin kagabi' means..."
+        answer: It flooded at our place last night
+        distractors:
+          - It rained a little last night
+          - Our house burned down
+          - The water was cut last night
+      - type: match
+        pairs:
+          - tl: baha
+            en: flood
+          - tl: bumaha
+            en: to flood
+          - tl: lubog
+            en: submerged
+      - type: fill_blank
+        sentence: Hindi ako makakauwi kasi ___ ang daan.
+        translation: I can't get home because the road is flooded.
+        answer: baha
+        options:
+          - baha
+          - bukas
+          - tuyo
+      - audio: nabahaan_kami
+        audio_text: Nabahaan kami.
+        hint: The na- -an form presents the group as affected by the flooding.
+        type: choice
+        prompt: Your neighbour says 'Nabahaan kami.' What happened?
+        answer: Their home got flooded
+        distractors:
+          - They went swimming
+          - They lost power
+          - Their roof blew off
+      - audio: baha_na_sa_labas
+        type: listen
+        answer_tl: Baha na sa labas
+        accept:
+          - Baha na sa labas.
+        extra_words:
+          - loob
+          - wala
+      - hint: The repeated syllable in bumabaha marks a habit, not one event.
+        type: translate
+        prompt_en: Our street floods every typhoon.
+        answer_tl: Bumabaha sa kalye namin tuwing may bagyo.
+        extra_words:
+          - bumaha
+          - minsan
+          - tubig
+  - id: weather-typhoons-4-review-02
+    title: No classes today - Guided recall
+    xp: 10
+    exercises:
+      - hint: '"dahil sa" + noun = because of.'
+        type: translate
+        prompt_en: There are no classes because of the typhoon.
+        answer_tl: Walang klase dahil sa bagyo.
+        extra_words:
+          - pasok
+          - ulan
+          - mayroon
+      - type: fill_blank
+        sentence: May ___ ang mayor kaninang umaga.
+        translation: The mayor made an announcement this morning.
+        answer: anunsyo
+        options:
+          - anunsyo
+          - bagyo
+          - klase
+      - audio: suspendido_ang_klase_sa_buong_lungsod
+        type: translate
+        prompt_tl: Suspendido ang klase sa buong lungsod.
+        answer_en: Classes are suspended in the whole city.
+        accept:
+          - Class is suspended in the entire city
+        extra_words:
+          - office
+          - open
+          - tomorrow
+      - type: match
+        pairs:
+          - tl: suspendido
+            en: suspended
+          - tl: pasok
+            en: attendance / going in
+          - tl: anunsyo
+            en: announcement
+      - audio: walang_pasok_bukas
+        audio_text: Walang pasok bukas.
+        type: choice
+        prompt: "'Walang pasok bukas' means..."
+        answer: No school or work tomorrow
+        distractors:
+          - Come in early tomorrow
+          - The gate is closed forever
+          - There is a test tomorrow
+      - type: fill_blank
+        sentence: ___ pasok sa lahat ng paaralan ngayon.
+        translation: Classes are suspended at all schools today.
+        answer: Walang
+        options:
+          - Walang
+          - Maraming
+          - Maganda
+        grading:
+          ng_nang: true
+      - hint: Office Taglish drops the English phrase straight into a Tagalog frame.
+        type: choice
+        prompt: A workmate texts 'Work from home tayo bukas.' You should...
+        answer: Stay home and work
+        distractors:
+          - Go to the office early
+          - Take the day off completely
+          - Meet at a cafe
+      - audio: suspendido_ang_pasok
+        type: listen
+        answer_tl: Suspendido ang pasok
+        accept:
+          - Suspendido ang pasok.
+        extra_words:
+          - klase
+          - bukas
+  - id: weather-typhoons-5-review-02
+    title: Getting ready - Guided recall
+    xp: 10
+    exercises:
+      - audio: wala_na_kaming_tubig
+        type: listen
+        answer_tl: Wala na kaming tubig
+        accept:
+          - Wala na kaming tubig.
+        extra_words:
+          - marami
+          - pagkain
+        grading:
+          ng_nang: true
+      - hint: "Taglish verbs take Tagalog affixes: i-charge, nag-charge, na-charge."
+        type: translate
+        prompt_en: Charge your phone before the storm.
+        answer_tl: I-charge mo ang telepono bago ang bagyo.
+        extra_words:
+          - pagkatapos
+          - tubig
+          - kandila
+      - type: fill_blank
+        sentence: ___ na kami sa bagyo.
+        translation: We are ready for the typhoon.
+        answer: Handa
+        options:
+          - Handa
+          - Takot
+          - Pagod
+      - audio: bumili_ako_ng_kandila_at_baterya
+        type: translate
+        prompt_tl: Bumili ako ng kandila at baterya.
+        answer_en: I bought candles and batteries.
+        accept:
+          - I bought a candle and a battery
+        extra_words:
+          - sold
+          - rice
+          - tomorrow
+        grading:
+          ng_nang: true
+      - audio: mag_imbak_tayo_ng_tubig
+        audio_text: Mag-imbak tayo ng tubig.
+        hint: '"imbak" = a stored supply.'
+        type: choice
+        prompt: "'Mag-imbak tayo ng tubig' means..."
+        answer: Let's stock up on water
+        distractors:
+          - Let's drink water
+          - Let's boil water
+          - Let's throw the water out
+      - type: match
+        pairs:
+          - tl: kandila
+            en: candle
+          - tl: baterya
+            en: battery
+          - tl: handa
+            en: ready / prepared
+      - type: fill_blank
+        sentence: Mag-imbak tayo ng ___ at pagkain.
+        translation: Let's stock up on water and food.
+        answer: tubig
+        options:
+          - tubig
+          - kandila
+          - damit
+        grading:
+          ng_nang: true
+      - audio: punuin_mo_ang_mga_timba
+        audio_text: Punuin mo ang mga timba.
+        type: choice
+        prompt: "'Punuin mo ang mga timba' asks you to..."
+        answer: Fill the buckets
+        distractors:
+          - Empty the buckets
+          - Buy new buckets
+          - Wash the buckets
+  - id: weather-typhoons-6-review-02
+    title: During the storm - Guided recall
+    xp: 10
+    exercises:
+      - audio: lumilipad_ang_bubong_ng_kapitbahay
+        audio_text: Lumilipad ang bubong ng kapitbahay.
+        type: choice
+        prompt: "'Lumilipad ang bubong ng kapitbahay' means..."
+        answer: The neighbour's roof is flying off
+        distractors:
+          - The neighbour is painting the roof
+          - A bird landed on the roof
+          - The neighbour is on the roof
+      - audio: brownout_kami_dito
+        type: listen
+        answer_tl: Brownout kami dito
+        accept:
+          - Brownout kami dito.
+        extra_words:
+          - baha
+          - doon
+      - hint: '"Huwag" is the negative command — never "hindi" for orders.'
+        type: translate
+        prompt_en: Don't go outside, the wind is strong.
+        answer_tl: Huwag kang lumabas, malakas ang hangin.
+        extra_words:
+          - pumasok
+          - mahina
+          - ulan
+      - type: fill_blank
+        sentence: Natakot ang bata sa malakas na ___.
+        translation: The child got scared by the loud thunder.
+        answer: kulog
+        options:
+          - kulog
+          - kidlat
+          - hangin
+        grading:
+          ng_nang: true
+      - audio: putol_ang_kuryente_mula_kagabi
+        type: translate
+        prompt_tl: Putol ang kuryente mula kagabi.
+        answer_en: The power has been cut since last night.
+        accept:
+          - The electricity is out since last night
+        extra_words:
+          - water
+          - morning
+          - back
+      - type: match
+        pairs:
+          - tl: kidlat
+            en: lightning
+          - tl: kulog
+            en: thunder
+          - tl: kuryente
+            en: electricity
+      - hint: In Philippine English, "brownout" commonly refers to a power outage.
+        type: choice
+        prompt: "'Brownout' in the Philippines means..."
+        answer: A power outage
+        distractors:
+          - A dust storm
+          - A dark sky
+          - A traffic jam
+      - type: fill_blank
+        sentence: Nasira ang ___ namin dahil sa hangin.
+        translation: Our roof was damaged by the wind.
+        answer: bubong
+        options:
+          - bubong
+          - kandila
+          - tubig
+  - id: weather-typhoons-7-review-02
+    title: Are you safe? - Guided recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Ingat kayo, ___ pa ang bagyo.
+        translation: Take care, the typhoon is still strong.
+        answer: malakas
+        options:
+          - malakas
+          - mahina
+          - tapos
+      - audio: nasa_evacuation_center_kami
+        audio_text: Nasa evacuation center kami.
+        type: choice
+        prompt: Someone texts 'Nasa evacuation center kami.' They are...
+        answer: Sheltering with other evacuees
+        distractors:
+          - At the mall
+          - On vacation
+          - At the hospital
+      - audio: okay_lang_kami_dito
+        type: listen
+        answer_tl: Okay lang kami dito
+        accept:
+          - Okay lang kami dito.
+        extra_words:
+          - hindi
+          - doon
+      - type: translate
+        prompt_en: Take care, the road is dangerous.
+        answer_tl: Mag-ingat ka, delikado ang daan.
+        extra_words:
+          - ligtas
+          - bahay
+          - tubig
+        grading:
+          hyphens: true
+      - type: fill_blank
+        sentence: Masyadong ___ lumabas ngayon.
+        translation: It's too dangerous to go out now.
+        answer: delikado
+        options:
+          - delikado
+          - ligtas
+          - madali
+      - audio: ligtas_kami_huwag_kang_mag_alala
+        type: translate
+        prompt_tl: Ligtas kami, huwag kang mag-alala.
+        answer_en: We are safe, don't worry.
+        accept:
+          - We're safe, don't worry
+        extra_words:
+          - dangerous
+          - come
+          - tomorrow
+      - audio: ligtas_ba_kayo_diyan
+        audio_text: Ligtas ba kayo diyan?
+        hint: "\"diyan\" = there, near the person you're talking to."
+        type: choice
+        prompt: "'Ligtas ba kayo diyan?' asks..."
+        answer: Are you all safe over there?
+        distractors:
+          - Are you coming here?
+          - Did you eat there?
+          - Is it raining there?
+      - type: match
+        pairs:
+          - tl: ligtas
+            en: safe
+          - tl: delikado
+            en: dangerous
+          - tl: mag-ingat
+            en: take care
+  - id: weather-typhoons-8-review-02
+    title: After the storm - Guided recall
+    xp: 15
+    exercises:
+      - type: match
+        pairs:
+          - tl: pinsala
+            en: damage
+          - tl: lumikas
+            en: to evacuate
+          - tl: tulong
+            en: help / aid
+      - audio: salamat_sa_lahat_ng_tumulong_sa_amin
+        type: translate
+        prompt_tl: Salamat sa lahat ng tumulong sa amin.
+        answer_en: Thank you to everyone who helped us.
+        accept:
+          - Thanks to all who helped us
+        extra_words:
+          - sorry
+          - storm
+          - tomorrow
+      - hint: From "bayani" (hero); a familiar image shows neighbors carrying a house together.
+        type: choice
+        prompt: "'Bayanihan' after a typhoon refers to..."
+        answer: Neighbours pitching in to help each other
+        distractors:
+          - A government fine
+          - A weather bulletin
+          - A type of storm
+      - audio: naglilinis_kami_ngayon
+        type: listen
+        answer_tl: Naglilinis kami ngayon
+        accept:
+          - Naglilinis kami ngayon.
+        extra_words:
+          - bukas
+          - sila
+      - hint: '"nawalan ng" = lost / was deprived of.'
+        type: translate
+        prompt_en: Many families lost their homes.
+        answer_tl: Maraming pamilya ang nawalan ng bahay.
+        extra_words:
+          - kaunti
+          - bumili
+          - tubig
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Dumating ang ___ mula sa gobyerno kahapon.
+        translation: The aid from the government arrived yesterday.
+        answer: tulong
+        options:
+          - tulong
+          - pinsala
+          - bagyo
+      - audio: lumikas_kami_bago_dumating_ang_bagyo
+        hint: '"bago" + verb = before doing something.'
+        type: translate
+        prompt_tl: Lumikas kami bago dumating ang bagyo.
+        answer_en: We evacuated before the typhoon arrived.
+        accept:
+          - We evacuated before the typhoon came
+        extra_words:
+          - after
+          - stayed
+          - flooded
+      - audio: malaki_ang_pinsala_sa_bukid
+        audio_text: Malaki ang pinsala sa bukid.
+        type: choice
+        prompt: "'Malaki ang pinsala sa bukid' means..."
+        answer: The damage to the farm is heavy
+        distractors:
+          - The farm is big
+          - The farm was sold
+          - The harvest was good
+  - id: weather-typhoons-1-review-02
+    title: Typhoon season - Guided recall
+    xp: 10
+    exercises:
+      - audio: tag_ulan_na_naman
+        audio_text: Tag-ulan na naman.
+        hint: '"tag-" builds season words: tag-ulan, tag-init, tag-lamig.'
+        type: choice
+        prompt: "'Tag-ulan na naman' means..."
+        answer: It's the rainy season again
+        distractors:
+          - The rain stopped
+          - It rained all night
+          - Summer is here again
+      - type: match
+        pairs:
+          - tl: bagyo
+            en: typhoon
+          - tl: tag-ulan
+            en: rainy season
+          - tl: habagat
+            en: southwest monsoon
+      - audio: malakas_ang_ulan_kagabi
+        type: fill_blank
+        sentence: Malakas ang ___ kagabi.
+        translation: The rain was heavy last night.
+        answer: ulan
+        options:
+          - ulan
+          - araw
+          - buwan
+      - hint: The name is also the word "pag-asa" — hope.
+        type: choice
+        prompt: PAGASA is the agency that...
+        answer: Forecasts the weather and typhoons
+        distractors:
+          - Runs the buses
+          - Handles passports
+          - Delivers the mail
+      - audio: malakas_ang_hangin
+        type: listen
+        answer_tl: Malakas ang hangin
+        accept:
+          - Malakas ang hangin.
+        extra_words:
+          - mahina
+          - ulan
+      - hint: '"na" here means "already" — the season has arrived.'
+        type: translate
+        prompt_en: It is the rainy season now.
+        answer_tl: Tag-ulan na ngayon.
+        extra_words:
+          - tag-init
+          - bukas
+          - bagyo
+      - type: fill_blank
+        sentence: Papasok ang ___ bukas ng gabi.
+        translation: The typhoon will come in tomorrow night.
+        answer: bagyo
+        options:
+          - bagyo
+          - araw
+          - hangin
+        grading:
+          ng_nang: true
+      - audio: maraming_bagyo_tuwing_setyembre
+        type: translate
+        prompt_tl: Maraming bagyo tuwing Setyembre.
+        answer_en: There are many typhoons every September.
+        accept:
+          - There are a lot of typhoons every September
+        extra_words:
+          - summer
+          - sunny
+          - rarely

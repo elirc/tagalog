@@ -1,0 +1,409 @@
+# Generated from 145-buying-on-credit.yaml. Review pass 4 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: buying-on-credit-review-04
+title: Buying on credit - Review 4
+section: everyday
+description: "Review buying on credit. Recommended interval: one week later."
+tip: Answer from memory before using choices or hints. This mixed retrieval pass changes the exercise order
+  between reviews.
+lessons:
+  - id: buying-on-credit-4-review-04
+    title: Installments - Mixed retrieval
+    xp: 15
+    exercises:
+      - audio: hulugan_po_sana
+        type: listen
+        answer_tl: Hulugan po sana
+        extra_words:
+          - buo
+          - bayad
+      - audio: magkano_po_ang_buwanang_hulog
+        audio_text: Magkano po ang buwanang hulog?
+        type: choice
+        prompt: How do you ask about the monthly amount?
+        answer: Magkano po ang buwanang hulog
+        distractors:
+          - Kailan po kayo sarado
+          - Sino po ang may-ari
+          - Saan po ang tindahan
+      - type: fill_blank
+        sentence: May ___ po ba ang hulugan?
+        translation: Does the installment plan have interest?
+        answer: interes
+        options:
+          - interes
+          - sukli
+          - tawad
+      - type: translate
+        prompt_en: I'll pay it over six months.
+        answer_tl: Hulugan ko po sa loob ng anim na buwan.
+        extra_words:
+          - taon
+          - isang
+          - wala
+      - type: translate
+        prompt_tl: Magkano po ang paunang bayad?
+        answer_en: How much is the down payment?
+        extra_words:
+          - monthly
+          - total
+          - interest
+      - audio: hulugan
+        audio_text: Hulugan.
+        type: choice
+        prompt: "'Hulugan' means..."
+        answer: Paying in installments
+        distractors:
+          - Paying in full
+          - Paying nothing
+          - Paying in advance
+      - type: match
+        pairs:
+          - tl: hulugan
+            en: installment plan
+          - tl: paunang bayad
+            en: down payment
+          - tl: buwanang hulog
+            en: monthly payment
+          - tl: interes
+            en: interest
+      - type: translate
+        prompt_tl: Mas mahal ang hulugan kaysa cash.
+        answer_en: Installments cost more than paying cash.
+        extra_words:
+          - cheaper
+          - month
+          - store
+  - id: buying-on-credit-5-review-04
+    title: Settling the debt - Mixed retrieval
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_tl: Magaan ang pakiramdam kapag walang utang.
+        answer_en: It feels light when you have no debt.
+        extra_words:
+          - heavy
+          - money
+          - store
+      - audio: bayad_na_po_lahat
+        type: listen
+        answer_tl: Bayad na po lahat
+        extra_words:
+          - utang
+          - kulang
+      - type: choice
+        prompt: How do you ask for proof of payment?
+        answer: Puwede po bang pirmahan ninyo na bayad na
+        distractors:
+          - Puwede po bang dagdagan pa
+          - Puwede po bang palista ulit
+          - Puwede po bang bukas na lang
+      - type: fill_blank
+        sentence: ___ na po ang lista ko, salamat.
+        translation: My tab is clear now, thank you.
+        answer: Malinis
+        options:
+          - Malinis
+          - Marumi
+          - Malaki
+      - type: translate
+        prompt_en: Here's the full payment for my tab.
+        answer_tl: Heto po ang buong bayad sa lista ko.
+        extra_words:
+          - kalahati
+          - bukas
+          - utang
+      - type: translate
+        prompt_tl: Pakibura na po sa listahan.
+        answer_en: Please cross it off the list.
+        extra_words:
+          - add
+          - store
+          - tomorrow
+      - type: match
+        pairs:
+          - tl: bayaran
+            en: to pay off
+          - tl: burahin
+            en: to erase
+          - tl: malinis
+            en: clear
+          - tl: resibo
+            en: receipt
+      - audio: bayad_na_po_ang_lista_ko
+        audio_text: Bayad na po ang lista ko.
+        type: choice
+        prompt: "'Bayad na po ang lista ko' means..."
+        answer: My tab is paid off
+        distractors:
+          - My tab is growing
+          - I want to buy more
+          - I lost the notebook
+  - id: buying-on-credit-6-review-04
+    title: Credit habits - Mixed retrieval
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_tl: Madalas ka bang nagpapalista?
+        answer_en: Do you often buy on tab?
+        extra_words:
+          - never
+          - store
+          - pay
+      - type: translate
+        prompt_tl: Ang tiwala ay mas mahalaga kaysa sa pera.
+        answer_en: Trust matters more than money.
+        extra_words:
+          - cheaper
+          - store
+          - debt
+      - type: choice
+        prompt: How do you say the store trusts you because you always pay?
+        answer: Tiwala sa akin ang tindahan kasi lagi akong nagbabayad
+        distractors:
+          - Ayaw na akong palistahin ng tindahan
+          - Wala akong binibili sa tindahan
+          - Bagong suki lang ako sa tindahan
+      - audio: bihira_lang_ako_magpalista
+        type: listen
+        answer_tl: Bihira lang ako magpalista
+        extra_words:
+          - madalas
+          - tindahan
+      - type: match
+        pairs:
+          - tl: emergency
+            en: emergency
+          - tl: madalas
+            en: often
+          - tl: bihira
+            en: rarely
+          - tl: tiwala
+            en: trust
+      - type: fill_blank
+        sentence: Mas maganda kung ___ ang bayad.
+        translation: It's better if the payment is cash.
+        answer: cash
+        options:
+          - cash
+          - hulugan
+          - lista
+      - type: translate
+        prompt_en: I only use the tab in an emergency.
+        answer_tl: Kapag emergency lang ako nagpapalista.
+        extra_words:
+          - palagi
+          - bumibili
+          - mahal
+      - audio: huwag_mo_nang_palakihin_ang_lista_mo
+        audio_text: Huwag mo nang palakihin ang lista mo.
+        type: choice
+        prompt: A neighbor says "Huwag mo nang palakihin ang lista mo." She means...
+        answer: Don't let your tab grow bigger
+        distractors:
+          - Buy more from the store
+          - Pay next year
+          - Open a new tab elsewhere
+  - id: buying-on-credit-1-review-04
+    title: The sari-sari store tab - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: May lista pa ako sa tindahan.
+        answer_en: I still have a tab at the store.
+        extra_words:
+          - none
+          - market
+          - paid
+      - audio: sari_sari_store
+        audio_text: Sari-sari store.
+        type: choice
+        prompt: "'Sari-sari store' is..."
+        answer: A small neighborhood shop
+        distractors:
+          - A supermarket
+          - A restaurant
+          - A bank branch
+      - audio: palista_na_lang_po
+        audio_text: Palista na lang po.
+        type: choice
+        prompt: "'Palista na lang po' means..."
+        answer: Please put it on my tab
+        distractors:
+          - Please write me a receipt
+          - I'll pay cash
+          - Please wrap it up
+      - type: match
+        pairs:
+          - tl: lista
+            en: tab
+          - tl: tindahan
+            en: store
+          - tl: utang
+            en: debt
+          - tl: bayad
+            en: payment
+      - type: translate
+        prompt_en: I'll pay on payday.
+        answer_tl: Sa sahod ko na po magbabayad.
+        extra_words:
+          - ngayon
+          - wala
+          - bukas
+      - audio: bawal_umutang_dito
+        audio_text: Bawal umutang dito.
+        type: choice
+        prompt: "'Bawal umutang dito' means..."
+        answer: No credit allowed here
+        distractors:
+          - Credit is welcome here
+          - The store is closed
+          - Prices are fixed
+      - audio: palista_po_muna
+        type: listen
+        answer_tl: Palista po muna
+        extra_words:
+          - bayad
+          - salamat
+      - type: fill_blank
+        sentence: Isulat mo po sa ___ ang bili ko.
+        translation: Please write my purchase in the notebook.
+        answer: notebook
+        options:
+          - notebook
+          - mangkok
+          - supot
+  - id: buying-on-credit-2-review-04
+    title: Asking for credit - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Suki naman po ako dito, ___ na lang po.
+        translation: I'm a regular here, just put it on my tab.
+        answer: palista
+        options:
+          - palista
+          - pabayad
+          - pabili
+      - type: translate
+        prompt_en: I'll settle it on Friday.
+        answer_tl: Babayaran ko po sa Biyernes.
+        extra_words:
+          - Lunes
+          - hihiramin
+          - wala
+      - type: translate
+        prompt_tl: Kapos lang po ako ngayon.
+        answer_en: I'm just short on cash right now.
+        extra_words:
+          - rich
+          - tomorrow
+          - store
+      - audio: puwede_po_bang_palista_muna
+        audio_text: Puwede po bang palista muna?
+        type: choice
+        prompt: How do you ask if credit is possible?
+        answer: Puwede po bang palista muna
+        distractors:
+          - Magkano po lahat
+          - Sarado na po ba kayo
+          - Saan po ang palengke
+      - type: match
+        pairs:
+          - tl: puwede po ba
+            en: is it allowed
+          - tl: sa susunod
+            en: next time
+          - tl: kapos
+            en: short on cash
+          - tl: suki
+            en: regular customer
+      - type: translate
+        prompt_tl: Hindi po ako nagpapalista nang matagal.
+        answer_en: I don't leave a tab unpaid for long.
+        extra_words:
+          - always
+          - store
+          - cheap
+      - audio: kapos_lang_po_ako_ngayon
+        type: listen
+        answer_tl: Kapos lang po ako ngayon
+        extra_words:
+          - bayad
+          - bukas
+      - audio: sige_pero_bayaran_mo_agad
+        audio_text: Sige, pero bayaran mo agad.
+        type: choice
+        prompt: The storekeeper says "Sige, pero bayaran mo agad." She means...
+        answer: Alright, but pay it soon
+        distractors:
+          - No, I can't allow it
+          - You already paid
+          - Come back tomorrow
+  - id: buying-on-credit-3-review-04
+    title: How much do I owe - Mixed retrieval
+    xp: 10
+    exercises:
+      - audio: pakita_po_ninyo_ang_listahan
+        audio_text: Pakita po ninyo ang listahan.
+        type: choice
+        prompt: How do you ask to see the record?
+        answer: Pakita po ninyo ang listahan
+        distractors:
+          - Pakibalot po ninyo ito
+          - Pakidagdagan po ninyo
+          - Pakitawag po ninyo siya
+      - type: fill_blank
+        sentence: Limang daan pa po ang ___.
+        translation: Five hundred is still remaining.
+        answer: natitira
+        options:
+          - natitira
+          - naibayad
+          - nawala
+      - type: translate
+        prompt_en: I already paid three hundred.
+        answer_tl: Tatlong daan na po ang naibayad ko.
+        extra_words:
+          - kulang
+          - bukas
+          - wala
+      - type: translate
+        prompt_tl: Walong daan na po ang kabuuan.
+        answer_en: The total is eight hundred now.
+        extra_words:
+          - half
+          - store
+          - tomorrow
+      - audio: magkano_na_po_ang_lista_ko
+        audio_text: Magkano na po ang lista ko?
+        type: choice
+        prompt: "'Magkano na po ang lista ko?' asks..."
+        answer: How much is my tab now
+        distractors:
+          - When does the store close
+          - Where is my receipt
+          - How much is the rice
+      - type: match
+        pairs:
+          - tl: kabuuan
+            en: total
+          - tl: natitira
+            en: remaining
+          - tl: naibayad
+            en: already paid
+          - tl: kulang
+            en: still short
+      - type: translate
+        prompt_tl: Tingnan natin kung tama ang bilang.
+        answer_en: Let's check if the count is right.
+        extra_words:
+          - wrong
+          - store
+          - money
+      - audio: magkano_na_po_lahat
+        type: listen
+        answer_tl: Magkano na po lahat
+        extra_words:
+          - bayad
+          - lista

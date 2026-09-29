@@ -1,0 +1,453 @@
+# Generated from 424-locatives-dito-diyan-doon.yaml. Review pass 9 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: locatives-dito-diyan-doon-review-09
+title: Dito, diyan, doon - Review 9
+section: grammar-core
+description: "Review dito, diyan, doon. Recommended interval: at the mastery checkpoint."
+tip: Answer from memory before using choices or hints. This mastery check pass changes the exercise order
+  between reviews.
+lessons:
+  - id: locatives-dito-diyan-doon-2-review-09
+    title: nasa and nandito - Mastery check
+    xp: 10
+    exercises:
+      - audio: nasa_opisina_siya_ngayon
+        type: translate
+        prompt_tl: Nasa opisina siya ngayon.
+        answer_en: He is at the office right now.
+        extra_words:
+          - home
+          - yesterday
+          - market
+      - type: fill_blank
+        sentence: ___ mesa ang susi mo.
+        translation: Your key is on the table.
+        answer: Nasa
+        options:
+          - Nasa
+          - Ang
+          - Ng
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: We are already here.
+        answer_tl: Nandito na kami.
+        extra_words:
+          - doon
+          - ng
+          - bahay
+        grading:
+          ng_nang: true
+      - audio: nasa_opisina_siya_ngayon
+        type: listen
+        answer_tl: Nasa opisina siya ngayon
+        extra_words:
+          - bahay
+          - nandito
+      - type: choice
+        prompt: Before a personal name, 'nasa' becomes...
+        answer: nasa kay
+        distractors:
+          - nasa ni
+          - nasa si
+          - nasa ang
+      - type: fill_blank
+        sentence: ___ pa ba kayo sa bahay?
+        translation: Are you still at home?
+        answer: Nasa
+        options:
+          - Nasa
+          - Nandito
+          - Ang
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: "'Nasa' is best understood as..."
+        answer: is located at — na plus sa
+        distractors:
+          - a past marker
+          - a plural marker
+          - a question word
+      - type: match
+        pairs:
+          - tl: Nandito ako.
+            en: I am here.
+          - tl: Nandiyan ka.
+            en: You are there.
+          - tl: Nandoon sila.
+            en: They are over there.
+          - tl: Nasa bahay siya.
+            en: She is at home.
+  - id: locatives-dito-diyan-doon-1-review-09
+    title: Here, there, over there - Mastery check
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: You are telling someone to come to where you are. Say...
+        answer: Halika dito.
+        distractors:
+          - Halika diyan.
+          - Halika doon.
+          - Halika saan.
+      - audio: nandito_ako_sa_labas_ng_tindahan
+        type: translate
+        prompt_tl: Nandito ako sa labas ng tindahan.
+        answer_en: I am here outside the store.
+        extra_words:
+          - inside
+          - tomorrow
+          - market
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Ilagay mo ___ ang bag mo.
+        translation: Put your bag here.
+        answer: dito
+        options:
+          - dito
+          - diyan
+          - doon
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: They live over there.
+        answer_tl: Nakatira sila doon.
+        extra_words:
+          - dito
+          - ng
+          - bahay
+        grading:
+          ng_nang: true
+      - audio: nandito_ako_sa_labas_ng_tindahan
+        type: listen
+        answer_tl: Nandito ako sa labas ng tindahan
+        extra_words:
+          - loob
+          - doon
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: Which matches 'iyan'?
+        answer: diyan
+        distractors:
+          - dito
+          - doon
+          - nito
+      - type: fill_blank
+        sentence: Ano ang ginagawa mo ___?
+        translation: What are you doing there?
+        answer: diyan
+        options:
+          - diyan
+          - dito
+          - doon
+        grading:
+          ng_nang: true
+      - type: match
+        pairs:
+          - tl: dito
+            en: here (by me)
+          - tl: diyan
+            en: there (by you)
+          - tl: doon
+            en: over there
+          - tl: saan
+            en: where
+  - id: locatives-dito-diyan-doon-6-review-09
+    title: Meeting up - Mastery check
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'sa may bangko' means..."
+        answer: around by the bank
+        distractors:
+          - inside the bank
+          - far from the bank
+          - at the bank's owner
+      - type: fill_blank
+        sentence: Nasa ___ ako ng simbahan, dito ka na lang.
+        translation: I am in front of the church, just come here.
+        answer: harap
+        options:
+          - harap
+          - ilalim
+          - gitna
+        grading:
+          ng_nang: true
+      - audio: nasaan_ka_na
+        audio_text: Nasaan ka na?
+        type: choice
+        prompt: A friend texts 'Nasaan ka na?' They are asking...
+        answer: Where are you now?
+        distractors:
+          - Who are you with?
+          - When are you coming?
+          - What are you doing?
+      - type: translate
+        prompt_en: I am on my way, I am near already.
+        answer_tl: Papunta na ako, malapit na ako.
+        extra_words:
+          - malayo
+          - ng
+          - bukas
+        grading:
+          ng_nang: true
+      - type: match
+        pairs:
+          - tl: Nasaan ka na?
+            en: Where are you now?
+          - tl: Papunta na ako.
+            en: I am on my way.
+          - tl: Nandito na ako sa labas.
+            en: I am here outside already.
+          - tl: Sandali lang.
+            en: Just a moment.
+      - type: fill_blank
+        sentence: ___ na ako sa harap ng mall.
+        translation: I am already here in front of the mall.
+        answer: Nandito
+        options:
+          - Nandito
+          - Nandoon
+          - Doon
+        grading:
+          ng_nang: true
+      - audio: maghintay_ka_doon_sa_may_bangko
+        type: translate
+        prompt_tl: Maghintay ka doon sa may bangko, susunduin kita.
+        answer_en: Wait over there by the bank, I will pick you up.
+        extra_words:
+          - store
+          - tomorrow
+          - walked
+        grading:
+          ng_nang: true
+      - audio: nasaan_ka_na
+        type: listen
+        answer_tl: Nasaan ka na
+        extra_words:
+          - papunta
+          - malapit
+  - id: locatives-dito-diyan-doon-5-review-09
+    title: Mixed practice - Mastery check
+    xp: 10
+    exercises:
+      - audio: galing_kami_sa_palengke
+        type: listen
+        answer_tl: Galing kami sa palengke
+        extra_words:
+          - simbahan
+          - pupunta
+      - type: choice
+        prompt: "'Nandiyan' is used when the thing is..."
+        answer: near the person you are talking to
+        distractors:
+          - near you
+          - far from both
+          - nowhere
+      - type: fill_blank
+        sentence: ___ ka ba sa bahay ngayon?
+        translation: Are you at home right now?
+        answer: Nasa
+        options:
+          - Nasa
+          - Nandito
+          - Doon
+        grading:
+          ng_nang: true
+      - type: match
+        pairs:
+          - tl: Nandito ako.
+            en: I am here.
+          - tl: Pupunta ako doon.
+            en: I will go over there.
+          - tl: Galing ako doon.
+            en: I came from there.
+          - tl: Dumaan ako diyan.
+            en: I passed by there.
+      - type: choice
+        prompt: Which sentence is wrong?
+        answer: Pumunta ako ng palengke.
+        distractors:
+          - Pumunta ako sa palengke.
+          - Nasa palengke ako.
+          - Galing ako sa palengke.
+      - audio: galing_kami_sa_palengke_at_pauwi_na_kami
+        type: translate
+        prompt_tl: Galing kami sa palengke at pauwi na kami.
+        answer_en: We came from the market and we are heading home.
+        extra_words:
+          - going
+          - church
+          - tomorrow
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Nandoon pa rin ang bag mo ___ opisina.
+        translation: Your bag is still there at the office.
+        answer: sa
+        options:
+          - sa
+          - ng
+          - kay
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: Wait for me here.
+        answer_tl: Hintayin mo ako dito.
+        extra_words:
+          - doon
+          - ng
+          - bahay
+        grading:
+          ng_nang: true
+  - id: locatives-dito-diyan-doon-4-review-09
+    title: Asking and giving directions - Mastery check
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: It is near here, just walk.
+        answer_tl: Malapit lang dito, maglakad ka na lang.
+        extra_words:
+          - doon
+          - ng
+          - malayo
+        grading:
+          ng_nang: true
+      - audio: saan_po_ang_banyo
+        type: listen
+        answer_tl: Saan po ang banyo
+        extra_words:
+          - sakayan
+          - kanto
+      - type: choice
+        prompt: Someone says 'Malayo pa po iyon.' That means...
+        answer: It is still far.
+        distractors:
+          - It is close.
+          - It is closed.
+          - It is that one.
+      - type: fill_blank
+        sentence: Nasa ___ ng simbahan ang palengke.
+        translation: The market is next to the church.
+        answer: tabi
+        options:
+          - tabi
+          - ilalim
+          - ibabaw
+        grading:
+          ng_nang: true
+      - audio: saan_po_ang_banyo
+        audio_text: Saan po ang banyo?
+        type: choice
+        prompt: "'Saan po ang banyo?' asks..."
+        answer: Where is the bathroom?
+        distractors:
+          - How much is the bathroom?
+          - Whose bathroom is it?
+          - Is there a bathroom?
+      - type: match
+        pairs:
+          - tl: Kumanan ka.
+            en: Turn right.
+          - tl: Kumaliwa ka.
+            en: Turn left.
+          - tl: Diretso lang.
+            en: Go straight.
+          - tl: Nasa kanto lang.
+            en: It is just at the corner.
+      - audio: diretso_ka_lang_tapos_kumanan_sa_kanto
+        type: translate
+        prompt_tl: Diretso ka lang tapos kumanan sa kanto.
+        answer_en: Go straight then turn right at the corner.
+        extra_words:
+          - left
+          - behind
+          - tomorrow
+      - type: fill_blank
+        sentence: ___ po ang sakayan ng jeep papuntang Cubao?
+        translation: Where is the jeep stop going to Cubao?
+        answer: Saan
+        options:
+          - Saan
+          - Ano
+          - Sino
+        grading:
+          ng_nang: true
+  - id: locatives-dito-diyan-doon-3-review-09
+    title: Position words - Mastery check
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Nasa ___ ng bahay ang hardin namin.
+        translation: Our garden is behind the house.
+        answer: likod
+        options:
+          - likod
+          - harap
+          - ilalim
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: The store is in front of the school.
+        answer_tl: Nasa harap ng paaralan ang tindahan.
+        extra_words:
+          - ang
+          - likod
+          - bukas
+        grading:
+          ng_nang: true
+      - audio: nasa_ilalim_ng_mesa_ang_pusa
+        type: listen
+        answer_tl: Nasa ilalim ng mesa ang pusa
+        extra_words:
+          - ibabaw
+          - aso
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: In 'sa gitna ng kwarto', which marker joins the position word to the noun?
+        answer: ng
+        distractors:
+          - sa
+          - kay
+          - na
+      - type: fill_blank
+        sentence: Umupo siya sa ___ ko sa jeep.
+        translation: She sat beside me on the jeep.
+        answer: tabi
+        options:
+          - tabi
+          - gitna
+          - ibabaw
+        grading:
+          ng_nang: true
+      - type: match
+        pairs:
+          - tl: sa ibabaw ng mesa
+            en: on top of the table
+          - tl: sa ilalim ng kama
+            en: under the bed
+          - tl: sa likod ng bahay
+            en: behind the house
+          - tl: sa harap ng simbahan
+            en: in front of the church
+      - audio: nasa_tabi_ko_siya
+        audio_text: Nasa tabi ko siya.
+        type: choice
+        prompt: "'Nasa tabi ko siya' means..."
+        answer: She is beside me.
+        distractors:
+          - She is behind me.
+          - She is far from me.
+          - She is above me.
+      - audio: nasa_ilalim_ng_mesa_ang_pusa
+        type: translate
+        prompt_tl: Nasa ilalim ng mesa ang pusa.
+        answer_en: The cat is under the table.
+        extra_words:
+          - above
+          - dog
+          - tomorrow
+        grading:
+          ng_nang: true

@@ -1,0 +1,271 @@
+id: basic-verbs-doing
+title: Doing and making
+section: foundations
+description: Talk about what you are doing and making with the common mag- verbs.
+tip: >-
+  "Gawa" (make, do) gives you "gumawa" and "gawin". A quick everyday question is
+  "Anong ginagawa mo?" = What are you doing? Answer with a "mag-" verb:
+  "Naglilinis ako." = I'm cleaning. The "mag-" pattern is nag- for past,
+  nag- plus a doubled syllable for present, and mag- plus doubling for future.
+lessons:
+  - id: basic-verbs-doing-1
+    title: What are you doing
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: gumawa, en: to make or made }
+          - { tl: ginagawa, en: is being done }
+          - { tl: trabaho, en: work }
+          - { tl: gawain, en: task }
+      - type: choice
+        prompt: "'Anong ginagawa mo?' means..."
+        answer: What are you doing?
+        distractors: [What did you make?, Where are you going?, Who are you with?]
+        audio: anong_ginagawa_mo
+        audio_text: Anong ginagawa mo?
+      - type: choice
+        prompt: "'Gumawa ako ng keyk' means..."
+        answer: I made a cake
+        distractors: [I bought a cake, I will make a cake, I am eating cake]
+        audio: gumawa_ako_ng_keyk
+        audio_text: Gumawa ako ng keyk.
+      - type: translate
+        prompt_tl: Marami akong gawain ngayon.
+        answer_en: I have a lot of tasks today.
+        extra_words: [little, tomorrow, work]
+      - type: fill_blank
+        sentence: "Anong ___ mo mamaya?"
+        translation: "What will you do later?"
+        answer: gagawin
+        options: [gagawin, ginagawa, ginawa]
+      - type: listen
+        audio: anong_ginagawa_mo
+        answer_tl: Anong ginagawa mo
+        extra_words: [gagawin, ginawa]
+      - type: choice
+        prompt: "Which form means 'will do'?"
+        answer: Gagawin
+        distractors: [Ginawa, Ginagawa, Gumawa]
+        audio: gagawin
+        audio_text: Gagawin.
+      - type: translate
+        prompt_en: What did you do yesterday?
+        answer_tl: Anong ginawa mo kahapon?
+        extra_words: [bukas, pupunta, saan]
+  - id: basic-verbs-doing-2
+    title: Everyday mag- verbs
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: maglinis, en: to clean }
+          - { tl: magluto, en: to cook }
+          - { tl: maglaba, en: to do laundry }
+          - { tl: mag-aral, en: to study }
+      - type: choice
+        prompt: "'Naglilinis ako ng bahay' means..."
+        answer: I am cleaning the house
+        distractors: [I cleaned the house, I will clean the house, I am building a house]
+        audio: naglilinis_ako_ng_bahay
+        audio_text: Naglilinis ako ng bahay.
+      - type: translate
+        prompt_en: I am cooking dinner.
+        answer_tl: Nagluluto ako ng hapunan.
+        extra_words: [naglilinis, almusal, bukas]
+      - type: translate
+        prompt_tl: Naglaba ako kahapon.
+        answer_en: I did the laundry yesterday.
+        extra_words: [cooked, tomorrow, cleaned]
+      - type: fill_blank
+        sentence: "___ ako ng Tagalog tuwing gabi."
+        translation: "I study Tagalog every evening."
+        answer: Nag-aaral
+        options: [Nag-aaral, Nagluluto, Naglalaba]
+      - type: choice
+        prompt: "Which verb means 'to do the laundry'?"
+        answer: Maglaba
+        distractors: [Maglinis, Magluto, Mag-aral]
+        audio: maglaba
+        audio_text: Maglaba.
+      - type: listen
+        audio: nagluluto_ako_ng_hapunan
+        answer_tl: Nagluluto ako ng hapunan
+        extra_words: [naglilinis, almusal]
+      - type: translate
+        prompt_tl: Maglilinis kami bukas ng umaga.
+        answer_en: We will clean tomorrow morning.
+        extra_words: [cooked, evening, yesterday]
+  - id: basic-verbs-doing-3
+    title: Three aspects of mag-
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: nagluto, en: cooked }
+          - { tl: nagluluto, en: is cooking }
+          - { tl: magluluto, en: will cook }
+          - { tl: aspeto, en: aspect }
+      - type: choice
+        prompt: "Which form is the past of 'magluto'?"
+        answer: Nagluto
+        distractors: [Nagluluto, Magluluto, Lutuin]
+        audio: nagluto
+        audio_text: Nagluto.
+      - type: translate
+        prompt_en: She will cook adobo.
+        answer_tl: Magluluto siya ng adobo.
+        extra_words: [nagluto, sinigang, kahapon]
+      - type: translate
+        prompt_tl: Nagluluto siya ngayon.
+        answer_en: She is cooking now.
+        accept: ["He is cooking now"]
+        extra_words: [cooked, tomorrow, cleaned]
+      - type: fill_blank
+        sentence: "___ ako ng pancit kahapon."
+        translation: "I cooked noodles yesterday."
+        answer: Nagluto
+        options: [Nagluto, Nagluluto, Magluluto]
+      - type: choice
+        prompt: "How do you form the present of a mag- verb?"
+        answer: Change mag- to nag- and double the first syllable of the root
+        distractors: ["Change mag- to ma- and keep the root as it is", "Add -in to the end and leave mag- unchanged", "Add um- inside the root and drop mag- entirely"]
+        audio: nagluluto
+        audio_text: Nagluluto.
+      - type: listen
+        audio: magluluto_siya_ng_adobo
+        answer_tl: Magluluto siya ng adobo
+        extra_words: [nagluto, sinigang]
+      - type: translate
+        prompt_tl: Nag-aral kami buong gabi.
+        answer_en: We studied all night.
+        extra_words: [morning, cooked, will]
+  - id: basic-verbs-doing-4
+    title: At work and home
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: magtrabaho, en: to work }
+          - { tl: magpahinga, en: to rest }
+          - { tl: maghugas, en: to wash dishes }
+          - { tl: magligpit, en: to tidy up }
+      - type: choice
+        prompt: "'Nagpapahinga ako' means..."
+        answer: I am resting
+        distractors: [I am working, I am washing, I am studying]
+        audio: nagpapahinga_ako
+        audio_text: Nagpapahinga ako.
+      - type: translate
+        prompt_en: I work from Monday to Friday.
+        answer_tl: Nagtatrabaho ako mula Lunes hanggang Biyernes.
+        extra_words: [nagpapahinga, Sabado, bukas]
+      - type: translate
+        prompt_tl: Maghuhugas ako ng pinggan pagkatapos.
+        answer_en: I will wash the dishes afterwards.
+        extra_words: [before, cook, yesterday]
+      - type: fill_blank
+        sentence: "___ ka muna, pagod ka na."
+        translation: "Rest first, you are tired already."
+        answer: Magpahinga
+        options: [Magpahinga, Magtrabaho, Maglaba]
+      - type: choice
+        prompt: "Which verb means to tidy up?"
+        answer: Magligpit
+        distractors: [Magpahinga, Maghugas, Magtrabaho]
+        audio: magligpit
+        audio_text: Magligpit.
+      - type: listen
+        audio: nagtatrabaho_ako_mula_lunes
+        answer_tl: Nagtatrabaho ako mula Lunes
+        extra_words: [nagpapahinga, Sabado]
+      - type: translate
+        prompt_tl: Nagligpit kami pagkatapos kumain.
+        answer_en: We tidied up after eating.
+        extra_words: [before, cooking, tomorrow]
+  - id: basic-verbs-doing-5
+    title: Saying what you can do
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: kaya ko, en: I can do it }
+          - { tl: hindi ko kaya, en: I can't do it }
+          - { tl: marunong, en: knows how }
+          - { tl: subukan, en: to try }
+      - type: choice
+        prompt: "'Marunong akong magluto' means..."
+        answer: I know how to cook
+        distractors: [I want to cook, I am cooking now, I don't cook]
+        audio: marunong_akong_magluto
+        audio_text: Marunong akong magluto.
+      - type: translate
+        prompt_en: I can do it, don't worry.
+        answer_tl: Kaya ko ito, huwag kang mag-alala.
+        extra_words: [hindi, bukas, wala]
+      - type: translate
+        prompt_tl: Hindi ako marunong maglaba.
+        answer_en: I don't know how to do laundry.
+        extra_words: [cook, clean, tomorrow]
+      - type: fill_blank
+        sentence: "___ ko munang gawin ito."
+        translation: "Let me try to do this first."
+        answer: Susubukan
+        options: [Susubukan, Kakainin, Bibilhin]
+      - type: choice
+        prompt: "How do you say you cannot do something?"
+        answer: Hindi ko kaya
+        distractors: [Kaya ko ito, Gusto ko ito, Marunong ako]
+        audio: hindi_ko_kaya
+        audio_text: Hindi ko kaya.
+      - type: listen
+        audio: marunong_akong_magluto
+        answer_tl: Marunong akong magluto
+        extra_words: [hindi, maglaba]
+      - type: translate
+        prompt_tl: Tuturuan kita kung paano.
+        answer_en: I will teach you how.
+        extra_words: [learn, cook, tomorrow]
+  - id: basic-verbs-doing-6
+    title: A day of doing
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "A friend asks 'Anong ginagawa mo?' You are studying. You say..."
+        answer: Nag-aaral ako ng Tagalog
+        distractors: [Nag-aral ako bukas, Mag-aaral ako kahapon, Nag-aaral ako noong bukas]
+        audio: nag_aaral_ako_ng_tagalog
+        audio_text: Nag-aaral ako ng Tagalog.
+      - type: translate
+        prompt_en: I cleaned in the morning and rested in the afternoon.
+        answer_tl: Naglinis ako sa umaga at nagpahinga sa hapon.
+        extra_words: [nagluto, gabi, bukas]
+      - type: match
+        pairs:
+          - { tl: Anong ginagawa mo?, en: What are you doing? }
+          - { tl: "Wala, nagpapahinga lang.", en: "Nothing, just resting." }
+          - { tl: Abala ako ngayon., en: I'm busy right now. }
+          - { tl: Tapos na ako., en: I'm done. }
+      - type: translate
+        prompt_tl: Abala ako ngayon, mamaya na lang tayo.
+        answer_en: I am busy now, let's do it later.
+        extra_words: [free, yesterday, cook]
+      - type: fill_blank
+        sentence: "Wala, ___ lang ako sa bahay."
+        translation: "Nothing, I'm just resting at home."
+        answer: nagpapahinga
+        options: [nagpapahinga, nagtatrabaho, naglalaba]
+      - type: listen
+        audio: abala_ako_ngayon
+        answer_tl: Abala ako ngayon
+        extra_words: [tapos, nagpapahinga]
+      - type: choice
+        prompt: "'Tapos na ako sa gawain ko' means..."
+        answer: I am done with my task
+        distractors: [I just started my task, I forgot my task, I have many tasks]
+        audio: tapos_na_ako_sa_gawain_ko
+        audio_text: Tapos na ako sa gawain ko.
+      - type: translate
+        prompt_en: We will study together tomorrow.
+        answer_tl: Sabay tayong mag-aaral bukas.
+        extra_words: [kahapon, magluluto, wala]

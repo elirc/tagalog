@@ -1,0 +1,266 @@
+id: reported-speech
+title: Reported speech
+section: grammar-core
+description: Report what someone said using daw and raw, sabi ni, and the tanong ni pattern.
+tip: >-
+  The quickest way to report speech is the particle "daw" (after a consonant)
+  or "raw" (after a vowel): "Darating daw siya bukas" — he says he is coming
+  tomorrow. For a fuller report use "sabi ni": "Sabi ni Ana, pagod siya."
+  Tagalog does not shift tenses the way English does, so the reported verb keeps
+  the form the speaker originally used.
+lessons:
+  - id: reported-speech-1
+    title: Daw and raw
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: darating daw siya, en: they say he is coming }
+          - { tl: masarap daw doon, en: they say the food is good there }
+          - { tl: mahal daw, en: apparently it is expensive }
+          - { tl: sarado raw, en: apparently it is closed }
+      - type: choice
+        prompt: "When do you use 'raw' instead of 'daw'?"
+        answer: After a word ending in a vowel
+        distractors: [After a name, In questions only, In the past only]
+      - type: translate
+        prompt_tl: Darating daw siya bukas.
+        answer_en: He says he is coming tomorrow.
+        extra_words: [yesterday, leaving, market]
+        audio: darating_daw_siya_bukas
+      - type: fill_blank
+        sentence: "Masarap ___ ang pagkain doon."
+        translation: "They say the food there is good."
+        answer: daw
+        options: [daw, raw, ba]
+      - type: translate
+        prompt_en: Apparently it will rain later.
+        answer_tl: Uulan daw mamaya.
+        extra_words: [kahapon, bahay, wala]
+      - type: listen
+        audio: darating_daw_siya_bukas
+        answer_tl: Darating daw siya bukas
+        extra_words: [kahapon, aalis]
+      - type: choice
+        prompt: "'Sarado raw' — why 'raw'?"
+        answer: Because sarado ends in a vowel
+        distractors: [Because it is an adjective, Because it is polite, Because it is plural]
+      - type: fill_blank
+        sentence: "Wala ___ siyang pasok bukas."
+        translation: "He says he has no work tomorrow."
+        answer: daw
+        options: [daw, raw, ba]
+  - id: reported-speech-2
+    title: Where daw sits
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "Where does 'daw' go in the sentence?"
+        answer: In the enclitic slot, after the first word or phrase
+        distractors: [At the very end, Before the verb, After the subject only]
+      - type: match
+        pairs:
+          - { tl: Pagod daw siya., en: He says he is tired. }
+          - { tl: Hindi raw siya pupunta., en: She says she is not going. }
+          - { tl: May sakit daw ang bata., en: They say the child is sick. }
+          - { tl: Bukas daw ang miting., en: They say the meeting is tomorrow. }
+      - type: translate
+        prompt_tl: Hindi raw siya sasama.
+        answer_en: She says she is not coming along.
+        extra_words: ["yes", tomorrow, tired]
+        audio: hindi_raw_siya_sasama
+      - type: fill_blank
+        sentence: "Pagod ___ siya kaya umuwi na."
+        translation: "He said he was tired so he went home."
+        answer: daw
+        options: [daw, ba, po]
+      - type: translate
+        prompt_en: They say the store is closed today.
+        answer_tl: Sarado raw ang tindahan ngayon.
+        extra_words: [bukas, bahay, wala]
+      - type: listen
+        audio: hindi_raw_siya_sasama
+        answer_tl: Hindi raw siya sasama
+        extra_words: [oo, pagod]
+      - type: choice
+        prompt: "Which order is correct with both 'na' and 'daw'?"
+        answer: Umalis na raw siya.
+        distractors: ["Umalis raw na siya.", "Umalis siya na raw.", "Raw na umalis siya."]
+        hint: "The enclitic order is na, pa, ba, daw, po, nga, naman, lang."
+      - type: fill_blank
+        sentence: "May bagyo ___ sa Linggo."
+        translation: "They say there will be a typhoon on Sunday."
+        answer: daw
+        options: [daw, raw, po]
+  - id: reported-speech-3
+    title: Sabi ni
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: Sabi ni Ana..., en: Ana said... }
+          - { tl: Sabi ng nanay ko..., en: My mother said... }
+          - { tl: Sabi nila..., en: They said... }
+          - { tl: Sabi mo kasi..., en: Because you said... }
+      - type: choice
+        prompt: "'Sabi ni Ana, pagod siya' reports..."
+        answer: What Ana said about herself
+        distractors: [What Ana asked, What Ana was told, A command from Ana]
+      - type: translate
+        prompt_tl: Sabi ni Ana, darating siya nang alas-singko.
+        answer_en: Ana said she will arrive at five.
+        extra_words: [six, leave, market]
+        audio: sabi_ni_ana_darating_siya_nang_alas_singko
+        grading: { ng_nang: true }
+      - type: fill_blank
+        sentence: "___ ng doktor, magpahinga muna ako."
+        translation: "The doctor said I should rest first."
+        answer: Sabi
+        options: [Sabi, Tanong, Sagot]
+      - type: translate
+        prompt_en: My mother said we are eating at home.
+        answer_tl: Sabi ng nanay ko, sa bahay tayo kakain.
+        extra_words: [restawran, bukas, wala]
+        grading: { ng_nang: true }
+      - type: listen
+        audio: sabi_ni_ana_darating_siya_nang_alas_singko
+        answer_tl: Sabi ni Ana darating siya nang alas-singko
+        extra_words: [aalis, palengke]
+        grading: { ng_nang: true }
+      - type: choice
+        prompt: "Does the verb tense change when reported in Tagalog?"
+        answer: No, it stays as the original speaker said it
+        distractors: ["Yes, it shifts to the past", "Yes, it shifts to the future", "Only with daw"]
+      - type: fill_blank
+        sentence: "Sabi ___ Ben, wala siyang pasok bukas."
+        translation: "Ben said he has no work tomorrow."
+        answer: ni
+        options: [ni, si, kay]
+  - id: reported-speech-4
+    title: Reporting questions and answers
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "How do you report a question someone asked?"
+        answer: Tanong niya kung...
+        distractors: ["Sabi niya ba...", "Sagot niya kung...", "Daw siya kung..."]
+      - type: match
+        pairs:
+          - { tl: Tanong niya kung..., en: She asked whether... }
+          - { tl: Sagot niya na..., en: She answered that... }
+          - { tl: Sabi niya sa akin..., en: She told me... }
+          - { tl: Narinig ko na..., en: I heard that... }
+      - type: translate
+        prompt_tl: Tanong niya kung libre ka bukas.
+        answer_en: She asked whether you are free tomorrow.
+        extra_words: [yesterday, tired, market]
+        audio: tanong_niya_kung_libre_ka_bukas
+      - type: fill_blank
+        sentence: "Tanong niya ___ pupunta ka."
+        translation: "She asked whether you are going."
+        answer: kung
+        options: [kung, kasi, kaya]
+      - type: translate
+        prompt_en: I heard that they moved to Cebu.
+        answer_tl: Narinig ko na lumipat sila sa Cebu.
+        extra_words: [sabi, bukas, wala]
+      - type: listen
+        audio: tanong_niya_kung_libre_ka_bukas
+        answer_tl: Tanong niya kung libre ka bukas
+        extra_words: [kahapon, pagod]
+      - type: choice
+        prompt: "'Sagot niya' introduces..."
+        answer: Their answer
+        distractors: [Their question, A command, A wish]
+      - type: fill_blank
+        sentence: "___ ko na kanselado ang klase."
+        translation: "I heard that the class was cancelled."
+        answer: Narinig
+        options: [Narinig, Sabi, Tanong]
+  - id: reported-speech-5
+    title: Mixed practice
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: daw, en: reportedly (after a consonant) }
+          - { tl: raw, en: reportedly (after a vowel) }
+          - { tl: sabi ni, en: said by }
+          - { tl: tanong ni, en: asked by }
+      - type: choice
+        prompt: "Pick the correctly reported sentence."
+        answer: Sabi ni Ben, hindi raw siya makakapunta.
+        distractors: ["Sabi ni Ben, hindi daw siya makakapunta ni.", "Ben sabi, hindi siya raw makakapunta.", "Daw sabi ni Ben, hindi makakapunta."]
+      - type: translate
+        prompt_tl: Sabi nila, mas mura raw sa palengke.
+        answer_en: They say it is cheaper at the market.
+        extra_words: [expensive, tomorrow, store]
+        audio: sabi_nila_mas_mura_raw_sa_palengke
+      - type: fill_blank
+        sentence: "Kanselado ___ ang biyahe dahil sa bagyo."
+        translation: "Apparently the trip is cancelled because of the typhoon."
+        answer: daw
+        options: [daw, raw, ba]
+      - type: translate
+        prompt_en: The teacher said there is no class tomorrow.
+        answer_tl: Sabi ng guro, walang klase bukas.
+        extra_words: [may, bahay, kahapon]
+        grading: { ng_nang: true }
+      - type: listen
+        audio: sabi_nila_mas_mura_raw_sa_palengke
+        answer_tl: Sabi nila mas mura raw sa palengke
+        extra_words: [mahal, tindahan]
+      - type: choice
+        prompt: "Which one distances the speaker most from the claim?"
+        answer: Mayaman daw siya.
+        distractors: ["Mayaman siya.", "Mayaman talaga siya.", "Mayaman nga siya."]
+        hint: '"Daw" says you are only passing on what you heard.'
+      - type: fill_blank
+        sentence: "Sabi ___ Nanay, uuwi tayo nang maaga."
+        translation: "Mom said we are going home early."
+        answer: ni
+        options: [ni, si, kay]
+  - id: reported-speech-6
+    title: Passing on news
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "A friend asks about the party. How do you pass on what you heard?"
+        answer: Sa Sabado raw, sabi ni Ana.
+        distractors: ["Sa Sabado ba raw sabi.", "Ana sabi raw sa Sabado ni.", "Raw sa Sabado sabi Ana ni."]
+        audio: sa_sabado_raw_sabi_ni_ana
+        audio_text: Sa Sabado raw, sabi ni Ana.
+      - type: translate
+        prompt_en: My boss said we can go home early today.
+        answer_tl: Sabi ng boss ko, pwede raw tayong umuwi nang maaga ngayon.
+        extra_words: [bukas, bahay, wala]
+        grading: { ng_nang: true }
+      - type: match
+        pairs:
+          - { tl: Balita ko..., en: I heard that... }
+          - { tl: Sabi-sabi lang., en: It is just a rumour. }
+          - { tl: Totoo ba?, en: Is that true? }
+          - { tl: Hindi ko sigurado., en: I am not sure. }
+      - type: translate
+        prompt_tl: Balita ko, may bagong tindahan sa kanto.
+        answer_en: I heard there is a new store on the corner.
+        extra_words: [old, tomorrow, expensive]
+        audio: balita_ko_may_bagong_tindahan_sa_kanto
+      - type: fill_blank
+        sentence: "Hindi ko sigurado, ___ lang iyon."
+        translation: "I am not sure, that is just hearsay."
+        answer: sabi-sabi
+        options: [sabi-sabi, balita, tanong]
+      - type: listen
+        audio: balita_ko_may_bagong_tindahan_sa_kanto
+        answer_tl: Balita ko may bagong tindahan sa kanto
+        extra_words: [luma, mahal]
+      - type: choice
+        prompt: "Someone answers 'Sabi-sabi lang.' They mean..."
+        answer: It is only a rumour
+        distractors: [It is confirmed, They said it twice, It was announced]
+      - type: fill_blank
+        sentence: "Totoo ___ na lilipat sila?"
+        translation: "Is it true that they are moving?"
+        answer: ba
+        options: [ba, daw, po]

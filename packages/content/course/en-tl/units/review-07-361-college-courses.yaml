@@ -1,0 +1,374 @@
+# Generated from 361-college-courses.yaml. Review pass 7 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: college-courses-review-07
+title: College courses - Review 7
+section: people-and-work
+description: "Review college courses. Recommended interval: six weeks later."
+tip: Answer from memory before using choices or hints. This interleaved practice pass changes the exercise
+  order between reviews.
+lessons:
+  - id: college-courses-6-review-07
+    title: Meeting a new classmate - Interleaved practice
+    xp: 10
+    exercises:
+      - audio: taga_probinsiya_ako
+        type: listen
+        answer_tl: Taga-probinsiya ako
+        extra_words:
+          - Maynila, dorm
+      - type: translate
+        prompt_en: Let's have lunch together sometime.
+        answer_tl: Mananghalian tayong sabay minsan.
+        extra_words:
+          - almusal, bukas, sila
+      - audio: magkita_tayo_sa_susunod_na_klase
+        audio_text: Magkita tayo sa susunod na klase.
+        type: choice
+        prompt: Which closes a friendly first conversation?
+        answer: Sige, magkita tayo sa susunod na klase
+        distractors:
+          - Huwag mo na akong kausapin
+          - Bagsak ka sigurado
+          - Bawal ang bagong kaklase
+      - type: translate
+        prompt_tl: Magkaklase pala tayo sa dalawang subject.
+        answer_en: It turns out we're classmates in two subjects.
+        extra_words:
+          - three, teacher, yesterday
+      - audio: accountancy_ikaw_ba
+        audio_text: Accountancy, ikaw ba?
+        type: choice
+        prompt: "New classmate: 'Ano ang kurso mo?' Best reply..."
+        answer: Accountancy, ikaw ba?
+        distractors:
+          - Alas-otso ang klase ko
+          - Wala akong kurso
+          - Guro ako dito
+      - type: translate
+        prompt_tl: Saan ka nagmula bago ka pumasok dito?
+        answer_en: Where did you come from before you entered here?
+        extra_words:
+          - when, teacher, class
+      - type: match
+        pairs:
+          - tl: kaklase
+            en: classmate
+          - tl: kakilala
+            en: acquaintance
+          - tl: probinsiya
+            en: province
+          - tl: dorm
+            en: dormitory
+      - type: fill_blank
+        sentence: Taga-___ ako, kaya nasa dorm ako ngayon.
+        translation: I'm from the province, so I'm in a dorm now.
+        answer: probinsiya
+        options:
+          - probinsiya
+          - kolehiyo
+          - kurso
+  - id: college-courses-5-review-07
+    title: Mixed practice - Interleaved practice
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Humingi ako ng ___ sa tagapayo ko.
+        translation: I asked my adviser for advice.
+        answer: payo
+        options:
+          - payo
+          - yunit
+          - kurso
+      - type: translate
+        prompt_en: I'm an irregular student this semester.
+        answer_tl: Irregular ako ngayong semestre.
+        extra_words:
+          - freshman, kurso, bukas
+      - audio: humingi_ako_ng_payo
+        type: listen
+        answer_tl: Humingi ako ng payo
+        extra_words:
+          - nagbigay, tagapayo
+      - audio: okay_lang_magpalit
+        audio_text: Okay lang magpalit.
+        type: choice
+        prompt: Which sentence encourages someone unsure of their course?
+        answer: Okay lang magpalit, marami pang panahon
+        distractors:
+          - Huli na, huwag ka nang mangarap
+          - Bawal magpalit ng kurso
+          - Wala kang kurso
+      - type: translate
+        prompt_tl: Gusto ko sana ng kursong may kinalaman sa sining.
+        answer_en: I'd like a degree related to art.
+        extra_words:
+          - science, teacher, yesterday
+      - type: match
+        pairs:
+          - tl: shifting
+            en: changing courses
+          - tl: irregular
+            en: off-sequence student
+          - tl: nag-aalinlangan
+            en: unsure
+          - tl: payo
+            en: advice
+      - audio: nag_shift_ako_ng_kurso
+        audio_text: Nag-shift ako ng kurso.
+        type: choice
+        prompt: "'Nag-shift ako ng kurso' means..."
+        answer: I changed my degree program
+        distractors:
+          - I changed my schedule
+          - I changed schools
+          - I changed my section
+      - type: translate
+        prompt_tl: Nag-aalinlangan pa ako sa kursong kukunin ko.
+        answer_en: I'm still unsure about the degree I'll take.
+        extra_words:
+          - certain, school, yesterday
+  - id: college-courses-4-review-07
+    title: Professors and classes - Interleaved practice
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Tatlong oras ang lektura namin tuwing Huwebes.
+        answer_en: Our lecture is three hours every Thursday.
+        extra_words:
+          - two
+          - Monday, laboratory
+      - type: fill_blank
+        sentence: May ___ kami sa Chemistry mamayang hapon.
+        translation: We have a Chemistry laboratory this afternoon.
+        answer: laboratoryo
+        options:
+          - laboratoryo
+          - lektura
+          - propesor
+      - type: translate
+        prompt_en: The professor is strict about attendance.
+        answer_tl: Mahigpit ang propesor sa pasok.
+        extra_words:
+          - mabait, lektura, bukas
+      - audio: mahigpit_ang_propesor_namin
+        type: listen
+        answer_tl: Mahigpit ang propesor namin
+        extra_words:
+          - mabait, klase
+      - audio: hindi_po_ako_nakapasok_dahil_may_sakit_ako
+        audio_text: Hindi po ako nakapasok dahil may sakit ako.
+        type: choice
+        prompt: Which explains you missed class because you were sick?
+        answer: Hindi po ako nakapasok dahil may sakit ako
+        distractors:
+          - Hindi po ako nakapasok dahil masaya ako
+          - Nakapasok po ako kanina
+          - Wala po akong propesor
+      - type: translate
+        prompt_tl: Kinansela ang lektura namin kanina.
+        answer_en: Our lecture earlier was canceled.
+        extra_words:
+          - moved, tomorrow, laboratory
+      - type: match
+        pairs:
+          - tl: propesor
+            en: professor
+          - tl: lektura
+            en: lecture
+          - tl: laboratoryo
+            en: laboratory
+          - tl: pasok
+            en: attendance
+      - audio: mabait_ang_propesor_namin
+        audio_text: Mabait ang propesor namin.
+        type: choice
+        prompt: "'Mabait ang propesor namin' means..."
+        answer: Our professor is kind
+        distractors:
+          - Our professor is strict
+          - Our professor is absent
+          - Our professor is new
+  - id: college-courses-3-review-07
+    title: Subjects and units - Interleaved practice
+    xp: 10
+    exercises:
+      - audio: mabigat_ang_load_ko
+        audio_text: Mabigat ang load ko.
+        type: choice
+        prompt: "'Mabigat ang load ko' means..."
+        answer: My course load is heavy
+        distractors:
+          - My bag is heavy
+          - My grade is low
+          - My schedule is empty
+      - type: translate
+        prompt_tl: Dalawampu't isang yunit ang kinuha ko.
+        answer_en: I took twenty-one units.
+        extra_words:
+          - eighteen, subjects, dropped
+      - type: fill_blank
+        sentence: Kumuha ako ng isang ___ na Espanyol.
+        translation: I took one Spanish elective.
+        answer: elektib
+        options:
+          - elektib
+          - yunit
+          - kurso
+      - type: translate
+        prompt_en: Math is my major subject.
+        answer_tl: Math ang pangunahing asignatura ko.
+        extra_words:
+          - elektib, mabigat, bukas
+      - audio: mabigat_ang_semestre_ko
+        type: listen
+        answer_tl: Mabigat ang semestre ko
+        extra_words:
+          - magaan, bukas
+      - audio: magaan_ang_semestre_ko
+        audio_text: Magaan ang semestre ko.
+        type: choice
+        prompt: "'Magaan ang semestre ko' means..."
+        answer: My semester is light
+        distractors:
+          - My semester is heavy
+          - My semester is over
+          - My semester starts late
+      - type: translate
+        prompt_tl: Nag-drop ako ng isang subject dahil sobra ang yunit ko.
+        answer_en: I dropped one subject because I had too many units.
+        extra_words:
+          - added, few, teacher
+      - type: match
+        pairs:
+          - tl: yunit
+            en: unit
+          - tl: mabigat
+            en: heavy
+          - tl: elektib
+            en: elective
+          - tl: pangunahing asignatura
+            en: major subject
+  - id: college-courses-2-review-07
+    title: Year level - Interleaved practice
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: unang taon
+            en: first year
+          - tl: ikalawang taon
+            en: second year
+          - tl: huling taon
+            en: final year
+          - tl: freshman
+            en: freshman
+      - audio: second_year_na_ako
+        audio_text: Second year na ako.
+        type: choice
+        prompt: "'Second year na ako' means..."
+        answer: I'm in second year now
+        distractors:
+          - I'll be in second year
+          - I finished second year
+          - I repeated second year
+      - type: translate
+        prompt_tl: Huling taon ko na sa kolehiyo.
+        answer_en: This is my last year in college.
+        extra_words:
+          - first, school, tomorrow
+      - type: fill_blank
+        sentence: ___ taon pa lang siya.
+        translation: She's only in first year.
+        answer: Unang
+        options:
+          - Unang
+          - Huling
+          - Ikatlong
+      - type: translate
+        prompt_en: I'm a freshman.
+        answer_tl: Freshman ako.
+        extra_words:
+          - guro, huling, siya
+      - audio: huling_taon_ko_na
+        type: listen
+        answer_tl: Huling taon ko na
+        extra_words:
+          - unang, kolehiyo
+      - audio: anong_taon_ka_na_sa_kolehiyo
+        audio_text: Anong taon ka na sa kolehiyo?
+        type: choice
+        prompt: Which asks someone's year level?
+        answer: Anong taon ka na sa kolehiyo?
+        distractors:
+          - Anong oras ang klase mo?
+          - Sino ang guro mo?
+          - Saan ka nakatira?
+      - type: translate
+        prompt_tl: Isang taon na lang at magtatapos na ako.
+        answer_en: One more year and I'll graduate.
+        extra_words:
+          - two, enrolled, teacher
+  - id: college-courses-1-review-07
+    title: What are you taking - Interleaved practice
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I'm studying engineering.
+        answer_tl: Nag-aaral ako ng inhinyeriya.
+        extra_words:
+          - nursing, guro, bukas
+      - type: match
+        pairs:
+          - tl: kurso
+            en: degree program
+          - tl: kolehiyo
+            en: college
+          - tl: unibersidad
+            en: university
+          - tl: mag-aaral
+            en: student
+      - audio: ano_ang_kurso_mo
+        audio_text: Ano ang kurso mo?
+        type: choice
+        prompt: "'Ano ang kurso mo?' asks..."
+        answer: What is your degree program?
+        distractors:
+          - What is your class today?
+          - What is your grade?
+          - What is your school?
+      - audio: unibersidad
+        audio_text: Unibersidad.
+        type: choice
+        prompt: "'Unibersidad' means..."
+        answer: University
+        distractors:
+          - Universe
+          - Uniform
+          - Union
+      - type: translate
+        prompt_tl: Nursing ang kurso ko.
+        answer_en: My degree is nursing.
+        extra_words:
+          - teaching, school, was
+      - type: fill_blank
+        sentence: Nag-aaral ako sa ___ ng Pilipinas.
+        translation: I study at the University of the Philippines.
+        answer: unibersidad
+        options:
+          - unibersidad
+          - kurso
+          - klase
+      - audio: ano_ang_kurso_mo
+        type: listen
+        answer_tl: Ano ang kurso mo
+        extra_words:
+          - saan, klase
+      - audio: mag_aaral
+        audio_text: Mag-aaral.
+        type: choice
+        prompt: "'Mag-aaral' means..."
+        answer: Student
+        distractors:
+          - Teacher
+          - Janitor
+          - Dean

@@ -1,0 +1,415 @@
+# Generated from 310-dating.yaml. Review pass 5 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: dating-review-05
+title: Dating - Review 5
+section: people-and-work
+description: "Review dating. Recommended interval: two weeks later."
+tip: Answer from memory before using choices or hints. This production pass changes the exercise order between
+  reviews.
+lessons:
+  - id: dating-5-review-05
+    title: Yes and no - Production
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: oo
+            en: yes
+          - tl: hindi
+            en: no
+          - tl: basted
+            en: rejected
+          - tl: subukan
+            en: to try
+      - type: translate
+        prompt_tl: Subukan muna nating maging magkaibigan.
+        answer_en: Let's try being friends first.
+        extra_words:
+          - married
+          - never
+          - again
+      - type: fill_blank
+        sentence: Sumagot na siya ng ___.
+        translation: She already said yes.
+        answer: oo
+        options:
+          - oo
+          - hindi
+          - baka
+      - type: translate
+        prompt_en: I need more time to think.
+        answer_tl: Kailangan ko pa ng oras para mag-isip.
+        extra_words:
+          - pera
+          - kumain
+          - siya
+      - audio: basted_ako
+        type: listen
+        answer_tl: Basted ako
+        extra_words:
+          - masaya
+          - siya
+      - audio: basted
+        audio_text: Basted.
+        type: choice
+        prompt: "'Basted' means..."
+        answer: Turned down
+        distractors:
+          - Engaged
+          - Late
+          - Broke
+      - type: translate
+        prompt_tl: Sana hindi ito makasira sa pagkakaibigan natin.
+        answer_en: I hope this doesn't ruin our friendship.
+        accept:
+          - I hope this won't break our friendship
+        extra_words:
+          - family
+          - money
+          - tomorrow
+      - audio: salamat_pero_kaibigan_lang_kita
+        audio_text: Salamat, pero kaibigan lang kita.
+        type: choice
+        prompt: Which is a kind refusal?
+        answer: Salamat, pero kaibigan lang kita
+        distractors:
+          - Ayoko sa iyo
+          - Umalis ka na
+          - Wala kang kwenta
+  - id: dating-6-review-05
+    title: Telling a friend - Production
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: May ___ ka na ba?
+        translation: Do you have a partner now?
+        answer: jowa
+        options:
+          - jowa
+          - trabaho
+          - kotse
+      - type: translate
+        prompt_en: We've been together for two years.
+        answer_tl: Dalawang taon na kaming magkasama.
+        extra_words:
+          - buwan
+          - hiwalay
+          - siya
+      - type: match
+        pairs:
+          - tl: nobyo
+            en: boyfriend
+          - tl: nobya
+            en: girlfriend
+          - tl: jowa
+            en: partner
+          - tl: relasyon
+            en: relationship
+      - audio: ipapakilala_kita_sa_pamilya_ko
+        type: listen
+        answer_tl: Ipapakilala kita sa pamilya ko
+        extra_words:
+          - kaibigan
+          - bukas
+      - audio: ipapakilala_kita_sa_pamilya_ko_2
+        audio_text: Ipapakilala kita sa pamilya ko.
+        type: choice
+        prompt: "'Ipapakilala kita sa pamilya ko' means..."
+        answer: I'll introduce you to my family
+        distractors:
+          - I'll ask my family about you
+          - I'll bring food to my family
+          - I'll move in with my family
+      - type: translate
+        prompt_tl: Sabi ng nanay ko, isama ko raw siya sa Linggo.
+        answer_en: My mom said I should bring him along on Sunday.
+        accept:
+          - My mother said to bring her on Sunday
+        extra_words:
+          - work
+          - never
+          - money
+      - type: translate
+        prompt_tl: Kumusta ang date niyo kagabi?
+        answer_en: How was your date last night?
+        extra_words:
+          - work
+          - morning
+          - family
+      - audio: ang_saya_mag_uulit_daw_kami
+        audio_text: Ang saya, mag-uulit daw kami.
+        type: choice
+        prompt: A friend asks 'Anong nangyari?' You say the date went well with...
+        answer: Ang saya, mag-uulit daw kami
+        distractors:
+          - Hindi ako pumunta
+          - Nawala ang wallet ko
+          - Nagalit ang boss ko
+  - id: dating-1-review-05
+    title: Crushes - Production
+    xp: 10
+    exercises:
+      - audio: kinikilig_ako
+        type: listen
+        answer_tl: Kinikilig ako
+        extra_words:
+          - natatakot
+          - siya
+      - audio: kilig
+        audio_text: Kilig.
+        type: choice
+        prompt: "'Kilig' describes..."
+        answer: A giddy, fluttery feeling
+        distractors:
+          - Jealousy
+          - Boredom
+          - Homesickness
+      - type: translate
+        prompt_tl: Sikreto lang natin ito.
+        answer_en: This is just between us.
+        accept:
+          - This is our secret
+        extra_words:
+          - everyone
+          - tomorrow
+          - again
+      - type: match
+        pairs:
+          - tl: crush
+            en: crush
+          - tl: gusto
+            en: to like
+          - tl: type
+            en: one's type
+          - tl: kilig
+            en: giddy thrill
+      - audio: may_crush_ako_sa_kanya
+        audio_text: May crush ako sa kanya.
+        type: choice
+        prompt: "'May crush ako sa kanya' means..."
+        answer: I have a crush on him
+        distractors:
+          - I am angry at him
+          - I work with him
+          - I am related to him
+      - type: translate
+        prompt_tl: Type ko siya.
+        answer_en: He's my type.
+        extra_words:
+          - friend
+          - brother
+          - boring
+      - type: fill_blank
+        sentence: ___ ako sa kanya noong high school.
+        translation: I liked her back in high school.
+        answer: Gusto
+        options:
+          - Gusto
+          - Galit
+          - Takot
+      - type: translate
+        prompt_en: Don't tell anyone.
+        answer_tl: Huwag mong sabihin sa kahit sino.
+        extra_words:
+          - tanungin
+          - lahat
+          - bukas
+  - id: dating-2-review-05
+    title: Courting - Production
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Sila na' means..."
+        answer: They're together now
+        distractors:
+          - They broke up
+          - They are siblings
+          - They left already
+      - type: translate
+        prompt_en: I'm not ready for a relationship.
+        answer_tl: Hindi pa ako handa sa relasyon.
+        extra_words:
+          - trabaho
+          - gusto
+          - siya
+      - type: match
+        pairs:
+          - tl: manligaw
+            en: to court
+          - tl: manliligaw
+            en: suitor
+          - tl: ligaw
+            en: courtship
+          - tl: sagot
+            en: answer
+      - audio: niligawan_niya_ako_ng_isang_taon
+        audio_text: Niligawan niya ako ng isang taon.
+        type: choice
+        prompt: "'Niligawan niya ako ng isang taon' means..."
+        answer: He courted me for a year
+        distractors:
+          - He worked with me for a year
+          - He avoided me for a year
+          - He wrote to me for a year
+      - type: translate
+        prompt_en: He is courting my sister.
+        answer_tl: Nanliligaw siya sa ate ko.
+        extra_words:
+          - kuya
+          - kaibigan
+          - hindi
+      - type: fill_blank
+        sentence: May ___ na siya ngayon.
+        translation: She has a suitor now.
+        answer: manliligaw
+        options:
+          - manliligaw
+          - kapatid
+          - trabaho
+      - type: translate
+        prompt_tl: Hindi pa siya sumasagot.
+        answer_en: She hasn't given an answer yet.
+        extra_words:
+          - already
+          - called
+          - refused
+      - audio: sila_na_daw
+        type: listen
+        answer_tl: Sila na daw
+        extra_words:
+          - hiwalay
+          - hindi
+  - id: dating-3-review-05
+    title: Asking someone out - Production
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Saan mo gustong kumain?
+        answer_en: Where do you want to eat?
+        extra_words:
+          - when
+          - who
+          - sleep
+      - audio: gusto_mo_bang_mag_kape_tayo_sa_sabado
+        audio_text: Gusto mo bang mag-kape tayo sa Sabado?
+        type: choice
+        prompt: Which asks someone out for coffee?
+        answer: Gusto mo bang mag-kape tayo sa Sabado?
+        distractors:
+          - Nasaan ang kape mo?
+          - Bakit ka umiinom ng kape?
+          - Ilan ang kape mo?
+      - type: match
+        pairs:
+          - tl: lakad
+            en: outing
+          - tl: libre
+            en: free
+          - tl: susunduin
+            en: will pick up
+          - tl: date
+            en: date
+      - type: translate
+        prompt_tl: Libre ka ba bukas ng gabi?
+        answer_en: Are you free tomorrow night?
+        extra_words:
+          - busy
+          - morning
+          - yesterday
+      - type: fill_blank
+        sentence: ___ ba tayong kumain mamaya?
+        translation: Shall we eat out later?
+        answer: Lalabas
+        options:
+          - Lalabas
+          - Matutulog
+          - Magtatrabaho
+      - type: translate
+        prompt_en: I'll pick you up at seven.
+        answer_tl: Susunduin kita ng alas-siyete.
+        extra_words:
+          - tatawagan
+          - alas-nuwebe
+          - siya
+      - audio: may_lakad_ka_ba_sa_sabado
+        type: listen
+        answer_tl: May lakad ka ba sa Sabado
+        extra_words:
+          - Linggo
+          - wala
+      - audio: sige_game_ako
+        audio_text: Sige, game ako.
+        type: choice
+        prompt: "'Sige, game ako' means..."
+        answer: Sure, I'm in
+        distractors:
+          - Sorry I cannot
+          - Let me think about it
+          - I am playing a game
+  - id: dating-4-review-05
+    title: On a date - Production
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: masaya
+            en: fun
+          - tl: kabado
+            en: nervous
+          - tl: ako na
+            en: I'll take care of it
+          - tl: hatid
+            en: to see someone home
+      - audio: ako_na_ang_bahala_sa_bill
+        audio_text: Ako na ang bahala sa bill.
+        type: choice
+        prompt: "'Ako na ang bahala sa bill' means..."
+        answer: I'll take care of the bill
+        distractors:
+          - Split the bill
+          - I forgot my wallet
+          - The bill is wrong
+      - type: translate
+        prompt_en: I had fun tonight.
+        answer_tl: Nag-enjoy ako ngayong gabi.
+        extra_words:
+          - pagod
+          - bukas
+          - siya
+      - type: fill_blank
+        sentence: Medyo ___ ako kanina.
+        translation: I was a bit nervous earlier.
+        answer: kabado
+        options:
+          - kabado
+          - gutom
+          - tulog
+      - type: translate
+        prompt_tl: Hahatid na kita sa inyo.
+        answer_en: I'll walk you home now.
+        accept:
+          - I'll take you home now
+        extra_words:
+          - call
+          - tomorrow
+          - wait
+      - audio: ulitin_natin_ito
+        type: listen
+        answer_tl: Ulitin natin ito
+        extra_words:
+          - tapusin
+          - bukas
+      - type: choice
+        prompt: "'Ulitin natin ito' at the end of a date means..."
+        answer: Let's do this again
+        distractors:
+          - Let's pay again
+          - Let's go home
+          - Let's stop here
+      - type: translate
+        prompt_en: Text me when you get home.
+        answer_tl: I-text mo ako pagdating mo.
+        extra_words:
+          - tawagan
+          - bukas
+          - kami

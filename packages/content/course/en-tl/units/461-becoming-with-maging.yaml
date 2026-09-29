@@ -1,0 +1,281 @@
+id: becoming-with-maging
+title: Becoming with maging and change verbs
+section: grammar-core
+description: Say what someone or something turned into with maging, and describe gradual change with -um- on adjective roots.
+tip: >-
+  "Maging" plus a noun or an adjective means to become: "Naging guro siya"
+  (she became a teacher), "Nagiging mahirap ang buhay" (life is becoming
+  hard), "Magiging malamig ang panahon" (the weather will get cold). The three
+  aspects are naging, nagiging and magiging, and the one who changes is the
+  ang phrase. Tagalog also turns many adjective roots into change-of-state
+  verbs with -um-: laki gives "lumaki" (grew), taas gives "tumaas" (went up),
+  dami gives "dumami" (increased). These -um- forms already carry the idea of
+  becoming, so you do not add maging to them.
+lessons:
+  - id: becoming-with-maging-1
+    title: Naging plus a role
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: naging guro, en: became a teacher }
+          - { tl: naging doktor, en: became a doctor }
+          - { tl: naging inhinyero, en: became an engineer }
+          - { tl: naging pulis, en: became a police officer }
+      - type: choice
+        prompt: "'Naging guro siya pagkatapos ng kolehiyo' means..."
+        answer: She became a teacher after college
+        distractors: ["She became a nurse after college", "She was a teacher before college", "She will become a teacher after college"]
+        audio: naging_guro_siya_pagkatapos_ng_kolehiyo
+        audio_text: Naging guro siya pagkatapos ng kolehiyo.
+      - type: translate
+        prompt_tl: Naging inhinyero ang kuya ko noong nakaraang taon.
+        answer_en: My older brother became an engineer last year.
+        extra_words: ["doctor", "next", "sister"]
+        audio: naging_inhinyero_ang_kuya_ko_noong_nakaraang_taon
+      - type: fill_blank
+        sentence: "___ nars ang ate ko sa Maynila."
+        translation: "My older sister became a nurse in Manila."
+        answer: Naging
+        options: ["Naging", "Nagiging", "Magiging"]
+      - type: translate
+        prompt_en: He became a police officer in our town.
+        answer_tl: Naging pulis siya sa bayan namin.
+        extra_words: ["guro", "doktor", "bukas"]
+      - type: listen
+        audio: naging_inhinyero_ang_kuya_ko_noong_nakaraang_taon
+        answer_tl: Naging inhinyero ang kuya ko noong nakaraang taon
+        extra_words: ["doktor", "ate"]
+      - type: choice
+        prompt: "Which form says 'became'?"
+        answer: naging
+        distractors: ["nagiging", "magiging", "maging"]
+      - type: fill_blank
+        sentence: "Ano ang gusto mong ___ paglaki mo?"
+        translation: "What do you want to become when you grow up?"
+        answer: maging
+        options: ["maging", "naging", "nagiging"]
+        hint: After "gusto mong" the verb stays in its basic form.
+  - id: becoming-with-maging-2
+    title: Becoming a way to be
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: naging mabuti, en: became good }
+          - { tl: naging mahirap, en: became difficult }
+          - { tl: naging masaya, en: became happy }
+          - { tl: naging malinis, en: became clean }
+      - type: choice
+        prompt: "'Naging mahirap ang lakad dahil sa ulan' means..."
+        answer: The walk became hard because of the rain
+        distractors: ["The walk became fun because of the rain", "The walk was cancelled because of the rain", "The walk became long because of the road"]
+        audio: naging_mahirap_ang_lakad_dahil_sa_ulan
+        audio_text: Naging mahirap ang lakad dahil sa ulan.
+      - type: translate
+        prompt_tl: Naging malinis ang kwarto pagkatapos naming maglinis.
+        answer_en: The room became clean after we cleaned.
+        extra_words: ["dirty", "before", "kitchen"]
+        audio: naging_malinis_ang_kwarto_pagkatapos_naming_maglinis
+      - type: fill_blank
+        sentence: "___ masaya ang bahay kapag umuuwi ang mga apo."
+        translation: "The house becomes happy whenever the grandchildren come home."
+        answer: Nagiging
+        options: ["Nagiging", "Naging", "Maging"]
+        hint: A habit takes the ongoing form.
+      - type: translate
+        prompt_en: The line became long at noon.
+        answer_tl: Naging mahaba ang pila nang tanghali.
+        extra_words: ["maikli", "umaga", "bukas"]
+        grading: { ng_nang: true }
+      - type: listen
+        audio: naging_malinis_ang_kwarto_pagkatapos_naming_maglinis
+        answer_tl: Naging malinis ang kwarto pagkatapos naming maglinis
+        extra_words: ["madumi", "kusina"]
+      - type: choice
+        prompt: "Which sentence says the situation is getting harder right now?"
+        answer: Nagiging mahirap ang sitwasyon.
+        distractors: ["Naging mahirap ang sitwasyon.", "Magiging mahirap ang sitwasyon.", "Mahirap ang sitwasyon."]
+      - type: fill_blank
+        sentence: "Sana ___ maayos ang lahat sa susunod na taon."
+        translation: "I hope everything will be fine next year."
+        answer: magiging
+        options: ["magiging", "naging", "nagiging"]
+  - id: becoming-with-maging-3
+    title: Was, is turning, will be
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: maging, en: to become }
+          - { tl: naging, en: became }
+          - { tl: nagiging, en: is becoming }
+          - { tl: magiging, en: will become }
+      - type: choice
+        prompt: "'Magiging doktor siya balang-araw' means..."
+        answer: He will become a doctor someday
+        distractors: ["He became a doctor long ago", "He is becoming a doctor slowly", "He wants to become a doctor now"]
+        audio: magiging_doktor_siya_balang_araw
+        audio_text: Magiging doktor siya balang-araw.
+      - type: translate
+        prompt_tl: Magiging abala kami sa susunod na linggo.
+        answer_en: We will be busy next week.
+        accept: ["We will become busy next week."]
+        extra_words: ["free", "month", "yesterday"]
+        audio: magiging_abala_kami_sa_susunod_na_linggo
+      - type: fill_blank
+        sentence: "___ malamig ang panahon sa Disyembre."
+        translation: "The weather will get cold in December."
+        answer: Magiging
+        options: ["Magiging", "Naging", "Nagiging"]
+      - type: translate
+        prompt_en: You will become a good teacher.
+        answer_tl: Magiging mabuting guro ka.
+        extra_words: ["naging", "doktor", "bukas"]
+      - type: listen
+        audio: magiging_abala_kami_sa_susunod_na_linggo
+        answer_tl: Magiging abala kami sa susunod na linggo
+        extra_words: ["libre", "buwan"]
+      - type: choice
+        prompt: "'Nagiging' is the form to use when..."
+        answer: the change is happening now
+        distractors: ["the change already finished", "the change has not started", "the change never happens"]
+      - type: fill_blank
+        sentence: "Araw-araw ___ mas magaling siya sa gitara."
+        translation: "Every day he becomes better at the guitar."
+        answer: nagiging
+        options: ["nagiging", "naging", "magiging"]
+  - id: becoming-with-maging-4
+    title: Change in people with -um-
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: lumaki, en: grew up }
+          - { tl: gumanda, en: became prettier }
+          - { tl: tumaba, en: gained weight }
+          - { tl: pumayat, en: lost weight }
+      - type: choice
+        prompt: "'Lumaki siya sa probinsya' means..."
+        answer: He grew up in the province
+        distractors: ["He moved to the province", "He works in the province", "He was born in the city"]
+        audio: lumaki_siya_sa_probinsya
+        audio_text: Lumaki siya sa probinsya.
+      - type: translate
+        prompt_tl: Pumayat ang tatay ko dahil sa ehersisyo.
+        answer_en: My father lost weight because of exercise.
+        extra_words: ["mother", "gained", "food"]
+        audio: pumayat_ang_tatay_ko_dahil_sa_ehersisyo
+      - type: fill_blank
+        sentence: "___ ang buhok mo, ang haba na!"
+        translation: "Your hair got long, it is so long now!"
+        answer: Humaba
+        options: ["Humaba", "Hahaba", "Mahaba"]
+      - type: translate
+        prompt_en: The child grew fast this year.
+        answer_tl: Mabilis na lumaki ang bata ngayong taon.
+        extra_words: ["mabagal", "kahapon", "tumaba"]
+      - type: listen
+        audio: pumayat_ang_tatay_ko_dahil_sa_ehersisyo
+        answer_tl: Pumayat ang tatay ko dahil sa ehersisyo
+        extra_words: ["nanay", "tumaba"]
+      - type: choice
+        prompt: "Which word says someone became better-looking?"
+        answer: gumanda
+        distractors: ["maganda", "tumaba", "pumayat"]
+        hint: '"Maganda" only describes; "gumanda" reports a change.'
+      - type: fill_blank
+        sentence: "___ ako nang dalawang kilo nitong bakasyon."
+        translation: "I gained two kilos this vacation."
+        answer: Tumaba
+        options: ["Tumaba", "Pumayat", "Tataba"]
+        grading: { ng_nang: true }
+  - id: becoming-with-maging-5
+    title: Weather, prices, numbers
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: uminit, en: got hot }
+          - { tl: lumamig, en: got cold }
+          - { tl: tumaas, en: went up }
+          - { tl: humina, en: got weaker }
+      - type: choice
+        prompt: "'Tumaas ang presyo ng bigas' means..."
+        answer: The price of rice went up
+        distractors: ["The price of rice went down", "The price of rice stayed the same", "The supply of rice went up"]
+        audio: tumaas_ang_presyo_ng_bigas
+        audio_text: Tumaas ang presyo ng bigas.
+      - type: translate
+        prompt_tl: Lumamig ang panahon nang dumating ang Disyembre.
+        answer_en: The weather got cold when December came.
+        extra_words: ["hot", "left", "June"]
+        audio: lumamig_ang_panahon_nang_dumating_ang_disyembre
+        grading: { ng_nang: true }
+      - type: fill_blank
+        sentence: "___ ang mga tao sa palengke tuwing Sabado."
+        translation: "The people at the market increase in number every Saturday."
+        answer: Dumarami
+        options: ["Dumarami", "Dumami", "Darami"]
+        hint: After "tuwing" the verb takes the ongoing form.
+      - type: translate
+        prompt_en: The rain got strong last night.
+        answer_tl: Lumakas ang ulan kagabi.
+        extra_words: ["humina", "umaga", "hangin"]
+      - type: listen
+        audio: lumamig_ang_panahon_nang_dumating_ang_disyembre
+        answer_tl: Lumamig ang panahon nang dumating ang Disyembre
+        extra_words: ["uminit", "Hunyo"]
+        grading: { ng_nang: true }
+      - type: choice
+        prompt: "Which pair are opposites?"
+        answer: tumaas and bumaba
+        distractors: ["uminit and lumakas", "dumami and lumamig", "humina and pumayat"]
+      - type: fill_blank
+        sentence: "___ ang ingay sa kalye pagkatapos ng alas-diyes."
+        translation: "The noise on the street got weaker after ten o'clock."
+        answer: Humina
+        options: ["Humina", "Lumakas", "Hihina"]
+  - id: becoming-with-maging-6
+    title: Mixed practice
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: maging, en: to become }
+          - { tl: gumanda, en: improved }
+          - { tl: tumaas, en: rose }
+          - { tl: lumaki, en: grew }
+      - type: choice
+        prompt: "Which sentence uses maging rather than an -um- change verb?"
+        answer: Naging guro siya.
+        distractors: ["Lumaki siya sa Cebu.", "Tumaas ang presyo.", "Gumanda ang panahon."]
+      - type: translate
+        prompt_tl: Naging masaya ang bata nang gumanda ang panahon.
+        answer_en: The child became happy when the weather improved.
+        extra_words: ["sad", "worse", "tomorrow"]
+        audio: naging_masaya_ang_bata_nang_gumanda_ang_panahon
+        grading: { ng_nang: true }
+      - type: fill_blank
+        sentence: "Hindi siya ___ doktor kahit gusto ng magulang niya."
+        translation: "He did not become a doctor even though his parents wanted it."
+        answer: naging
+        options: ["naging", "magiging", "maging"]
+      - type: translate
+        prompt_en: Our place became quiet after the storm.
+        answer_tl: Tumahimik ang lugar namin pagkatapos ng bagyo.
+        extra_words: ["maingay", "bago", "naging"]
+      - type: listen
+        audio: naging_masaya_ang_bata_nang_gumanda_ang_panahon
+        answer_tl: Naging masaya ang bata nang gumanda ang panahon
+        extra_words: ["malungkot", "bukas"]
+        grading: { ng_nang: true }
+      - type: choice
+        prompt: "'Nagiging' and 'gumaganda' both describe..."
+        answer: a change that is happening
+        distractors: ["a change that is finished", "a habit in the past", "a wish about tomorrow"]
+      - type: fill_blank
+        sentence: "Sa susunod na buwan, ___ isang taong gulang ang anak namin."
+        translation: "Next month, our child will turn one year old."
+        answer: magiging
+        options: ["magiging", "naging", "nagiging"]

@@ -1,0 +1,421 @@
+# Generated from 435-number-constructions.yaml. Review pass 9 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: number-constructions-review-09
+title: Number constructions - Review 9
+section: grammar-core
+description: "Review number constructions. Recommended interval: at the mastery checkpoint."
+tip: Answer from memory before using choices or hints. This mastery check pass changes the exercise order
+  between reviews.
+lessons:
+  - id: number-constructions-2-review-09
+    title: Native numbers one to ten - Mastery check
+    xp: 10
+    exercises:
+      - audio: sampung_taon_na_siya
+        type: translate
+        prompt_tl: Sampung taon na siya.
+        answer_en: She is ten years old now.
+        extra_words:
+          - nine
+          - months
+          - tomorrow
+      - type: fill_blank
+        sentence: ___ na araw na lang bago ang pasko.
+        translation: Only nine more days before Christmas.
+        answer: Siyam
+        options:
+          - Siyam
+          - Walo
+          - Pito
+      - type: translate
+        prompt_en: I have seven brothers and sisters.
+        answer_tl: Pito ang kapatid ko.
+        accept:
+          - May pitong kapatid ako
+        extra_words:
+          - walo
+          - bahay
+          - wala
+      - audio: sampung_taon_na_siya
+        type: listen
+        answer_tl: Sampung taon na siya
+        extra_words:
+          - siyam
+          - buwan
+      - type: choice
+        prompt: "'Sampu' plus the linker becomes..."
+        answer: sampung
+        distractors:
+          - sampuna
+          - sampu na
+          - sampung na
+      - type: fill_blank
+        sentence: Lima ___ minuto na lang.
+        translation: Only five more minutes.
+        answer: ng
+        options:
+          - ng
+          - na
+          - sa
+        grading:
+          ng_nang: true
+      - type: match
+        pairs:
+          - tl: lima
+            en: five
+          - tl: anim
+            en: six
+          - tl: pito
+            en: seven
+          - tl: sampu
+            en: ten
+      - audio: walo
+        audio_text: walo
+        type: choice
+        prompt: Which is 'eight'?
+        answer: walo
+        distractors:
+          - siyam
+          - pito
+          - anim
+  - id: number-constructions-1-review-09
+    title: Counting with the linker - Mastery check
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: Why is it 'apat na mesa' and not 'apatng mesa'?
+        answer: Apat ends in a consonant, so it takes na
+        distractors:
+          - Apat is plural
+          - Mesa is Spanish
+          - It is a fixed idiom
+      - audio: may_tatlong_bata_sa_loob
+        type: translate
+        prompt_tl: May tatlong bata sa loob.
+        answer_en: There are three children inside.
+        extra_words:
+          - four
+          - outside
+          - dogs
+      - type: fill_blank
+        sentence: Bumili ako ng dalawa___ tinapay.
+        translation: I bought two pieces of bread.
+        answer: ng
+        options:
+          - ng
+          - na
+          - ay
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: We have five chairs.
+        answer_tl: May limang silya kami.
+        extra_words:
+          - anim
+          - mesa
+          - wala
+      - audio: may_tatlong_bata_sa_loob
+        type: listen
+        answer_tl: May tatlong bata sa loob
+        extra_words:
+          - apat
+          - labas
+      - type: choice
+        prompt: Which number takes 'na' rather than -ng?
+        answer: apat
+        distractors:
+          - isa
+          - dalawa
+          - tatlo
+      - type: fill_blank
+        sentence: Anim na ___ ang kailangan namin.
+        translation: We need six eggs.
+        answer: itlog
+        options:
+          - itlog
+          - tubig
+          - bahay
+      - type: match
+        pairs:
+          - tl: isang aso
+            en: one dog
+          - tl: dalawang bata
+            en: two children
+          - tl: tatlong libro
+            en: three books
+          - tl: apat na mesa
+            en: four tables
+  - id: number-constructions-6-review-09
+    title: Numbers in real use - Mastery check
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: The vendor says 'Singkuwenta po.' That is...
+        answer: Fifty pesos
+        distractors:
+          - Fifteen pesos
+          - Five pesos
+          - Five hundred pesos
+      - type: fill_blank
+        sentence: Isang ___ ng bigas po, salamat.
+        translation: One kilo of rice please, thank you.
+        answer: kilo
+        options:
+          - kilo
+          - tasa
+          - piraso
+      - audio: dalawang_kanin_at_isang_adobo_po
+        audio_text: Dalawang kanin at isang adobo po.
+        type: choice
+        prompt: You order at a carinderia. Which sounds natural?
+        answer: Dalawang kanin at isang adobo po.
+        distractors:
+          - Dalawa kanin at isa adobo po.
+          - Kanin dalawang isa adobo po.
+          - Po dalawang kanin isang adobo.
+      - type: translate
+        prompt_en: How many people are coming tomorrow?
+        answer_tl: Ilan ang darating bukas?
+        extra_words:
+          - magkano
+          - bahay
+          - wala
+      - type: match
+        pairs:
+          - tl: Ilan po kayo?
+            en: How many are you?
+          - tl: Apat po kami.
+            en: There are four of us.
+          - tl: Magkano lahat?
+            en: How much for everything?
+          - tl: Dalawang daan po.
+            en: Two hundred pesos.
+      - audio: apat_po_kami_may_mesa_pa_ba_kayo
+        type: translate
+        prompt_tl: Apat po kami, may mesa pa ba kayo?
+        answer_en: There are four of us, do you still have a table?
+        extra_words:
+          - five
+          - chair
+          - tomorrow
+      - type: fill_blank
+        sentence: Ikalawang ___ po sa kanan.
+        translation: Second door on the right.
+        answer: pinto
+        options:
+          - pinto
+          - bahay
+          - palapag
+      - audio: apat_po_kami_may_mesa_pa_ba_kayo
+        type: listen
+        answer_tl: Apat po kami may mesa pa ba kayo
+        extra_words:
+          - lima
+          - silya
+  - id: number-constructions-5-review-09
+    title: Mixed practice - Mastery check
+    xp: 10
+    exercises:
+      - audio: dalawang_tasa_ng_kape_po_salamat
+        type: listen
+        answer_tl: Dalawang tasa ng kape po salamat
+        extra_words:
+          - tatlo
+          - tsaa
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: Which sentence uses the linker correctly?
+        answer: Anim na buwan na akong nandito.
+        distractors:
+          - Anim ng buwan na akong nandito.
+          - Animng buwan na akong nandito.
+          - Anim buwan na akong nandito.
+      - type: fill_blank
+        sentence: Tatlong ___ ang natulog ako kagabi.
+        translation: I slept three hours last night.
+        answer: oras
+        options:
+          - oras
+          - araw
+          - taon
+      - type: match
+        pairs:
+          - tl: dalawang tasa ng kape
+            en: two cups of coffee
+          - tl: isang kilo ng bigas
+            en: one kilo of rice
+          - tl: tatlong piraso
+            en: three pieces
+          - tl: kalahating kilo
+            en: half a kilo
+      - type: choice
+        prompt: "'Kalahati' means..."
+        answer: half
+        distractors:
+          - quarter
+          - double
+          - whole
+      - audio: dalawang_tasa_ng_kape_po_salamat
+        type: translate
+        prompt_tl: Dalawang tasa ng kape po, salamat.
+        answer_en: Two cups of coffee please, thank you.
+        extra_words:
+          - three
+          - tea
+          - water
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Kalahating kilo ___ hipon po.
+        translation: Half a kilo of shrimp please.
+        answer: ng
+        options:
+          - ng
+          - na
+          - sa
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: I want three pieces of bread.
+        answer_tl: Gusto ko ng tatlong piraso ng tinapay.
+        extra_words:
+          - dalawa
+          - tubig
+          - wala
+        grading:
+          ng_nang: true
+  - id: number-constructions-4-review-09
+    title: How many, and ordinals - Mastery check
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: This is my first time here.
+        answer_tl: Unang beses ko dito.
+        accept:
+          - Ito ang unang beses ko dito
+        extra_words:
+          - ikalawa
+          - bahay
+          - wala
+      - audio: ilan_ang_kapatid_mo
+        type: listen
+        answer_tl: Ilan ang kapatid mo
+        extra_words:
+          - magkano
+          - bahay
+      - type: choice
+        prompt: Which ordinal is irregular?
+        answer: una
+        distractors:
+          - ikalawa
+          - ikatlo
+          - ikalima
+      - type: fill_blank
+        sentence: ___ ang bumili ng tiket?
+        translation: How many bought tickets?
+        answer: Ilan
+        options:
+          - Ilan
+          - Magkano
+          - Kailan
+      - type: choice
+        prompt: "'Ilan' asks about..."
+        answer: How many
+        distractors:
+          - How much money
+          - Who
+          - Where
+      - type: match
+        pairs:
+          - tl: una
+            en: first
+          - tl: ikalawa
+            en: second
+          - tl: ikatlo
+            en: third
+          - tl: ikaapat
+            en: fourth
+      - audio: ilan_ang_kapatid_mo
+        type: translate
+        prompt_tl: Ilan ang kapatid mo?
+        answer_en: How many siblings do you have?
+        extra_words:
+          - how much
+          - where
+          - house
+      - type: fill_blank
+        sentence: Nasa ___ palapag ang opisina namin.
+        translation: Our office is on the second floor.
+        answer: ikalawang
+        options:
+          - ikalawang
+          - unang
+          - ikatlong
+  - id: number-constructions-3-review-09
+    title: Bigger numbers and prices - Mastery check
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Magkano? — ___ piso po.
+        translation: How much? — Twenty pesos.
+        answer: Dalawampung
+        options:
+          - Dalawampung
+          - Dalawang
+          - Sampung
+      - type: translate
+        prompt_en: One hundred pesos please.
+        answer_tl: Isang daang piso po.
+        extra_words:
+          - limampu
+          - tubig
+          - wala
+      - audio: limampung_piso_ang_isang_kilo
+        type: listen
+        answer_tl: Limampung piso ang isang kilo
+        extra_words:
+          - dalawampu
+          - palengke
+      - audio: beinte
+        audio_text: beinte
+        type: choice
+        prompt: In markets, prices are often said in Spanish numbers. 'Beinte' is...
+        answer: twenty
+        distractors:
+          - twelve
+          - two
+          - ten
+      - type: fill_blank
+        sentence: ___ ba ito?
+        translation: How much is this?
+        answer: Magkano
+        options:
+          - Magkano
+          - Ilan
+          - Sino
+      - type: match
+        pairs:
+          - tl: labing-isa
+            en: eleven
+          - tl: dalawampu
+            en: twenty
+          - tl: limampu
+            en: fifty
+          - tl: isang daan
+            en: one hundred
+      - type: choice
+        prompt: How is 'labing-' formed?
+        answer: From sampu plus the unit — the teens
+        distractors:
+          - From lima
+          - From lahat
+          - From labas
+      - audio: limampung_piso_ang_isang_kilo
+        type: translate
+        prompt_tl: Limampung piso ang isang kilo.
+        answer_en: A kilo costs fifty pesos.
+        extra_words:
+          - twenty
+          - hundred
+          - market

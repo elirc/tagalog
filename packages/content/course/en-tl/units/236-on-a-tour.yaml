@@ -1,0 +1,270 @@
+id: on-a-tour
+title: On a tour
+section: out-and-about
+description: Join a group tour, follow the schedule, and handle pick-ups, stops, and headcounts.
+tip: >-
+  Tour language leans on time expressions: "Alas-otso ang alis." = Departure is
+  at eight. "Sundo" is a pick-up and "hatid" a drop-off — both are also verbs:
+  "Susunduin ka namin sa hotel." = We'll pick you up at the hotel. Guides count
+  the group with "Kumpleto na tayo?" = Are we all here?
+lessons:
+  - id: on-a-tour-1
+    title: Booking the tour
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: paglilibot, en: tour }
+          - { tl: paalis, en: departing }
+          - { tl: sundo, en: pick-up }
+          - { tl: hatid, en: drop-off }
+      - type: choice
+        prompt: "'Sundo' means..."
+        answer: A pick-up
+        distractors: [A refund, A guide, A ticket]
+        audio: sundo
+        audio_text: Sundo.
+      - type: choice
+        prompt: "'Magkano ang buong tour?' means..."
+        answer: How much is the whole tour?
+        distractors: [How long is the whole tour?, Where does the tour go?, Is the tour full?]
+        audio: magkano_ang_buong_tour
+        audio_text: Magkano ang buong tour?
+      - type: translate
+        prompt_tl: Kasama na ba ang pagkain?
+        answer_en: Is food included?
+        extra_words: [ticket, hotel, guide]
+      - type: fill_blank
+        sentence: "May ___ po ba mula sa hotel?"
+        translation: "Is there a pick-up from the hotel?"
+        answer: sundo
+        options: [sundo, bayad, tiket]
+      - type: listen
+        audio: apat_na_oras_ang_tour
+        answer_tl: Apat na oras ang tour
+        extra_words: [dalawa, araw]
+      - type: choice
+        prompt: "'Puno na po ang tour bukas' means..."
+        answer: Tomorrow's tour is full
+        distractors: [Tomorrow's tour is cancelled, Tomorrow's tour is free, Tomorrow's tour is long]
+        audio: puno_na_po_ang_tour_bukas
+        audio_text: Puno na po ang tour bukas.
+      - type: translate
+        prompt_en: We want to book for two people.
+        answer_tl: Gusto po naming magpa-book para sa dalawa.
+        extra_words: [tatlo, kahapon, hindi]
+  - id: on-a-tour-2
+    title: The schedule
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: alis, en: departure }
+          - { tl: dating, en: arrival }
+          - { tl: hinto, en: stop }
+          - { tl: iskedyul, en: schedule }
+      - type: choice
+        prompt: "'Anong oras ang alis?' means..."
+        answer: What time do we leave?
+        distractors: [What time do we arrive?, Where do we leave from?, How long is the trip?]
+        audio: anong_oras_ang_alis
+        audio_text: Anong oras ang alis?
+      - type: translate
+        prompt_tl: Alas-sais ng umaga ang alis.
+        answer_en: We leave at six in the morning.
+        extra_words: [evening, arrive, stop]
+      - type: fill_blank
+        sentence: "Alas-kuwatro ng hapon ang ___ natin sa hotel."
+        translation: "Our arrival at the hotel is at four in the afternoon."
+        answer: dating
+        options: [dating, alis, hinto]
+      - type: translate
+        prompt_en: How many stops are there?
+        answer_tl: Ilang hinto po ang meron?
+        extra_words: [magkano, saan, bukas]
+      - type: listen
+        audio: tatlong_hinto_lang_po
+        answer_tl: Tatlong hinto lang po
+        extra_words: [apat, oras]
+      - type: choice
+        prompt: "'Huwag po kayong ma-late' means..."
+        answer: Please don't be late
+        distractors: [Please don't be loud, Please don't get off, Please don't pay yet]
+        audio: huwag_po_kayong_ma_late
+        audio_text: Huwag po kayong ma-late.
+      - type: translate
+        prompt_tl: Balik tayo dito bago mag-alas-dose.
+        answer_en: Let's be back here before twelve.
+        extra_words: [leave, hotel, later]
+  - id: on-a-tour-3
+    title: On the bus
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: upuan, en: seat }
+          - { tl: bintana, en: window }
+          - { tl: aircon, en: air conditioning }
+          - { tl: drayber, en: driver }
+      - type: choice
+        prompt: "'Sa tabi po ng bintana' means..."
+        answer: By the window, please
+        distractors: ["Near the driver, please", "At the back, please", "In the middle, please"]
+        audio: sa_tabi_po_ng_bintana
+        audio_text: Sa tabi po ng bintana.
+      - type: translate
+        prompt_en: Is this seat taken?
+        answer_tl: May tao po ba sa upuang ito?
+        extra_words: [wala, bintana, bukas]
+      - type: fill_blank
+        sentence: "Sobrang lamig ng ___, puwede po bang hinaan?"
+        translation: "The air conditioning is too cold, could you turn it down?"
+        answer: aircon
+        options: [aircon, bintana, upuan]
+      - type: translate
+        prompt_tl: Nasusuka ako sa biyahe.
+        answer_en: I get carsick on the trip.
+        extra_words: [hungry, sleepy, driver]
+      - type: listen
+        audio: umupo_po_kayo_kung_saan_gusto
+        answer_tl: Umupo po kayo kung saan gusto
+        extra_words: [tumayo, bintana]
+      - type: choice
+        prompt: "Which sentence asks for a rest stop?"
+        answer: Puwede po bang huminto sandali?
+        distractors: [Puwede po bang bumilis?, Puwede po bang magbayad?, Puwede po bang umalis?]
+        audio: puwede_po_bang_huminto_sandali
+        audio_text: Puwede po bang huminto sandali?
+      - type: translate
+        prompt_en: The trip is two hours from here.
+        answer_tl: Dalawang oras ang biyahe mula rito.
+        extra_words: [isa, malapit, bukas]
+  - id: on-a-tour-4
+    title: At each stop
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: bumaba, en: to get off }
+          - { tl: sumakay, en: to get on }
+          - { tl: maghintay, en: to wait }
+          - { tl: kumpleto, en: complete }
+      - type: choice
+        prompt: "'Kumpleto na tayo?' means..."
+        answer: Are we all here?
+        distractors: [Are we done eating?, Is the tour over?, Have we paid?]
+        audio: kumpleto_na_tayo
+        audio_text: Kumpleto na tayo?
+      - type: translate
+        prompt_tl: Tatlumpung minuto lang po dito.
+        answer_en: We only have thirty minutes here.
+        extra_words: [hours, there, later]
+      - type: fill_blank
+        sentence: "___ po kayo sa bus pagkatapos ng litrato."
+        translation: "Please get back on the bus after the photo."
+        answer: Sumakay
+        options: [Sumakay, Bumaba, Maghintay]
+      - type: translate
+        prompt_en: May we get off here?
+        answer_tl: Puwede po ba kaming bumaba dito?
+        extra_words: [sumakay, bukas, magkano]
+      - type: listen
+        audio: may_kulang_pa_tayong_isa
+        answer_tl: May kulang pa tayong isa
+        extra_words: [kumpleto, bus]
+      - type: choice
+        prompt: "The guide says 'Hintayin natin si Ate.' That means..."
+        answer: Let's wait for her
+        distractors: [Let's leave without her, Let's call her, Let's follow her]
+        audio: hintayin_natin_si_ate
+        audio_text: Hintayin natin si Ate.
+      - type: translate
+        prompt_tl: Huwag po kayong lalayo sa grupo.
+        answer_en: Please don't go far from the group.
+        extra_words: [bus, photo, later]
+  - id: on-a-tour-5
+    title: Questions along the way
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: banyo, en: restroom }
+          - { tl: tubig, en: water }
+          - { tl: kainan, en: eatery }
+          - { tl: susunod, en: next }
+      - type: choice
+        prompt: "'Saan po ang banyo?' means..."
+        answer: Where is the restroom?
+        distractors: [Where is the bus?, Where do we eat?, Where do we pay?]
+        audio: saan_po_ang_banyo
+        audio_text: Saan po ang banyo?
+      - type: translate
+        prompt_en: What is the next stop?
+        answer_tl: Ano po ang susunod na hinto?
+        extra_words: [huling, magkano, kanina]
+      - type: fill_blank
+        sentence: "May ___ po ba malapit dito?"
+        translation: "Is there an eatery near here?"
+        answer: kainan
+        options: [kainan, bintana, drayber]
+      - type: translate
+        prompt_tl: Bibili muna ako ng tubig.
+        answer_en: I'll buy some water first.
+        extra_words: [food, later, bus]
+      - type: listen
+        audio: gutom_na_po_ba_kayo
+        answer_tl: Gutom na po ba kayo
+        extra_words: [uhaw, pagod]
+      - type: choice
+        prompt: "Which sentence asks whether lunch is included?"
+        answer: Kasama po ba ang tanghalian?
+        distractors: [Masarap po ba ang tanghalian?, Anong oras ang tanghalian?, Saan po ang tanghalian?]
+        audio: kasama_po_ba_ang_tanghalian
+        audio_text: Kasama po ba ang tanghalian?
+      - type: translate
+        prompt_en: How much longer until we get there?
+        answer_tl: Gaano pa katagal bago tayo makarating?
+        extra_words: [malayo, bukas, hinto]
+  - id: on-a-tour-6
+    title: End of the day
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "The guide asks 'Kumusta po ang tour?' A natural reply is..."
+        answer: Ang saya po, salamat
+        distractors: [Wala po akong tiket, Bawal po dito, Saan po ang bus?]
+        audio: ang_saya_po_salamat
+        audio_text: Ang saya po, salamat.
+      - type: translate
+        prompt_en: Please drop us at the hotel.
+        answer_tl: Ihatid po ninyo kami sa hotel.
+        extra_words: [sunduin, bukas, palengke]
+      - type: match
+        pairs:
+          - { tl: tip, en: tip }
+          - { tl: pasasalamat, en: thanks }
+          - { tl: susunod na taon, en: next year }
+          - { tl: muli, en: again }
+      - type: translate
+        prompt_tl: Salamat po sa maayos na paggabay.
+        answer_en: Thank you for guiding us so well.
+        extra_words: [hotel, tomorrow, seat]
+      - type: fill_blank
+        sentence: "Babalik po kami ___ na taon."
+        translation: "We'll come back next year."
+        answer: susunod
+        options: [susunod, nakaraan, bawat]
+      - type: listen
+        audio: ingat_po_kayo_sa_pag_uwi
+        answer_tl: Ingat po kayo sa pag-uwi
+        extra_words: [salamat, bukas]
+      - type: choice
+        prompt: "Which sentence recommends the tour to a friend?"
+        answer: Sulit ang tour, subukan mo
+        distractors: ["Mahal ang tour, huwag mo nang subukan", "Sarado ang tour", "Wala akong tiket"]
+        audio: sulit_ang_tour_subukan_mo
+        audio_text: Sulit ang tour, subukan mo.
+      - type: translate
+        prompt_en: We'll leave a review online.
+        answer_tl: Magsusulat kami ng review online.
+        extra_words: [hindi, bukas, hotel]

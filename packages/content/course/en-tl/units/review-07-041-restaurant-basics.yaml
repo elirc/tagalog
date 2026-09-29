@@ -1,0 +1,375 @@
+# Generated from 041-restaurant-basics.yaml. Review pass 7 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: restaurant-basics-review-07
+title: At a restaurant - Review 7
+section: foundations
+description: "Review at a restaurant. Recommended interval: six weeks later."
+tip: Answer from memory before using choices or hints. This interleaved practice pass changes the exercise
+  order between reviews.
+lessons:
+  - id: restaurant-basics-6-review-07
+    title: A short visit - Interleaved practice
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ po kayo?
+        translation: How many are you?
+        answer: Ilan
+        options:
+          - Ilan
+          - Sino
+          - Saan
+      - audio: sandali_lang_po
+        type: listen
+        answer_tl: Sandali lang po
+        extra_words:
+          - tapos, ilan
+      - audio: salamat_po_masarap_ang_pagkain
+        audio_text: Salamat po, masarap ang pagkain.
+        type: choice
+        prompt: How do you thank the staff as you leave?
+        answer: Salamat po, masarap ang pagkain
+        distractors:
+          - Wala po akong pera
+          - Mahal po masyado
+          - Bukas na lang po
+      - type: translate
+        prompt_en: We will come back.
+        answer_tl: Babalik po kami.
+        extra_words:
+          - kahapon, wala, kumain
+      - audio: tatlo_po_kami
+        audio_text: Tatlo po kami.
+        type: choice
+        prompt: You enter and there are three of you. You say...
+        answer: Tatlo po kami
+        distractors:
+          - Tatlo po ang menu
+          - Wala po kaming mesa
+          - Tatlong piso po
+      - type: translate
+        prompt_en: We are done, thank you.
+        answer_tl: Tapos na po kami, salamat.
+        extra_words:
+          - hindi, bukas, gutom
+      - type: match
+        pairs:
+          - tl: Ilan po kayo?
+            en: How many are you?
+          - tl: Dito po kayo.
+            en: This way, please.
+          - tl: Sandali lang po.
+            en: Just a moment.
+          - tl: Tapos na po kami.
+            en: We are done.
+      - type: translate
+        prompt_tl: Sandali lang po, pipili pa kami.
+        answer_en: Just a moment, we are still choosing.
+        extra_words:
+          - eating, paying, tomorrow
+  - id: restaurant-basics-5-review-07
+    title: During the meal - Interleaved practice
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Sobra po ang kanin para sa akin.
+        answer_en: The rice is too much for me.
+        extra_words:
+          - little, cold, plate
+      - type: fill_blank
+        sentence: Marumi po ang ___, pakipalit.
+        translation: The plate is dirty, please replace it.
+        answer: plato
+        options:
+          - plato
+          - menu
+          - sukli
+      - audio: pakipalit_po
+        audio_text: Pakipalit po.
+        type: choice
+        prompt: "'Pakipalit po' means..."
+        answer: Please change it
+        distractors:
+          - Please wait
+          - Please pay
+          - Please sit down
+      - audio: masarap_po_ang_pagkain
+        type: listen
+        answer_tl: Masarap po ang pagkain
+        extra_words:
+          - malamig, sobra
+      - type: translate
+        prompt_tl: Pwede po bang pahingi ng isa pang baso?
+        answer_en: May I have one more glass?
+        extra_words:
+          - plate, spoon, table
+      - type: match
+        pairs:
+          - tl: plato
+            en: plate
+          - tl: baso
+            en: glass
+          - tl: masarap
+            en: delicious
+          - tl: sobra
+            en: too much
+      - audio: kumusta_po_ang_pagkain
+        audio_text: Kumusta po ang pagkain?
+        type: choice
+        prompt: The waiter asks 'Kumusta po ang pagkain?' They mean...
+        answer: How is the food?
+        distractors:
+          - Do you want the bill?
+          - Are you leaving?
+          - Is the table clean?
+      - type: translate
+        prompt_en: The food is delicious, thank you.
+        answer_tl: Masarap po ang pagkain, salamat.
+        extra_words:
+          - malamig, mahal, bukas
+  - id: restaurant-basics-4-review-07
+    title: Special requests - Interleaved practice
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: May I have water, please.
+        answer_tl: Pahingi po ng tubig.
+        extra_words:
+          - kape, wala, mesa
+      - type: translate
+        prompt_tl: Kulang po ang tinidor.
+        answer_en: We are short a fork.
+        accept:
+          - There is no fork
+        extra_words:
+          - spoon, plate, hot
+      - type: fill_blank
+        sentence: Pahingi po ng isa pang ___.
+        translation: May I have one more spoon.
+        answer: kutsara
+        options:
+          - kutsara
+          - mesa
+          - sukli
+      - audio: malamig_po_pakiinit
+        audio_text: Malamig po, pakiinit.
+        type: choice
+        prompt: How do you say the food is cold and ask them to reheat it?
+        answer: Malamig po, pakiinit
+        distractors:
+          - Mainit po, pakilamig
+          - Mahal po, pakibawas
+          - Masarap po, pakidagdag
+      - audio: pahingi_po_ng_tubig
+        type: listen
+        answer_tl: Pahingi po ng tubig
+        extra_words:
+          - kape, kutsara
+      - type: translate
+        prompt_en: No onions, please.
+        answer_tl: Walang sibuyas po.
+        extra_words:
+          - maraming, bawang, wala
+      - type: match
+        pairs:
+          - tl: pakiabot
+            en: please pass
+          - tl: kutsara
+            en: spoon
+          - tl: tinidor
+            en: fork
+          - tl: tissue
+            en: tissue
+      - audio: pakiabot_po_ng_kutsara
+        audio_text: Pakiabot po ng kutsara.
+        type: choice
+        prompt: "'Pakiabot po ng kutsara' means..."
+        answer: Please pass the spoon
+        distractors:
+          - Please wash the spoon
+          - I lost the spoon
+          - The spoon is dirty
+  - id: restaurant-basics-3-review-07
+    title: Reading the menu - Interleaved practice
+    xp: 10
+    exercises:
+      - audio: ulam
+        audio_text: Ulam.
+        type: choice
+        prompt: "'Ulam' means..."
+        answer: The dish eaten with rice
+        distractors:
+          - The dessert
+          - The drink
+          - The bill
+      - type: translate
+        prompt_tl: Ano ang ulam ninyo ngayon?
+        answer_en: What is your dish today?
+        extra_words:
+          - yesterday, price, who
+      - type: translate
+        prompt_en: I want soup and vegetables.
+        answer_tl: Gusto ko ng sabaw at gulay.
+        extra_words:
+          - karne, ayaw, kanin
+      - type: fill_blank
+        sentence: Walang ___ ang ulam na ito.
+        translation: This dish has no meat.
+        answer: karne
+        options:
+          - karne
+          - mesa
+          - menu
+      - audio: gulay
+        audio_text: Gulay.
+        type: choice
+        prompt: "'Gulay' means..."
+        answer: Vegetables
+        distractors:
+          - Meat
+          - Soup
+          - Rice
+      - audio: gusto_ko_ng_sabaw
+        type: listen
+        answer_tl: Gusto ko ng sabaw
+        extra_words:
+          - gulay, karne
+      - type: translate
+        prompt_tl: Mahal ang karne sa menu.
+        answer_en: The meat is expensive on the menu.
+        extra_words:
+          - cheap, soup, table
+      - type: match
+        pairs:
+          - tl: ulam
+            en: main dish
+          - tl: sabaw
+            en: soup
+          - tl: gulay
+            en: vegetables
+          - tl: karne
+            en: meat
+  - id: restaurant-basics-2-review-07
+    title: Getting a table - Interleaved practice
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: Para sa dalawa po.
+            en: For two, please.
+          - tl: bakante
+            en: vacant
+          - tl: reserba
+            en: reservation
+          - tl: upuan
+            en: seat
+      - audio: may_bakante_po_ba_kayo
+        audio_text: May bakante po ba kayo?
+        type: choice
+        prompt: "'May bakante po ba kayo?' means..."
+        answer: Do you have an open table?
+        distractors:
+          - Are you open today?
+          - Is the food ready?
+          - Can I pay now?
+      - type: translate
+        prompt_en: A table for two, please.
+        answer_tl: Mesa para sa dalawa po.
+        extra_words:
+          - tatlo, menu, wala
+      - type: translate
+        prompt_tl: Wala po kaming reserba.
+        answer_en: We don't have a reservation.
+        extra_words:
+          - table, waiter, later
+      - type: fill_blank
+        sentence: May ___ po ba kayo para sa apat?
+        translation: Do you have a table for four?
+        answer: mesa
+        options:
+          - mesa
+          - menu
+          - sukli
+      - audio: dito_po_kayo
+        audio_text: Dito po kayo.
+        type: choice
+        prompt: The waiter says 'Dito po kayo.' That means...
+        answer: This way, please
+        distractors:
+          - We are closed
+          - Please wait outside
+          - Pay at the counter
+      - audio: mesa_para_sa_dalawa_po
+        type: listen
+        answer_tl: Mesa para sa dalawa po
+        extra_words:
+          - tatlo, upuan
+      - type: translate
+        prompt_tl: Maghihintay po kami.
+        answer_en: We will wait.
+        extra_words:
+          - eat, leave, tomorrow
+  - id: restaurant-basics-1-review-07
+    title: Restaurant words - Interleaved practice
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Where is the table?
+        answer_tl: Nasaan ang mesa?
+        extra_words:
+          - menu, sino, bakit
+      - type: match
+        pairs:
+          - tl: restawran
+            en: restaurant
+          - tl: menu
+            en: menu
+          - tl: mesa
+            en: table
+          - tl: waiter
+            en: waiter
+      - audio: restawran
+        audio_text: Restawran.
+        type: choice
+        prompt: "'Restawran' means..."
+        answer: Restaurant
+        distractors:
+          - Market
+          - Kitchen
+          - Bakery
+      - audio: pahingi_po_ng_menu
+        audio_text: Pahingi po ng menu.
+        type: choice
+        prompt: "'Pahingi po ng menu' means..."
+        answer: May I have the menu, please
+        distractors:
+          - Where is the table, please
+          - The menu is expensive
+          - I don't want the menu
+      - type: translate
+        prompt_tl: Malaki ang restawran.
+        answer_en: The restaurant is big.
+        extra_words:
+          - small, table, cheap
+      - type: fill_blank
+        sentence: Pahingi po ng ___.
+        translation: May I have the menu, please.
+        answer: menu
+        options:
+          - menu
+          - mesa
+          - sukli
+      - audio: pahingi_po_ng_menu
+        type: listen
+        answer_tl: Pahingi po ng menu
+        extra_words:
+          - tubig, mesa
+      - audio: kuya_pasensya_po
+        audio_text: Kuya, pasensya po.
+        type: choice
+        prompt: How do you politely get a waiter's attention?
+        answer: Kuya, pasensya po
+        distractors:
+          - Ikaw, halika
+          - Bilis
+          - Hoy ikaw

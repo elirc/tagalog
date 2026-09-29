@@ -1,0 +1,413 @@
+# Generated from 132-furniture.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: furniture-review-01
+title: Furniture - Review 1
+section: everyday
+description: "Review furniture. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: furniture-1-review-01
+    title: In the living room - Recognition
+    xp: 10
+    exercises:
+      - audio: sopa
+        audio_text: Sopa.
+        type: choice
+        prompt: "'Sopa' means..."
+        answer: Sofa
+        distractors:
+          - Shelf
+          - Curtain
+          - Mirror
+      - audio: estante
+        audio_text: Estante.
+        type: choice
+        prompt: "'Estante' means..."
+        answer: Shelf
+        distractors:
+          - Sofa
+          - Table
+          - Chair
+      - type: translate
+        prompt_tl: Malambot ang sopa namin.
+        answer_en: Our sofa is soft.
+        extra_words:
+          - hard
+          - new
+          - small
+      - type: fill_blank
+        sentence: Nasa ___ ang mga libro.
+        translation: The books are on the shelf.
+        answer: estante
+        options:
+          - estante
+          - kama
+          - banyo
+      - audio: malambot_ang_sopa_namin
+        type: listen
+        answer_tl: Malambot ang sopa namin
+        extra_words:
+          - matigas
+          - bago
+      - audio: kurtina
+        audio_text: Kurtina.
+        type: choice
+        prompt: "'Kurtina' means..."
+        answer: Curtain
+        distractors:
+          - Carpet
+          - Blanket
+          - Pillow
+      - type: translate
+        prompt_en: The side table is beside the sofa.
+        answer_tl: Nasa tabi ng sopa ang lamesita.
+        extra_words:
+          - ilalim
+          - estante
+          - malayo
+      - type: match
+        pairs:
+          - tl: sopa
+            en: sofa
+          - tl: lamesita
+            en: side table
+          - tl: estante
+            en: shelf
+          - tl: kurtina
+            en: curtain
+  - id: furniture-2-review-01
+    title: In the bedroom - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: The mirror is above the dresser.
+        answer_tl: Nasa ibabaw ng tokador ang salamin.
+        extra_words:
+          - ilalim
+          - kama
+          - malayo
+      - type: fill_blank
+        sentence: Nasa ___ ng kama ang tsinelas ko.
+        translation: My slippers are under the bed.
+        answer: ilalim
+        options:
+          - ilalim
+          - ibabaw
+          - tabi
+      - audio: puno_na_ang_aparador
+        audio_text: Puno na ang aparador.
+        type: choice
+        prompt: How do you say the wardrobe is full?
+        answer: Puno na ang aparador
+        distractors:
+          - Walang laman ang aparador
+          - Bago ang aparador
+          - Maliit ang aparador
+      - audio: nasa_ilalim_ng_kama
+        type: listen
+        answer_tl: Nasa ilalim ng kama
+        extra_words:
+          - ibabaw
+          - tabi
+      - type: translate
+        prompt_tl: Kulang kami ng isang kama.
+        answer_en: We're one bed short.
+        extra_words:
+          - two
+          - cabinet
+          - extra
+      - type: translate
+        prompt_en: Put the pillow on the bed.
+        answer_tl: Ilagay mo ang unan sa kama.
+        extra_words:
+          - kumot
+          - ilalim
+          - mamaya
+      - type: match
+        pairs:
+          - tl: kutson
+            en: mattress
+          - tl: tokador
+            en: dresser
+          - tl: salamin
+            en: mirror
+          - tl: kabinet
+            en: cabinet
+      - audio: matigas_ang_kutson
+        audio_text: Matigas ang kutson.
+        type: choice
+        prompt: "'Matigas ang kutson' means..."
+        answer: The mattress is hard
+        distractors:
+          - The mattress is soft
+          - The mattress is new
+          - The mattress is small
+  - id: furniture-3-review-01
+    title: Describing furniture - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ ang mesa kaya mabigat.
+        translation: The table is wooden so it's heavy.
+        answer: Kahoy
+        options:
+          - Kahoy
+          - Plastik
+          - Papel
+      - audio: masyadong_malaki_ang_aparador
+        audio_text: Masyadong malaki ang aparador para sa kwarto.
+        type: choice
+        prompt: How do you say a piece of furniture is too big for the room?
+        answer: Masyadong malaki ang aparador para sa kwarto
+        distractors:
+          - Masyadong maliit ang kwarto para sa akin
+          - Bago ang aparador sa kwarto
+          - Wala kaming aparador sa kwarto
+      - audio: luma_na_ang_silya
+        type: listen
+        answer_tl: Luma na ang silya
+        extra_words:
+          - bago
+          - mesa
+      - type: translate
+        prompt_en: This chair is light, I can carry it.
+        answer_tl: Magaan ang silyang ito, kaya kong buhatin.
+        extra_words:
+          - mabigat
+          - mesa
+          - bukas
+      - type: translate
+        prompt_tl: Nagkakalawang na ang paa ng mesa.
+        answer_en: The table legs are rusting.
+        extra_words:
+          - chair
+          - new
+          - wooden
+      - type: match
+        pairs:
+          - tl: luma
+            en: old
+          - tl: bago
+            en: new
+          - tl: kahoy
+            en: wood
+          - tl: plastik
+            en: plastic
+      - audio: yari_sa_kahoy
+        audio_text: Yari sa kahoy.
+        type: choice
+        prompt: "'Yari sa kahoy' means..."
+        answer: Made of wood
+        distractors:
+          - Made of plastic
+          - Made of metal
+          - Made of glass
+      - type: translate
+        prompt_tl: Luma na ang silya pero matibay pa.
+        answer_en: The chair is old but still sturdy.
+        extra_words:
+          - new
+          - broken
+          - soft
+  - id: furniture-4-review-01
+    title: Moving things around - Recognition
+    xp: 10
+    exercises:
+      - audio: ingat_sa_sahig
+        audio_text: Ingat sa sahig, magasgasan iyan.
+        type: choice
+        prompt: Which warns someone about the floor while moving furniture?
+        answer: Ingat sa sahig, magasgasan iyan
+        distractors:
+          - Ingat sa bubong, matataas iyan
+          - Bilisan mo, wala namang problema
+          - Iwan mo na lang diyan
+      - audio: itulak_mo_nang_dahan_dahan
+        type: listen
+        answer_tl: Itulak mo nang dahan-dahan
+        extra_words:
+          - hilahin
+          - mabilis
+      - type: translate
+        prompt_tl: Doon mo na lang ilagay ang estante.
+        answer_en: Just put the shelf over there.
+        extra_words:
+          - here
+          - buy
+          - later
+      - type: translate
+        prompt_en: The room looks bigger now.
+        answer_tl: Mas malaki ang tingin sa kwarto ngayon.
+        extra_words:
+          - maliit
+          - kahapon
+          - bago
+      - type: match
+        pairs:
+          - tl: ilipat
+            en: to move something
+          - tl: buhatin
+            en: to lift
+          - tl: itulak
+            en: to push
+          - tl: hilahin
+            en: to pull
+      - audio: ilipat_natin_ang_sopa
+        audio_text: Ilipat natin ang sopa sa tabi ng bintana.
+        type: choice
+        prompt: "'Ilipat natin ang sopa sa tabi ng bintana' means..."
+        answer: Let's move the sofa beside the window
+        distractors:
+          - Let's throw out the sofa
+          - Let's buy a sofa for the window
+          - Let's clean under the sofa
+      - type: translate
+        prompt_en: Push it slowly, don't lift it.
+        answer_tl: Itulak mo nang dahan-dahan, huwag mong buhatin.
+        extra_words:
+          - hilahin
+          - mabilis
+          - mamaya
+      - type: fill_blank
+        sentence: ___ mo ako, mabigat ito.
+        translation: Help me, this is heavy.
+        answer: Tulungan
+        options:
+          - Tulungan
+          - Itulak
+          - Hilahin
+  - id: furniture-5-review-01
+    title: Mixed practice - Recognition
+    xp: 10
+    exercises:
+      - audio: nasa_sulok_ang_lamesita
+        type: listen
+        answer_tl: Nasa sulok ang lamesita
+        extra_words:
+          - gitna
+          - mesa
+      - type: translate
+        prompt_en: There's no space for another cabinet.
+        answer_tl: Wala nang lugar para sa isa pang kabinet.
+        extra_words:
+          - marami
+          - estante
+          - bukas
+      - type: translate
+        prompt_tl: Maluwag ang kwarto pagkatapos naming maglipat.
+        answer_en: The room feels roomy after we rearranged.
+        extra_words:
+          - crowded
+          - before
+          - bought
+      - type: match
+        pairs:
+          - tl: sa gitna
+            en: in the middle
+          - tl: sa sulok
+            en: in the corner
+          - tl: sa harap
+            en: in front
+          - tl: sa likod
+            en: behind
+      - audio: nasa_sulok_ang_lamesita
+        audio_text: Nasa sulok ang lamesita.
+        type: choice
+        prompt: "'Nasa sulok ang lamesita' means..."
+        answer: The side table is in the corner
+        distractors:
+          - The side table is in the middle
+          - The side table is in front
+          - The side table is behind the door
+      - type: translate
+        prompt_tl: Nasa likod ng pinto ang salamin.
+        answer_en: The mirror is behind the door.
+        extra_words:
+          - front
+          - window
+          - table
+      - type: fill_blank
+        sentence: Ilagay mo ang mesa sa ___ ng sala.
+        translation: Put the table in the middle of the living room.
+        answer: gitna
+        options:
+          - gitna
+          - ilalim
+          - likod
+      - audio: masikip_kasi_ang_dami_ng_gamit
+        audio_text: Masikip kasi ang dami ng gamit.
+        type: choice
+        prompt: Which describes a crowded room?
+        answer: Masikip kasi ang dami ng gamit
+        distractors:
+          - Maluwag kasi kaunti ang gamit
+          - Walang laman ang kwarto
+          - Bago ang lahat ng gamit
+  - id: furniture-6-review-01
+    title: Furnishing a home - Recognition
+    xp: 10
+    exercises:
+      - audio: salamat_pagawa_lang_sa_kanto
+        audio_text: Salamat, pagawa lang sa kanto.
+        type: choice
+        prompt: A friend admires your new shelf. Reply modestly.
+        answer: Salamat, pagawa lang sa kanto
+        distractors:
+          - Mahal ito kaya huwag mong hawakan
+          - Ayaw ko rin talaga niyan
+          - Wala akong estante
+      - type: translate
+        prompt_en: We bought the table secondhand from a neighbor.
+        answer_tl: Binili namin ang mesa nang segunda mano sa kapitbahay.
+        extra_words:
+          - bago
+          - tindahan
+          - bukas
+      - audio: kama_muna_tapos_mesa_at_silya
+        audio_text: Kama muna, tapos mesa at silya.
+        type: choice
+        prompt: You're furnishing a small flat. What do you buy first?
+        answer: Kama muna, tapos mesa at silya
+        distractors:
+          - Kurtina muna bago ang kama
+          - Salamin muna bago lahat
+          - Wala munang bibilhin
+      - type: match
+        pairs:
+          - tl: segunda mano
+            en: secondhand
+          - tl: pagawa
+            en: made to order
+          - tl: sukat
+            en: measurement
+          - tl: kasya
+            en: fits
+      - type: translate
+        prompt_en: Will the sofa fit in the living room?
+        answer_tl: Kasya kaya ang sopa sa sala?
+        extra_words:
+          - kwarto
+          - malaki
+          - bukas
+      - type: translate
+        prompt_tl: Segunda mano lang pero maayos pa.
+        answer_en: It's only secondhand but still in good shape.
+        extra_words:
+          - new
+          - broken
+          - expensive
+      - type: fill_blank
+        sentence: Kunin mo muna ang ___ bago bumili.
+        translation: Take the measurements first before buying.
+        answer: sukat
+        options:
+          - sukat
+          - resibo
+          - listahan
+      - audio: kasya_kaya_ang_sopa_sa_sala
+        type: listen
+        answer_tl: Kasya kaya ang sopa sa sala
+        extra_words:
+          - kwarto
+          - bukas

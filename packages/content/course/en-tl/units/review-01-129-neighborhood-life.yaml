@@ -1,0 +1,415 @@
+# Generated from 129-neighborhood-life.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: neighborhood-life-review-01
+title: Neighborhood life - Review 1
+section: everyday
+description: "Review neighborhood life. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: neighborhood-life-1-review-01
+    title: Neighbors - Recognition
+    xp: 10
+    exercises:
+      - audio: kapitbahay
+        audio_text: Kapitbahay.
+        type: choice
+        prompt: "'Kapitbahay' means..."
+        answer: Neighbor
+        distractors:
+          - Relative
+          - Landlord
+          - Guest
+      - audio: saan_ka_pupunta
+        audio_text: Saan ka pupunta?
+        type: choice
+        prompt: A neighbor asks 'Saan ka pupunta?' This is...
+        answer: Ordinary friendly small talk
+        distractors:
+          - A serious interrogation
+          - A request for money
+          - A formal invitation
+      - type: translate
+        prompt_tl: Mabait ang mga kapitbahay namin.
+        answer_en: Our neighbors are kind.
+        extra_words:
+          - noisy
+          - far
+          - new
+      - type: fill_blank
+        sentence: Nasa ___ ang tindahan.
+        translation: The store is on the corner.
+        answer: kanto
+        options:
+          - kanto
+          - banyo
+          - kusina
+      - audio: mabait_ang_mga_kapitbahay_namin
+        type: listen
+        answer_tl: Mabait ang mga kapitbahay namin
+        extra_words:
+          - maingay
+          - malayo
+      - audio: sa_tindahan_lang
+        audio_text: Sa tindahan lang.
+        type: choice
+        prompt: How do you answer 'Saan ka pupunta?' casually?
+        answer: Sa tindahan lang
+        distractors:
+          - Wala kang pakialam
+          - Bakit mo tinatanong
+          - Hindi ko sasabihin
+      - type: translate
+        prompt_en: Our neighbor lives next door.
+        answer_tl: Katabi lang namin ang kapitbahay namin.
+        extra_words:
+          - malayo
+          - bagong
+          - umalis
+      - type: match
+        pairs:
+          - tl: kapitbahay
+            en: neighbor
+          - tl: kanto
+            en: street corner
+          - tl: kalye
+            en: street
+          - tl: eskinita
+            en: narrow alley
+  - id: neighborhood-life-2-review-01
+    title: At the sari-sari store - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: One sachet of shampoo, please.
+        answer_tl: Isang sachet ng shampoo po.
+        extra_words:
+          - dalawang
+          - sabon
+          - salamat
+      - type: fill_blank
+        sentence: Pabili po ng ___ ng suka.
+        translation: I'd like to buy a small portion of vinegar.
+        answer: tingi
+        options:
+          - tingi
+          - kilo
+          - dosena
+      - audio: pabili_po
+        audio_text: Pabili po.
+        type: choice
+        prompt: How do you start an order at a sari-sari store?
+        answer: Pabili po
+        distractors:
+          - Paalam po
+          - Salamat po
+          - Tuloy po kayo
+      - audio: pabili_po_ng_asin
+        type: listen
+        answer_tl: Pabili po ng asin
+        extra_words:
+          - salamat
+          - mamaya
+      - type: translate
+        prompt_tl: Wala akong barya, pasensya po.
+        answer_en: I don't have small change, sorry.
+        extra_words:
+          - money
+          - later
+          - buy
+      - type: translate
+        prompt_en: Can I pay tomorrow?
+        answer_tl: Pwede po bang bukas na lang ang bayad?
+        extra_words:
+          - ngayon
+          - bumili
+          - salamat
+      - type: match
+        pairs:
+          - tl: sari-sari store
+            en: corner store
+          - tl: tingi
+            en: sold in small portions
+          - tl: tindera
+            en: storekeeper
+          - tl: utang
+            en: credit
+      - audio: tingi
+        audio_text: Tingi.
+        type: choice
+        prompt: "'Tingi' means..."
+        answer: Sold in small single portions
+        distractors:
+          - Sold by the sack
+          - Sold on credit
+          - Sold at a discount
+  - id: neighborhood-life-3-review-01
+    title: Small errands - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ lang ako, babalik agad.
+        translation: I'll just be a moment, I'll be right back.
+        answer: Sandali
+        options:
+          - Sandali
+          - Matagal
+          - Bukas
+      - audio: sige_po_ako_na_ang_bahala
+        audio_text: Sige po, ako na ang bahala.
+        type: choice
+        prompt: A neighbor asks you to watch their house. Agree helpfully.
+        answer: Sige po, ako na ang bahala
+        distractors:
+          - Ayaw ko po nito
+          - Wala po akong oras
+          - Bakit po ako pa
+      - audio: sandali_lang_ako_babalik_agad
+        type: listen
+        answer_tl: Sandali lang ako babalik agad
+        extra_words:
+          - matagal
+          - bukas
+      - type: translate
+        prompt_tl: Pakisabi kay Aling Nena na dumaan ako.
+        answer_en: Please tell Aling Nena that I came by.
+        extra_words:
+          - tomorrow
+          - bought
+          - waited
+      - type: translate
+        prompt_en: I'll be back in five minutes.
+        answer_tl: Babalik ako sa loob ng limang minuto.
+        extra_words:
+          - sampung
+          - bukas
+          - aalis
+      - type: match
+        pairs:
+          - tl: bilhan mo ako
+            en: buy me something
+          - tl: sandali lang
+            en: just a moment
+          - tl: sumaglit
+            en: to drop by briefly
+          - tl: mabilis lang
+            en: it'll be quick
+      - audio: sumaglit_lang_ako_sa_kanto
+        audio_text: Sumaglit lang ako sa kanto.
+        type: choice
+        prompt: "'Sumaglit lang ako sa kanto' means..."
+        answer: I just dropped by the corner
+        distractors:
+          - I stayed at the corner all day
+          - I live at the corner
+          - I sold something at the corner
+      - type: translate
+        prompt_en: Can you buy me some bread?
+        answer_tl: Pwede mo ba akong ipagbili ng tinapay?
+        accept:
+          - Pabili mo ako ng tinapay
+        extra_words:
+          - kape
+          - bukas
+          - huwag
+  - id: neighborhood-life-4-review-01
+    title: Street sounds and sights - Recognition
+    xp: 10
+    exercises:
+      - audio: tahimik_ang_lugar_namin_sa_gabi
+        audio_text: Tahimik ang lugar namin sa gabi.
+        type: choice
+        prompt: How do you say the neighborhood is peaceful at night?
+        answer: Tahimik ang lugar namin sa gabi
+        distractors:
+          - Maingay ang lugar namin sa gabi
+          - Baha ang lugar namin sa gabi
+          - Wala kaming kapitbahay
+      - audio: baha_sa_kalye
+        type: listen
+        answer_tl: Baha sa kalye
+        extra_words:
+          - tuyo
+          - tahimik
+      - type: translate
+        prompt_en: The children are playing on the street.
+        answer_tl: Naglalaro ang mga bata sa kalye.
+        extra_words:
+          - natutulog
+          - bahay
+          - bukas
+      - type: translate
+        prompt_tl: Ingat ka, madulas ang daan.
+        answer_en: Be careful, the road is slippery.
+        extra_words:
+          - dry
+          - fast
+          - quiet
+      - type: match
+        pairs:
+          - tl: maingay
+            en: noisy
+          - tl: tahimik
+            en: quiet
+          - tl: baha
+            en: flood
+          - tl: tricycle
+            en: tricycle
+      - audio: maingay_sa_labas
+        audio_text: Maingay sa labas.
+        type: choice
+        prompt: "'Maingay sa labas' means..."
+        answer: It's noisy outside
+        distractors:
+          - It's quiet outside
+          - It's hot outside
+          - It's flooded outside
+      - type: translate
+        prompt_tl: Baha sa kalye kapag malakas ang ulan.
+        answer_en: The street floods when the rain is heavy.
+        extra_words:
+          - dry
+          - sunny
+          - quiet
+      - type: fill_blank
+        sentence: Sumakay ka na lang ng ___ papuntang palengke.
+        translation: Just take a tricycle to the market.
+        answer: tricycle
+        options:
+          - tricycle
+          - kutsara
+          - timba
+  - id: neighborhood-life-5-review-01
+    title: Mixed practice - Recognition
+    xp: 10
+    exercises:
+      - audio: humiram_ako_ng_walis
+        type: listen
+        answer_tl: Humiram ako ng walis
+        extra_words:
+          - timba
+          - bukas
+      - type: translate
+        prompt_en: Neighbors help each other here.
+        answer_tl: Nagtutulungan ang magkakapitbahay dito.
+        extra_words:
+          - nag-aaway
+          - doon
+          - bukas
+      - type: translate
+        prompt_tl: Ipinahiram niya sa akin ang bisikleta niya.
+        answer_en: He lent me his bicycle.
+        extra_words:
+          - sold
+          - borrowed
+          - returned
+      - type: match
+        pairs:
+          - tl: humiram
+            en: to borrow
+          - tl: ipahiram
+            en: to lend
+          - tl: isauli
+            en: to return something
+          - tl: bayanihan
+            en: neighbors helping each other
+      - audio: bayanihan
+        audio_text: Bayanihan.
+        type: choice
+        prompt: "'Bayanihan' means..."
+        answer: Neighbors pitching in together
+        distractors:
+          - A street market
+          - A town fiesta
+          - A local election
+      - type: translate
+        prompt_tl: Humiram ako ng walis sa kapitbahay.
+        answer_en: I borrowed a broom from the neighbor.
+        extra_words:
+          - lent
+          - bought
+          - returned
+      - type: fill_blank
+        sentence: ___ ko na ang hiniram kong timba.
+        translation: I already returned the bucket I borrowed.
+        answer: Isinauli
+        options:
+          - Isinauli
+          - Hiniram
+          - Binili
+      - audio: sige_po_kunin_ninyo_sa_likod
+        audio_text: Sige po, kunin ninyo sa likod.
+        type: choice
+        prompt: A neighbor asks to borrow your ladder. Agree warmly.
+        answer: Sige po, kunin ninyo sa likod
+        distractors:
+          - Wala po akong hagdan
+          - Hindi ko po pinapahiram
+          - Mamaya na po kayo
+  - id: neighborhood-life-6-review-01
+    title: Out on the street - Recognition
+    xp: 10
+    exercises:
+      - audio: salamat_po_malaking_tulong_iyon
+        audio_text: Salamat po, malaking tulong iyon.
+        type: choice
+        prompt: A neighbor helped you carry groceries. Thank them.
+        answer: Salamat po, malaking tulong iyon
+        distractors:
+          - Hindi ko po kailangan iyon
+          - Mabigat po talaga ito
+          - Bukas na lang po ulit
+      - type: translate
+        prompt_en: We've lived here for ten years.
+        answer_tl: Sampung taon na kaming nakatira dito.
+        extra_words:
+          - buwan
+          - bukas
+          - umalis
+      - audio: kain_tayo
+        audio_text: Kain tayo.
+        type: choice
+        prompt: You pass a neighbor eating outside. What do they usually say?
+        answer: Kain tayo
+        distractors:
+          - Umalis ka na
+          - Magkano ito
+          - Tulog na ako
+      - type: match
+        pairs:
+          - tl: napadaan lang
+            en: just passing by
+          - tl: sa susunod na lang
+            en: some other time
+          - tl: mauna na ako
+            en: I'll go ahead
+          - tl: ingat
+            en: take care
+      - type: translate
+        prompt_en: I'm just passing by, thanks anyway.
+        answer_tl: Napadaan lang ako, salamat na rin.
+        extra_words:
+          - matagal
+          - bukas
+          - kumain
+      - type: translate
+        prompt_tl: Mauna na ako, may lakad pa ako.
+        answer_en: I'll go ahead, I still have somewhere to be.
+        extra_words:
+          - stay
+          - later
+          - eat
+      - type: fill_blank
+        sentence: ___ na lang tayo magkita, mamadali ako.
+        translation: Let's see each other some other time, I'm in a hurry.
+        answer: Sa susunod
+        options:
+          - Sa susunod
+          - Ngayon
+          - Kahapon
+      - audio: napadaan_lang_ako
+        type: listen
+        answer_tl: Napadaan lang ako
+        extra_words:
+          - matagal
+          - bukas

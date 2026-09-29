@@ -1,0 +1,280 @@
+id: caring-for-elderly-parents
+title: Caring for elderly parents
+section: people-and-work
+description: Talk about looking after aging parents — health, medicine, daily help, and sharing the work with siblings.
+tip: >-
+  Keep "po" and "opo" with an aging parent even in ordinary requests:
+  "Kumain po muna kayo." "Alagaan" is to care for a person, "bantayan" is to
+  watch over someone for a stretch of time, and a hired helper is a
+  "tagapag-alaga". In clinics and at home many families use the Taglish word
+  "maintenance" for the medicine a person takes daily.
+lessons:
+  - id: caring-for-elderly-parents-1
+    title: Getting older
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: matanda, en: elderly person }
+          - { tl: manghina, en: to grow weak }
+          - { tl: malilimutin, en: forgetful }
+          - { tl: hagdan, en: stairs }
+      - type: choice
+        prompt: "'Nanghihina na ang tatay ko' means..."
+        answer: My father is getting weak
+        distractors: [My father is getting better now, My father is sleeping a lot now, My father is walking again now]
+        audio: nanghihina_na_ang_tatay_ko
+        audio_text: Nanghihina na ang tatay ko.
+      - type: translate
+        prompt_tl: Otsenta na ang nanay ko ngayong taon.
+        answer_en: My mother is eighty this year.
+        extra_words: [seventy, father, tomorrow]
+      - type: fill_blank
+        sentence: "___ na siya minsan, nalilimutan niya ang oras ng gamot."
+        translation: "She is forgetful sometimes, she forgets the time of her medicine."
+        answer: Malilimutin
+        options: [Malilimutin, Masipag, Maingay]
+      - type: listen
+        audio: nahihirapan_na_siyang_umakyat_ng_hagdan
+        answer_tl: Nahihirapan na siyang umakyat ng hagdan
+        extra_words: [tumakbo, bukas]
+      - type: choice
+        prompt: "Which says a parent walks slowly now?"
+        answer: "Mabagal na siyang maglakad ngayon"
+        distractors: ["Mabilis pa siyang maglakad ngayon", "Ayaw na niyang maglakad ngayon", "Malayo pa siyang naglalakad ngayon"]
+        audio: mabagal_na_siyang_maglakad_ngayon
+        audio_text: Mabagal na siyang maglakad ngayon.
+      - type: translate
+        prompt_en: My parents live with us now.
+        answer_tl: Kasama na namin sa bahay ang mga magulang ko.
+        extra_words: [malayo, bukas, sila]
+      - type: choice
+        prompt: "'Tumatanda na tayong lahat' means..."
+        answer: We are all getting older
+        distractors: [We are all getting tired, We are all going home, We are all still young]
+        audio: tumatanda_na_tayong_lahat
+        audio_text: Tumatanda na tayong lahat.
+  - id: caring-for-elderly-parents-2
+    title: Medicine and check-ups
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: gamot, en: medicine }
+          - { tl: reseta, en: prescription }
+          - { tl: presyon, en: blood pressure }
+          - { tl: doktor, en: doctor }
+      - type: choice
+        prompt: "'Araw-araw siyang umiinom ng gamot' means..."
+        answer: He takes medicine every day
+        distractors: [He takes medicine every night, He bought medicine this morning, He forgot his medicine again]
+        audio: araw_araw_siyang_umiinom_ng_gamot
+        audio_text: Araw-araw siyang umiinom ng gamot.
+      - type: translate
+        prompt_tl: May check-up siya sa doktor sa Martes.
+        answer_en: He has a check-up with the doctor on Tuesday.
+        extra_words: [Monday, nurse, yesterday]
+      - type: fill_blank
+        sentence: "Mataas ang ___ niya kaya bawal ang maalat."
+        translation: "His blood pressure is high so salty food is not allowed."
+        answer: presyon
+        options: [presyon, kuwarto, hagdan]
+      - type: listen
+        audio: isinasama_ko_siya_sa_doktor_tuwing_buwan
+        answer_tl: Isinasama ko siya sa doktor tuwing buwan
+        extra_words: [kapatid, bukas]
+      - type: choice
+        prompt: "Which asks an elderly parent about their daily medicine?"
+        answer: "Ano po ang maintenance ninyo ngayon?"
+        distractors: ["Saan po kayo bumili ng gamot kahapon?", "Sino po ang nagbigay ng gamot ninyo?", "Kailan po kayo huling kumain dito?"]
+        audio: ano_po_ang_maintenance_ninyo_ngayon
+        audio_text: Ano po ang maintenance ninyo ngayon?
+        hint: 'Maintenance is the usual Taglish word for daily medicine.'
+      - type: translate
+        prompt_en: I buy his medicine every month.
+        answer_tl: Binibili ko ang gamot niya tuwing buwan.
+        extra_words: [linggo, bukas, siya]
+      - type: choice
+        prompt: "'Nakalimutan niyang uminom ng gamot' means..."
+        answer: He forgot to take his medicine
+        distractors: [He refused to take his medicine, He ran out of his medicine, He asked for his medicine]
+        audio: nakalimutan_niyang_uminom_ng_gamot
+        audio_text: Nakalimutan niyang uminom ng gamot.
+  - id: caring-for-elderly-parents-3
+    title: Help around the house
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: alagaan, en: to take care of }
+          - { tl: paliguan, en: to bathe someone }
+          - { tl: tulungan, en: to help someone }
+          - { tl: lugaw, en: rice porridge }
+      - type: choice
+        prompt: "'Inaalagaan ko ang nanay ko sa bahay' means..."
+        answer: I take care of my mother at home
+        distractors: [I visit my mother at home weekly, I left my mother at home alone, I brought my mother to the hospital]
+        audio: inaalagaan_ko_ang_nanay_ko_sa_bahay
+        audio_text: Inaalagaan ko ang nanay ko sa bahay.
+      - type: translate
+        prompt_tl: Pinapaliguan ko siya tuwing umaga.
+        answer_en: I bathe her every morning.
+        extra_words: [feed, evening, tomorrow]
+      - type: fill_blank
+        sentence: "Nagluluto ako ng ___ kapag wala siyang gana."
+        translation: "I cook rice porridge when she has no appetite."
+        answer: lugaw
+        options: [lugaw, kape, gamot]
+      - type: listen
+        audio: tinutulungan_ko_siyang_tumayo
+        answer_tl: Tinutulungan ko siyang tumayo
+        extra_words: [umupo, bukas]
+      - type: choice
+        prompt: "Which offers help gently to an elderly parent?"
+        answer: "Hawakan po ninyo ako habang naglalakad tayo"
+        distractors: ["Maglakad na po kayo nang mag-isa diyan", "Bilisan po ninyo ang lakad ninyo diyan", "Huwag na po kayong tumayo diyan ngayon"]
+        audio: hawakan_po_ninyo_ako_habang_naglalakad_tayo
+        audio_text: Hawakan po ninyo ako habang naglalakad tayo.
+      - type: translate
+        prompt_en: I walk with her in the morning.
+        answer_tl: Sinasamahan ko siyang maglakad sa umaga.
+        extra_words: [gabi, bukas, sila]
+      - type: choice
+        prompt: "'Kumain po muna kayo bago uminom ng gamot' means..."
+        answer: Please eat first before taking your medicine
+        distractors: [Please rest first before taking your medicine, Please eat again after taking your medicine, Please buy some more of your medicine]
+        audio: kumain_po_muna_kayo_bago_uminom_ng_gamot
+        audio_text: Kumain po muna kayo bago uminom ng gamot.
+  - id: caring-for-elderly-parents-4
+    title: Taking turns
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: magkapatid, en: siblings }
+          - { tl: magpalitan, en: to take turns }
+          - { tl: bantay, en: the one watching over }
+          - { tl: gastos, en: expenses }
+      - type: choice
+        prompt: "'Nagpapalitan kami ng mga kapatid ko sa pag-aalaga' means..."
+        answer: My siblings and I take turns caring for her
+        distractors: [My siblings and I argue about caring for her, My siblings and I hired a nurse to care for her, My siblings and I live far away from her now]
+        audio: nagpapalitan_kami_ng_mga_kapatid_ko_sa_pag_aalaga
+        audio_text: Nagpapalitan kami ng mga kapatid ko sa pag-aalaga.
+      - type: translate
+        prompt_tl: Ako ang bantay tuwing Sabado at Linggo.
+        answer_en: I am the one watching over her on Saturdays and Sundays.
+        extra_words: [Monday, brother, tomorrow]
+      - type: fill_blank
+        sentence: "___ ng pera ang kapatid kong nasa ibang bansa."
+        translation: "My sibling who is abroad sends money."
+        answer: Nagpapadala
+        options: [Nagpapadala, Nagluluto, Naglalaba]
+      - type: listen
+        audio: sino_ang_magbabantay_sa_gabi
+        answer_tl: Sino ang magbabantay sa gabi
+        extra_words: [umaga, bukas]
+      - type: choice
+        prompt: "Which asks a sibling to swap turns with you?"
+        answer: "Puwede ba tayong magpalit ngayong Linggo?"
+        distractors: ["Puwede ba akong hindi na pumunta ngayon?", "Ikaw na lang ang bahala sa lahat ngayon", "Wala akong panahon para dito ngayon"]
+        audio: puwede_ba_tayong_magpalit_ngayong_linggo
+        audio_text: Puwede ba tayong magpalit ngayong Linggo?
+      - type: translate
+        prompt_en: We split the cost of the medicine.
+        answer_tl: Hinahati namin ang gastos sa gamot.
+        extra_words: [bukas, sila, pagkain]
+      - type: choice
+        prompt: "'Pinag-uusapan namin kung sino ang magbabantay' means..."
+        answer: We are discussing who will watch over her
+        distractors: [We are asking her who she wants beside her, We are deciding when to bring her back home, We are paying someone to watch over her]
+        audio: pinag_uusapan_namin_kung_sino_ang_magbabantay
+        audio_text: Pinag-uusapan namin kung sino ang magbabantay.
+  - id: caring-for-elderly-parents-5
+    title: Hiring a caregiver
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: tagapag-alaga, en: caregiver }
+          - { tl: bayad, en: payment }
+          - { tl: linggo, en: week }
+          - { tl: sanay, en: experienced }
+      - type: choice
+        prompt: "'Kumuha kami ng tagapag-alaga para sa tatay ko' means..."
+        answer: We hired a caregiver for my father
+        distractors: [We looked for a doctor for my father, We asked a neighbor to visit my father, We brought my father to a clinic]
+        audio: kumuha_kami_ng_tagapag_alaga_para_sa_tatay_ko
+        audio_text: Kumuha kami ng tagapag-alaga para sa tatay ko.
+      - type: translate
+        prompt_tl: Tatlong beses sa isang linggo siyang pumupunta.
+        answer_en: She comes three times a week.
+        extra_words: [twice, month, tomorrow]
+      - type: fill_blank
+        sentence: "Magaling siyang ___ ng matanda."
+        translation: "She is good at caring for the elderly."
+        answer: mag-alaga
+        options: [mag-alaga, magluto, maglaba]
+      - type: listen
+        audio: magkano_ang_bayad_sa_tagapag_alaga
+        answer_tl: Magkano ang bayad sa tagapag-alaga
+        extra_words: [saan, bukas]
+      - type: choice
+        prompt: "Which says what the caregiver does?"
+        answer: "Siya ang nagpapainom ng gamot tuwing umaga"
+        distractors: ["Siya ang nagbabantay ng bahay tuwing gabi", "Siya ang naglilinis ng opisina tuwing umaga", "Siya ang nagdadala ng pagkain tuwing Linggo"]
+        audio: siya_ang_nagpapainom_ng_gamot_tuwing_umaga
+        audio_text: Siya ang nagpapainom ng gamot tuwing umaga.
+      - type: translate
+        prompt_en: She looks after him while we are at work.
+        answer_tl: Inaalagaan niya siya habang nasa trabaho kami.
+        extra_words: [bukas, eskuwela, ako]
+      - type: choice
+        prompt: "'Sanay siya sa mga matatanda' means..."
+        answer: She is used to working with elderly people
+        distractors: [She is related to some of the elderly people, She is looking after two elderly people now, She is training to care for elderly people]
+        audio: sanay_siya_sa_mga_matatanda
+        audio_text: Sanay siya sa mga matatanda.
+  - id: caring-for-elderly-parents-6
+    title: Patience and thanks
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Kailangan ng pasensiya sa pag-aalaga' means..."
+        answer: Caring for someone needs patience
+        distractors: [Caring for someone needs money, Caring for someone needs training, Caring for someone needs company]
+        audio: kailangan_ng_pasensiya_sa_pag_aalaga
+        audio_text: Kailangan ng pasensiya sa pag-aalaga.
+      - type: translate
+        prompt_tl: Inalagaan niya ako noon, ngayon ako naman.
+        answer_en: She took care of me before, now it is my turn.
+        extra_words: [never, tomorrow, they]
+      - type: match
+        pairs:
+          - { tl: pasensiya, en: patience }
+          - { tl: pagod, en: tired }
+          - { tl: salamat, en: thanks }
+          - { tl: mahalaga, en: important }
+      - type: fill_blank
+        sentence: "Nakakapagod pero hindi ako ___."
+        translation: "It is tiring but I do not complain."
+        answer: nagrereklamo
+        options: [nagrereklamo, natutulog, nagluluto]
+      - type: listen
+        audio: salamat_po_sa_lahat_nanay
+        answer_tl: Salamat po sa lahat Nanay
+        extra_words: [bukas, kanina]
+      - type: choice
+        prompt: "Which reassures an aging parent?"
+        answer: "Huwag po kayong mag-alala, nandito lang kami"
+        distractors: ["Abala po kami, huwag kayong tumawag", "Mag-isa na lang po kayo sa bahay", "Wala po kaming oras para sa inyo"]
+        audio: huwag_po_kayong_mag_alala_nandito_lang_kami
+        audio_text: Huwag po kayong mag-alala, nandito lang kami.
+      - type: translate
+        prompt_en: The time we spend with her is precious.
+        answer_tl: Mahalaga ang oras na kasama namin siya.
+        extra_words: [bukas, mura, sila]
+      - type: translate
+        prompt_tl: Sinasamahan ko siyang magsimba tuwing Linggo.
+        answer_en: I go to church with her every Sunday.
+        extra_words: [market, Monday, tomorrow]

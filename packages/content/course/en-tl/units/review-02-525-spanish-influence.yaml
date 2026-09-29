@@ -1,0 +1,404 @@
+# Generated from 525-spanish-influence.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: spanish-influence-review-02
+title: Spanish influence - Review 2
+section: culture-and-media
+description: "Review spanish influence. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: spanish-influence-2-review-02
+    title: Telling the time - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Alas-singko na, uuwi na ako.
+        answer_en: It's five, I'm going home.
+        extra_words:
+          - seven
+          - arrived
+          - tomorrow
+      - audio: alas_tres_na
+        audio_text: Alas-tres na.
+        type: choice
+        prompt: How do you say 'it is three o'clock'?
+        answer: Alas-tres na
+        distractors:
+          - Tatlo na
+          - Alas-tres ako
+          - Tatlong oras na
+      - type: match
+        pairs:
+          - tl: alas-dos
+            en: two o'clock
+          - tl: alas-singko
+            en: five o'clock
+          - tl: alas-dose
+            en: twelve o'clock
+          - tl: kalahati
+            en: half
+      - type: translate
+        prompt_tl: Kalahating oras na akong naghihintay.
+        answer_en: I have been waiting for half an hour.
+        extra_words:
+          - minute
+          - left
+          - arrived
+      - type: choice
+        prompt: Which is used for counting things, not the clock?
+        answer: tatlo
+        distractors:
+          - alas-tres
+          - alas-dos
+          - alas-otso
+      - audio: alas_dose_na_ng_tanghali
+        type: listen
+        answer_tl: Alas-dose na ng tanghali
+        extra_words:
+          - umaga
+          - bukas
+      - type: translate
+        prompt_en: The mass is at six in the morning.
+        answer_tl: Alas-sais ng umaga ang misa.
+        extra_words:
+          - gabi
+          - bahay
+          - walang
+      - type: fill_blank
+        sentence: Magkita tayo nang ___ ng hapon.
+        translation: Let's meet at four in the afternoon.
+        answer: alas-kuwatro
+        options:
+          - alas-kuwatro
+          - alas-otso
+          - alas-dose
+  - id: spanish-influence-3-review-02
+    title: Money and numbers - Guided recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ piso po ang lahat.
+        translation: It's fifty pesos altogether.
+        answer: Singkuwenta
+        options:
+          - Singkuwenta
+          - Dose
+          - Bente
+      - type: translate
+        prompt_tl: Bente pesos ang isang tinapay.
+        answer_en: One bread roll costs twenty pesos.
+        extra_words:
+          - fifty
+          - free
+          - two
+      - type: match
+        pairs:
+          - tl: dose
+            en: twelve
+          - tl: bente
+            en: twenty
+          - tl: singkuwenta
+            en: fifty
+          - tl: sentimo
+            en: centavo
+      - audio: singkuwenta
+        audio_text: Singkuwenta.
+        type: choice
+        prompt: "'Singkuwenta' means..."
+        answer: Fifty
+        distractors:
+          - Fifteen
+          - Five hundred
+          - Sixty
+      - type: translate
+        prompt_tl: Wala akong barya, malaki ang dala kong pera.
+        answer_en: I have no coins, the bill I'm carrying is large.
+        accept:
+          - I don't have change, only a large note
+        extra_words:
+          - many
+          - cheap
+          - market
+      - type: translate
+        prompt_en: How much is this in total?
+        answer_tl: Magkano lahat ito?
+        extra_words:
+          - saan
+          - bukas
+          - bahay
+      - audio: singkuwenta_pesos_po
+        type: listen
+        answer_tl: Singkuwenta pesos po
+        extra_words:
+          - bente
+          - bukas
+      - hint: Spanish-derived numbers dominate prices, Tagalog ones dominate counting.
+        type: choice
+        prompt: In a market, which is more common for a price?
+        answer: bente
+        distractors:
+          - dalawampu
+          - dalawa
+          - ikadalawampu
+  - id: spanish-influence-4-review-02
+    title: Shifted meanings - Guided recall
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Kumusta' comes from the Spanish..."
+        answer: Como esta
+        distractors:
+          - Cuanto cuesta
+          - Con permiso
+          - Que pasa
+      - type: fill_blank
+        sentence: ___ hindi na siya darating.
+        translation: He probably isn't coming anymore.
+        answer: Seguro
+        options:
+          - Seguro
+          - Siyempre
+          - Basta
+      - type: translate
+        prompt_tl: Siyempre, sasama ako.
+        answer_en: Of course I'll come along.
+        extra_words:
+          - always
+          - refuse
+          - maybe
+      - audio: siyempre
+        audio_text: Siyempre.
+        type: choice
+        prompt: "'Siyempre' in Tagalog means..."
+        answer: Of course
+        distractors:
+          - Always
+          - Sometimes
+          - Never
+      - type: match
+        pairs:
+          - tl: siyempre
+            en: of course
+          - tl: seguro
+            en: probably
+          - tl: basta
+            en: as long as
+          - tl: kumusta
+            en: how are you
+      - type: translate
+        prompt_tl: Iba na ang ibig sabihin ng ilang salita.
+        answer_en: The meaning of some words has changed.
+        extra_words:
+          - same
+          - sound
+          - spelling
+      - type: translate
+        prompt_en: As long as you're all right.
+        answer_tl: Basta ayos ka lang.
+        extra_words:
+          - siyempre
+          - bahay
+          - bukas
+      - audio: seguro_bukas_na_lang
+        type: listen
+        answer_tl: Seguro bukas na lang
+        extra_words:
+          - siyempre
+          - kanina
+  - id: spanish-influence-5-review-02
+    title: Church, town and table - Guided recall
+    xp: 10
+    exercises:
+      - audio: nasa_plasa_ang_simbahan
+        type: listen
+        answer_tl: Nasa plasa ang simbahan
+        extra_words:
+          - palengke
+          - bukas
+      - type: translate
+        prompt_en: The town was built around the church.
+        answer_tl: Itinayo ang bayan sa palibot ng simbahan.
+        extra_words:
+          - palengke
+          - walang
+          - bukas
+      - type: fill_blank
+        sentence: Espanyol ang pinagmulan ng maraming ___ sa Pilipinas.
+        translation: Many surnames in the Philippines are Spanish in origin.
+        answer: apelyido
+        options:
+          - apelyido
+          - pangalan
+          - plasa
+      - type: translate
+        prompt_tl: Nasa gitna ng bayan ang simbahan at plasa.
+        answer_en: The church and the plaza are at the centre of the town.
+        extra_words:
+          - edge
+          - market
+          - school
+      - audio: apelyido
+        audio_text: Apelyido.
+        type: choice
+        prompt: Many Filipino surnames come from a Spanish list distributed in...
+        answer: "1849"
+        distractors:
+          - "1521"
+          - "1898"
+          - "1946"
+      - type: match
+        pairs:
+          - tl: simbahan
+            en: church
+          - tl: plasa
+            en: town square
+          - tl: adobo
+            en: the vinegar-and-soy stew
+          - tl: apelyido
+            en: surname
+      - type: translate
+        prompt_tl: Hindi lahat ng pagkain ay galing sa Espanya.
+        answer_en: Not all the food comes from Spain.
+        extra_words:
+          - always
+          - church
+          - town
+      - type: choice
+        prompt: Which dish name is Spanish in origin?
+        answer: menudo
+        distractors:
+          - sinigang
+          - tinola
+          - pinakbet
+  - id: spanish-influence-6-review-02
+    title: Noticing loanwords - Guided recall
+    xp: 10
+    exercises:
+      - audio: palagi_kong_napagpapalit_ang_dalawang_iyon
+        audio_text: Palagi kong napagpapalit ang dalawang iyon.
+        type: choice
+        prompt: How do you say 'I keep mixing those two up'?
+        answer: Palagi kong napagpapalit ang dalawang iyon
+        distractors:
+          - Alam ko na ang dalawang iyon
+          - Wala akong alam diyan
+          - Bago sa akin ang dalawang iyon
+      - type: translate
+        prompt_tl: Marami tayong hiram na salita sa Espanyol.
+        answer_en: We have many loanwords from Spanish.
+        extra_words:
+          - few
+          - English
+          - none
+      - audio: hiram_na_salita_ito
+        type: listen
+        answer_tl: Hiram na salita ito
+        extra_words:
+          - katutubo
+          - bukas
+      - type: fill_blank
+        sentence: Iba ang ___ nito sa orihinal.
+        translation: Its meaning is different from the original.
+        answer: kahulugan
+        options:
+          - kahulugan
+          - bigkas
+          - bahay
+      - type: match
+        pairs:
+          - tl: salita
+            en: word
+          - tl: hiram na salita
+            en: loanword
+          - tl: bigkas
+            en: pronunciation
+          - tl: kahulugan
+            en: meaning
+      - type: translate
+        prompt_en: That word sounds Spanish.
+        answer_tl: Parang Espanyol ang salitang iyan.
+        extra_words:
+          - Ingles
+          - bahay
+          - walang
+      - type: choice
+        prompt: How do you ask where a word comes from?
+        answer: Saan galing ang salitang ito?
+        distractors:
+          - Sino ang may-ari nito?
+          - Magkano po ito?
+          - Anong oras na po?
+      - type: translate
+        prompt_en: Now I understand the difference.
+        answer_tl: Naiintindihan ko na ang pagkakaiba.
+        extra_words:
+          - hindi
+          - bukas
+          - bahay
+  - id: spanish-influence-1-review-02
+    title: Words around the house - Guided recall
+    xp: 10
+    exercises:
+      - audio: kutsara
+        audio_text: Kutsara.
+        type: choice
+        prompt: Which of these is a Spanish loanword in Tagalog?
+        answer: kutsara
+        distractors:
+          - bahay
+          - tubig
+          - araw
+      - type: match
+        pairs:
+          - tl: mesa
+            en: table
+          - tl: silya
+            en: chair
+          - tl: kutsara
+            en: spoon
+          - tl: kubyertos
+            en: cutlery
+      - type: choice
+        prompt: "'Bintana' and 'kuwarto' both come from..."
+        answer: Spanish
+        distractors:
+          - Chinese
+          - Malay
+          - English
+      - type: translate
+        prompt_en: My shoes are new.
+        answer_tl: Bago ang sapatos ko.
+        extra_words:
+          - luma
+          - mesa
+          - maliit
+      - audio: nasa_mesa_ang_pagkain
+        type: listen
+        answer_tl: Nasa mesa ang pagkain
+        extra_words:
+          - silya
+          - bukas
+      - type: fill_blank
+        sentence: Umupo ka sa ___ sa tabi ko.
+        translation: Sit on the chair next to me.
+        answer: silya
+        options:
+          - silya
+          - mesa
+          - pinto
+      - type: translate
+        prompt_tl: Nasa mesa ang kutsara at tinidor.
+        answer_en: The spoon and fork are on the table.
+        extra_words:
+          - chair
+          - under
+          - plate
+      - audio: sapatos
+        audio_text: Sapatos.
+        type: choice
+        prompt: "'Sapatos' means..."
+        answer: Shoes
+        distractors:
+          - Socks
+          - Hat
+          - Belt

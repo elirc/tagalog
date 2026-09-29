@@ -1,0 +1,447 @@
+# Generated from 642-debate-practice.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: debate-practice-review-02
+title: Debate practice - Review 2
+section: fluency
+description: "Review debate practice. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: debate-practice-2-review-02
+    title: Ebidensya - Guided recall
+    xp: 10
+    exercises:
+      - audio: may_pag_aaral_na_nagpapakitang_mas_mababa_ang_gastos
+        type: translate
+        prompt_tl: May pag-aaral na nagpapakitang mas mababa ang gastos sa mahabang panahon.
+        answer_en: There's a study showing the cost is lower over the long run.
+        accept:
+          - A study shows costs are lower in the long term
+        extra_words:
+          - higher
+          - refused
+          - tomorrow
+      - type: match
+        pairs:
+          - tl: ayon sa
+            en: according to
+          - tl: pag-aaral
+            en: study
+          - tl: pananaliksik
+            en: research
+          - tl: halimbawa
+            en: for example
+      - audio: ayon_sa_ulat_ng_ahensya_bumaba_ng_tatlumpung
+        audio_text: Ayon sa ulat ng ahensya, bumaba ng tatlumpung porsyento ang aksidente.
+        type: choice
+        prompt: Which supports a claim with evidence rather than feeling?
+        answer: Ayon sa ulat ng ahensya, bumaba ng tatlumpung porsyento ang aksidente.
+        distractors:
+          - Sa pakiramdam ko, mas ligtas na.
+          - Sabi ng kaibigan ko, ayos na.
+          - Ganoon talaga siguro.
+      - audio: batay_sa_pananaliksik_nila
+        type: fill_blank
+        sentence: Batay sa ___ nila, tatlong taon bago makita ang bunga.
+        translation: Based on their research, it takes three years to see results.
+        answer: pananaliksik
+        options:
+          - pananaliksik
+          - pananghalian
+          - pananamit
+      - audio: wala_akong_pinanggagalingang_datos
+        audio_text: Wala akong pinanggagalingang datos, basta ganoon ang tingin ko.
+        type: choice
+        prompt: Which weakens an argument the most?
+        answer: Wala akong pinanggagalingang datos, basta ganoon ang tingin ko.
+        distractors:
+          - Ito ang datos mula sa taong 2023.
+          - May tatlong halimbawa ako.
+          - Ganito ang nangyari sa ibang bansa.
+      - audio: ayon_sa_ulat_ng_ahensya
+        type: listen
+        answer_tl: Ayon sa ulat ng ahensya
+        extra_words:
+          - pag-aaral
+          - halimbawa
+      - type: translate
+        prompt_en: For example, look at what happened in Cebu last year.
+        answer_tl: Halimbawa, tingnan natin ang nangyari sa Cebu noong isang taon.
+        extra_words:
+          - bukas
+          - mahal
+          - malaki
+      - type: fill_blank
+        sentence: ___ sa datos ng DOH, tumaas ang bilang ngayong taon.
+        translation: According to DOH data, the number rose this year.
+        answer: Ayon
+        options:
+          - Ayon
+          - Dahil
+          - Kaya
+  - id: debate-practice-3-review-02
+    title: Pagsalungat - Guided recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Sa kabilang ___, may mga bayang nabigo rin sa ganitong plano.
+        translation: On the other hand, some towns also failed with this kind of plan.
+        answer: banda
+        options:
+          - banda
+          - bahay
+          - bata
+      - audio: hindi_ko_tinatanggihan_na_mabilis_ito_pero_mahal
+        type: translate
+        prompt_tl: Hindi ko tinatanggihan na mabilis ito, pero mahal at delikado.
+        answer_en: I don't deny that it's fast, but it's expensive and risky.
+        accept:
+          - I'm not denying it's quick, though it is costly and dangerous
+        extra_words:
+          - slow
+          - cheaper
+          - yesterday
+      - audio: totoo_iyan_pero_hindi_nito_sinasagot_ang_tanong
+        audio_text: Totoo iyan, pero hindi nito sinasagot ang tanong tungkol sa gastos.
+        type: choice
+        prompt: Which rebuttal concedes first, then pushes back?
+        answer: Totoo iyan, pero hindi nito sinasagot ang tanong tungkol sa gastos.
+        distractors:
+          - Mali ka talaga.
+          - Wala kang alam diyan.
+          - Ayoko sa sinabi mo.
+      - type: match
+        pairs:
+          - tl: sa kabilang banda
+            en: on the other hand
+          - tl: hindi ko tinatanggihan
+            en: I don't deny
+          - tl: mahina ang argumentong iyan
+            en: that argument is weak
+          - tl: bali-baliktarin natin
+            en: let's flip it around
+      - audio: subukan_nating_baliktarin_ang_tanong
+        type: fill_blank
+        sentence: "___ nating baliktarin ang tanong: sino ang matatalo dito?"
+        translation: "Let's flip the question around: who loses here?"
+        answer: Subukan
+        options:
+          - Subukan
+          - Kalimutan
+          - Ipagbili
+      - audio: magbigay_muna_ng_pagkilala
+        audio_text: Magbigay muna ng pagkilala.
+        type: choice
+        prompt: Why start a rebuttal with a concession in Filipino settings?
+        answer: A head-on attack reads as personal
+        distractors:
+          - It's required grammar
+          - It saves time
+          - It admits defeat
+      - audio: hindi_ko_tinatanggihan_na_mabilis_ito
+        type: listen
+        answer_tl: Hindi ko tinatanggihan na mabilis ito
+        extra_words:
+          - banda
+          - argumento
+      - type: translate
+        prompt_en: That example doesn't apply to our situation.
+        answer_tl: Hindi angkop sa sitwasyon natin ang halimbawang iyan.
+        extra_words:
+          - tama
+          - bukas
+          - mahal
+  - id: debate-practice-4-review-02
+    title: Pagtatanggol sa sarili - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: That's a fair question, and here's my answer.
+        answer_tl: Patas na tanong iyan, at ito ang sagot ko.
+        extra_words:
+          - mali
+          - bukas
+          - mahal
+      - type: fill_blank
+        sentence: ___ ko lang, hindi ako kontra sa buong plano.
+        translation: Let me just clarify, I'm not against the whole plan.
+        answer: Linawin
+        options:
+          - Linawin
+          - Kalimutan
+          - Itapon
+      - audio: hindi_iyon_ang_sinabi_ko
+        type: translate
+        prompt_tl: Hindi iyon ang sinabi ko — sinabi kong dapat itong subukan muna, hindi ipatupad agad.
+        answer_en: That's not what I said — I said it should be tested first, not rolled out at once.
+        accept:
+          - I didn't say that; I said we should trial it first, not implement immediately
+        extra_words:
+          - never
+          - cheaper
+          - angry
+      - type: match
+        pairs:
+          - tl: ang ibig kong sabihin
+            en: what I mean is
+          - tl: hindi iyon ang sinabi ko
+            en: that's not what I said
+          - tl: linawin ko lang
+            en: let me just clarify
+          - tl: patas na tanong
+            en: fair question
+      - audio: baka_hindi_ko_naipaliwanag_nang_maayos_ganito_kasi
+        audio_text: Baka hindi ko naipaliwanag nang maayos — ganito kasi ang ibig kong sabihin.
+        type: choice
+        prompt: Your point is attacked. Which reply defends it without escalating?
+        answer: Baka hindi ko naipaliwanag nang maayos — ganito kasi ang ibig kong sabihin.
+        distractors:
+          - Hindi mo lang naiintindihan.
+          - Sinabi ko na iyan kanina.
+          - Bakit ba ang kulit mo?
+      - audio: ang_ibig_kong_sabihin_mas_ligtas_ang_unti_unting_pagbabago
+        type: fill_blank
+        sentence: Ang ibig kong ___, mas ligtas ang unti-unting pagbabago.
+        translation: What I mean is, gradual change is safer.
+        answer: sabihin
+        options:
+          - sabihin
+          - kainin
+          - bilhin
+      - audio: baka_hindi_ko_naipaliwanag
+        audio_text: Baka hindi ko naipaliwanag.
+        type: choice
+        prompt: "'Baka hindi ko naipaliwanag nang maayos' takes on the blame in order to..."
+        answer: Keep the exchange from turning personal
+        distractors:
+          - Admit the argument is wrong
+          - End the debate
+          - Change the topic
+      - audio: baka_hindi_ko_naipaliwanag_nang_maayos
+        type: listen
+        answer_tl: Baka hindi ko naipaliwanag nang maayos
+        extra_words:
+          - linawin
+          - patas
+        grading:
+          ng_nang: true
+  - id: debate-practice-5-review-02
+    title: Pagsuko ng punto - Guided recall
+    xp: 10
+    exercises:
+      - audio: may_punto_ka_sa_gastos
+        type: listen
+        answer_tl: May punto ka sa gastos
+        extra_words:
+          - aaminin
+          - nagbago
+      - type: translate
+        prompt_en: Honestly, I hadn't considered that side.
+        answer_tl: Sa totoo lang, hindi ko naisip ang panig na iyon.
+        extra_words:
+          - alam
+          - bukas
+          - mahal
+      - type: fill_blank
+        sentence: ___ ang isip ko matapos kong marinig ang datos mo.
+        translation: I changed my mind after hearing your data.
+        answer: Nagbago
+        options:
+          - Nagbago
+          - Nawala
+          - Natulog
+      - audio: may_punto_ka_sa_gastos_pero_nananatili_pa
+        audio_text: May punto ka sa gastos — pero nananatili pa rin ang alalahanin ko sa kaligtasan.
+        type: choice
+        prompt: Which concession is graceful and still keeps your position?
+        answer: May punto ka sa gastos — pero nananatili pa rin ang alalahanin ko sa kaligtasan.
+        distractors:
+          - Sige, ikaw na ang tama.
+          - Ayoko nang makipagtalo.
+          - Basta ako pa rin ang tama.
+      - audio: aaminin_ko_tama_ka_sa_bahaging_iyon
+        type: translate
+        prompt_tl: Aaminin ko, tama ka sa bahaging iyon, pero hindi sa buong argumento.
+        answer_en: I'll admit you're right on that part, but not on the whole argument.
+        accept:
+          - I concede you're correct there, though not about the entire argument
+        extra_words:
+          - never
+          - cheaper
+          - tomorrow
+      - type: match
+        pairs:
+          - tl: may punto ka
+            en: you have a point
+          - tl: aaminin ko
+            en: I'll admit
+          - tl: nagbago ang isip ko
+            en: I changed my mind
+          - tl: kalahati lang ang tama
+            en: only half right
+      - audio: kalahati_lang_ang_tama_ko_doon
+        type: fill_blank
+        sentence: ___ lang ang tama ko doon, aminado ako.
+        translation: I was only half right there, I admit it.
+        answer: Kalahati
+        options:
+          - Kalahati
+          - Buong
+          - Wala
+      - audio: mas_kapani_paniwala
+        audio_text: Mas kapani-paniwala.
+        type: choice
+        prompt: Conceding a point in a debate usually makes a speaker seem...
+        answer: More credible
+        distractors:
+          - Weaker
+          - Confused
+          - Rude
+  - id: debate-practice-6-review-02
+    title: Buong palitan - Guided recall
+    xp: 10
+    exercises:
+      - audio: malakas_ang_mga_punto_ninyo
+        audio_text: Malakas ang mga punto ninyo — marami akong natutunan ngayon.
+        type: choice
+        prompt: The debate is over and you lost. Which line is gracious?
+        answer: Malakas ang mga punto ninyo — marami akong natutunan ngayon.
+        distractors:
+          - Hindi patas ang hukom.
+          - Tama pa rin ako.
+          - Sayang lang ang oras ko.
+      - audio: sa_kabuuan_mas_malaki_ang_mapapala
+        type: listen
+        answer_tl: Sa kabuuan, mas malaki ang mapapala
+        accept:
+          - Sa kabuuan mas malaki ang mapapala
+        extra_words:
+          - panghuli
+          - naninindigan
+      - type: translate
+        prompt_en: Therefore we stand by our position.
+        answer_tl: Kaya naninindigan kami sa aming paninindigan.
+        extra_words:
+          - ayaw
+          - bukas
+          - mahal
+      - type: fill_blank
+        sentence: Bilang ___, hindi ito tungkol sa pera kundi sa pagkakataon.
+        translation: As a final point, this isn't about money but about opportunity.
+        answer: panghuli
+        options:
+          - panghuli
+          - panimula
+          - pangalawa
+      - audio: sa_kabuuan_mas_malaki_ang_mapapala_kaysa_sa
+        type: translate
+        prompt_tl: Sa kabuuan, mas malaki ang mapapala kaysa sa magagastos.
+        answer_en: On the whole, the gains outweigh the costs.
+        accept:
+          - Overall, we gain more than we spend
+        extra_words:
+          - lose
+          - cheaper
+          - yesterday
+      - type: match
+        pairs:
+          - tl: ilalatag namin
+            en: we will lay out
+          - tl: bilang panghuli
+            en: as a final point
+          - tl: sa kabuuan
+            en: on the whole
+          - tl: kaya naninindigan kami
+            en: therefore we stand by
+      - audio: naninindigan_kami_na_dapat_libre_ang_tren
+        audio_text: Naninindigan kami na dapat libre ang tren para sa mga estudyante, at tatlong dahilan ang ilalatag
+          namin.
+        type: choice
+        prompt: Which opening statement is strongest in a formal debate?
+        answer: Naninindigan kami na dapat libre ang tren para sa mga estudyante, at tatlong dahilan ang ilalatag
+          namin.
+        distractors:
+          - Gusto namin ng libreng tren.
+          - Mahal ang tren, alam ninyo iyan.
+          - Ayaw namin sa presyo ngayon.
+      - audio: ilalatag_namin_ang_tatlong_dahilan
+        type: fill_blank
+        sentence: ___ namin ang tatlong dahilan isa-isa.
+        translation: We will lay out the three reasons one by one.
+        answer: Ilalatag
+        options:
+          - Ilalatag
+          - Itatago
+          - Ibebenta
+  - id: debate-practice-1-review-02
+    title: Paninindigan - Guided recall
+    xp: 10
+    exercises:
+      - audio: dapat_pahabain_ang_oras_ng_tren_dahil_libo
+        audio_text: Dapat pahabain ang oras ng tren dahil libo-libo ang naiiwan tuwing gabi.
+        type: choice
+        prompt: Which is a claim with a reason attached?
+        answer: Dapat pahabain ang oras ng tren dahil libo-libo ang naiiwan tuwing gabi.
+        distractors:
+          - Dapat pahabain ang oras ng tren.
+          - Maraming tao sa tren.
+          - Ayoko sa tren.
+      - type: match
+        pairs:
+          - tl: paninindigan
+            en: stand / position
+          - tl: dapat
+            en: ought to / should
+          - tl: katwiran
+            en: reasoning
+          - tl: patunay
+            en: proof
+      - audio: malinaw_ang_katwiran_ko
+        type: fill_blank
+        sentence: "Malinaw ang ___ ko: mas mura ito sa katagalan."
+        translation: "My reasoning is clear: this is cheaper in the long run."
+        answer: katwiran
+        options:
+          - katwiran
+          - kasama
+          - kanto
+      - audio: ano_ang_batayan_mo
+        audio_text: Ano ang batayan mo?
+        type: choice
+        prompt: "'Ano ang batayan mo?' asks for..."
+        answer: The basis for your claim
+        distractors:
+          - Your name
+          - Your address
+          - Your opinion of them
+      - audio: dapat_pahabain_ang_oras_ng_tren
+        type: listen
+        answer_tl: Dapat pahabain ang oras ng tren
+        extra_words:
+          - patunay
+          - katwiran
+      - type: translate
+        prompt_en: I'll argue that the current rule is unfair.
+        answer_tl: Ipagtatanggol ko na hindi patas ang kasalukuyang patakaran.
+        extra_words:
+          - tama
+          - mahal
+          - bukas
+      - type: fill_blank
+        sentence: May ___ akong ipapakita para sa sinasabi ko.
+        translation: I have proof to show for what I'm saying.
+        answer: patunay
+        options:
+          - patunay
+          - pagkain
+          - panahon
+      - audio: ang_paninindigan_ko_ay_dapat_unahin_ang_kaligtasan
+        type: translate
+        prompt_tl: Ang paninindigan ko ay dapat unahin ang kaligtasan bago ang bilis.
+        answer_en: My position is that safety should come before speed.
+        accept:
+          - I hold that safety must be prioritized over speed
+        extra_words:
+          - refuse
+          - cheaper
+          - yesterday

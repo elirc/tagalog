@@ -1,0 +1,317 @@
+id: distributive-forms
+title: Distributive forms
+section: mastery
+description: >-
+  Hand out shares with tig-, say each to their own with kanya-kanya, group
+  things by twos and threes, and ask about several at once with sino-sino.
+tip: >-
+  "Tig-" before a native number gives each person a share: "Tig-isa kayo." (One
+  each.) "Tigalawa sila." (Two each.) Some of these are commonly shortened, so
+  you will meet both "tigalawa" and "tigdalawa". Repeating a whole number word
+  groups things instead: "dalawa-dalawa" (in twos), "tatlo-tatlo" (in threes),
+  "isa-isa" (one by one). "Kanya-kanya" says each has their own: "Kanya-kanyang
+  baon." "Bawat" and the more colloquial "kada", from Spanish "cada", go before
+  the noun: "bawat araw", "kada buwan". A question word is repeated when you
+  expect several answers: "Sino-sino ang pupunta?" (Who all are coming?)
+lessons:
+  - id: distributive-forms-1
+    title: Tig- for each share
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Tig-isa kayo.", en: You get one each. }
+          - { tl: "Tigalawa sila.", en: They get two each. }
+          - { tl: "Tigatlo kami.", en: We get three each. }
+          - { tl: "Tiglima ang mga bata.", en: The children get five each. }
+      - type: choice
+        prompt: "'Tig-isa lang kayo para may matira sa iba' means..."
+        answer: Take only one each so there is some left for the others
+        distractors:
+          - "Take two each so there is more left for the others"
+          - "Take all of them now so nothing is left for the others"
+          - "Take one more each since plenty is left for the others"
+        audio: tig_isa_lang_kayo_para_may_matira_sa_iba
+        audio_text: "Tig-isa lang kayo para may matira sa iba."
+      - type: translate
+        prompt_tl: Bumili kami ng tigalawang tinapay para sa mga bata.
+        answer_en: We bought two pieces of bread each for the children.
+        accept: ["We bought two breads each for the kids"]
+        extra_words: ["three", "rice", "sold", "adults"]
+        audio: bumili_kami_ng_tigalawang_tinapay_para_sa_mga_bata
+      - type: fill_blank
+        sentence: "Bigyan mo sila ng ___ para sapat sa lahat."
+        translation: "Give them one each so there is enough for everyone."
+        answer: "tig-isa"
+        options: ["tig-isa", "isa-isa", "kanya-kanya"]
+      - type: translate
+        prompt_en: They each got three pieces of candy.
+        answer_tl: Nakakuha sila ng tigatlong kendi.
+        extra_words: ["tig-isa", "tinapay", "bata"]
+      - type: listen
+        audio: tig_isa_lang_kayo_para_may_matira_sa_iba
+        answer_tl: "Tig-isa lang kayo para may matira sa iba"
+        extra_words: ["tigalawa", "kendi", "bata"]
+      - type: fill_blank
+        sentence: "___ mangga ang natanggap ng mga bisita."
+        translation: "The guests each received two mangoes."
+        answer: "Tigalawang"
+        options: ["Tigalawang", "Tig-isang", "Tigatlong"]
+      - type: choice
+        prompt: "'Tig-' before a number tells you that..."
+        answer: Each person gets that number
+        distractors:
+          - "The number is only a rough guess"
+          - "Everyone shares that many in total"
+          - "The action happens that many times"
+  - id: distributive-forms-2
+    title: Kanya-kanya and sari-sarili
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Kanya-kanyang baon.", en: Each brings their own food. }
+          - { tl: "Kanya-kanyang bayad.", en: Each pays their own share. }
+          - { tl: "Sari-sariling opinyon.", en: Their own separate opinions. }
+          - { tl: "Kanya-kanya na tayo.", en: We each go our own way now. }
+      - type: choice
+        prompt: "'Kanya-kanyang bayad tayo sa kinain natin' means..."
+        answer: We each pay for what we ate
+        distractors:
+          - "We will pay for the food together"
+          - "We already paid for the food earlier"
+          - "We will let them pay for our food"
+        audio: kanya_kanyang_bayad_tayo_sa_kinain_natin
+        audio_text: "Kanya-kanyang bayad tayo sa kinain natin."
+      - type: translate
+        prompt_tl: May kanya-kanyang gawain ang bawat miyembro ng pamilya.
+        answer_en: Each member of the family has their own task.
+        accept: ["Every member of the family has his own chore"]
+        extra_words: ["same", "neighbor", "shared", "teacher"]
+        audio: may_kanya_kanyang_gawain_ang_bawat_miyembro_ng_pamilya
+      - type: fill_blank
+        sentence: "Walang tutulong, ___ na tayo ngayon."
+        translation: "Nobody will help, we are each on our own now."
+        answer: "kanya-kanya"
+        options: ["kanya-kanya", "tigalawa", "dalawa-dalawa"]
+      - type: translate
+        prompt_en: They each brought their own chair.
+        answer_tl: Nagdala sila ng kanya-kanyang upuan.
+        extra_words: ["isa-isa", "mesa", "kami"]
+      - type: listen
+        audio: kanya_kanyang_bayad_tayo_sa_kinain_natin
+        answer_tl: "Kanya-kanyang bayad tayo sa kinain natin"
+        extra_words: ["isa-isa", "inumin", "kami"]
+      - type: fill_blank
+        sentence: "May ___ paniniwala sila tungkol sa isyu."
+        translation: "They each have their own separate beliefs about the issue."
+        answer: "sari-sariling"
+        options: ["sari-sariling", "tigalawang", "tatlo-tatlong"]
+      - type: choice
+        prompt: "'Kanya-kanya' in 'Kanya-kanyang baon' means..."
+        answer: Each one has their own
+        distractors:
+          - "All of them share one"
+          - "Nobody has one at all"
+          - "One of them has it now"
+  - id: distributive-forms-3
+    title: By twos and threes
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: dalawa-dalawa, en: in twos }
+          - { tl: tatlo-tatlo, en: in threes }
+          - { tl: isa-isa, en: one by one }
+          - { tl: "Pumila kayo nang dalawa-dalawa.", en: Line up in twos. }
+      - type: choice
+        prompt: "'Pumasok kayo nang isa-isa, masikip ang pinto' means..."
+        answer: Come in one at a time, the door is narrow
+        distractors:
+          - "Come in two at a time, the door is narrow"
+          - "Come in all at once, the door is wide"
+          - "Go out one at a time, the door is narrow"
+        audio: pumasok_kayo_nang_isa_isa_masikip_ang_pinto
+        audio_text: "Pumasok kayo nang isa-isa, masikip ang pinto."
+      - type: translate
+        prompt_tl: Hinati namin ang mga bata nang tatlo-tatlo para sa laro.
+        answer_en: We divided the children into groups of three for the game.
+        accept: ["We split the kids into threes for the game"]
+        extra_words: ["two", "teachers", "after", "song"]
+        audio: hinati_namin_ang_mga_bata_nang_tatlo_tatlo_para_sa_laro
+      - type: fill_blank
+        sentence: "Pumila sila nang ___, kasama ang kapareha nila."
+        translation: "They lined up in twos, each with their partner."
+        answer: "dalawa-dalawa"
+        options: ["dalawa-dalawa", "isa-isa", "tatlo-tatlo"]
+      - type: translate
+        prompt_en: Come up one by one.
+        answer_tl: Umakyat kayo nang isa-isa.
+        extra_words: ["dalawa-dalawa", "bumaba", "mabilis"]
+      - type: listen
+        audio: pumasok_kayo_nang_isa_isa_masikip_ang_pinto
+        answer_tl: "Pumasok kayo nang isa-isa, masikip ang pinto"
+        extra_words: ["dalawa-dalawa", "bintana", "maluwag"]
+      - type: fill_blank
+        sentence: "Binuksan niya ang mga regalo nang ___ sa harap ng lahat."
+        translation: "She opened the gifts one by one in front of everyone."
+        answer: "isa-isa"
+        options: ["isa-isa", "kanya-kanya", "tatlo-tatlo"]
+      - type: choice
+        prompt: "Repeating a number as in 'tatlo-tatlo' says that..."
+        answer: Things come in groups of that size
+        distractors:
+          - "Things cost that much in total"
+          - "Things happened that long ago"
+          - "Things are short by that many"
+  - id: distributive-forms-4
+    title: Sino-sino and ano-ano
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Sino-sino ang pupunta?", en: Who all are coming? }
+          - { tl: "Ano-ano ang kailangan?", en: What things are needed? }
+          - { tl: "Saan-saan kayo namasyal?", en: Which places did you visit? }
+          - { tl: "Alin-alin ang sa iyo?", en: Which ones are yours? }
+      - type: choice
+        prompt: "'Sino-sino ang sasama sa bakasyon?' expects..."
+        answer: A list of several people
+        distractors:
+          - "A single name as a reply"
+          - "A yes or no as a reply"
+          - "A date as the only reply"
+        audio: sino_sino_ang_sasama_sa_bakasyon
+        audio_text: "Sino-sino ang sasama sa bakasyon?"
+      - type: translate
+        prompt_tl: Ano-ano ang mga dokumentong kailangan kong dalhin bukas?
+        answer_en: What documents do I need to bring tomorrow?
+        accept: ["Which documents should I bring tomorrow"]
+        extra_words: ["yesterday", "send", "people", "money"]
+        audio: ano_ano_ang_mga_dokumentong_kailangan_kong_dalhin_bukas
+      - type: fill_blank
+        sentence: "___ kayo nakapunta noong bakasyon ninyo sa Bicol?"
+        translation: "Which places did you get to visit on your vacation in Bicol?"
+        answer: "Saan-saan"
+        options: ["Saan-saan", "Sino-sino", "Ano-ano"]
+      - type: translate
+        prompt_en: Who all did you invite to the party?
+        answer_tl: Sino-sino ang inimbitahan mo sa handaan?
+        extra_words: ["ano-ano", "kahapon", "kami"]
+      - type: listen
+        audio: sino_sino_ang_sasama_sa_bakasyon
+        answer_tl: Sino-sino ang sasama sa bakasyon
+        extra_words: ["ano-ano", "hindi", "bukas"]
+      - type: fill_blank
+        sentence: "___ ang mga paborito mong pagkain sa handaan?"
+        translation: "What are your favorite foods at a party?"
+        answer: "Ano-ano"
+        options: ["Ano-ano", "Sino-sino", "Saan-saan"]
+      - type: choice
+        prompt: "Repeating a question word such as 'ano-ano' signals..."
+        answer: More than one answer is expected
+        distractors:
+          - "A more polite way of asking"
+          - "A repeat of an earlier question"
+          - "A doubt about the whole question"
+  - id: distributive-forms-5
+    title: Bawat and kada
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: bawat araw, en: every day }
+          - { tl: bawat isa sa atin, en: each one of us }
+          - { tl: kada buwan, en: every month }
+          - { tl: "Dalawang beses kada linggo.", en: Twice a week. }
+      - type: choice
+        prompt: "'Naglilinis kami ng bahay kada Sabado' means..."
+        answer: We clean the house every Saturday
+        distractors:
+          - "We cleaned the house last Saturday"
+          - "We will clean the house on Saturday"
+          - "We clean the house every Sunday"
+        audio: naglilinis_kami_ng_bahay_kada_sabado
+        audio_text: Naglilinis kami ng bahay kada Sabado.
+      - type: translate
+        prompt_tl: May sariling silid-aralan ang bawat baitang sa paaralan.
+        answer_en: Each grade level has its own classroom at the school.
+        accept: ["Every year level has its own classroom in the school"]
+        extra_words: ["teacher", "shares", "town", "building"]
+        audio: may_sariling_silid_aralan_ang_bawat_baitang_sa_paaralan
+      - type: fill_blank
+        sentence: "Binibigyan ng guro ng papel ang ___ mag-aaral."
+        translation: "The teacher gives each student a sheet of paper."
+        answer: "bawat"
+        options: ["bawat", "kanya-kanya", "tig-isa"]
+      - type: translate
+        prompt_en: We pay the rent every month.
+        answer_tl: Nagbabayad kami ng upa kada buwan.
+        accept: ["Nagbabayad kami ng upa bawat buwan"]
+        extra_words: ["bawat", "taon", "sila"]
+      - type: listen
+        audio: naglilinis_kami_ng_bahay_kada_sabado
+        answer_tl: Naglilinis kami ng bahay kada Sabado
+        extra_words: ["bawat", "Linggo", "sila"]
+      - type: fill_blank
+        sentence: "Tumatawag siya sa pamilya niya ___ gabi bago matulog."
+        translation: "He calls his family every night before going to bed."
+        answer: "bawat"
+        options: ["bawat", "isa-isa", "kanya-kanya"]
+      - type: choice
+        prompt: "Compared with 'bawat', the word 'kada' is..."
+        answer: More colloquial, borrowed from Spanish
+        distractors:
+          - "More formal, used mainly in writing"
+          - "Older, found only in poetry now"
+          - "Regional, heard only outside Manila"
+  - id: distributive-forms-6
+    title: Sharing at a party
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Tigalawang hotdog.", en: Two hotdogs each. }
+          - { tl: "Kanya-kanyang plato.", en: Each with their own plate. }
+          - { tl: "Isa-isang pumila.", en: Lined up one by one. }
+          - { tl: "Sino-sino ang darating?", en: Who all are arriving? }
+      - type: choice
+        prompt: "'Tigalawang hotdog ang bawat bata sa handaan' means..."
+        answer: Each child gets two hotdogs at the party
+        distractors:
+          - "Two children share one hotdog at the party"
+          - "Each child gets one hotdog at the party"
+          - "The children ate all the hotdogs at the party"
+        audio: tigalawang_hotdog_ang_bawat_bata_sa_handaan
+        audio_text: Tigalawang hotdog ang bawat bata sa handaan.
+      - type: translate
+        prompt_tl: May kanya-kanyang dalang pagkain ang mga bisita sa salu-salo.
+        answer_en: The guests each brought their own food to the gathering.
+        accept: ["Each guest brought their own food to the get-together"]
+        extra_words: ["cooked", "nobody", "drinks", "later"]
+        audio: may_kanya_kanyang_dalang_pagkain_ang_mga_bisita_sa_salu_salo
+      - type: fill_blank
+        sentence: "Umakyat ang mga bata sa entablado nang ___ para tumanggap ng premyo."
+        translation: "The children went up the stage one by one to receive a prize."
+        answer: "isa-isa"
+        options: ["isa-isa", "kanya-kanya", "tatlo-tatlo"]
+      - type: translate
+        prompt_en: What all did you buy at the market?
+        answer_tl: Ano-ano ang binili mo sa palengke?
+        extra_words: ["sino-sino", "kanina", "kami"]
+      - type: listen
+        audio: tigalawang_hotdog_ang_bawat_bata_sa_handaan
+        answer_tl: Tigalawang hotdog ang bawat bata sa handaan
+        extra_words: ["tig-isa", "kanya-kanya", "kendi"]
+      - type: fill_blank
+        sentence: "___ ang mga taong tumulong sa paghahanda?"
+        translation: "Who all are the people who helped with the preparations?"
+        answer: "Sino-sino"
+        options: ["Sino-sino", "Ano-ano", "Saan-saan"]
+      - type: choice
+        prompt: "Which phrase says that everyone brings their own?"
+        answer: "Kanya-kanyang dala"
+        distractors:
+          - "Tigalawang dala"
+          - "Isa-isang dala"
+          - "Dalawa-dalawang dala"

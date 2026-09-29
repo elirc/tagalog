@@ -1,0 +1,414 @@
+# Generated from 035-rice-and-staples.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: rice-and-staples-review-02
+title: Rice and staples - Review 2
+section: foundations
+description: "Review rice and staples. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: rice-and-staples-2-review-02
+    title: Other staples - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Pandesal at kape ang almusal ko.
+        answer_en: My breakfast is bread and coffee.
+        extra_words:
+          - rice
+          - dinner
+          - milk
+      - audio: pandesal
+        audio_text: Pandesal.
+        type: choice
+        prompt: "'Pandesal' is usually eaten..."
+        answer: For breakfast with coffee
+        distractors:
+          - As a dessert after dinner
+          - With rice at lunch
+          - Only at fiestas
+      - type: match
+        pairs:
+          - tl: tinapay
+            en: bread
+          - tl: pandesal
+            en: bread roll
+          - tl: pansit
+            en: noodles
+          - tl: kamote
+            en: sweet potato
+      - type: translate
+        prompt_tl: Nilagang mais ang meryenda namin.
+        answer_en: Our snack is boiled corn.
+        extra_words:
+          - fried
+          - breakfast
+          - bread
+      - type: translate
+        prompt_en: I want bread, not rice.
+        answer_tl: Gusto ko ng tinapay, hindi kanin.
+        extra_words:
+          - pansit
+          - ayaw
+          - mais
+      - audio: kamote
+        audio_text: Kamote.
+        type: choice
+        prompt: Which is a root crop eaten as a snack?
+        answer: kamote
+        distractors:
+          - pansit
+          - pandesal
+          - bigas
+      - audio: pandesal_at_kape
+        type: listen
+        answer_tl: Pandesal at kape
+        extra_words:
+          - kanin
+          - gatas
+      - hint: Noodles are served at birthdays for long life.
+        type: fill_blank
+        sentence: Nagluto si Nanay ng ___ para sa kaarawan.
+        translation: Mom cooked noodles for the birthday.
+        answer: pansit
+        options:
+          - pansit
+          - kamote
+          - tinapay
+  - id: rice-and-staples-3-review-02
+    title: A plate of food - Guided recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Alas-dose ang ___ namin.
+        translation: Our lunch is at twelve.
+        answer: tanghalian
+        options:
+          - tanghalian
+          - almusal
+          - hapunan
+      - type: translate
+        prompt_tl: Isda ang ulam namin ngayon.
+        answer_en: Our dish today is fish.
+        extra_words:
+          - chicken
+          - tomorrow
+          - rice
+      - audio: ano_ang_ulam_natin
+        audio_text: Ano ang ulam natin?
+        type: choice
+        prompt: "'Ano ang ulam natin?' asks..."
+        answer: What are we having with the rice?
+        distractors:
+          - What time do we eat?
+          - Where will we eat?
+          - Who is cooking?
+      - type: match
+        pairs:
+          - tl: ulam
+            en: main dish
+          - tl: almusal
+            en: breakfast
+          - tl: tanghalian
+            en: lunch
+          - tl: hapunan
+            en: dinner
+      - type: translate
+        prompt_tl: Kanin at ulam ang normal na pagkain dito.
+        answer_en: Rice and a main dish is the normal meal here.
+        extra_words:
+          - bread
+          - unusual
+          - there
+      - type: translate
+        prompt_en: We eat dinner at seven.
+        answer_tl: Kumakain kami ng hapunan nang alas-siyete.
+        extra_words:
+          - almusal
+          - bukas
+          - hindi
+      - audio: almusal
+        audio_text: Almusal.
+        type: choice
+        prompt: Which meal comes first in the day?
+        answer: almusal
+        distractors:
+          - tanghalian
+          - hapunan
+          - meryenda
+      - audio: ano_ang_ulam_natin
+        type: listen
+        answer_tl: Ano ang ulam natin
+        extra_words:
+          - kanin
+          - saan
+  - id: rice-and-staples-4-review-02
+    title: Ordering rice - Guided recall
+    xp: 10
+    exercises:
+      - audio: extra_rice_po
+        type: listen
+        answer_tl: Extra rice po
+        extra_words:
+          - tubig
+          - salamat
+      - type: fill_blank
+        sentence: Para po sa ___, hindi dito kakainin.
+        translation: For takeout, it will not be eaten here.
+        answer: takeout
+        options:
+          - takeout
+          - dine in
+          - order
+      - type: translate
+        prompt_tl: Isang kanin at isang adobo po.
+        answer_en: One rice and one adobo, please.
+        extra_words:
+          - two
+          - fish
+          - water
+      - audio: extra_rice_po
+        audio_text: Extra rice po.
+        type: choice
+        prompt: You are still hungry after one plate. You say...
+        answer: Extra rice po
+        distractors:
+          - Bayad na po
+          - Tubig lang po
+          - Takeout po
+      - type: match
+        pairs:
+          - tl: extra rice
+            en: extra serving of rice
+          - tl: takeout
+            en: to take away
+          - tl: dine in
+            en: to eat in
+          - tl: order
+            en: order
+      - type: translate
+        prompt_tl: Pakidagdagan po ng kanin.
+        answer_en: Please add more rice.
+        accept:
+          - More rice please
+        extra_words:
+          - less
+          - water
+          - dish
+      - type: translate
+        prompt_en: One order of noodles, please.
+        answer_tl: Isang order po ng pansit.
+        extra_words:
+          - kanin
+          - dalawa
+          - salamat
+      - audio: kanin_lang_po
+        audio_text: Kanin lang po.
+        type: choice
+        prompt: "'Kanin lang po' means you want..."
+        answer: Only rice
+        distractors:
+          - Only the main dish
+          - Rice and soup
+          - No rice at all
+  - id: rice-and-staples-5-review-02
+    title: Cooking rice - Guided recall
+    xp: 10
+    exercises:
+      - audio: tirang_kanin
+        audio_text: Tirang kanin.
+        type: choice
+        prompt: What do you do with 'tirang kanin' in the morning?
+        answer: Fry it into sinangag
+        distractors:
+          - Throw it away
+          - Boil it into soup
+          - Sell it
+      - audio: magsaing_ka_na
+        type: listen
+        answer_tl: Magsaing ka na
+        extra_words:
+          - hugasan
+          - bigas
+      - type: fill_blank
+        sentence: Kulang ang ___, matigas ang kanin.
+        translation: There was not enough water, the rice is hard.
+        answer: tubig
+        options:
+          - tubig
+          - bigas
+          - asin
+      - type: translate
+        prompt_tl: Hugasan mo muna ang bigas.
+        answer_en: Rinse the rice first.
+        extra_words:
+          - later
+          - cook
+          - pot
+      - audio: magsaing_ka_na
+        audio_text: Magsaing ka na.
+        type: choice
+        prompt: "'Magsaing ka na' means..."
+        answer: Start cooking the rice
+        distractors:
+          - Wash the dishes
+          - Set the table
+          - Buy some rice
+      - type: match
+        pairs:
+          - tl: magsaing
+            en: to cook rice
+          - tl: hugasan
+            en: to rinse
+          - tl: tubig
+            en: water
+          - tl: tira
+            en: leftovers
+      - type: translate
+        prompt_tl: Marami pang tira kagabi.
+        answer_en: There are still a lot of leftovers from last night.
+        extra_words:
+          - none
+          - today
+          - cooked
+      - type: translate
+        prompt_en: The rice is cooked.
+        answer_tl: Luto na ang kanin.
+        extra_words:
+          - hilaw
+          - ulam
+          - hindi
+  - id: rice-and-staples-6-review-02
+    title: A simple meal - Guided recall
+    xp: 10
+    exercises:
+      - audio: kain_pa_marami_pa
+        audio_text: Kain pa, marami pa.
+        type: choice
+        prompt: A host says 'Kain pa, marami pa.' They are...
+        answer: Offering you more food
+        distractors:
+          - Saying the food is finished
+          - Asking you to cook
+          - Telling you to leave
+      - type: translate
+        prompt_en: The food is enough for all of us.
+        answer_tl: Sapat ang pagkain para sa ating lahat.
+        extra_words:
+          - kulang
+          - kanin
+          - hindi
+      - audio: sinangag_at_itlog
+        type: listen
+        answer_tl: Sinangag at itlog
+        extra_words:
+          - tuyo
+          - kape
+      - type: fill_blank
+        sentence: Meryenda muna tayo, ___ pa ang hapunan.
+        translation: Let's have a snack first, dinner is still far off.
+        answer: malayo
+        options:
+          - malayo
+          - malapit
+          - tapos
+      - type: translate
+        prompt_tl: Sinangag at itlog ang almusal ko.
+        answer_en: My breakfast is fried rice and egg.
+        extra_words:
+          - dinner
+          - bread
+          - fish
+      - type: match
+        pairs:
+          - tl: itlog
+            en: egg
+          - tl: tuyo
+            en: dried fish
+          - tl: sarsa
+            en: sauce
+          - tl: meryenda
+            en: snack
+      - audio: sinangag_itlog_at_tuyo
+        audio_text: Sinangag, itlog at tuyo.
+        type: choice
+        prompt: Which is a classic Filipino breakfast?
+        answer: Sinangag, itlog at tuyo
+        distractors:
+          - Pansit at keso
+          - Tinapay at sabaw
+          - Kamote at gatas
+      - type: translate
+        prompt_tl: Salamat po, busog na busog ako.
+        answer_en: Thank you, I am completely full.
+        extra_words:
+          - hungry
+          - more
+          - rice
+  - id: rice-and-staples-1-review-02
+    title: Rice words - Guided recall
+    xp: 10
+    exercises:
+      - audio: bigas
+        audio_text: Bigas.
+        type: choice
+        prompt: Which word do you use when buying rice at the store?
+        answer: bigas
+        distractors:
+          - kanin
+          - palay
+          - sinangag
+      - type: match
+        pairs:
+          - tl: palay
+            en: rice in the field
+          - tl: bigas
+            en: uncooked rice
+          - tl: kanin
+            en: cooked rice
+          - tl: sinangag
+            en: fried rice
+      - type: translate
+        prompt_tl: Nagsaing na ako ng kanin.
+        answer_en: I already cooked the rice.
+        extra_words:
+          - will
+          - bought
+          - bread
+      - type: translate
+        prompt_en: There is no more rice.
+        answer_tl: Wala nang kanin.
+        extra_words:
+          - bigas
+          - may
+          - ulam
+      - audio: sinangag
+        audio_text: Sinangag.
+        type: choice
+        prompt: "'Sinangag' is made from..."
+        answer: Leftover rice fried with garlic
+        distractors:
+          - Newly cooked rice
+          - Rice cooked in coconut milk
+          - Rice porridge
+      - audio: mainit_pa_ang_kanin
+        type: listen
+        answer_tl: Mainit pa ang kanin
+        extra_words:
+          - bigas
+          - malamig
+      - type: fill_blank
+        sentence: Mainit pa ang ___ sa kaldero.
+        translation: The cooked rice in the pot is still hot.
+        answer: kanin
+        options:
+          - kanin
+          - bigas
+          - palay
+      - type: translate
+        prompt_tl: Bumili ako ng limang kilo ng bigas.
+        answer_en: I bought five kilos of rice.
+        extra_words:
+          - cooked
+          - three
+          - sold

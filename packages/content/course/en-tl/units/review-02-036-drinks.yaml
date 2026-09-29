@@ -1,0 +1,413 @@
+# Generated from 036-drinks.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: drinks-review-02
+title: Drinks - Review 2
+section: foundations
+description: "Review drinks. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: drinks-2-review-02
+    title: Hot or cold - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Walang yelo po.
+        answer_en: No ice, please.
+        extra_words:
+          - more
+          - sugar
+          - milk
+      - audio: mainit_na_kape_po
+        audio_text: Mainit na kape po.
+        type: choice
+        prompt: "'Mainit na kape po' means..."
+        answer: Hot coffee, please
+        distractors:
+          - Iced coffee, please
+          - Coffee with milk, please
+          - Sweet coffee, please
+      - type: match
+        pairs:
+          - tl: mainit
+            en: hot
+          - tl: malamig
+            en: cold
+          - tl: yelo
+            en: ice
+          - tl: baso
+            en: glass
+      - type: translate
+        prompt_tl: Natunaw na ang yelo sa baso ko.
+        answer_en: The ice in my glass has melted.
+        extra_words:
+          - frozen
+          - cup
+          - cold
+      - type: translate
+        prompt_en: I want it hot, not cold.
+        answer_tl: Mainit sana, hindi malamig.
+        extra_words:
+          - yelo
+          - tubig
+          - gusto
+      - audio: dagdagan_po_ng_yelo
+        audio_text: Dagdagan po ng yelo.
+        type: choice
+        prompt: Which asks for extra ice?
+        answer: Dagdagan po ng yelo
+        distractors:
+          - Walang yelo po
+          - Bawasan po ng yelo
+          - Mainit po sana
+      - audio: malamig_na_tubig_po
+        type: listen
+        answer_tl: Malamig na tubig po
+        extra_words:
+          - mainit
+          - yelo
+      - type: fill_blank
+        sentence: Isang ___ ng tubig po.
+        translation: One glass of water, please.
+        answer: baso
+        options:
+          - baso
+          - tasa
+          - bote
+  - id: drinks-3-review-02
+    title: Sweet and strong - Guided recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Masyadong ___ ang juice para sa akin.
+        translation: The juice is too sweet for me.
+        answer: matamis
+        options:
+          - matamis
+          - mapait
+          - matapang
+      - type: translate
+        prompt_tl: Kaunting asukal lang po.
+        answer_en: Just a little sugar, please.
+        extra_words:
+          - more
+          - milk
+          - none
+      - audio: matapang_na_kape
+        audio_text: Matapang na kape.
+        type: choice
+        prompt: "'Matapang na kape' means..."
+        answer: Strong coffee
+        distractors:
+          - Bitter coffee
+          - Sweet coffee
+          - Weak coffee
+      - type: match
+        pairs:
+          - tl: asukal
+            en: sugar
+          - tl: matamis
+            en: sweet
+          - tl: mapait
+            en: bitter
+          - tl: matapang
+            en: strong
+      - type: translate
+        prompt_tl: Mapait ang kape kapag walang asukal.
+        answer_en: Coffee is bitter without sugar.
+        extra_words:
+          - sweet
+          - milk
+          - hot
+      - type: translate
+        prompt_en: I like my coffee with milk.
+        answer_tl: Gusto ko ng kape na may gatas.
+        extra_words:
+          - asukal
+          - ayaw
+          - tubig
+      - audio: walang_asukal_po
+        audio_text: Walang asukal po.
+        type: choice
+        prompt: How do you order coffee with no sugar?
+        answer: Walang asukal po
+        distractors:
+          - Maraming asukal po
+          - Kaunting asukal po
+          - Dagdag asukal po
+      - audio: kaunting_asukal_lang_po
+        type: listen
+        answer_tl: Kaunting asukal lang po
+        extra_words:
+          - gatas
+          - wala
+  - id: drinks-4-review-02
+    title: Local favorites - Guided recall
+    xp: 10
+    exercises:
+      - audio: sariwang_buko_juice_po
+        type: listen
+        answer_tl: Sariwang buko juice po
+        extra_words:
+          - malamig
+          - tubig
+      - type: fill_blank
+        sentence: Uminom ka ng ___ juice kapag may sipon ka.
+        translation: Drink calamansi juice when you have a cold.
+        answer: kalamansi
+        options:
+          - kalamansi
+          - buko
+          - mangga
+      - type: translate
+        prompt_tl: Sariwang buko juice po.
+        answer_en: Fresh coconut water, please.
+        extra_words:
+          - cold
+          - soda
+          - sweet
+      - audio: buko_juice
+        audio_text: Buko juice.
+        type: choice
+        prompt: "'Buko juice' comes from..."
+        answer: Young coconut
+        distractors:
+          - Sugarcane
+          - Rice
+          - Mango
+      - type: match
+        pairs:
+          - tl: buko juice
+            en: coconut water
+          - tl: sago't gulaman
+            en: sago and jelly drink
+          - tl: kalamansi juice
+            en: calamansi juice
+          - tl: softdrinks
+            en: soda
+      - type: translate
+        prompt_tl: Mas gusto ko ang buko kaysa softdrinks.
+        answer_en: I prefer coconut water to soda.
+        extra_words:
+          - less
+          - coffee
+          - water
+      - type: translate
+        prompt_en: One soda, please.
+        answer_tl: Isang softdrinks po.
+        extra_words:
+          - tubig
+          - dalawa
+          - salamat
+      - audio: sagot_gulaman
+        audio_text: Sago't gulaman.
+        type: choice
+        prompt: Which is sold in a plastic bag with a straw at street stalls?
+        answer: sago't gulaman
+        distractors:
+          - tsaa
+          - gatas
+          - kape
+  - id: drinks-5-review-02
+    title: Offering a drink - Guided recall
+    xp: 10
+    exercises:
+      - audio: salamat_po_ayos_lang_ako
+        audio_text: Salamat po, ayos lang ako.
+        type: choice
+        prompt: How do you politely decline a drink?
+        answer: Salamat po, ayos lang ako
+        distractors:
+          - Ayaw ko po
+          - Hindi masarap po
+          - Wala po akong pera
+      - audio: tubig_na_lang_po_salamat
+        type: listen
+        answer_tl: Tubig na lang po salamat
+        extra_words:
+          - kape
+          - gatas
+      - type: fill_blank
+        sentence: May ___ po ba kayong malamig?
+        translation: Do you have anything cold to drink?
+        answer: inumin
+        options:
+          - inumin
+          - pagkain
+          - yelo
+      - type: translate
+        prompt_tl: Tubig na lang po, salamat.
+        answer_en: Just water, thank you.
+        extra_words:
+          - coffee
+          - more
+          - sorry
+      - audio: ano_po_ang_gusto_ninyong_inumin
+        audio_text: Ano po ang gusto ninyong inumin?
+        type: choice
+        prompt: A host asks 'Ano po ang gusto ninyong inumin?'. They are...
+        answer: Asking what you want to drink
+        distractors:
+          - Asking if you are hungry
+          - Offering to cook
+          - Asking where you are going
+      - type: match
+        pairs:
+          - tl: inumin
+            en: drink
+          - tl: alukin
+            en: to offer
+          - tl: tagay
+            en: your turn to drink
+          - tl: tanggi
+            en: to decline
+      - type: translate
+        prompt_tl: Ikaw naman ang tagay.
+        answer_en: It's your turn to drink.
+        accept:
+          - Your turn now
+        extra_words:
+          - mine
+          - later
+          - glass
+      - type: translate
+        prompt_en: Would you like coffee?
+        answer_tl: Gusto mo ba ng kape?
+        extra_words:
+          - tubig
+          - ayaw
+          - siya
+  - id: drinks-6-review-02
+    title: Out for a drink - Guided recall
+    xp: 10
+    exercises:
+      - audio: sige_po_tubig_na_lang
+        audio_text: Sige po, tubig na lang.
+        type: choice
+        prompt: The server says 'Ubos na po ang buko.' You could reply...
+        answer: Sige po, tubig na lang
+        distractors:
+          - Salamat po sa buko
+          - Dalawang buko po
+          - Mainit po sana ang buko
+      - type: translate
+        prompt_en: How much is one bottle?
+        answer_tl: Magkano po ang isang bote?
+        extra_words:
+          - baso
+          - dalawa
+          - tubig
+      - audio: isang_bote_ng_tubig_po
+        type: listen
+        answer_tl: Isang bote ng tubig po
+        extra_words:
+          - baso
+          - malamig
+      - type: fill_blank
+        sentence: Sarado na po ba kayo o ___ pa?
+        translation: Are you closed already or still open?
+        answer: bukas
+        options:
+          - bukas
+          - tapos
+          - puno
+      - type: translate
+        prompt_tl: Isang bote ng tubig po.
+        answer_en: One bottle of water, please.
+        extra_words:
+          - glass
+          - two
+          - cold
+      - type: match
+        pairs:
+          - tl: bote
+            en: bottle
+          - tl: baso
+            en: glass
+          - tl: bayad
+            en: payment
+          - tl: bukas
+            en: open
+      - audio: dalawang_tubig_po
+        audio_text: Dalawang tubig po.
+        type: choice
+        prompt: At a carinderia you want two waters. You say...
+        answer: Dalawang tubig po
+        distractors:
+          - Dalawang kape po
+          - Isang tubig po
+          - Tubig lang po
+      - type: translate
+        prompt_tl: Salamat po, sarap ng inumin.
+        answer_en: Thank you, the drink was great.
+        extra_words:
+          - food
+          - cold
+          - sorry
+  - id: drinks-1-review-02
+    title: Basic drinks - Guided recall
+    xp: 10
+    exercises:
+      - audio: nauuhaw_ako
+        audio_text: Nauuhaw ako.
+        type: choice
+        prompt: "'Nauuhaw ako' means..."
+        answer: I am thirsty
+        distractors:
+          - I am hungry
+          - I am tired
+          - I am full
+      - type: match
+        pairs:
+          - tl: tubig
+            en: water
+          - tl: kape
+            en: coffee
+          - tl: gatas
+            en: milk
+          - tl: tsaa
+            en: tea
+      - type: translate
+        prompt_tl: Umiinom ako ng kape tuwing umaga.
+        answer_en: I drink coffee every morning.
+        extra_words:
+          - tea
+          - evening
+          - water
+      - type: translate
+        prompt_en: May I have water, please?
+        answer_tl: Pahingi po ng tubig.
+        extra_words:
+          - kape
+          - salamat
+          - gatas
+      - audio: kape
+        audio_text: Kape.
+        type: choice
+        prompt: Which drink keeps you awake?
+        answer: kape
+        distractors:
+          - gatas
+          - tubig
+          - tsaa
+      - audio: nauuhaw_ako
+        type: listen
+        answer_tl: Nauuhaw ako
+        extra_words:
+          - gutom
+          - tubig
+      - type: fill_blank
+        sentence: Uminom ka ng ___ bago matulog.
+        translation: Drink milk before sleeping.
+        answer: gatas
+        options:
+          - gatas
+          - kape
+          - tsaa
+      - type: translate
+        prompt_tl: Gusto ko ng malamig na tubig.
+        answer_en: I want cold water.
+        extra_words:
+          - hot
+          - coffee
+          - milk

@@ -1,0 +1,584 @@
+# Generated from 601-opinions.yaml. Review pass 6 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: opinions-review-06
+title: Opinions - Review 6
+section: fluency
+description: "Review opinions. Recommended interval: one month later."
+tip: Answer from memory before using choices or hints. This durable recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: opinions-6-review-06
+    title: Pagbibigay ng dahilan - Durable recall
+    xp: 10
+    exercises:
+      - audio: halimbawa_mas_mura_ang_pamasahe_kung_maaga_tayo
+        type: translate
+        prompt_tl: Halimbawa, mas mura ang pamasahe kung maaga tayo.
+        answer_en: For example, the fare is cheaper if we go early.
+        accept:
+          - For example, the fare is cheaper when we're early
+        extra_words:
+          - expensive
+          - later
+          - angry
+      - type: match
+        pairs:
+          - tl: halimbawa
+            en: for example
+          - tl: sa madaling salita
+            en: in short
+          - tl: bukod pa riyan
+            en: besides that
+      - audio: sa_tingin_ko_mali_iyon_kasi_may_mas_mabuting_paraan
+        audio_text: Sa tingin ko mali iyon kasi may mas mabuting paraan.
+        type: choice
+        prompt: Which sentence gives an opinion AND a reason?
+        answer: Sa tingin ko mali iyon kasi may mas mabuting paraan.
+        distractors:
+          - Sa tingin ko mali iyon.
+          - Kasi ganoon talaga.
+          - Ano sa tingin mo?
+      - audio: una_mabuti_ang_plano_pangalawa_mura_ito
+        type: fill_blank
+        sentence: ___, mabuti ang plano; pangalawa, mura ito.
+        translation: First, the plan is good; second, it's cheap.
+        answer: Una
+        options:
+          - Una
+          - Huli
+          - Kaya
+      - audio: sulit
+        audio_text: sulit
+        type: choice
+        prompt: "'Sulit' describes something that is..."
+        answer: Worth the money
+        distractors:
+          - Too expensive
+          - Broken
+          - Boring
+      - audio: halimbawa_mas_mura_ang_pamasahe_kung_maaga_tayo
+        type: listen
+        answer_tl: Halimbawa, mas mura ang pamasahe kung maaga tayo
+        accept:
+          - Halimbawa mas mura ang pamasahe kung maaga tayo
+        extra_words:
+          - bukod
+          - salita
+      - type: translate
+        prompt_en: Besides that, we don't have the budget.
+        answer_tl: Bukod pa riyan, wala tayong budget.
+        extra_words:
+          - meron
+          - kasi
+          - bukas
+      - type: fill_blank
+        sentence: Sa madaling ___, hindi ito sulit.
+        translation: In short, it's not worth it.
+        answer: salita
+        options:
+          - salita
+          - tingin
+          - oras
+  - id: opinions-7-review-06
+    title: Sa palagay mo ba? - Durable recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Iba ang ___ ko sa usaping ito.
+        translation: My point of view on this issue is different.
+        answer: pananaw
+        options:
+          - pananaw
+          - panahon
+          - pangalan
+      - type: translate
+        prompt_en: I'm in favor, but only if it's safe.
+        answer_tl: Pabor ako, pero kung ligtas lang.
+        extra_words:
+          - kontra
+          - hindi
+          - mahal
+      - audio: pabor_ka_ba_o_kontra
+        audio_text: Pabor ka ba o kontra?
+        type: choice
+        prompt: "'Pabor ka ba o kontra?' asks..."
+        answer: Are you for it or against it?
+        distractors:
+          - Do you have it or not?
+          - Are you coming or staying?
+          - Is it cheap or expensive?
+      - type: match
+        pairs:
+          - tl: pananaw
+            en: point of view
+          - tl: usapin
+            en: issue / matter
+          - tl: pabor
+            en: in favor
+      - type: fill_blank
+        sentence: Mahalagang marinig ang lahat ng ___ bago magdesisyon.
+        translation: It's important to hear all sides before deciding.
+        answer: panig
+        options:
+          - panig
+          - tao
+          - salita
+        grading:
+          ng_nang: true
+      - audio: pakinggan_muna_natin_siya
+        audio_text: Pakinggan muna natin siya.
+        type: choice
+        prompt: "You want to hear someone out first. You say:"
+        answer: Pakinggan muna natin siya.
+        distractors:
+          - Tapos na ang usapan.
+          - Mali iyan.
+          - Ayoko nang makinig.
+      - audio: pabor_ka_ba_o_kontra
+        type: listen
+        answer_tl: Pabor ka ba o kontra
+        extra_words:
+          - pananaw
+          - usapin
+      - audio: kontra_ako_sa_plano_dahil_masyadong_mabilis
+        type: translate
+        prompt_tl: Kontra ako sa plano dahil masyadong mabilis ang takbo.
+        answer_en: I'm against the plan because it's moving too fast.
+        accept:
+          - I am against the plan because it's going too fast
+        extra_words:
+          - slow
+          - agree
+          - cheap
+  - id: opinions-8-review-06
+    title: Magkaibang kuro-kuro - Durable recall
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_en: Let's agree to disagree.
+        answer_tl: Magkasundo na lang tayong hindi magkasundo.
+        extra_words:
+          - galit
+          - bukas
+          - tama
+      - type: fill_blank
+        sentence: Iba-iba ang ___ ng bawat isa, at ayos lang iyon.
+        translation: Everyone's opinion is different, and that's fine.
+        answer: kuro-kuro
+        options:
+          - kuro-kuro
+          - pangalan
+          - pamilya
+        grading:
+          hyphens: true
+      - audio: hindi_kami_magkasundo_sa_politika
+        type: translate
+        prompt_tl: Hindi kami magkasundo sa politika, kaya iniiwasan namin ang usapan.
+        answer_en: We don't agree about politics, so we avoid the topic.
+        accept:
+          - We don't see eye to eye on politics, so we avoid the subject
+        extra_words:
+          - always
+          - food
+          - laughed
+      - type: match
+        pairs:
+          - tl: kuro-kuro
+            en: opinion
+          - tl: magkaiba
+            en: different from each other
+          - tl: magkasundo
+            en: to get along / agree
+      - audio: magkaiba_ang_kuro_kuro_namin_pero_magkaibigan_pa
+        audio_text: Magkaiba ang kuro-kuro namin, pero magkaibigan pa rin kami.
+        type: choice
+        prompt: "'Magkaiba ang kuro-kuro namin, pero magkaibigan pa rin kami.' means:"
+        answer: We have different opinions, but we're still friends
+        distractors:
+          - We agree, so we're friends
+          - We argued and stopped talking
+          - We have the same idea
+      - type: fill_blank
+        sentence: Respeto pa rin kahit ___ tayo ng paniniwala.
+        translation: Respect anyway, even if our beliefs differ.
+        answer: magkaiba
+        options:
+          - magkaiba
+          - magkapareho
+          - magkasama
+      - audio: sandali_pag_usapan_natin_ito_nang_mahinahon
+        audio_text: Sandali, pag-usapan natin ito nang mahinahon.
+        type: choice
+        prompt: The debate is heating up. Which line cools it down?
+        answer: Sandali, pag-usapan natin ito nang mahinahon.
+        distractors:
+          - Wala kang alam.
+          - Tapos na, ako ang tama.
+          - Ayoko nang makipag-usap sa iyo.
+      - audio: magkaiba_ang_kuro_kuro_namin
+        type: listen
+        answer_tl: Magkaiba ang kuro-kuro namin
+        accept:
+          - Magkaiba ang kuro kuro namin
+        extra_words:
+          - magkaibigan
+          - pananaw
+        grading:
+          hyphens: true
+  - id: opinions-1-review-06
+    title: Sa tingin ko - Durable recall
+    xp: 10
+    exercises:
+      - audio: sa_tingin_ko_naman
+        type: listen
+        answer_tl: Sa tingin ko naman
+        extra_words:
+          - palagay
+          - para
+      - type: translate
+        prompt_en: For me, it's not a big problem.
+        answer_tl: Para sa akin, hindi iyon malaking problema.
+        extra_words:
+          - sobrang
+          - oo
+          - bukas
+      - type: fill_blank
+        sentence: Sa ___ ko, mas maganda ang lumang bersyon.
+        translation: In my opinion, the old version is better.
+        answer: palagay
+        options:
+          - palagay
+          - tingin
+          - akin
+      - audio: sa_tingin_ko_tama_ang_desisyon_niya
+        type: translate
+        prompt_tl: Sa tingin ko, tama ang desisyon niya.
+        answer_en: I think her decision was right.
+        accept:
+          - I think his decision was right
+          - In my opinion his decision is right
+        extra_words:
+          - wrong
+          - question
+          - tomorrow
+      - audio: sa_tingin_ko_naman
+        audio_text: Sa tingin ko naman...
+        type: choice
+        prompt: Which opens an opinion most naturally?
+        answer: Sa tingin ko naman...
+        distractors:
+          - Alam mo ba...
+          - Noong unang panahon...
+          - Pwede ba...
+      - type: match
+        pairs:
+          - tl: sa tingin ko
+            en: I think
+          - tl: sa palagay ko
+            en: in my opinion
+          - tl: para sa akin
+            en: for me / as I see it
+      - audio: alin_sa_tingin_mo_ang_mas_mabuti
+        type: fill_blank
+        sentence: ___ sa tingin mo ang mas mabuti?
+        translation: Which do you think is better?
+        answer: Alin
+        options:
+          - Alin
+          - Sino
+          - Kailan
+      - audio: ano_sa_tingin_mo
+        audio_text: Ano sa tingin mo?
+        type: choice
+        prompt: "'Ano sa tingin mo?' is asking..."
+        answer: What do you think?
+        distractors:
+          - What are you looking at?
+          - What did you see?
+          - Who is that?
+  - id: opinions-2-review-06
+    title: Sang-ayon ako - Durable recall
+    xp: 10
+    exercises:
+      - audio: sang_ayon_ako_sa_iyo
+        type: listen
+        answer_tl: Sang-ayon ako sa iyo
+        accept:
+          - Sang ayon ako sa iyo
+        extra_words:
+          - tama
+          - hindi
+        grading:
+          hyphens: true
+      - audio: sang_ayon_ako_sa_una_mong_punto
+        type: translate
+        prompt_tl: Sang-ayon ako sa una mong punto, pero may tanong ako.
+        answer_en: I agree with your first point, but I have a question.
+        accept:
+          - I agree with your first point but I have a question
+        extra_words:
+          - second
+          - answer
+          - never
+      - type: fill_blank
+        sentence: Totoo ___, mahal na talaga ang bilihin.
+        translation: That's true, goods really have gotten expensive.
+        answer: nga
+        options:
+          - nga
+          - ba
+          - pa
+      - audio: ay_oo_nga_tama_ka_diyan
+        audio_text: Ay oo nga, tama ka diyan!
+        type: choice
+        prompt: A friend makes a good point. Which reply agrees most warmly?
+        answer: Ay oo nga, tama ka diyan!
+        distractors:
+          - Siguro nga.
+          - Ganoon ba?
+          - Hindi ko alam.
+      - type: translate
+        prompt_en: You're right, I hadn't thought of that.
+        answer_tl: Tama ka, hindi ko naisip iyon.
+        extra_words:
+          - mali
+          - alam
+          - bukas
+      - type: match
+        pairs:
+          - tl: sang-ayon
+            en: in agreement
+          - tl: totoo nga
+            en: that's true
+          - tl: tama ka
+            en: you're right
+      - audio: sang_ayon_ako_sa_iyo
+        audio_text: Sang-ayon ako sa iyo.
+        type: choice
+        prompt: "'Sang-ayon ako sa iyo' means..."
+        answer: I agree with you
+        distractors:
+          - I'm asking you
+          - I'm sorry
+          - I'll follow you
+      - type: fill_blank
+        sentence: ___ ka nga, hindi ko lang napansin.
+        translation: You are right, I just didn't notice.
+        answer: Tama
+        options:
+          - Tama
+          - Mali
+          - Galit
+  - id: opinions-3-review-06
+    title: Hindi ako sang-ayon - Durable recall
+    xp: 10
+    exercises:
+      - audio: baka_naman_hindi_lahat_ng_tao_ay_ganoon
+        type: fill_blank
+        sentence: ___ naman, hindi lahat ng tao ay ganoon.
+        translation: Maybe not everyone is like that.
+        answer: Baka
+        options:
+          - Baka
+          - Kaya
+          - Dahil
+      - audio: depende
+        audio_text: Depende.
+        type: choice
+        prompt: "'Depende' as a whole answer means..."
+        answer: It depends — I'm not committing
+        distractors:
+          - I completely agree
+          - I refuse
+          - I don't understand
+      - audio: siguro_nga_pero_sa_tingin_ko_kasi
+        type: listen
+        answer_tl: Siguro nga, pero sa tingin ko kasi
+        accept:
+          - Siguro nga pero sa tingin ko kasi
+        extra_words:
+          - hindi
+          - tama
+      - type: translate
+        prompt_en: I see it differently.
+        answer_tl: Iba ang tingin ko diyan.
+        accept:
+          - Iba ang pananaw ko diyan
+        extra_words:
+          - pareho
+          - tama
+          - bukas
+      - type: fill_blank
+        sentence: Sa tingin ko ___, hindi ganoon kasimple ang usapin.
+        translation: My own view is that the issue isn't that simple.
+        answer: naman
+        options:
+          - naman
+          - lang
+          - ba
+      - audio: hindi_ako_sang_ayon_pero_naiintindihan_ko
+        type: translate
+        prompt_tl: Hindi ako sang-ayon, pero naiintindihan ko ang punto mo.
+        answer_en: I don't agree, but I understand your point.
+        accept:
+          - I disagree, but I understand your point
+        extra_words:
+          - answer
+          - forget
+          - angry
+      - audio: siguro_nga_pero_sa_tingin_ko_kasi
+        audio_text: Siguro nga, pero sa tingin ko kasi...
+        type: choice
+        prompt: Which disagreement is polite, not blunt?
+        answer: Siguro nga, pero sa tingin ko kasi...
+        distractors:
+          - Mali ka.
+          - Hindi. Iba ang totoo.
+          - Ayoko sa sinabi mo.
+      - type: match
+        pairs:
+          - tl: hindi ako sang-ayon
+            en: I disagree
+          - tl: sa palagay ko naman
+            en: my own view is
+          - tl: baka naman
+            en: maybe not / come on now
+  - id: opinions-4-review-06
+    title: Sigurado ka ba? - Durable recall
+    xp: 10
+    exercises:
+      - audio: sigurado_ka_ba_diyan
+        audio_text: Sigurado ka ba diyan?
+        type: choice
+        prompt: "'Sigurado ka ba diyan?' asks..."
+        answer: Are you sure about that?
+        distractors:
+          - Do you like that?
+          - Did you see that?
+          - Is that yours?
+      - audio: aminado_akong_mali_ako_doon
+        type: fill_blank
+        sentence: ___ akong mali ako doon.
+        translation: I admit I was wrong about that.
+        answer: Aminado
+        options:
+          - Aminado
+          - Sigurado
+          - Sang-ayon
+      - audio: sigurado_ka_ba_diyan
+        type: listen
+        answer_tl: Sigurado ka ba diyan
+        extra_words:
+          - siguro
+          - parang
+      - audio: base_sa_nabasa_ko_tama_ang_sinasabi_niya
+        type: translate
+        prompt_tl: Base sa nabasa ko, tama ang sinasabi niya.
+        answer_en: Based on what I read, what he's saying is right.
+        accept:
+          - Based on what I've read, what she says is correct
+        extra_words:
+          - heard
+          - wrong
+          - never
+      - type: fill_blank
+        sentence: ___ tama siya, pero kailangan pa nating tingnan.
+        translation: Maybe he's right, but we still need to check.
+        answer: Siguro
+        options:
+          - Siguro
+          - Sigurado
+          - Talaga
+      - audio: parang_ganoon_nga_pero_hindi_ako_sigurado
+        audio_text: Parang ganoon nga, pero hindi ako sigurado.
+        type: choice
+        prompt: Which is the weakest, most hedged claim?
+        answer: Parang ganoon nga, pero hindi ako sigurado.
+        distractors:
+          - Sigurado ako diyan.
+          - Alam ko iyan.
+          - Totoo iyan, wala nang tanong.
+      - type: translate
+        prompt_en: I'm not sure, but I think so.
+        answer_tl: Hindi ako sigurado, pero sa tingin ko oo.
+        extra_words:
+          - alam
+          - hindi
+          - bukas
+      - type: match
+        pairs:
+          - tl: sigurado
+            en: certain
+          - tl: siguro
+            en: maybe
+          - tl: parang
+            en: it seems like
+  - id: opinions-5-review-06
+    title: Mas gusto ko - Durable recall
+    xp: 10
+    exercises:
+      - audio: mas_gusto_ko_ang_tahimik_kaysa_sa_maingay
+        audio_text: Mas gusto ko ang tahimik kaysa sa maingay.
+        type: choice
+        prompt: "'Mas gusto ko ang tahimik kaysa sa maingay' means..."
+        answer: I prefer quiet to noisy
+        distractors:
+          - I like noise more
+          - Quiet and noisy are the same
+          - I don't like either
+      - type: match
+        pairs:
+          - tl: mas gusto ko
+            en: I prefer
+          - tl: kaysa sa
+            en: rather than
+          - tl: pareho lang
+            en: they're the same to me
+      - type: fill_blank
+        sentence: ___ ko ang pelikula kaysa sa libro.
+        translation: I prefer the movie to the book.
+        answer: Mas gusto
+        options:
+          - Mas gusto
+          - Ayaw
+          - Pareho
+      - audio: kahit_alin_okay_lang_sa_akin
+        audio_text: Kahit alin, okay lang sa akin.
+        type: choice
+        prompt: "Asked to choose and you truly don't mind, you say:"
+        answer: Kahit alin, okay lang sa akin.
+        distractors:
+          - Ayoko ng dalawa.
+          - Mas gusto ko ito.
+          - Hindi ko alam kung ano iyan.
+      - audio: mas_gusto_ko_ang_tahimik_kaysa_sa_maingay
+        type: listen
+        answer_tl: Mas gusto ko ang tahimik kaysa sa maingay
+        extra_words:
+          - kape
+          - tsaa
+      - audio: para_sa_akin_pareho_lang_sila
+        type: translate
+        prompt_tl: Para sa akin, pareho lang sila — walang pinagkaiba.
+        answer_en: For me they're the same — there's no difference.
+        accept:
+          - To me they are just the same, there's no difference
+        extra_words:
+          - better
+          - question
+          - tomorrow
+      - type: fill_blank
+        sentence: Mas mabuti ___ tayong maghintay.
+        translation: It's better if we wait.
+        answer: kung
+        options:
+          - kung
+          - kaya
+          - para
+      - type: translate
+        prompt_en: I prefer coffee to tea.
+        answer_tl: Mas gusto ko ang kape kaysa sa tsaa.
+        extra_words:
+          - tubig
+          - ayaw
+          - marami

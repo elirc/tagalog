@@ -1,0 +1,406 @@
+# Generated from 079-languages.yaml. Review pass 3 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: languages-review-03
+title: Languages - Review 3
+section: foundations
+description: "Review languages. Recommended interval: three days later."
+tip: Answer from memory before using choices or hints. This active recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: languages-3-review-03
+    title: Understanding - Active recall
+    xp: 10
+    exercises:
+      - audio: ano_po_ang_ibig_sabihin_nito
+        audio_text: Ano po ang ibig sabihin nito?
+        type: choice
+        prompt: Which asks what a word means?
+        answer: Ano po ang ibig sabihin nito?
+        distractors:
+          - Saan po ito galing?
+          - Sino po ang nagsabi?
+          - Kailan po ito?
+      - audio: pakiulit_po_hindi_ko_narinig
+        type: listen
+        answer_tl: Pakiulit po, hindi ko narinig
+        extra_words:
+          - pakibagalan
+          - salamat
+      - type: choice
+        prompt: "'Paano ito sabihin sa Tagalog?' asks..."
+        answer: How do you say this in Tagalog?
+        distractors:
+          - What does this mean?
+          - Who says this in Tagalog?
+          - Is this correct Tagalog?
+      - type: match
+        pairs:
+          - tl: naiintindihan
+            en: understood
+          - tl: hindi ko maintindihan
+            en: I do not understand
+          - tl: pakiulit
+            en: please repeat
+          - tl: pakibagalan
+            en: please slow down
+      - audio: hindi_ko_po_maintindihan
+        audio_text: Hindi ko po maintindihan.
+        type: choice
+        prompt: "'Hindi ko po maintindihan' means..."
+        answer: I do not understand
+        distractors:
+          - I do not agree
+          - I cannot hear you
+          - I do not know him
+      - type: translate
+        prompt_en: Please speak slowly.
+        answer_tl: Pakibagalan po ninyo ang pagsasalita.
+        extra_words:
+          - mabilis
+          - ulit
+          - salamat
+      - type: translate
+        prompt_tl: Pakiulit po, hindi ko narinig.
+        answer_en: Please repeat, I did not hear it.
+        extra_words:
+          - understand
+          - slowly
+          - again
+      - type: fill_blank
+        sentence: ___ ko na po, salamat.
+        translation: I understand now, thank you.
+        answer: Naiintindihan
+        options:
+          - Naiintindihan
+          - Nakikita
+          - Naririnig
+          - Nalilimutan
+  - id: languages-4-review-03
+    title: Philippine languages - Active recall
+    xp: 10
+    exercises:
+      - audio: maraming_wika_sa_pilipinas
+        type: listen
+        answer_tl: Maraming wika sa Pilipinas
+        extra_words:
+          - isa
+          - bansa
+      - type: choice
+        prompt: "'Salita' can mean..."
+        answer: A word or speech
+        distractors:
+          - A country
+          - A letter of the alphabet
+          - An accent
+      - type: match
+        pairs:
+          - tl: Filipino
+            en: the national language
+          - tl: Ilokano
+            en: Ilocano
+          - tl: Kapampangan
+            en: Kapampangan
+          - tl: Hiligaynon
+            en: Ilonggo
+      - type: choice
+        prompt: Filipino, the national language, is largely based on...
+        answer: Tagalog
+        distractors:
+          - Cebuano
+          - Ilocano
+          - Spanish
+      - type: translate
+        prompt_tl: Ilokano ang wika nila sa bahay.
+        answer_en: Ilocano is the language they use at home.
+        extra_words:
+          - Cebuano
+          - school
+          - learn
+      - type: translate
+        prompt_en: In Cebu they speak Cebuano.
+        answer_tl: Bisaya ang salita nila sa Cebu.
+        extra_words:
+          - Tagalog
+          - Maynila
+          - wika
+      - type: fill_blank
+        sentence: Maraming ___ sa Pilipinas, hindi lang isa.
+        translation: There are many languages in the Philippines, not just one.
+        answer: wika
+        options:
+          - wika
+          - bansa
+          - lungsod
+          - tao
+      - type: choice
+        prompt: Which is spoken mainly in Northern Luzon?
+        answer: Ilokano
+        distractors:
+          - Hiligaynon
+          - Waray
+          - Bisaya
+  - id: languages-5-review-03
+    title: Taglish - Active recall
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Nosebleed' as Filipino slang means..."
+        answer: Struggling with heavy English
+        distractors:
+          - Feeling ill
+          - Being embarrassed
+          - Speaking too loudly
+      - type: match
+        pairs:
+          - tl: Taglish
+            en: Tagalog mixed with English
+          - tl: paghahalo
+            en: mixing
+          - tl: pormal
+            en: formal
+          - tl: pang-araw-araw
+            en: everyday
+      - audio: taglish
+        audio_text: Taglish.
+        type: choice
+        prompt: Taglish is...
+        answer: A natural mix of Tagalog and English
+        distractors:
+          - Broken Tagalog
+          - A separate language
+          - A regional dialect
+      - type: translate
+        prompt_tl: Nag-Taglish kami sa opisina.
+        answer_en: We speak Taglish at the office.
+        extra_words:
+          - home
+          - formal
+          - wrote
+      - type: translate
+        prompt_en: Pure Tagalog is used in formal speeches.
+        answer_tl: Malalim na Tagalog ang gamit sa mga pormal na talumpati.
+        extra_words:
+          - Ingles
+          - opisina
+          - kaibigan
+      - type: fill_blank
+        sentence: ___ na Tagalog ang mahirap intindihin.
+        translation: Deep Tagalog is the hard kind to understand.
+        answer: Malalim
+        options:
+          - Malalim
+          - Mababaw
+          - Bago
+          - Mabilis
+      - type: choice
+        prompt: Where is Taglish most at home?
+        answer: Casual city conversation
+        distractors:
+          - Court documents
+          - Church liturgy
+          - School textbooks
+      - audio: nag_taglish_kami_sa_opisina
+        type: listen
+        answer_tl: Nag-Taglish kami sa opisina
+        extra_words:
+          - bahay
+          - pormal
+  - id: languages-6-review-03
+    title: Practising - Active recall
+    xp: 10
+    exercises:
+      - audio: pwede_po_ba_tayong_mag_tagalog
+        audio_text: Pwede po ba tayong mag-Tagalog para makapag-ensayo ako?
+        type: choice
+        prompt: You want practice. A good line is...
+        answer: Pwede po ba tayong mag-Tagalog para makapag-ensayo ako?
+        distractors:
+          - Mag-Ingles na lang po tayo
+          - Ayoko pong magsalita
+          - Marunong na po ako
+      - type: match
+        pairs:
+          - tl: Nag-aaral po ako ng Tagalog.
+            en: I am studying Tagalog.
+          - tl: Pakitama po ako.
+            en: Please correct me.
+          - tl: Tama po ba ito?
+            en: Is this correct?
+          - tl: Salamat sa pasensya.
+            en: Thanks for your patience.
+      - type: translate
+        prompt_en: Please correct me if I am wrong.
+        answer_tl: Pakitama po ninyo ako kung mali.
+        extra_words:
+          - tama
+          - salamat
+          - bukas
+      - type: translate
+        prompt_tl: Nahihiya akong magsalita pero sinusubukan ko.
+        answer_en: I am shy about speaking but I keep trying.
+        extra_words:
+          - proud
+          - refuse
+          - forget
+      - type: fill_blank
+        sentence: ___ po ba ang sinabi ko?
+        translation: Was what I said correct?
+        answer: Tama
+        options:
+          - Tama
+          - Mali
+          - Bago
+          - Mabilis
+      - type: choice
+        prompt: Someone praises your Tagalog. A modest reply is...
+        answer: Nag-aaral pa po ako
+        distractors:
+          - Oo naman, magaling ako
+          - Alam ko na lahat
+          - Madali lang ito
+      - audio: nag_aaral_po_ako_ng_tagalog
+        type: listen
+        answer_tl: Nag-aaral po ako ng Tagalog
+        extra_words:
+          - Ingles
+          - marunong
+      - type: translate
+        prompt_en: Thank you for your patience with me.
+        answer_tl: Salamat po sa pasensya ninyo sa akin.
+        extra_words:
+          - tulong
+          - bukas
+          - Tagalog
+  - id: languages-1-review-03
+    title: Naming languages - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Marunong akong mag-Ingles.
+        answer_en: I can speak English.
+        extra_words:
+          - Tagalog
+          - learn
+          - write
+      - type: fill_blank
+        sentence: Anong ___ ang sinasalita ninyo sa bahay?
+        translation: What language do you speak at home?
+        answer: wika
+        options:
+          - wika
+          - bansa
+          - tao
+      - audio: marunong_po_ba_kayong_mag_ingles
+        type: listen
+        answer_tl: Marunong po ba kayong mag-Ingles
+        extra_words:
+          - Tagalog
+          - gusto
+      - type: choice
+        prompt: Which is a major language of the Visayas?
+        answer: Bisaya
+        distractors:
+          - Ilokano
+          - Kapampangan
+          - Pangasinense
+      - type: translate
+        prompt_en: I am learning Tagalog.
+        answer_tl: Nag-aaral ako ng Tagalog.
+        extra_words:
+          - Ingles
+          - marunong
+          - bahay
+      - type: match
+        pairs:
+          - tl: wika
+            en: language
+          - tl: Tagalog
+            en: Tagalog
+          - tl: Ingles
+            en: English
+          - tl: Bisaya
+            en: Cebuano
+      - audio: wika
+        audio_text: Wika.
+        type: choice
+        prompt: "'Wika' means..."
+        answer: Language
+        distractors:
+          - Word
+          - Accent
+          - Voice
+      - audio: marunong_kang_mag_tagalog
+        audio_text: Marunong kang mag-Tagalog?
+        type: choice
+        prompt: "'Marunong kang mag-Tagalog?' asks..."
+        answer: Can you speak Tagalog?
+        distractors:
+          - Do you like Tagalog?
+          - Are you learning Tagalog?
+          - Is that Tagalog?
+  - id: languages-2-review-03
+    title: How well - Active recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ akong marunong mag-Bisaya.
+        translation: I somewhat know how to speak Cebuano.
+        answer: Medyo
+        options:
+          - Medyo
+          - Hindi
+          - Sobrang
+          - Wala
+      - type: choice
+        prompt: "'Mahusay siyang mag-Tagalog' means..."
+        answer: She speaks Tagalog well
+        distractors:
+          - She is learning Tagalog
+          - She teaches Tagalog
+          - She likes Tagalog
+      - audio: kaunti_lang_ang_tagalog_ko
+        type: listen
+        answer_tl: Kaunti lang ang Tagalog ko
+        extra_words:
+          - Ingles
+          - marami
+      - type: choice
+        prompt: Which answer admits limited ability most politely?
+        answer: Kaunti lang po, pasensya na
+        distractors:
+          - Hindi ako marunong
+          - Ayaw ko nga
+          - Mahirap ang wika ninyo
+      - type: match
+        pairs:
+          - tl: kaunti lang
+            en: just a little
+          - tl: medyo
+            en: somewhat
+          - tl: mahusay
+            en: skilled
+          - tl: hindi masyado
+            en: not very much
+      - audio: kaunti_lang_po
+        audio_text: Kaunti lang po.
+        type: choice
+        prompt: "'Kaunti lang po' as an answer means..."
+        answer: Only a little
+        distractors:
+          - Not at all
+          - Very well
+          - Only in writing
+      - type: translate
+        prompt_en: I speak a little Tagalog.
+        answer_tl: Kaunti lang ang Tagalog ko.
+        extra_words:
+          - Ingles
+          - marami
+          - marunong
+      - type: translate
+        prompt_tl: Hindi masyado, pero nauunawaan ko.
+        answer_en: Not very well, but I understand.
+        extra_words:
+          - fluently
+          - speak
+          - never

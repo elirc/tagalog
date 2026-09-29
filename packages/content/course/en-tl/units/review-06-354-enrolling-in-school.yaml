@@ -1,0 +1,378 @@
+# Generated from 354-enrolling-in-school.yaml. Review pass 6 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: enrolling-in-school-review-06
+title: Enrolling in school - Review 6
+section: people-and-work
+description: "Review enrolling in school. Recommended interval: one month later."
+tip: Answer from memory before using choices or hints. This durable recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: enrolling-in-school-6-review-06
+    title: At the window - Durable recall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: punan
+            en: fill out
+          - tl: pumila
+            en: line up
+          - tl: pirmahan
+            en: to sign
+          - tl: ibalik
+            en: return it
+      - type: translate
+        prompt_tl: Punan po ninyo ang porma at pumila kayo doon.
+        answer_en: Please fill out the form and line up over there.
+        extra_words:
+          - pay, receipt, here
+      - audio: mag_e_enroll_po_sana_ako
+        audio_text: Mag-e-enroll po sana ako.
+        type: choice
+        prompt: "Clerk: 'Ano po ang kailangan ninyo?' You answer..."
+        answer: Mag-e-enroll po sana ako
+        distractors:
+          - Guro po ako
+          - Wala po akong klase
+          - Bayad na po ang matrikula
+      - type: translate
+        prompt_tl: Naka-enroll na ako sa lahat ng asignatura ko.
+        answer_en: I'm already enrolled in all my subjects.
+        extra_words:
+          - some, will, teacher
+      - audio: babalik_ako_bukas
+        audio_text: Babalik ako bukas.
+        type: choice
+        prompt: Which is the most natural closing at the window?
+        answer: Salamat po, babalik ako bukas
+        distractors:
+          - Salamat po, tapos na ang klase
+          - Salamat po, guro ako
+          - Salamat po, wala akong porma
+      - type: translate
+        prompt_en: Come back tomorrow morning.
+        answer_tl: Bumalik po kayo bukas ng umaga.
+        extra_words:
+          - hapon, ngayon, pila
+      - audio: salamat_po_sa_tulong_ninyo
+        type: listen
+        answer_tl: Salamat po sa tulong ninyo
+        extra_words:
+          - walang, anuman
+      - type: fill_blank
+        sentence: ___ po ninyo ang porma sa ibaba.
+        translation: Please sign the form at the bottom.
+        answer: Pirmahan
+        options:
+          - Pirmahan
+          - Punan
+          - Ibalik
+  - id: enrolling-in-school-1-review-06
+    title: At the registrar - Durable recall
+    xp: 10
+    exercises:
+      - audio: mag_e_enroll_ako_bukas
+        type: listen
+        answer_tl: Mag-e-enroll ako bukas
+        extra_words:
+          - ngayon, guro
+      - type: fill_blank
+        sentence: Nasaan po ang ___?
+        translation: Where is the registrar?
+        answer: rehistrar
+        options:
+          - rehistrar
+          - paaralan
+          - porma
+      - type: translate
+        prompt_tl: Mag-e-enroll po ako bukas.
+        answer_en: I'm enrolling tomorrow.
+        extra_words:
+          - today, teacher, pays
+      - audio: paaralan
+        audio_text: Paaralan.
+        type: choice
+        prompt: "'Paaralan' means..."
+        answer: School
+        distractors:
+          - Office
+          - Hospital
+          - Market
+      - audio: mag_enroll
+        audio_text: Mag-enroll.
+        type: choice
+        prompt: "'Mag-enroll' means..."
+        answer: To enroll
+        distractors:
+          - To graduate
+          - To teach
+          - To pay rent
+      - type: match
+        pairs:
+          - tl: paaralan
+            en: school
+          - tl: mag-enroll
+            en: to enroll
+          - tl: rehistrar
+            en: registrar
+          - tl: porma
+            en: form
+      - type: translate
+        prompt_en: This is my form.
+        answer_tl: Ito po ang porma ko.
+        extra_words:
+          - paaralan, bukas, sila
+      - audio: porma
+        audio_text: Porma.
+        type: choice
+        prompt: "'Porma' means..."
+        answer: Form
+        distractors:
+          - Fee
+          - Grade
+          - Uniform
+  - id: enrolling-in-school-2-review-06
+    title: Requirements - Durable recall
+    xp: 10
+    exercises:
+      - audio: kulang_pa
+        audio_text: Kulang pa.
+        type: choice
+        prompt: "'Kulang pa ang dokumento ko' means..."
+        answer: My documents are still incomplete
+        distractors:
+          - My documents are complete
+          - I lost my documents
+          - I paid the fee
+      - audio: kulang_pa_ang_dokumento_ko
+        type: listen
+        answer_tl: Kulang pa ang dokumento ko
+        extra_words:
+          - kompleto, bayad
+      - type: translate
+        prompt_en: I need your signature.
+        answer_tl: Kailangan ko po ng pirma ninyo.
+        extra_words:
+          - kopya, bukas, wala
+      - type: fill_blank
+        sentence: Nasa akin po ang mga ___.
+        translation: I have the documents with me.
+        answer: dokumento
+        options:
+          - dokumento
+          - paaralan
+          - bayad
+      - type: translate
+        prompt_tl: Kailangan ko ng kopya ng birth certificate.
+        answer_en: I need a copy of my birth certificate.
+        extra_words:
+          - signature, form, want
+      - audio: ano_po_ang_mga_kailangan
+        audio_text: Ano po ang mga kailangan?
+        type: choice
+        prompt: How do you ask what the requirements are?
+        answer: Ano po ang mga kailangan?
+        distractors:
+          - Sino po ang kailangan?
+          - Nasaan po ang kailangan?
+          - Kailan po ang kailangan?
+      - type: match
+        pairs:
+          - tl: kailangan
+            en: requirement
+          - tl: dokumento
+            en: document
+          - tl: pirma
+            en: signature
+          - tl: kopya
+            en: copy
+      - type: translate
+        prompt_tl: Kompleto na po ang mga kailangan ko.
+        answer_en: My requirements are complete now.
+        accept:
+          - All my requirements are complete
+        extra_words:
+          - missing, tomorrow, copy
+  - id: enrolling-in-school-3-review-06
+    title: Fees and payment - Durable recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Bayad na po ako ng matrikula.
+        answer_en: I've already paid the tuition.
+        extra_words:
+          - will, receipt, ask
+      - audio: pahingi_po_ng_resibo
+        audio_text: Pahingi po ng resibo.
+        type: choice
+        prompt: You want the receipt. You say...
+        answer: Pahingi po ng resibo
+        distractors:
+          - Pahingi po ng porma
+          - Wala po akong resibo
+          - Bayad na po ako
+      - audio: nasaan_po_ang_resibo
+        type: listen
+        answer_tl: Nasaan po ang resibo
+        extra_words:
+          - magkano, bayad
+      - type: translate
+        prompt_en: Where do I pay?
+        answer_tl: Saan po ako magbabayad?
+        extra_words:
+          - kailan, resibo, siya
+      - type: fill_blank
+        sentence: Puwede po bang ___ ang bayad?
+        translation: Can the payment be by installment?
+        answer: hulugan
+        options:
+          - hulugan
+          - resibo
+          - dokumento
+      - type: translate
+        prompt_tl: Magkano po ang matrikula?
+        answer_en: How much is the tuition?
+        extra_words:
+          - where, receipt, when
+      - audio: matrikula
+        audio_text: Matrikula.
+        type: choice
+        prompt: "'Matrikula' means..."
+        answer: Tuition
+        distractors:
+          - Receipt
+          - Allowance
+          - Uniform
+      - type: match
+        pairs:
+          - tl: bayad
+            en: payment
+          - tl: matrikula
+            en: tuition
+          - tl: resibo
+            en: receipt
+          - tl: hulugan
+            en: installment
+  - id: enrolling-in-school-4-review-06
+    title: Schedules and sections - Durable recall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: iskedyul
+            en: schedule
+          - tl: seksiyon
+            en: section
+          - tl: asignatura
+            en: subject
+          - tl: umaga
+            en: morning
+      - type: translate
+        prompt_tl: Lima ang asignatura ko ngayon.
+        answer_en: I have five subjects now.
+        accept:
+          - I have five subjects this term
+        extra_words:
+          - four, section, morning
+      - audio: kailan_po_magsisimula_ang_klase
+        audio_text: Kailan po magsisimula ang klase?
+        type: choice
+        prompt: How do you ask when your class starts?
+        answer: Kailan po magsisimula ang klase?
+        distractors:
+          - Saan po magsisimula ang klase?
+          - Sino po ang klase?
+          - Bakit po ang klase?
+      - audio: hapon_ang_klase_ko
+        type: listen
+        answer_tl: Hapon ang klase ko
+        extra_words:
+          - umaga, bukas
+      - type: translate
+        prompt_en: My schedule is full.
+        answer_tl: Puno na ang iskedyul ko.
+        extra_words:
+          - walang, klase, umaga
+      - type: fill_blank
+        sentence: Ano po ang ___ ko sa semestreng ito?
+        translation: What is my section this semester?
+        answer: seksiyon
+        options:
+          - seksiyon
+          - resibo
+          - pirma
+      - type: translate
+        prompt_tl: Umaga ang klase ko sa Lunes.
+        answer_en: My class on Monday is in the morning.
+        extra_words:
+          - evening
+          - Friday, teacher
+      - audio: asignatura
+        audio_text: Asignatura.
+        type: choice
+        prompt: "'Asignatura' means..."
+        answer: Subject
+        distractors:
+          - Section
+          - Semester
+          - Signature
+  - id: enrolling-in-school-5-review-06
+    title: Putting it together - Durable recall
+    xp: 10
+    exercises:
+      - audio: ang_haba_ng_pila
+        audio_text: Ang haba ng pila.
+        type: choice
+        prompt: "'Ang haba ng pila' means..."
+        answer: The line is long
+        distractors:
+          - The line is short
+          - There is no line
+          - I'm in line
+      - type: match
+        pairs:
+          - tl: semestre
+            en: semester
+          - tl: pila
+            en: line
+          - tl: bintana
+            en: window
+          - tl: sulat
+            en: letter
+      - type: translate
+        prompt_tl: Ito po ang huling dokumento ko.
+        answer_en: This is my last document.
+        extra_words:
+          - first, receipt, tuition
+      - audio: maaari_po_ba_kayong_tumulong_sa_akin
+        audio_text: Maaari po ba kayong tumulong sa akin?
+        type: choice
+        prompt: Which sentence asks for help politely?
+        answer: Maaari po ba kayong tumulong sa akin?
+        distractors:
+          - Tulong ka sa akin.
+          - Tumulong ako sa iyo.
+          - Wala akong tulong.
+      - audio: bago_ako_dito
+        type: listen
+        answer_tl: Bago ako dito
+        extra_words:
+          - matagal, siya
+      - type: translate
+        prompt_en: I'm enrolling for the second semester.
+        answer_tl: Mag-e-enroll ako para sa ikalawang semestre.
+        extra_words:
+          - pila, unang, bayad
+      - type: fill_blank
+        sentence: Bagong ___ ako sa paaralang ito.
+        translation: I'm a new student at this school.
+        answer: estudyante
+        options:
+          - estudyante
+          - guro
+          - rehistrar
+      - type: translate
+        prompt_tl: Pumila po muna kayo sa bintana tatlo.
+        answer_en: Please line up first at window three.
+        extra_words:
+          - pay, door, four

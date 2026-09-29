@@ -1,0 +1,375 @@
+# Generated from 234-sightseeing.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: sightseeing-review-02
+title: Sightseeing - Review 2
+section: out-and-about
+description: "Review sightseeing. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: sightseeing-2-review-02
+    title: Asking what to do - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: What is worth visiting here?
+        answer_tl: Ano po ang puwedeng puntahan dito?
+        extra_words:
+          - magkano, kailan, sino
+      - audio: sulit_ba
+        audio_text: Sulit ba?
+        type: choice
+        prompt: "'Sulit ba?' means..."
+        answer: Is it worth it?
+        distractors:
+          - Is it far?
+          - Is it open?
+          - Is it free?
+      - type: match
+        pairs:
+          - tl: ano ang puwedeng puntahan
+            en: what's worth visiting
+          - tl: pinakamaganda
+            en: the nicest
+          - tl: sulit
+            en: worth it
+          - tl: sikat
+            en: famous
+      - type: translate
+        prompt_en: We only have one day here.
+        answer_tl: Isang araw lang kami dito.
+        extra_words:
+          - dalawa, linggo, bukas
+      - audio: ano_po_ang_mairerekomenda_ninyo
+        audio_text: Ano po ang mairerekomenda ninyo?
+        type: choice
+        prompt: Which question asks for a recommendation?
+        answer: Ano po ang mairerekomenda ninyo?
+        distractors:
+          - Magkano po lahat?
+          - Sarado na po ba?
+          - Nasaan po ang banyo?
+      - audio: ano_ang_sikat_dito
+        type: listen
+        answer_tl: Ano ang sikat dito
+        extra_words:
+          - saan, mura
+      - type: translate
+        prompt_tl: Sulit ang biyahe, ang ganda sa taas.
+        answer_en: The trip is worth it, it's beautiful up there.
+        extra_words:
+          - cheap, morning, town
+      - type: fill_blank
+        sentence: Alin ang ___ na tanawin sa bayan?
+        translation: Which is the nicest sight in town?
+        answer: pinakamaganda
+        options:
+          - pinakamaganda
+          - pinakamalayo
+          - pinakamura
+  - id: sightseeing-3-review-02
+    title: Finding the way - Guided recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Nasa ___ ng plaza ang museo.
+        translation: The museum is behind the plaza.
+        answer: likod
+        options:
+          - likod
+          - harap
+          - ilalim
+      - type: translate
+        prompt_tl: Diretso lang, nasa kanan ang simbahan.
+        answer_en: Just go straight, the church is on the right.
+        extra_words:
+          - left, behind, market
+      - audio: kumaliwa_ka_sa_kanto
+        audio_text: Kumaliwa ka sa kanto.
+        type: choice
+        prompt: "'Kumaliwa ka sa kanto' means..."
+        answer: Turn left at the corner
+        distractors:
+          - Turn right at the corner
+          - Go straight past the corner
+          - Stop at the corner
+      - type: match
+        pairs:
+          - tl: diretso
+            en: straight ahead
+          - tl: kaliwa
+            en: left
+          - tl: kanan
+            en: right
+          - tl: kanto
+            en: corner
+      - type: translate
+        prompt_tl: Lakarin mo lang, limang minuto.
+        answer_en: Just walk, it's five minutes.
+        extra_words:
+          - ride, hour, far
+      - audio: katapat_ng_simbahan
+        audio_text: Katapat ng simbahan.
+        type: choice
+        prompt: Someone says 'Katapat ng simbahan.' The place is...
+        answer: Across from the church
+        distractors:
+          - Inside the church
+          - Behind the church
+          - Two blocks from the church
+      - audio: malapit_lang_lakarin
+        type: listen
+        answer_tl: Malapit lang, lakarin niyo na lang
+        extra_words:
+          - malayo, sakay
+      - type: translate
+        prompt_en: How do we get to the lighthouse?
+        answer_tl: Paano po kami makakarating sa parola?
+        extra_words:
+          - magkano, kailan, bayan
+  - id: sightseeing-4-review-02
+    title: Hours and tickets - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Bukas kami mula alas-otso hanggang alas-singko.
+        answer_en: We're open from eight to five.
+        extra_words:
+          - closed
+          - Sunday, ticket
+      - type: fill_blank
+        sentence: ___ po tuwing Lunes.
+        translation: It's closed on Mondays.
+        answer: Sarado
+        options:
+          - Sarado
+          - Bukas
+          - Libre
+      - type: translate
+        prompt_en: Is it free to enter?
+        answer_tl: Libre po ba ang pasok?
+        extra_words:
+          - mahal, sarado, bukas
+      - audio: anong_oras_nagsasara
+        audio_text: Anong oras nagsasara?
+        type: choice
+        prompt: "'Anong oras nagsasara?' means..."
+        answer: What time does it close?
+        distractors:
+          - What time does it open?
+          - How long does it take?
+          - When is it free?
+      - type: match
+        pairs:
+          - tl: bukas
+            en: open
+          - tl: sarado
+            en: closed
+          - tl: libre
+            en: free
+          - tl: bayad
+            en: with a fee
+      - type: translate
+        prompt_en: Two tickets, please.
+        answer_tl: Dalawang tiket po.
+        extra_words:
+          - isa, salamat, bukas
+      - audio: may_discount_po_ba_para_sa_estudyante
+        audio_text: May discount po ba para sa estudyante?
+        type: choice
+        prompt: Which sentence asks whether there's a student discount?
+        answer: May discount po ba para sa estudyante?
+        distractors:
+          - May libro po ba para sa estudyante?
+          - Estudyante po ba kayo?
+          - Saan po ang paaralan?
+      - audio: bukas_po_araw_araw
+        type: listen
+        answer_tl: Bukas po araw-araw
+        extra_words:
+          - sarado
+          - Linggo
+  - id: sightseeing-5-review-02
+    title: Reacting to a place - Guided recall
+    xp: 10
+    exercises:
+      - audio: ang_ganda_ng_lugar_na_ito
+        type: listen
+        answer_tl: Ang ganda ng lugar na ito
+        extra_words:
+          - pangit, malayo
+      - type: translate
+        prompt_en: Let's come back early tomorrow, there are fewer people.
+        answer_tl: Bumalik tayo nang maaga bukas, mas kaunti ang tao.
+        extra_words:
+          - marami, gabi, sarado
+      - type: fill_blank
+        sentence: ___ na ang gusali, mahigit isang daang taon na.
+        translation: The building is old, more than a hundred years.
+        answer: Luma
+        options:
+          - Luma
+          - Bago
+          - Maliit
+      - type: translate
+        prompt_tl: Ang tahimik dito sa umaga.
+        answer_en: It's so quiet here in the morning.
+        extra_words:
+          - crowded, evening, town
+      - audio: matao_ngayon
+        audio_text: Matao ngayon.
+        type: choice
+        prompt: "'Matao ngayon' means..."
+        answer: It's crowded today
+        distractors:
+          - It's quiet today
+          - It's closed today
+          - It's hot today
+      - type: match
+        pairs:
+          - tl: ang ganda
+            en: how beautiful
+          - tl: matao
+            en: crowded
+          - tl: tahimik
+            en: quiet
+          - tl: luma
+            en: old
+      - type: translate
+        prompt_tl: Puwede po bang kumuha ng litrato dito?
+        answer_en: May I take a photo here?
+        extra_words:
+          - buy, enter, wait
+      - audio: sulit_ang_layo_ng_biyahe
+        audio_text: Sulit ang layo ng biyahe.
+        type: choice
+        prompt: Which sentence says the place is worth the trip?
+        answer: Sulit ang layo ng biyahe
+        distractors:
+          - Mahal ang biyahe
+          - Sarado ang lugar
+          - Marami ang tao
+  - id: sightseeing-6-review-02
+    title: A short exchange - Guided recall
+    xp: 10
+    exercises:
+      - audio: balik_kayo_sa_mayo_may_pista
+        audio_text: Balik kayo sa Mayo, may pista.
+        type: choice
+        prompt: "'Balik kayo sa Mayo, may pista' means..."
+        answer: Come back in May, there's a fiesta
+        distractors:
+          - Come back in May, it's cheaper
+          - We're closed in May
+          - The fiesta was in May
+      - audio: mag_ingat_po_kayo_sa_biyahe
+        type: listen
+        answer_tl: Mag-ingat po kayo sa biyahe
+        extra_words:
+          - salamat, bukas
+      - type: fill_blank
+        sentence: Taga-___ po ba kayo?
+        translation: Are you from here?
+        answer: rito
+        options:
+          - rito
+          - doon
+          - saan
+      - type: translate
+        prompt_tl: Unang beses ko rito.
+        answer_en: This is my first time here.
+        extra_words:
+          - second, town, tomorrow
+      - type: match
+        pairs:
+          - tl: unang beses
+            en: first time
+          - tl: turista
+            en: tourist
+          - tl: taga-rito
+            en: local
+          - tl: pasalubong
+            en: gift brought home
+      - type: translate
+        prompt_en: We are here for two days only.
+        answer_tl: Dalawang araw lang po kami dito.
+        extra_words:
+          - isang, linggo, bukas
+      - audio: ano_po_ang_hindi_dapat_palampasin_dito
+        audio_text: Ano po ang hindi dapat palampasin dito?
+        type: choice
+        prompt: You ask a local for a tip. Which is most natural?
+        answer: Kuya, ano po ang hindi dapat palampasin dito?
+        distractors:
+          - Kuya, magkano po ang bahay ninyo?
+          - Kuya, saan po kayo nakatira?
+          - Kuya, ilang taon na po kayo?
+      - type: translate
+        prompt_en: Thank you, that was very helpful.
+        answer_tl: Salamat po, malaking tulong iyon.
+        extra_words:
+          - wala, bukas, mahal
+  - id: sightseeing-1-review-02
+    title: Places to see - Guided recall
+    xp: 10
+    exercises:
+      - audio: pasyalan
+        audio_text: Pasyalan.
+        type: choice
+        prompt: "'Pasyalan' means..."
+        answer: A place people go to visit
+        distractors:
+          - A ticket office
+          - A hotel lobby
+          - A rest stop
+      - type: match
+        pairs:
+          - tl: pasyalan
+            en: place to visit
+          - tl: tanawin
+            en: sight
+          - tl: plaza
+            en: town square
+          - tl: parke
+            en: park
+      - type: translate
+        prompt_en: The view here is famous.
+        answer_tl: Sikat ang tanawin dito.
+        extra_words:
+          - bago, maliit, bayan
+      - audio: bayan
+        audio_text: Bayan.
+        type: choice
+        prompt: "'Bayan' most often means..."
+        answer: The town centre
+        distractors:
+          - A mountain village
+          - A private house
+          - A national park
+      - audio: pumunta_tayo_sa_plaza
+        type: listen
+        answer_tl: Pumunta tayo sa plaza
+        extra_words:
+          - parke, bukas
+      - type: fill_blank
+        sentence: Ano ang magandang ___ dito?
+        translation: What is a nice place to visit here?
+        answer: pasyalan
+        options:
+          - pasyalan
+          - pagkain
+          - panahon
+      - type: translate
+        prompt_tl: Maganda ang parke sa gitna ng bayan.
+        answer_en: The park in the middle of town is nice.
+        extra_words:
+          - church, market, small
+      - audio: plaza
+        audio_text: Plaza.
+        type: choice
+        prompt: "'Plaza' in a Philippine town is..."
+        answer: The town square
+        distractors:
+          - A shopping mall
+          - A bus terminal
+          - A church tower

@@ -1,0 +1,553 @@
+# Generated from 109-money-prices.yaml. Review pass 6 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: money-prices-review-06
+title: Money and prices - Review 6
+section: everyday
+description: "Review money and prices. Recommended interval: one month later."
+tip: Answer from memory before using choices or hints. This durable recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: money-prices-6-review-06
+    title: Saving and spending - Durable recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I'm saving for a new phone.
+        answer_tl: Nag-iipon ako para sa bagong cellphone.
+        extra_words:
+          - gumastos
+          - pera
+          - siya
+        grading:
+          hyphens: true
+      - audio: nag_iipon_ako
+        audio_text: Nag-iipon ako.
+        type: choice
+        prompt: "'Nag-iipon ako' means..."
+        answer: I'm saving money
+        distractors:
+          - I'm spending money
+          - I'm borrowing money
+          - I'm counting money
+      - type: match
+        pairs:
+          - tl: mag-ipon
+            en: to save up
+          - tl: gumastos
+            en: to spend
+          - tl: budget
+            en: budget
+      - type: fill_blank
+        sentence: Pagkatapos ng ___, magbabayad ako ng bills.
+        translation: After payday, I'll pay the bills.
+        answer: sahod
+        options:
+          - sahod
+          - sukli
+          - barya
+      - type: choice
+        prompt: "'Sahod' means..."
+        answer: Salary
+        distractors:
+          - Savings
+          - Debt
+          - Change
+      - audio: nag_iipon_ako
+        type: listen
+        answer_tl: Nag-iipon ako
+        extra_words:
+          - gumagastos
+          - pera
+        grading:
+          hyphens: true
+      - type: translate
+        prompt_tl: Kapos ako sa pera ngayon.
+        answer_en: I'm short on money right now.
+        accept:
+          - I'm tight on money now
+        extra_words:
+          - rich
+          - saving
+          - next
+      - type: fill_blank
+        sentence: Masyado akong ___ ngayong buwan.
+        translation: I spent too much this month.
+        answer: gumastos
+        options:
+          - gumastos
+          - nag-ipon
+          - bumili
+  - id: money-prices-7-review-06
+    title: Borrowing and lending - Durable recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Puwede bang ___ ng limang daan?
+        translation: Can I borrow five hundred?
+        answer: manghiram
+        options:
+          - manghiram
+          - magpahiram
+          - magbayad
+      - type: match
+        pairs:
+          - tl: manghiram
+            en: to borrow
+          - tl: magpahiram
+            en: to lend
+          - tl: bayaran
+            en: to pay back
+      - type: translate
+        prompt_tl: May utang ako sa kaibigan ko.
+        answer_en: I owe my friend money.
+        accept:
+          - I have a debt to my friend
+        extra_words:
+          - saving
+          - boss
+          - gave
+      - audio: utang
+        audio_text: utang
+        type: choice
+        prompt: "'Utang' means..."
+        answer: Debt / something borrowed
+        distractors:
+          - Savings
+          - Salary
+          - A gift
+      - type: fill_blank
+        sentence: ___ ko na ang utang ko noong Biyernes.
+        translation: I already paid my debt last Friday.
+        answer: Binayaran
+        options:
+          - Binayaran
+          - Babayaran
+          - Nagbabayad
+      - audio: may_utang_ako
+        type: listen
+        answer_tl: May utang ako
+        extra_words:
+          - sahod
+          - pera
+      - type: choice
+        prompt: "'Utang na loob' is a cultural idea meaning..."
+        answer: A lasting sense of gratitude and reciprocal obligation
+        distractors:
+          - A bank loan
+          - An unpaid bill
+          - Money owed to a store
+      - type: translate
+        prompt_en: I'll pay you back on payday.
+        answer_tl: Babayaran kita sa araw ng sahod.
+        extra_words:
+          - utang
+          - bukas
+          - siya
+  - id: money-prices-8-review-06
+    title: Talking about money - Durable recall
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_en: How much do you spend every day?
+        answer_tl: Magkano ang gastos mo araw-araw?
+        extra_words:
+          - ipon
+          - sahod
+          - siya
+        grading:
+          hyphens: true
+      - type: match
+        pairs:
+          - tl: sahod
+            en: salary
+          - tl: gastos
+            en: expenses
+          - tl: ipon
+            en: savings
+          - tl: utang
+            en: debt
+      - type: fill_blank
+        sentence: Sapat ang ___ ko para sa isang buwan.
+        translation: My budget is enough for one month.
+        answer: budget
+        options:
+          - budget
+          - sukli
+          - utang
+      - type: choice
+        prompt: "'Bilihin' refers to..."
+        answer: Goods / things you buy
+        distractors:
+          - The store
+          - The seller
+          - The receipt
+      - type: translate
+        prompt_tl: Mahal ang bilihin ngayon kaya kailangang mag-ipon.
+        answer_en: Goods are expensive now so we need to save.
+        accept:
+          - Prices are high now so we have to save
+        extra_words:
+          - cheap
+          - spend
+          - yesterday
+        grading:
+          hyphens: true
+      - type: fill_blank
+        sentence: Kailangan kong bawasan ang aking ___.
+        translation: I need to reduce my expenses.
+        answer: gastos
+        options:
+          - gastos
+          - ipon
+          - sahod
+      - type: choice
+        prompt: A friend says 'Wala akong pera, sa sahod na lang.' They mean...
+        answer: They'll do it when they get paid
+        distractors:
+          - They lost their money
+          - They already paid
+          - They will borrow now
+      - audio: magkano_ang_isang_kilo
+        type: listen
+        answer_tl: Magkano ang isang kilo
+        accept:
+          - Magkano ang isang kilo?
+        extra_words:
+          - presyo
+          - mura
+  - id: money-prices-1-review-06
+    title: How much? - Durable recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: How much is the coffee?
+        answer_tl: Magkano ang kape?
+        extra_words:
+          - presyo
+          - bumili
+          - ito
+      - type: choice
+        prompt: A vendor answers 'Singkuwenta pesos.' How much is it?
+        answer: 50 pesos
+        distractors:
+          - 15 pesos
+          - 500 pesos
+          - 5 pesos
+      - audio: magkano_ang_tinapay_na_ito
+        type: fill_blank
+        sentence: ___ ang tinapay na ito?
+        translation: How much is this bread?
+        answer: Magkano
+        options:
+          - Magkano
+          - Nasaan
+          - Sino
+      - audio: magkano_ang_isang_kilo
+        type: translate
+        prompt_tl: Magkano ang isang kilo?
+        answer_en: How much is one kilo?
+        extra_words:
+          - where
+          - two
+          - buy
+      - type: match
+        pairs:
+          - tl: pera
+            en: money
+          - tl: piso
+            en: peso
+          - tl: presyo
+            en: price
+      - audio: magkano_ito
+        audio_text: Magkano ito?
+        type: choice
+        prompt: "'Magkano ito?' means..."
+        answer: How much is this?
+        distractors:
+          - What is this?
+          - Where is this?
+          - Do you have this?
+      - type: fill_blank
+        sentence: Ang ___ ay dalawampung piso.
+        translation: The price is twenty pesos.
+        answer: presyo
+        options:
+          - presyo
+          - pera
+          - sukli
+      - audio: magkano_ito
+        type: listen
+        answer_tl: Magkano ito
+        accept:
+          - Magkano ito?
+        extra_words:
+          - presyo
+          - pera
+  - id: money-prices-2-review-06
+    title: Peso amounts - Durable recall
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Piso' is related to which Spanish word?"
+        answer: Peso
+        distractors:
+          - Plata
+          - Precio
+          - Pagar
+      - audio: isang_daang_piso
+        type: listen
+        answer_tl: Isang daang piso
+        extra_words:
+          - libo
+          - presyo
+      - type: translate
+        prompt_tl: Limampung piso lang ito.
+        answer_en: This is only fifty pesos.
+        accept:
+          - It's only fifty pesos
+        extra_words:
+          - hundred
+          - expensive
+          - two
+      - type: fill_blank
+        sentence: Dalawang ___ piso ang bag.
+        translation: The bag is two hundred pesos.
+        answer: daang
+        options:
+          - daang
+          - libong
+          - pung
+      - type: translate
+        prompt_en: It costs one thousand pesos.
+        answer_tl: Isang libong piso ito.
+        extra_words:
+          - daan
+          - magkano
+          - siya
+      - audio: isang_daang_piso
+        audio_text: isang daang piso
+        type: choice
+        prompt: Which is 100 pesos?
+        answer: Isang daang piso
+        distractors:
+          - Isang libong piso
+          - Sampung piso
+          - Limampung piso
+      - type: match
+        pairs:
+          - tl: beynte
+            en: twenty
+          - tl: singkuwenta
+            en: fifty
+          - tl: siyento
+            en: one hundred
+      - type: fill_blank
+        sentence: ___ piso ang bayad.
+        translation: The payment is fifty pesos.
+        answer: Limampung
+        options:
+          - Limampung
+          - Sampung
+          - Isang daang
+  - id: money-prices-3-review-06
+    title: Cheap and expensive - Durable recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Sulit ang pagkain dito — masarap at ___.
+        translation: The food here is worth it — delicious and cheap.
+        answer: mura
+        options:
+          - mura
+          - mahal
+          - malamig
+      - audio: ang_mahal_naman
+        type: listen
+        answer_tl: Ang mahal naman
+        accept:
+          - Ang mahal naman!
+        extra_words:
+          - mura
+          - presyo
+      - type: choice
+        prompt: "'Mahal kita' means 'I love you'. What does 'mahal' also mean?"
+        answer: Expensive / precious
+        distractors:
+          - Cheap
+          - Beautiful
+          - Angry
+      - type: translate
+        prompt_en: This is cheaper.
+        answer_tl: Mas mura ito.
+        extra_words:
+          - mahal
+          - sulit
+          - siya
+      - type: fill_blank
+        sentence: ___ na ang bigas ngayon.
+        translation: Rice is expensive now.
+        answer: Mahal
+        options:
+          - Mahal
+          - Mura
+          - Sulit
+      - type: match
+        pairs:
+          - tl: mahal
+            en: expensive
+          - tl: mura
+            en: cheap
+          - tl: sulit
+            en: worth it
+      - type: translate
+        prompt_tl: Mura ang gulay sa palengke.
+        answer_en: Vegetables are cheap at the market.
+        extra_words:
+          - expensive
+          - meat
+          - store
+      - audio: ang_mahal_naman
+        audio_text: Ang mahal naman!
+        type: choice
+        prompt: "'Ang mahal naman!' means..."
+        answer: That's so expensive!
+        distractors:
+          - That's so cheap!
+          - That's beautiful!
+          - That's mine!
+  - id: money-prices-4-review-06
+    title: Paying - Durable recall
+    xp: 10
+    exercises:
+      - audio: magbabayad_ako_ng_cash
+        type: translate
+        prompt_tl: Magbabayad ako ng cash.
+        answer_en: I'll pay in cash.
+        accept:
+          - I will pay cash
+        extra_words:
+          - card
+          - buy
+          - change
+      - type: fill_blank
+        sentence: Pahingi po ng ___.
+        translation: May I have a receipt, please.
+        answer: resibo
+        options:
+          - resibo
+          - sukli
+          - barya
+      - type: choice
+        prompt: The cashier says 'Bayad po.' They are...
+        answer: Asking for your payment
+        distractors:
+          - Giving you change
+          - Saying thank you
+          - Closing the store
+      - audio: magbabayad_ako_ng_cash
+        type: listen
+        answer_tl: Magbabayad ako ng cash
+        extra_words:
+          - card
+          - resibo
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: Can I pay by card?
+        answer_tl: Puwede bang magbayad ng card?
+        extra_words:
+          - cash
+          - resibo
+          - ako
+      - type: match
+        pairs:
+          - tl: magbayad
+            en: to pay
+          - tl: bayad
+            en: payment / fare
+          - tl: resibo
+            en: receipt
+      - type: fill_blank
+        sentence: ___ po ng bayad.
+        translation: Passing my payment forward, please.
+        answer: Pakiabot
+        options:
+          - Pakiabot
+          - Pabili
+          - Pauwi
+      - audio: saan_ako_magbabayad
+        audio_text: Saan ako magbabayad?
+        type: choice
+        prompt: "'Saan ako magbabayad?' means..."
+        answer: Where do I pay?
+        distractors:
+          - How much do I pay?
+          - When do I pay?
+          - Who pays?
+  - id: money-prices-5-review-06
+    title: Change and coins - Durable recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Kulang ang sukli ko.
+        answer_en: My change is short.
+        accept:
+          - I'm short on change
+          - My change is lacking
+        extra_words:
+          - extra
+          - money
+          - receipt
+      - audio: sukli
+        audio_text: sukli
+        type: choice
+        prompt: "'Sukli' means..."
+        answer: Change (money returned)
+        distractors:
+          - A coin purse
+          - A discount
+          - A receipt
+      - type: fill_blank
+        sentence: ___ po ang sukli — dalawang piso pa.
+        translation: The change is short — two pesos more.
+        answer: Kulang
+        options:
+          - Kulang
+          - Sobra
+          - Tama
+      - audio: kulang_ang_sukli_ko
+        type: listen
+        answer_tl: Kulang ang sukli ko
+        extra_words:
+          - barya
+          - resibo
+      - type: choice
+        prompt: A vendor says 'Wala akong panukli.' That means...
+        answer: I have nothing to give as change
+        distractors:
+          - I have no stock left
+          - The price went up
+          - I don't accept cash
+      - type: translate
+        prompt_en: Here is your change.
+        answer_tl: Heto po ang sukli ninyo.
+        extra_words:
+          - bayad
+          - barya
+          - ako
+      - type: fill_blank
+        sentence: Wala akong ___, pang-libo lang ako.
+        translation: I have no coins, I only have a thousand-peso bill.
+        answer: barya
+        options:
+          - barya
+          - sukli
+          - resibo
+      - type: match
+        pairs:
+          - tl: sukli
+            en: change
+          - tl: barya
+            en: coins
+          - tl: kulang
+            en: lacking / short

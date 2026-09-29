@@ -1,0 +1,411 @@
+# Generated from 028-house-rooms.yaml. Review pass 4 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: house-rooms-review-04
+title: Rooms in the house - Review 4
+section: foundations
+description: "Review rooms in the house. Recommended interval: one week later."
+tip: Answer from memory before using choices or hints. This mixed retrieval pass changes the exercise order
+  between reviews.
+lessons:
+  - id: house-rooms-4-review-04
+    title: Outside the house - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: The dog is outside the fence.
+        answer_tl: Nasa labas ng bakod ang aso.
+        extra_words:
+          - loob
+          - pusa
+          - hardin
+      - audio: bakod
+        audio_text: Bakod.
+        type: choice
+        prompt: What surrounds a yard?
+        answer: bakod
+        distractors:
+          - bubong
+          - hagdan
+          - sahig
+      - audio: nasa_hardin_si_lola
+        type: listen
+        answer_tl: Nasa hardin si Lola
+        extra_words:
+          - terasa
+          - bahay
+      - type: fill_blank
+        sentence: Naupo kami sa ___ kagabi.
+        translation: We sat on the porch last night.
+        answer: terasa
+        options:
+          - terasa
+          - garahe
+          - kusina
+      - type: translate
+        prompt_tl: Maraming bulaklak sa hardin.
+        answer_en: There are many flowers in the garden.
+        extra_words:
+          - few
+          - trees
+          - garage
+      - audio: nasa_garahe_ang_kotse
+        audio_text: Nasa garahe ang kotse.
+        type: choice
+        prompt: "'Nasa garahe ang kotse' means..."
+        answer: The car is in the garage
+        distractors:
+          - The car is on the street
+          - The car is broken
+          - The garage is empty
+      - type: match
+        pairs:
+          - tl: hardin
+            en: garden
+          - tl: garahe
+            en: garage
+          - tl: terasa
+            en: porch
+          - tl: bakod
+            en: fence
+      - type: translate
+        prompt_tl: Maliit lang ang bakuran namin.
+        answer_en: Our yard is small.
+        extra_words:
+          - big
+          - garden
+          - house
+  - id: house-rooms-5-review-04
+    title: Where things are - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Nasa aparador ang mga damit ko.
+        answer_en: My clothes are in the closet.
+        extra_words:
+          - drawer
+          - shoes
+          - under
+      - type: translate
+        prompt_en: The chair is beside the table.
+        answer_tl: Nasa tabi ng mesa ang silya.
+        extra_words:
+          - ilalim
+          - kama
+          - ibabaw
+      - audio: sa_tabi_ng_bintana
+        audio_text: Sa tabi ng bintana.
+        type: choice
+        prompt: Which means 'beside the window'?
+        answer: sa tabi ng bintana
+        distractors:
+          - sa ilalim ng bintana
+          - sa loob ng bintana
+          - sa ibabaw ng bintana
+      - audio: nasa_tabi_ng_pinto
+        type: listen
+        answer_tl: Nasa tabi ng pinto
+        extra_words:
+          - ilalim
+          - mesa
+      - type: fill_blank
+        sentence: Nasa ___ ng ref ang gatas.
+        translation: The milk is inside the fridge.
+        answer: loob
+        options:
+          - loob
+          - labas
+          - tabi
+      - type: translate
+        prompt_tl: Nasa ibabaw ng mesa ang pagkain.
+        answer_en: The food is on the table.
+        extra_words:
+          - under
+          - chair
+          - kitchen
+      - audio: nasa_ilalim_ng_kama_ang_bag
+        audio_text: Nasa ilalim ng kama ang bag.
+        type: choice
+        prompt: "'Nasa ilalim ng kama ang bag' means..."
+        answer: The bag is under the bed
+        distractors:
+          - The bag is on the bed
+          - The bag is beside the bed
+          - The bag is in the closet
+      - type: match
+        pairs:
+          - tl: sa ibabaw
+            en: on top of
+          - tl: sa ilalim
+            en: under
+          - tl: sa tabi
+            en: beside
+          - tl: sa loob
+            en: inside
+  - id: house-rooms-6-review-04
+    title: Talking about home - Mixed retrieval
+    xp: 10
+    exercises:
+      - audio: tuloy_po_kayo
+        audio_text: Tuloy po kayo.
+        type: choice
+        prompt: A visitor arrives at your door. You say...
+        answer: Tuloy po kayo
+        distractors:
+          - Paalam po
+          - Sarado po kami
+          - Wala po sila
+      - type: translate
+        prompt_tl: Salamat po sa pagpapapasok sa amin.
+        answer_en: Thank you for letting us in.
+        extra_words:
+          - food
+          - visit
+          - house
+      - audio: ang_ganda_po_ng_bahay_ninyo
+        audio_text: Ang ganda po ng bahay ninyo.
+        type: choice
+        prompt: Which sentence praises someone's home politely?
+        answer: Ang ganda po ng bahay ninyo
+        distractors:
+          - Maliit po ang bahay ninyo
+          - Magkano po ang bahay ninyo
+          - Luma na po ang bahay ninyo
+      - type: translate
+        prompt_en: We moved here last year.
+        answer_tl: Lumipat kami dito noong nakaraang taon.
+        extra_words:
+          - bukas
+          - bahay
+          - sila
+      - audio: saan_ka_nakatira
+        type: listen
+        answer_tl: Saan ka nakatira
+        extra_words:
+          - lumipat
+          - bahay
+      - type: fill_blank
+        sentence: Mahal ang ___ dito sa Maynila.
+        translation: Rent is expensive here in Manila.
+        answer: upa
+        options:
+          - upa
+          - bahay
+          - kwarto
+      - type: translate
+        prompt_tl: Saan ka nakatira?
+        answer_en: Where do you live?
+        extra_words:
+          - work
+          - study
+          - move
+      - type: match
+        pairs:
+          - tl: nakatira
+            en: lives
+          - tl: lumipat
+            en: moved
+          - tl: upa
+            en: rent
+          - tl: kapitbahay
+            en: neighbor
+  - id: house-rooms-1-review-04
+    title: The rooms - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Nasa ___ ang mga bisita.
+        translation: The guests are in the living room.
+        answer: sala
+        options:
+          - sala
+          - banyo
+          - kusina
+      - type: translate
+        prompt_tl: Malinis ang kusina namin.
+        answer_en: Our kitchen is clean.
+        extra_words:
+          - dirty
+          - bedroom
+          - small
+      - audio: banyo
+        audio_text: Banyo.
+        type: choice
+        prompt: "'Banyo' means..."
+        answer: Bathroom
+        distractors:
+          - Kitchen
+          - Garage
+          - Balcony
+      - type: match
+        pairs:
+          - tl: bahay
+            en: house
+          - tl: sala
+            en: living room
+          - tl: kusina
+            en: kitchen
+          - tl: kwarto
+            en: bedroom
+      - type: translate
+        prompt_tl: Tatlo ang kwarto sa bahay nila.
+        answer_en: Their house has three bedrooms.
+        extra_words:
+          - two
+          - kitchen
+          - big
+      - type: translate
+        prompt_en: Where is the bathroom?
+        answer_tl: Nasaan po ang banyo?
+        extra_words:
+          - kusina
+          - saan
+          - ito
+      - audio: sa_kwarto
+        audio_text: Sa kwarto.
+        type: choice
+        prompt: Where do you sleep?
+        answer: sa kwarto
+        distractors:
+          - sa kusina
+          - sa banyo
+          - sa hardin
+      - audio: nasaan_ang_banyo
+        type: listen
+        answer_tl: Nasaan ang banyo
+        extra_words:
+          - kusina
+          - sala
+  - id: house-rooms-2-review-04
+    title: Parts of the house - Mixed retrieval
+    xp: 10
+    exercises:
+      - audio: basa_ang_sahig
+        type: listen
+        answer_tl: Basa ang sahig
+        extra_words:
+          - dingding
+          - bubong
+      - type: fill_blank
+        sentence: Nasa itaas ng ___ ang kwarto ko.
+        translation: My room is at the top of the stairs.
+        answer: hagdan
+        options:
+          - hagdan
+          - bubong
+          - sahig
+      - type: translate
+        prompt_tl: Basa ang sahig, mag-ingat ka.
+        answer_en: The floor is wet, be careful.
+        extra_words:
+          - dry
+          - wall
+          - slow
+      - audio: tumutulo_ang_bubong
+        audio_text: Tumutulo ang bubong.
+        type: choice
+        prompt: "'Tumutulo ang bubong' means..."
+        answer: The roof is leaking
+        distractors:
+          - The roof is new
+          - The wall is cracked
+          - The floor is wet
+      - type: match
+        pairs:
+          - tl: bubong
+            en: roof
+          - tl: sahig
+            en: floor
+          - tl: dingding
+            en: wall
+          - tl: hagdan
+            en: stairs
+      - type: translate
+        prompt_tl: Dalawang palapag ang bahay namin.
+        answer_en: Our house has two floors.
+        extra_words:
+          - three
+          - rooms
+          - small
+      - type: translate
+        prompt_en: There is a picture on the wall.
+        answer_tl: May litrato sa dingding.
+        extra_words:
+          - sahig
+          - mesa
+          - wala
+      - audio: bubong
+        audio_text: Bubong.
+        type: choice
+        prompt: Which part keeps the rain out?
+        answer: bubong
+        distractors:
+          - sahig
+          - hagdan
+          - bintana
+  - id: house-rooms-3-review-04
+    title: Doors and windows - Mixed retrieval
+    xp: 10
+    exercises:
+      - audio: naka_lock_ang_pinto
+        audio_text: Naka-lock ang pinto.
+        type: choice
+        prompt: Which sentence says the door is locked?
+        answer: Naka-lock ang pinto
+        distractors:
+          - Bukas ang pinto
+          - Bago ang pinto
+          - Malaki ang pinto
+      - audio: buksan_mo_ang_pinto
+        type: listen
+        answer_tl: Buksan mo ang pinto
+        extra_words:
+          - isara
+          - bintana
+      - type: fill_blank
+        sentence: Nawala ang ___ ng pinto.
+        translation: The key to the door is lost.
+        answer: susi
+        options:
+          - susi
+          - kandado
+          - bintana
+      - type: translate
+        prompt_tl: Buksan mo ang pinto.
+        answer_en: Open the door.
+        extra_words:
+          - close
+          - window
+          - key
+      - audio: isara_mo_ang_bintana
+        audio_text: Isara mo ang bintana.
+        type: choice
+        prompt: "'Isara mo ang bintana' means..."
+        answer: Close the window
+        distractors:
+          - Open the window
+          - Lock the door
+          - Clean the window
+      - type: match
+        pairs:
+          - tl: pinto
+            en: door
+          - tl: bintana
+            en: window
+          - tl: susi
+            en: key
+          - tl: kandado
+            en: padlock
+      - type: translate
+        prompt_tl: Bukas ang bintana kaya malamig sa loob.
+        answer_en: The window is open so it is cold inside.
+        extra_words:
+          - closed
+          - hot
+          - outside
+      - type: translate
+        prompt_en: Please close the door.
+        answer_tl: Pakisara ng pinto.
+        extra_words:
+          - buksan
+          - bintana
+          - salamat

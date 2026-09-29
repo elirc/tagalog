@@ -1,0 +1,448 @@
+# Generated from 719-wordplay.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: wordplay-review-02
+title: Wordplay - Review 2
+section: mastery
+description: "Review wordplay. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: wordplay-2-review-02
+    title: Bugtong - Guided recall
+    xp: 10
+    exercises:
+      - audio: nagbibigay_ng_bugtong_ang_lola
+        type: translate
+        prompt_tl: Nagbibigay ng bugtong ang lola tuwing may brownout.
+        answer_en: Grandmother gives riddles whenever there is a power cut.
+        accept:
+          - Grandma poses riddles every time the power goes out
+        extra_words:
+          - cooking
+          - cheap
+          - sang
+          - tomorrow
+      - type: match
+        pairs:
+          - tl: bugtong
+            en: riddle
+          - tl: sagot
+            en: answer
+          - tl: palaisipan
+            en: puzzle
+          - tl: hula
+            en: guess
+      - audio: hindi_hari_hindi_pari_ang_damit_ay_sari
+        audio_text: Hindi hari, hindi pari, ang damit ay sari-sari.
+        hint: Literally "not a king, not a priest, its clothes are all kinds" — a clothesline.
+        type: choice
+        prompt: "'Hindi hari, hindi pari, ang damit ay sari-sari.' The answer is..."
+        answer: sampayan
+        distractors:
+          - simbahan
+          - sasakyan
+          - sombrero
+      - type: choice
+        prompt: Most bugtong work by...
+        answer: Describing a familiar object in an unfamiliar way
+        distractors:
+          - Rhyming numbers
+          - Using foreign words
+          - Telling a long story
+      - type: fill_blank
+        sentence: Isang ___ ko na lang, hindi ako sigurado.
+        translation: This is only a guess of mine, I am not sure.
+        answer: hula
+        options:
+          - hula
+          - huli
+          - hain
+      - audio: hindi_hari_hindi_pari
+        type: listen
+        answer_tl: Hindi hari, hindi pari
+        accept:
+          - Hindi hari hindi pari
+        extra_words:
+          - bugtong
+          - sagot
+          - hula
+      - type: translate
+        prompt_en: Riddles were how children were taught to observe.
+        answer_tl: Ang mga bugtong ang paraan ng pagtuturo sa mga bata na magmasid.
+        extra_words:
+          - matulog
+          - bukas
+          - hindi
+      - type: fill_blank
+        sentence: Hindi ko masagot ang ___, ano ba ang sagot?
+        translation: I cannot solve the riddle, what is the answer?
+        answer: bugtong
+        options:
+          - bugtong
+          - buhay
+          - bulaklak
+  - id: wordplay-3-review-02
+    title: Puns - Guided recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Isang ___ sa salita ang buong biro.
+        translation: The whole joke is a play on words.
+        answer: laro
+        options:
+          - laro
+          - luto
+          - lakad
+      - audio: nakakatawa_ang_pun_niya
+        type: translate
+        prompt_tl: Nakakatawa ang pun niya dahil doble ang kahulugan.
+        answer_en: His pun is funny because the meaning is double.
+        accept:
+          - Her pun is funny because it has two meanings
+        extra_words:
+          - boring
+          - cheap
+          - sang
+          - tomorrow
+      - audio: bakit_malungkot_ang_libro_kasi_maraming_problema_sa
+        audio_text: Bakit malungkot ang libro? Kasi maraming problema sa loob.
+        type: choice
+        prompt: "'Bakit malungkot ang libro? Kasi maraming problema sa loob.' works because..."
+        answer: '"Problema" means both trouble and an exercise in a book'
+        distractors:
+          - Books are heavy
+          - Sadness rhymes with reading
+          - It is a riddle
+      - type: match
+        pairs:
+          - tl: pun
+            en: pun
+          - tl: laro sa salita
+            en: play on words
+          - tl: doble-doble ang kahulugan
+            en: double meaning
+          - tl: pangalawang kahulugan
+            en: second meaning
+      - type: choice
+        prompt: Why do Tagalog puns rarely translate?
+        answer: The double meaning lives in the Tagalog word, not the idea
+        distractors:
+          - They are too long
+          - They are always rude
+          - English has no puns
+      - type: fill_blank
+        sentence: May ___ na kahulugan ang salitang iyon kaya ingat sa paggamit.
+        translation: That word has a second meaning, so use it carefully.
+        answer: pangalawang
+        options:
+          - pangalawang
+          - panghuling
+          - pang-umagang
+      - audio: bakit_malungkot_ang_libro
+        type: listen
+        answer_tl: Bakit malungkot ang libro
+        extra_words:
+          - problema
+          - biro
+          - kahulugan
+      - type: translate
+        prompt_en: The joke does not survive translation.
+        answer_tl: Hindi nabubuhay ang biro kapag isinalin sa ibang wika.
+        extra_words:
+          - namamatay
+          - bukas
+          - wala
+  - id: wordplay-4-review-02
+    title: Syllable games and slang - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: This slang belongs online, not in a job interview.
+        answer_tl: Sa internet bagay ang salitang ito, hindi sa panayam sa trabaho.
+        extra_words:
+          - opisina
+          - kahapon
+          - hindi
+      - type: fill_blank
+        sentence: Ang salitang ___ ay binaliktad na anyo ng idol.
+        translation: The word "lodi" is the reversed form of "idol".
+        answer: lodi
+        options:
+          - lodi
+          - lolo
+          - lupa
+      - audio: lodi_ka_talaga_petmalu
+        type: translate
+        prompt_tl: Lodi ka talaga, petmalu ang ginawa mo kanina.
+        answer_en: You are a real idol, what you did earlier was awesome.
+        accept:
+          - You're my idol
+          - what you did was amazing
+        extra_words:
+          - terrible
+          - cheap
+          - sang
+          - tomorrow
+      - type: match
+        pairs:
+          - tl: lodi
+            en: idol (reversed)
+          - tl: werpa
+            en: power (reversed)
+          - tl: petmalu
+            en: extreme, awesome (from malupet)
+          - tl: binaliktad
+            en: reversed
+      - audio: lodi_at_werpa
+        audio_text: lodi at werpa
+        hint: This syllable reversal is called "binaliktad".
+        type: choice
+        prompt: "'Lodi' and 'werpa' are formed by..."
+        answer: Reversing the syllables of idol and power
+        distractors:
+          - Borrowing from Spanish
+          - Shortening long words
+          - Combining two words
+      - type: choice
+        prompt: Risk of using new slang as a learner?
+        answer: It may already be dated and mark you as trying too hard
+        distractors:
+          - It is grammatically illegal
+          - Nobody will understand any of it
+          - It is offensive by definition
+      - hint: '"Balbal" is the standard word for slang.'
+        type: fill_blank
+        sentence: Mabilis mawala ang ganitong ___ sa loob ng ilang taon.
+        translation: Slang like this disappears quickly within a few years.
+        answer: balbal
+        options:
+          - balbal
+          - batas
+          - bahay
+      - audio: lodi_at_werpa
+        type: listen
+        answer_tl: lodi at werpa
+        extra_words:
+          - petmalu
+          - binaliktad
+          - slang
+  - id: wordplay-5-review-02
+    title: Rhyme and repetition - Guided recall
+    xp: 10
+    exercises:
+      - audio: tugma_at_sukat
+        type: listen
+        answer_tl: tugma at sukat
+        extra_words:
+          - tula
+          - pantig
+          - taludtod
+      - type: translate
+        prompt_en: Repetition gives the chant its power.
+        answer_tl: Ang pag-uulit ang nagbibigay ng lakas sa awit.
+        extra_words:
+          - katahimikan
+          - bukas
+          - hindi
+        grading:
+          hyphens: true
+      - type: fill_blank
+        sentence: Walang ___ ang modernong tula ngunit may ritmo pa rin.
+        translation: Modern poetry has no rhyme but still has rhythm.
+        answer: tugma
+        options:
+          - tugma
+          - tubig
+          - tanghali
+      - audio: bawat_taludtod_ay_may_labindalawang_pantig
+        type: translate
+        prompt_tl: Bawat taludtod ay may labindalawang pantig sa lumang tula.
+        answer_en: Each line has twelve syllables in the old poems.
+        accept:
+          - Every line in the old poetry has twelve syllables
+        extra_words:
+          - ten
+          - cheap
+          - sang
+          - tomorrow
+      - audio: tugma_at_sukat
+        audio_text: tugma at sukat
+        type: choice
+        prompt: In traditional Tagalog verse, 'tugma at sukat' means...
+        answer: Rhyme and metre
+        distractors:
+          - Story and moral
+          - Length and title
+          - Author and date
+      - type: match
+        pairs:
+          - tl: tugma
+            en: rhyme
+          - tl: sukat
+            en: metre, measure
+          - tl: pag-uulit
+            en: repetition
+          - tl: tula
+            en: poem
+      - type: choice
+        prompt: Why is Tagalog easy to rhyme?
+        answer: Many words end in the same small set of vowels and suffixes
+        distractors:
+          - It has few words
+          - It borrows from Spanish
+          - It has no stress
+      - type: fill_blank
+        sentence: Bilangin mo ang ___ sa bawat linya ng tula.
+        translation: Count the syllables in each line of the poem.
+        answer: pantig
+        options:
+          - pantig
+          - pinggan
+          - panahon
+  - id: wordplay-6-review-02
+    title: Playing along - Guided recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ mo nga kung bakit nakakatawa iyon.
+        translation: Explain to me why that is funny.
+        answer: Ipaliwanag
+        options:
+          - Ipaliwanag
+          - Ipagluto
+          - Ipagbili
+      - audio: ulitin_mo_nga_hindi_ko_nakuha
+        type: listen
+        answer_tl: Ulitin mo nga, hindi ko nakuha
+        accept:
+          - Ulitin mo nga hindi ko nakuha
+        extra_words:
+          - nakuha
+          - ipaliwanag
+          - corny
+      - audio: mas_nakakatawa_ang_biro
+        type: translate
+        prompt_tl: Mas nakakatawa ang biro kapag hindi mo na ipinaliwanag.
+        answer_en: A joke is funnier when you stop explaining it.
+        accept:
+          - The joke is funnier if you do not explain it
+        extra_words:
+          - sadder
+          - cheap
+          - sang
+          - tomorrow
+      - hint: English adjectives like "corny" sit comfortably inside Tagalog frames.
+        type: fill_blank
+        sentence: Ang ___ ng joke mo pero natawa pa rin ako.
+        translation: Your joke was corny but I laughed anyway.
+        answer: corny
+        options:
+          - corny
+          - mahal
+          - mabigat
+      - type: translate
+        prompt_en: Now I get it, that was clever.
+        answer_tl: Nakuha ko na, matalino iyon.
+        extra_words:
+          - tanga
+          - bukas
+          - hindi
+      - type: match
+        pairs:
+          - tl: hindi ko nakuha
+            en: I didn't get it
+          - tl: nakuha ko na
+            en: now I get it
+          - tl: ipaliwanag mo
+            en: explain it
+          - tl: ang corny
+            en: that's corny
+      - audio: ulitin_mo_nga_hindi_ko_nakuha
+        audio_text: Ulitin mo nga, hindi ko nakuha.
+        type: choice
+        prompt: Someone tells you a pun you do not get. Best reply?
+        answer: Ulitin mo nga, hindi ko nakuha — ano'ng ibig sabihin?
+        distractors:
+          - Hindi nakakatawa.
+          - Wala akong panahon.
+          - Tumigil ka.
+      - hint: Asking is itself a way of joining in; pretending is what stops the game.
+        type: choice
+        prompt: Best way for a learner to join Filipino wordplay?
+        answer: Aminin na hindi mo nakuha at magtanong nang masaya
+        distractors:
+          - Tumawa kahit hindi naiintindihan
+          - Magkunwaring bihasa
+          - Iwasan ang biruan
+  - id: wordplay-1-review-02
+    title: Stress changes meaning - Guided recall
+    xp: 10
+    exercises:
+      - audio: buhay_at_buhay
+        audio_text: buhay at buhay
+        type: choice
+        prompt: Why can 'buhay' mean two things?
+        answer: The stress falls on a different syllable
+        distractors:
+          - It has two spellings
+          - It is a loanword
+          - It is a verb and a noun form
+      - type: match
+        pairs:
+          - tl: buháy
+            en: alive
+          - tl: búhay
+            en: life
+          - tl: pásò
+            en: flower pot
+          - tl: pasô
+            en: a burn
+      - hint: Older Tagalog used the shifted stress for a romantic partner.
+        type: choice
+        prompt: Which pair differs only by stress?
+        answer: kaibigan / kaibigan (friend / sweetheart in old usage)
+        distractors:
+          - aso / pusa
+          - bahay / bakod
+          - kain / inom
+      - type: fill_blank
+        sentence: Ang ___ ang nagpapaiba ng kahulugan ng magkatulad na salita.
+        translation: Stress is what makes identical-looking words differ in meaning.
+        answer: diin
+        options:
+          - diin
+          - dila
+          - daan
+      - audio: buhay_at_buhay
+        type: listen
+        answer_tl: buhay at buhay
+        extra_words:
+          - paso
+          - diin
+          - kahulugan
+      - type: translate
+        prompt_en: Stress in Tagalog can change the whole meaning.
+        answer_tl: Nakapagbabago ng buong kahulugan ang diin sa Tagalog.
+        extra_words:
+          - hindi
+          - kanina
+          - wala
+      - type: fill_blank
+        sentence: Nagkaroon siya ng ___ sa braso dahil sa mainit na sabaw.
+        translation: He got a burn on his arm from the hot soup.
+        answer: paso
+        options:
+          - paso
+          - pako
+          - palad
+      - audio: mahaba_ang_buhay_niya
+        type: translate
+        prompt_tl: Mahaba ang buhay niya at buhay pa rin siya ngayon.
+        answer_en: His life has been long and he is still alive today.
+        accept:
+          - He has had a long life and is still living today
+        extra_words:
+          - short
+          - cheap
+          - sang
+          - tomorrow

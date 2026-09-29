@@ -1,0 +1,374 @@
+# Generated from 313-friendship.yaml. Review pass 5 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: friendship-review-05
+title: Friendship - Review 5
+section: people-and-work
+description: "Review friendship. Recommended interval: two weeks later."
+tip: Answer from memory before using choices or hints. This production pass changes the exercise order between
+  reviews.
+lessons:
+  - id: friendship-5-review-05
+    title: Keeping in touch - Production
+    xp: 10
+    exercises:
+      - audio: kinukumusta_ka_niya
+        audio_text: Kinukumusta ka niya.
+        type: choice
+        prompt: "'Kinukumusta ka niya' means..."
+        answer: She's been asking how you are
+        distractors:
+          - She's angry at you
+          - She's waiting for you
+          - She's calling you names
+      - type: translate
+        prompt_tl: Matagal na kaming hindi nagkikita.
+        answer_en: We haven't seen each other in a long time.
+        extra_words:
+          - yesterday, work, again
+      - type: fill_blank
+        sentence: ___ ka naman minsan sa bahay.
+        translation: Come visit the house sometime.
+        answer: Dumalaw
+        options:
+          - Dumalaw
+          - Tumakbo
+          - Magbayad
+      - type: translate
+        prompt_en: I'll message you later.
+        answer_tl: Iche-chat kita mamaya.
+        extra_words:
+          - bukas, siya, hindi
+      - audio: magkita_tayo_kahit_sandali
+        type: listen
+        answer_tl: Magkita tayo kahit sandali
+        extra_words:
+          - huwag, bukas
+      - audio: pasensya_na_kung_hindi_ako_nakakareply
+        audio_text: Pasensya na kung hindi ako nakakareply.
+        type: choice
+        prompt: Which apologizes for going quiet?
+        answer: Pasensya na kung hindi ako nakakareply
+        distractors:
+          - Pasensya na kung mali ang bayad
+          - Pasensya na sa pagkain
+          - Pasensya na sa init
+      - type: translate
+        prompt_tl: Kahit busy tayo, magkumustahan pa rin tayo.
+        answer_en: Even if we're busy, let's still check in on each other.
+        accept:
+          - Even when busy let's keep in touch
+        extra_words:
+          - never, sleep, money
+      - type: match
+        pairs:
+          - tl: tawag
+            en: call
+          - tl: chat
+            en: chat
+          - tl: kumustahin
+            en: to check on
+          - tl: dalaw
+            en: visit
+  - id: friendship-6-review-05
+    title: Catching up - Production
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Anong ___ sa iyo?
+        translation: What's new with you?
+        answer: bago
+        options:
+          - bago
+          - luma
+          - mahal
+      - type: translate
+        prompt_en: Let's have coffee next week.
+        answer_tl: Mag-kape tayo sa susunod na linggo.
+        extra_words:
+          - kahapon, huwag, sila
+      - type: match
+        pairs:
+          - tl: kwento
+            en: story
+          - tl: balita
+            en: news
+          - tl: sabay
+            en: together
+          - tl: libre
+            en: to treat
+      - audio: ako_na_ang_libre_sa_susunod
+        type: listen
+        answer_tl: Ako na ang libre sa susunod
+        extra_words:
+          - ikaw, bukas
+      - type: choice
+        prompt: "'Ako na ang libre' means..."
+        answer: My treat
+        distractors:
+          - I'm free today
+          - I got it for free
+          - I'll be late
+      - type: translate
+        prompt_tl: Miss na kita, uwi ka naman minsan dito sa amin.
+        answer_en: I miss you, come visit us sometime.
+        accept:
+          - I miss you, drop by our place sometime
+        extra_words:
+          - work, angry, never
+      - type: translate
+        prompt_tl: Kumusta ka na? Ang tagal nating hindi nagkita.
+        answer_en: How have you been? We haven't seen each other in ages.
+        extra_words:
+          - work, tomorrow, food
+      - audio: sorry_ha_sobrang_busy_sa_trabaho
+        audio_text: Sorry ha, sobrang busy sa trabaho.
+        type: choice
+        prompt: A friend says 'Ang tagal mong nawala.' A natural reply is...
+        answer: Sorry ha, sobrang busy sa trabaho
+        distractors:
+          - Wala akong alam diyan
+          - Bayad na ako
+          - Umalis ka na
+  - id: friendship-1-review-05
+    title: Friends and circles - Production
+    xp: 10
+    exercises:
+      - audio: kabarkada_ko_siya
+        type: listen
+        answer_tl: Kabarkada ko siya
+        extra_words:
+          - kapitbahay, hindi
+      - type: choice
+        prompt: "'Tropa' is..."
+        answer: Casual slang for one's crew
+        distractors:
+          - A formal word for colleague
+          - A word for relatives
+          - A word for classmates only
+      - type: translate
+        prompt_tl: Lima kami sa barkada.
+        answer_en: There are five of us in the group.
+        extra_words:
+          - three, house, class
+      - type: match
+        pairs:
+          - tl: kaibigan
+            en: friend
+          - tl: barkada
+            en: friend group
+          - tl: kakilala
+            en: acquaintance
+          - tl: kapitbahay
+            en: neighbor
+      - audio: barkada
+        audio_text: Barkada.
+        type: choice
+        prompt: "'Barkada' means..."
+        answer: A circle of friends
+        distractors:
+          - A workmate
+          - A cousin
+          - A stranger
+      - type: translate
+        prompt_tl: Matalik kong kaibigan siya.
+        answer_en: He is my close friend.
+        accept:
+          - She is my best friend
+        extra_words:
+          - neighbor, brother, boss
+      - type: fill_blank
+        sentence: ___ ko lang siya, hindi kaibigan.
+        translation: He's just an acquaintance, not a friend.
+        answer: Kakilala
+        options:
+          - Kakilala
+          - Kapatid
+          - Katrabaho
+      - type: translate
+        prompt_en: We are friends.
+        answer_tl: Magkaibigan kami.
+        extra_words:
+          - magkapatid, hindi, sila
+  - id: friendship-2-review-05
+    title: How we met - Production
+    xp: 10
+    exercises:
+      - audio: paano_kayo_nagkakilala
+        audio_text: Paano kayo nagkakilala?
+        type: choice
+        prompt: How do you ask how two people met?
+        answer: Paano kayo nagkakilala?
+        distractors:
+          - Saan kayo pupunta?
+          - Kailan kayo aalis?
+          - Ilan kayo sa bahay?
+      - type: translate
+        prompt_en: We met through a friend.
+        answer_tl: Nagkakilala kami sa isang kaibigan.
+        extra_words:
+          - kapatid, hindi, doon
+      - type: match
+        pairs:
+          - tl: nagkakilala
+            en: got to know each other
+          - tl: kaklase
+            en: classmate
+          - tl: katrabaho
+            en: workmate
+          - tl: noon
+            en: back then
+      - audio: nagkakilala_kami_sa_trabaho
+        audio_text: Nagkakilala kami sa trabaho.
+        type: choice
+        prompt: "'Nagkakilala kami sa trabaho' means..."
+        answer: We met at work
+        distractors:
+          - We met at school
+          - We are related
+          - We work far apart
+      - type: translate
+        prompt_en: We were classmates in college.
+        answer_tl: Magkaklase kami noong kolehiyo.
+        extra_words:
+          - katrabaho, bukas, siya
+      - type: fill_blank
+        sentence: Sampung taon na kaming ___.
+        translation: We've been friends for ten years.
+        answer: magkaibigan
+        options:
+          - magkaibigan
+          - magkapatid
+          - magkatrabaho
+      - type: translate
+        prompt_tl: Kapitbahay ko siya noong bata pa kami.
+        answer_en: He was my neighbor when we were kids.
+        extra_words:
+          - teacher, tomorrow, tall
+      - audio: matagal_na_kaming_magkakilala
+        type: listen
+        answer_tl: Matagal na kaming magkakilala
+        extra_words:
+          - bago, sila
+  - id: friendship-3-review-05
+    title: Hanging out - Production
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Nag-inuman kami hanggang madaling araw.
+        answer_en: We drank until the early morning.
+        extra_words:
+          - worked, slept, yesterday
+      - type: match
+        pairs:
+          - tl: tambay
+            en: hanging out
+          - tl: yaya
+            en: an invite
+          - tl: samahan
+            en: to accompany
+          - tl: inuman
+            en: drinking session
+      - audio: tara_tambay_tayo
+        audio_text: Tara tambay tayo.
+        type: choice
+        prompt: "'Tara tambay tayo' means..."
+        answer: Let's go hang out
+        distractors:
+          - Let's go home
+          - Let's start working
+          - Let's stop talking
+      - type: translate
+        prompt_tl: May yaya sila mamayang gabi.
+        answer_en: They've got an invite for tonight.
+        accept:
+          - They are inviting people out tonight
+        extra_words:
+          - work, morning, money
+      - type: fill_blank
+        sentence: ___ mo naman ako sa susunod.
+        translation: Invite me along next time.
+        answer: Yayain
+        options:
+          - Yayain
+          - Kalimutan
+          - Bayaran
+      - type: translate
+        prompt_en: Let's eat out on Friday.
+        answer_tl: Kumain tayo sa labas sa Biyernes.
+        extra_words:
+          - bahay
+          - Lunes, sila
+      - audio: sama_ako_sa_inyo
+        type: listen
+        answer_tl: Sama ako sa inyo
+        extra_words:
+          - hindi, bukas
+      - audio: sama_ako
+        audio_text: Sama ako.
+        type: choice
+        prompt: "'Sama ako' means..."
+        answer: Count me in
+        distractors:
+          - I can't go
+          - I'll pay
+          - I'm leaving
+  - id: friendship-4-review-05
+    title: Being a good friend - Production
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: tulong
+            en: help
+          - tl: tiwala
+            en: trust
+          - tl: totoo
+            en: "true"
+          - tl: sipag
+            en: effort
+      - audio: pinagkakatiwalaan_ko_siya
+        audio_text: Pinagkakatiwalaan ko siya.
+        type: choice
+        prompt: "'Pinagkakatiwalaan ko siya' means..."
+        answer: I trust him
+        distractors:
+          - I avoid him
+          - I pay him
+          - I taught him
+      - type: translate
+        prompt_en: He always helps me.
+        answer_tl: Lagi niya akong tinutulungan.
+        extra_words:
+          - hindi, minsan, sila
+      - type: fill_blank
+        sentence: Tunay na ___ siya.
+        translation: He is a true friend.
+        answer: kaibigan
+        options:
+          - kaibigan
+          - kapatid
+          - kaaway
+      - type: translate
+        prompt_tl: Nandiyan siya kapag kailangan ko.
+        answer_en: He's there when I need him.
+        extra_words:
+          - never, money, tomorrow
+      - audio: ikaw_lang_ang_pinagsasabihan_ko
+        type: listen
+        answer_tl: Ikaw lang ang pinagsasabihan ko
+        extra_words:
+          - siya, hindi
+      - audio: marunong_siyang_makinig
+        audio_text: Marunong siyang makinig.
+        type: choice
+        prompt: "'Marunong siyang makinig' praises that he..."
+        answer: Knows how to listen
+        distractors:
+          - Talks a lot
+          - Sings well
+          - Cooks well
+      - type: translate
+        prompt_en: I can tell her anything.
+        answer_tl: Kahit ano pwede kong sabihin sa kanya.
+        extra_words:
+          - wala, hindi, bukas

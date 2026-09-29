@@ -1,0 +1,410 @@
+# Generated from 328-salary-and-payday.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: salary-and-payday-review-02
+title: Salary and payday - Review 2
+section: people-and-work
+description: "Review salary and payday. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: salary-and-payday-2-review-02
+    title: Deductions - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: How much is the tax deduction?
+        answer_tl: Magkano ang kaltas sa buwis?
+        extra_words:
+          - kailan
+          - saan
+          - sila
+      - audio: malaki_ang_kaltas_ngayon
+        audio_text: Malaki ang kaltas ngayon.
+        type: choice
+        prompt: "'Malaki ang kaltas ngayon' means..."
+        answer: The deductions are big this time
+        distractors:
+          - The bonus is big
+          - The raise is big
+          - The office is big
+      - type: match
+        pairs:
+          - tl: kaltas
+            en: deduction
+          - tl: buwis
+            en: tax
+          - tl: kontribusyon
+            en: contribution
+          - tl: netong sahod
+            en: net pay
+      - type: translate
+        prompt_en: There's an error in my payslip.
+        answer_tl: May mali sa payslip ko.
+        extra_words:
+          - wala
+          - bukas
+          - sila
+      - audio: payslip
+        audio_text: Payslip.
+        type: choice
+        prompt: "'Payslip' shows..."
+        answer: The breakdown of your pay
+        distractors:
+          - Your work schedule
+          - Your leave balance
+          - Your job description
+      - audio: nasaan_ang_payslip_ko
+        type: listen
+        answer_tl: Nasaan ang payslip ko
+        extra_words:
+          - kailan
+          - hindi
+      - type: translate
+        prompt_tl: Ito ang netong sahod ko pagkatapos ng kaltas.
+        answer_en: This is my net pay after deductions.
+        extra_words:
+          - before
+          - bonus
+          - tomorrow
+      - type: fill_blank
+        sentence: Kasama po ba ang SSS sa mga ___?
+        translation: Are the SSS contributions included in the deductions?
+        answer: kaltas
+        options:
+          - kaltas
+          - bonus
+          - bakasyon
+  - id: salary-and-payday-3-review-02
+    title: Bonuses - Guided recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: May ___ kami kapag naabot ang target.
+        translation: We get an incentive when we hit the target.
+        answer: insentibo
+        options:
+          - insentibo
+          - kaltas
+          - buwis
+      - type: translate
+        prompt_tl: Sa Disyembre ang ikalabintatlong buwan.
+        answer_en: The thirteenth month pay comes in December.
+        extra_words:
+          - January
+          - never
+          - expensive
+      - audio: ikalabintatlong_buwan
+        audio_text: Ikalabintatlong buwan.
+        type: choice
+        prompt: "'Ikalabintatlong buwan' is..."
+        answer: The legally required thirteenth month pay
+        distractors:
+          - A yearly raise
+          - A holiday leave
+          - A tax refund
+      - type: match
+        pairs:
+          - tl: bonus
+            en: bonus
+          - tl: ikalabintatlong buwan
+            en: thirteenth month pay
+          - tl: insentibo
+            en: incentive
+          - tl: dagdag
+            en: additional
+      - type: translate
+        prompt_tl: Ipapaipon ko ang bonus ko.
+        answer_en: I'll put my bonus into savings.
+        extra_words:
+          - spend
+          - tomorrow
+          - borrow
+      - audio: ipon_muna_bago_gastos
+        audio_text: Ipon muna bago gastos.
+        type: choice
+        prompt: "'Ipon muna bago gastos' advises..."
+        answer: Save before you spend
+        distractors:
+          - Spend before you save
+          - Borrow if you can
+          - Buy in bulk
+      - audio: malaki_ang_bonus_ngayong_taon
+        type: listen
+        answer_tl: Malaki ang bonus ngayong taon
+        extra_words:
+          - maliit
+          - hindi
+      - type: translate
+        prompt_en: Did you get your bonus?
+        answer_tl: Nakuha mo na ba ang bonus mo?
+        extra_words:
+          - hindi
+          - bukas
+          - sila
+  - id: salary-and-payday-4-review-02
+    title: Making it last - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Marami akong bayarin sa buwang ito.
+        answer_en: I have a lot of bills this month.
+        extra_words:
+          - none
+          - next
+          - cheap
+      - type: fill_blank
+        sentence: Pwede po ba akong humingi ng ___ sa sahod ko?
+        translation: Can I request a cash advance on my pay?
+        answer: bale
+        options:
+          - bale
+          - bonus
+          - leave
+      - type: translate
+        prompt_en: I'm budgeting carefully this month.
+        answer_tl: Mahigpit ang budget ko ngayong buwan.
+        extra_words:
+          - maluwag
+          - bukas
+          - sila
+      - audio: kapos_ako_hanggang_kinsenas
+        audio_text: Kapos ako hanggang kinsenas.
+        type: choice
+        prompt: "'Kapos ako hanggang kinsenas' means..."
+        answer: I'm short until the fifteenth
+        distractors:
+          - I'm saving until the fifteenth
+          - I'm paid on the fifteenth
+          - I'm off until the fifteenth
+      - type: match
+        pairs:
+          - tl: gastos
+            en: expense
+          - tl: ipon
+            en: savings
+          - tl: budget
+            en: budget
+          - tl: bale
+            en: cash advance
+      - type: translate
+        prompt_en: I'll pay you back on payday.
+        answer_tl: Babayaran kita sa sahod.
+        extra_words:
+          - hindi
+          - kahapon
+          - sila
+      - audio: gipit_ako_ngayon
+        audio_text: Gipit ako ngayon.
+        type: choice
+        prompt: "'Gipit ako ngayon' means..."
+        answer: Money is tight for me right now
+        distractors:
+          - I'm very busy right now
+          - I'm sick right now
+          - I'm early right now
+      - audio: nag_iipon_ako_para_sa_biyahe
+        type: listen
+        answer_tl: Nag-iipon ako para sa biyahe
+        extra_words:
+          - gumagastos
+          - bukas
+  - id: salary-and-payday-5-review-02
+    title: Asking for a raise - Guided recall
+    xp: 10
+    exercises:
+      - audio: pag_aaralan_po_namin_ito
+        type: listen
+        answer_tl: Pag-aaralan po namin ito
+        extra_words:
+          - hindi
+          - bukas
+      - type: translate
+        prompt_en: I've hit my targets for three quarters.
+        answer_tl: Naabot ko po ang target sa tatlong quarter.
+        extra_words:
+          - hindi
+          - bukas
+          - sila
+      - type: fill_blank
+        sentence: Umaasa po ako ng ___ ng sahod.
+        translation: I'm hoping for a raise.
+        answer: taas
+        options:
+          - taas
+          - baba
+          - bawas
+      - type: translate
+        prompt_tl: Dumami po ang mga tungkulin ko ngayong taon.
+        answer_en: My responsibilities have grown this year.
+        extra_words:
+          - decreased
+          - tomorrow
+          - cheap
+      - type: match
+        pairs:
+          - tl: taas ng sahod
+            en: raise
+          - tl: pagganap
+            en: performance
+          - tl: nadagdag
+            en: added
+          - tl: halaga
+            en: value
+      - audio: pwede_po_ba_nating_pag_usapan_ang_sahod_ko
+        audio_text: Pwede po ba nating pag-usapan ang sahod ko?
+        type: choice
+        prompt: Which opens a raise conversation well?
+        answer: Pwede po ba nating pag-usapan ang sahod ko?
+        distractors:
+          - Kailangan ko ng taas ngayon din
+          - Bakit po ganito kababa?
+          - Aalis na po ako kung wala
+      - type: translate
+        prompt_tl: Kailan po natin ito pwedeng balikan?
+        answer_en: When can we revisit this?
+        extra_words:
+          - never
+          - buy
+          - house
+      - audio: pag_aaralan_po_namin_ito_2
+        audio_text: Pag-aaralan po namin ito.
+        type: choice
+        prompt: The manager says 'Pag-aaralan po namin ito.' That means...
+        answer: They'll look into it
+        distractors:
+          - They approved it
+          - They refused it
+          - They forgot it
+  - id: salary-and-payday-6-review-02
+    title: Payday talk - Guided recall
+    xp: 10
+    exercises:
+      - hint: It is a wry joke about the pay cycle.
+        type: choice
+        prompt: "'Sahod ngayon, bayad bukas' describes..."
+        answer: Pay arrives and immediately goes to bills
+        distractors:
+          - Getting paid twice
+          - Saving all of your pay
+          - Being paid late
+      - audio: sahod_ngayon_bayad_bukas
+        type: listen
+        answer_tl: Sahod ngayon bayad bukas
+        extra_words:
+          - hindi
+          - kahapon
+      - type: match
+        pairs:
+          - tl: paubos
+            en: running out
+          - tl: hatian
+            en: to split
+          - tl: utang
+            en: debt
+          - tl: bayarin
+            en: bills
+      - type: translate
+        prompt_en: Let's split the bill.
+        answer_tl: Hatian na lang natin ang bill.
+        extra_words:
+          - ako
+          - huwag
+          - sila
+      - type: fill_blank
+        sentence: Bago pa lang ang sahod pero ___ na ito.
+        translation: The pay just came and it's nearly gone.
+        answer: paubos
+        options:
+          - paubos
+          - dumadami
+          - bago
+      - audio: libre_mo_naman_ako
+        audio_text: Libre mo naman ako.
+        type: choice
+        prompt: A friend says 'Sahod na!' A very common reply is...
+        answer: Libre mo naman ako
+        distractors:
+          - Wala kang trabaho
+          - Bakit ka nandito?
+          - Ayoko ng pagkain
+      - type: translate
+        prompt_tl: Sahod na bukas, saan tayo kakain?
+        answer_en: It's payday tomorrow, where should we eat?
+        extra_words:
+          - work
+          - sleep
+          - house
+      - type: translate
+        prompt_tl: Mag-iipon muna ako bago ako bumili ng bago.
+        answer_en: I'll save first before buying something new.
+        extra_words:
+          - never
+          - sell
+          - tomorrow
+  - id: salary-and-payday-1-review-02
+    title: Payday - Guided recall
+    xp: 10
+    exercises:
+      - audio: kailan_ang_sahod
+        audio_text: Kailan ang sahod?
+        type: choice
+        prompt: "'Kailan ang sahod?' asks..."
+        answer: When is payday?
+        distractors:
+          - How much is the pay?
+          - Where do we get paid?
+          - Who pays us?
+      - type: match
+        pairs:
+          - tl: sahod
+            en: pay
+          - tl: kinsenas
+            en: the fifteenth
+          - tl: katapusan
+            en: month end
+          - tl: suweldo
+            en: salary
+      - type: translate
+        prompt_tl: Naantala ang sahod ngayong buwan.
+        answer_en: The pay is delayed this month.
+        extra_words:
+          - early
+          - doubled
+          - tomorrow
+      - audio: nasa_bangko_na_ang_suweldo
+        audio_text: Nasa bangko na ang suweldo.
+        type: choice
+        prompt: "'Nasa bangko na ang suweldo' means..."
+        answer: The salary is already in the bank
+        distractors:
+          - The salary is delayed
+          - The bank is closed
+          - The salary was cut
+      - audio: pumasok_na_ang_sahod_ko
+        type: listen
+        answer_tl: Pumasok na ang sahod ko
+        extra_words:
+          - hindi
+          - bukas
+      - type: translate
+        prompt_en: The pay hasn't come in yet.
+        answer_tl: Hindi pa pumapasok ang sahod.
+        extra_words:
+          - na
+          - bukas
+          - sila
+      - type: fill_blank
+        sentence: Tuwing ___ at katapusan ang sahod dito.
+        translation: Payday here is on the fifteenth and month end.
+        answer: kinsenas
+        options:
+          - kinsenas
+          - Linggo
+          - umaga
+      - type: translate
+        prompt_tl: Sasahod ako bukas.
+        answer_en: I get paid tomorrow.
+        extra_words:
+          - yesterday
+          - spend
+          - borrow

@@ -1,0 +1,277 @@
+id: at-the-mall
+title: At the mall
+section: out-and-about
+description: Find your way around a mall, ask which floor a store is on, and meet up with someone inside.
+tip: >-
+  Floors are counted with Spanish-derived ordinals in most Manila malls:
+  "ground floor", "second floor", but you will also hear "ikalawang palapag".
+  Ask "Nasaan po ang...?" for a fixed location and "Saan po ako pupunta?" for
+  directions. To meet someone, "Magkita tayo sa tapat ng sinehan." = Let's meet
+  in front of the cinema.
+lessons:
+  - id: at-the-mall-1
+    title: Places in the mall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: mall, en: mall }
+          - { tl: tindahan, en: store }
+          - { tl: palapag, en: floor }
+          - { tl: sinehan, en: cinema }
+      - type: choice
+        prompt: "'Palapag' means..."
+        answer: Floor of a building
+        distractors: [Escalator, Parking lot, Entrance]
+        audio: palapag
+        audio_text: Palapag.
+      - type: choice
+        prompt: "'Sinehan' means..."
+        answer: Cinema
+        distractors: [Bookstore, Food court, Restroom]
+        audio: sinehan
+        audio_text: Sinehan.
+      - type: translate
+        prompt_tl: Nasa mall ako ngayon.
+        answer_en: I am at the mall now.
+        extra_words: [store, later, tomorrow]
+      - type: fill_blank
+        sentence: "Nasa ikatlong ___ ang sinehan."
+        translation: "The cinema is on the third floor."
+        answer: palapag
+        options: [palapag, tindahan, pinto]
+      - type: listen
+        audio: nasa_mall_kami
+        answer_tl: Nasa mall kami
+        extra_words: [ako, tindahan]
+      - type: choice
+        prompt: "'Tindahan' means..."
+        answer: Store
+        distractors: [Ticket, Shopper, Basement]
+        audio: tindahan
+        audio_text: Tindahan.
+      - type: translate
+        prompt_en: The store is big.
+        answer_tl: Malaki ang tindahan.
+        extra_words: [maliit, mall, ito]
+  - id: at-the-mall-2
+    title: Which floor
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: unang palapag, en: first floor }
+          - { tl: ikalawang palapag, en: second floor }
+          - { tl: ikatlong palapag, en: third floor }
+          - { tl: basement, en: basement }
+      - type: choice
+        prompt: "How do you ask which floor the bookstore is on?"
+        answer: Anong palapag po ang bookstore?
+        distractors: [Magkano po ang bookstore?, Sino po ang bookstore?, Kailan po ang bookstore?]
+        audio: anong_palapag_po_ang_bookstore
+        audio_text: Anong palapag po ang bookstore?
+      - type: translate
+        prompt_tl: Nasa unang palapag po ang bangko.
+        answer_en: The bank is on the first floor.
+        extra_words: [second, cinema, outside]
+      - type: translate
+        prompt_en: The food court is on the fourth floor.
+        answer_tl: Nasa ikaapat na palapag ang food court.
+        extra_words: [ikalima, sinehan, bangko]
+      - type: fill_blank
+        sentence: "___ po ang restroom?"
+        translation: "Where is the restroom?"
+        answer: Nasaan
+        options: [Nasaan, Magkano, Bakit]
+        hint: '"Nasaan" asks where something is located.'
+      - type: choice
+        prompt: "'Nasa basement ang parking' means..."
+        answer: The parking is in the basement
+        distractors: [The parking is full, The basement is closed, The parking is upstairs]
+        audio: nasa_basement_ang_parking
+        audio_text: Nasa basement ang parking.
+      - type: listen
+        audio: nasa_ikalawang_palapag_po
+        answer_tl: Nasa ikalawang palapag po
+        extra_words: [unang, sinehan]
+      - type: translate
+        prompt_tl: Umakyat po kayo sa ikatlong palapag.
+        answer_en: Please go up to the third floor.
+        accept: ["Go up to the third floor"]
+        extra_words: [down, second, walk]
+  - id: at-the-mall-3
+    title: Asking for directions inside
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: eskalator, en: escalator }
+          - { tl: elevator, en: elevator }
+          - { tl: tapat, en: across from }
+          - { tl: tabi, en: beside }
+      - type: choice
+        prompt: "'Sa tapat ng sinehan' means..."
+        answer: Across from the cinema
+        distractors: [Beside the cinema, Behind the cinema, Inside the cinema]
+        audio: sa_tapat_ng_sinehan
+        audio_text: Sa tapat ng sinehan.
+      - type: translate
+        prompt_en: The elevator is beside the escalator.
+        answer_tl: Nasa tabi ng eskalator ang elevator.
+        extra_words: [tapat, palapag, malayo]
+      - type: fill_blank
+        sentence: "Nasa ___ ng bangko ang tindahan."
+        translation: "The store is across from the bank."
+        answer: tapat
+        options: [tapat, loob, ilalim]
+      - type: translate
+        prompt_tl: Malapit lang po ito.
+        answer_en: It is just nearby.
+        accept: ["This is just near"]
+        extra_words: [far, expensive, later]
+      - type: choice
+        prompt: "How do you ask someone to point the way?"
+        answer: Paano po pumunta doon?
+        distractors: [Magkano po pumunta doon?, Sino po pumunta doon?, Ilan po pumunta doon?]
+        audio: paano_po_pumunta_doon
+        audio_text: Paano po pumunta doon?
+      - type: listen
+        audio: sakay_po_kayo_ng_elevator
+        answer_tl: Sakay po kayo ng elevator
+        extra_words: [eskalator, akyat]
+      - type: translate
+        prompt_tl: Diretso lang po, nasa kanan.
+        answer_en: Just go straight, it is on the right.
+        extra_words: [left, behind, slowly]
+  - id: at-the-mall-4
+    title: Opening and closing
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: bukas, en: open }
+          - { tl: sarado, en: closed }
+          - { tl: magbubukas, en: will open }
+          - { tl: magsasara, en: will close }
+      - type: choice
+        prompt: "'Sarado na po' means..."
+        answer: It is already closed
+        distractors: [It is still open, It opens at ten, It is very far]
+        audio: sarado_na_po
+        audio_text: Sarado na po.
+      - type: translate
+        prompt_en: What time does the mall open?
+        answer_tl: Anong oras nagbubukas ang mall?
+        extra_words: [nagsasara, magkano, tindahan]
+      - type: translate
+        prompt_tl: Magsasara na po kami sa alas-nuwebe.
+        answer_en: We will close at nine.
+        accept: ["We are closing at nine"]
+        extra_words: [open, eight, tomorrow]
+      - type: fill_blank
+        sentence: "___ pa po ba ang tindahan?"
+        translation: "Is the store still open?"
+        answer: Bukas
+        options: [Bukas, Sarado, Malayo]
+      - type: choice
+        prompt: "How do you say the store is closed on Mondays?"
+        answer: Sarado ang tindahan tuwing Lunes
+        distractors: [Bukas ang tindahan tuwing Lunes, Malapit ang tindahan tuwing Lunes, Mahal ang tindahan tuwing Lunes]
+        audio: sarado_ang_tindahan_tuwing_lunes
+        audio_text: Sarado ang tindahan tuwing Lunes.
+      - type: listen
+        audio: bukas_po_kami_hanggang_alas_diyes
+        answer_tl: Bukas po kami hanggang alas-diyes
+        extra_words: [sarado, alas-otso]
+      - type: translate
+        prompt_tl: Bukas po kami araw-araw.
+        answer_en: We are open every day.
+        extra_words: [closed, Sunday, never]
+  - id: at-the-mall-5
+    title: Putting it together
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: guwardiya, en: security guard }
+          - { tl: bag counter, en: bag counter }
+          - { tl: resibo, en: receipt }
+          - { tl: labasan, en: exit }
+      - type: choice
+        prompt: "'Saan po ang labasan?' means..."
+        answer: Where is the exit?
+        distractors: [Where is the entrance?, Where is the receipt?, Where is the guard?]
+        audio: saan_po_ang_labasan
+        audio_text: Saan po ang labasan?
+      - type: translate
+        prompt_en: I am looking for the restroom.
+        answer_tl: Hinahanap ko po ang restroom.
+        extra_words: [labasan, bangko, bumili]
+      - type: fill_blank
+        sentence: "Ipakita po ninyo ang ___ sa guwardiya."
+        translation: "Please show the receipt to the guard."
+        answer: resibo
+        options: [resibo, bag, pinto]
+      - type: translate
+        prompt_tl: Magkita tayo sa tapat ng sinehan.
+        answer_en: Let's meet in front of the cinema.
+        accept: ["Let us meet across from the cinema"]
+        extra_words: [tomorrow, inside, buy]
+      - type: choice
+        prompt: "Which is the polite way to get a guard's attention?"
+        answer: "Kuya, tanong lang po"
+        distractors: ["Kuya, mahal po", "Kuya, sarado po", "Kuya, bili po"]
+        audio: kuya_tanong_lang_po
+        audio_text: Kuya, tanong lang po.
+      - type: listen
+        audio: nasa_labasan_na_ako
+        answer_tl: Nasa labasan na ako
+        extra_words: [sinehan, pupunta]
+      - type: translate
+        prompt_tl: Ang dami ng tao ngayon.
+        answer_en: There are so many people today.
+        accept: ["It is so crowded today"]
+        extra_words: [few, quiet, store]
+  - id: at-the-mall-6
+    title: Meeting a friend
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "A friend texts 'Nasaan ka na?' You are already inside. Reply:"
+        answer: Nasa loob na ako ng mall
+        distractors: [Sarado na ang mall, Malayo pa ang mall, Wala akong mall]
+        audio: nasa_loob_na_ako_ng_mall
+        audio_text: Nasa loob na ako ng mall.
+      - type: translate
+        prompt_en: I will wait for you at the entrance.
+        answer_tl: Hihintayin kita sa pasukan.
+        extra_words: [labasan, bukas, mamaya]
+      - type: match
+        pairs:
+          - { tl: pasukan, en: entrance }
+          - { tl: hintayin, en: to wait for }
+          - { tl: mamaya, en: later }
+          - { tl: sandali lang, en: just a moment }
+      - type: translate
+        prompt_tl: Nandito na ako sa ikalawang palapag.
+        answer_en: I am already here on the second floor.
+        extra_words: [third, waiting, outside]
+      - type: fill_blank
+        sentence: "___ lang po, papunta na ako."
+        translation: "Just a moment, I am on my way."
+        answer: Sandali
+        options: [Sandali, Sarado, Malapit]
+      - type: choice
+        prompt: "'Papunta na ako' means..."
+        answer: I am on my way
+        distractors: [I already left, I am not going, I am waiting here]
+        audio: papunta_na_ako
+        audio_text: Papunta na ako.
+      - type: listen
+        audio: magkita_tayo_sa_food_court
+        answer_tl: Magkita tayo sa food court
+        extra_words: [sinehan, mamaya]
+      - type: translate
+        prompt_en: Let's go around first.
+        answer_tl: Maglibot muna tayo.
+        extra_words: [umuwi, kumain, mamaya]

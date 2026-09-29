@@ -1,0 +1,413 @@
+# Generated from 267-repair-shop.yaml. Review pass 8 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: repair-shop-review-08
+title: At the repair shop - Review 8
+section: out-and-about
+description: "Review at the repair shop. Recommended interval: three months later."
+tip: Answer from memory before using choices or hints. This long-term retention pass changes the exercise
+  order between reviews.
+lessons:
+  - id: repair-shop-2-review-08
+    title: What is wrong with it - Long-term retention
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: hindi umaandar
+            en: not working
+          - tl: nahulog
+            en: dropped
+          - tl: basag
+            en: cracked
+          - tl: baterya
+            en: battery
+      - type: translate
+        prompt_en: There is a strange sound.
+        answer_tl: May kakaibang tunog po.
+        extra_words:
+          - amoy
+          - sira
+          - mainit
+      - audio: basag_po_ang_screen_nahulog_kasi
+        type: listen
+        answer_tl: Basag po ang screen nahulog kasi
+        extra_words:
+          - baterya
+          - sira
+      - audio: ayaw_pong_mag_on
+        audio_text: Ayaw pong mag-on.
+        type: choice
+        prompt: How do you say it will not turn on?
+        answer: Ayaw pong mag-on
+        distractors:
+          - Ayaw pong mag-off
+          - Mabilis pong mag-on
+          - Bago pa po ito
+      - type: translate
+        prompt_tl: Minsan po umaandar, minsan hindi.
+        answer_en: Sometimes it works, sometimes it does not.
+        extra_words:
+          - always
+          - never
+          - tomorrow
+      - type: fill_blank
+        sentence: ___ po ito kahapon sa hagdan.
+        translation: It fell down the stairs yesterday.
+        answer: Nahulog
+        options:
+          - Nahulog
+          - Nawala
+          - Nabili
+      - type: translate
+        prompt_en: The battery drains quickly.
+        answer_tl: Mabilis pong maubos ang baterya.
+        extra_words:
+          - screen
+          - sira
+          - mamaya
+      - audio: basag_po_ang_screen
+        audio_text: Basag po ang screen.
+        type: choice
+        prompt: "'Basag po ang screen' means..."
+        answer: The screen is cracked
+        distractors:
+          - The screen is dark
+          - The screen is small
+          - The screen is new
+  - id: repair-shop-3-review-08
+    title: Estimates - Long-term retention
+    xp: 10
+    exercises:
+      - audio: magkano_po_kaya_ang_ayos
+        audio_text: Magkano po kaya ang ayos?
+        type: choice
+        prompt: How do you ask roughly how much a repair will cost?
+        answer: Magkano po kaya ang ayos?
+        distractors:
+          - Kailan po kaya ang ayos?
+          - Sino po kaya ang aayos?
+          - Saan po kaya ang ayos?
+      - type: match
+        pairs:
+          - tl: tantiya
+            en: estimate
+          - tl: piyesa
+            en: spare part
+          - tl: bayad sa serbisyo
+            en: labor fee
+          - tl: mahal
+            en: expensive
+      - type: translate
+        prompt_en: Please tell me before you start.
+        answer_tl: Sabihin po ninyo sa akin bago magsimula.
+        extra_words:
+          - tapos
+          - bayad
+          - mamaya
+      - audio: tingnan_muna_po_namin
+        type: listen
+        answer_tl: Tingnan muna po namin
+        extra_words:
+          - presyo
+          - tantiya
+      - audio: mas_mura_pa_po_ang_bumili_ng_bago
+        audio_text: Mas mura pa po ang bumili ng bago.
+        type: choice
+        prompt: "'Mas mura pa po ang bumili ng bago' means..."
+        answer: Buying a new one is cheaper
+        distractors:
+          - The repair is cheap
+          - The part is out of stock
+          - We can fix it today
+      - type: fill_blank
+        sentence: Hiwalay po ang bayad sa ___.
+        translation: The labor fee is separate.
+        answer: serbisyo
+        options:
+          - serbisyo
+          - piyesa
+          - resibo
+      - type: translate
+        prompt_en: How much is the spare part?
+        answer_tl: Magkano po ang piyesa?
+        extra_words:
+          - serbisyo
+          - kailan
+          - saan
+      - type: translate
+        prompt_tl: Tingnan muna po namin, tapos sasabihin ang presyo.
+        answer_en: Let us look at it first, then we will tell you the price.
+        extra_words:
+          - tomorrow
+          - refund
+          - free
+  - id: repair-shop-4-review-08
+    title: Parts and time - Long-term retention
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: How long will the repair take?
+        answer_tl: Gaano po katagal ang pag-aayos?
+        extra_words:
+          - magkano
+          - saan
+          - sino
+      - audio: wala_po_sa_stock_ang_piyesa
+        audio_text: Wala po sa stock ang piyesa.
+        type: choice
+        prompt: "'Wala po sa stock ang piyesa' means..."
+        answer: The part is out of stock
+        distractors:
+          - The part is expensive
+          - The part is broken
+          - The part is included
+      - type: match
+        pairs:
+          - tl: wala sa stock
+            en: out of stock
+          - tl: oorderin
+            en: will be ordered
+          - tl: isang linggo
+            en: one week
+          - tl: mabilis
+            en: quick
+      - type: translate
+        prompt_en: I need it before Monday.
+        answer_tl: Kailangan ko po ito bago mag-Lunes.
+        extra_words:
+          - Sabado
+          - mamaya
+          - mura
+      - audio: isang_linggo_po_ang_hintay
+        type: listen
+        answer_tl: Isang linggo po ang hintay
+        extra_words:
+          - mabilis
+          - piyesa
+      - audio: meron_po_bang_mas_mabilis_na_paraan
+        audio_text: Meron po bang mas mabilis na paraan?
+        type: choice
+        prompt: How do you ask if there is a faster option?
+        answer: Meron po bang mas mabilis na paraan?
+        distractors:
+          - Meron po bang mas mahal na paraan?
+          - Meron po bang mas malayong paraan?
+          - Meron po bang mas luma?
+      - type: translate
+        prompt_tl: Mamayang hapon po pwede na.
+        answer_en: It can be done this afternoon.
+        extra_words:
+          - tomorrow
+          - never
+          - week
+      - type: fill_blank
+        sentence: Oorderin po namin, ___ ang hintay.
+        translation: We will order it, the wait is one week.
+        answer: isang linggo
+        options:
+          - isang linggo
+          - isang minuto
+          - isang taon
+  - id: repair-shop-5-review-08
+    title: Warranty and collecting - Long-term retention
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Can we test it first?
+        answer_tl: Pwede po bang subukan muna?
+        extra_words:
+          - bayaran
+          - kunin
+          - mamaya
+      - type: translate
+        prompt_tl: Isang buwang garantiya po ang binibigay namin.
+        answer_en: We give a one-month guarantee.
+        extra_words:
+          - year
+          - week
+          - none
+      - audio: may_warranty_po_ba_ang_ayos
+        audio_text: May warranty po ba ang ayos?
+        type: choice
+        prompt: "'May warranty po ba ang ayos?' asks..."
+        answer: Does the repair come with a warranty?
+        distractors:
+          - Is the repair expensive?
+          - Is the repair finished?
+          - Is the part original?
+      - type: match
+        pairs:
+          - tl: warranty
+            en: warranty
+          - tl: garantiya
+            en: guarantee
+          - tl: subukan
+            en: to test
+          - tl: kunin
+            en: to collect
+      - type: translate
+        prompt_en: It works well now, thank you.
+        answer_tl: Maayos na po ito, salamat.
+        extra_words:
+          - sira
+          - mamaya
+          - bayad
+      - audio: pwede_po_bang_subukan_muna
+        type: listen
+        answer_tl: Pwede po bang subukan muna
+        extra_words:
+          - kunin
+          - warranty
+      - audio: kung_sira_ulit_ibalik_po_ninyo
+        audio_text: Kung sira ulit, ibalik po ninyo.
+        type: choice
+        prompt: "'Kung sira ulit, ibalik po ninyo' means..."
+        answer: If it breaks again, bring it back
+        distractors:
+          - If it breaks again, buy a new one
+          - If you like it, tell your friends
+          - If it works, pay us later
+      - type: fill_blank
+        sentence: Dalhin po ninyo ang ___ kapag kukunin.
+        translation: Bring the receipt when you collect it.
+        answer: resibo
+        options:
+          - resibo
+          - piyesa
+          - baterya
+  - id: repair-shop-6-review-08
+    title: A full repair - Long-term retention
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Kailangan pong ___ ang motor bago ayusin.
+        translation: The motor needs to be cleaned before repairing.
+        answer: linisin
+        options:
+          - linisin
+          - bilhin
+          - itapon
+      - type: translate
+        prompt_tl: Kable lang po ang sira, mura lang ang ayos.
+        answer_en: Only the cable is broken, the repair is cheap.
+        extra_words:
+          - motor
+          - expensive
+          - week
+      - type: match
+        pairs:
+          - tl: electric fan
+            en: electric fan
+          - tl: kable
+            en: cable
+          - tl: motor
+            en: motor
+          - tl: linisin
+            en: to clean
+      - type: translate
+        prompt_en: How much will it cost in total?
+        answer_tl: Magkano po lahat kasama ang piyesa?
+        extra_words:
+          - kailan
+          - saan
+          - bukas
+      - audio: ayaw_pong_mag_on_ng_electric_fan_ko
+        audio_text: Ayaw pong mag-on ng electric fan ko.
+        type: choice
+        prompt: "Your electric fan will not turn on. Describe the problem:"
+        answer: Ayaw pong mag-on ng electric fan ko
+        distractors:
+          - Bago po ang electric fan ko
+          - Mahal po ang electric fan ko
+          - Nawala po ang electric fan ko
+      - type: translate
+        prompt_en: Thank you, you fixed it quickly.
+        answer_tl: Salamat po, mabilis ninyong naayos.
+        extra_words:
+          - matagal
+          - sira
+          - bayad
+      - audio: kable_lang_po_ang_sira
+        type: listen
+        answer_tl: Kable lang po ang sira
+        extra_words:
+          - motor
+          - linisin
+      - audio: bukas_na_po_ninyo_kunin_tapos_na
+        audio_text: Bukas na po ninyo kunin, tapos na.
+        type: choice
+        prompt: "'Bukas na po ninyo kunin, tapos na' means..."
+        answer: Collect it tomorrow, it is done
+        distractors:
+          - Collect it next week, it is not done
+          - Come back later, we are closed
+          - Pay tomorrow, we will start today
+  - id: repair-shop-1-review-08
+    title: Broken things - Long-term retention
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Can you repair this?
+        answer_tl: Kaya po ba ninyong ayusin ito?
+        extra_words:
+          - bilhin
+          - itapon
+          - mamaya
+      - audio: nabasa_po_ito
+        audio_text: Nabasa po ito.
+        type: choice
+        prompt: "'Nabasa po ito' means..."
+        answer: It got wet
+        distractors:
+          - It got dropped
+          - It got stolen
+          - It got old
+      - audio: sira_po_ang_relo_ko
+        type: listen
+        answer_tl: Sira po ang relo ko
+        extra_words:
+          - cellphone
+          - ayusin
+      - type: fill_blank
+        sentence: ___ po ang zipper ng bag ko.
+        translation: The zipper of my bag is broken.
+        answer: Sira
+        options:
+          - Sira
+          - Bago
+          - Mahal
+      - type: translate
+        prompt_tl: Hindi po umaandar ang relo ko.
+        answer_en: My watch is not running.
+        extra_words:
+          - expensive
+          - lost
+          - new
+      - audio: ayusin
+        audio_text: Ayusin.
+        type: choice
+        prompt: "'Ayusin' means..."
+        answer: To repair
+        distractors:
+          - To replace
+          - To throw away
+          - To buy
+      - audio: sira_po_ang_cellphone_ko
+        audio_text: Sira po ang cellphone ko.
+        type: choice
+        prompt: "'Sira po ang cellphone ko' means..."
+        answer: My phone is broken
+        distractors:
+          - My phone is new
+          - My phone is lost
+          - My phone is charging
+      - type: match
+        pairs:
+          - tl: sira
+            en: broken
+          - tl: ayusin
+            en: to repair
+          - tl: relo
+            en: watch
+          - tl: cellphone
+            en: mobile phone

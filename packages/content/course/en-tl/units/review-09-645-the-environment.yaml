@@ -1,0 +1,447 @@
+# Generated from 645-the-environment.yaml. Review pass 9 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: the-environment-review-09
+title: The environment - Review 9
+section: fluency
+description: "Review the environment. Recommended interval: at the mastery checkpoint."
+tip: Answer from memory before using choices or hints. This mastery check pass changes the exercise order
+  between reviews.
+lessons:
+  - id: the-environment-2-review-09
+    title: Panahon at bagyo - Mastery check
+    xp: 10
+    exercises:
+      - audio: tatlong_beses_kaming_binaha_ngayong_taon_dati_isang
+        type: translate
+        prompt_tl: Tatlong beses kaming binaha ngayong taon, dati isang beses lang.
+        answer_en: We flooded three times this year, it used to be just once.
+        accept:
+          - We've been flooded three times this year; before it was only once
+        extra_words:
+          - never
+          - cheaper
+          - refused
+      - type: fill_blank
+        sentence: Sobrang ___ ngayong Abril, hindi ko na kayang lumabas sa tanghali.
+        translation: It's extremely hot this April, I can't go out at noon anymore.
+        answer: init
+        options:
+          - init
+          - lamig
+          - ulan
+      - type: translate
+        prompt_en: The rains come later every year now.
+        answer_tl: Mas huli na ang dating ng ulan taon-taon ngayon.
+        extra_words:
+          - maaga
+          - mahal
+          - bukas
+        grading:
+          hyphens: true
+      - audio: tatlong_beses_kaming_binaha_ngayong_taon
+        type: listen
+        answer_tl: Tatlong beses kaming binaha ngayong taon
+        extra_words:
+          - bagyo
+          - tagtuyot
+      - audio: signal_number_tatlo
+        audio_text: Signal number tatlo
+        type: choice
+        prompt: "'Signal number tatlo' in a forecast tells you..."
+        answer: How strong the typhoon warning is
+        distractors:
+          - How much rain fell
+          - How far the storm is
+          - How long the flood lasts
+      - audio: hanggang_tuhod_ang_baha_sa_kalye_namin
+        type: fill_blank
+        sentence: Hanggang tuhod ang ___ sa kalye namin kagabi.
+        translation: The flood was knee-deep on our street last night.
+        answer: baha
+        options:
+          - baha
+          - bahay
+          - bata
+      - audio: mas_malakas_na_ang_mga_bagyo_ngayon
+        audio_text: Mas malakas na ang mga bagyo ngayon kaysa noong bata ako.
+        type: choice
+        prompt: Which sentence reports a worsening pattern, not one event?
+        answer: Mas malakas na ang mga bagyo ngayon kaysa noong bata ako.
+        distractors:
+          - May bagyo bukas.
+          - Umulan kahapon.
+          - Mainit ngayon.
+      - type: match
+        pairs:
+          - tl: bagyo
+            en: typhoon
+          - tl: baha
+            en: flood
+          - tl: tagtuyot
+            en: drought
+          - tl: init
+            en: heat
+  - id: the-environment-1-review-09
+    title: Kalikasan at kapaligiran - Mastery check
+    xp: 10
+    exercises:
+      - audio: kapaligiran
+        audio_text: Kapaligiran
+        type: choice
+        prompt: Which word means the environment immediately around you?
+        answer: Kapaligiran
+        distractors:
+          - Kalikasan
+          - Kalendaryo
+          - Kapatid
+      - audio: malinis_ang_kapaligiran_namin_dahil_may_lingguhang_paglilinis
+        type: translate
+        prompt_tl: Malinis ang kapaligiran namin dahil may lingguhang paglilinis ang barangay.
+        answer_en: Our surroundings are clean because the barangay has a weekly cleanup.
+        accept:
+          - Our area is clean thanks to the barangay's weekly cleanup
+        extra_words:
+          - dirty
+          - cheaper
+          - tomorrow
+      - type: fill_blank
+        sentence: Maraming ___ sa kanal, kaya bumabaha agad.
+        translation: There's a lot of garbage in the canal, so it floods quickly.
+        answer: basura
+        options:
+          - basura
+          - bulaklak
+          - bituin
+      - type: translate
+        prompt_en: Air pollution is worse near the highway.
+        answer_tl: Mas malala ang polusyon sa hangin malapit sa highway.
+        extra_words:
+          - malinis
+          - mahal
+          - bukas
+      - audio: malinis_ang_kapaligiran_namin
+        type: listen
+        answer_tl: Malinis ang kapaligiran namin
+        extra_words:
+          - basura
+          - polusyon
+      - audio: sayang_naman_ang_tubig
+        audio_text: Sayang naman ang tubig.
+        type: choice
+        prompt: "'Sayang naman ang tubig' expresses..."
+        answer: Regret that water is being wasted
+        distractors:
+          - That water is expensive
+          - That there is no water
+          - That the water is dirty
+      - audio: dapat_nating_alagaan_ang_kalikasan
+        type: fill_blank
+        sentence: Dapat nating alagaan ang ___ para sa susunod na henerasyon.
+        translation: We should take care of nature for the next generation.
+        answer: kalikasan
+        options:
+          - kalikasan
+          - kalesa
+          - kalyehon
+      - type: match
+        pairs:
+          - tl: kalikasan
+            en: nature
+          - tl: kapaligiran
+            en: the surrounding environment
+          - tl: basura
+            en: garbage
+          - tl: polusyon
+            en: pollution
+  - id: the-environment-6-review-09
+    title: Usapang klima - Mastery check
+    xp: 10
+    exercises:
+      - audio: simulan_natin_sa_maliit_sa_barangay_natin_muna
+        audio_text: Simulan natin sa maliit — sa barangay natin muna.
+        type: choice
+        prompt: Which closing invites action rather than despair?
+        answer: Simulan natin sa maliit — sa barangay natin muna.
+        distractors:
+          - Wala nang pag-asa.
+          - Huli na ang lahat.
+          - Hayaan na natin.
+      - audio: mahirap_tanggihan_ang_mga_nakikita_natin
+        type: fill_blank
+        sentence: Mahirap ___ ang mga nakikita natin sa paligid.
+        translation: It's hard to deny what we see around us.
+        answer: tanggihan
+        options:
+          - tanggihan
+          - tanggapin
+          - tandaan
+      - audio: sa_amin_tatlong_bagyo_na_ngayong_taon
+        audio_text: Sa amin, tatlong bagyo na ngayong taon — hindi ko alam kung ano pa ang tawag doon.
+        type: choice
+        prompt: Someone says climate change isn't real. Which reply is grounded and calm?
+        answer: Sa amin, tatlong bagyo na ngayong taon — hindi ko alam kung ano pa ang tawag doon.
+        distractors:
+          - Tanga ka ba?
+          - Basta, totoo iyon.
+          - Ayoko nang makipag-usap.
+      - type: match
+        pairs:
+          - tl: pagbabago ng klima
+            en: climate change
+          - tl: nararanasan namin
+            en: we're experiencing it
+          - tl: mahirap tanggihan
+            en: hard to deny
+          - tl: ano ang magagawa natin
+            en: what can we do
+      - audio: nararanasan_na_namin_ito_kaya_mahirap_tanggihan_ang
+        type: translate
+        prompt_tl: Nararanasan na namin ito, kaya mahirap tanggihan ang pagbabago ng klima.
+        answer_en: We're already living through it, so climate change is hard to deny.
+        accept:
+          - We experience it ourselves, which makes climate change hard to deny
+        extra_words:
+          - never
+          - cheaper
+          - angry
+      - type: fill_blank
+        sentence: Ano ba ang ___ natin bilang ordinaryong tao?
+        translation: What can we actually do as ordinary people?
+        answer: magagawa
+        options:
+          - magagawa
+          - makakain
+          - matutulog
+      - type: translate
+        prompt_en: Small changes add up if enough people make them.
+        answer_tl: Nagiging malaki ang maliliit na pagbabago kung marami ang gumagawa nito.
+        extra_words:
+          - walang
+          - mahal
+          - bukas
+      - audio: nararanasan_na_namin_ito
+        type: listen
+        answer_tl: Nararanasan na namin ito
+        extra_words:
+          - klima
+          - magagawa
+  - id: the-environment-5-review-09
+    title: Sino ang may pananagutan - Mastery check
+    xp: 10
+    exercises:
+      - audio: hindi_sapat_ang_paghihiwalay_ng_basura
+        type: listen
+        answer_tl: Hindi sapat ang paghihiwalay ng basura
+        extra_words:
+          - pananagutan
+          - gobyerno
+      - audio: bahala_na_si_batman
+        audio_text: Bahala na si Batman.
+        type: choice
+        prompt: "'Bahala na si Batman' as a response to a problem means..."
+        answer: Leaving it to someone else to fix
+        distractors:
+          - Taking charge yourself
+          - Calling the police
+          - Making a plan
+      - audio: may_pananagutan_ang_bawat_isa_sa_atin
+        type: fill_blank
+        sentence: May ___ ang bawat isa sa atin sa kapaligiran.
+        translation: Each of us has a responsibility to the environment.
+        answer: pananagutan
+        options:
+          - pananagutan
+          - pananghalian
+          - pananamit
+      - type: match
+        pairs:
+          - tl: pananagutan
+            en: responsibility
+          - tl: kompanya
+            en: company
+          - tl: gobyerno
+            en: government
+          - tl: mamamayan
+            en: citizen
+      - audio: mahalaga_ang_gawain_ng_bawat_mamamayan
+        type: translate
+        prompt_tl: Mahalaga ang gawain ng bawat mamamayan, pero mas malaki ang pananagutan ng malalaking kompanya.
+        answer_en: Each citizen's effort matters, but big companies carry more responsibility.
+        accept:
+          - Individual action counts, though large companies bear more responsibility
+        extra_words:
+          - nobody
+          - cheaper
+          - tomorrow
+      - audio: hindi_sapat_ang_paghihiwalay_ng_basura_kung_tuloy
+        audio_text: Hindi sapat ang paghihiwalay ng basura kung tuloy pa rin ang paggawa ng sachet.
+        type: choice
+        prompt: Which argument avoids blaming only individuals?
+        answer: Hindi sapat ang paghihiwalay ng basura kung tuloy pa rin ang paggawa ng sachet.
+        distractors:
+          - Kasalanan ng tao ang basura.
+          - Tamad lang ang mga tao.
+          - Wala akong pakialam.
+      - type: fill_blank
+        sentence: Ang ___ ang dapat magpatupad ng batas sa polusyon.
+        translation: The government should enforce the pollution law.
+        answer: gobyerno
+        options:
+          - gobyerno
+          - gabi
+          - gulay
+      - type: translate
+        prompt_en: Everyone has a part in this, big and small.
+        answer_tl: May bahagi ang lahat dito, malaki man o maliit.
+        extra_words:
+          - wala
+          - mahal
+          - bukas
+  - id: the-environment-4-review-09
+    title: Enerhiya at tubig - Mastery check
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Turn off the lights when you leave the room.
+        answer_tl: Patayin mo ang ilaw kapag lalabas ka ng kuwarto.
+        extra_words:
+          - buksan
+          - mahal
+          - bukas
+      - audio: may_kakulangan_sa_tubig_tuwing_tag_init
+        type: listen
+        answer_tl: May kakulangan sa tubig tuwing tag-init
+        accept:
+          - May kakulangan sa tubig tuwing tag init
+        extra_words:
+          - kuryente
+          - magtipid
+        grading:
+          hyphens: true
+      - audio: nagtitipid_kami_sa_kuryente
+        audio_text: Nagtitipid kami sa kuryente.
+        type: choice
+        prompt: "'Nagtitipid kami sa kuryente' means..."
+        answer: We're cutting back on electricity
+        distractors:
+          - We have no electricity
+          - We sell electricity
+          - Electricity is free
+      - audio: kailangan_nating_magtipid_ng_tubig
+        type: fill_blank
+        sentence: Kailangan nating ___ ng tubig lalo na sa tag-init.
+        translation: We need to conserve water especially in summer.
+        answer: magtipid
+        options:
+          - magtipid
+          - magluto
+          - maglaro
+      - audio: pinapatay_namin_ang_aircon_tuwing_hapon
+        audio_text: Pinapatay namin ang aircon tuwing hapon at binubuksan ang bintana.
+        type: choice
+        prompt: Which is a practical saving measure, not a slogan?
+        answer: Pinapatay namin ang aircon tuwing hapon at binubuksan ang bintana.
+        distractors:
+          - Dapat magtipid tayo.
+          - Mahal ang kuryente.
+          - Ganoon talaga.
+      - type: match
+        pairs:
+          - tl: kuryente
+            en: electricity
+          - tl: magtipid
+            en: to conserve
+          - tl: solar
+            en: solar
+          - tl: kakulangan sa tubig
+            en: water shortage
+      - audio: may_kakulangan_sa_tubig_tuwing_tag_init_sa
+        type: translate
+        prompt_tl: May kakulangan sa tubig tuwing tag-init sa amin, kaya nag-iimbak kami.
+        answer_en: There's a water shortage every summer where we live, so we store water.
+        accept:
+          - We get water shortages each summer, so we stock up
+        extra_words:
+          - flooding
+          - cheaper
+          - refused
+      - type: fill_blank
+        sentence: Naglagay kami ng ___ na panel sa bubong noong isang taon.
+        translation: We put solar panels on the roof last year.
+        answer: solar
+        options:
+          - solar
+          - salamin
+          - sabon
+  - id: the-environment-3-review-09
+    title: Basura at plastik - Mastery check
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: "May ___ ng basura sa amin: bote, papel, at nabubulok."
+        translation: "We have waste segregation at home: bottles, paper, and compostables."
+        answer: paghihiwalay
+        options:
+          - paghihiwalay
+          - pagluluto
+          - paglalaba
+      - type: translate
+        prompt_en: Don't throw that in the canal.
+        answer_tl: Huwag mong itapon iyan sa kanal.
+        extra_words:
+          - kunin
+          - mahal
+          - bukas
+      - audio: nagdadala_na_ako_ng_sariling_bag
+        type: listen
+        answer_tl: Nagdadala na ako ng sariling bag
+        extra_words:
+          - plastik
+          - itapon
+      - audio: maraming_basura_ang_sachet
+        audio_text: Maraming basura ang sachet.
+        type: choice
+        prompt: "'Sachet economy' is criticised because..."
+        answer: Small packets create huge plastic waste
+        distractors:
+          - Sachets are expensive to make
+          - Sachets are hard to find
+          - Sachets are imported
+      - audio: pwede_pa_itong_gamitin_ulit
+        type: fill_blank
+        sentence: Pwede pa itong ___ ulit, huwag mo munang itapon.
+        translation: This can still be used again, don't throw it out yet.
+        answer: gamitin
+        options:
+          - gamitin
+          - tapunan
+          - sunugin
+      - type: match
+        pairs:
+          - tl: plastik
+            en: plastic
+          - tl: itapon
+            en: to throw away
+          - tl: gamitin ulit
+            en: to reuse
+          - tl: paghihiwalay ng basura
+            en: waste segregation
+      - audio: nagdadala_na_ako_ng_sariling_bag_tuwing_namamalengke
+        audio_text: Nagdadala na ako ng sariling bag tuwing namamalengke.
+        type: choice
+        prompt: Which sentence describes a concrete habit change?
+        answer: Nagdadala na ako ng sariling bag tuwing namamalengke.
+        distractors:
+          - Masama ang plastik.
+          - Dapat may gawin tayo.
+          - Marami ang basura.
+      - audio: hindi_lahat_ng_plastik_ay_pwedeng_gamiting_muli
+        type: translate
+        prompt_tl: Hindi lahat ng plastik ay pwedeng gamiting muli, kaya mas mabuting bawasan.
+        answer_en: Not all plastic can be reused, so it's better to use less.
+        accept:
+          - Not every plastic is reusable, so cutting down is better
+        extra_words:
+          - more
+          - cheaper
+          - tomorrow

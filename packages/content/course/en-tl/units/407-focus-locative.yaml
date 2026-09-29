@@ -1,0 +1,286 @@
+id: focus-locative
+title: Locative focus
+section: grammar-core
+description: Use -an verbs to put the place, the source, or the person reached in the focused slot.
+tip: >-
+  Locative focus uses the -an ending and puts the place or the person on the
+  receiving end into the "ang" slot. "Nilinisan ko ang mesa" is "I cleaned the
+  table" — the table is the surface the cleaning landed on. The same pattern
+  reaches people: "Tinawagan ko si Ana" means "I called Ana", and "Binigyan ko
+  siya ng pera" means "I gave him money".
+lessons:
+  - id: focus-locative-1
+    title: The -an ending
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: linisan, en: clean (a surface) }
+          - { tl: tawagan, en: call (a person) }
+          - { tl: bigyan, en: give (a recipient) }
+          - { tl: puntahan, en: go to (a place) }
+      - type: choice
+        prompt: "'Nilinisan ko ang mesa.' What is focused?"
+        answer: the table, the thing cleaned on
+        distractors: ["ko, the cleaner", "the rag", "the room"]
+        hint: The -an ending points at the place or surface.
+      - type: translate
+        prompt_tl: Tinawagan ko si Ana kagabi.
+        answer_en: I called Ana last night.
+        extra_words: ["wrote", "tomorrow", "teacher"]
+        audio: tinawagan_ko_si_ana_kagabi
+      - type: fill_blank
+        sentence: "Hinugasan ko ___ mga plato."
+        translation: "I washed the plates."
+        answer: ang
+        options: ["ang", "ng", "sa"]
+        grading: { ng_nang: true }
+      - type: translate
+        prompt_en: I cleaned the room.
+        answer_tl: Nilinisan ko ang kwarto.
+        extra_words: ["ako", "ng", "mesa"]
+        grading: { ng_nang: true }
+      - type: listen
+        audio: tinawagan_ko_si_ana_kagabi
+        answer_tl: Tinawagan ko si Ana kagabi
+        extra_words: ["bukas", "guro"]
+      - type: choice
+        prompt: "Which verb is locative focus?"
+        answer: puntahan
+        distractors: ["pumunta", "magpunta", "ipunta"]
+      - type: fill_blank
+        sentence: "Pupuntahan ___ ang lola ko sa Linggo."
+        translation: "I will visit my grandmother on Sunday."
+        answer: ko
+        options: ["ko", "ako", "akin"]
+        grading: { ng_nang: true }
+  - id: focus-locative-2
+    title: People as the goal
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Binigyan ko siya ng pera.' Who received the money?"
+        answer: siya, him or her
+        distractors: ["I did", "the money", "nobody"]
+        audio: binigyan_ko_siya_ng_pera
+        audio_text: Binigyan ko siya ng pera.
+        hint: In -an focus the recipient is the "ang" phrase, so it uses "siya".
+      - type: match
+        pairs:
+          - { tl: Binigyan ko siya., en: I gave him something. }
+          - { tl: Tinulungan ko siya., en: I helped him. }
+          - { tl: Sinagot ko siya., en: I answered him. }
+          - { tl: Sinundan ko siya., en: I followed him. }
+      - type: translate
+        prompt_tl: Tinulungan ni Ben ang kapitbahay namin.
+        answer_en: Ben helped our neighbor.
+        extra_words: ["called", "teacher", "tomorrow"]
+        audio: tinulungan_ni_ben_ang_kapitbahay
+      - type: fill_blank
+        sentence: "Binigyan ___ ng regalo ang mga bata."
+        translation: "We gave the children a gift."
+        answer: namin
+        options: ["namin", "kami", "amin"]
+        grading: { ng_nang: true }
+      - type: translate
+        prompt_en: I texted my friend.
+        answer_tl: Tinext ko ang kaibigan ko.
+        extra_words: ["ako", "ng", "guro"]
+        grading: { ng_nang: true }
+        hint: '"Tinext" is everyday Manila Taglish and sounds normal in speech.'
+      - type: listen
+        audio: binigyan_ko_siya_ng_pera
+        answer_tl: Binigyan ko siya ng pera
+        extra_words: ["pagkain", "tinulungan"]
+        grading: { ng_nang: true }
+      - type: choice
+        prompt: "Which is correct?"
+        answer: Tinawagan ko si Ana.
+        distractors: ["Tinawagan ko kay Ana.", "Tinawagan ako si Ana.", "Tumawag ko si Ana."]
+      - type: choice
+        prompt: "'Sinagot' and 'sinagutan' differ how?"
+        answer: sinagot answers the question, sinagutan answers the person
+        distractors: ["they are identical", "one is future", "one is polite"]
+  - id: focus-locative-3
+    title: Places you act on
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: Pinuntahan ko ang tindahan., en: I went to the store. }
+          - { tl: Nilinisan ko ang banyo., en: I cleaned the bathroom. }
+          - { tl: Inayusan ko ang kama., en: I fixed up the bed. }
+          - { tl: Binuksan ko ang pinto., en: I opened the door. }
+      - type: choice
+        prompt: "Which sentence puts the store in focus?"
+        answer: Pinuntahan namin ang tindahan.
+        distractors: ["Pumunta kami sa tindahan.", "Nasa tindahan kami.", "Tindahan iyon."]
+      - type: translate
+        prompt_tl: Pinuntahan ko ang bagong kainan sa kanto.
+        answer_en: I went to the new eatery on the corner.
+        extra_words: ["store", "bought", "tomorrow"]
+        audio: pinuntahan_ko_ang_bagong_kainan_sa_kanto
+      - type: fill_blank
+        sentence: "Nilinisan ni Nanay ___ kusina kaninang umaga."
+        translation: "Mom cleaned the kitchen this morning."
+        answer: ang
+        options: ["ang", "ng", "sa"]
+        grading: { ng_nang: true }
+      - type: translate
+        prompt_en: We will go to the market later.
+        answer_tl: Pupuntahan namin ang palengke mamaya.
+        extra_words: ["kami", "sa", "kahapon"]
+        grading: { ng_nang: true }
+      - type: listen
+        audio: pinuntahan_ko_ang_bagong_kainan
+        answer_tl: Pinuntahan ko ang bagong kainan
+        extra_words: ["tindahan", "bukas"]
+      - type: choice
+        prompt: "'Pumunta ako sa tindahan' vs 'Pinuntahan ko ang tindahan' — the difference is..."
+        answer: the second treats the store as the point of the sentence
+        distractors: ["the first is past, the second is future", "no difference at all", "the second is impolite"]
+      - type: fill_blank
+        sentence: "Binuksan ko ___ bintana dahil mainit."
+        translation: "I opened the window because it was hot."
+        answer: ang
+        options: ["ang", "ng", "sa"]
+        grading: { ng_nang: true }
+  - id: focus-locative-4
+    title: Sources and things taken from
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Kinuhanan ko siya ng libro' means..."
+        answer: I took a book from him
+        distractors: ["I gave him a book", "I bought him a book", "I read him a book"]
+        hint: The -an form can mark the source as well as the goal.
+      - type: match
+        pairs:
+          - { tl: kinuhanan, en: taken from }
+          - { tl: hiniraman, en: borrowed from }
+          - { tl: binilhan, en: bought from }
+          - { tl: tinanggalan, en: had something removed }
+      - type: translate
+        prompt_tl: Hiniraman ko si Ben ng payong.
+        answer_en: I borrowed an umbrella from Ben.
+        extra_words: ["gave", "bag", "teacher"]
+        audio: hiniraman_ko_si_ben_ng_payong
+        grading: { ng_nang: true }
+      - type: fill_blank
+        sentence: "Binilhan ko ___ tindera ng mangga."
+        translation: "I bought mangoes from the vendor."
+        answer: ang
+        options: ["ang", "ng", "sa"]
+        grading: { ng_nang: true }
+      - type: translate
+        prompt_en: We borrowed money from my uncle.
+        answer_tl: Hiniraman namin ng pera ang tito ko.
+        extra_words: ["kami", "sa", "tinapay"]
+        grading: { ng_nang: true }
+      - type: listen
+        audio: hiniraman_ko_si_ben_ng_payong
+        answer_tl: Hiniraman ko si Ben ng payong
+        extra_words: ["libro", "binigyan"]
+        grading: { ng_nang: true }
+      - type: choice
+        prompt: "Which pair is opposite in direction?"
+        answer: binigyan / kinuhanan
+        distractors: ["binigyan / binigyan", "tinawagan / tinawagan", "nilinisan / linisan"]
+      - type: fill_blank
+        sentence: "Tinanggalan ___ ng asukal ang kape ko."
+        translation: "They took the sugar out of my coffee."
+        answer: nila
+        options: ["nila", "sila", "kanila"]
+        grading: { ng_nang: true }
+  - id: focus-locative-5
+    title: Mixed practice
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: Tinawagan kita., en: I called you. }
+          - { tl: Binigyan kita ng pera., en: I gave you money. }
+          - { tl: Tinulungan kita., en: I helped you. }
+          - { tl: Sinundo kita., en: I picked you up. }
+      - type: choice
+        prompt: "Which sentence is locative focus?"
+        answer: Sinulatan ko ang guro.
+        distractors: ["Sumulat ako sa guro.", "Sinulat ko ang liham.", "Isinulat ko ang pangalan."]
+        hint: '"Sinulatan" focuses on the person written to; "sinulat" focuses on what was written.'
+      - type: translate
+        prompt_tl: Sinulatan ko ang lola ko tuwing Pasko.
+        answer_en: I write to my grandmother every Christmas.
+        extra_words: ["called", "brother", "yesterday"]
+        audio: sinulatan_ko_ang_lola_ko_tuwing_pasko
+      - type: fill_blank
+        sentence: "Binigyan ___ ng tubig ang bisita."
+        translation: "I gave the guest water."
+        answer: ko
+        options: ["ko", "ako", "akin"]
+        grading: { ng_nang: true }
+      - type: translate
+        prompt_en: Please help my sibling.
+        answer_tl: Pakitulungan ang kapatid ko.
+        extra_words: ["ako", "ng", "kaibigan"]
+        grading: { ng_nang: true }
+      - type: listen
+        audio: sinulatan_ko_ang_lola_ko
+        answer_tl: Sinulatan ko ang lola ko
+        extra_words: ["tatay", "tinawagan"]
+      - type: choice
+        prompt: "'Binigyan ko ___ ng libro.' Which fits?"
+        answer: si Ana
+        distractors: ["ni Ana", "kay Ana", "ng Ana"]
+      - type: fill_blank
+        sentence: "Hinintay ___ ang kaibigan ko sa labas."
+        translation: "I waited for my friend outside."
+        answer: ko
+        options: ["ko", "ako", "akin"]
+        grading: { ng_nang: true }
+  - id: focus-locative-6
+    title: Everyday exchanges
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "A friend says 'Tawagan mo ako mamaya.' They want you to..."
+        answer: call them later
+        distractors: ["text them now", "visit them", "wait for their call"]
+        audio: tawagan_mo_ako_mamaya
+        audio_text: Tawagan mo ako mamaya.
+      - type: translate
+        prompt_en: I will visit you on Saturday.
+        answer_tl: Pupuntahan kita sa Sabado.
+        extra_words: ["ako", "ng", "kahapon"]
+        grading: { ng_nang: true }
+      - type: match
+        pairs:
+          - { tl: Tawagan mo ako., en: Call me. }
+          - { tl: Bigyan mo ako ng tubig., en: Give me some water. }
+          - { tl: Tulungan mo ako., en: Help me. }
+          - { tl: Hintayin mo ako., en: Wait for me. }
+      - type: fill_blank
+        sentence: "Bigyan mo naman ___ ng kaunting kanin."
+        translation: "Give me a little rice, please."
+        answer: ako
+        options: ["ako", "ko", "akin"]
+        grading: { ng_nang: true }
+      - type: translate
+        prompt_tl: Puntahan mo ako sa opisina bukas.
+        answer_en: Come see me at the office tomorrow.
+        extra_words: ["called", "market", "yesterday"]
+        audio: puntahan_mo_ako_sa_opisina_bukas
+      - type: listen
+        audio: tawagan_mo_ako_mamaya
+        answer_tl: Tawagan mo ako mamaya
+        extra_words: ["bukas", "tulungan"]
+      - type: choice
+        prompt: "Which is the polite version?"
+        answer: Tulungan mo po ako.
+        distractors: ["Tulungan mo ako po ng.", "Po tulungan ako mo.", "Tulungan po mo ako."]
+        hint: '"po" sits right after the first word group, before the pronoun that follows.'
+      - type: fill_blank
+        sentence: "Sinundo ___ ang kapatid ko sa terminal."
+        translation: "They picked up my sibling at the terminal."
+        answer: nila
+        options: ["nila", "sila", "kanila"]
+        grading: { ng_nang: true }

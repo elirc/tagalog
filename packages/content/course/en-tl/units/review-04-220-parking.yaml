@@ -1,0 +1,409 @@
+# Generated from 220-parking.yaml. Review pass 4 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: parking-review-04
+title: Parking - Review 4
+section: out-and-about
+description: "Review parking. Recommended interval: one week later."
+tip: Answer from memory before using choices or hints. This mixed retrieval pass changes the exercise order
+  between reviews.
+lessons:
+  - id: parking-4-review-04
+    title: Paying for parking - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: You will stay the whole day. You ask...
+        answer: May rate po ba para sa buong araw?
+        distractors:
+          - Bawal po ba dito?
+          - Nakaharang po ba ako?
+          - Puno na po ba?
+      - audio: magkano_po_kada_oras
+        type: listen
+        answer_tl: Magkano po kada oras
+        extra_words:
+          - buong
+          - araw
+      - type: translate
+        prompt_tl: Libre ang parking pagkatapos ng alas-otso.
+        answer_en: Parking is free after eight.
+        extra_words:
+          - expensive
+          - before
+          - hour
+      - type: fill_blank
+        sentence: Nawala ko po ang ___ sa parking.
+        translation: I lost my parking ticket.
+        answer: tiket
+        options:
+          - tiket
+          - sukli
+          - puwesto
+      - type: translate
+        prompt_en: Fifty pesos for the first three hours.
+        answer_tl: Singkuwenta po sa unang tatlong oras.
+        extra_words:
+          - kada
+          - buong
+          - araw
+      - audio: magkano_po_kada_oras
+        audio_text: Magkano po kada oras?
+        type: choice
+        prompt: "'Magkano po kada oras?' means..."
+        answer: How much is it per hour?
+        distractors:
+          - How many hours can I stay?
+          - Where do I pay?
+          - Is it free after six?
+      - type: match
+        pairs:
+          - tl: bayad sa parking
+            en: parking fee
+          - tl: kada oras
+            en: per hour
+          - tl: buong araw
+            en: all day
+          - tl: tiket sa parking
+            en: parking ticket
+      - type: translate
+        prompt_en: I will pay when I leave.
+        answer_tl: Magbabayad po ako paglabas.
+        extra_words:
+          - pagpasok
+          - tiket
+          - oras
+  - id: parking-5-review-04
+    title: Where did I park - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Magtanong tayo sa bantay.
+        answer_en: Let us ask the attendant.
+        extra_words:
+          - driver
+          - cashier
+          - alone
+      - audio: kunan_mo_ng_litrato_ang_numero_ng_puwesto
+        audio_text: Kunan mo ng litrato ang numero ng puwesto.
+        type: choice
+        prompt: "'Kunan mo ng litrato ang numero ng puwesto' advises you to..."
+        answer: Photograph the slot number
+        distractors:
+          - Write down the fee
+          - Ask the guard for help
+          - Park near the exit
+      - audio: nasa_ikalawang_palapag_ang_kotse_ko
+        type: listen
+        answer_tl: Nasa ikalawang palapag ang kotse ko
+        extra_words:
+          - una
+          - hagdan
+      - type: translate
+        prompt_en: Help me look for my car.
+        answer_tl: Tulungan mo akong hanapin ang kotse ko.
+        extra_words:
+          - parada
+          - palapag
+          - bantay
+      - type: fill_blank
+        sentence: ___ ko na, nasa tabi ng hagdan.
+        translation: I remember now, it is beside the stairs.
+        answer: Naaalala
+        options:
+          - Naaalala
+          - Nakalimutan
+          - Hinahanap
+      - type: translate
+        prompt_tl: Nasa ikalawang palapag ang kotse ko.
+        answer_en: My car is on the second floor.
+        extra_words:
+          - third
+          - ground
+          - parking
+      - audio: nakalimutan_ko_kung_saan_ako_nagparada
+        audio_text: Nakalimutan ko kung saan ako nagparada.
+        type: choice
+        prompt: "'Nakalimutan ko kung saan ako nagparada' means..."
+        answer: I forgot where I parked
+        distractors:
+          - I forgot to pay for parking
+          - I forgot my car keys
+          - I forgot where the exit is
+      - type: match
+        pairs:
+          - tl: nakalimutan
+            en: forgot
+          - tl: ikalawang palapag
+            en: second floor
+          - tl: hanapin
+            en: to look for
+          - tl: naaalala
+            en: remember
+  - id: parking-6-review-04
+    title: Parking at the mall - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: May bakante pa po?
+            en: Is there still space?
+          - tl: Sa taas na lang po.
+            en: Try upstairs.
+          - tl: Magkano po lahat?
+            en: How much in total?
+          - tl: Salamat po.
+            en: Thank you.
+      - type: translate
+        prompt_en: Thank you, we are leaving now.
+        answer_tl: Salamat po, aalis na kami.
+        extra_words:
+          - parada
+          - tiket
+          - puwesto
+      - type: choice
+        prompt: You are leaving and hand over the ticket. You say...
+        answer: Eto po ang tiket, magkano po?
+        distractors:
+          - Bawal po ba dito?
+          - Nakalimutan ko po ang kotse.
+          - Atras pa po ba?
+      - audio: may_bakante_pa_po_ba
+        type: listen
+        answer_tl: May bakante pa po ba
+        extra_words:
+          - puno
+          - puwesto
+      - type: translate
+        prompt_tl: Isang daan po lahat, dalawang oras kayo.
+        answer_en: One hundred in total, you were here two hours.
+        extra_words:
+          - three
+          - free
+          - ticket
+      - type: fill_blank
+        sentence: ___ po ba dito ang labasan?
+        translation: Is the exit this way?
+        answer: Dito
+        options:
+          - Dito
+          - Doon
+          - Bukas
+      - type: translate
+        prompt_en: Is there still space on the third floor?
+        answer_tl: May bakante pa po ba sa ikatlong palapag?
+        extra_words:
+          - una
+          - paradahan
+          - bantay
+      - audio: sa_taas_na_lang_po_puno_na_dito
+        audio_text: Sa taas na lang po, puno na dito.
+        type: choice
+        prompt: The guard says 'Sa taas na lang po, puno na dito.' You should...
+        answer: Drive up to the next level
+        distractors:
+          - Park by the entrance
+          - Leave the car outside
+          - Wait for someone to leave
+  - id: parking-1-review-04
+    title: Parking words - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Puno na ang paradahan.
+        answer_en: The car park is full.
+        extra_words:
+          - empty
+          - slot
+          - attendant
+      - audio: may_bakanteng_puwesto_pa_po_ba
+        audio_text: May bakanteng puwesto pa po ba?
+        type: choice
+        prompt: "'May bakanteng puwesto pa po ba?' means..."
+        answer: Is there still a free slot?
+        distractors:
+          - How much is parking?
+          - Where is the exit?
+          - Is the car park open?
+      - audio: paradahan
+        audio_text: Paradahan.
+        type: choice
+        prompt: "'Paradahan' means..."
+        answer: Car park
+        distractors:
+          - Gas station
+          - Garage
+          - Toll gate
+      - type: match
+        pairs:
+          - tl: paradahan
+            en: car park
+          - tl: pumarada
+            en: to park
+          - tl: puwesto
+            en: slot
+          - tl: bantay
+            en: attendant
+      - type: translate
+        prompt_en: There is a free slot at the back.
+        answer_tl: May bakanteng puwesto sa likod.
+        extra_words:
+          - harap
+          - puno
+          - bantay
+      - audio: bantay
+        audio_text: Bantay.
+        type: choice
+        prompt: "'Bantay' at a car park is the person who..."
+        answer: Guides and watches the cars
+        distractors:
+          - Collects the fuel money
+          - Repairs the cars
+          - Washes the windows
+      - audio: puno_na_ang_paradahan
+        type: listen
+        answer_tl: Puno na ang paradahan
+        extra_words:
+          - bakante
+          - puwesto
+      - type: fill_blank
+        sentence: Saan po ako pwedeng ___ ?
+        translation: Where can I park?
+        answer: pumarada
+        options:
+          - pumarada
+          - umatras
+          - bumusina
+  - id: parking-2-review-04
+    title: Backing in - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I cannot see behind me.
+        answer_tl: Hindi ko makita ang likod ko.
+        extra_words:
+          - harap
+          - atras
+          - puwesto
+      - type: fill_blank
+        sentence: ___ pa po, may espasyo pa.
+        translation: A bit more to the right, there is still space.
+        answer: Kanan
+        options:
+          - Kanan
+          - Kaliwa
+          - Harap
+      - type: translate
+        prompt_tl: Atras pa nang konti.
+        answer_en: Back up a little more.
+        extra_words:
+          - forward
+          - stop
+          - left
+      - audio: tama_na
+        audio_text: Tama na!
+        type: choice
+        prompt: The attendant calls 'Tama na!' You should...
+        answer: Stop where you are
+        distractors:
+          - Keep reversing
+          - Turn the wheel left
+          - Drive forward
+      - type: match
+        pairs:
+          - tl: atras pa
+            en: keep backing up
+          - tl: tama na
+            en: that is enough
+          - tl: kanan pa
+            en: more to the right
+          - tl: derecho lang
+            en: straight on
+      - type: translate
+        prompt_tl: Salamat po sa gabay.
+        answer_en: Thank you for guiding me.
+        extra_words:
+          - waiting
+          - parking
+          - driving
+      - audio: masikip_ang_puwesto
+        audio_text: Masikip ang puwesto.
+        type: choice
+        prompt: "'Masikip ang puwesto' means..."
+        answer: The slot is tight
+        distractors:
+          - The slot is wide
+          - The slot is free
+          - The slot is far
+      - audio: atras_pa_nang_konti
+        type: listen
+        answer_tl: Atras pa nang konti
+        extra_words:
+          - tama
+          - kanan
+  - id: parking-3-review-04
+    title: Rules and signs - Mixed retrieval
+    xp: 10
+    exercises:
+      - audio: bawal_pumarada_dito
+        type: listen
+        answer_tl: Bawal pumarada dito
+        extra_words:
+          - pwede
+          - paradahan
+      - type: translate
+        prompt_tl: Para po ito sa may kapansanan.
+        answer_en: This one is for people with disabilities.
+        extra_words:
+          - staff
+          - visitors
+          - free
+      - type: fill_blank
+        sentence: ___ ang sasakyan kapag nakaharang.
+        translation: The vehicle will be towed if it is blocking.
+        answer: Hihilahin
+        options:
+          - Hihilahin
+          - Huhugasan
+          - Bibilhin
+      - type: translate
+        prompt_en: Your car is blocking the gate.
+        answer_tl: Nakaharang ang kotse mo sa gate.
+        extra_words:
+          - paradahan
+          - bawal
+          - bantay
+      - audio: bawal_pumarada_dito
+        audio_text: Bawal pumarada dito.
+        type: choice
+        prompt: "'Bawal pumarada dito' means..."
+        answer: No parking here
+        distractors:
+          - Free parking here
+          - Parking for staff here
+          - Exit only here
+      - type: match
+        pairs:
+          - tl: bawal pumarada
+            en: no parking
+          - tl: para sa may kapansanan
+            en: for people with disabilities
+          - tl: nakaharang
+            en: blocking
+          - tl: hihilahin
+            en: will be towed
+      - type: translate
+        prompt_en: Sorry, I will move it right away.
+        answer_tl: Pasensya po, ilalayo ko agad.
+        extra_words:
+          - bukas
+          - harang
+          - bantay
+      - audio: ilipat_niyo_po_ang_kotse
+        audio_text: Ilipat niyo po ang kotse.
+        type: choice
+        prompt: The guard says 'Ilipat niyo po ang kotse.' He wants you to...
+        answer: Move the car
+        distractors:
+          - Lock the car
+          - Pay for the parking
+          - Turn off the engine

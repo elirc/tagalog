@@ -1,0 +1,413 @@
+# Generated from 335-construction-work.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: construction-work-review-01
+title: Construction work - Review 1
+section: people-and-work
+description: "Review construction work. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: construction-work-1-review-01
+    title: On the site - Recognition
+    xp: 10
+    exercises:
+      - audio: kapatas
+        audio_text: Kapatas.
+        type: choice
+        prompt: "'Kapatas' means..."
+        answer: Foreman
+        distractors:
+          - Engineer
+          - Laborer
+          - Owner
+      - audio: manggagawa
+        audio_text: Manggagawa.
+        type: choice
+        prompt: "'Manggagawa' means..."
+        answer: Worker
+        distractors:
+          - Machine
+          - Building
+          - Wage
+      - type: translate
+        prompt_tl: Nagtatrabaho ako sa konstruksyon.
+        answer_en: I work in construction.
+        extra_words:
+          - school
+          - market
+          - drive
+      - type: fill_blank
+        sentence: Malaki ang ___ na ginagawa namin.
+        translation: The building we are making is big.
+        answer: gusali
+        options:
+          - gusali
+          - kotse
+          - bakod
+      - audio: nagtatrabaho_ako_sa_konstruksyon
+        type: listen
+        answer_tl: Nagtatrabaho ako sa konstruksyon
+        extra_words:
+          - bahay
+          - wala
+      - audio: site
+        audio_text: Site.
+        type: choice
+        prompt: "'Site' on a Philippine job is usually called..."
+        answer: Site
+        distractors:
+          - Tindahan
+          - Opisina
+          - Paaralan
+      - type: translate
+        prompt_en: The foreman is over there.
+        answer_tl: Nandoon ang kapatas.
+        extra_words:
+          - dito
+          - wala
+          - gusali
+      - type: match
+        pairs:
+          - tl: konstruksyon
+            en: construction
+          - tl: gusali
+            en: building
+          - tl: manggagawa
+            en: worker
+          - tl: kapatas
+            en: foreman
+  - id: construction-work-2-review-01
+    title: Tools and materials - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: We need more cement.
+        answer_tl: Kailangan namin ng mas maraming semento.
+        extra_words:
+          - konti
+          - kahoy
+          - wala
+      - type: fill_blank
+        sentence: Ihalo mo ang semento sa ___.
+        translation: Mix the cement with sand.
+        answer: buhangin
+        options:
+          - buhangin
+          - kahoy
+          - pako
+      - type: translate
+        prompt_tl: Nasaan ang mga pako?
+        answer_en: Where are the nails?
+        extra_words:
+          - hammer
+          - wood
+          - when
+      - audio: kailangan_namin_ng_semento
+        type: listen
+        answer_tl: Kailangan namin ng semento
+        extra_words:
+          - wala
+          - kahoy
+      - audio: bakal
+        audio_text: Bakal.
+        type: choice
+        prompt: "'Bakal' means..."
+        answer: Steel
+        distractors:
+          - Sand
+          - Paint
+          - Glass
+      - type: translate
+        prompt_en: Bring the wood here.
+        answer_tl: Dalhin mo ang kahoy dito.
+        extra_words:
+          - doon
+          - semento
+          - ayoko
+      - type: match
+        pairs:
+          - tl: martilyo
+            en: hammer
+          - tl: semento
+            en: cement
+          - tl: buhangin
+            en: sand
+          - tl: kahoy
+            en: wood
+      - audio: martilyo
+        audio_text: Martilyo.
+        type: choice
+        prompt: "'Martilyo' means..."
+        answer: Hammer
+        distractors:
+          - Saw
+          - Nail
+          - Shovel
+  - id: construction-work-3-review-01
+    title: Instructions - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ ninyo ang lupa bago maghapon.
+        translation: Dig the ground before noon.
+        answer: Hukayin
+        options:
+          - Hukayin
+          - Linisin
+          - Bilhin
+      - type: translate
+        prompt_tl: Linisin mo muna ang lugar.
+        answer_en: Clean the area first.
+        extra_words:
+          - later
+          - buy
+          - wall
+      - audio: buhatin_mo_ito
+        type: listen
+        answer_tl: Buhatin mo ito
+        extra_words:
+          - linisin
+          - doon
+      - audio: mag_ingat_ka_sa_taas
+        audio_text: Mag-ingat ka sa taas.
+        type: choice
+        prompt: Which tells someone to be careful?
+        answer: Mag-ingat ka sa taas
+        distractors:
+          - Magmadali ka sa taas
+          - Matulog ka sa taas
+          - Kumain ka sa taas
+      - type: translate
+        prompt_en: Hold this for a moment.
+        answer_tl: Hawakan mo muna ito.
+        extra_words:
+          - bitawan
+          - bukas
+          - kahoy
+      - type: match
+        pairs:
+          - tl: buhatin
+            en: to lift
+          - tl: hukayin
+            en: to dig
+          - tl: ilagay
+            en: to put
+          - tl: linisin
+            en: to clean
+      - audio: buhatin_mo_ito
+        audio_text: Buhatin mo ito.
+        type: choice
+        prompt: "'Buhatin mo ito' means..."
+        answer: Lift this
+        distractors:
+          - Clean this
+          - Buy this
+          - Break this
+      - type: translate
+        prompt_en: Put the bricks over there.
+        answer_tl: Ilagay mo ang mga ladrilyo doon.
+        extra_words:
+          - dito
+          - kahoy
+          - ayoko
+  - id: construction-work-4-review-01
+    title: Safety - Recognition
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_tl: Nahulog ang kahoy mula sa taas.
+        answer_en: The wood fell from above.
+        extra_words:
+          - below
+          - worker
+          - tomorrow
+      - audio: isuot_mo_ang_helmet_mo
+        type: listen
+        answer_tl: Isuot mo ang helmet mo
+        extra_words:
+          - tanggalin
+          - bukas
+      - audio: huwag_kang_tumayo_diyan
+        audio_text: Huwag kang tumayo diyan.
+        type: choice
+        prompt: "'Huwag kang tumayo diyan' means..."
+        answer: Don't stand there
+        distractors:
+          - Don't work there
+          - Don't sleep there
+          - Don't eat there
+      - type: translate
+        prompt_en: Nobody was hurt.
+        answer_tl: Walang nasaktan.
+        extra_words:
+          - marami
+          - bukas
+          - aksidente
+      - type: match
+        pairs:
+          - tl: helmet
+            en: helmet
+          - tl: delikado
+            en: dangerous
+          - tl: aksidente
+            en: accident
+          - tl: nahulog
+            en: fell
+      - audio: delikado_dito
+        audio_text: Delikado dito.
+        type: choice
+        prompt: "'Delikado dito' means..."
+        answer: It's dangerous here
+        distractors:
+          - It's quiet here
+          - It's clean here
+          - It's easy here
+      - type: translate
+        prompt_en: Wear your helmet.
+        answer_tl: Isuot mo ang helmet mo.
+        extra_words:
+          - tanggalin
+          - bukas
+          - kahoy
+      - type: fill_blank
+        sentence: May ___ kahapon sa site.
+        translation: There was an accident at the site yesterday.
+        answer: aksidente
+        options:
+          - aksidente
+          - pahinga
+          - sahod
+  - id: construction-work-5-review-01
+    title: Pay and hours - Recognition
+    xp: 15
+    exercises:
+      - audio: arawan_ang_sahod_namin
+        type: listen
+        answer_tl: Arawan ang sahod namin
+        extra_words:
+          - buwanan
+          - wala
+      - audio: walang_pasok_kapag_umuulan
+        audio_text: Walang pasok kapag umuulan.
+        type: choice
+        prompt: "'Walang pasok kapag umuulan' means..."
+        answer: There's no work when it rains
+        distractors:
+          - There's more work when it rains
+          - We get paid more when it rains
+          - We start early when it rains
+      - type: translate
+        prompt_en: We start at seven in the morning.
+        answer_tl: Nagsisimula kami nang alas-siyete ng umaga.
+        extra_words:
+          - gabi
+          - tapos
+          - wala
+      - type: match
+        pairs:
+          - tl: arawan
+            en: daily wage
+          - tl: kontraktor
+            en: contractor
+          - tl: tapos
+            en: finished
+          - tl: sweldo
+            en: pay
+      - audio: arawan_ang_sahod_namin
+        audio_text: Arawan ang sahod namin.
+        type: choice
+        prompt: "'Arawan ang sahod namin' means..."
+        answer: We are paid daily
+        distractors:
+          - We are paid monthly
+          - We are not paid
+          - We are paid per project
+      - type: translate
+        prompt_en: The wage is six hundred a day.
+        answer_tl: Anim na daan kada araw ang sahod.
+        extra_words:
+          - libo
+          - buwan
+          - wala
+      - type: fill_blank
+        sentence: Tuwing Sabado ang ___ namin.
+        translation: Our pay is every Saturday.
+        answer: sweldo
+        options:
+          - sweldo
+          - pahinga
+          - gusali
+      - type: translate
+        prompt_tl: Kailan matatapos ang proyekto?
+        answer_en: When will the project be finished?
+        extra_words:
+          - who
+          - started
+          - wage
+  - id: construction-work-6-review-01
+    title: A day at work - Recognition
+    xp: 15
+    exercises:
+      - audio: tapos_na_ang_trabaho_para_ngayon
+        audio_text: Tapos na ang trabaho para ngayon.
+        type: choice
+        prompt: "'Tapos na ang trabaho para ngayon' means..."
+        answer: Work is done for today
+        distractors:
+          - Work starts today
+          - Work is hard today
+          - Work is paid today
+      - type: translate
+        prompt_en: See you tomorrow, be careful going home.
+        answer_tl: Kita tayo bukas, mag-ingat kayo sa uwi.
+        extra_words:
+          - kahapon
+          - ayoko
+          - kapatas
+      - audio: pare_maaga_ka_ngayon_ah
+        audio_text: Pare, maaga ka ngayon ah.
+        type: choice
+        prompt: Which is a natural greeting between workers at the gate?
+        answer: Pare, maaga ka ngayon ah.
+        distractors:
+          - Pare, wala akong trabaho.
+          - Pare, uwi na tayo.
+          - Pare, bayad na ako.
+      - type: match
+        pairs:
+          - tl: baon
+            en: packed lunch
+          - tl: tanghalian
+            en: lunch
+          - tl: init
+            en: heat
+          - tl: lilim
+            en: shade
+      - type: translate
+        prompt_en: Let's rest in the shade.
+        answer_tl: Magpahinga tayo sa lilim.
+        extra_words:
+          - araw
+          - ayoko
+          - trabaho
+      - type: translate
+        prompt_tl: Sobrang init ngayong tanghali.
+        answer_en: It's extremely hot this noon.
+        extra_words:
+          - cold
+          - night
+          - rain
+      - type: fill_blank
+        sentence: May dala akong ___ para sa tanghalian.
+        translation: I brought a packed lunch for noon.
+        answer: baon
+        options:
+          - baon
+          - martilyo
+          - helmet
+      - audio: magpahinga_tayo_sa_lilim
+        type: listen
+        answer_tl: Magpahinga tayo sa lilim
+        extra_words:
+          - araw
+          - bukas

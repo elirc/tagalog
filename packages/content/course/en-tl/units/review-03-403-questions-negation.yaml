@@ -1,0 +1,586 @@
+# Generated from 403-questions-negation.yaml. Review pass 3 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: questions-negation-review-03
+title: Questions & negation - Review 3
+section: grammar-core
+description: "Review questions & negation. Recommended interval: three days later."
+tip: Answer from memory before using choices or hints. This active recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: questions-negation-3-review-03
+    title: Bakit and answering it - Active recall
+    xp: 10
+    exercises:
+      - audio: bakit_ka_nahuli
+        type: listen
+        answer_tl: Bakit ka nahuli
+        accept:
+          - Bakit ka nahuli?
+        extra_words:
+          - kasi
+          - saan
+      - type: translate
+        prompt_en: Why is it so expensive?
+        answer_tl: Bakit ang mahal?
+        accept:
+          - Bakit napakamahal?
+          - Bakit ang mahal nito?
+        extra_words:
+          - kailan
+          - mura
+          - kasi
+      - type: fill_blank
+        sentence: Hindi ako pumasok ___ umuulan.
+        translation: I did not go because it was raining.
+        answer: kasi
+        options:
+          - kasi
+          - bakit
+          - huwag
+      - audio: bakit_ka_umiyak
+        audio_text: Bakit ka umiyak?
+        type: choice
+        prompt: "'Bakit ka umiyak?' means..."
+        answer: Why did you cry?
+        distractors:
+          - When did you cry?
+          - Who cried?
+          - Did you cry?
+      - audio: bakit_ka_nahuli
+        type: translate
+        prompt_tl: Bakit ka nahuli?
+        answer_en: Why were you late?
+        accept:
+          - Why are you late?
+        extra_words:
+          - when
+          - where
+          - early
+      - type: match
+        pairs:
+          - tl: bakit
+            en: why
+          - tl: kasi
+            en: because (conversational)
+          - tl: dahil sa
+            en: because of
+      - type: fill_blank
+        sentence: ___ hindi ka pumunta?
+        translation: Why did you not come?
+        answer: Bakit
+        options:
+          - Bakit
+          - Kailan
+          - Paano
+      - hint: A "bakit" question is normally answered with kasi or dahil.
+        type: choice
+        prompt: "Answer 'Bakit ka wala kahapon?' naturally:"
+        answer: May sakit kasi ako.
+        distractors:
+          - Bakit ako?
+          - Saan ka?
+          - Wala akong bakit.
+  - id: questions-negation-4-review-03
+    title: Paano, magkano, ilan - Active recall
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Magkano ang pamasahe?' asks about..."
+        answer: The fare
+        distractors:
+          - The distance
+          - The departure time
+          - The driver's name
+      - type: fill_blank
+        sentence: ___ kayo sa bahay?
+        translation: How many of you are there at home?
+        answer: Ilan
+        options:
+          - Ilan
+          - Magkano
+          - Nasaan
+      - type: match
+        pairs:
+          - tl: paano
+            en: how (in what way)
+          - tl: magkano
+            en: how much (price)
+          - tl: ilan
+            en: how many
+      - audio: magkano_ito
+        audio_text: Magkano ito?
+        type: choice
+        prompt: At the palengke you point at one mango and ask...
+        answer: Magkano ito?
+        distractors:
+          - Ilan ito?
+          - Paano ito?
+          - Sino ito?
+      - hint: '"paano" asks about method, never about price.'
+        type: fill_blank
+        sentence: ___ pumunta sa Baguio?
+        translation: How do you get to Baguio?
+        answer: Paano
+        options:
+          - Paano
+          - Magkano
+          - Ilan
+      - audio: ilan_ang_anak_mo
+        type: translate
+        prompt_en: How many children do you have?
+        answer_tl: Ilan ang anak mo?
+        accept:
+          - Ilan ang anak ninyo?
+        extra_words:
+          - magkano
+          - paano
+          - bahay
+      - audio: magkano_ito
+        type: listen
+        answer_tl: Magkano ito
+        accept:
+          - Magkano ito?
+        extra_words:
+          - ilan
+          - paano
+      - audio: paano_mo_nalaman
+        type: translate
+        prompt_tl: Paano mo nalaman?
+        answer_en: How did you find out?
+        accept:
+          - How did you know?
+        extra_words:
+          - when
+          - price
+          - many
+  - id: questions-negation-5-review-03
+    title: Hindi - Active recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ pa ako tapos.
+        translation: I am not done yet.
+        answer: Hindi
+        options:
+          - Hindi
+          - Wala
+          - Ayaw
+      - hint: '"hindi masarap" = not delicious; "hindi ako kumain" = I did not eat.'
+        type: choice
+        prompt: "'Hindi' negates..."
+        answer: Verbs and adjectives
+        distractors:
+          - Only nouns
+          - Only commands
+          - Only questions
+      - audio: hindi_ako_marunong_magluto
+        type: translate
+        prompt_tl: Hindi ako marunong magluto.
+        answer_en: I do not know how to cook.
+        accept:
+          - I don't know how to cook
+          - I can't cook
+        extra_words:
+          - can
+          - sing
+          - always
+      - type: match
+        pairs:
+          - tl: hindi
+            en: not
+          - tl: hindi pa
+            en: not yet
+          - tl: hindi na
+            en: not anymore
+      - audio: hindi_siya_pumunta_sa_klase
+        type: fill_blank
+        sentence: ___ siya pumunta sa klase.
+        translation: He did not go to class.
+        answer: Hindi
+        options:
+          - Hindi
+          - Wala
+          - Huwag
+      - type: choice
+        prompt: "'Hindi na ako umiinom.' means..."
+        answer: I do not drink anymore.
+        distractors:
+          - I have not drunk yet.
+          - I will drink later.
+          - I never drank.
+      - audio: hindi_ako_marunong_magluto
+        type: listen
+        answer_tl: Hindi ako marunong magluto
+        extra_words:
+          - wala
+          - kumain
+      - type: translate
+        prompt_en: It is not expensive.
+        answer_tl: Hindi mahal.
+        accept:
+          - Hindi ito mahal
+          - Hindi mahal ito
+        extra_words:
+          - wala
+          - mura
+          - huwag
+  - id: questions-negation-6-review-03
+    title: Wala - Active recall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: may
+            en: there is / has
+          - tl: wala
+            en: there is none / does not have
+          - tl: walang tao
+            en: nobody there
+      - audio: wala_akong_pera
+        audio_text: Wala akong pera.
+        hint: '"wala" is the negative of "may" — never use hindi here.'
+        type: choice
+        prompt: How do you say 'I have no money'?
+        answer: Wala akong pera
+        distractors:
+          - Hindi akong pera
+          - Huwag akong pera
+          - Hindi ako pera
+      - hint: '"wala" takes the -ng linker before a noun.'
+        type: fill_blank
+        sentence: ___ tao sa bahay.
+        translation: There is nobody at home.
+        answer: Walang
+        options:
+          - Walang
+          - Hindi
+          - Huwag
+      - audio: walang_tubig
+        type: translate
+        prompt_en: There is no water.
+        answer_tl: Walang tubig.
+        accept:
+          - Wala nang tubig
+        extra_words:
+          - may
+          - hindi
+          - mainit
+      - audio: wala_akong_pera
+        type: listen
+        answer_tl: Wala akong pera
+        extra_words:
+          - may
+          - hindi
+      - audio: wala_pa_siya_dito
+        type: translate
+        prompt_tl: Wala pa siya dito.
+        answer_en: He is not here yet.
+        accept:
+          - She is not here yet
+          - He isn't here yet
+        extra_words:
+          - already
+          - again
+          - home
+      - type: choice
+        prompt: Which is correct for 'I do not have a car'?
+        answer: Wala akong kotse
+        distractors:
+          - Hindi akong kotse
+          - Wala ako kotse
+          - Huwag akong kotse
+      - type: fill_blank
+        sentence: ___ na ang pagkain.
+        translation: The food is all gone.
+        answer: Wala
+        options:
+          - Wala
+          - Hindi
+          - Huwag
+  - id: questions-negation-7-review-03
+    title: Huwag - Active recall
+    xp: 10
+    exercises:
+      - audio: huwag_kang_mag_alala
+        type: translate
+        prompt_tl: Huwag kang mag-alala.
+        answer_en: Do not worry.
+        accept:
+          - Don't worry
+        extra_words:
+          - never
+          - eat
+          - again
+      - type: match
+        pairs:
+          - tl: Huwag!
+            en: Do not!
+          - tl: Huwag po
+            en: Please do not (polite)
+          - tl: Huwag na lang
+            en: Never mind / let us not
+      - audio: huwag_mong_kalimutan
+        type: fill_blank
+        sentence: ___ mong kalimutan.
+        translation: Do not forget.
+        answer: Huwag
+        options:
+          - Huwag
+          - Hindi
+          - Wala
+      - type: choice
+        prompt: "A friend is about to touch a hot pan. You shout:"
+        answer: Huwag!
+        distractors:
+          - Hindi!
+          - Wala!
+          - Ayaw!
+      - audio: huwag_kang_mag_alala
+        type: listen
+        answer_tl: Huwag kang mag-alala
+        extra_words:
+          - hindi
+          - wala
+        grading:
+          hyphens: true
+      - hint: '"po" right after huwag keeps the order polite.'
+        type: translate
+        prompt_en: Please do not be late.
+        answer_tl: Huwag po kayong ma-late.
+        accept:
+          - Huwag po kayong mahuli
+        extra_words:
+          - hindi
+          - wala
+          - bukas
+      - type: fill_blank
+        sentence: ___ na lang, mamaya na.
+        translation: Never mind, later instead.
+        answer: Huwag
+        options:
+          - Huwag
+          - Wala
+          - Hindi
+      - audio: huwag
+        audio_text: Huwag.
+        type: choice
+        prompt: "'Huwag' is used to..."
+        answer: Tell someone not to do something
+        distractors:
+          - Say you do not have something
+          - Negate an adjective
+          - Ask a question
+  - id: questions-negation-8-review-03
+    title: Choosing the right no - Active recall
+    xp: 15
+    exercises:
+      - hint: '"ayaw" is the ready-made negative of gusto.'
+        type: fill_blank
+        sentence: ___ akong gustong umalis.
+        translation: I do not want to leave.
+        answer: Ayaw
+        options:
+          - Ayaw
+          - Huwag
+          - Wala
+      - type: match
+        pairs:
+          - tl: hindi
+            en: not (verbs, adjectives)
+          - tl: wala
+            en: none (existence, possession)
+          - tl: huwag
+            en: do not (commands)
+      - audio: walang_signal_dito_kaya_hindi_ako_makatawag
+        type: translate
+        prompt_en: There is no signal here and I cannot call.
+        answer_tl: Walang signal dito kaya hindi ako makatawag.
+        extra_words:
+          - huwag
+          - may
+          - bukas
+      - audio: wala_akong_oras
+        type: listen
+        answer_tl: Wala akong oras
+        extra_words:
+          - hindi
+          - huwag
+      - type: choice
+        prompt: "'Hindi ako sigurado' means..."
+        answer: I am not sure
+        distractors:
+          - I have no idea at all
+          - Do not be sure
+          - I was sure
+      - type: fill_blank
+        sentence: Bakit ___ ka sumagot?
+        translation: Why did you not answer?
+        answer: hindi
+        options:
+          - hindi
+          - wala
+          - huwag
+      - audio: wala_akong_oras_kaya_hindi_ako_pupunta
+        type: translate
+        prompt_tl: Wala akong oras kaya hindi ako pupunta.
+        answer_en: I have no time so I am not going.
+        accept:
+          - I don't have time so I won't go
+          - I have no time so I will not go
+        extra_words:
+          - because
+          - always
+          - want
+      - type: choice
+        prompt: Which negator fits 'Do not smoke here'?
+        answer: Huwag
+        distractors:
+          - Hindi
+          - Wala
+          - Ayaw
+  - id: questions-negation-1-review-03
+    title: Ano and sino - Active recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ ang trabaho mo?
+        translation: What is your job?
+        answer: Ano
+        options:
+          - Ano
+          - Sino
+          - Saan
+      - audio: sino_iyan
+        type: translate
+        prompt_en: Who is that?
+        answer_tl: Sino iyan?
+        accept:
+          - Sino yan?
+          - Sino iyan
+        extra_words:
+          - ano
+          - alin
+          - ito
+      - audio: ano_ito
+        type: listen
+        answer_tl: Ano ito
+        accept:
+          - Ano ito?
+        extra_words:
+          - sino
+          - iyan
+      - hint: '"alin" asks you to choose from a set.'
+        type: fill_blank
+        sentence: ___ ang gusto mo, kape o tsaa?
+        translation: Which do you want, coffee or tea?
+        answer: Alin
+        options:
+          - Alin
+          - Sino
+          - Bakit
+      - type: choice
+        prompt: Someone asks 'Sino ka?' — they want...
+        answer: Your name or identity
+        distractors:
+          - Your address
+          - Your age
+          - Your opinion
+      - audio: ano_ito
+        audio_text: Ano ito?
+        type: choice
+        prompt: "'Ano ito?' means..."
+        answer: What is this?
+        distractors:
+          - Who is this?
+          - Where is this?
+          - How much is this?
+      - type: match
+        pairs:
+          - tl: ano
+            en: what
+          - tl: sino
+            en: who
+          - tl: alin
+            en: which
+      - audio: sino_ang_kasama_mo
+        type: translate
+        prompt_tl: Sino ang kasama mo?
+        answer_en: Who is with you?
+        accept:
+          - Who are you with?
+        extra_words:
+          - what
+          - where
+          - went
+  - id: questions-negation-2-review-03
+    title: Saan and kailan - Active recall
+    xp: 10
+    exercises:
+      - audio: saan_ka_pupunta
+        type: listen
+        answer_tl: Saan ka pupunta
+        accept:
+          - Saan ka pupunta?
+        extra_words:
+          - nasaan
+          - kailan
+      - audio: saan_kayo_nakatira
+        type: translate
+        prompt_tl: Saan kayo nakatira?
+        answer_en: Where do you live?
+        accept:
+          - Where do you all live?
+        extra_words:
+          - when
+          - work
+          - why
+      - type: choice
+        prompt: "'Kailan ka babalik?' means..."
+        answer: When will you come back?
+        distractors:
+          - Where will you go?
+          - Why did you leave?
+          - Who will come back?
+      - type: fill_blank
+        sentence: ___ na ang susi?
+        translation: Where are the keys now?
+        answer: Nasaan
+        options:
+          - Nasaan
+          - Saan
+          - Sino
+      - type: match
+        pairs:
+          - tl: saan
+            en: where (to/at, with a verb)
+          - tl: nasaan
+            en: where is (locating a thing)
+          - tl: kailan
+            en: when
+      - audio: nasaan_ang_telepono_ko
+        audio_text: Nasaan ang telepono ko?
+        hint: '"nasaan" locates something that already exists.'
+        type: choice
+        prompt: You lost your phone. You ask...
+        answer: Nasaan ang telepono ko?
+        distractors:
+          - Saan ang telepono ko?
+          - Kailan ang telepono ko?
+          - Ano ang telepono ko?
+      - audio: saan_ka_pupunta
+        type: fill_blank
+        sentence: ___ ka pupunta?
+        translation: Where are you going?
+        answer: Saan
+        options:
+          - Saan
+          - Nasaan
+          - Kailan
+      - audio: kailan_ang_pista
+        type: translate
+        prompt_en: When is the fiesta?
+        answer_tl: Kailan ang pista?
+        extra_words:
+          - saan
+          - bakit
+          - bukas

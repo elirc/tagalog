@@ -1,0 +1,413 @@
+# Generated from 123-cooking-measurements.yaml. Review pass 3 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: cooking-measurements-review-03
+title: Cooking measurements - Review 3
+section: everyday
+description: "Review cooking measurements. Recommended interval: three days later."
+tip: Answer from memory before using choices or hints. This active recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: cooking-measurements-3-review-03
+    title: Time in the kitchen - Active recall
+    xp: 10
+    exercises:
+      - audio: pakuluan_mo_nang_isang_oras
+        type: listen
+        answer_tl: Pakuluan mo nang isang oras
+        extra_words:
+          - minuto
+          - dalawang
+      - type: translate
+        prompt_en: Wait a moment, it's almost done.
+        answer_tl: Sandali lang, malapit nang maluto.
+        extra_words:
+          - matagal
+          - bukas
+          - hilaw
+      - type: translate
+        prompt_tl: Kalahating oras pa bago maluto.
+        answer_en: Half an hour more before it's cooked.
+        extra_words:
+          - minute
+          - ready
+          - boil
+      - type: match
+        pairs:
+          - tl: minuto
+            en: minute
+          - tl: oras
+            en: hour
+          - tl: sandali
+            en: a moment
+          - tl: matagal
+            en: a long time
+      - audio: mga_limang_minuto
+        audio_text: Mga limang minuto.
+        type: choice
+        prompt: "'Mga limang minuto' means..."
+        answer: About five minutes
+        distractors:
+          - Exactly five minutes
+          - Five hours
+          - Fifteen minutes
+      - type: translate
+        prompt_tl: Pakuluan mo nang isang oras.
+        answer_en: Boil it for one hour.
+        extra_words:
+          - minute
+          - two
+          - fry
+      - type: fill_blank
+        sentence: Hayaan mo nang sampung ___.
+        translation: Leave it for ten minutes.
+        answer: minuto
+        options:
+          - minuto
+          - oras
+          - araw
+      - audio: matagal_lutuin_ito
+        audio_text: Matagal lutuin ito.
+        type: choice
+        prompt: How do you say it takes a long time to cook?
+        answer: Matagal lutuin ito
+        distractors:
+          - Mabilis lutuin ito
+          - Mura lang ito
+          - Malamig na ito
+  - id: cooking-measurements-4-review-03
+    title: Portions - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Kulang ang isang tasa para sa lima.
+        answer_en: One cup isn't enough for five.
+        extra_words:
+          - plenty
+          - two
+          - kilo
+      - type: translate
+        prompt_en: Give everyone an equal share.
+        answer_tl: Pantay-pantay ang hati sa lahat.
+        extra_words:
+          - kaunti
+          - sobra
+          - ako
+      - type: match
+        pairs:
+          - tl: bahagi
+            en: portion
+          - tl: para sa apat
+            en: for four people
+          - tl: dagdag
+            en: extra
+          - tl: hati
+            en: split in two
+      - audio: para_sa_apat_na_tao
+        audio_text: Para sa apat na tao.
+        type: choice
+        prompt: "'Para sa apat na tao' means..."
+        answer: For four people
+        distractors:
+          - For four days
+          - Four pieces
+          - Four cups
+      - type: translate
+        prompt_en: This recipe is for six people.
+        answer_tl: Para sa anim na tao ang resipeng ito.
+        extra_words:
+          - lima
+          - araw
+          - mura
+      - type: fill_blank
+        sentence: ___ natin ang ulam para sa lahat.
+        translation: Let's split the dish for everyone.
+        answer: Hatiin
+        options:
+          - Hatiin
+          - Itapon
+          - Lutuin
+      - audio: dagdagan_natin_ang_kanin
+        audio_text: Dagdagan natin ang kanin.
+        type: choice
+        prompt: There are more guests than expected. What do you say?
+        answer: Dagdagan natin ang kanin
+        distractors:
+          - Bawasan natin ang kanin
+          - Itapon natin ang kanin
+          - Huwag na tayong magluto
+      - audio: para_sa_apat_na_tao
+        type: listen
+        answer_tl: Para sa apat na tao
+        extra_words:
+          - anim
+          - araw
+  - id: cooking-measurements-5-review-03
+    title: Mixed practice - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Sundan mo ang resipe nang eksakto.
+        answer_en: Follow the recipe exactly.
+        extra_words:
+          - roughly
+          - cook
+          - taste
+      - type: match
+        pairs:
+          - tl: sakto
+            en: exact
+          - tl: humigit-kumulang
+            en: approximately
+          - tl: kaunti lang
+            en: just a little
+          - tl: sobra
+            en: too much
+      - audio: humigit_kumulang_isang_kilo
+        audio_text: Humigit-kumulang isang kilo.
+        type: choice
+        prompt: "'Humigit-kumulang isang kilo' means..."
+        answer: Roughly one kilo
+        distractors:
+          - Exactly one kilo
+          - More than two kilos
+          - Less than a gram
+      - type: translate
+        prompt_tl: Kaunting asukal lang, huwag sobra.
+        answer_en: Just a little sugar, not too much.
+        extra_words:
+          - salt
+          - none
+          - cup
+      - type: fill_blank
+        sentence: ___ na ang tubig, huwag mo nang dagdagan.
+        translation: The water is exactly right, don't add any more.
+        answer: Sakto
+        options:
+          - Sakto
+          - Kulang
+          - Sobra
+      - audio: kurot_na_asin
+        audio_text: Kurot na asin.
+        type: choice
+        prompt: Which amount fits 'a pinch of salt'?
+        answer: Kurot na asin
+        distractors:
+          - Isang tasang asin
+          - Isang kilong asin
+          - Isang paketeng asin
+      - audio: kaunting_asukal_lang
+        type: listen
+        answer_tl: Kaunting asukal lang
+        extra_words:
+          - marami
+          - asin
+      - type: translate
+        prompt_en: Add water little by little.
+        answer_tl: Dagdagan mo ng tubig nang paunti-unti.
+        extra_words:
+          - mantika
+          - mabilis
+          - alisin
+  - id: cooking-measurements-6-review-03
+    title: Following a recipe - Active recall
+    xp: 10
+    exercises:
+      - audio: dalawang_tasa_kada_isang_tasang_bigas
+        audio_text: Dalawang tasa kada isang tasang bigas.
+        type: choice
+        prompt: Someone asks 'Ilang tasang tubig sa kanin?' Answer.
+        answer: Dalawang tasa kada isang tasang bigas
+        distractors:
+          - Isang kilo kada tasa
+          - Limang minuto kada tasa
+          - Isang pakete kada bigas
+      - type: match
+        pairs:
+          - tl: kada
+            en: per
+          - tl: doble
+            en: double
+          - tl: kalahati
+            en: half
+          - tl: sukatan
+            en: measuring cup
+      - type: translate
+        prompt_en: Double the recipe, we're many.
+        answer_tl: Doblehin natin ang resipe, marami tayo.
+        extra_words:
+          - hatiin
+          - kaunti
+          - bukas
+      - type: translate
+        prompt_tl: Wala akong sukatan, tantiyahin ko na lang.
+        answer_en: I don't have a measuring cup, I'll just estimate.
+        extra_words:
+          - exactly
+          - buy
+          - spoon
+      - type: fill_blank
+        sentence: ___ mo ang asukal kung matamis na masyado.
+        translation: Cut the sugar in half if it's too sweet.
+        answer: Kalahatiin
+        options:
+          - Kalahatiin
+          - Doblehin
+          - Dagdagan
+      - audio: doblehin_natin_ang_resipe
+        type: listen
+        answer_tl: Doblehin natin ang resipe
+        extra_words:
+          - hatiin
+          - bukas
+      - audio: tantiya_lang_sanay_na_ako
+        audio_text: Tantiya lang, sanay na ako.
+        type: choice
+        prompt: A friend asks how you measure without a cup. Reply naturally.
+        answer: Tantiya lang, sanay na ako
+        distractors:
+          - Wala akong niluluto
+          - Bumibili lang ako ng ulam
+          - Mahal ang sukatan
+      - type: translate
+        prompt_en: For every kilo of pork, use one cup of vinegar.
+        answer_tl: Kada kilong baboy, isang tasang suka.
+        extra_words:
+          - manok
+          - dalawang
+          - toyo
+  - id: cooking-measurements-1-review-03
+    title: Cups and spoons - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Isang tasang tubig lang.
+        answer_en: Just one cup of water.
+        extra_words:
+          - two
+          - spoon
+          - rice
+      - type: fill_blank
+        sentence: Isang ___ ng asin ang kailangan.
+        translation: One teaspoon of salt is needed.
+        answer: kutsarita
+        options:
+          - kutsarita
+          - tasa
+          - kilo
+      - audio: isang_tasang_tubig
+        type: listen
+        answer_tl: Isang tasang tubig
+        extra_words:
+          - dalawang
+          - bigas
+      - audio: ilang_tasang_bigas
+        audio_text: Ilang tasang bigas?
+        type: choice
+        prompt: How do you ask how many cups of rice?
+        answer: Ilang tasang bigas?
+        distractors:
+          - Magkano ang bigas?
+          - Saan ang bigas?
+          - Sino ang bumili ng bigas?
+      - type: translate
+        prompt_en: Three tablespoons of soy sauce.
+        answer_tl: Tatlong kutsarang toyo.
+        extra_words:
+          - apat
+          - suka
+          - tasa
+      - type: match
+        pairs:
+          - tl: tasa
+            en: cup
+          - tl: kutsara
+            en: tablespoon
+          - tl: kutsarita
+            en: teaspoon
+          - tl: baso
+            en: glass
+      - audio: isang_kutsarita
+        audio_text: Isang kutsarita.
+        type: choice
+        prompt: "'Isang kutsarita' means..."
+        answer: One teaspoon
+        distractors:
+          - One tablespoon
+          - One cup
+          - One glass
+      - audio: dalawang_tasang_bigas
+        audio_text: Dalawang tasang bigas.
+        type: choice
+        prompt: "'Dalawang tasang bigas' means..."
+        answer: Two cups of rice
+        distractors:
+          - Two spoons of rice
+          - Two kilos of rice
+          - Two bowls of rice
+  - id: cooking-measurements-2-review-03
+    title: Weights and packs - Active recall
+    xp: 10
+    exercises:
+      - audio: isang_kutsarita
+        audio_text: Isang kutsarita.
+        type: choice
+        prompt: Which is the smallest amount?
+        answer: Isang kutsarita
+        distractors:
+          - Isang tasa
+          - Isang kilo
+          - Isang pakete
+      - audio: kalahating_kilong_baboy
+        type: listen
+        answer_tl: Kalahating kilong baboy
+        extra_words:
+          - isang
+          - manok
+      - type: translate
+        prompt_tl: Dalawang kilo, hati sa dalawang lalagyan.
+        answer_en: Two kilos, split into two containers.
+        extra_words:
+          - three
+          - cup
+          - pack
+      - type: translate
+        prompt_en: How many grams is that?
+        answer_tl: Ilang gramo iyan?
+        extra_words:
+          - magkano
+          - tasa
+          - kilo
+      - type: match
+        pairs:
+          - tl: kalahating kilo
+            en: half a kilo
+          - tl: isang kilo
+            en: one kilo
+          - tl: gramo
+            en: gram
+          - tl: pakete
+            en: pack
+      - audio: kalahating_kilong_baboy
+        audio_text: Kalahating kilong baboy.
+        type: choice
+        prompt: "'Kalahating kilong baboy' means..."
+        answer: Half a kilo of pork
+        distractors:
+          - One kilo of pork
+          - Two kilos of pork
+          - A quarter kilo of pork
+      - type: translate
+        prompt_en: One pack of sinigang mix.
+        answer_tl: Isang paketeng sinigang mix.
+        extra_words:
+          - dalawang
+          - kilo
+          - bigas
+      - type: fill_blank
+        sentence: Bumili ka ng isang ___ ng manok.
+        translation: Buy one kilo of chicken.
+        answer: kilo
+        options:
+          - kilo
+          - tasa
+          - kutsara

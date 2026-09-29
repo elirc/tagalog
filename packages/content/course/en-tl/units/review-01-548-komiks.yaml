@@ -1,0 +1,413 @@
+# Generated from 548-komiks.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: komiks-review-01
+title: Komiks - Review 1
+section: culture-and-media
+description: "Review komiks. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: komiks-1-review-01
+    title: The vocabulary of komiks - Recognition
+    xp: 10
+    exercises:
+      - audio: kontrabida
+        audio_text: Kontrabida.
+        type: choice
+        prompt: "'Kontrabida' means..."
+        answer: The villain
+        distractors:
+          - The hero
+          - The artist
+          - The narrator
+      - audio: bida
+        audio_text: Bida.
+        type: choice
+        prompt: "'Bida' means..."
+        answer: The lead character
+        distractors:
+          - The ending
+          - The cover
+          - The writer
+      - type: translate
+        prompt_tl: Si Darna ang bida sa komiks na ito.
+        answer_en: Darna is the hero in this comic.
+        extra_words:
+          - villain
+          - artist
+          - book
+      - type: fill_blank
+        sentence: Maganda ang ___ sa pabalat.
+        translation: The drawing on the cover is beautiful.
+        answer: guhit
+        options:
+          - guhit
+          - bida
+          - kuwento
+      - audio: mahilig_ako_sa_komiks
+        type: listen
+        answer_tl: Mahilig ako sa komiks
+        extra_words:
+          - ayaw
+          - libro
+      - audio: pabalat
+        audio_text: Pabalat.
+        type: choice
+        prompt: "'Pabalat' means..."
+        answer: Cover
+        distractors:
+          - Page
+          - Chapter
+          - Panel
+      - type: translate
+        prompt_en: I read comics every week.
+        answer_tl: Nagbabasa ako ng komiks linggo-linggo.
+        extra_words:
+          - sumusulat
+          - bukas
+          - sila
+      - type: match
+        pairs:
+          - tl: komiks
+            en: comics
+          - tl: bida
+            en: lead character
+          - tl: kontrabida
+            en: villain
+          - tl: guhit
+            en: drawing
+  - id: komiks-2-review-01
+    title: Making a comic - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Gumuguhit siya ng tauhan araw-araw.
+        answer_en: He draws characters every day.
+        extra_words:
+          - writes
+          - reads
+          - weekly
+      - type: fill_blank
+        sentence: Nasa ikalimang ___ na ang kuwento.
+        translation: The story is already on the fifth chapter.
+        answer: kabanata
+        options:
+          - kabanata
+          - tauhan
+          - guhit
+      - type: translate
+        prompt_en: The writer created a new character.
+        answer_tl: Gumawa ng bagong tauhan ang manunulat.
+        extra_words:
+          - luma
+          - bata
+          - wala
+      - audio: sino_ang_gumuhit_nito
+        type: listen
+        answer_tl: Sino ang gumuhit nito
+        extra_words:
+          - sumulat
+          - kailan
+      - audio: banghay
+        audio_text: Banghay.
+        type: choice
+        prompt: "'Banghay' means..."
+        answer: Plot
+        distractors:
+          - Ink
+          - Deadline
+          - Bookstore
+      - type: translate
+        prompt_tl: Malinaw ang banghay ng kuwento.
+        answer_en: The plot of the story is clear.
+        extra_words:
+          - confusing
+          - long
+          - drawing
+      - type: match
+        pairs:
+          - tl: manunulat
+            en: writer
+          - tl: ilustrador
+            en: illustrator
+          - tl: kabanata
+            en: chapter
+          - tl: tauhan
+            en: character
+      - audio: ang_ilustrador
+        audio_text: Ang ilustrador.
+        type: choice
+        prompt: Who draws the pictures?
+        answer: Ang ilustrador
+        distractors:
+          - Ang manunulat
+          - Ang bida
+          - Ang mambabasa
+  - id: komiks-3-review-01
+    title: Heroes on the page - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Panday ang tawag sa ___ ng bakal.
+        translation: A panday is what you call a worker of iron.
+        answer: manggagawa
+        options:
+          - manggagawa
+          - manunulat
+          - mananayaw
+      - type: translate
+        prompt_en: The hero is strong but kind.
+        answer_tl: Malakas pero mabait ang bida.
+        extra_words:
+          - mahina
+          - masama
+          - bata
+      - audio: matapang_ang_bida_sa_kuwento
+        type: listen
+        answer_tl: Matapang ang bida sa kuwento
+        extra_words:
+          - duwag
+          - komiks
+      - type: choice
+        prompt: Kenkoy is remembered mainly for...
+        answer: Comedy
+        distractors:
+          - Horror
+          - War stories
+          - Romance only
+      - type: translate
+        prompt_tl: Nakakatawa ang mga kuwento ni Kenkoy.
+        answer_en: Kenkoy's stories are funny.
+        accept:
+          - The Kenkoy stories are funny
+        extra_words:
+          - sad
+          - long
+          - drawings
+      - type: match
+        pairs:
+          - tl: Darna
+            en: winged heroine with a magic stone
+          - tl: Kenkoy
+            en: classic comic funnyman
+          - tl: Panday
+            en: blacksmith hero with a comet blade
+          - tl: lakas
+            en: strength
+      - audio: bato
+        audio_text: Bato.
+        type: choice
+        prompt: Darna transforms after swallowing a...
+        answer: Bato
+        distractors:
+          - Prutas
+          - Singsing
+          - Susi
+      - type: translate
+        prompt_tl: Lumilipad si Darna sa langit.
+        answer_en: Darna flies in the sky.
+        extra_words:
+          - swims
+          - runs
+          - sea
+  - id: komiks-4-review-01
+    title: Talking about a story - Recognition
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_en: Many readers wait for the next chapter.
+        answer_tl: Maraming mambabasa ang naghihintay sa susunod na kabanata.
+        extra_words:
+          - kaunti
+          - kahapon
+          - wala
+      - audio: ano_ang_nangyari_sa_simula
+        type: listen
+        answer_tl: Ano ang nangyari sa simula
+        extra_words:
+          - wakas
+          - sino
+      - audio: nakakakilig_ang_kuwento
+        audio_text: Nakakakilig ang kuwento.
+        type: choice
+        prompt: How do you say a story is exciting?
+        answer: Nakakakilig ang kuwento
+        distractors:
+          - Nakakaantok ang kuwento
+          - Nakakagutom ang kuwento
+          - Nakakapagod ang kuwento
+      - type: translate
+        prompt_tl: Hindi ko inaasahan ang wakas.
+        answer_en: I did not expect the ending.
+        extra_words:
+          - liked
+          - wrote
+          - beginning
+      - type: match
+        pairs:
+          - tl: tagpo
+            en: scene
+          - tl: wakas
+            en: ending
+          - tl: simula
+            en: beginning
+          - tl: mambabasa
+            en: reader
+      - audio: sa_wakas_ng_kuwento
+        audio_text: Sa wakas ng kuwento.
+        type: choice
+        prompt: "'Sa wakas ng kuwento' means..."
+        answer: At the end of the story
+        distractors:
+          - At the start of the story
+          - In the middle of the page
+          - On the cover
+      - type: translate
+        prompt_tl: Malungkot ang wakas pero maganda.
+        answer_en: The ending is sad but beautiful.
+        extra_words:
+          - happy
+          - short
+          - reader
+      - type: fill_blank
+        sentence: Paborito ko ang ___ sa bubong.
+        translation: My favorite is the scene on the roof.
+        answer: tagpo
+        options:
+          - tagpo
+          - wakas
+          - simula
+  - id: komiks-5-review-01
+    title: Old komiks, new komiks - Recognition
+    xp: 15
+    exercises:
+      - audio: luma_na_ang_komiks_na_ito
+        type: listen
+        answer_tl: Luma na ang komiks na ito
+        extra_words:
+          - bago
+          - mahal
+      - audio: sinusubaybayan_ko
+        audio_text: Sinusubaybayan ko.
+        type: choice
+        prompt: "'Sinusubaybayan ko' means..."
+        answer: I am following it
+        distractors:
+          - I am drawing it
+          - I sold it
+          - I forgot it
+      - type: translate
+        prompt_tl: Marami nang Pilipinong gumagawa ng webcomics.
+        answer_en: Many Filipinos now make webcomics.
+        extra_words:
+          - few
+          - read
+          - sell
+      - audio: sa_mga_sari_sari_store_at_tindahan
+        audio_text: Sa mga sari-sari store at tindahan.
+        type: choice
+        prompt: Where were komiks traditionally sold?
+        answer: Sa mga sari-sari store at tindahan
+        distractors:
+          - Sa mga simbahan lang
+          - Sa mga paaralan lang
+          - Sa mga ospital
+      - type: match
+        pairs:
+          - tl: luma
+            en: old
+          - tl: bago
+            en: new
+          - tl: online
+            en: online
+          - tl: koleksiyon
+            en: collection
+      - type: translate
+        prompt_tl: Online na ang maraming komiks ngayon.
+        answer_en: Many comics are online now.
+        extra_words:
+          - expensive
+          - before
+          - printed
+      - type: fill_blank
+        sentence: May ___ ng lumang komiks ang lolo ko.
+        translation: My grandfather has a collection of old comics.
+        answer: koleksiyon
+        options:
+          - koleksiyon
+          - tagpo
+          - banghay
+      - type: translate
+        prompt_en: I follow a new comic on my phone.
+        answer_tl: Sinusubaybayan ko ang bagong komiks sa telepono ko.
+        extra_words:
+          - luma
+          - libro
+          - hindi
+  - id: komiks-6-review-01
+    title: Recommending a comic - Recognition
+    xp: 15
+    exercises:
+      - audio: umiyak_ako_sa_wakas
+        audio_text: Umiyak ako sa wakas.
+        type: choice
+        prompt: How do you say you cried at the ending?
+        answer: Umiyak ako sa wakas
+        distractors:
+          - Tumawa ako sa wakas
+          - Natulog ako sa wakas
+          - Kumain ako sa wakas
+      - type: translate
+        prompt_en: Lend me your comic tomorrow.
+        answer_tl: Pahiram mo sa akin ang komiks mo bukas.
+        extra_words:
+          - kahapon
+          - hindi
+          - bili
+      - type: translate
+        prompt_en: What comic are you reading?
+        answer_tl: Anong komiks ang binabasa mo?
+        extra_words:
+          - kailan
+          - sino
+          - libro
+      - audio: oo_subukan_mo
+        audio_text: Oo, subukan mo.
+        type: choice
+        prompt: A friend asks 'Maganda ba?' about a comic. Which reply recommends it?
+        answer: Oo, subukan mo
+        distractors:
+          - Hindi ko pa nakita
+          - Wala akong komiks
+          - Mahal ang pabalat
+      - type: match
+        pairs:
+          - tl: paborito
+            en: favorite
+          - tl: nakakatawa
+            en: funny
+          - tl: nakakatakot
+            en: scary
+          - tl: nakakaiyak
+            en: tear-jerking
+      - type: translate
+        prompt_tl: Nakakatakot ang kabanata kagabi.
+        answer_en: Last night's chapter was scary.
+        extra_words:
+          - funny
+          - boring
+          - morning
+      - type: fill_blank
+        sentence: ___ ko ang kontrabida kaysa sa bida.
+        translation: I like the villain more than the hero.
+        answer: Mas gusto
+        options:
+          - Mas gusto
+          - Ayaw
+          - Hindi gusto
+      - audio: paborito_ko_ang_komiks_na_ito
+        type: listen
+        answer_tl: Paborito ko ang komiks na ito
+        extra_words:
+          - ayaw
+          - luma

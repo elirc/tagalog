@@ -1,0 +1,415 @@
+# Generated from 039-snacks-merienda.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: snacks-merienda-review-01
+title: Merienda - Review 1
+section: foundations
+description: "Review merienda. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: snacks-merienda-1-review-01
+    title: Snack words - Recognition
+    xp: 10
+    exercises:
+      - audio: merienda
+        audio_text: Merienda.
+        type: choice
+        prompt: "'Merienda' means..."
+        answer: A snack between meals
+        distractors:
+          - A full dinner
+          - A morning drink
+          - A dessert only
+      - audio: biskwit
+        audio_text: Biskwit.
+        type: choice
+        prompt: "'Biskwit' means..."
+        answer: Biscuit
+        distractors:
+          - Bread roll
+          - Candy
+          - Cake
+      - type: translate
+        prompt_tl: Merienda muna tayo.
+        answer_en: Let's have a snack first.
+        extra_words:
+          - dinner
+          - later
+          - alone
+      - type: fill_blank
+        sentence: Kumakain kami ng ___ tuwing hapon.
+        translation: We eat a snack every afternoon.
+        answer: merienda
+        options:
+          - merienda
+          - almusal
+          - hapunan
+      - audio: merienda_muna_tayo
+        type: listen
+        answer_tl: Merienda muna tayo
+        extra_words:
+          - hapunan
+          - mamaya
+      - audio: merienda_sa_hapon
+        audio_text: Merienda sa hapon.
+        type: choice
+        prompt: When is merienda usually eaten?
+        answer: Between meals
+        distractors:
+          - Only at midnight
+          - Only at breakfast
+          - Only on Sundays
+      - type: translate
+        prompt_en: I want juice.
+        answer_tl: Gusto ko ng juice.
+        extra_words:
+          - kape
+          - ayaw
+          - tubig
+      - type: match
+        pairs:
+          - tl: merienda
+            en: afternoon snack
+          - tl: meryenda sa hapon
+            en: afternoon snack time
+          - tl: biskwit
+            en: biscuit
+          - tl: juice
+            en: juice
+  - id: snacks-merienda-2-review-01
+    title: Rice cakes and sweets - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Matamis ang puto.
+        answer_en: The rice cake is sweet.
+        extra_words:
+          - salty
+          - sour
+          - bread
+      - type: translate
+        prompt_en: I like bibingka.
+        answer_tl: Gusto ko ng bibingka.
+        extra_words:
+          - ayaw
+          - puto
+          - kape
+      - type: fill_blank
+        sentence: Balot ng dahon ang ___.
+        translation: The suman is wrapped in leaves.
+        answer: suman
+        options:
+          - suman
+          - biskwit
+          - juice
+      - audio: puto
+        audio_text: Puto.
+        type: choice
+        prompt: Which one is a steamed rice cake?
+        answer: Puto
+        distractors:
+          - Biskwit
+          - Suka
+          - Lugaw
+      - audio: matamis_ang_puto
+        type: listen
+        answer_tl: Matamis ang puto
+        extra_words:
+          - maalat
+          - bibingka
+      - type: translate
+        prompt_tl: Paborito ko ang kakanin.
+        answer_en: Rice cakes are my favorite.
+        accept:
+          - My favorite is rice cakes
+        extra_words:
+          - bread
+          - juice
+          - morning
+      - type: match
+        pairs:
+          - tl: kakanin
+            en: rice cakes
+          - tl: puto
+            en: steamed rice cake
+          - tl: bibingka
+            en: baked rice cake
+          - tl: suman
+            en: sticky rice roll
+      - audio: kakanin
+        audio_text: Kakanin.
+        type: choice
+        prompt: "'Kakanin' means..."
+        answer: Rice-based cakes
+        distractors:
+          - Fried snacks
+          - Grilled meat
+          - Sweet drinks
+  - id: snacks-merienda-3-review-01
+    title: Noodles and bread - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Masarap ang pancit sa merienda.
+        answer_en: Noodles are good for a snack.
+        extra_words:
+          - dinner
+          - expensive
+          - cold
+      - type: fill_blank
+        sentence: Ano ang ___ ng pandesal mo?
+        translation: What is the filling of your bread roll?
+        answer: palaman
+        options:
+          - palaman
+          - pila
+          - tusok
+      - audio: keso
+        audio_text: Keso.
+        type: choice
+        prompt: "'Keso' means..."
+        answer: Cheese
+        distractors:
+          - Butter
+          - Jam
+          - Egg
+      - audio: masarap_ang_pancit
+        type: listen
+        answer_tl: Masarap ang pancit
+        extra_words:
+          - pandesal
+          - mura
+      - type: translate
+        prompt_tl: Bumili ako ng pandesal sa bakery.
+        answer_en: I bought bread rolls at the bakery.
+        extra_words:
+          - sold
+          - market
+          - noodles
+      - type: match
+        pairs:
+          - tl: pancit
+            en: noodles
+          - tl: pandesal
+            en: bread roll
+          - tl: palaman
+            en: spread or filling
+          - tl: keso
+            en: cheese
+      - audio: pandesal
+        audio_text: Pandesal.
+        type: choice
+        prompt: "'Pandesal' means..."
+        answer: A small bread roll
+        distractors:
+          - A noodle dish
+          - A rice cake
+          - A cheese spread
+      - type: translate
+        prompt_en: I eat pandesal with cheese.
+        answer_tl: Kumakain ako ng pandesal na may keso.
+        extra_words:
+          - pancit
+          - gatas
+          - ayaw
+  - id: snacks-merienda-4-review-01
+    title: Snack drinks - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Isang ___ ng juice po.
+        translation: One glass of juice, please.
+        answer: baso
+        options:
+          - baso
+          - tusok
+          - yelo
+      - audio: walang_yelo_po
+        audio_text: Walang yelo po.
+        type: choice
+        prompt: How do you ask for a drink without ice?
+        answer: Walang yelo po
+        distractors:
+          - Maraming yelo po
+          - Wala pong baso
+          - Yelo lang po
+      - audio: gusto_ko_ng_malamig_na_inumin
+        type: listen
+        answer_tl: Gusto ko ng malamig na inumin
+        extra_words:
+          - mainit
+          - tubig
+      - type: translate
+        prompt_tl: Uminom tayo ng gulaman.
+        answer_en: Let's drink gulaman.
+        extra_words:
+          - eat
+          - coffee
+          - later
+      - type: match
+        pairs:
+          - tl: sago
+            en: tapioca pearls
+          - tl: gulaman
+            en: jelly drink
+          - tl: yelo
+            en: ice
+          - tl: baso
+            en: glass
+      - audio: yelo
+        audio_text: Yelo.
+        type: choice
+        prompt: "'Yelo' means..."
+        answer: Ice
+        distractors:
+          - Glass
+          - Straw
+          - Sugar
+      - type: translate
+        prompt_en: I want a cold drink.
+        answer_tl: Gusto ko ng malamig na inumin.
+        extra_words:
+          - mainit
+          - kanin
+          - ayaw
+      - type: translate
+        prompt_tl: Maraming yelo ang sago't gulaman.
+        answer_en: The sago and gulaman drink has a lot of ice.
+        extra_words:
+          - little
+          - sweet
+          - glass
+  - id: snacks-merienda-5-review-01
+    title: Snack habits - Recognition
+    xp: 10
+    exercises:
+      - audio: nagmerienda_kami_kanina
+        audio_text: Nagmerienda kami kanina.
+        type: choice
+        prompt: "'Nagmerienda kami kanina' means..."
+        answer: We had a snack a while ago
+        distractors:
+          - We will have a snack later
+          - We are having a snack now
+          - We skipped our snack
+      - audio: gutom_na_ako
+        type: listen
+        answer_tl: Gutom na ako
+        extra_words:
+          - busog
+          - uhaw
+      - type: translate
+        prompt_tl: Magmerienda tayo sa labas.
+        answer_en: Let's have our snack outside.
+        extra_words:
+          - inside
+          - cook
+          - work
+      - type: match
+        pairs:
+          - tl: magmerienda
+            en: to have a snack
+          - tl: gutom na
+            en: hungry now
+          - tl: busog
+            en: full
+          - tl: kaunti lang
+            en: just a little
+      - audio: busog_na_ako
+        audio_text: Busog na ako.
+        type: choice
+        prompt: "'Busog na ako' means..."
+        answer: I'm full already
+        distractors:
+          - I'm hungry already
+          - I'm thirsty already
+          - I'm tired already
+      - type: translate
+        prompt_en: I am hungry, let's have a snack.
+        answer_tl: Gutom na ako, magmerienda tayo.
+        extra_words:
+          - busog
+          - matulog
+          - bukas
+      - type: translate
+        prompt_tl: Kaunti lang ang kinain ko.
+        answer_en: I only ate a little.
+        extra_words:
+          - many
+          - drank
+          - tomorrow
+      - type: fill_blank
+        sentence: ___ na ako, salamat.
+        translation: I'm full already, thank you.
+        answer: Busog
+        options:
+          - Busog
+          - Gutom
+          - Uhaw
+  - id: snacks-merienda-6-review-01
+    title: Inviting a friend - Recognition
+    xp: 10
+    exercises:
+      - audio: salamat_po_busog_pa_ako
+        audio_text: Salamat po, busog pa ako.
+        type: choice
+        prompt: Someone offers food and you are full. A polite refusal is...
+        answer: Salamat po, busog pa ako
+        distractors:
+          - Ayaw ko ng pagkain mo
+          - Wala akong oras
+          - Mahal ang merienda
+      - type: translate
+        prompt_en: The snack is ready.
+        answer_tl: Handa na ang merienda.
+        extra_words:
+          - almusal
+          - wala
+          - mainit
+      - audio: magmerienda_po_tayo
+        audio_text: Magmerienda po tayo.
+        type: choice
+        prompt: A polite way to invite an older neighbor to a snack is...
+        answer: Magmerienda po tayo
+        distractors:
+          - Merienda ka na lang
+          - Wala po tayong merienda
+          - Ayaw ko pong magmerienda
+      - type: translate
+        prompt_en: Come in, we have snacks.
+        answer_tl: Tuloy po kayo, may merienda kami.
+        extra_words:
+          - wala
+          - bukas
+          - hapunan
+      - type: match
+        pairs:
+          - tl: Kain tayo.
+            en: Let's eat.
+          - tl: Busog pa ako.
+            en: I'm still full.
+          - tl: Mamaya na lang.
+            en: Maybe later.
+          - tl: Sige, salamat.
+            en: Sure, thanks.
+      - type: translate
+        prompt_tl: Ano ang merienda natin mamaya?
+        answer_en: What is our snack later?
+        extra_words:
+          - yesterday
+          - breakfast
+          - who
+      - type: fill_blank
+        sentence: May ___ ba tayo mamaya?
+        translation: Do we have a snack later?
+        answer: merienda
+        options:
+          - merienda
+          - palengke
+          - klase
+      - audio: may_merienda_kami
+        type: listen
+        answer_tl: May merienda kami
+        extra_words:
+          - wala
+          - hapunan

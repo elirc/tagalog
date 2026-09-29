@@ -1,0 +1,270 @@
+id: career-plans
+title: Career plans
+section: people-and-work
+description: Discuss ambitions, job hunting, salary expectations and long-term goals.
+tip: >-
+  For ambitions, "gusto kong maging" plus a job noun is the base pattern: "Gusto
+  kong maging arkitekto." = I want to be an architect. "Balak" is a concrete
+  plan and "pangarap" a dream. For the future, "sa loob ng limang taon" = within
+  five years.
+lessons:
+  - id: career-plans-1
+    title: What I want to be
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: trabaho, en: job }
+          - { tl: karera, en: career }
+          - { tl: balak, en: plan }
+          - { tl: maging, en: to become }
+      - type: choice
+        prompt: "'Gusto kong maging guro' means..."
+        answer: I want to become a teacher
+        distractors: [I am a teacher, I like my teacher, I studied teaching]
+        audio: gusto_kong_maging_guro
+        audio_text: Gusto kong maging guro.
+      - type: choice
+        prompt: "'Balak' means..."
+        answer: Plan
+        distractors: [Ball, Balance, Bag]
+        audio: balak
+        audio_text: Balak.
+      - type: translate
+        prompt_tl: Balak kong magtrabaho sa ospital.
+        answer_en: I plan to work at a hospital.
+        extra_words: [school, studied, tomorrow]
+      - type: fill_blank
+        sentence: "Gusto kong ___ inhinyero balang-araw."
+        translation: "I want to become an engineer someday."
+        answer: maging
+        options: [maging, magtapos, mag-aral]
+      - type: listen
+        audio: gusto_kong_maging_doktor
+        answer_tl: Gusto kong maging doktor
+        extra_words: [guro, bukas]
+      - type: choice
+        prompt: "'Ano ang balak mo pagkatapos?' asks..."
+        answer: What do you plan to do afterwards?
+        distractors: [What did you do before?, Who is your boss?, Where do you live?]
+        audio: ano_ang_balak_mo_pagkatapos
+        audio_text: Ano ang balak mo pagkatapos?
+      - type: translate
+        prompt_en: I have no plan yet.
+        answer_tl: Wala pa akong balak.
+        extra_words: [meron, karera, sila]
+  - id: career-plans-2
+    title: Job hunting
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: maghanap ng trabaho, en: to look for work }
+          - { tl: aplikasyon, en: application }
+          - { tl: interbyu, en: job interview }
+          - { tl: bakante, en: vacancy }
+      - type: choice
+        prompt: "'May bakante ba kayo?' asks..."
+        answer: Do you have any openings?
+        distractors: [Are you closed?, Do you have a break?, Is the seat empty?]
+        audio: may_bakante_ba_kayo
+        audio_text: May bakante ba kayo?
+      - type: translate
+        prompt_tl: Tatlong buwan na akong naghahanap ng trabaho.
+        answer_en: I've been looking for work for three months.
+        extra_words: [weeks, found, tomorrow]
+      - type: fill_blank
+        sentence: "May ___ ako sa Miyerkules ng umaga."
+        translation: "I have a job interview on Wednesday morning."
+        answer: interbyu
+        options: [interbyu, bakante, trabaho]
+      - type: translate
+        prompt_en: I sent ten applications.
+        answer_tl: Nagpadala ako ng sampung aplikasyon.
+        extra_words: [lima, interbyu, sila]
+      - type: listen
+        audio: naghahanap_ako_ng_trabaho
+        answer_tl: Naghahanap ako ng trabaho
+        extra_words: [nakahanap, bukas]
+      - type: choice
+        prompt: "Interviewer: 'Bakit ka nag-apply dito?' Best reply..."
+        answer: Dahil po tugma ang kurso ko sa trabahong ito
+        distractors: [Wala po akong dahilan, Malapit lang po sa bahay ko kaya bahala na, Hindi ko po alam ang kompanya ninyo]
+        audio: dahil_po_tugma_ang_kurso_ko
+        audio_text: Dahil po tugma ang kurso ko.
+      - type: translate
+        prompt_tl: Hindi ako natanggap pero may isa pang interbyu ako.
+        answer_en: I wasn't hired, but I have one more interview.
+        extra_words: [accepted, none, plan]
+  - id: career-plans-3
+    title: Pay and conditions
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: suweldo, en: salary }
+          - { tl: benepisyo, en: benefits }
+          - { tl: kontrata, en: contract }
+          - { tl: regular, en: permanent employee }
+      - type: choice
+        prompt: "'Magkano ang suweldo?' asks..."
+        answer: How much is the salary?
+        distractors: [When is payday?, Where do I work?, Who is the manager?]
+        audio: magkano_ang_suweldo
+        audio_text: Magkano ang suweldo?
+      - type: translate
+        prompt_tl: Anim na buwan ang kontrata ko.
+        answer_en: My contract is six months.
+        extra_words: [three, years, salary]
+      - type: fill_blank
+        sentence: "Maganda ang ___ sa kompanyang ito."
+        translation: "The benefits at this company are good."
+        answer: benepisyo
+        options: [benepisyo, kontrata, interbyu]
+      - type: translate
+        prompt_en: I became a permanent employee last year.
+        answer_tl: Naging regular ako noong isang taon.
+        extra_words: [kontraktwal, suweldo, bukas]
+      - type: listen
+        audio: maganda_ang_benepisyo_dito
+        answer_tl: Maganda ang benepisyo dito
+        extra_words: [mababa, suweldo]
+      - type: choice
+        prompt: "Which states a salary expectation politely?"
+        answer: Sana po nasa tatlumpung libo, pero bukas po ako sa usapan
+        distractors: [Wala po akong pakialam sa suweldo, Bigyan po ninyo ako ng milyon, Bakit po kayo nagtatanong]
+        audio: sana_po_nasa_tatlumpung_libo
+        audio_text: Sana po nasa tatlumpung libo.
+      - type: translate
+        prompt_tl: Mababa ang suweldo pero maganda ang karanasan.
+        answer_en: The pay is low but the experience is good.
+        extra_words: [high, contract, tomorrow]
+  - id: career-plans-4
+    title: Growth and goals
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: layunin, en: goal }
+          - { tl: umasenso, en: to advance }
+          - { tl: promosyon, en: promotion }
+          - { tl: kasanayan, en: skill }
+      - type: choice
+        prompt: "'Umasenso' means..."
+        answer: To move up in life or work
+        distractors: [To resign, To relocate, To rest]
+        audio: umasenso
+        audio_text: Umasenso.
+      - type: translate
+        prompt_tl: Layunin kong maging manedyer sa loob ng limang taon.
+        answer_en: My goal is to become a manager within five years.
+        extra_words: [three, teacher, yesterday]
+      - type: fill_blank
+        sentence: "Kailangan kong paunlarin ang aking mga ___."
+        translation: "I need to improve my skills."
+        answer: kasanayan
+        options: [kasanayan, layunin, promosyon]
+      - type: translate
+        prompt_en: I got a promotion last month.
+        answer_tl: Nabigyan ako ng promosyon noong isang buwan.
+        extra_words: [taon, suweldo, sila]
+      - type: listen
+        audio: gusto_kong_umasenso
+        answer_tl: Gusto kong umasenso
+        extra_words: [magpahinga, bukas]
+      - type: choice
+        prompt: "Which is a realistic five-year answer?"
+        answer: Sa loob ng limang taon, sana may sarili na akong maliit na negosyo
+        distractors: [Wala akong iniisip na kinabukasan, Sikat na ako sa isang linggo, Hindi na ako magtatrabaho kailanman]
+        audio: sa_loob_ng_limang_taon
+        audio_text: Sa loob ng limang taon.
+      - type: translate
+        prompt_tl: Nag-aaral ako ng bagong kasanayan tuwing gabi.
+        answer_en: I study a new skill every night.
+        extra_words: [morning, goal, promotion]
+  - id: career-plans-5
+    title: Mixed practice
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: negosyo, en: business }
+          - { tl: puhunan, en: capital }
+          - { tl: panganib, en: risk }
+          - { tl: matatag, en: stable }
+      - type: choice
+        prompt: "'Puhunan' means..."
+        answer: Capital or startup money
+        distractors: [Profit, Debt, Salary]
+        audio: puhunan
+        audio_text: Puhunan.
+      - type: translate
+        prompt_tl: Gusto kong magbukas ng maliit na negosyo.
+        answer_en: I want to open a small business.
+        extra_words: [big, close, tomorrow]
+      - type: fill_blank
+        sentence: "May ___ ang bawat negosyo."
+        translation: "Every business has risk."
+        answer: panganib
+        options: [panganib, puhunan, suweldo]
+      - type: translate
+        prompt_en: I want a stable job.
+        answer_tl: Gusto ko ng matatag na trabaho.
+        extra_words: [negosyo, panganib, sila]
+      - type: listen
+        audio: gusto_kong_magnegosyo
+        answer_tl: Gusto kong magnegosyo
+        extra_words: [trabaho, bukas]
+      - type: choice
+        prompt: "Which weighs the choice fairly?"
+        answer: Mas matatag ang empleyado pero mas malaki ang kita sa negosyo
+        distractors: [Walang kuwenta ang trabaho, Walang panganib ang negosyo, Hindi ako marunong magdesisyon]
+        audio: mas_matatag_ang_empleyado
+        audio_text: Mas matatag ang empleyado.
+      - type: translate
+        prompt_tl: Nag-iipon muna ako ng puhunan bago magsimula.
+        answer_en: I'm saving up capital first before starting.
+        extra_words: [spending, business, tomorrow]
+  - id: career-plans-6
+    title: Talking about the future
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "Relative: 'Saan mo balak magtrabaho?' Best reply..."
+        answer: Dito po muna sa Pilipinas, tapos baka sa ibang bansa
+        distractors: [Wala po akong balak kailanman, Bukas po ang interbyu ninyo, Guro po ang kapatid ko]
+        audio: dito_po_muna_sa_pilipinas
+        audio_text: Dito po muna sa Pilipinas.
+      - type: translate
+        prompt_tl: Ayoko munang magpakasal, gusto ko munang umasenso.
+        answer_en: I don't want to marry yet, I want to get ahead first.
+        extra_words: [later, business, teacher]
+      - type: match
+        pairs:
+          - { tl: kinabukasan, en: the future }
+          - { tl: desisyon, en: decision }
+          - { tl: pagsisikap, en: effort }
+          - { tl: suporta, en: support }
+      - type: fill_blank
+        sentence: "Salamat po sa ___ ninyo sa akin."
+        translation: "Thank you for your support to me."
+        answer: suporta
+        options: [suporta, desisyon, panganib]
+      - type: listen
+        audio: mahirap_ang_desisyon_na_ito
+        answer_tl: Mahirap ang desisyon na ito
+        extra_words: [madali, bukas]
+      - type: translate
+        prompt_en: I'll work hard for my family.
+        answer_tl: Magsisikap ako para sa pamilya ko.
+        extra_words: [titigil, bukas, sila]
+      - type: choice
+        prompt: "Which closes a career conversation with hope?"
+        answer: Basta magsikap tayo, may darating ding tamang pagkakataon
+        distractors: [Wala nang pag-asa, Huwag na tayong mangarap, Tapos na ang lahat]
+        audio: basta_magsikap_tayo
+        audio_text: Basta magsikap tayo.
+      - type: translate
+        prompt_tl: Malinaw na ang kinabukasan na gusto ko.
+        answer_en: The future I want is clear now.
+        extra_words: [unclear, business, yesterday]

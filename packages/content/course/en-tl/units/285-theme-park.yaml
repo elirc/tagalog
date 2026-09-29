@@ -1,0 +1,268 @@
+id: theme-park
+title: At the theme park
+section: out-and-about
+description: Buy tickets, pick rides, survive the queues, and get the family home again.
+tip: >-
+  The attractions are usually just called "rides"; one turn on one is a "sakay"
+  and the verb is "sumakay". Queue talk is short: "Ang haba ng pila", "Dito po
+  ang dulo ng pila", "Huwag po kayong sumingit". Height limits are given in
+  metres, as in "Bawal po ang batang wala pang isang metro."
+lessons:
+  - id: theme-park-1
+    title: Tickets and entrance
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: tiket, en: ticket }
+          - { tl: bayad sa pasok, en: entrance fee }
+          - { tl: parke, en: park }
+          - { tl: matanda, en: adult }
+      - type: choice
+        prompt: "'Magkano po ang bayad sa pasok?' asks..."
+        answer: How much is the entrance fee?
+        distractors: [What time does the park open?, Where is the ticket booth?, Is the ride included today?]
+        audio: magkano_po_ang_bayad_sa_pasok
+        audio_text: Magkano po ang bayad sa pasok?
+      - type: translate
+        prompt_tl: May diskwento po ba para sa bata?
+        answer_en: Is there a discount for children?
+        extra_words: [adults, tickets, today]
+      - type: fill_blank
+        sentence: "Dalawang tiket po para sa ___ at isa para sa bata."
+        translation: "Two tickets for adults and one for a child."
+        answer: matanda
+        options: [matanda, guro, bisita]
+      - type: translate
+        prompt_en: Are the rides included in the ticket?
+        answer_tl: Kasama na po ba ang rides sa tiket?
+        extra_words: [pagkain, bukas, mahal]
+      - type: choice
+        prompt: "'Sarado po ang parke tuwing Lunes' means..."
+        answer: The park is closed on Mondays
+        distractors: [The park is open on Mondays, The park is closed on Tuesdays, The park closes early on Mondays]
+        audio: sarado_po_ang_parke_tuwing_lunes
+        audio_text: Sarado po ang parke tuwing Lunes.
+      - type: listen
+        audio: magkano_po_ang_bayad_sa_pasok
+        answer_tl: Magkano po ang bayad sa pasok
+        extra_words: [tiket, bata]
+      - type: translate
+        prompt_en: We will buy four tickets.
+        answer_tl: Bibili po kami ng apat na tiket.
+        extra_words: [lima, bukas, pila]
+  - id: theme-park-2
+    title: The rides
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: sakay, en: a ride }
+          - { tl: sumakay, en: to ride }
+          - { tl: mabilis, en: fast }
+          - { tl: nakakahilo, en: dizzying }
+      - type: choice
+        prompt: "'Nakakahilo po ang sakay na iyan' means..."
+        answer: That ride makes you dizzy
+        distractors: [That ride is very slow, That ride is for kids only, That ride is closed today]
+        audio: nakakahilo_po_ang_sakay_na_iyan
+        audio_text: Nakakahilo po ang sakay na iyan.
+      - type: translate
+        prompt_tl: Gusto kong sumakay sa roller coaster.
+        answer_en: I want to ride the roller coaster.
+        extra_words: [carousel, tomorrow, afraid]
+      - type: fill_blank
+        sentence: "Ayaw ko po ng ___ na sakay."
+        translation: "I do not like fast rides."
+        answer: mabilis
+        options: [mabilis, mabagal, mura]
+      - type: translate
+        prompt_en: Which ride is for small children?
+        answer_tl: Aling sakay po ang para sa maliliit na bata?
+        extra_words: [matanda, mabilis, bukas]
+      - type: choice
+        prompt: "'Isa pang ikot?' means..."
+        answer: One more round?
+        distractors: [One more ticket?, One more hour?, One more person?]
+        audio: isa_pang_ikot
+        audio_text: Isa pang ikot?
+      - type: listen
+        audio: gusto_kong_sumakay_sa_roller_coaster
+        answer_tl: Gusto kong sumakay sa roller coaster
+        extra_words: [ayaw, mabagal]
+      - type: translate
+        prompt_en: I am dizzy, I will sit down first.
+        answer_tl: Nahihilo po ako, uupo muna ako.
+        extra_words: [gutom, sasakay, mamaya]
+  - id: theme-park-3
+    title: Waiting in line
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: pila, en: queue }
+          - { tl: maghintay, en: to wait }
+          - { tl: sumingit, en: to cut in line }
+          - { tl: dulo, en: the end }
+      - type: choice
+        prompt: "'Ang haba ng pila sa sakayan' means..."
+        answer: The line at the ride is long
+        distractors: [The line at the ride is short, The line at the gate is long, The ride is closed for now]
+        audio: ang_haba_ng_pila_sa_sakayan
+        audio_text: Ang haba ng pila sa sakayan.
+      - type: translate
+        prompt_tl: Gaano po katagal ang hintay dito?
+        answer_en: How long is the wait here?
+        extra_words: [ride, cost, tomorrow]
+      - type: fill_blank
+        sentence: "Huwag po kayong ___, pumila kayo sa dulo."
+        translation: "Do not cut in line, queue at the end."
+        answer: sumingit
+        options: [sumingit, umupo, tumakbo]
+      - type: translate
+        prompt_en: We waited for one hour.
+        answer_tl: Isang oras po kaming naghintay.
+        extra_words: [dalawang, minuto, bukas]
+      - type: choice
+        prompt: "'Dito po ang dulo ng pila' means..."
+        answer: The end of the line is here
+        distractors: [The front of the line is here, The line starts at the gate, The line is closed for now]
+        audio: dito_po_ang_dulo_ng_pila
+        audio_text: Dito po ang dulo ng pila.
+      - type: listen
+        audio: gaano_po_katagal_ang_hintay_dito
+        answer_tl: Gaano po katagal ang hintay dito
+        extra_words: [pila, mahaba]
+      - type: translate
+        prompt_en: Let us try another ride first.
+        answer_tl: Subukan muna natin ang ibang sakay.
+        extra_words: [pila, bukas, mabilis]
+  - id: theme-park-4
+    title: Rules and safety
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: seatbelt, en: seatbelt }
+          - { tl: kapit nang mahigpit, en: hold on tight }
+          - { tl: isang metro, en: one metre }
+          - { tl: ligtas, en: safe }
+      - type: choice
+        prompt: "'Kapit po kayo nang mahigpit' means..."
+        answer: Hold on tight
+        distractors: [Sit down slowly, Stand up now, Step back please]
+        audio: kapit_po_kayo_nang_mahigpit
+        audio_text: Kapit po kayo nang mahigpit.
+      - type: translate
+        prompt_tl: Bawal po ang batang wala pang isang metro.
+        answer_en: A child under one metre is not allowed.
+        extra_words: [adult, two, welcome]
+      - type: fill_blank
+        sentence: "Isuot po ninyo ang ___ bago umandar."
+        translation: "Put on the seatbelt before it starts moving."
+        answer: seatbelt
+        options: [seatbelt, tiket, salamin]
+      - type: translate
+        prompt_en: Is it safe for children?
+        answer_tl: Ligtas po ba ito para sa mga bata?
+        extra_words: [mahal, matanda, bukas]
+      - type: choice
+        prompt: "'Iwan po ninyo ang bag sa locker' means..."
+        answer: Leave your bag in the locker
+        distractors: [Bring your bag on the ride, Leave your bag with the guard, Put your bag under the seat]
+        audio: iwan_po_ninyo_ang_bag_sa_locker
+        audio_text: Iwan po ninyo ang bag sa locker.
+      - type: listen
+        audio: ligtas_po_ba_ito_para_sa_mga_bata
+        answer_tl: Ligtas po ba ito para sa mga bata
+        extra_words: [mahal, bawal]
+      - type: translate
+        prompt_en: My child is afraid of heights.
+        answer_tl: Takot sa taas ang anak ko.
+        extra_words: [tubig, bata, bukas]
+  - id: theme-park-5
+    title: Food and rest
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: gutom, en: hungry }
+          - { tl: uhaw, en: thirsty }
+          - { tl: lilim, en: shade }
+          - { tl: magpahinga, en: to rest }
+      - type: choice
+        prompt: "'Nauuhaw na po ako' means..."
+        answer: I am thirsty now
+        distractors: [I am hungry now, I am tired now, I am dizzy now]
+        audio: nauuhaw_na_po_ako
+        audio_text: Nauuhaw na po ako.
+      - type: translate
+        prompt_tl: Magpahinga muna tayo sa lilim.
+        answer_en: Let us rest in the shade first.
+        extra_words: [eat, sun, later]
+      - type: fill_blank
+        sentence: "Mahal po ang pagkain sa ___ kaya may baon kami."
+        translation: "Food is expensive in the park so we brought our own."
+        answer: parke
+        options: [parke, bahay, palengke]
+      - type: translate
+        prompt_en: Where can we eat here?
+        answer_tl: Saan po kami pwedeng kumain dito?
+        extra_words: [matulog, magkano, bukas]
+      - type: choice
+        prompt: "'May dala kaming baon' means..."
+        answer: We brought our own food
+        distractors: [We bought food inside, We are looking for food, We finished our food]
+        audio: may_dala_kaming_baon
+        audio_text: May dala kaming baon.
+      - type: listen
+        audio: magpahinga_muna_tayo_sa_lilim
+        answer_tl: Magpahinga muna tayo sa lilim
+        extra_words: [kumain, araw]
+      - type: translate
+        prompt_en: The children are tired already.
+        answer_tl: Pagod na po ang mga bata.
+        extra_words: [gutom, tayo, bukas]
+  - id: theme-park-6
+    title: Photos and going home
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: litrato, en: photo }
+          - { tl: souvenir, en: souvenir }
+          - { tl: labasan, en: exit }
+          - { tl: uwi, en: going home }
+      - type: choice
+        prompt: "'Pakikuhanan po kami ng litrato' means..."
+        answer: Please take a photo of us
+        distractors: [Please send us the photo, Please wait for our photo, Please show us the photo]
+        audio: pakikuhanan_po_kami_ng_litrato
+        audio_text: Pakikuhanan po kami ng litrato.
+      - type: translate
+        prompt_tl: Anong oras po magsasara ang parke?
+        answer_en: What time does the park close?
+        extra_words: [open, tomorrow, ride]
+      - type: fill_blank
+        sentence: "___ na tayo, gabi na."
+        translation: "Let us go home, it is night already."
+        answer: Uwi
+        options: [Uwi, Sakay, Kain]
+      - type: translate
+        prompt_en: Let us buy a souvenir first.
+        answer_tl: Bumili muna tayo ng souvenir.
+        extra_words: [pagkain, bukas, tiket]
+      - type: choice
+        prompt: "'Nasaan po ang labasan ng parke?' asks..."
+        answer: Where is the park exit?
+        distractors: [Where is the park entrance?, Where are the park lockers?, Where is the park office?]
+        audio: nasaan_po_ang_labasan_ng_parke
+        audio_text: Nasaan po ang labasan ng parke?
+      - type: listen
+        audio: anong_oras_po_magsasara_ang_parke
+        answer_tl: Anong oras po magsasara ang parke
+        extra_words: [bukas, sakay]
+      - type: translate
+        prompt_en: The children were very happy.
+        answer_tl: Sobrang saya po ng mga bata.
+        extra_words: [pagod, gutom, bukas]

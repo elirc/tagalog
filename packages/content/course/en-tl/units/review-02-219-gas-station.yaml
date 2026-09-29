@@ -1,0 +1,409 @@
+# Generated from 219-gas-station.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: gas-station-review-02
+title: At the gas station - Review 2
+section: out-and-about
+description: "Review at the gas station. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: gas-station-2-review-02
+    title: Ordering fuel - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Five hundred pesos of diesel, please.
+        answer_tl: Limang daang piso pong krudo.
+        extra_words:
+          - gasolina
+          - tangke
+          - litro
+      - audio: full_tank_po_unleaded
+        audio_text: Full tank po, unleaded.
+        type: choice
+        prompt: "'Full tank po, unleaded' means..."
+        answer: Fill it up with unleaded
+        distractors:
+          - Half a tank of diesel
+          - Check the tires
+          - Five litres only
+      - type: match
+        pairs:
+          - tl: full tank
+            en: full tank
+          - tl: kalahating tangke
+            en: half a tank
+          - tl: litro
+            en: litre
+          - tl: karga
+            en: fill-up
+      - type: translate
+        prompt_en: Three hundred pesos is enough.
+        answer_tl: Sapat na po ang tatlong daan.
+        extra_words:
+          - kulang
+          - litro
+          - tangke
+      - audio: magkano_po
+        audio_text: Magkano po?
+        type: choice
+        prompt: The attendant asks 'Magkano po?' He wants...
+        answer: How much fuel you want in pesos
+        distractors:
+          - How much you will tip
+          - How much your car costs
+          - How far you are driving
+      - audio: full_tank_po
+        type: listen
+        answer_tl: Full tank po
+        extra_words:
+          - kalahati
+          - krudo
+      - type: translate
+        prompt_tl: Magkano po ang isang litro?
+        answer_en: How much is one litre?
+        extra_words:
+          - tank
+          - diesel
+          - station
+      - type: fill_blank
+        sentence: ___ na tangke lang po.
+        translation: Only half a tank, please.
+        answer: Kalahating
+        options:
+          - Kalahating
+          - Buong
+          - Isang
+  - id: gas-station-3-review-02
+    title: Tires and checks - Guided recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Kulang po ang ___ sa radiator.
+        translation: The radiator is low on water.
+        answer: tubig
+        options:
+          - tubig
+          - langis
+          - hangin
+      - type: translate
+        prompt_en: Please check the engine oil too.
+        answer_tl: Pakitingnan din po ang langis.
+        extra_words:
+          - gulong
+          - tubig
+          - tangke
+      - audio: pakitingnan_po_ang_hangin_sa_gulong
+        audio_text: Pakitingnan po ang hangin sa gulong.
+        type: choice
+        prompt: "'Pakitingnan po ang hangin sa gulong' means..."
+        answer: Please check the tire pressure
+        distractors:
+          - Please wash the car
+          - Please change the oil
+          - Please fill the tank
+      - type: match
+        pairs:
+          - tl: hangin sa gulong
+            en: tire pressure
+          - tl: langis
+            en: engine oil
+          - tl: tubig sa radiator
+            en: radiator water
+          - tl: pakitingnan
+            en: please check
+      - type: translate
+        prompt_en: One tire looks flat.
+        answer_tl: Mukhang flat ang isang gulong.
+        extra_words:
+          - langis
+          - bago
+          - tangke
+      - audio: kulang_po_ang_hangin_sa_harap
+        audio_text: Kulang po ang hangin sa harap.
+        type: choice
+        prompt: The attendant says 'Kulang po ang hangin sa harap.' He means...
+        answer: The front tires are low
+        distractors:
+          - The rear tires are flat
+          - The engine is overheating
+          - The tank is empty
+      - audio: pakitingnan_po_ang_gulong
+        type: listen
+        answer_tl: Pakitingnan po ang gulong
+        extra_words:
+          - langis
+          - tubig
+      - type: translate
+        prompt_tl: Palitan na po natin ang langis.
+        answer_en: Let us change the oil now.
+        extra_words:
+          - check
+          - tire
+          - water
+  - id: gas-station-4-review-02
+    title: Paying and facilities - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Card po ang bayad ko, hindi cash.
+        answer_en: I am paying by card, not cash.
+        extra_words:
+          - receipt
+          - fuel
+          - later
+      - type: fill_blank
+        sentence: Bibili muna ako ng tubig sa ___ .
+        translation: I will buy water at the shop first.
+        answer: tindahan
+        options:
+          - tindahan
+          - banyo
+          - tangke
+      - type: translate
+        prompt_en: May I have a receipt, please.
+        answer_tl: Pahingi po ng resibo.
+        extra_words:
+          - sukli
+          - gasolina
+          - langis
+      - audio: nasaan_po_ang_banyo
+        audio_text: Nasaan po ang banyo?
+        type: choice
+        prompt: "'Nasaan po ang banyo?' means..."
+        answer: Where is the restroom?
+        distractors:
+          - Where is the shop?
+          - Where is the exit?
+          - Where is the pump?
+      - type: match
+        pairs:
+          - tl: resibo ng gasolina
+            en: fuel receipt
+          - tl: banyo sa gasolinahan
+            en: station restroom
+          - tl: tindahan sa gasolinahan
+            en: station shop
+          - tl: pahinga muna
+            en: a quick rest
+      - type: translate
+        prompt_en: Keep the receipt for the trip.
+        answer_tl: Itago mo ang resibo para sa biyahe.
+        extra_words:
+          - itapon
+          - gasolina
+          - banyo
+      - type: choice
+        prompt: You want to rest ten minutes here. You say...
+        answer: Magpapahinga muna kami sandali.
+        distractors:
+          - Full tank po, unleaded.
+          - Kulang po ang hangin.
+          - Palitan po ang langis.
+      - audio: pahingi_po_ng_resibo
+        type: listen
+        answer_tl: Pahingi po ng resibo
+        extra_words:
+          - sukli
+          - gasolina
+  - id: gas-station-5-review-02
+    title: On a long drive - Guided recall
+    xp: 10
+    exercises:
+      - audio: nauubusan_na_tayo_ng_gas
+        type: listen
+        answer_tl: Nauubusan na tayo ng gas
+        extra_words:
+          - puno
+          - gasolinahan
+      - type: translate
+        prompt_en: Let us fill up before the mountain road.
+        answer_tl: Magpakarga muna tayo bago ang bundok.
+        extra_words:
+          - gasolina
+          - gulong
+          - pahinga
+      - type: fill_blank
+        sentence: Dalawampung ___ pa po.
+        translation: Twenty more kilometres.
+        answer: kilometro
+        options:
+          - kilometro
+          - litro
+          - oras
+      - type: translate
+        prompt_tl: Gaano kalayo ang susunod na gasolinahan?
+        answer_en: How far is the next gas station?
+        extra_words:
+          - near
+          - fuel
+          - tire
+      - audio: nauubusan_na_tayo_ng_gas
+        audio_text: Nauubusan na tayo ng gas.
+        type: choice
+        prompt: "'Nauubusan na tayo ng gas' means..."
+        answer: We are running low on fuel
+        distractors:
+          - We just filled up
+          - We are lost
+          - We are almost there
+      - type: match
+        pairs:
+          - tl: nauubusan ng gas
+            en: running out of fuel
+          - tl: susunod na gasolinahan
+            en: next gas station
+          - tl: kilometro
+            en: kilometre
+          - tl: mahaba pa
+            en: still far
+      - type: translate
+        prompt_tl: Mabuti at may bukas pang gasolinahan.
+        answer_en: Good thing there is still a station open.
+        extra_words:
+          - closed
+          - empty
+          - expensive
+      - audio: sarado_ang_gasolinahan_sa_gabi
+        audio_text: Sarado ang gasolinahan sa gabi.
+        type: choice
+        prompt: "'Sarado ang gasolinahan sa gabi' means..."
+        answer: The station closes at night
+        distractors:
+          - The station opens at night
+          - The station is new
+          - The station has no diesel
+  - id: gas-station-6-review-02
+    title: A stop for fuel - Guided recall
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: The attendant finishes and says 'Ayos na po.' You reply...
+        answer: Salamat po, ingat.
+        distractors:
+          - Kulang pa po.
+          - Krudo po pala.
+          - Sarado na po ba?
+      - audio: unleaded_po_full_tank
+        type: listen
+        answer_tl: Unleaded po full tank
+        extra_words:
+          - krudo
+          - kalahati
+      - type: translate
+        prompt_tl: Eto po, at pahingi na rin ng resibo.
+        answer_en: Here you go, and may I have a receipt too.
+        extra_words:
+          - later
+          - water
+          - tire
+      - type: fill_blank
+        sentence: Isang ___ po lahat.
+        translation: One thousand in total.
+        answer: libo
+        options:
+          - libo
+          - daan
+          - litro
+      - type: translate
+        prompt_en: Fill it up, and please check the tires.
+        answer_tl: Full tank po, at pakitingnan ang gulong.
+        extra_words:
+          - krudo
+          - langis
+          - resibo
+      - audio: unleaded_po_full_tank
+        audio_text: Unleaded po, full tank.
+        type: choice
+        prompt: Asked 'Unleaded o krudo po?' you answer...
+        answer: Unleaded po, full tank.
+        distractors:
+          - Sa banyo po muna.
+          - Kulang po ang hangin.
+          - Pahingi po ng tubig.
+      - type: match
+        pairs:
+          - tl: Full tank po.
+            en: Fill it up, please.
+          - tl: Unleaded o krudo po?
+            en: Unleaded or diesel?
+          - tl: Unleaded po.
+            en: Unleaded, please.
+          - tl: Isang libo po lahat.
+            en: One thousand in total.
+      - type: translate
+        prompt_en: Thank you, that is all.
+        answer_tl: Salamat po, iyon lang.
+        extra_words:
+          - gasolina
+          - resibo
+          - gulong
+  - id: gas-station-1-review-02
+    title: Fuel words - Guided recall
+    xp: 10
+    exercises:
+      - audio: gasolinahan
+        audio_text: Gasolinahan.
+        type: choice
+        prompt: "'Gasolinahan' means..."
+        answer: Gas station
+        distractors:
+          - Petrol
+          - Garage
+          - Car wash
+      - type: match
+        pairs:
+          - tl: gasolinahan
+            en: gas station
+          - tl: gasolina
+            en: petrol
+          - tl: krudo
+            en: diesel
+          - tl: tangke
+            en: tank
+      - type: translate
+        prompt_en: We need to fill up first.
+        answer_tl: Magpapakarga muna tayo.
+        extra_words:
+          - gasolina
+          - tangke
+          - bukas
+      - audio: mahal_na_ang_gasolina
+        audio_text: Mahal na ang gasolina.
+        type: choice
+        prompt: "'Mahal na ang gasolina' means..."
+        answer: Petrol has gotten expensive
+        distractors:
+          - Petrol has gotten cheap
+          - The station is closed
+          - The tank is full
+      - audio: malapit_ang_gasolinahan
+        type: listen
+        answer_tl: Malapit ang gasolinahan
+        extra_words:
+          - malayo
+          - gasolina
+      - type: fill_blank
+        sentence: Halos walang laman ang ___ .
+        translation: The tank is almost empty.
+        answer: tangke
+        options:
+          - tangke
+          - gulong
+          - preno
+      - type: translate
+        prompt_tl: Malapit ang gasolinahan.
+        answer_en: The gas station is near.
+        extra_words:
+          - far
+          - diesel
+          - tank
+      - audio: krudo
+        audio_text: Krudo.
+        type: choice
+        prompt: "'Krudo' means..."
+        answer: Diesel
+        distractors:
+          - Unleaded
+          - Oil change
+          - Air

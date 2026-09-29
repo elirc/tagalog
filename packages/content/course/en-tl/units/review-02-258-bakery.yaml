@@ -1,0 +1,415 @@
+# Generated from 258-bakery.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: bakery-review-02
+title: At the bakery - Review 2
+section: out-and-about
+description: "Review at the bakery. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: bakery-2-review-02
+    title: Counting pieces - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Sampung piraso po sana.
+        answer_en: Ten pieces, please.
+        extra_words:
+          - five
+          - kilos
+          - bottles
+      - audio: anim_na_piraso_ng_pandesal_po
+        audio_text: Anim na piraso ng pandesal po.
+        type: choice
+        prompt: How do you ask for six pieces of pandesal?
+        answer: Anim na piraso ng pandesal po
+        distractors:
+          - Anim na kilo ng pandesal po
+          - Anim na bote ng pandesal po
+          - Anim na pakete ng pandesal po
+      - type: match
+        pairs:
+          - tl: piraso
+            en: piece
+          - tl: anim
+            en: six
+          - tl: sampu
+            en: ten
+          - tl: kalahati
+            en: half
+      - type: translate
+        prompt_tl: Piso lang po ang isang piraso.
+        answer_en: One piece is only one peso.
+        extra_words:
+          - two
+          - kilo
+          - expensive
+      - audio: lima_na_lang_po
+        type: listen
+        answer_tl: Lima na lang po
+        extra_words:
+          - anim
+          - piraso
+      - audio: trenta_pesos_lahat_po
+        audio_text: Trenta pesos lahat po.
+        type: choice
+        prompt: "'Trenta pesos lahat po' means..."
+        answer: Thirty pesos for everything
+        distractors:
+          - Thirty pesos each
+          - Thirty pieces in total
+          - Thirteen pesos for everything
+      - type: fill_blank
+        sentence: Ilang ___ po ang gusto ninyo?
+        translation: How many pieces would you like?
+        answer: piraso
+        options:
+          - piraso
+          - kilo
+          - bote
+      - type: translate
+        prompt_en: Three pieces of ensaymada, please.
+        answer_tl: Tatlong piraso ng ensaymada po.
+        extra_words:
+          - apat
+          - tinapay
+          - kilo
+  - id: bakery-3-review-02
+    title: Fresh from the oven - Guided recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ pa po ang pandesal, kalalabas lang sa hurno.
+        translation: The pandesal is still soft, it just came out of the oven.
+        answer: Malambot
+        options:
+          - Malambot
+          - Matigas
+          - Mahal
+      - type: translate
+        prompt_en: The bread is still warm.
+        answer_tl: Mainit pa ang tinapay.
+        extra_words:
+          - malamig
+          - malutong
+          - bukas
+      - audio: bagong_luto_po_ba_ito
+        audio_text: Bagong luto po ba ito?
+        type: choice
+        prompt: "'Bagong luto po ba ito?' asks..."
+        answer: Is this freshly baked?
+        distractors:
+          - Is this on sale?
+          - Is this the last one?
+          - Is this sweet?
+      - type: match
+        pairs:
+          - tl: bagong luto
+            en: freshly baked
+          - tl: hurno
+            en: oven
+          - tl: malutong
+            en: crisp
+          - tl: malambot
+            en: soft
+      - type: translate
+        prompt_en: I want the crisp one.
+        answer_tl: Gusto ko po yung malutong.
+        extra_words:
+          - malambot
+          - matigas
+          - tinapay
+      - audio: kalalabas_lang_sa_hurno
+        type: listen
+        answer_tl: Kalalabas lang sa hurno
+        extra_words:
+          - mainit
+          - tinapay
+      - audio: matigas_na_po_ito
+        audio_text: Matigas na po ito.
+        type: choice
+        prompt: "'Matigas na po ito' means..."
+        answer: This one has gone hard
+        distractors:
+          - This one is still warm
+          - This one is sweet
+          - This one is the biggest
+      - type: translate
+        prompt_tl: Alas-singko pa po ang susunod na batch.
+        answer_en: The next batch is at five.
+        extra_words:
+          - six
+          - ready
+          - sold
+  - id: bakery-4-review-02
+    title: Sweet and savoury - Guided recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Wala pong ___ ang tinapay na ito.
+        translation: This bread has no filling.
+        answer: palaman
+        options:
+          - palaman
+          - presyo
+          - hurno
+      - type: translate
+        prompt_en: I want the one with cheese.
+        answer_tl: Gusto ko po yung may keso.
+        extra_words:
+          - matamis
+          - palaman
+          - wala
+      - type: translate
+        prompt_tl: Masyadong matamis po para sa akin.
+        answer_en: It is too sweet for me.
+        extra_words:
+          - salty
+          - cheap
+          - small
+      - audio: anong_palaman_po
+        audio_text: Anong palaman po?
+        type: choice
+        prompt: "'Anong palaman po?' asks..."
+        answer: What filling would you like?
+        distractors:
+          - How many pieces?
+          - Is it for here?
+          - Do you want a bag?
+      - type: match
+        pairs:
+          - tl: matamis
+            en: sweet
+          - tl: maalat
+            en: salty
+          - tl: palaman
+            en: filling
+          - tl: keso
+            en: cheese
+      - type: translate
+        prompt_tl: Maalat po ang cheese bread nila.
+        answer_en: Their cheese bread is salty.
+        extra_words:
+          - sweet
+          - soft
+          - cold
+      - audio: may_keso_at_asukal
+        type: listen
+        answer_tl: May keso at asukal
+        extra_words:
+          - palaman
+          - matamis
+      - audio: yung_hindi_masyadong_matamis_po
+        audio_text: Yung hindi masyadong matamis po.
+        type: choice
+        prompt: How do you say you prefer something less sweet?
+        answer: Yung hindi masyadong matamis po
+        distractors:
+          - Yung pinakamatamis po
+          - Yung pinakamalaki po
+          - Yung pinakamura po
+  - id: bakery-5-review-02
+    title: Ordering and paying - Guided recall
+    xp: 10
+    exercises:
+      - audio: dagdagan_po_ninyo_ng_isa
+        audio_text: Dagdagan po ninyo ng isa.
+        type: choice
+        prompt: How do you ask them to add one more?
+        answer: Dagdagan po ninyo ng isa
+        distractors:
+          - Bawasan po ninyo ng isa
+          - Ibalik po ninyo ang isa
+          - Itago po ninyo ang isa
+      - type: translate
+        prompt_tl: Wala po kaming sukli sa isang libo.
+        answer_en: We have no change for a thousand.
+        extra_words:
+          - hundred
+          - receipt
+          - later
+      - type: fill_blank
+        sentence: Heto po ang ___, isang daan.
+        translation: Here is my payment, one hundred.
+        answer: bayad
+        options:
+          - bayad
+          - sukli
+          - supot
+      - type: translate
+        prompt_en: Please put it in a paper bag.
+        answer_tl: Pakilagay po sa supot.
+        extra_words:
+          - plastic
+          - mamaya
+          - bayad
+      - audio: ihiwalay_po_ninyo
+        audio_text: Ihiwalay po ninyo.
+        type: choice
+        prompt: "'Ihiwalay po ninyo' means..."
+        answer: Please put them in separate bags
+        distractors:
+          - Please heat them up
+          - Please slice them
+          - Please keep them for me
+      - type: match
+        pairs:
+          - tl: order
+            en: order
+          - tl: supot
+            en: paper bag
+          - tl: bayad
+            en: payment
+          - tl: sukli
+            en: change
+      - type: translate
+        prompt_en: How much is everything?
+        answer_tl: Magkano po lahat?
+        extra_words:
+          - isa
+          - sukli
+          - saan
+      - audio: pakilagay_po_sa_supot
+        type: listen
+        answer_tl: Pakilagay po sa supot
+        extra_words:
+          - plastic
+          - bayad
+  - id: bakery-6-review-02
+    title: Morning bread run - Guided recall
+    xp: 10
+    exercises:
+      - audio: ubos_na_po_ang_pandesal
+        type: listen
+        answer_tl: Ubos na po ang pandesal
+        extra_words:
+          - mainit
+          - maghintay
+      - audio: itabi_mo_na_lang_po_para_sa_akin
+        audio_text: Itabi mo na lang po para sa akin.
+        type: choice
+        prompt: "'Itabi mo na lang po para sa akin' means..."
+        answer: Please set some aside for me
+        distractors:
+          - Please sell it cheaper
+          - Please heat it for me
+          - Please deliver it to me
+      - type: fill_blank
+        sentence: ___ po ako dito, araw-araw ako bumibili.
+        translation: I am a regular here, I buy every day.
+        answer: Suki
+        options:
+          - Suki
+          - Bago
+          - Malayo
+      - type: translate
+        prompt_tl: Ubos na po, maghintay kayo ng sampung minuto.
+        answer_en: They are all gone, wait ten minutes.
+        accept:
+          - It is sold out, please wait ten minutes
+        extra_words:
+          - tomorrow
+          - hour
+          - fresh
+      - type: match
+        pairs:
+          - tl: tuwing umaga
+            en: every morning
+          - tl: suki
+            en: regular customer
+          - tl: ubos na
+            en: all gone
+          - tl: maghintay
+            en: to wait
+      - type: translate
+        prompt_en: I buy bread here every morning.
+        answer_tl: Bumibili ako ng tinapay dito tuwing umaga.
+        extra_words:
+          - gabi
+          - minsan
+          - panaderya
+      - audio: meron_pa_po_ba_kayong_mainit_na_pandesal
+        audio_text: Meron pa po ba kayong mainit na pandesal?
+        type: choice
+        prompt: "You arrive at six in the morning and want warm pandesal. Say:"
+        answer: Meron pa po ba kayong mainit na pandesal?
+        distractors:
+          - Sarado na po ba kayo?
+          - Magkano po ang kape?
+          - Saan po ang hurno?
+      - type: translate
+        prompt_en: I will come back at five.
+        answer_tl: Babalik po ako ng alas-singko.
+        extra_words:
+          - bukas
+          - tinapay
+          - bumili
+  - id: bakery-1-review-02
+    title: Kinds of bread - Guided recall
+    xp: 10
+    exercises:
+      - audio: panaderya
+        audio_text: Panaderya.
+        type: choice
+        prompt: "'Panaderya' means..."
+        answer: Bakery
+        distractors:
+          - Butcher shop
+          - Coffee shop
+          - Grocery
+      - type: match
+        pairs:
+          - tl: tinapay
+            en: bread
+          - tl: pandesal
+            en: pandesal
+          - tl: ensaymada
+            en: ensaymada
+          - tl: panaderya
+            en: bakery
+      - type: translate
+        prompt_en: The bakery opens early.
+        answer_tl: Maagang nagbubukas ang panaderya.
+        extra_words:
+          - gabi
+          - sarado
+          - tindahan
+      - audio: tinapay
+        audio_text: Tinapay.
+        type: choice
+        prompt: "'Tinapay' means..."
+        answer: Bread
+        distractors:
+          - Flour
+          - Oven
+          - Baker
+      - audio: mainit_pa_ang_pandesal
+        type: listen
+        answer_tl: Mainit pa ang pandesal
+        extra_words:
+          - malamig
+          - tinapay
+      - type: fill_blank
+        sentence: Masarap po ang ___ dito.
+        translation: The ensaymada here is delicious.
+        answer: ensaymada
+        options:
+          - ensaymada
+          - pandesal
+          - kape
+      - type: translate
+        prompt_tl: Bumili ako ng tinapay sa panaderya.
+        answer_en: I bought bread at the bakery.
+        extra_words:
+          - store
+          - rice
+          - sold
+      - audio: pandesal
+        audio_text: Pandesal.
+        type: choice
+        prompt: "'Pandesal' is..."
+        answer: A small soft bread roll
+        distractors:
+          - A sweet layered pastry
+          - A flat cracker
+          - A rice cake

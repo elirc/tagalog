@@ -1,0 +1,369 @@
+# Generated from 535-slang.yaml. Review pass 6 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: slang-review-06
+title: Slang - Review 6
+section: culture-and-media
+description: "Review slang. Recommended interval: one month later."
+tip: Answer from memory before using choices or hints. This durable recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: slang-6-review-06
+    title: Slang in a chat - Durable recall
+    xp: 15
+    exercises:
+      - type: match
+        pairs:
+          - tl: kwento
+            en: story
+          - tl: usap
+            en: talk
+          - tl: tsismis
+            en: rumor
+          - tl: totoo
+            en: "true"
+      - type: translate
+        prompt_en: Tell me the story later.
+        answer_tl: Ikwento mo sa akin mamaya.
+        extra_words:
+          - kahapon, huwag, siya
+      - audio: ano_iyon_kwento_mo_na
+        audio_text: Ano iyon, kwento mo na.
+        type: choice
+        prompt: A friend writes "May chika ako sa iyo." You reply...
+        answer: Ano iyon, kwento mo na
+        distractors:
+          - Wala akong pera
+          - Late na ako
+          - Hindi ko alam ang address
+      - type: translate
+        prompt_en: I heard it from a friend.
+        answer_tl: Narinig ko sa isang kaibigan.
+        extra_words:
+          - nakita, hindi, bukas
+      - type: translate
+        prompt_tl: Huwag muna nating ikalat.
+        answer_en: Let us not spread it yet.
+        extra_words:
+          - believe, quickly, again
+      - type: choice
+        prompt: Which reply keeps a rumor at arm's length?
+        answer: Narinig ko rin, pero hindi ko pa nabe-verify
+        distractors:
+          - Totoo iyan, sabi ko sa iyo
+          - Kalat na natin
+          - Sigurado ako, wala akong duda
+      - audio: totoo_ba_iyan
+        type: listen
+        answer_tl: Totoo ba iyan
+        extra_words:
+          - tsismis, hindi
+      - type: fill_blank
+        sentence: ___ ba iyan o tsismis lang?
+        translation: Is that true or just a rumor?
+        answer: Totoo
+        options:
+          - Totoo
+          - Malamig
+          - Mahal
+  - id: slang-1-review-06
+    title: Everyday slang - Durable recall
+    xp: 10
+    exercises:
+      - audio: astig_ang_bagong_gupit_mo
+        type: listen
+        answer_tl: Astig ang bagong gupit mo
+        extra_words:
+          - chika, maganda
+      - type: fill_blank
+        sentence: May ___ ako sa iyo mamaya.
+        translation: I have gossip for you later.
+        answer: chika
+        options:
+          - chika
+          - gutom
+          - lakad
+      - type: translate
+        prompt_tl: Astig ang bagong gupit mo.
+        answer_en: Your new haircut is cool.
+        extra_words:
+          - shirt, ugly, old
+      - type: choice
+        prompt: "'May jowa ka na ba?' asks..."
+        answer: Do you have a partner now?
+        distractors:
+          - Do you have a job?
+          - Are you hungry?
+          - Where do you live?
+      - audio: astig
+        audio_text: Astig.
+        type: choice
+        prompt: "'Astig' comes from reversing which word?"
+        answer: Tigas
+        distractors:
+          - Gitas
+          - Sigat
+          - Tagis
+      - type: match
+        pairs:
+          - tl: astig
+            en: cool or tough
+          - tl: chika
+            en: gossip or chat
+          - tl: jowa
+            en: boyfriend or girlfriend
+          - tl: bes
+            en: close friend
+      - type: translate
+        prompt_en: My best friend is coming later.
+        answer_tl: Pupunta mamaya ang bes ko.
+        extra_words:
+          - kahapon, kapatid, hindi
+      - type: choice
+        prompt: Which is the standard Tagalog for "jowa"?
+        answer: Nobyo o nobya
+        distractors:
+          - Kapatid
+          - Kaklase
+          - Kapitbahay
+  - id: slang-2-review-06
+    title: Reversed words - Durable recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: He is really good at basketball.
+        answer_tl: Ang galing niya talaga sa basketbol.
+        extra_words:
+          - hindi, kanta, ako
+      - audio: hindi_ako_pupunta_mamaya
+        type: listen
+        answer_tl: Hindi ako pupunta mamaya
+        extra_words:
+          - oo, bukas
+      - type: fill_blank
+        sentence: ___ kita, ang galing mo.
+        translation: You are my idol, you are so good.
+        answer: Lodi
+        options:
+          - Lodi
+          - Werpa
+          - Yosi
+      - type: translate
+        prompt_tl: Hindi ako pupunta mamaya.
+        answer_en: I am not going later.
+        extra_words:
+          - yesterday, will, alone
+      - audio: dehins_ako_pupunta
+        audio_text: Dehins ako pupunta.
+        type: choice
+        prompt: "'Dehins ako pupunta' means..."
+        answer: I am not going
+        distractors:
+          - I am going
+          - I already went
+          - I might go
+      - type: choice
+        prompt: "'Werpa' is the reversal of..."
+        answer: Power
+        distractors:
+          - Wapa
+          - Repwa
+          - Pawer
+      - type: match
+        pairs:
+          - tl: lodi
+            en: idol
+          - tl: werpa
+            en: power
+          - tl: dehins
+            en: no or not
+          - tl: yosi
+            en: cigarette
+      - type: choice
+        prompt: Which reversed slang already sounds dated to many teens?
+        answer: Petmalu
+        distractors:
+          - Astig
+          - Chika
+          - Yosi
+  - id: slang-3-review-06
+    title: Feelings in slang - Durable recall
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: Which word is standard Tagalog rather than slang?
+        answer: Pagod
+        distractors:
+          - Haggard
+          - Praning
+          - Sablay
+      - type: translate
+        prompt_en: I am so tired from work.
+        answer_tl: Sobrang pagod ako sa trabaho.
+        extra_words:
+          - masaya, bahay, hindi
+      - audio: haggard_ako_ngayon
+        type: listen
+        answer_tl: Haggard ako ngayon
+        extra_words:
+          - kilig, hindi
+      - type: fill_blank
+        sentence: Ang ___ ko sa cute na aso.
+        translation: I have such an urge to squeeze the cute dog.
+        answer: gigil
+        options:
+          - gigil
+          - takot
+          - galit
+      - type: translate
+        prompt_tl: Kinikilig ako sa pelikula.
+        answer_en: The movie gives me butterflies.
+        accept:
+          - I feel giddy watching the movie
+        extra_words:
+          - bored, angry, sleepy
+      - type: choice
+        prompt: You see a chubby baby and want to squeeze its cheeks. You feel...
+        answer: Gigil
+        distractors:
+          - Praning
+          - Haggard
+          - Inis
+      - audio: kilig
+        audio_text: Kilig.
+        type: choice
+        prompt: "'Kilig' describes..."
+        answer: A happy flutter, usually romantic
+        distractors:
+          - Anger
+          - Boredom
+          - Hunger
+      - type: match
+        pairs:
+          - tl: kilig
+            en: giddy thrill
+          - tl: gigil
+            en: overwhelming urge to squeeze
+          - tl: haggard
+            en: worn out
+          - tl: praning
+            en: paranoid
+  - id: slang-4-review-06
+    title: Softening and joking - Durable recall
+    xp: 15
+    exercises:
+      - type: match
+        pairs:
+          - tl: charot
+            en: just kidding
+          - tl: sana all
+            en: lucky them, I wish that were me
+          - tl: epal
+            en: attention grabber
+          - tl: sablay
+            en: a flop or a slip-up
+      - type: choice
+        prompt: Calling someone "epal" means they are...
+        answer: Butting in where they are not needed
+        distractors:
+          - Very generous
+          - Very quiet
+          - Always late
+      - type: translate
+        prompt_en: That was a flop, but it is fine.
+        answer_tl: Sablay iyon, pero ayos lang.
+        extra_words:
+          - maganda, hindi, siya
+      - audio: biro_lang_huwag_kang_magalit
+        type: listen
+        answer_tl: Biro lang, huwag kang magalit
+        extra_words:
+          - totoo, ako
+      - type: fill_blank
+        sentence: ___ lang ang sinabi ko kanina.
+        translation: What I said earlier was just a joke.
+        answer: Biro
+        options:
+          - Biro
+          - Totoo
+          - Galit
+      - type: translate
+        prompt_tl: Biro lang, huwag kang magalit.
+        answer_en: Just kidding, do not get angry.
+        extra_words:
+          - truth, sleep, again
+      - type: choice
+        prompt: A friend posts a beach photo. A playful comment is...
+        answer: Sana all
+        distractors:
+          - Epal ka
+          - Sablay ito
+          - Praning ako
+      - audio: charot
+        audio_text: Charot.
+        type: choice
+        prompt: Adding "charot" at the end of a sentence...
+        answer: Takes back the sting and marks it as a joke
+        distractors:
+          - Makes it more formal
+          - Turns it into a question
+          - Means you are angry
+  - id: slang-5-review-06
+    title: Register and risk - Durable recall
+    xp: 15
+    exercises:
+      - type: choice
+        prompt: In a job interview, the safer choice is...
+        answer: Standard Tagalog or English with po
+        distractors:
+          - Heavy slang
+          - Reversed words
+          - Nicknames for the interviewer
+      - type: match
+        pairs:
+          - tl: pormal
+            en: formal register
+          - tl: kaswal
+            en: casual register
+          - tl: bastos
+            en: rude
+          - tl: magalang
+            en: polite
+      - type: choice
+        prompt: A safe way to learn new slang is to...
+        answer: Ask a friend what it means before using it
+        distractors:
+          - Guess from the sound
+          - Use it with strangers first
+          - Assume it is polite
+      - type: translate
+        prompt_en: Slang changes every few years.
+        answer_tl: Nagbabago ang slang bawat ilang taon.
+        extra_words:
+          - hindi, wika, araw
+      - audio: magalang_ako_sa_matatanda
+        type: listen
+        answer_tl: Magalang ako sa matatanda
+        extra_words:
+          - bastos, hindi
+      - type: fill_blank
+        sentence: Sa boss ko, ___ ako magsalita.
+        translation: With my boss, I speak politely.
+        answer: magalang
+        options:
+          - magalang
+          - pabalbal
+          - bastos
+      - type: translate
+        prompt_tl: Huwag mong gamitin iyan sa matatanda.
+        answer_en: Do not use that with older people.
+        extra_words:
+          - children, again, buy
+      - audio: mag_ingat_sa_slang
+        audio_text: Mag-ingat sa slang.
+        type: choice
+        prompt: Why should a learner be careful with new slang?
+        answer: Some words carry insults or sexual meanings you may not know
+        distractors:
+          - Slang is illegal in the Philippines
+          - Slang is never understood in Manila
+          - Slang words have no meaning

@@ -1,0 +1,407 @@
+# Generated from 158-mental-wellbeing.yaml. Review pass 8 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: mental-wellbeing-review-08
+title: Rest and wellbeing - Review 8
+section: everyday
+description: "Review rest and wellbeing. Recommended interval: three months later."
+tip: Answer from memory before using choices or hints. This long-term retention pass changes the exercise
+  order between reviews.
+lessons:
+  - id: mental-wellbeing-2-review-08
+    title: Stress and pressure - Long-term retention
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: stress
+            en: stress
+          - tl: presyon
+            en: pressure
+          - tl: pagod ang isip
+            en: mentally tired
+          - tl: sobrang dami
+            en: too much
+      - type: translate
+        prompt_tl: Hindi lahat ng bagay kailangan mong dalhin nang mag-isa.
+        answer_en: You don't have to carry everything alone.
+        extra_words:
+          - always
+          - work
+          - week
+      - audio: nakaka_stress_ang_trabaho
+        type: listen
+        answer_tl: Nakaka-stress ang trabaho
+        extra_words:
+          - madali
+          - bahay
+      - audio: kailangan_ko_ng_pahinga
+        audio_text: Kailangan ko ng pahinga.
+        type: choice
+        prompt: How do you say you need a break?
+        answer: Kailangan ko ng pahinga
+        distractors:
+          - Kailangan ko ng dagdag na trabaho
+          - Ayaw kong magpahinga
+          - Wala akong ginagawa
+      - type: fill_blank
+        sentence: Malaki ang ___ sa akin sa trabaho.
+        translation: There's a lot of pressure on me at work.
+        answer: presyon
+        options:
+          - presyon
+          - tulog
+          - pera
+      - type: translate
+        prompt_en: Work is stressful this month.
+        answer_tl: Nakaka-stress ang trabaho ngayong buwan.
+        extra_words:
+          - madali
+          - linggo
+          - bahay
+      - type: translate
+        prompt_tl: Sobrang dami ng iniisip ko ngayon.
+        answer_en: I have too much on my mind right now.
+        extra_words:
+          - nothing
+          - later
+          - work
+      - audio: pagod_na_ang_isip_ko
+        audio_text: Pagod na ang isip ko.
+        type: choice
+        prompt: "'Pagod na ang isip ko' means..."
+        answer: My mind is worn out
+        distractors:
+          - My body aches
+          - I'm sleepy only
+          - I'm angry at someone
+  - id: mental-wellbeing-3-review-08
+    title: What helps - Long-term retention
+    xp: 10
+    exercises:
+      - audio: huminga_ka_muna_nang_malalim
+        audio_text: Huminga ka muna nang malalim.
+        type: choice
+        prompt: "'Huminga ka muna nang malalim' means..."
+        answer: Take a deep breath first
+        distractors:
+          - Run faster now
+          - Stop talking
+          - Go to sleep
+      - type: match
+        pairs:
+          - tl: huminga nang malalim
+            en: to breathe deeply
+          - tl: maglakad-lakad
+            en: to take a walk
+          - tl: makipag-usap
+            en: to talk with someone
+          - tl: magpahinga
+            en: to rest
+      - type: translate
+        prompt_tl: Hindi kailangang malaki agad ang pagbabago.
+        answer_en: The change doesn't have to be big right away.
+        extra_words:
+          - never
+          - work
+          - walk
+      - audio: huminga_ka_nang_malalim
+        type: listen
+        answer_tl: Huminga ka nang malalim
+        extra_words:
+          - maglakad
+          - magpahinga
+      - type: choice
+        prompt: How do you say small things help you?
+        answer: Nakakatulong sa akin ang maliliit na bagay
+        distractors:
+          - Walang nakakatulong sa akin
+          - Malalaking bagay lang ang nakakatulong
+          - Ayaw ko ng tulong
+      - type: fill_blank
+        sentence: ___ muna ako sa cellphone kapag gabi.
+        translation: I take a break from my phone at night.
+        answer: Lumalayo
+        options:
+          - Lumalayo
+          - Lumalapit
+          - Bumibili
+      - type: translate
+        prompt_en: Talking to a friend helps a lot.
+        answer_tl: Malaking tulong ang pakikipag-usap sa kaibigan.
+        extra_words:
+          - wala
+          - trabaho
+          - mag-isa
+      - type: translate
+        prompt_tl: Nakakatulong sa akin ang paglalakad sa umaga.
+        answer_en: Walking in the morning helps me.
+        extra_words:
+          - hurts
+          - night
+          - work
+  - id: mental-wellbeing-4-review-08
+    title: Supporting someone - Long-term retention
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_tl: Handa akong makinig kahit anong oras.
+        answer_en: I'm ready to listen anytime.
+        extra_words:
+          - busy
+          - never
+          - tomorrow
+      - audio: nandito_lang_ako_kung_kailangan_mo
+        audio_text: Nandito lang ako kung kailangan mo.
+        type: choice
+        prompt: "'Nandito lang ako kung kailangan mo' means..."
+        answer: I'm here if you need me
+        distractors:
+          - I'm leaving now
+          - I can't help you
+          - Call someone else
+      - type: match
+        pairs:
+          - tl: nandito lang ako
+            en: I'm right here
+          - tl: makinig
+            en: to listen
+          - tl: kaya mo iyan
+            en: you can do it
+          - tl: huwag mag-alala
+            en: don't worry
+      - type: translate
+        prompt_tl: Minsan sapat na ang makinig, hindi kailangan ng payo.
+        answer_en: Sometimes listening is enough, advice isn't needed.
+        extra_words:
+          - always
+          - work
+          - help
+      - audio: nandito_lang_ako
+        type: listen
+        answer_tl: Nandito lang ako
+        extra_words:
+          - aalis
+          - bukas
+      - audio: naiintindihan_ko_mahirap_talaga_iyan
+        audio_text: Naiintindihan ko, mahirap talaga iyan.
+        type: choice
+        prompt: Which response is most supportive?
+        answer: Naiintindihan ko, mahirap talaga iyan
+        distractors:
+          - Wala iyang kuwenta
+          - Iba pa ang problema ko
+          - Tumigil ka na sa pagrereklamo
+      - type: fill_blank
+        sentence: ___ ka lang, hindi ka nag-iisa.
+        translation: Hang in there, you're not alone.
+        answer: Kapit
+        options:
+          - Kapit
+          - Takbo
+          - Tulog
+      - type: translate
+        prompt_en: You don't have to explain everything.
+        answer_tl: Hindi mo kailangang ipaliwanag ang lahat.
+        extra_words:
+          - dapat
+          - wala
+          - bukas
+  - id: mental-wellbeing-5-review-08
+    title: Asking for help - Long-term retention
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_en: There's nothing wrong with asking for help.
+        answer_tl: Walang masama sa paghingi ng tulong.
+        extra_words:
+          - mali
+          - trabaho
+          - wala
+      - type: translate
+        prompt_tl: Mahirap magsimula pero kailangan kong magsalita.
+        answer_en: It's hard to start, but I need to speak up.
+        extra_words:
+          - easy
+          - listen
+          - never
+      - type: match
+        pairs:
+          - tl: humingi ng tulong
+            en: to ask for help
+          - tl: propesyonal
+            en: professional
+          - tl: konsultasyon
+            en: consultation
+          - tl: pribado
+            en: private
+      - audio: puwede_ba_tayong_mag_usap
+        audio_text: Puwede ba tayong mag-usap?
+        type: choice
+        prompt: "'Puwede ba tayong mag-usap?' means..."
+        answer: Can we talk?
+        distractors:
+          - Can I borrow money?
+          - Can you help me move?
+          - Are you busy today?
+      - type: translate
+        prompt_tl: Hindi kahinaan ang humingi ng tulong.
+        answer_en: Asking for help isn't weakness.
+        extra_words:
+          - strength
+          - never
+          - work
+      - audio: puwede_ba_tayong_mag_usap
+        type: listen
+        answer_tl: Puwede ba tayong mag-usap
+        extra_words:
+          - mamaya
+          - bukas
+      - type: choice
+        prompt: How do you say you'd rather talk in private?
+        answer: Sa pribado na lang sana tayo mag-usap
+        distractors:
+          - Dito na lang tayo sa harap ng lahat
+          - Ayaw kong makipag-usap kahit kanino
+          - Isulat mo na lang sa social media
+      - type: fill_blank
+        sentence: Puwede kang kumausap ng ___ kung kailangan.
+        translation: You can talk to a professional if you need to.
+        answer: propesyonal
+        options:
+          - propesyonal
+          - kapitbahay
+          - tindera
+  - id: mental-wellbeing-6-review-08
+    title: Taking care of yourself - Long-term retention
+    xp: 15
+    exercises:
+      - type: match
+        pairs:
+          - tl: tumanggi
+            en: to say no
+          - tl: hangganan
+            en: boundary
+          - tl: sarili
+            en: oneself
+          - tl: unti-unti
+            en: little by little
+      - type: fill_blank
+        sentence: Mas ___ ang pakiramdam ko simula noong nagpahinga ako.
+        translation: I've felt lighter since I took a rest.
+        answer: magaan
+        options:
+          - magaan
+          - mabigat
+          - masakit
+      - type: translate
+        prompt_en: I set aside one day a week for myself.
+        answer_tl: May isang araw ako kada linggo para sa sarili ko.
+        extra_words:
+          - buwan
+          - trabaho
+          - wala
+      - audio: natuto_akong_tumanggi
+        audio_text: Natuto akong tumanggi.
+        type: choice
+        prompt: A friend says "Natuto akong tumanggi." She means...
+        answer: She learned to say no
+        distractors:
+          - She learned to cook
+          - She stopped working
+          - She learned to apologize
+      - type: translate
+        prompt_tl: Ano ang ginagawa mo kapag pagod ang isip mo?
+        answer_en: What do you do when your mind is worn out?
+        extra_words:
+          - where
+          - happy
+          - work
+      - type: translate
+        prompt_tl: Alagaan mo rin ang sarili mo, hindi lang ang iba.
+        answer_en: Take care of yourself too, not just others.
+        extra_words:
+          - never
+          - work
+          - listen
+      - type: choice
+        prompt: How do you say recovery takes time?
+        answer: Unti-unti lang ang paggaling
+        distractors:
+          - Mabilis na mabilis ang paggaling
+          - Walang paggaling kahit kailan
+          - Hindi kailangan ng oras
+      - audio: mas_magaan_na_ang_pakiramdam_ko
+        type: listen
+        answer_tl: Mas magaan na ang pakiramdam ko
+        extra_words:
+          - mabigat
+          - bukas
+  - id: mental-wellbeing-1-review-08
+    title: How you feel - Long-term retention
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I feel calm today.
+        answer_tl: Kalmado ang pakiramdam ko ngayon.
+        extra_words:
+          - balisa
+          - bukas
+          - pagod
+      - audio: wala_akong_gana_sa_kahit_ano
+        audio_text: Wala akong gana sa kahit ano.
+        type: choice
+        prompt: "'Wala akong gana sa kahit ano' means..."
+        answer: I don't feel like doing anything
+        distractors:
+          - I'm excited about everything
+          - I'm very hungry
+          - I'm busy today
+      - audio: mabigat_ang_pakiramdam_ko
+        type: listen
+        answer_tl: Mabigat ang pakiramdam ko
+        extra_words:
+          - magaan
+          - masaya
+      - type: fill_blank
+        sentence: ___ ako mula noong nagsimula ang problema.
+        translation: I've been anxious since the problem started.
+        answer: Balisa
+        options:
+          - Balisa
+          - Masaya
+          - Busog
+      - type: translate
+        prompt_tl: Malungkot ako ngayong linggo.
+        answer_en: I've been sad this week.
+        extra_words:
+          - happy
+          - month
+          - tired
+      - audio: balisa
+        audio_text: Balisa.
+        type: choice
+        prompt: "'Balisa' means..."
+        answer: Anxious
+        distractors:
+          - Angry
+          - Bored
+          - Sleepy
+      - audio: mabigat_ang_pakiramdam_ko
+        audio_text: Mabigat ang pakiramdam ko.
+        type: choice
+        prompt: "'Mabigat ang pakiramdam ko' means..."
+        answer: I feel heavy or low
+        distractors:
+          - I feel great
+          - I gained weight
+          - I'm carrying something
+      - type: match
+        pairs:
+          - tl: masaya
+            en: happy
+          - tl: malungkot
+            en: sad
+          - tl: balisa
+            en: anxious
+          - tl: kalmado
+            en: calm

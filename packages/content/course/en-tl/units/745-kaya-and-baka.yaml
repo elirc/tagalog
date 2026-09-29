@@ -1,0 +1,297 @@
+id: kaya-and-baka
+title: Kaya and baka
+section: mastery
+description: >-
+  Handle the several jobs of kaya and use baka for warnings, guesses and
+  suggestions.
+tip: >-
+  "Kaya" does three different jobs. As a conjunction it means so: "Umulan kaya
+  hindi kami pumunta." As a verb-like word it means can manage: "Kaya mo ba
+  ito?" As a particle in a question it wonders aloud: "Pupunta kaya siya?"
+  "Baka" warns or guesses: "Baka mahulog ka" is watch out, you might fall, and
+  "Baka bukas na lang" turns a guess into a soft suggestion.
+lessons:
+  - id: kaya-and-baka-1
+    title: Kaya meaning so
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: kaya, en: "so, therefore" }
+          - { tl: dahil, en: because }
+          - { tl: kasi, en: because (casual) }
+          - { tl: pero, en: but }
+      - type: choice
+        prompt: "'Umulan kaya hindi kami pumunta' means..."
+        answer: It rained, so we did not go
+        distractors: [We did not go because we can, It rained but we went, Can we go if it rains?]
+        audio: umulan_kaya_hindi_kami_pumunta
+        audio_text: Umulan kaya hindi kami pumunta.
+      - type: choice
+        prompt: "How do 'kasi' and 'kaya' differ?"
+        answer: Kasi gives the cause, kaya gives the result
+        distractors:
+          - "They are interchangeable"
+          - "Kaya is only for questions"
+          - "Kasi is formal and kaya casual"
+        hint: "Hindi kami pumunta kasi umulan; Umulan kaya hindi kami pumunta."
+      - type: fill_blank
+        sentence: "Wala akong pera ___ hindi ako sumama."
+        translation: "I had no money, so I did not come along."
+        answer: kaya
+        options: [kaya, kasi, pero]
+      - type: translate
+        prompt_en: The road was closed, so we took another route.
+        answer_tl: Sarado ang daan kaya ibang ruta ang dinaanan namin.
+        extra_words: [bukas, hindi, "bukas na"]
+      - type: translate
+        prompt_tl: Nasiraan ang sasakyan kaya nahuli kami sa pulong kanina.
+        answer_en: The car broke down, so we were late for the meeting earlier.
+        accept: ["Our vehicle broke down and we ended up late for the meeting"]
+        extra_words: [early, refused, tomorrow, cooked]
+        audio: nasiraan_ang_sasakyan_kaya_nahuli_kami
+      - type: listen
+        audio: umulan_kaya_hindi_kami_pumunta
+        answer_tl: Umulan kaya hindi kami pumunta
+        extra_words: [kasi, sila, bukas]
+      - type: fill_blank
+        sentence: "Hindi ako nakatulog ___ inaantok ako ngayon."
+        translation: "I did not sleep, so I am sleepy today."
+        answer: kaya
+        options: [kaya, kasi, kahit]
+  - id: kaya-and-baka-2
+    title: Kaya meaning able
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Kaya mo ba ito?' asks..."
+        answer: Can you handle this?
+        distractors: [Do you want this?, Is this yours?, Did you do this?]
+        audio: kaya_mo_ba_ito
+        audio_text: Kaya mo ba ito?
+      - type: match
+        pairs:
+          - { tl: Kaya ko, en: I can manage it }
+          - { tl: Hindi ko kaya, en: I cannot manage it }
+          - { tl: Kaya pa, en: Still manageable }
+          - { tl: Hindi na kaya, en: Not manageable anymore }
+      - type: fill_blank
+        sentence: "___ ko pa ang isang kahon, ibigay mo na."
+        translation: "I can still carry one more box, hand it over."
+        answer: Kaya
+        options: [Kaya, Gusto, Ayaw]
+      - type: translate
+        prompt_en: I cannot handle two jobs at once.
+        answer_tl: Hindi ko kayang dalawang trabaho nang sabay.
+        extra_words: [isa, gusto, bukas]
+        grading: { ng_nang: true }
+      - type: choice
+        prompt: "'Kaya' meaning able takes which pronoun set?"
+        answer: The ng-set, as in kaya ko and kaya mo
+        distractors:
+          - "The ang-set, as in kaya ako"
+          - "The sa-set, as in kaya sa akin"
+          - "No pronoun at all"
+      - type: translate
+        prompt_tl: Kaya naman pala niyang magmaneho, akala ko hindi siya marunong.
+        answer_en: So she can drive after all, I thought she did not know how.
+        accept: ["It turns out he can drive, and I thought he could not"]
+        extra_words: [refused, walked, tomorrow, cooked]
+        audio: kaya_naman_pala_niyang_magmaneho
+      - type: listen
+        audio: kaya_mo_ba_ito
+        answer_tl: Kaya mo ba ito
+        extra_words: [hindi, ko, kaya]
+      - type: fill_blank
+        sentence: "Hindi ___ kaya ng badyet natin ang bagong kagamitan."
+        translation: "Our budget cannot cover the new equipment anymore."
+        answer: na
+        options: [na, pa, ba]
+  - id: kaya-and-baka-3
+    title: Kaya in wondering
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Darating kaya siya?", en: I wonder if he will come. }
+          - { tl: "Totoo kaya?", en: I wonder if it is true. }
+          - { tl: "Bakit kaya?", en: I wonder why. }
+          - { tl: "Saan kaya sila?", en: I wonder where they are. }
+      - type: choice
+        prompt: "'Bakit kaya siya galit?' is closest to..."
+        answer: I wonder why he is angry
+        distractors: ["Why is he angry, tell me now", "He is angry because of me", "He is not angry"]
+        audio: bakit_kaya_siya_galit
+        audio_text: Bakit kaya siya galit?
+      - type: fill_blank
+        sentence: "Bukas ___ ang tindahan sa oras na ito?"
+        translation: "I wonder whether the store is open at this hour."
+        answer: kaya
+        options: [kaya, kasi, lang]
+      - type: translate
+        prompt_en: I wonder where they went.
+        answer_tl: Saan kaya sila nagpunta?
+        extra_words: [kailan, hindi, umuwi]
+      - type: choice
+        prompt: "This use of kaya expects..."
+        answer: No direct answer, it is thinking out loud
+        distractors: [A yes or no, A command, A formal reply]
+      - type: translate
+        prompt_tl: Aabot kaya tayo sa huling biyahe kung aalis tayo ngayon?
+        answer_en: I wonder if we will make the last trip if we leave now.
+        accept: ["Will we catch the last trip if we go now, I wonder"]
+        extra_words: [missed, tomorrow, refused, cooked]
+        audio: aabot_kaya_tayo_sa_huling_biyahe
+      - type: listen
+        audio: bakit_kaya_siya_galit
+        answer_tl: Bakit kaya siya galit
+        extra_words: [saan, sila, hindi]
+      - type: fill_blank
+        sentence: "Ano ___ ang dapat kong iregalo sa kanya?"
+        translation: "I wonder what I should give her as a gift."
+        answer: kaya
+        options: [kaya, daw, po]
+  - id: kaya-and-baka-4
+    title: Baka as a warning
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Baka mahulog ka' means..."
+        answer: Careful, you might fall
+        distractors: [You fell, You will not fall, Did you fall?]
+        audio: baka_mahulog_ka
+        audio_text: Baka mahulog ka.
+      - type: match
+        pairs:
+          - { tl: Baka mahuli tayo, en: We might be late }
+          - { tl: Baka umulan, en: It might rain }
+          - { tl: Baka masira, en: It might break }
+          - { tl: Baka magalit siya, en: He might get angry }
+      - type: fill_blank
+        sentence: "___ ka mapaso, mainit pa ang sabaw."
+        translation: "You might get burned, the soup is still hot."
+        answer: Baka
+        options: [Baka, Sana, Kaya]
+      - type: translate
+        prompt_en: Bring an umbrella, it might rain later.
+        answer_tl: Magdala ka ng payong, baka umulan mamaya.
+        extra_words: [sana, umaga, hindi]
+        grading: { ng_nang: true }
+      - type: choice
+        prompt: "The difference between 'Baka umulan' and 'Uulan' is..."
+        answer: The first is a possibility, the second a prediction
+        distractors:
+          - "The first is past"
+          - "The second is polite"
+          - "There is no difference"
+      - type: translate
+        prompt_tl: Umalis na tayo, baka maabutan pa tayo ng malakas na trapiko.
+        answer_en: Let us go now, we might still get caught in heavy traffic.
+        accept: ["We should leave, or we might run into bad traffic"]
+        extra_words: [stayed, light, refused, cooked]
+        audio: umalis_na_tayo_baka_maabutan
+      - type: listen
+        audio: baka_mahulog_ka
+        answer_tl: Baka mahulog ka
+        extra_words: [ingat, siya, hindi]
+      - type: fill_blank
+        sentence: "Isara mo ang bintana, ___ pumasok ang ulan."
+        translation: "Close the window, the rain might come in."
+        answer: baka
+        options: [baka, sana, kasi]
+  - id: kaya-and-baka-5
+    title: Baka as a suggestion
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Baka bukas na lang.", en: Maybe tomorrow instead. }
+          - { tl: "Baka puwede tayong maghati.", en: Maybe we could split it. }
+          - { tl: "Baka mas mabuti kung mag-text ka.", en: It might be better if you text. }
+          - { tl: "Baka sakali.", en: Just in case it works out. }
+      - type: choice
+        prompt: "'Baka puwede tayong maghati sa bayad' is..."
+        answer: A gentle proposal
+        distractors: [A refusal, A complaint, A demand]
+        audio: baka_puwede_tayong_maghati_sa_bayad
+        audio_text: Baka puwede tayong maghati sa bayad.
+      - type: fill_blank
+        sentence: "___ mas mabuti kung tatawag ka muna bago pumunta."
+        translation: "It might be better if you call first before going."
+        answer: Baka
+        options: [Baka, Sana, Kaya]
+      - type: translate
+        prompt_en: Maybe we could meet somewhere closer.
+        answer_tl: Baka puwede tayong magkita sa mas malapit na lugar.
+        extra_words: [malayo, hindi, bukas]
+      - type: choice
+        prompt: "'Baka sakali' is used when..."
+        answer: You try something on the chance it works
+        distractors: [You are certain, You refuse, You are angry]
+        hint: "Tatawag ako, baka sakaling sumagot siya."
+      - type: translate
+        prompt_tl: Susubukan ko pa rin, baka sakaling may bakante pa sila.
+        answer_en: I will still try, in case they still have an opening.
+        accept: ["I will give it a shot, maybe they still have a slot"]
+        extra_words: [refused, full, tomorrow, cooked]
+        audio: susubukan_ko_pa_rin_baka_sakali
+      - type: listen
+        audio: baka_puwede_tayong_maghati
+        answer_tl: Baka puwede tayong maghati
+        extra_words: [bayad, hindi, sila]
+      - type: fill_blank
+        sentence: "Magdala ka ng dagdag na pera, ___ sakaling kulang ang badyet."
+        translation: "Bring extra money, in case the budget falls short."
+        answer: baka
+        options: [baka, sana, kaya]
+  - id: kaya-and-baka-6
+    title: Making plans
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "You are unsure the group can finish today. Say:"
+        answer: Baka hindi natin ito matapos ngayon, kaya maghati na lang tayo.
+        distractors:
+          - "Tapos na ito kanina pa."
+          - "Ayoko nang tumulong."
+          - "Kaya ko itong mag-isa kahit ano pa ang mangyari."
+        audio: baka_hindi_natin_ito_matapos_ngayon_kaya_maghati
+        audio_text: Baka hindi natin ito matapos ngayon, kaya maghati na lang tayo.
+      - type: match
+        pairs:
+          - { tl: "Kaya mo ba mag-isa?", en: Can you manage alone? }
+          - { tl: "Kaya ko naman.", en: I can manage. }
+          - { tl: "Baka kailangan mo ng tulong.", en: You might need help. }
+          - { tl: "Sabihan mo lang ako.", en: Just let me know. }
+      - type: translate
+        prompt_en: I might need help tomorrow, is that all right?
+        answer_tl: Baka kailangan ko ng tulong bukas, ayos lang ba?
+        extra_words: [kahapon, hindi, ako]
+        grading: { ng_nang: true }
+      - type: fill_blank
+        sentence: "Mahirap ang biyahe ___ maaga tayong aalis."
+        translation: "The trip is hard, so we will leave early."
+        answer: kaya
+        options: [kaya, baka, sana]
+      - type: translate
+        prompt_tl: Kaya mo ba ang dalawang bag o baka kailangan mong tumawag ng tulong?
+        answer_en: Can you handle two bags, or might you need to call for help?
+        accept: ["Are two bags manageable for you, or do you need help?"]
+        extra_words: [three, refused, yesterday, cooked]
+        audio: kaya_mo_ba_ang_dalawang_bag
+      - type: choice
+        prompt: "Which sentence uses kaya as 'so' and baka as 'might' together?"
+        answer: Malayo ang bahay nila kaya baka mahuli sila.
+        distractors:
+          - "Kaya baka malayo ang bahay nila."
+          - "Baka kaya malayo sila mahuli."
+          - "Mahuli baka kaya sila malayo."
+      - type: listen
+        audio: baka_hindi_natin_ito_matapos_ngayon
+        answer_tl: Baka hindi natin ito matapos ngayon
+        extra_words: [kaya, bukas, tayo]
+      - type: fill_blank
+        sentence: "___ ko na lang tapusin ito mamaya kung pagod ka na."
+        translation: "I will just finish this later if you are tired."
+        answer: Ako
+        options: [Ako, Ikaw, Siya]

@@ -1,0 +1,417 @@
+# Generated from 017-this-that-here-there.yaml. Review pass 5 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: this-that-here-there-review-05
+title: This, that, here, there - Review 5
+section: foundations
+description: "Review this, that, here, there. Recommended interval: two weeks later."
+tip: Answer from memory before using choices or hints. This production pass changes the exercise order between
+  reviews.
+lessons:
+  - id: this-that-here-there-5-review-05
+    title: Pointing and choosing - Production
+    xp: 10
+    exercises:
+      - audio: heto_po_ang_sukli
+        audio_text: Heto po ang sukli.
+        type: choice
+        prompt: You hand someone their change and say...
+        answer: Heto po ang sukli
+        distractors:
+          - Nasaan ang sukli
+          - Wala akong sukli
+          - Alin ang sukli
+      - type: translate
+        prompt_tl: Alin ang gusto mo, ito o iyan?
+        answer_en: Which do you want, this or that?
+        extra_words:
+          - who
+          - where
+          - both
+      - type: fill_blank
+        sentence: ___ ang gawin mo, tignan mo ako.
+        translation: Do it like this, watch me.
+        answer: Ganito
+        options:
+          - Ganito
+          - Ganyan
+          - Ganoon
+      - audio: heto_na_po
+        type: listen
+        answer_tl: Heto na po
+        extra_words:
+          - hayan
+          - salamat
+      - audio: ganyan
+        audio_text: Ganyan.
+        type: choice
+        prompt: "'Ganyan' describes something done..."
+        answer: The way you are doing it
+        distractors:
+          - The way I am doing it
+          - The way it was done long ago
+          - In no particular way
+      - type: translate
+        prompt_en: This one is cheaper.
+        answer_tl: Mas mura ito.
+        extra_words:
+          - iyan
+          - mahal
+          - doon
+      - type: translate
+        prompt_tl: Hayan na siya.
+        answer_en: There he is.
+        accept:
+          - There she is
+        extra_words:
+          - here
+          - gone
+          - again
+      - type: match
+        pairs:
+          - tl: heto
+            en: here it is
+          - tl: hayan
+            en: there it is
+          - tl: alin
+            en: which
+          - tl: ganito
+            en: like this
+  - id: this-that-here-there-6-review-05
+    title: Finding things - Production
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Hinahanap ko ang susi ko.
+        answer_en: I am looking for my key.
+        extra_words:
+          - phone
+          - found
+          - your
+      - type: fill_blank
+        sentence: Nandiyan ba ___ sa bag mo?
+        translation: Is it there in your bag?
+        answer: iyon
+        options:
+          - iyon
+          - ito
+          - dito
+      - audio: nasa_bag_mo_siguro
+        type: listen
+        answer_tl: Nasa bag mo siguro
+        extra_words:
+          - mesa
+          - wala
+      - type: translate
+        prompt_en: It is not here.
+        answer_tl: Wala dito.
+        extra_words:
+          - nandito
+          - doon
+          - siya
+      - audio: nandito_pala
+        audio_text: Nandito pala.
+        type: choice
+        prompt: A friend finds it and says...
+        answer: Nandito pala
+        distractors:
+          - Wala pala dito
+          - Nasaan pala
+          - Doon pala sa iyo
+      - type: translate
+        prompt_tl: Salamat, akala ko nawala na.
+        answer_en: Thanks, I thought it was lost.
+        accept:
+          - Thank you, I thought it was gone
+        extra_words:
+          - found
+          - here
+          - again
+      - audio: nasaan_ang_pitaka_ko
+        audio_text: Nasaan ang pitaka ko?
+        type: choice
+        prompt: You lost your wallet. How do you ask where it is?
+        answer: Nasaan ang pitaka ko?
+        distractors:
+          - Ano ang pitaka ko?
+          - Alin ang pitaka ko?
+          - Sino ang pitaka ko?
+      - type: match
+        pairs:
+          - tl: pitaka
+            en: wallet
+          - tl: susi
+            en: key
+          - tl: telepono
+            en: phone
+          - tl: hanapin
+            en: to look for
+  - id: this-that-here-there-1-review-05
+    title: Ito and iyan - Production
+    xp: 10
+    exercises:
+      - audio: mangga_ito
+        audio_text: Mangga ito.
+        type: choice
+        prompt: You are holding a mango. How do you say 'This is a mango'?
+        answer: Mangga ito
+        distractors:
+          - Mangga iyan
+          - Mangga doon
+          - Mangga dito
+      - type: translate
+        prompt_en: What is that?
+        answer_tl: Ano iyan?
+        extra_words:
+          - ito
+          - sino
+          - saan
+      - type: translate
+        prompt_tl: Maganda iyon.
+        answer_en: That one is beautiful.
+        extra_words:
+          - this
+          - ugly
+          - here
+      - type: match
+        pairs:
+          - tl: ito
+            en: this
+          - tl: iyan
+            en: that (near you)
+          - tl: iyon
+            en: that (far)
+          - tl: ano ito
+            en: what is this
+      - audio: iyan
+        audio_text: Iyan.
+        type: choice
+        prompt: "'Iyan' points at something..."
+        answer: Near the person you are talking to
+        distractors:
+          - Near you
+          - Far from both of you
+          - Behind a wall
+      - type: translate
+        prompt_tl: Ano ito?
+        answer_en: What is this?
+        extra_words:
+          - that
+          - where
+          - who
+      - type: fill_blank
+        sentence: ___ ang bahay namin.
+        translation: This is our house.
+        answer: Ito
+        options:
+          - Ito
+          - Iyan
+          - Doon
+      - audio: ano_ito
+        type: listen
+        answer_tl: Ano ito
+        extra_words:
+          - iyan
+          - sino
+  - id: this-that-here-there-2-review-05
+    title: Dito, diyan, doon - Production
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Put it there beside you.
+        answer_tl: Ilagay mo diyan sa tabi mo.
+        extra_words:
+          - dito
+          - doon
+          - mesa
+      - type: translate
+        prompt_tl: Saan ka nakatira?
+        answer_en: Where do you live?
+        extra_words:
+          - work
+          - who
+          - going
+      - audio: doon
+        audio_text: Doon.
+        type: choice
+        prompt: "'Doon' means..."
+        answer: Over there
+        distractors:
+          - Right here
+          - Right there by you
+          - Inside
+      - type: match
+        pairs:
+          - tl: dito
+            en: here
+          - tl: diyan
+            en: there by you
+          - tl: doon
+            en: over there
+          - tl: saan
+            en: where
+      - type: translate
+        prompt_tl: Dito ako nakatira.
+        answer_en: I live here.
+        extra_words:
+          - there
+          - work
+          - study
+      - type: fill_blank
+        sentence: Umupo ka ___.
+        translation: Sit here.
+        answer: dito
+        options:
+          - dito
+          - doon
+          - diyan
+      - audio: dito_lang_ako
+        type: listen
+        answer_tl: Dito lang ako
+        extra_words:
+          - doon
+          - siya
+      - audio: maghintay_ka_doon
+        audio_text: Maghintay ka doon.
+        type: choice
+        prompt: Which sentence tells someone to wait over there?
+        answer: Maghintay ka doon
+        distractors:
+          - Maghintay ka dito
+          - Maghintay tayo dito
+          - Umalis ka doon
+  - id: this-that-here-there-3-review-05
+    title: Nandito, nandiyan, nandoon - Production
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Wala siya dito ngayon.
+        answer_en: She is not here right now.
+        accept:
+          - He is not here right now
+        extra_words:
+          - there
+          - tomorrow
+          - home
+      - type: match
+        pairs:
+          - tl: nandito
+            en: is here
+          - tl: nandiyan
+            en: is there by you
+          - tl: nandoon
+            en: is over there
+          - tl: nasaan
+            en: where is
+      - audio: nasaan_ang_susi
+        audio_text: Nasaan ang susi?
+        type: choice
+        prompt: "'Nasaan ang susi?' means..."
+        answer: Where is the key?
+        distractors:
+          - What is the key for?
+          - Whose key is this?
+          - Is this the key?
+      - type: translate
+        prompt_tl: Nandito na si Ana.
+        answer_en: Ana is here now.
+        extra_words:
+          - there
+          - later
+          - leaving
+      - type: fill_blank
+        sentence: ___ ang bata sa labas.
+        translation: The child is outside.
+        answer: Nandoon
+        options:
+          - Nandoon
+          - Nandito
+          - Nasaan
+      - audio: nandito_ako
+        type: listen
+        answer_tl: Nandito ako
+        extra_words:
+          - nandoon
+          - siya
+      - audio: nandiyan_sa_tabi_mo
+        audio_text: Nandiyan sa tabi mo.
+        type: choice
+        prompt: Your phone is next to your friend. They say...
+        answer: Nandiyan sa tabi mo
+        distractors:
+          - Nandito sa akin
+          - Nandoon sa labas
+          - Nasaan ang telepono
+      - type: translate
+        prompt_en: Where is your mother?
+        answer_tl: Nasaan ang nanay mo?
+        extra_words:
+          - tatay
+          - dito
+          - siya
+  - id: this-that-here-there-4-review-05
+    title: Nasa and places - Production
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: nasa mesa
+            en: on the table
+          - tl: nasa loob
+            en: inside
+          - tl: nasa labas
+            en: outside
+          - tl: nasa itaas
+            en: upstairs
+      - audio: nasa_loob_ang_aso
+        audio_text: Nasa loob ang aso.
+        type: choice
+        prompt: "'Nasa loob ang aso' means..."
+        answer: The dog is inside
+        distractors:
+          - The dog is outside
+          - The dog is upstairs
+          - The dog is under the table
+      - type: translate
+        prompt_tl: Nasa mesa ang susi.
+        answer_en: The key is on the table.
+        extra_words:
+          - chair
+          - under
+          - bag
+      - type: fill_blank
+        sentence: Nasa ___ ang mga bata.
+        translation: The children are outside.
+        answer: labas
+        options:
+          - labas
+          - loob
+          - itaas
+      - audio: nasa_bahay_ako
+        type: listen
+        answer_tl: Nasa bahay ako
+        extra_words:
+          - opisina
+          - siya
+      - audio: nasa_ilalim_ng_silya_ang_bag
+        audio_text: Nasa ilalim ng silya ang bag.
+        type: choice
+        prompt: Which says the bag is under the chair?
+        answer: Nasa ilalim ng silya ang bag
+        distractors:
+          - Nasa ibabaw ng silya ang bag
+          - Nasa tabi ng silya ang bag
+          - Nasa loob ng bag ang silya
+      - type: translate
+        prompt_en: I am at the office.
+        answer_tl: Nasa opisina ako.
+        extra_words:
+          - bahay
+          - siya
+          - doon
+      - type: translate
+        prompt_tl: Nasa itaas ang kwarto ko.
+        answer_en: My room is upstairs.
+        extra_words:
+          - downstairs
+          - kitchen
+          - your

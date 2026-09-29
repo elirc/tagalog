@@ -1,0 +1,413 @@
+# Generated from 238-festivals-on-the-road.yaml. Review pass 4 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: festivals-on-the-road-review-04
+title: Festivals on the road - Review 4
+section: out-and-about
+description: "Review festivals on the road. Recommended interval: one week later."
+tip: Answer from memory before using choices or hints. This mixed retrieval pass changes the exercise order
+  between reviews.
+lessons:
+  - id: festivals-on-the-road-4-review-04
+    title: Food and invitations - Mixed retrieval
+    xp: 10
+    exercises:
+      - audio: tikman_mo_naman
+        audio_text: Tikman mo naman.
+        type: choice
+        prompt: "'Tikman mo naman' means..."
+        answer: Go on, have a taste
+        distractors:
+          - Take it home
+          - Buy some
+          - Don't touch it
+      - audio: masarap_po_ang_lechon
+        type: listen
+        answer_tl: Masarap po ang lechon
+        extra_words:
+          - maalat
+          - kanin
+      - type: translate
+        prompt_tl: Bisita kayo, kumain po muna kayo.
+        answer_en: You're guests, please eat first.
+        extra_words:
+          - leave
+          - later
+          - drink
+      - type: fill_blank
+        sentence: Marami pong ___ sa bahay nila.
+        translation: There's a lot of food at their house.
+        answer: handa
+        options:
+          - handa
+          - bisita
+          - parada
+      - type: translate
+        prompt_en: Thank you, I'm still full.
+        answer_tl: Salamat po, busog pa ako.
+        extra_words:
+          - gutom
+          - bukas
+          - masarap
+      - audio: kain_tayo
+        audio_text: Kain tayo.
+        type: choice
+        prompt: Someone at the door says 'Kain tayo.' This is...
+        answer: A real invitation to come and eat
+        distractors:
+          - A request for food
+          - A goodbye
+          - A price offer
+      - type: match
+        pairs:
+          - tl: handa
+            en: food prepared for guests
+          - tl: lechon
+            en: roast pig
+          - tl: bisita
+            en: guest
+          - tl: busog
+            en: full
+      - type: translate
+        prompt_en: May I have a little rice?
+        answer_tl: Puwede po bang humingi ng kaunting kanin?
+        extra_words:
+          - tubig
+          - marami
+          - hindi
+  - id: festivals-on-the-road-5-review-04
+    title: Music and dancing - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Taon-taon ang sayawang ito.
+        answer_en: This dance happens every year.
+        extra_words:
+          - month
+          - street
+          - costume
+      - audio: ang_galing_ninyo_pong_sumayaw
+        audio_text: Ang galing ninyo pong sumayaw.
+        type: choice
+        prompt: Which sentence compliments the performance?
+        answer: Ang galing ninyo pong sumayaw
+        distractors:
+          - Ang bagal po ninyo
+          - Ang layo po ninyo
+          - Ang mahal po nito
+      - audio: sumali_kayo_libre_lang
+        type: listen
+        answer_tl: Sumali kayo, libre lang
+        extra_words:
+          - bayad
+          - bukas
+      - type: translate
+        prompt_en: Can we join the dancing?
+        answer_tl: Puwede po ba kaming sumali sa sayawan?
+        extra_words:
+          - bawal
+          - bukas
+          - kanta
+      - type: fill_blank
+        sentence: Malakas ang tunog ng mga ___.
+        translation: The drums are loud.
+        answer: tambol
+        options:
+          - tambol
+          - kanta
+          - sayaw
+      - type: translate
+        prompt_tl: Sumasayaw sila sa kalye buong hapon.
+        answer_en: They dance in the street all afternoon.
+        extra_words:
+          - sing
+          - morning
+          - church
+      - audio: ang_ganda_ng_kasuotan_nila
+        audio_text: Ang ganda ng kasuotan nila.
+        type: choice
+        prompt: "'Ang ganda ng kasuotan nila' means..."
+        answer: Their costumes are beautiful
+        distractors:
+          - Their dancing is beautiful
+          - Their singing is beautiful
+          - Their float is beautiful
+      - type: match
+        pairs:
+          - tl: sayaw
+            en: dance
+          - tl: kanta
+            en: song
+          - tl: kasuotan
+            en: costume
+          - tl: tambol
+            en: drum
+  - id: festivals-on-the-road-6-review-04
+    title: Talking with locals - Mixed retrieval
+    xp: 10
+    exercises:
+      - audio: taga_maynila_po_kami
+        audio_text: Taga-Maynila po kami.
+        type: choice
+        prompt: A neighbour asks 'Taga-saan po kayo?' You reply...
+        answer: Taga-Maynila po kami
+        distractors:
+          - Bukas po kami
+          - Salamat po sa pagkain
+          - Wala po kaming tiket
+      - type: translate
+        prompt_en: We had a wonderful time, thank you.
+        answer_tl: Sobrang saya po namin, salamat.
+        extra_words:
+          - hindi
+          - mahal
+          - bukas
+      - audio: balik_kayo_sa_susunod_na_pista
+        audio_text: Balik kayo sa susunod na pista.
+        type: choice
+        prompt: "'Balik kayo sa susunod na pista' means..."
+        answer: Come back for the next fiesta
+        distractors:
+          - The fiesta was last week
+          - Bring food next time
+          - We're closing now
+      - audio: salamat_po_sa_pagtanggap_sa_amin
+        type: listen
+        answer_tl: Salamat po sa pagtanggap sa amin
+        extra_words:
+          - pagkain
+          - bukas
+      - type: fill_blank
+        sentence: ___ po kami bumabalik dito tuwing Mayo.
+        translation: We come back here every year in May.
+        answer: Taon-taon
+        options:
+          - Taon-taon
+          - Minsan
+          - Ngayon
+      - type: translate
+        prompt_tl: Inanyayahan kami ng kapitbahay ninyo.
+        answer_en: Your neighbour invited us.
+        extra_words:
+          - refused
+          - later
+          - fiesta
+      - type: match
+        pairs:
+          - tl: taga-saan
+            en: from where
+          - tl: taon-taon
+            en: every year
+          - tl: kapitbahay
+            en: neighbour
+          - tl: inanyayahan
+            en: was invited
+      - type: translate
+        prompt_en: This is our first fiesta here.
+        answer_tl: Unang pista namin dito.
+        extra_words:
+          - huling
+          - bukas
+          - parada
+  - id: festivals-on-the-road-1-review-04
+    title: Fiesta words - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: May pista sa bayan ngayong linggo.
+        answer_en: There's a fiesta in town this week.
+        extra_words:
+          - month
+          - market
+          - parade
+      - audio: parada
+        audio_text: Parada.
+        type: choice
+        prompt: "'Parada' means..."
+        answer: Parade
+        distractors:
+          - Bandstand
+          - Fireworks
+          - Procession inside a church
+      - audio: pista
+        audio_text: Pista.
+        type: choice
+        prompt: "'Pista' means..."
+        answer: A town fiesta
+        distractors:
+          - A market day
+          - A family reunion
+          - A holiday sale
+      - type: match
+        pairs:
+          - tl: pista
+            en: town fiesta
+          - tl: parada
+            en: parade
+          - tl: banda
+            en: brass band
+          - tl: patron
+            en: patron saint
+      - type: translate
+        prompt_en: The fiesta is every January.
+        answer_tl: Tuwing Enero ang pista.
+        extra_words:
+          - Mayo
+          - bukas
+          - parada
+      - audio: piyesta_opisyal
+        audio_text: Piyesta opisyal.
+        type: choice
+        prompt: "'Piyesta opisyal' means..."
+        answer: A public holiday
+        distractors:
+          - An office party
+          - A church service
+          - A market fair
+      - audio: kailan_ang_pista_dito
+        type: listen
+        answer_tl: Kailan ang pista dito
+        extra_words:
+          - saan
+          - bukas
+      - type: fill_blank
+        sentence: Tumutugtog ang ___ sa plaza.
+        translation: The band is playing in the plaza.
+        answer: banda
+        options:
+          - banda
+          - parada
+          - pista
+  - id: festivals-on-the-road-2-review-04
+    title: The schedule - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Alas-kuwatro ng hapon ang prusisyon.
+        answer_en: The procession is at four in the afternoon.
+        extra_words:
+          - morning
+          - parade
+          - games
+      - type: fill_blank
+        sentence: May ___ sa gabi pagkatapos ng misa.
+        translation: There are fireworks at night after the mass.
+        answer: paputok
+        options:
+          - paputok
+          - palaro
+          - banda
+      - type: translate
+        prompt_en: What time does the parade start?
+        answer_tl: Anong oras magsisimula ang parada?
+        extra_words:
+          - magkano
+          - saan
+          - kahapon
+      - audio: bisperas
+        audio_text: Bisperas.
+        type: choice
+        prompt: "'Bisperas' means..."
+        answer: The eve of the fiesta
+        distractors:
+          - The morning after
+          - The main day
+          - The closing night
+      - type: match
+        pairs:
+          - tl: bisperas
+            en: eve of the fiesta
+          - tl: prusisyon
+            en: procession
+          - tl: paputok
+            en: fireworks
+          - tl: palaro
+            en: games
+      - type: translate
+        prompt_en: There are games for the children in the afternoon.
+        answer_tl: May palaro para sa mga bata sa hapon.
+        extra_words:
+          - umaga
+          - matanda
+          - wala
+      - audio: saan_dadaan_ang_parada
+        audio_text: Saan dadaan ang parada?
+        type: choice
+        prompt: Which sentence asks where the parade passes?
+        answer: Saan dadaan ang parada?
+        distractors:
+          - Sino ang nasa parada?
+          - Magkano ang parada?
+          - Kailan matatapos ang parada?
+      - audio: bukas_ang_araw_ng_pista
+        type: listen
+        answer_tl: Bukas ang araw ng pista
+        extra_words:
+          - kahapon
+          - gabi
+  - id: festivals-on-the-road-3-review-04
+    title: Crowds and streets - Mixed retrieval
+    xp: 10
+    exercises:
+      - audio: dumaan_tayo_sa_likod
+        type: listen
+        answer_tl: Dumaan tayo sa likod
+        extra_words:
+          - harap
+          - kalye
+      - type: translate
+        prompt_en: Watch your bag, it's very crowded.
+        answer_tl: Bantayan mo ang bag mo, sobrang matao.
+        extra_words:
+          - tahimik
+          - bukas
+          - kalye
+      - type: fill_blank
+        sentence: Maghanap tayo ng magandang ___ para makita ang parada.
+        translation: Let's find a good spot to see the parade.
+        answer: puwesto
+        options:
+          - puwesto
+          - paputok
+          - banda
+      - type: translate
+        prompt_tl: Sarado ang daan dahil sa parada.
+        answer_en: The road is closed because of the parade.
+        extra_words:
+          - open
+          - rain
+          - market
+      - audio: siksikan_sa_kalye
+        audio_text: Siksikan sa kalye.
+        type: choice
+        prompt: "'Siksikan sa kalye' means..."
+        answer: The street is packed with people
+        distractors:
+          - The street is being repaired
+          - The street is quiet
+          - The street is decorated
+      - type: match
+        pairs:
+          - tl: matao
+            en: crowded
+          - tl: sarado ang daan
+            en: the road is closed
+          - tl: siksikan
+            en: packed shoulder to shoulder
+          - tl: puwesto
+            en: stall spot
+      - type: translate
+        prompt_tl: Sa may simbahan tayo maghihintay.
+        answer_en: We'll wait near the church.
+        extra_words:
+          - parade
+          - later
+          - road
+      - audio: saan_po_kami_puwedeng_dumaan
+        audio_text: Saan po kami puwedeng dumaan?
+        type: choice
+        prompt: Which sentence asks how to get around the closed road?
+        answer: Saan po kami puwedeng dumaan?
+        distractors:
+          - Kailan po bubuksan ang tindahan?
+          - Magkano po ang tiket?
+          - Sino po ang nasa parada?

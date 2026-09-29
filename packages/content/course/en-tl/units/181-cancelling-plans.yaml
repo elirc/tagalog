@@ -1,0 +1,258 @@
+id: cancelling-plans
+title: Cancelling plans
+section: everyday
+description: Call off a plan politely, give a reason, apologize, and offer another day.
+tip: >-
+  Cancelling is "kanselahin" but people more often say "hindi na ako
+  makakapunta" (I won't be able to come) — softer and more common. Always pair
+  the cancellation with a reason and a new offer: "May emergency kasi. Sa
+  Sabado na lang kaya?" Doing only one of the three sounds curt.
+lessons:
+  - id: cancelling-plans-1
+    title: I can't make it
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: hindi makakapunta, en: can't come }
+          - { tl: kanselahin, en: to cancel }
+          - { tl: pasensya na, en: sorry }
+          - { tl: biglaan, en: sudden }
+      - type: choice
+        prompt: "'Hindi na ako makakapunta' means..."
+        answer: I won't be able to come
+        distractors: [I'm on my way, I'll be late, I already went]
+        audio: hindi_na_ako_makakapunta
+        audio_text: Hindi na ako makakapunta.
+      - type: choice
+        prompt: "'Biglaan' means..."
+        answer: Sudden
+        distractors: [Planned, Late, Repeated]
+        audio: biglaan
+        audio_text: Biglaan.
+      - type: translate
+        prompt_tl: Pasensya na, hindi ako makakasama.
+        answer_en: Sorry, I won't be able to join.
+        extra_words: [tomorrow, early, sure]
+      - type: fill_blank
+        sentence: "Kailangan kong ___ ang lakad natin."
+        translation: "I need to cancel our plan."
+        answer: kanselahin
+        options: [kanselahin, ulitin, simulan]
+      - type: listen
+        audio: pasensya_na_hindi_ako_makakapunta
+        answer_tl: Pasensya na hindi ako makakapunta
+        extra_words: [kanselahin, biglaan]
+      - type: choice
+        prompt: "Which cancels most politely?"
+        answer: Pasensya na, biglaan kasi
+        distractors: ["Hindi na tayo tuloy", "Wala akong pakialam", "Bahala ka na"]
+      - type: translate
+        prompt_en: Something came up at home.
+        answer_tl: May biglang lumabas sa bahay.
+        extra_words: [wala, bukas, lakad]
+  - id: cancelling-plans-2
+    title: Giving a reason
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: may sakit, en: sick }
+          - { tl: may pasok, en: has work }
+          - { tl: emergency, en: emergency }
+          - { tl: kasi, en: because }
+      - type: choice
+        prompt: "'May sakit kasi ako' means..."
+        answer: Because I'm sick
+        distractors: [Because I'm busy, Because I'm late, Because I'm tired]
+        audio: may_sakit_kasi_ako
+        audio_text: May sakit kasi ako.
+      - type: translate
+        prompt_en: I have work tomorrow, sorry.
+        answer_tl: May pasok ako bukas, pasensya na.
+        extra_words: [wala, kahapon, lakad]
+      - type: translate
+        prompt_tl: May emergency sa bahay, hindi ako makakaalis.
+        answer_en: There's an emergency at home, I can't leave.
+        extra_words: [work, tomorrow, early]
+      - type: fill_blank
+        sentence: "Hindi ako pwede ___ may lagnat ako."
+        translation: "I can't come because I have a fever."
+        answer: kasi
+        options: [kasi, tapos, pero]
+      - type: listen
+        audio: may_emergency_kasi_sa_bahay
+        answer_tl: May emergency kasi sa bahay
+        extra_words: [sakit, pasok]
+      - type: choice
+        prompt: "Which reason is stated without over-explaining?"
+        answer: May pamilyang lakad kami, pasensya na
+        distractors: ["Ayaw ko lang talaga", "Basta hindi ako pwede", "Wala kang pakialam"]
+      - type: translate
+        prompt_en: My child got sick suddenly.
+        answer_tl: Biglang nagkasakit ang anak ko.
+        extra_words: [gumaling, bukas, pasok]
+  - id: cancelling-plans-3
+    title: Apologizing
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: patawad, en: forgive me }
+          - { tl: nakakahiya, en: how embarrassing }
+          - { tl: nabigla ka, en: caught you off guard }
+          - { tl: uulitin ko, en: I'll make it up }
+      - type: choice
+        prompt: "'Nakakahiya sa'yo' means..."
+        answer: I feel bad about doing this to you
+        distractors: [You should be ashamed, It doesn't matter, It's your fault]
+        audio: nakakahiya_sayo
+        audio_text: "Nakakahiya sa'yo."
+      - type: translate
+        prompt_tl: Patawad, alam kong naghintay ka.
+        answer_en: I'm sorry, I know you waited.
+        extra_words: [left, tomorrow, angry]
+      - type: translate
+        prompt_en: I'll make it up to you.
+        answer_tl: Babawi ako sa'yo.
+        extra_words: [kanselahin, bukas, patawad]
+      - type: fill_blank
+        sentence: "___ na talaga, huling minuto pa."
+        translation: "I'm really sorry, and at the last minute too."
+        answer: Pasensya
+        options: [Pasensya, Salamat, Paalam]
+      - type: listen
+        audio: babawi_ako_sayo_pangako
+        answer_tl: Babawi ako sayo pangako
+        extra_words: [patawad, nakakahiya]
+      - type: choice
+        prompt: "Which apology accepts responsibility?"
+        answer: Kasalanan ko, sana maintindihan mo
+        distractors: ["Kasalanan mo rin", "Wala akong magagawa", "Huwag ka nang magalit"]
+      - type: translate
+        prompt_en: Thanks for understanding.
+        answer_tl: Salamat sa pag-unawa.
+        extra_words: [galit, bukas, patawad]
+  - id: cancelling-plans-4
+    title: Offering another day
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: sa susunod, en: next time }
+          - { tl: kaya, en: how about }
+          - { tl: iurong, en: to move earlier }
+          - { tl: ilipat, en: to move it }
+      - type: choice
+        prompt: "'Sa Sabado na lang kaya?' means..."
+        answer: How about Saturday instead?
+        distractors: [It was Saturday, Saturday is cancelled, Only on Saturday]
+        audio: sa_sabado_na_lang_kaya
+        audio_text: "Sa Sabado na lang kaya?"
+      - type: translate
+        prompt_en: Can we move it to next week?
+        answer_tl: Pwede ba nating ilipat sa susunod na linggo?
+        extra_words: [kahapon, kanselahin, bukas]
+      - type: translate
+        prompt_tl: Kahit anong araw, ikaw ang pumili.
+        answer_en: Any day, you pick.
+        extra_words: [never, Saturday, tomorrow]
+      - type: fill_blank
+        sentence: "___ na lang natin sa Linggo."
+        translation: "Let's just move it to Sunday."
+        answer: Ilipat
+        options: [Ilipat, Kanselahin, Kalimutan]
+      - type: listen
+        audio: sa_susunod_na_linggo_na_lang_kaya
+        answer_tl: Sa susunod na linggo na lang kaya
+        extra_words: [ilipat, Sabado]
+      - type: choice
+        prompt: "Which keeps the friendship warm while rescheduling?"
+        answer: Gusto pa rin kitang makita, kailan ka pwede?
+        distractors: ["Hindi na tayo magkikita", "Ikaw na ang bahala", "Baka sa isang taon"]
+      - type: translate
+        prompt_en: I'll treat you next time.
+        answer_tl: Libre ko sa susunod.
+        extra_words: [hatian, kahapon, kanselahin]
+  - id: cancelling-plans-5
+    title: Cancelling mix
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: nabalitaan, en: heard about it }
+          - { tl: naiintindihan, en: understand }
+          - { tl: ayos lang, en: it's fine }
+          - { tl: sayang, en: too bad }
+      - type: translate
+        prompt_en: It's fine, I understand.
+        answer_tl: Ayos lang, naiintindihan ko.
+        extra_words: [galit, bukas, sayang]
+      - type: choice
+        prompt: "Which is the kindest reply to a cancellation?"
+        answer: Ayos lang, mas importante ang pamilya mo
+        distractors: ["Palagi ka na lang ganyan", "Huwag ka nang mag-abala", "Wala ka talagang kwenta"]
+        audio: ayos_lang_mas_importante_ang_pamilya_mo
+        audio_text: Ayos lang, mas importante ang pamilya mo.
+      - type: fill_blank
+        sentence: "___ naman, excited pa ako."
+        translation: "Too bad, I was excited."
+        answer: Sayang
+        options: [Sayang, Salamat, Sige]
+      - type: translate
+        prompt_tl: Naiintindihan ko, huwag kang mag-alala.
+        answer_en: I understand, don't worry.
+        extra_words: [angry, tomorrow, cancel]
+      - type: listen
+        audio: ayos_lang_naiintindihan_ko
+        answer_tl: Ayos lang naiintindihan ko
+        extra_words: [sayang, galit]
+      - type: choice
+        prompt: "Which asks if the person is okay after a cancellation?"
+        answer: Ayos ka lang ba diyan?
+        distractors: ["Bakit ka ganyan?", "Kailan ka babawi?", "Sino ang kasama mo?"]
+      - type: translate
+        prompt_en: Take care of yourself first.
+        answer_tl: Ikaw muna ang alagaan mo.
+        extra_words: [lakad, bukas, sayang]
+  - id: cancelling-plans-6
+    title: The cancellation message
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "You must cancel two hours before. Which message is best?"
+        answer: Pasensya na, may emergency, sa Sabado na lang kaya?
+        distractors: ["Hindi ako pupunta", "Busy ako", "Bukas na lang"]
+        audio: pasensya_na_may_emergency
+        audio_text: Pasensya na, may emergency.
+      - type: translate
+        prompt_en: I'm sorry for the short notice.
+        answer_tl: Pasensya na sa biglaan.
+        extra_words: [maaga, bukas, salamat]
+      - type: match
+        pairs:
+          - { tl: huling minuto, en: last minute }
+          - { tl: sana maintindihan mo, en: I hope you understand }
+          - { tl: babawi ako, en: I'll make it up }
+          - { tl: salamat sa pag-unawa, en: thanks for understanding }
+      - type: translate
+        prompt_tl: Sana maintindihan mo, babawi ako.
+        answer_en: I hope you understand, I'll make it up to you.
+        extra_words: [never, angry, tomorrow]
+      - type: fill_blank
+        sentence: "Pasensya sa ___ minuto kong pagsabi."
+        translation: "Sorry for telling you at the last minute."
+        answer: huling
+        options: [huling, unang, susunod]
+      - type: listen
+        audio: sana_maintindihan_mo_babawi_ako
+        answer_tl: Sana maintindihan mo babawi ako
+        extra_words: [huling, pasensya]
+      - type: choice
+        prompt: "Which closes the message well?"
+        answer: Salamat sa pag-unawa, ingat ka
+        distractors: ["Bahala ka", "Ayaw ko nang magpaliwanag", "Huwag ka nang sumagot"]
+      - type: translate
+        prompt_tl: Salamat sa pag-unawa, kita tayo sa Sabado.
+        answer_en: Thanks for understanding, see you on Saturday.
+        extra_words: [never, yesterday, sorry]

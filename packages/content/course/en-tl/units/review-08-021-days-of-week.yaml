@@ -1,0 +1,415 @@
+# Generated from 021-days-of-week.yaml. Review pass 8 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: days-of-week-review-08
+title: Days of the week - Review 8
+section: foundations
+description: "Review days of the week. Recommended interval: three months later."
+tip: Answer from memory before using choices or hints. This long-term retention pass changes the exercise
+  order between reviews.
+lessons:
+  - id: days-of-week-2-review-08
+    title: Huwebes to Linggo - Long-term retention
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: Huwebes
+            en: Thursday
+          - tl: Biyernes
+            en: Friday
+          - tl: Sabado
+            en: Saturday
+          - tl: Linggo
+            en: Sunday
+      - type: translate
+        prompt_tl: Sarado ang tindahan tuwing Linggo.
+        answer_en: The store is closed every Sunday.
+        extra_words:
+          - open
+          - Saturday
+          - market
+      - type: translate
+        prompt_en: My birthday is on Thursday.
+        answer_tl: Sa Huwebes ang kaarawan ko.
+        extra_words:
+          - Biyernes
+          - bukas
+          - handaan
+      - audio: sabado_at_linggo
+        audio_text: Sabado at Linggo.
+        type: choice
+        prompt: Which two days are the weekend?
+        answer: Sabado at Linggo
+        distractors:
+          - Biyernes at Sabado
+          - Linggo at Lunes
+          - Huwebes at Biyernes
+      - audio: sa_biyernes_ng_gabi
+        type: listen
+        answer_tl: Sa Biyernes ng gabi
+        extra_words:
+          - Sabado
+          - umaga
+      - type: fill_blank
+        sentence: Tuwing ___ kami nagsisimba.
+        translation: We go to church every Sunday.
+        answer: Linggo
+        options:
+          - Linggo
+          - Biyernes
+          - Huwebes
+      - type: translate
+        prompt_tl: Sa Sabado kami pupunta sa dagat.
+        answer_en: We are going to the beach on Saturday.
+        extra_words:
+          - Sunday
+          - mountain
+          - yesterday
+      - audio: biyernes
+        audio_text: Biyernes.
+        type: choice
+        prompt: "'Biyernes' is..."
+        answer: Friday
+        distractors:
+          - Thursday
+          - Saturday
+          - Wednesday
+  - id: days-of-week-3-review-08
+    title: Today, tomorrow, yesterday - Long-term retention
+    xp: 10
+    exercises:
+      - audio: kahapon
+        audio_text: Kahapon.
+        type: choice
+        prompt: "'Kahapon' means..."
+        answer: Yesterday
+        distractors:
+          - Tomorrow
+          - Today
+          - Last week
+      - type: match
+        pairs:
+          - tl: ngayon
+            en: today
+          - tl: bukas
+            en: tomorrow
+          - tl: kahapon
+            en: yesterday
+          - tl: makalawa
+            en: the day after tomorrow
+      - type: translate
+        prompt_tl: Wala akong pasok bukas.
+        answer_en: I have no work tomorrow.
+        accept:
+          - I have no class tomorrow
+        extra_words:
+          - today
+          - tired
+          - busy
+      - type: translate
+        prompt_en: I was tired yesterday.
+        answer_tl: Pagod ako kahapon.
+        extra_words:
+          - bukas
+          - masaya
+          - siya
+      - audio: makalawa
+        audio_text: Makalawa.
+        type: choice
+        prompt: "'Makalawa' means..."
+        answer: The day after tomorrow
+        distractors:
+          - The day before yesterday
+          - Next week
+          - In two hours
+      - audio: bukas_ng_umaga
+        type: listen
+        answer_tl: Bukas ng umaga
+        extra_words:
+          - kahapon
+          - gabi
+      - type: fill_blank
+        sentence: ___ ako dumating, hindi kahapon.
+        translation: I arrived today, not yesterday.
+        answer: Ngayon
+        options:
+          - Ngayon
+          - Bukas
+          - Makalawa
+      - type: translate
+        prompt_tl: Bukas na lang tayo pumunta.
+        answer_en: Let's go tomorrow instead.
+        extra_words:
+          - today
+          - yesterday
+          - later
+  - id: days-of-week-4-review-08
+    title: This week and next - Long-term retention
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Ngayong linggo ako busy.
+        answer_en: I am busy this week.
+        extra_words:
+          - next
+          - free
+          - month
+      - audio: sa_susunod_na_linggo
+        audio_text: Sa susunod na linggo.
+        type: choice
+        prompt: "'Sa susunod na linggo' means..."
+        answer: Next week
+        distractors:
+          - Last week
+          - This week
+          - Every week
+      - type: match
+        pairs:
+          - tl: ngayong linggo
+            en: this week
+          - tl: sa susunod na linggo
+            en: next week
+          - tl: noong isang linggo
+            en: last week
+          - tl: katapusan ng linggo
+            en: weekend
+      - type: translate
+        prompt_tl: Tuwing katapusan ng linggo kami nagluluto.
+        answer_en: We cook on weekends.
+        extra_words:
+          - Monday
+          - eat
+          - sometimes
+      - type: translate
+        prompt_en: See you next week.
+        answer_tl: Magkita tayo sa susunod na linggo.
+        extra_words:
+          - bukas
+          - kahapon
+          - siya
+      - type: choice
+        prompt: Which phrase talks about the past?
+        answer: noong isang linggo
+        distractors:
+          - sa susunod na linggo
+          - ngayong linggo
+          - bukas ng umaga
+      - audio: sa_katapusan_ng_linggo
+        type: listen
+        answer_tl: Sa katapusan ng linggo
+        extra_words:
+          - susunod
+          - Lunes
+      - type: fill_blank
+        sentence: Noong isang ___ pa siya umalis.
+        translation: She left as early as last week.
+        answer: linggo
+        options:
+          - linggo
+          - buwan
+          - taon
+  - id: days-of-week-5-review-08
+    title: Making plans - Long-term retention
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ ako sa Miyerkules, may meeting kasi.
+        translation: I am busy on Wednesday because I have a meeting.
+        answer: Busy
+        options:
+          - Busy
+          - Libre
+          - Pagod
+      - type: translate
+        prompt_tl: May pasok ako sa Lunes hanggang Biyernes.
+        answer_en: I have work from Monday to Friday.
+        accept:
+          - I have class from Monday to Friday
+        extra_words:
+          - weekend
+          - rest
+          - night
+      - audio: libre_ka_ba_sa_sabado
+        audio_text: Libre ka ba sa Sabado?
+        type: choice
+        prompt: "'Libre ka ba sa Sabado?' asks..."
+        answer: Are you free on Saturday?
+        distractors:
+          - Is it free on Saturday?
+          - Do you work on Saturday?
+          - Where are you on Saturday?
+      - type: match
+        pairs:
+          - tl: libre
+            en: free
+          - tl: busy
+            en: busy
+          - tl: pasok
+            en: work or class day
+          - tl: bakasyon
+            en: vacation
+      - type: translate
+        prompt_tl: Sa Huwebes na lang po tayo magkita.
+        answer_en: Let's meet on Thursday instead.
+        extra_words:
+          - Friday
+          - eat
+          - today
+      - type: translate
+        prompt_en: Are you free tomorrow?
+        answer_tl: Libre ka ba bukas?
+        extra_words:
+          - Sabado
+          - busy
+          - siya
+      - audio: sige_sa_linggo_tayo
+        audio_text: Sige, sa Linggo tayo.
+        type: choice
+        prompt: Which reply accepts an invitation for Sunday?
+        answer: Sige, sa Linggo tayo
+        distractors:
+          - Pasensya na, busy ako
+          - Bukas na lang
+          - Wala akong oras
+      - audio: libre_ako_sa_linggo
+        type: listen
+        answer_tl: Libre ako sa Linggo
+        extra_words:
+          - busy
+          - Sabado
+  - id: days-of-week-6-review-08
+    title: A week at a glance - Long-term retention
+    xp: 10
+    exercises:
+      - audio: tuwing_martes_ang_pahinga_ko
+        type: listen
+        answer_tl: Tuwing Martes ang pahinga ko
+        extra_words:
+          - Linggo
+          - trabaho
+      - type: fill_blank
+        sentence: Sa ___ ng Sabado ako naglalaba.
+        translation: I do the laundry on Saturday morning.
+        answer: umaga
+        options:
+          - umaga
+          - gabi
+          - hapon
+      - type: translate
+        prompt_tl: Ang pahinga ko ay tuwing Martes.
+        answer_en: My rest day is every Tuesday.
+        extra_words:
+          - Monday
+          - work
+          - morning
+      - type: match
+        pairs:
+          - tl: iskedyul
+            en: schedule
+          - tl: pahinga
+            en: rest day
+          - tl: umaga
+            en: morning
+          - tl: hapon
+            en: afternoon
+      - audio: anong_araw_ang_bakasyon_mo
+        audio_text: Anong araw ang bakasyon mo?
+        type: choice
+        prompt: A friend asks 'Anong araw ang bakasyon mo?'. They want to know...
+        answer: What day your holiday falls on
+        distractors:
+          - Where you will go
+          - How long the trip is
+          - Who is coming along
+      - type: translate
+        prompt_tl: Salamat, sa Lunes ulit.
+        answer_en: Thanks, see you Monday.
+        accept:
+          - Thank you, until Monday
+        extra_words:
+          - Sunday
+          - tomorrow
+          - sorry
+      - audio: tuwing_biyernes_may_practice_kami
+        audio_text: Tuwing Biyernes may practice kami.
+        type: choice
+        prompt: Which sentence says something happens every week?
+        answer: Tuwing Biyernes may practice kami
+        distractors:
+          - Sa Biyernes may practice kami
+          - Kahapon may practice kami
+          - Bukas may practice kami
+      - type: translate
+        prompt_en: My schedule is full this week.
+        answer_tl: Puno ang iskedyul ko ngayong linggo.
+        extra_words:
+          - bukas
+          - libre
+          - Sabado
+  - id: days-of-week-1-review-08
+    title: Lunes to Miyerkules - Long-term retention
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Anong araw ngayon?
+        answer_en: What day is it today?
+        extra_words:
+          - time
+          - tomorrow
+          - month
+      - type: translate
+        prompt_en: I work on Tuesday.
+        answer_tl: Nagtatrabaho ako sa Martes.
+        extra_words:
+          - Lunes
+          - bahay
+          - hindi
+      - audio: martes
+        audio_text: Martes.
+        type: choice
+        prompt: Which day comes right after Lunes?
+        answer: Martes
+        distractors:
+          - Miyerkules
+          - Huwebes
+          - Linggo
+      - audio: sa_martes
+        type: listen
+        answer_tl: Sa Martes
+        extra_words:
+          - Lunes
+          - bukas
+      - type: fill_blank
+        sentence: ___ ngayon, may pasok tayo.
+        translation: It is Wednesday today, we have work.
+        answer: Miyerkules
+        options:
+          - Miyerkules
+          - Sabado
+          - Linggo
+      - type: translate
+        prompt_tl: Sa Lunes ang klase namin.
+        answer_en: Our class is on Monday.
+        extra_words:
+          - Tuesday
+          - work
+          - tomorrow
+      - audio: lunes
+        audio_text: Lunes.
+        type: choice
+        prompt: "'Lunes' is..."
+        answer: Monday
+        distractors:
+          - Sunday
+          - Tuesday
+          - Friday
+      - type: match
+        pairs:
+          - tl: Lunes
+            en: Monday
+          - tl: Martes
+            en: Tuesday
+          - tl: Miyerkules
+            en: Wednesday
+          - tl: araw
+            en: day

@@ -1,0 +1,302 @@
+id: tone-and-stance-markers
+title: Tone and stance markers
+section: mastery
+description: >-
+  Read the little words that show how a speaker feels about what is being said.
+tip: >-
+  Tagalog conversation is full of short markers that add stance rather than
+  facts. "E di" draws the obvious conclusion: "E di bukas na lang." "Aba"
+  reacts with surprise or indignation: "Aba, ang laki mo na!" "Naku" (commonly
+  traced to "Ina ko") shows dismay, and "hay" a sigh: "Hay naku." "Sayang"
+  regrets a waste, "bale" sums up as "so, in other words", and "kuwan" stands
+  in for a word the speaker cannot recall.
+lessons:
+  - id: tone-and-stance-markers-1
+    title: E di
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "E di sige.", en: "Fine then, go ahead." }
+          - { tl: "E di maghintay ka.", en: Then just wait. }
+          - { tl: "E di ikaw na.", en: "Fine, you win then." }
+          - { tl: "E di bukas na lang.", en: "Tomorrow then, instead." }
+      - type: choice
+        prompt: "'E di maghintay ka na lang' means..."
+        answer: Then just wait, the conclusion is obvious
+        distractors:
+          - "Please wait, I am asking nicely"
+          - "Do not wait for me"
+          - "Are you waiting?"
+        audio: e_di_maghintay_ka_na_lang
+        audio_text: E di maghintay ka na lang.
+      - type: translate
+        prompt_tl: Sarado na pala ang tindahan, e di bukas na lang tayo bumili.
+        answer_en: The store is already closed, so we will just buy tomorrow.
+        accept: ["It turns out the store is closed, so let us just buy tomorrow instead"]
+        extra_words: ["open", "cheap", "sang", "yesterday"]
+        audio: sarado_na_pala_ang_tindahan_e_di_bukas
+      - type: fill_blank
+        sentence: "Ayaw mo? ___ di huwag."
+        translation: "You do not want to? Then do not."
+        answer: E
+        options: ["E", "Ha", "Na"]
+      - type: translate
+        prompt_en: There is no more rice, so bread it is.
+        answer_tl: Wala nang kanin, e di tinapay na lang.
+        extra_words: ["marami", "bukas", "hindi"]
+      - type: listen
+        audio: e_di_maghintay_ka_na_lang
+        answer_tl: E di maghintay ka na lang
+        extra_words: ["umalis", "bukas", "siya"]
+      - type: fill_blank
+        sentence: "Hindi siya sumagot, e ___ ako na lang ang gumawa."
+        translation: "He did not answer, so I just did it myself."
+        answer: di
+        options: ["di", "ba", "na"]
+      - type: choice
+        prompt: "'E di wow' is usually said..."
+        answer: Sarcastically, to deflate a boast
+        distractors: ["As sincere praise", "As a polite thank you", "As a greeting"]
+  - id: tone-and-stance-markers-2
+    title: Aba
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Aba, ang laki mo na!", en: "My, you have grown!" }
+          - { tl: "Aba, oo naman!", en: Why of course! }
+          - { tl: "Aba, bakit ganyan?", en: "Hey, why is it like that?" }
+          - { tl: "Aba, ewan ko.", en: "Well, I have no idea." }
+      - type: choice
+        prompt: "'Aba, ang laki mo na!' expresses..."
+        answer: Surprise at a change
+        distractors: ["Anger at a mistake", "A polite request", "A formal greeting"]
+        audio: aba_ang_laki_mo_na
+        audio_text: Aba, ang laki mo na!
+      - type: translate
+        prompt_tl: Aba, hindi ko inaasahan na darating ka pa.
+        answer_en: Well, I did not expect that you would still come.
+        accept: ["Oh, I did not think you would come after all"]
+        extra_words: ["expected", "cheap", "sang", "tomorrow"]
+        audio: aba_hindi_ko_inaasahan
+      - type: fill_blank
+        sentence: "___, ang tagal mo naman, isang oras na kaming naghihintay."
+        translation: "Hey, you took so long, we have been waiting for an hour."
+        answer: Aba
+        options: ["Aba", "Bale", "Sayang"]
+      - type: translate
+        prompt_en: Well of course, I will help you.
+        answer_tl: Aba, oo naman, tutulungan kita.
+        extra_words: ["hindi", "bukas", "siya"]
+      - type: listen
+        audio: aba_ang_laki_mo_na
+        answer_tl: Aba, ang laki mo na
+        extra_words: ["liit", "siya", "ikaw"]
+      - type: fill_blank
+        sentence: "___, ako pa ang may kasalanan ngayon?"
+        translation: "What, so now it is my fault?"
+        answer: Aba
+        options: ["Aba", "Bale", "Hay"]
+      - type: choice
+        prompt: "Besides surprise, 'aba' can carry..."
+        answer: Indignation, depending on the tone of voice
+        distractors:
+          - "Politeness only, never a sharper edge"
+          - "Agreement only, never any objection"
+          - "Sadness only, never any surprise"
+  - id: tone-and-stance-markers-3
+    title: Naku and hay
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Naku, nakalimutan ko!", en: "Oh no, I forgot!" }
+          - { tl: "Hay naku.", en: "Oh dear, what can you do." }
+          - { tl: "Hay, pagod na ako.", en: "Sigh, I am tired now." }
+          - { tl: "Naku, mag-ingat ka.", en: "Goodness, do be careful." }
+      - type: choice
+        prompt: "'Naku, nakalimutan ko ang pitaka ko!' shows..."
+        answer: Dismay at a mistake just realised
+        distractors: ["Pride in an achievement", "A polite offer", "A firm order"]
+        audio: naku_nakalimutan_ko_ang_pitaka_ko
+        audio_text: Naku, nakalimutan ko ang pitaka ko!
+      - type: translate
+        prompt_tl: Hay, wala na tayong magagawa, tapos na ang palugit.
+        answer_en: Sigh, there is nothing more we can do, the deadline has passed.
+        accept: ["Oh well, we can do nothing now, the deadline is over"]
+        extra_words: ["began", "cheap", "sang", "tomorrow"]
+        audio: hay_wala_na_tayong_magagawa
+      - type: fill_blank
+        sentence: "___ naku, umuulan na naman at wala akong payong."
+        translation: "Oh dear, it is raining again and I have no umbrella."
+        answer: Hay
+        options: ["Hay", "Aba", "Bale"]
+      - type: translate
+        prompt_en: Oh no, I left my phone at home.
+        answer_tl: Naku, naiwan ko ang telepono ko sa bahay.
+        extra_words: ["opisina", "bukas", "hindi"]
+      - type: listen
+        audio: naku_nakalimutan_ko_ang_pitaka_ko
+        answer_tl: Naku, nakalimutan ko ang pitaka ko
+        extra_words: ["susi", "bukas", "niya"]
+      - type: fill_blank
+        sentence: "___, ingat ka sa daan, madulas ngayon."
+        translation: "Goodness, be careful on the road, it is slippery today."
+        answer: Naku
+        options: ["Naku", "Bale", "Sayang"]
+      - type: choice
+        prompt: "'Naku' is commonly traced to..."
+        answer: A shortened form of "Ina ko"
+        distractors:
+          - "A word borrowed from Spanish"
+          - "A shortened form of \"nakita\""
+          - "A regional form of \"wala\""
+  - id: tone-and-stance-markers-4
+    title: Sayang
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Sayang naman.", en: What a shame. }
+          - { tl: "Sayang ang pagkain.", en: The food will go to waste. }
+          - { tl: "Sayang, konti na lang.", en: "So close, just a little more." }
+          - { tl: "Sayang ang pera.", en: That is a waste of money. }
+      - type: choice
+        prompt: "'Sayang, konti na lang' is said when..."
+        answer: Something almost succeeded
+        distractors:
+          - "Something is very expensive"
+          - "Something finished perfectly"
+          - "Something has not started"
+        audio: sayang_konti_na_lang
+        audio_text: Sayang, konti na lang.
+      - type: translate
+        prompt_tl: Sayang, ang ganda pa naman ng panahon kanina.
+        answer_en: What a shame, the weather was so nice earlier.
+        accept: ["Too bad, the weather had been lovely earlier"]
+        extra_words: ["awful", "cheap", "sang", "tomorrow"]
+        audio: sayang_ang_ganda_pa_naman_ng_panahon
+      - type: fill_blank
+        sentence: "___ ang pagkakataon, hindi ka man lang sumubok."
+        translation: "What a waste of an opportunity, you did not even try."
+        answer: Sayang
+        options: ["Sayang", "Aba", "Naku"]
+      - type: translate
+        prompt_en: It would be a waste to throw away the leftovers.
+        answer_tl: Sayang naman kung itatapon ang tira.
+        extra_words: ["masarap", "bukas", "hindi"]
+      - type: listen
+        audio: sayang_konti_na_lang
+        answer_tl: Sayang, konti na lang
+        extra_words: ["marami", "pa", "siya"]
+      - type: fill_blank
+        sentence: "___ ang pera kung bibili ka ng hindi mo naman kailangan."
+        translation: "It is a waste of money if you buy what you do not need."
+        answer: Sayang
+        options: ["Sayang", "Bale", "Hay"]
+      - type: choice
+        prompt: "'Sayang' points to..."
+        answer: Regret that something good went to waste
+        distractors:
+          - "Anger at the person who caused it"
+          - "Fear about what will happen next"
+          - "Relief that the danger has passed"
+  - id: tone-and-stance-markers-5
+    title: Bale and kuwan
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: bale, en: "so, in other words" }
+          - { tl: bale wala, en: it amounts to nothing }
+          - { tl: kuwan, en: whatchamacallit }
+          - { tl: ano ba iyon, en: what was it again }
+      - type: choice
+        prompt: "'Bale, sa Sabado na lang tayo' means..."
+        answer: So, let us make it Saturday instead
+        distractors:
+          - "We already met on Saturday"
+          - "Saturday is not possible"
+          - "Is Saturday all right?"
+        audio: bale_sa_sabado_na_lang_tayo
+        audio_text: Bale, sa Sabado na lang tayo.
+      - type: translate
+        prompt_tl: Bale, tatlong araw na lang ang natitira bago ang pasahan.
+        answer_en: So, only three days are left before the submission.
+        accept: ["In other words, there are just three days left before the submission"]
+        extra_words: ["weeks", "cheap", "sang", "tomorrow"]
+        audio: bale_tatlong_araw_na_lang
+      - type: fill_blank
+        sentence: "Nasaan na ang ___ ko, iyong papel na binigay mo kahapon?"
+        translation: "Where is my whatsit, the paper you gave me yesterday?"
+        answer: kuwan
+        options: ["kuwan", "bale", "sayang"]
+      - type: translate
+        prompt_en: So, we will meet at the office tomorrow.
+        answer_tl: Bale, magkikita tayo sa opisina bukas.
+        extra_words: ["kahapon", "bahay", "hindi"]
+      - type: listen
+        audio: bale_sa_sabado_na_lang_tayo
+        answer_tl: Bale, sa Sabado na lang tayo
+        extra_words: ["Linggo", "bukas", "siya"]
+      - type: fill_blank
+        sentence: "Nagtrabaho kami buong gabi pero ___ wala ang resulta."
+        translation: "We worked all night but the result amounted to nothing."
+        answer: bale
+        options: ["bale", "naku", "aba"]
+      - type: choice
+        prompt: "'Kuwan' fills the gap when..."
+        answer: The speaker cannot recall the word
+        distractors:
+          - "The speaker is angry"
+          - "The speaker is being formal"
+          - "The speaker is asking permission"
+        hint: Many speakers use "ano" the same way.
+  - id: tone-and-stance-markers-6
+    title: Reading the attitude
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: e di, en: then obviously }
+          - { tl: aba, en: surprise or indignation }
+          - { tl: naku, en: dismay }
+          - { tl: bale, en: summing up }
+      - type: choice
+        prompt: "Someone says 'Hay naku, ganyan talaga.' They are..."
+        answer: Resigned to how things are
+        distractors: ["Excited about a plan", "Asking for help", "Giving an order"]
+        audio: hay_naku_ganyan_talaga
+        audio_text: Hay naku, ganyan talaga.
+      - type: translate
+        prompt_tl: Sayang, muntik na, pero bale may susunod pang pagkakataon.
+        answer_en: What a shame, it was close, but anyway there will be another chance.
+        accept: ["Too bad, it was nearly there, but then there will be another chance"]
+        extra_words: ["never", "cheap", "sang", "tomorrow"]
+        audio: sayang_muntik_na_pero_bale
+      - type: fill_blank
+        sentence: "___, ikaw pala ang nagluto nito, ang sarap!"
+        translation: "Well, so you were the one who cooked this, it is delicious!"
+        answer: Aba
+        options: ["Aba", "Bale", "Sayang"]
+      - type: translate
+        prompt_en: Then let us just go home.
+        answer_tl: E di umuwi na lang tayo.
+        extra_words: ["pumunta", "bukas", "hindi"]
+      - type: listen
+        audio: hay_naku_ganyan_talaga
+        answer_tl: Hay naku, ganyan talaga
+        extra_words: ["aba", "bale", "sayang"]
+      - type: fill_blank
+        sentence: "___, dalawang araw na lang bago ang piyesta."
+        translation: "So, there are just two days left before the fiesta."
+        answer: Bale
+        options: ["Bale", "Naku", "Hay"]
+      - type: choice
+        prompt: "These markers mainly tell you..."
+        answer: The speaker's stance, not the news itself
+        distractors:
+          - "When exactly the action took place"
+          - "Which participant is the actor"
+          - "Whether the subject is singular or plural"

@@ -1,0 +1,373 @@
+# Generated from 359-school-clubs.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: school-clubs-review-01
+title: School clubs - Review 1
+section: people-and-work
+description: "Review school clubs. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: school-clubs-1-review-01
+    title: Clubs and members - Recognition
+    xp: 10
+    exercises:
+      - audio: sumali
+        audio_text: Sumali.
+        type: choice
+        prompt: "'Sumali' means..."
+        answer: To join
+        distractors:
+          - To leave
+          - To lead
+          - To practice
+      - audio: miyembro
+        audio_text: Miyembro.
+        type: choice
+        prompt: "'Miyembro' means..."
+        answer: Member
+        distractors:
+          - Officer
+          - Coach
+          - Visitor
+      - type: translate
+        prompt_tl: Sumali ako sa samahan ng mga manunulat.
+        answer_en: I joined the writers' club.
+        extra_words:
+          - dancers, left, tomorrow
+      - type: fill_blank
+        sentence: ___ ako ng drama club mula noong isang taon.
+        translation: I've been a member of the drama club since last year.
+        answer: Miyembro
+        options:
+          - Miyembro
+          - Opisyal
+          - Guro
+      - audio: sumali_ako_sa_glee_club
+        type: listen
+        answer_tl: Sumali ako sa glee club
+        extra_words:
+          - umalis, bukas
+      - audio: opisyal_ng_samahan
+        audio_text: Opisyal ng samahan.
+        type: choice
+        prompt: "'Opisyal ng samahan' means..."
+        answer: Officer of the club
+        distractors:
+          - Rule of the club
+          - Party of the club
+          - Room of the club
+      - type: translate
+        prompt_en: There are many members.
+        answer_tl: Marami ang miyembro.
+        extra_words:
+          - kaunti, opisyal, bukas
+      - type: match
+        pairs:
+          - tl: samahan
+            en: club
+          - tl: sumali
+            en: to join
+          - tl: miyembro
+            en: member
+          - tl: opisyal
+            en: officer
+  - id: school-clubs-2-review-01
+    title: Kinds of clubs - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Mahilig akong sumayaw kaya sumali ako sa dance club.
+        answer_en: I love to dance, so I joined the dance club.
+        extra_words:
+          - sing, teacher, yesterday
+      - type: fill_blank
+        sentence: Kumakanta kami ng lumang ___ sa club.
+        translation: We sing old songs in the club.
+        answer: awit
+        options:
+          - awit
+          - sayaw
+          - dula
+      - type: translate
+        prompt_en: My brother is in the chess club.
+        answer_tl: Nasa chess club ang kapatid kong lalaki.
+        extra_words:
+          - babae, sayaw, bukas
+      - audio: mahilig_akong_sumayaw
+        type: listen
+        answer_tl: Mahilig akong sumayaw
+        extra_words:
+          - kumanta, bukas
+      - audio: samahan_ng_mga_manunulat
+        audio_text: Samahan ng mga manunulat.
+        type: choice
+        prompt: Which club fits someone who likes writing?
+        answer: Samahan ng mga manunulat
+        distractors:
+          - Samahan ng mga mananayaw
+          - Samahan ng mga manlalaro
+          - Samahan ng mga mang-aawit
+      - type: translate
+        prompt_tl: May dula kami sa susunod na buwan.
+        answer_en: We have a play next month.
+        extra_words:
+          - last, week, song
+      - type: match
+        pairs:
+          - tl: sayaw
+            en: dance
+          - tl: awit
+            en: song
+          - tl: dula
+            en: play
+          - tl: palaro
+            en: sports
+      - audio: dula
+        audio_text: Dula.
+        type: choice
+        prompt: "'Dula' means..."
+        answer: Stage play
+        distractors:
+          - Dance
+          - Song
+          - Sport
+  - id: school-clubs-3-review-01
+    title: Practice and rehearsals - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ ako pagkatapos ng ensayo.
+        translation: I'm tired after the rehearsal.
+        answer: Pagod
+        options:
+          - Pagod
+          - Gutom
+          - Masaya
+      - type: translate
+        prompt_en: We practice twice a week.
+        answer_tl: Dalawang beses kami nagpapraktis sa isang linggo.
+        extra_words:
+          - tatlong, pagod, bukas
+      - audio: may_ensayo_kami_mamaya
+        type: listen
+        answer_tl: May ensayo kami mamaya
+        extra_words:
+          - wala, bukas
+      - audio: mahuhuli_ako_sa_ensayo
+        audio_text: Mahuhuli ako sa ensayo.
+        type: choice
+        prompt: You'll be late to rehearsal. You message...
+        answer: Mahuhuli ako sa ensayo, sorry
+        distractors:
+          - Wala akong ensayo kailanman
+          - Tapos na ang ensayo kahapon
+          - Hindi ako miyembro
+      - type: translate
+        prompt_tl: Mahaba ang ensayo namin kagabi.
+        answer_en: Our rehearsal last night was long.
+        extra_words:
+          - short, morning, club
+      - type: match
+        pairs:
+          - tl: ensayo
+            en: rehearsal
+          - tl: magpraktis
+            en: to practice
+          - tl: tuwing
+            en: every
+          - tl: pagod
+            en: tired
+      - audio: tuwing_miyerkules_ang_ensayo
+        audio_text: Tuwing Miyerkules ang ensayo.
+        type: choice
+        prompt: "'Tuwing Miyerkules ang ensayo' means..."
+        answer: Rehearsal is every Wednesday
+        distractors:
+          - Rehearsal was last Wednesday
+          - There is no rehearsal Wednesday
+          - Rehearsal ends on Wednesday
+      - type: translate
+        prompt_tl: Nagpapraktis kami pagkatapos ng klase.
+        answer_en: We practice after class.
+        extra_words:
+          - before, sleep, teacher
+  - id: school-clubs-4-review-01
+    title: Events and contests - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: We lost but we had fun.
+        answer_tl: Natalo kami pero masaya kami.
+        extra_words:
+          - nanalo, malungkot, bukas
+      - audio: nanalo_kami_sa_patimpalak
+        type: listen
+        answer_tl: Nanalo kami sa patimpalak
+        extra_words:
+          - natalo, bukas
+      - audio: congrats_ang_galing_ninyo_talaga
+        audio_text: Congrats, ang galing ninyo talaga.
+        type: choice
+        prompt: Which congratulates a winning club?
+        answer: Congrats, ang galing ninyo talaga
+        distractors:
+          - Sayang naman, wala kayong ensayo
+          - Bawal po ang patimpalak
+          - Huli na ang grupo ninyo
+      - type: translate
+        prompt_tl: Ikalawang puwesto kami noong nakaraang taon.
+        answer_en: We were second place last year.
+        extra_words:
+          - first, month, prize
+      - type: match
+        pairs:
+          - tl: patimpalak
+            en: contest
+          - tl: panalo
+            en: win
+          - tl: talo
+            en: loss
+          - tl: gantimpala
+            en: prize
+      - audio: patimpalak
+        audio_text: Patimpalak.
+        type: choice
+        prompt: "'Patimpalak' means..."
+        answer: Contest
+        distractors:
+          - Practice
+          - Prize
+          - Meeting
+      - type: translate
+        prompt_tl: Nanalo ang grupo namin sa patimpalak.
+        answer_en: Our group won the contest.
+        extra_words:
+          - lost, teacher, tomorrow
+      - type: fill_blank
+        sentence: May ___ ang unang puwesto.
+        translation: First place has a prize.
+        answer: gantimpala
+        options:
+          - gantimpala
+          - patimpalak
+          - ensayo
+  - id: school-clubs-5-review-01
+    title: Mixed practice - Recognition
+    xp: 10
+    exercises:
+      - audio: sino_ang_tagapayo_ninyo
+        type: listen
+        answer_tl: Sino ang tagapayo ninyo
+        extra_words:
+          - saan, miyembro
+      - audio: marami_kaming_aktibidad
+        audio_text: Marami kaming aktibidad.
+        type: choice
+        prompt: Which describes a busy club schedule?
+        answer: Marami kaming aktibidad ngayong semestre
+        distractors:
+          - Wala kaming aktibidad
+          - Isa lang ang miyembro namin
+          - Tapos na ang club namin
+      - type: translate
+        prompt_tl: Hindi ko na kaya ang dalawang club nang sabay.
+        answer_en: I can't handle two clubs at the same time anymore.
+        extra_words:
+          - three, easy, adviser
+      - type: match
+        pairs:
+          - tl: bayad sa club
+            en: club dues
+          - tl: uniporme
+            en: uniform
+          - tl: tagapayo
+            en: adviser
+          - tl: aktibidad
+            en: activity
+      - audio: tagapayo
+        audio_text: Tagapayo.
+        type: choice
+        prompt: "'Tagapayo' means..."
+        answer: Adviser
+        distractors:
+          - Treasurer
+          - Audience
+          - Applicant
+      - type: translate
+        prompt_tl: Si Ginang Cruz ang tagapayo ng club namin.
+        answer_en: Mrs. Cruz is our club's adviser.
+        extra_words:
+          - teacher, member, tomorrow
+      - type: fill_blank
+        sentence: Kailangan ng ___ sa palabas bukas.
+        translation: A uniform is needed for tomorrow's show.
+        answer: uniporme
+        options:
+          - uniporme
+          - gantimpala
+          - ensayo
+      - type: translate
+        prompt_en: How much are the club dues?
+        answer_tl: Magkano ang bayad sa club?
+        extra_words:
+          - saan, uniporme, sila
+  - id: school-clubs-6-review-01
+    title: Inviting a friend - Recognition
+    xp: 10
+    exercises:
+      - audio: nagpapraktis_kami_tuwing_martes
+        audio_text: Nagpapraktis kami tuwing Martes.
+        type: choice
+        prompt: "Friend: 'Ano bang ginagawa ninyo sa club?' Best reply..."
+        answer: Nagpapraktis kami tuwing Martes at may palabas kami tuwing Marso
+        distractors:
+          - Wala kaming ginagawa kailanman
+          - Guro ako ng club
+          - Bayad ka muna bago magtanong
+      - type: translate
+        prompt_tl: Sige, susubukan kong sumali sa susunod na semestre.
+        answer_en: All right, I'll try to join next semester.
+        extra_words:
+          - never, last, adviser
+      - audio: sumali_ka_na_sa_amin
+        audio_text: Sumali ka na sa amin.
+        type: choice
+        prompt: How do you invite a friend to join?
+        answer: Sumali ka na sa amin, masaya dito
+        distractors:
+          - Umalis ka na sa amin
+          - Bawal ka sa club namin
+          - Tapos na ang club namin
+      - type: translate
+        prompt_tl: Anong club ang gusto mong salihan?
+        answer_en: Which club do you want to join?
+        extra_words:
+          - leave, when, teacher
+      - type: match
+        pairs:
+          - tl: gusto
+            en: want
+          - tl: subukan
+            en: to try
+          - tl: libre
+            en: free
+          - tl: pag-isipan
+            en: to think about
+      - type: fill_blank
+        sentence: ___ mo muna, tapos magdesisyon ka.
+        translation: Try it first, then decide.
+        answer: Subukan
+        options:
+          - Subukan
+          - Sumali
+          - Umalis
+      - audio: libre_ang_unang_ensayo
+        type: listen
+        answer_tl: Libre ang unang ensayo
+        extra_words:
+          - bayad, bukas
+      - type: translate
+        prompt_en: I'll think about it.
+        answer_tl: Pag-iisipan ko muna.
+        extra_words:
+          - ayaw, sumali, bukas

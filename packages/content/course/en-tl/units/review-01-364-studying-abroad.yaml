@@ -1,0 +1,413 @@
+# Generated from 364-studying-abroad.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: studying-abroad-review-01
+title: Studying abroad - Review 1
+section: people-and-work
+description: "Review studying abroad. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: studying-abroad-1-review-01
+    title: Going abroad - Recognition
+    xp: 10
+    exercises:
+      - audio: ibang_bansa
+        audio_text: Ibang bansa.
+        type: choice
+        prompt: "'Ibang bansa' means..."
+        answer: Another country
+        distractors:
+          - Another city
+          - Another school
+          - Another language
+      - audio: pasaporte
+        audio_text: Pasaporte.
+        type: choice
+        prompt: "'Pasaporte' means..."
+        answer: Passport
+        distractors:
+          - Ticket
+          - Luggage
+          - Boarding pass
+      - type: translate
+        prompt_tl: Mag-aaral ako sa ibang bansa sa susunod na taon.
+        answer_en: I'll study abroad next year.
+        extra_words:
+          - month
+          - worked
+          - they
+      - type: fill_blank
+        sentence: Bago pa ang ___ ko.
+        translation: My passport is still new.
+        answer: pasaporte
+        options:
+          - pasaporte
+          - bisa
+          - tiket
+      - audio: aalis_ako_sa_agosto
+        type: listen
+        answer_tl: Aalis ako sa Agosto
+        extra_words:
+          - Setyembre
+          - bukas
+      - audio: naaprubahan_ang_bisa_ko
+        audio_text: Naaprubahan ang bisa ko.
+        type: choice
+        prompt: "'Naaprubahan ang bisa ko' means..."
+        answer: My visa was approved
+        distractors:
+          - My visa was denied
+          - I applied for a visa
+          - I lost my visa
+      - type: translate
+        prompt_en: I'm leaving in August.
+        answer_tl: Aalis ako sa Agosto.
+        extra_words:
+          - Hulyo
+          - babalik
+          - sila
+      - type: match
+        pairs:
+          - tl: ibang bansa
+            en: abroad
+          - tl: pasaporte
+            en: passport
+          - tl: bisa
+            en: visa
+          - tl: umalis
+            en: to leave
+  - id: studying-abroad-2-review-01
+    title: Paperwork - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Pumunta ako sa embahada para sa panayam.
+        answer_en: I went to the embassy for an interview.
+        extra_words:
+          - airport
+          - tomorrow
+          - essay
+      - type: fill_blank
+        sentence: Tinanggap ang ___ ko sa unibersidad sa Australia.
+        translation: My application to the university in Australia was accepted.
+        answer: aplikasyon
+        options:
+          - aplikasyon
+          - pasaporte
+          - bisa
+      - type: translate
+        prompt_en: My application was rejected.
+        answer_tl: Tinanggihan ang aplikasyon ko.
+        extra_words:
+          - tinanggap
+          - embahada
+          - bukas
+      - audio: pumunta_ako_sa_embahada
+        type: listen
+        answer_tl: Pumunta ako sa embahada
+        extra_words:
+          - paaralan
+          - bukas
+      - audio: gaano_po_katagal_ang_proseso_ng_bisa
+        audio_text: Gaano po katagal ang proseso ng bisa?
+        type: choice
+        prompt: Which asks how long the visa takes?
+        answer: Gaano po katagal ang proseso ng bisa?
+        distractors:
+          - Magkano po ang tiket?
+          - Saan po ang paliparan?
+          - Sino po ang guro ko?
+      - type: translate
+        prompt_tl: Isang buwan bago lumabas ang bisa ko.
+        answer_en: It took a month before my visa came out.
+        extra_words:
+          - week
+          - passport
+          - rejected
+      - type: match
+        pairs:
+          - tl: embahada
+            en: embassy
+          - tl: aplikasyon
+            en: application
+          - tl: tanggapin
+            en: to accept
+          - tl: tanggihan
+            en: to reject
+      - audio: embahada
+        audio_text: Embahada.
+        type: choice
+        prompt: "'Embahada' means..."
+        answer: Embassy
+        distractors:
+          - Airport
+          - Bank
+          - University
+  - id: studying-abroad-3-review-01
+    title: Packing and flying - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Alas-singko ng umaga ang ___ ko.
+        translation: My flight is at five in the morning.
+        answer: flight
+        options:
+          - flight
+          - maleta
+          - bisa
+      - type: translate
+        prompt_en: We'll take you to the airport.
+        answer_tl: Ihahatid ka namin sa paliparan.
+        extra_words:
+          - susunduin
+          - eroplano
+          - bukas
+      - audio: mabigat_ang_maleta_ko
+        type: listen
+        answer_tl: Mabigat ang maleta ko
+        extra_words:
+          - magaan
+          - bukas
+      - audio: ingat_ka_tatawag_ka_pagdating_mo
+        audio_text: Ingat ka, tatawag ka pagdating mo.
+        type: choice
+        prompt: Which is a natural goodbye at the airport?
+        answer: Ingat ka, tatawag ka pagdating mo
+        distractors:
+          - Huwag ka nang umalis
+          - Bawal ang maleta
+          - Bumalik ka kaagad ngayon
+      - type: translate
+        prompt_tl: Umiyak ang nanay ko sa paliparan.
+        answer_en: My mother cried at the airport.
+        extra_words:
+          - laughed
+          - brother
+          - plane
+      - type: match
+        pairs:
+          - tl: maleta
+            en: suitcase
+          - tl: paliparan
+            en: airport
+          - tl: eroplano
+            en: airplane
+          - tl: bagahe
+            en: baggage
+      - audio: paliparan
+        audio_text: Paliparan.
+        type: choice
+        prompt: "'Paliparan' means..."
+        answer: Airport
+        distractors:
+          - Airplane
+          - Airline
+          - Runway shop
+      - type: translate
+        prompt_tl: Mabigat ang maleta ko.
+        answer_en: My suitcase is heavy.
+        extra_words:
+          - light
+          - airport
+          - tomorrow
+  - id: studying-abroad-4-review-01
+    title: Arriving - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Everything here is expensive.
+        answer_tl: Mahal ang lahat dito.
+        extra_words:
+          - mura
+          - lamig
+          - bukas
+      - audio: dumating_ako_kagabi
+        type: listen
+        answer_tl: Dumating ako kagabi
+        extra_words:
+          - umalis
+          - bukas
+      - audio: nahirapan_ako_sa_unang_linggo
+        audio_text: Nahirapan ako sa unang linggo.
+        type: choice
+        prompt: Which describes the first week honestly?
+        answer: Nahirapan ako sa unang linggo pero unti-unti akong nasasanay
+        distractors:
+          - Wala akong naramdaman
+          - Umuwi ako agad kinabukasan
+          - Hindi ako dumating
+      - type: translate
+        prompt_tl: Banyaga ako dito kaya lahat bago sa akin.
+        answer_en: I'm a foreigner here, so everything is new to me.
+        extra_words:
+          - local
+          - nothing
+          - tomorrow
+      - type: match
+        pairs:
+          - tl: dumating
+            en: arrived
+          - tl: lamig
+            en: cold
+          - tl: banyaga
+            en: foreigner
+          - tl: masanay
+            en: to get used to
+      - audio: hindi_pa_ako_masanay_sa_lamig
+        audio_text: Hindi pa ako masanay sa lamig.
+        type: choice
+        prompt: "'Hindi pa ako masanay sa lamig' means..."
+        answer: I'm not used to the cold yet
+        distractors:
+          - I love the cold
+          - The cold is over
+          - I'm cold right now
+      - type: translate
+        prompt_tl: Dumating ako noong Lunes ng gabi.
+        answer_en: I arrived Monday night.
+        extra_words:
+          - left
+          - morning
+          - Friday
+      - type: fill_blank
+        sentence: Napakalakas ng ___ dito sa taglamig.
+        translation: The cold here in winter is very strong.
+        answer: lamig
+        options:
+          - lamig
+          - init
+          - ulan
+  - id: studying-abroad-5-review-01
+    title: Mixed practice - Recognition
+    xp: 10
+    exercises:
+      - audio: natututo_ako_ng_bagong_wika
+        type: listen
+        answer_tl: Natututo ako ng bagong wika
+        extra_words:
+          - kultura
+          - bukas
+      - audio: makipagkaibigan_ka_agad
+        audio_text: Makipagkaibigan ka agad.
+        type: choice
+        prompt: Which is the best advice for a new international student?
+        answer: Makipagkaibigan ka agad, malaking tulong iyon
+        distractors:
+          - Huwag kang makipag-usap kaninuman
+          - Umuwi ka na lang agad
+          - Huwag kang mag-aral
+      - type: translate
+        prompt_tl: Marami akong natutunan sa unang semestre ko dito.
+        answer_en: I learned a lot in my first semester here.
+        extra_words:
+          - little
+          - last
+          - friend
+      - type: match
+        pairs:
+          - tl: wika
+            en: language
+          - tl: kultura
+            en: culture
+          - tl: kaibigan
+            en: friend
+          - tl: matuto
+            en: to learn
+      - audio: iba_ang_kultura_dito
+        audio_text: Iba ang kultura dito.
+        type: choice
+        prompt: "'Iba ang kultura dito' means..."
+        answer: The culture here is different
+        distractors:
+          - The culture here is the same
+          - I study culture here
+          - There is no culture here
+      - type: translate
+        prompt_tl: Natututo akong magsalita ng bagong wika.
+        answer_en: I'm learning to speak a new language.
+        extra_words:
+          - old
+          - write
+          - teacher
+      - type: fill_blank
+        sentence: May bago akong ___ mula sa Vietnam.
+        translation: I have a new friend from Vietnam.
+        answer: kaibigan
+        options:
+          - kaibigan
+          - wika
+          - kultura
+      - type: translate
+        prompt_en: I miss Filipino food.
+        answer_tl: Namimiss ko ang pagkaing Pilipino.
+        extra_words:
+          - ayaw
+          - bagong
+          - bukas
+  - id: studying-abroad-6-review-01
+    title: A call with family - Recognition
+    xp: 10
+    exercises:
+      - audio: huwag_po_kayong_mag_alala
+        audio_text: Huwag po kayong mag-alala.
+        type: choice
+        prompt: Which reassures a worried parent?
+        answer: Huwag po kayong mag-alala, maayos ako dito
+        distractors:
+          - Mag-alala po kayo
+          - Hindi po ako kumakain
+          - Ayaw ko na pong mag-aral
+      - type: translate
+        prompt_tl: Namimiss ko po kayong lahat sa bahay.
+        answer_en: I miss all of you at home.
+        extra_words:
+          - forget
+          - school
+          - tomorrow
+      - audio: ayos_lang_po_ako
+        audio_text: Ayos lang po ako.
+        type: choice
+        prompt: "Mother: 'Kumusta ka na diyan, anak?' Best reply..."
+        answer: Ayos lang po ako, nasasanay na ako dito
+        distractors:
+          - Wala po akong pasaporte
+          - Bukas po ang eroplano
+          - Guro po ang kaklase ko
+      - type: translate
+        prompt_tl: Kumakain ka ba nang maayos diyan?
+        answer_en: Are you eating properly there?
+        extra_words:
+          - sleeping
+          - tomorrow
+          - school
+      - type: match
+        pairs:
+          - tl: anak
+            en: child
+          - tl: mag-ingat
+            en: to take care
+          - tl: tumawag
+            en: to call
+          - tl: uuwi
+            en: will come home
+      - type: fill_blank
+        sentence: ___ ako sa Disyembre kung may pera ako.
+        translation: I'll come home in December if I have money.
+        answer: Uuwi
+        options:
+          - Uuwi
+          - Aalis
+          - Tatawag
+      - audio: mag_ingat_ka_palagi
+        type: listen
+        answer_tl: Mag-ingat ka palagi
+        extra_words:
+          - tumawag
+          - bukas
+      - type: translate
+        prompt_en: I'll call you every Sunday.
+        answer_tl: Tatawag ako sa inyo tuwing Linggo.
+        extra_words:
+          - Sabado
+          - uuwi
+          - siya

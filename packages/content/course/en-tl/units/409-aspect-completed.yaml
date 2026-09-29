@@ -1,0 +1,286 @@
+id: aspect-completed
+title: Completed aspect
+section: grammar-core
+description: Form and use the completed aspect to say an action is already finished.
+tip: >-
+  Tagalog verbs mark aspect, not tense. The completed aspect says the action
+  already happened: "Kumain ako" is "I ate" or "I have eaten". For -um- verbs
+  you insert -um- into the root, and for mag- verbs mag- becomes nag-, so
+  "kain" gives "kumain" and "magluto" gives "nagluto". Adding "na" makes the
+  finishing explicit: "Kumain na ako" is "I have already eaten".
+lessons:
+  - id: aspect-completed-1
+    title: Forming the completed aspect
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: kain to kumain, en: eat to ate }
+          - { tl: inom to uminom, en: drink to drank }
+          - { tl: magluto to nagluto, en: cook to cooked }
+          - { tl: maglinis to naglinis, en: clean to cleaned }
+      - type: choice
+        prompt: "The completed form of 'magbasa' is..."
+        answer: nagbasa
+        distractors: ["bumasa", "nagbabasa", "magbabasa"]
+        hint: mag- becomes nag- in the completed aspect.
+      - type: translate
+        prompt_tl: Nagluto si Nanay ng sinigang kahapon.
+        answer_en: Mom cooked sinigang yesterday.
+        extra_words: ["bought", "tomorrow", "sibling"]
+        audio: nagluto_si_nanay_ng_sinigang_kahapon
+        grading: { ng_nang: true }
+      - type: fill_blank
+        sentence: "___ ako ng tubig kanina."
+        translation: "I drank water earlier."
+        answer: Uminom
+        options: ["Uminom", "Iinom", "Umiinom"]
+        grading: { ng_nang: true }
+      - type: translate
+        prompt_en: The child slept early.
+        answer_tl: Natulog nang maaga ang bata.
+        extra_words: ["ng", "sa", "guro"]
+        grading: { ng_nang: true }
+      - type: listen
+        audio: nagluto_si_nanay_ng_sinigang_kahapon
+        answer_tl: Nagluto si Nanay ng sinigang kahapon
+        extra_words: ["bumili", "bukas"]
+        grading: { ng_nang: true }
+      - type: choice
+        prompt: "Which one is completed?"
+        answer: Tumakbo ang aso.
+        distractors: ["Tumatakbo ang aso.", "Tatakbo ang aso.", "Takbo ang aso."]
+      - type: fill_blank
+        sentence: "___ kami ng pelikula kagabi."
+        translation: "We watched a movie last night."
+        answer: Nanood
+        options: ["Nanood", "Nanonood", "Manonood"]
+        grading: { ng_nang: true }
+  - id: aspect-completed-2
+    title: Object focus in the completed aspect
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "Which is the completed object-focus form of 'bili'?"
+        answer: binili
+        distractors: ["bumili", "binibili", "bibilhin"]
+        hint: The -in- infix goes inside the root for the completed object focus.
+      - type: match
+        pairs:
+          - { tl: kinain, en: was eaten }
+          - { tl: binili, en: was bought }
+          - { tl: sinulat, en: was written }
+          - { tl: ininom, en: was drunk }
+      - type: translate
+        prompt_tl: Sinulat ko ang liham kagabi.
+        answer_en: I wrote the letter last night.
+        extra_words: ["read", "book", "tomorrow"]
+        audio: sinulat_ko_ang_liham_kagabi
+      - type: fill_blank
+        sentence: "___ ni Ana ang mga plato."
+        translation: "Ana washed the plates."
+        answer: Hinugasan
+        options: ["Hinugasan", "Naghuhugas", "Huhugasan"]
+        grading: { ng_nang: true }
+      - type: translate
+        prompt_en: We cleaned the house yesterday.
+        answer_tl: Nilinis namin ang bahay kahapon.
+        extra_words: ["kami", "ng", "bukas"]
+        grading: { ng_nang: true }
+      - type: listen
+        audio: sinulat_ko_ang_liham_kagabi
+        answer_tl: Sinulat ko ang liham kagabi
+        extra_words: ["libro", "binasa"]
+      - type: choice
+        prompt: "'Kinuha ko ang bag' tells you..."
+        answer: the taking is finished and the bag is the topic
+        distractors: ["the taking will happen", "the taking is ongoing", "nobody took anything"]
+      - type: fill_blank
+        sentence: "___ na namin ang bayad kahapon."
+        translation: "We already paid yesterday."
+        answer: Ibinigay
+        options: ["Ibinigay", "Ibibigay", "Ibinibigay"]
+        grading: { ng_nang: true }
+  - id: aspect-completed-3
+    title: Using na and pa
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: Kumain na ako., en: I have already eaten. }
+          - { tl: Hindi pa ako kumakain., en: I have not eaten yet. }
+          - { tl: Kumain na ba kayo?, en: Have you eaten already? }
+          - { tl: Hindi ako kumain., en: I did not eat. }
+      - type: choice
+        prompt: "'Umuwi na siya' means..."
+        answer: He has already gone home.
+        distractors: ["He is going home.", "He will go home.", "He never goes home."]
+        audio: umuwi_na_siya
+        audio_text: Umuwi na siya.
+      - type: translate
+        prompt_tl: Natapos na ang trabaho ko.
+        answer_en: My work is already finished.
+        extra_words: ["starting", "tomorrow", "house"]
+        audio: natapos_na_ang_trabaho_ko
+      - type: fill_blank
+        sentence: "Nakaalis ___ sila bago kami dumating."
+        translation: "They had already left before we arrived."
+        answer: na
+        options: ["na", "pa", "ba"]
+        grading: { ng_nang: true }
+      - type: translate
+        prompt_en: I have already bought the tickets.
+        answer_tl: Nabili ko na ang mga tiket.
+        extra_words: ["ako", "sa", "bukas"]
+        grading: { ng_nang: true }
+      - type: listen
+        audio: umuwi_na_siya
+        answer_tl: Umuwi na siya
+        extra_words: ["dumating", "hindi"]
+      - type: choice
+        prompt: "Which negates a completed action correctly?"
+        answer: Hindi ako kumain.
+        distractors: ["Wala ako kumain.", "Hindi ako kakain kahapon.", "Wala akong kumain."]
+        hint: '"hindi" plus the completed form says it did not happen.'
+      - type: fill_blank
+        sentence: "Hindi ___ kami nakapunta doon."
+        translation: "We have not been able to go there yet."
+        answer: pa
+        options: ["pa", "na", "lang"]
+        grading: { ng_nang: true }
+  - id: aspect-completed-4
+    title: Time words that go with it
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "Which time word fits 'Kumain ako ___'?"
+        answer: kanina
+        distractors: ["mamaya", "bukas", "sa makalawa"]
+        hint: Completed actions pair with past-time words.
+      - type: match
+        pairs:
+          - { tl: kahapon, en: yesterday }
+          - { tl: kanina, en: earlier today }
+          - { tl: kagabi, en: last night }
+          - { tl: noong isang linggo, en: last week }
+      - type: translate
+        prompt_tl: Dumating sila noong Sabado.
+        answer_en: They arrived on Saturday.
+        extra_words: ["left", "Sunday", "tomorrow"]
+        audio: dumating_sila_noong_sabado
+      - type: fill_blank
+        sentence: "Nagpunta kami sa Baguio noong ___ taon."
+        translation: "We went to Baguio last year."
+        answer: nakaraang
+        options: ["nakaraang", "susunod na", "bawat"]
+        grading: { ng_nang: true }
+      - type: translate
+        prompt_en: I woke up early this morning.
+        answer_tl: Gumising ako nang maaga kaninang umaga.
+        extra_words: ["bukas", "ng", "gabi"]
+        grading: { ng_nang: true }
+      - type: listen
+        audio: dumating_sila_noong_sabado
+        answer_tl: Dumating sila noong Sabado
+        extra_words: ["Linggo", "umalis"]
+      - type: choice
+        prompt: "'noong' is used with..."
+        answer: past points in time
+        distractors: ["future plans", "ongoing actions", "polite requests"]
+      - type: fill_blank
+        sentence: "___ Lunes pa siya umalis."
+        translation: "He left as far back as Monday."
+        answer: Noong
+        options: ["Noong", "Sa", "Kung"]
+        grading: { ng_nang: true }
+  - id: aspect-completed-5
+    title: Mixed practice
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: nagbayad, en: paid }
+          - { tl: naglaba, en: did the laundry }
+          - { tl: nag-ayos, en: tidied up }
+          - { tl: nagpahinga, en: rested }
+      - type: choice
+        prompt: "Which sentence is fully in the completed aspect?"
+        answer: Naglinis ako at naghugas ng pinggan.
+        distractors: ["Naglinis ako at maghuhugas ng pinggan.", "Naglilinis ako at naghugas.", "Maglilinis ako at naghugas."]
+      - type: translate
+        prompt_tl: Nagbayad na kami ng renta kaninang umaga.
+        answer_en: We already paid the rent this morning.
+        extra_words: ["bought", "evening", "tomorrow"]
+        audio: nagbayad_na_kami_ng_renta_kaninang_umaga
+        grading: { ng_nang: true }
+      - type: fill_blank
+        sentence: "___ siya sa opisina bago mag-alas-otso."
+        translation: "He arrived at the office before eight."
+        answer: Dumating
+        options: ["Dumating", "Darating", "Dumarating"]
+        grading: { ng_nang: true }
+      - type: translate
+        prompt_en: They finished the work last night.
+        answer_tl: Natapos nila ang trabaho kagabi.
+        extra_words: ["sila", "ng", "bukas"]
+        grading: { ng_nang: true }
+      - type: listen
+        audio: nagbayad_na_kami_ng_renta
+        answer_tl: Nagbayad na kami ng renta
+        extra_words: ["kuryente", "bukas"]
+        grading: { ng_nang: true }
+      - type: choice
+        prompt: "Which is NOT completed?"
+        answer: Magluluto ako mamaya.
+        distractors: ["Nagluto ako kanina.", "Niluto ko ang isda.", "Naghugas ako ng plato."]
+      - type: fill_blank
+        sentence: "Kagabi ___ nila natapos ang proyekto."
+        translation: "They finished the project only last night."
+        answer: lang
+        options: ["lang", "pa", "ba"]
+        grading: { ng_nang: true }
+  - id: aspect-completed-6
+    title: Telling what happened
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "A friend asks 'Kumusta ang weekend mo?' A good opener is..."
+        answer: Ayos lang, nagpahinga lang ako sa bahay.
+        distractors: ["Ayos lang, magpapahinga ako kahapon.", "Kumusta rin ang bahay.", "Wala akong weekend bukas."]
+      - type: translate
+        prompt_en: I went to the market and bought fish.
+        answer_tl: Pumunta ako sa palengke at bumili ng isda.
+        extra_words: ["ang", "bukas", "bahay"]
+        grading: { ng_nang: true }
+      - type: match
+        pairs:
+          - { tl: Kumusta ang araw mo?, en: How was your day? }
+          - { tl: Ayos lang naman., en: It was fine. }
+          - { tl: Ang saya kagabi., en: Last night was fun. }
+          - { tl: Pagod ako kahapon., en: I was tired yesterday. }
+      - type: fill_blank
+        sentence: "Pagkatapos, ___ kami sa bahay ni Ana."
+        translation: "Afterwards, we went to Ana's house."
+        answer: pumunta
+        options: ["pumunta", "pupunta", "pumupunta"]
+        grading: { ng_nang: true }
+      - type: translate
+        prompt_tl: Nagkita kami ni Ben sa kapehan kahapon.
+        answer_en: Ben and I met at the coffee shop yesterday.
+        extra_words: ["tomorrow", "market", "sister"]
+        audio: nagkita_kami_ni_ben_sa_kapehan
+      - type: listen
+        audio: pumunta_ako_sa_palengke_at_bumili_ng_isda
+        answer_tl: Pumunta ako sa palengke at bumili ng isda
+        extra_words: ["tindahan", "karne"]
+        grading: { ng_nang: true }
+      - type: choice
+        prompt: "Which sentence tells a finished story?"
+        answer: Nag-usap kami, tapos umuwi na ako.
+        distractors: ["Mag-uusap kami, tapos uuwi ako.", "Nag-uusap kami ngayon.", "Uusap kami mamaya."]
+      - type: fill_blank
+        sentence: "Nakauwi ___ ako bago umulan."
+        translation: "I got home before it rained."
+        answer: na
+        options: ["na", "pa", "lang"]
+        grading: { ng_nang: true }

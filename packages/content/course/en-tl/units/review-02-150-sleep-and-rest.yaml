@@ -1,0 +1,405 @@
+# Generated from 150-sleep-and-rest.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: sleep-and-rest-review-02
+title: Sleep and rest - Review 2
+section: everyday
+description: "Review sleep and rest. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: sleep-and-rest-2-review-02
+    title: Sleep schedule - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Natutulog ako ng alas-diyes.
+        answer_en: I sleep at ten.
+        extra_words:
+          - wake
+          - six
+          - morning
+      - audio: anong_oras_ka_natutulog
+        audio_text: Anong oras ka natutulog?
+        type: choice
+        prompt: "'Anong oras ka natutulog?' asks..."
+        answer: What time do you sleep
+        distractors:
+          - Where do you sleep
+          - How long do you sleep
+          - Why are you tired
+      - type: match
+        pairs:
+          - tl: oras ng tulog
+            en: sleeping hours
+          - tl: maaga
+            en: early
+          - tl: gabi na
+            en: late at night
+          - tl: buong gabi
+            en: all night
+      - type: translate
+        prompt_tl: Pare-pareho ang oras ko ng tulog araw-araw.
+        answer_en: My sleeping time is the same every day.
+        extra_words:
+          - different
+          - week
+          - night
+      - audio: maaga_akong_natutulog
+        type: listen
+        answer_tl: Maaga akong natutulog
+        extra_words:
+          - gabi
+          - gumigising
+      - type: choice
+        prompt: How do you say you sleep late on weekends?
+        answer: Gabi na ako natutulog tuwing Sabado at Linggo
+        distractors:
+          - Maaga ako natutulog tuwing Sabado at Linggo
+          - Hindi ako natutulog tuwing Lunes
+          - Buong araw akong gising tuwing Miyerkules
+      - type: fill_blank
+        sentence: Kulang ang ___ ko kagabi.
+        translation: My sleep was not enough last night.
+        answer: tulog
+        options:
+          - tulog
+          - gutom
+          - trabaho
+      - type: translate
+        prompt_en: I sleep about seven hours.
+        answer_tl: Mga pitong oras ang tulog ko.
+        extra_words:
+          - walo
+          - gabi
+          - wala
+  - id: sleep-and-rest-3-review-02
+    title: Naps and rest - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Rest for a moment, you're tired.
+        answer_tl: Magpahinga ka sandali, pagod ka.
+        extra_words:
+          - matulog
+          - bukas
+          - gutom
+      - type: translate
+        prompt_tl: Nagpapahinga ako pagkatapos ng tanghalian.
+        answer_en: I rest after lunch.
+        extra_words:
+          - before
+          - work
+          - night
+      - audio: mag_iidlip_muna_ako
+        audio_text: Mag-iidlip muna ako.
+        type: choice
+        prompt: "'Mag-iidlip muna ako' means..."
+        answer: I'll take a short nap first
+        distractors:
+          - I'll go to work first
+          - I'll eat first
+          - I'll stay up all night
+      - type: match
+        pairs:
+          - tl: idlip
+            en: nap
+          - tl: magpahinga
+            en: to rest
+          - tl: sandali
+            en: a moment
+          - tl: tanghali
+            en: noon
+      - type: translate
+        prompt_tl: Huwag masyadong mahaba ang idlip, mahihirapan kang matulog mamaya.
+        answer_en: Don't nap too long, you'll have trouble sleeping later.
+        extra_words:
+          - short
+          - morning
+          - rest
+      - audio: magpahinga_ka_muna
+        type: listen
+        answer_tl: Magpahinga ka muna
+        extra_words:
+          - matulog
+          - trabaho
+      - type: choice
+        prompt: How do you say a nap makes you feel better?
+        answer: Gumagaan ang pakiramdam ko kapag nakaidlip
+        distractors:
+          - Bumibigat ang pakiramdam ko kapag nakaidlip
+          - Hindi ako nag-iidlip kahit kailan
+          - Buong araw akong natutulog
+      - type: fill_blank
+        sentence: Kalahating oras lang ang ___ ko.
+        translation: My nap is only half an hour.
+        answer: idlip
+        options:
+          - idlip
+          - trabaho
+          - gutom
+  - id: sleep-and-rest-4-review-02
+    title: Trouble sleeping - Guided recall
+    xp: 15
+    exercises:
+      - type: fill_blank
+        sentence: ___ ako nang tatlong beses kagabi.
+        translation: I woke up three times last night.
+        answer: Nagising
+        options:
+          - Nagising
+          - Natulog
+          - Kumain
+      - type: translate
+        prompt_en: It's too hot to sleep.
+        answer_tl: Masyadong mainit para makatulog.
+        extra_words:
+          - malamig
+          - maaga
+          - gutom
+      - type: translate
+        prompt_tl: Maingay sa labas kaya nagigising ako.
+        answer_en: It's noisy outside so I keep waking up.
+        extra_words:
+          - quiet
+          - morning
+          - sleep
+      - audio: hindi_ako_makatulog_kagabi
+        audio_text: Hindi ako makatulog kagabi.
+        type: choice
+        prompt: "'Hindi ako makatulog kagabi' means..."
+        answer: I couldn't sleep last night
+        distractors:
+          - I slept well last night
+          - I woke up early
+          - I napped all day
+      - type: match
+        pairs:
+          - tl: hindi makatulog
+            en: can't sleep
+          - tl: nagigising
+            en: keeps waking up
+          - tl: maingay
+            en: noisy
+          - tl: mainit
+            en: hot
+      - type: translate
+        prompt_tl: Iwasan mo ang kape sa hapon kung mahirap kang makatulog.
+        answer_en: Avoid coffee in the afternoon if you find it hard to sleep.
+        extra_words:
+          - morning
+          - drink
+          - noisy
+      - audio: hindi_ako_makatulog
+        type: listen
+        answer_tl: Hindi ako makatulog
+        extra_words:
+          - pagod
+          - gabi
+      - type: choice
+        prompt: How do you say you keep thinking and can't sleep?
+        answer: Puro iniisip kaya hindi ako makatulog
+        distractors:
+          - Wala akong iniisip kaya mabilis akong nakakatulog
+          - Kumakain ako kaya hindi ako makatulog
+          - Naglalaro ako buong gabi
+  - id: sleep-and-rest-5-review-02
+    title: Being tired - Guided recall
+    xp: 15
+    exercises:
+      - audio: umuwi_ka_na_at_magpahinga
+        audio_text: Umuwi ka na at magpahinga.
+        type: choice
+        prompt: How do you tell a friend to go home and rest?
+        answer: Umuwi ka na at magpahinga
+        distractors:
+          - Magtrabaho ka pa nang matagal
+          - Huwag ka nang matulog
+          - Bumili ka pa ng kape
+      - type: fill_blank
+        sentence: Buong linggo akong ___ sa trabaho.
+        translation: I was short on sleep all week because of work.
+        answer: puyat
+        options:
+          - puyat
+          - busog
+          - masaya
+      - type: translate
+        prompt_en: I feel fresh after sleeping well.
+        answer_tl: Sariwa ang pakiramdam ko kapag maayos ang tulog ko.
+        extra_words:
+          - pagod
+          - gabi
+          - wala
+      - type: translate
+        prompt_tl: Puyat ako kaya wala akong lakas.
+        answer_en: I'm short on sleep so I have no energy.
+        extra_words:
+          - rested
+          - strong
+          - morning
+      - type: match
+        pairs:
+          - tl: pagod
+            en: tired
+          - tl: hapo
+            en: worn out
+          - tl: sariwa
+            en: refreshed
+          - tl: lakas
+            en: energy
+      - audio: pagod_na_pagod_ako
+        audio_text: Pagod na pagod ako.
+        type: choice
+        prompt: "'Pagod na pagod ako' means..."
+        answer: I'm very tired
+        distractors:
+          - I'm a little sleepy
+          - I'm well rested
+          - I'm very hungry
+      - type: translate
+        prompt_tl: Hindi kayang bayaran ng kape ang kulang na tulog.
+        answer_en: Coffee can't make up for lost sleep.
+        extra_words:
+          - money
+          - night
+          - rest
+      - audio: pagod_na_ako_ngayon
+        type: listen
+        answer_tl: Pagod na ako ngayon
+        extra_words:
+          - sariwa
+          - bukas
+  - id: sleep-and-rest-6-review-02
+    title: Talking about sleep - Guided recall
+    xp: 15
+    exercises:
+      - type: choice
+        prompt: How do you say sleep matters as much as food?
+        answer: Kasinghalaga ng pagkain ang tulog
+        distractors:
+          - Mas mahalaga ang trabaho kaysa tulog
+          - Hindi kailangan ng tulog
+          - Wala namang silbi ang tulog
+      - audio: mahimbing_ang_tulog_ko_kagabi
+        type: listen
+        answer_tl: Mahimbing ang tulog ko kagabi
+        extra_words:
+          - puyat
+          - maingay
+      - type: match
+        pairs:
+          - tl: mahimbing
+            en: deep sleep
+          - tl: bangungot
+            en: nightmare
+          - tl: panaginip
+            en: dream
+          - tl: alarm
+            en: alarm
+      - type: fill_blank
+        sentence: Matulog ka na, ___ ka na.
+        translation: Go to sleep, you're sleepy already.
+        answer: inaantok
+        options:
+          - inaantok
+          - gutom
+          - galit
+      - type: translate
+        prompt_en: I slept badly, I kept waking up.
+        answer_tl: Hindi maganda ang tulog ko, nagigising ako.
+        extra_words:
+          - mahimbing
+          - maaga
+          - wala
+      - audio: mahimbing_ang_tulog_ko
+        audio_text: Mahimbing ang tulog ko.
+        type: choice
+        prompt: A friend answers "Mahimbing ang tulog ko." He means...
+        answer: He slept deeply
+        distractors:
+          - He barely slept
+          - He woke up early
+          - He napped at noon
+      - type: translate
+        prompt_tl: Kumusta ang tulog mo kagabi?
+        answer_en: How did you sleep last night?
+        extra_words:
+          - where
+          - tired
+          - morning
+      - type: translate
+        prompt_tl: Magandang gabi, matulog ka nang mahimbing.
+        answer_en: Good night, sleep well.
+        extra_words:
+          - morning
+          - tired
+          - wake
+  - id: sleep-and-rest-1-review-02
+    title: Sleep words - Guided recall
+    xp: 10
+    exercises:
+      - audio: inaantok_ako
+        audio_text: Inaantok ako.
+        type: choice
+        prompt: "'Inaantok ako' means..."
+        answer: I'm sleepy
+        distractors:
+          - I'm awake
+          - I'm hungry
+          - I'm tired of walking
+      - type: match
+        pairs:
+          - tl: matulog
+            en: to sleep
+          - tl: gumising
+            en: to wake up
+          - tl: antok
+            en: sleepiness
+          - tl: unan
+            en: pillow
+      - type: translate
+        prompt_en: I wake up at six in the morning.
+        answer_tl: Gumigising ako ng alas-sais ng umaga.
+        extra_words:
+          - gabi
+          - natutulog
+          - wala
+      - audio: puyat
+        audio_text: Puyat.
+        type: choice
+        prompt: "'Puyat' means..."
+        answer: Short on sleep
+        distractors:
+          - Well rested
+          - Very early
+          - Wide awake
+      - audio: inaantok_na_ako
+        type: listen
+        answer_tl: Inaantok na ako
+        extra_words:
+          - gutom
+          - pagod
+      - type: fill_blank
+        sentence: Malambot ang ___ ko.
+        translation: My pillow is soft.
+        answer: unan
+        options:
+          - unan
+          - kumot
+          - kama
+      - type: translate
+        prompt_tl: Maaga akong natutulog.
+        answer_en: I sleep early.
+        extra_words:
+          - late
+          - wake
+          - night
+      - audio: kumot
+        audio_text: Kumot.
+        type: choice
+        prompt: "'Kumot' means..."
+        answer: Blanket
+        distractors:
+          - Pillow
+          - Mattress
+          - Curtain

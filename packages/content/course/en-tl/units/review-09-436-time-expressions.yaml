@@ -1,0 +1,421 @@
+# Generated from 436-time-expressions.yaml. Review pass 9 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: time-expressions-review-09
+title: Time expressions - Review 9
+section: grammar-core
+description: "Review time expressions. Recommended interval: at the mastery checkpoint."
+tip: Answer from memory before using choices or hints. This mastery check pass changes the exercise order
+  between reviews.
+lessons:
+  - id: time-expressions-2-review-09
+    title: Parts of the day - Mastery check
+    xp: 10
+    exercises:
+      - audio: gumigising_ako_nang_alas_sais_ng_umaga
+        type: translate
+        prompt_tl: Gumigising ako nang alas-sais ng umaga.
+        answer_en: I wake up at six in the morning.
+        extra_words:
+          - sleep
+          - evening
+          - tomorrow
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Kumakain kami nang alas-otso ng ___.
+        translation: We eat at eight in the evening.
+        answer: gabi
+        options:
+          - gabi
+          - umaga
+          - tanghali
+      - type: translate
+        prompt_en: I sleep at eleven at night.
+        answer_tl: Natutulog ako nang alas-onse ng gabi.
+        extra_words:
+          - umaga
+          - bahay
+          - wala
+        grading:
+          ng_nang: true
+      - audio: gumigising_ako_nang_alas_sais_ng_umaga
+        type: listen
+        answer_tl: Gumigising ako nang alas-sais ng umaga
+        extra_words:
+          - natutulog
+          - gabi
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: Which greeting fits 1 p.m.?
+        answer: Magandang hapon po.
+        distractors:
+          - Magandang umaga po.
+          - Magandang gabi po.
+          - Magandang gabi na po.
+      - type: fill_blank
+        sentence: Madaling-araw pa, alas-tres ng ___.
+        translation: It is still dawn, three in the morning.
+        answer: umaga
+        options:
+          - umaga
+          - hapon
+          - gabi
+      - type: match
+        pairs:
+          - tl: umaga
+            en: morning
+          - tl: tanghali
+            en: noon
+          - tl: hapon
+            en: afternoon
+          - tl: gabi
+            en: evening
+      - type: choice
+        prompt: "'Alas-tres ng hapon' is..."
+        answer: Three in the afternoon
+        distractors:
+          - Three in the morning
+          - Three days ago
+          - Thirty minutes
+  - id: time-expressions-1-review-09
+    title: Clock time - Mastery check
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: Why is one o'clock 'ala-una' and not 'alas-una'?
+        answer: It is singular, so the s drops
+        distractors:
+          - It is a typo
+          - Una is not a number
+          - It is the polite form
+      - audio: alas_otso_ang_klase_namin
+        type: translate
+        prompt_tl: Alas-otso ang klase namin.
+        answer_en: Our class is at eight.
+        extra_words:
+          - nine
+          - meeting
+          - tomorrow
+      - type: fill_blank
+        sentence: ___ ng umaga ang alis ng bus.
+        translation: The bus leaves at six in the morning.
+        answer: Alas-sais
+        options:
+          - Alas-sais
+          - Ala-una
+          - Alas-dose
+      - type: translate
+        prompt_en: The meeting is at three.
+        answer_tl: Alas-tres ang miting.
+        extra_words:
+          - alas-kuwatro
+          - bahay
+          - bukas
+      - audio: alas_otso_ang_klase_namin
+        type: listen
+        answer_tl: Alas-otso ang klase namin
+        extra_words:
+          - alas-nuwebe
+          - miting
+      - audio: anong_oras_na
+        audio_text: Anong oras na?
+        type: choice
+        prompt: How do you ask for the time?
+        answer: Anong oras na?
+        distractors:
+          - Saan ang oras?
+          - Magkano ang oras?
+          - Ilan ang oras?
+      - type: fill_blank
+        sentence: Alas-dose ___ tanghali.
+        translation: Twelve noon.
+        answer: ng
+        options:
+          - ng
+          - na
+          - sa
+        grading:
+          ng_nang: true
+      - type: match
+        pairs:
+          - tl: ala-una
+            en: one o'clock
+          - tl: alas-dos
+            en: two o'clock
+          - tl: alas-singko
+            en: five o'clock
+          - tl: alas-diyes
+            en: ten o'clock
+  - id: time-expressions-6-review-09
+    title: Making plans - Mastery check
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: Someone says 'Sandali lang po.' They mean...
+        answer: Just a moment please
+        distractors:
+          - I am leaving
+          - It is very far
+          - I do not know
+      - type: fill_blank
+        sentence: ___ pa siya umalis, baka nasa daan pa.
+        translation: She left a while ago, she may still be on the way.
+        answer: kanina
+        options:
+          - kanina
+          - bukas
+          - tuwing
+      - audio: alas_singko_ng_hapon_sa_mall
+        audio_text: Alas-singko ng hapon sa mall.
+        type: choice
+        prompt: A friend asks 'Anong oras tayo magkikita?' Which reply fits?
+        answer: Alas-singko ng hapon sa mall.
+        distractors:
+          - Sa mall ang magkano.
+          - Kanina pa kami kahapon.
+          - Ilan tayo bukas oras.
+      - type: translate
+        prompt_en: Let us meet at seven tomorrow evening.
+        answer_tl: Magkita tayo bukas ng alas-siyete ng gabi.
+        extra_words:
+          - kahapon
+          - bahay
+          - wala
+        grading:
+          ng_nang: true
+      - type: match
+        pairs:
+          - tl: Anong oras?
+            en: What time?
+          - tl: Kailan?
+            en: When?
+          - tl: Gaano katagal?
+            en: How long?
+          - tl: Sandali lang.
+            en: Just a moment.
+      - audio: gaano_katagal_ang_biyahe_papuntang_baguio
+        type: translate
+        prompt_tl: Gaano katagal ang biyahe papuntang Baguio?
+        answer_en: How long is the trip to Baguio?
+        extra_words:
+          - how much
+          - where
+          - tomorrow
+      - type: fill_blank
+        sentence: Anim na oras ___ biyahe.
+        translation: The trip is six hours.
+        answer: ang
+        options:
+          - ang
+          - ng
+          - sa
+        grading:
+          ng_nang: true
+      - audio: gaano_katagal_ang_biyahe_papuntang_baguio
+        type: listen
+        answer_tl: Gaano katagal ang biyahe papuntang Baguio
+        extra_words:
+          - magkano
+          - bukas
+  - id: time-expressions-5-review-09
+    title: Habitual — tuwing and araw-araw - Mastery check
+    xp: 10
+    exercises:
+      - audio: tuwing_linggo_kami_nagsisimba
+        type: listen
+        answer_tl: Tuwing Linggo kami nagsisimba
+        extra_words:
+          - kahapon
+          - palengke
+      - type: choice
+        prompt: Which one is NOT habitual?
+        answer: kahapon
+        distractors:
+          - araw-araw
+          - tuwing gabi
+          - linggo-linggo
+      - type: fill_blank
+        sentence: ___ lang ako umiinom ng kape.
+        translation: I only drink coffee sometimes.
+        answer: Minsan
+        options:
+          - Minsan
+          - Araw-araw
+          - Tuwing
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: "'Tuwing Sabado' means..."
+        answer: Every Saturday
+        distractors:
+          - Last Saturday
+          - Next Saturday
+          - One Saturday
+      - type: match
+        pairs:
+          - tl: araw-araw
+            en: every day
+          - tl: tuwing umaga
+            en: every morning
+          - tl: linggo-linggo
+            en: every week
+          - tl: minsan
+            en: sometimes
+      - audio: tuwing_linggo_kami_nagsisimba
+        type: translate
+        prompt_tl: Tuwing Linggo kami nagsisimba.
+        answer_en: We go to church every Sunday.
+        extra_words:
+          - yesterday
+          - market
+          - tomorrow
+      - type: fill_blank
+        sentence: ___ akong naglalakad sa umaga.
+        translation: I walk every day in the morning.
+        answer: Araw-araw
+        options:
+          - Araw-araw
+          - Kanina
+          - Bukas
+      - type: translate
+        prompt_en: She cooks every evening.
+        answer_tl: Tuwing gabi siya nagluluto.
+        extra_words:
+          - kahapon
+          - bahay
+          - wala
+  - id: time-expressions-4-review-09
+    title: Future — mamaya, bukas, sa - Mastery check
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I will call you tomorrow morning.
+        answer_tl: Tatawagan kita bukas ng umaga.
+        extra_words:
+          - kagabi
+          - bahay
+          - wala
+        grading:
+          ng_nang: true
+      - audio: mamayang_gabi_ako_uuwi
+        type: listen
+        answer_tl: Mamayang gabi ako uuwi
+        extra_words:
+          - kahapon
+          - palengke
+      - type: choice
+        prompt: Which marks a future time expression?
+        answer: sa
+        distractors:
+          - noong
+          - kanina
+          - kagabi
+      - type: fill_blank
+        sentence: Sa ___ ang bakasyon namin.
+        translation: Our vacation is in December.
+        answer: Disyembre
+        options:
+          - Disyembre
+          - kahapon
+          - kanina
+      - type: match
+        pairs:
+          - tl: mamaya
+            en: later today
+          - tl: bukas
+            en: tomorrow
+          - tl: sa makalawa
+            en: the day after tomorrow
+          - tl: sa susunod na linggo
+            en: next week
+      - audio: mamaya_na_lang
+        audio_text: Mamaya na lang.
+        type: choice
+        prompt: "'Mamaya na lang' means..."
+        answer: Let's do it later
+        distractors:
+          - Do it now
+          - We did it already
+          - Never mind forever
+      - audio: mamayang_gabi_ako_uuwi
+        type: translate
+        prompt_tl: Mamayang gabi ako uuwi.
+        answer_en: I will go home later tonight.
+        extra_words:
+          - yesterday
+          - arrived
+          - market
+      - type: fill_blank
+        sentence: ___ susunod na buwan ang kasal nila.
+        translation: Their wedding is next month.
+        answer: Sa
+        options:
+          - Sa
+          - Noong
+          - Kanina
+  - id: time-expressions-3-review-09
+    title: Past — noong and kanina - Mastery check
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ Linggo kami pumunta sa Baguio.
+        translation: Last Sunday we went to Baguio.
+        answer: Noong
+        options:
+          - Noong
+          - Sa
+          - Tuwing
+      - type: translate
+        prompt_en: We ate at that restaurant last night.
+        answer_tl: Kumain kami sa restawran na iyon kagabi.
+        extra_words:
+          - bukas
+          - bahay
+          - mamaya
+      - audio: kanina_pa_ako_naghihintay
+        type: listen
+        answer_tl: Kanina pa ako naghihintay
+        extra_words:
+          - bukas
+          - kumakain
+      - type: choice
+        prompt: Which is used before a past date or year?
+        answer: noong
+        distractors:
+          - sa
+          - tuwing
+          - mamaya
+      - type: fill_blank
+        sentence: Nagkita kami ___ isang taon.
+        translation: We met a year ago.
+        answer: noong
+        options:
+          - noong
+          - sa
+          - tuwing
+      - type: choice
+        prompt: "'Kanina' refers to..."
+        answer: Earlier today
+        distractors:
+          - Yesterday
+          - Next week
+          - Right now
+      - type: match
+        pairs:
+          - tl: kanina
+            en: earlier today
+          - tl: kahapon
+            en: yesterday
+          - tl: kagabi
+            en: last night
+          - tl: noong isang linggo
+            en: last week
+      - audio: kanina_pa_ako_naghihintay
+        type: translate
+        prompt_tl: Kanina pa ako naghihintay.
+        answer_en: I have been waiting since earlier.
+        extra_words:
+          - tomorrow
+          - eating
+          - tired

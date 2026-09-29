@@ -1,0 +1,410 @@
+# Generated from 530-visayan-words.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: visayan-words-review-02
+title: Visayan words - Review 2
+section: culture-and-media
+description: "Review visayan words. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: visayan-words-2-review-02
+    title: Question words - Guided recall
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Unsa ni?' asks..."
+        answer: Ano ito?
+        distractors:
+          - Sino ito?
+          - Saan ito?
+          - Kanino ito?
+      - audio: nasaan_ka
+        audio_text: Nasaan ka?
+        type: choice
+        prompt: "'Asa ka?' means the same as which Tagalog question?"
+        answer: Nasaan ka?
+        distractors:
+          - Sino ka?
+          - Kailan ka?
+          - Bakit ka?
+      - type: match
+        pairs:
+          - tl: ano
+            en: unsa (Cebuano)
+          - tl: saan
+            en: asa (Cebuano)
+          - tl: kailan
+            en: kanus-a (Cebuano)
+          - tl: magkano
+            en: tagpila (Cebuano)
+      - type: choice
+        prompt: A Cebuano vendor says "Tagpila?" She is asking...
+        answer: How much?
+        distractors:
+          - How many people?
+          - When?
+          - Who is it?
+      - type: translate
+        prompt_en: What does "lami" mean?
+        answer_tl: Ano ang ibig sabihin ng lami?
+        extra_words:
+          - saan
+          - gwapa
+          - wala
+      - audio: ano_ang_ibig_sabihin_nito
+        type: listen
+        answer_tl: Ano ang ibig sabihin nito
+        extra_words:
+          - saan
+          - kanino
+      - type: fill_blank
+        sentence: ___ ang tawag mo dito sa Bisaya?
+        translation: What do you call this in Bisaya?
+        answer: Ano
+        options:
+          - Ano
+          - Sino
+          - Bakit
+      - type: translate
+        prompt_tl: Magkano ang isda?
+        answer_en: How much is the fish?
+        extra_words:
+          - chicken
+          - where
+          - many
+  - id: visayan-words-3-review-02
+    title: False friends - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Maliit lang ang bahay namin.
+        answer_en: Our house is just small.
+        accept:
+          - Our house is small
+        extra_words:
+          - big
+          - new
+          - theirs
+      - audio: maliit
+        audio_text: Maliit.
+        type: choice
+        prompt: "'Gamay' in Cebuano corresponds to which Tagalog word?"
+        answer: Maliit
+        distractors:
+          - Malaki
+          - Marami
+          - Mabilis
+      - hint: '"Langgam" is an ant in Cebuano.'
+        type: choice
+        prompt: A Cebuano speaker says "daghang langgam sa kusina." He most likely means...
+        answer: There are many ants in the kitchen
+        distractors:
+          - There are many birds in the kitchen
+          - There are many plates in the kitchen
+          - The kitchen is very small
+      - type: match
+        pairs:
+          - tl: langgam
+            en: bird in Tagalog, ant in Cebuano
+          - tl: gamay
+            en: small in Cebuano
+          - tl: buang
+            en: crazy in Cebuano
+          - tl: hubog
+            en: drunk in Cebuano
+      - type: choice
+        prompt: Why should you check a Bisaya word before using it in Manila?
+        answer: The same word can mean something different in Tagalog
+        distractors:
+          - Bisaya words are never used in Manila
+          - Tagalog has no borrowed words
+          - Bisaya is only written, never spoken
+      - type: translate
+        prompt_en: Be careful with words that sound the same.
+        answer_tl: Mag-ingat ka sa mga salitang magkatunog.
+        extra_words:
+          - mabilis
+          - kanta
+          - hindi
+      - audio: maraming_langgam_sa_kusina
+        type: listen
+        answer_tl: Maraming langgam sa kusina
+        extra_words:
+          - ibon
+          - maliit
+      - type: fill_blank
+        sentence: Sa Bisaya, ___ ang tawag sa langgam na Tagalog.
+        translation: In Bisaya, a Tagalog ant is called "langgam".
+        answer: langgam
+        options:
+          - langgam
+          - ibon
+          - isda
+  - id: visayan-words-4-review-02
+    title: Getting by in Cebu - Guided recall
+    xp: 15
+    exercises:
+      - audio: taga_cebu_ako
+        audio_text: Taga-Cebu ako.
+        type: choice
+        prompt: How do you say "I am from Cebu" in Tagalog?
+        answer: Taga-Cebu ako
+        distractors:
+          - Cebu ako pupunta
+          - Sa Cebu siya
+          - Wala akong Cebu
+      - type: fill_blank
+        sentence: ___ po kayo mag-Tagalog?
+        translation: Do you speak Tagalog?
+        answer: Marunong
+        options:
+          - Marunong
+          - Gutom
+          - Malamig
+      - type: translate
+        prompt_tl: Pakisabi po sa Tagalog.
+        answer_en: Please say it in Tagalog.
+        extra_words:
+          - write
+          - English
+          - again
+      - audio: pakiusap
+        audio_text: Pakiusap.
+        type: choice
+        prompt: "'Palihug' works like which Tagalog word?"
+        answer: Paki-
+        distractors:
+          - Salamat
+          - Paalam
+          - Sino
+      - type: match
+        pairs:
+          - tl: salamat
+            en: salamat (Cebuano, same)
+          - tl: pakiusap
+            en: palihug (Cebuano)
+          - tl: oo
+            en: oo (Cebuano, same)
+          - tl: hindi
+            en: dili (Cebuano)
+      - type: translate
+        prompt_tl: Dili ang Bisaya ng hindi.
+        answer_en: '"Dili" is the Bisaya for no.'
+        accept:
+          - Dili is the Bisaya word for no
+        extra_words:
+          - yes
+          - please
+          - thanks
+      - type: translate
+        prompt_en: Please teach me one Bisaya word.
+        answer_tl: Pakituro po sa akin ng isang salitang Bisaya.
+        extra_words:
+          - kanta
+          - bili
+          - kanila
+      - audio: hindi_po_ako_marunong_mag_bisaya
+        type: listen
+        answer_tl: Hindi po ako marunong mag-Bisaya
+        extra_words:
+          - Tagalog
+          - gusto
+  - id: visayan-words-5-review-02
+    title: Ilonggo and Waray - Guided recall
+    xp: 15
+    exercises:
+      - audio: iba_ang_waray_sa_cebuano
+        type: listen
+        answer_tl: Iba ang Waray sa Cebuano
+        extra_words:
+          - pareho
+          - wika
+      - type: fill_blank
+        sentence: ___ ang wika sa Tacloban.
+        translation: Waray is the language in Tacloban.
+        answer: Waray
+        options:
+          - Waray
+          - Ilocano
+          - Kapampangan
+      - type: translate
+        prompt_tl: Taga-Iloilo ang kasama ko.
+        answer_en: My companion is from Iloilo.
+        extra_words:
+          - teacher
+          - Cebu
+          - brother
+      - audio: masarap
+        audio_text: Masarap.
+        type: choice
+        prompt: "'Namit' in Hiligaynon means the same as..."
+        answer: Masarap
+        distractors:
+          - Maliit
+          - Malamig
+          - Mahal
+      - type: choice
+        prompt: Hiligaynon is mainly spoken in...
+        answer: Iloilo and Negros Occidental
+        distractors:
+          - Ilocos and La Union
+          - Bicol and Sorsogon
+          - Cagayan and Isabela
+      - type: match
+        pairs:
+          - tl: masarap
+            en: namit (Hiligaynon)
+          - tl: salamat
+            en: salamat gid (Hiligaynon)
+          - tl: oo
+            en: oo (Waray)
+          - tl: magandang umaga
+            en: maupay nga aga (Waray)
+      - type: choice
+        prompt: Which sentence is accurate?
+        answer: Maraming wika ang tinatawag na Bisaya
+        distractors:
+          - Iisang wika lang ang Bisaya
+          - Bisaya ang tawag sa Tagalog sa Visayas
+          - Walang wika sa Visayas maliban sa Tagalog
+      - type: translate
+        prompt_en: Waray and Cebuano are different languages.
+        answer_tl: Magkaiba ang Waray at Cebuano.
+        extra_words:
+          - pareho
+          - wika
+          - isa
+  - id: visayan-words-6-review-02
+    title: Mixing it in conversation - Guided recall
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_tl: Ang ganda ng punto mo.
+        answer_en: Your accent is lovely.
+        accept:
+          - You have a lovely accent
+        extra_words:
+          - voice
+          - house
+          - fast
+      - type: choice
+        prompt: Which reply politely admits you did not understand?
+        answer: Pasensya na, hindi ko po naintindihan
+        distractors:
+          - Alam ko na po lahat
+          - Huwag ka nang magsalita
+          - Mali po kayo
+      - audio: ituro_mo_sa_akin_ang_bisaya
+        type: listen
+        answer_tl: Ituro mo sa akin ang Bisaya
+        extra_words:
+          - kanta
+          - hindi
+      - type: fill_blank
+        sentence: May sariling ___ ang bawat rehiyon.
+        translation: Every region has its own accent.
+        answer: punto
+        options:
+          - punto
+          - kanta
+          - bahay
+      - type: match
+        pairs:
+          - tl: wika
+            en: language
+          - tl: salita
+            en: word
+          - tl: punto
+            en: accent
+          - tl: magkaiba
+            en: different
+      - type: translate
+        prompt_en: How do you say delicious in Bisaya?
+        answer_tl: Paano sabihin ang masarap sa Bisaya?
+        extra_words:
+          - saan
+          - sulat
+          - kanta
+      - audio: oo_nga_ang_sarap_talaga
+        audio_text: Oo nga, ang sarap talaga.
+        type: choice
+        prompt: Your friend from Cebu says "Lami kaayo!" A natural Tagalog reply is...
+        answer: Oo nga, ang sarap talaga
+        distractors:
+          - Hindi ko alam kung saan
+          - Mahal naman
+          - Wala akong pera
+      - type: translate
+        prompt_en: I want to learn a little Cebuano.
+        answer_tl: Gusto kong matuto ng kaunting Cebuano.
+        extra_words:
+          - ayaw
+          - marami
+          - Tagalog
+  - id: visayan-words-1-review-02
+    title: Greetings and basics - Guided recall
+    xp: 10
+    exercises:
+      - audio: magandang_umaga
+        audio_text: Magandang umaga.
+        type: choice
+        prompt: The Cebuano "maayong buntag" means the same as which Tagalog phrase?
+        answer: Magandang umaga
+        distractors:
+          - Magandang gabi
+          - Salamat po
+          - Paalam na
+      - type: match
+        pairs:
+          - tl: masarap
+            en: lami (Cebuano)
+          - tl: maganda
+            en: gwapa (Cebuano)
+          - tl: bahay
+            en: balay (Cebuano)
+          - tl: malamig
+            en: bugnaw (Cebuano)
+      - type: translate
+        prompt_en: I do not speak Cebuano.
+        answer_tl: Hindi ako marunong mag-Cebuano.
+        extra_words:
+          - Tagalog
+          - gusto
+          - siya
+      - type: choice
+        prompt: "'Bisaya' is best described as..."
+        answer: A group of related languages, not a single one
+        distractors:
+          - One language spoken across the Philippines
+          - A dialect of Tagalog
+          - The old name of Filipino
+      - audio: masarap_ang_pagkain
+        type: listen
+        answer_tl: Masarap ang pagkain
+        extra_words:
+          - malamig
+          - bahay
+      - type: fill_blank
+        sentence: ___ ang Bisaya ng bahay.
+        translation: '"Balay" is the Bisaya for house.'
+        answer: Balay
+        options:
+          - Balay
+          - Lami
+          - Gwapa
+      - type: translate
+        prompt_tl: Masarap ang pagkain dito.
+        answer_en: The food here is delicious.
+        extra_words:
+          - cheap
+          - cold
+          - there
+      - audio: lami
+        audio_text: Lami.
+        type: choice
+        prompt: "'Lami' in Cebuano means..."
+        answer: Delicious
+        distractors:
+          - Cold
+          - Expensive
+          - Far

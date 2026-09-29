@@ -1,0 +1,288 @@
+id: verb-in-affix
+title: The -in affix
+section: grammar-core
+description: Use -in verbs to focus on the thing directly acted on or changed.
+tip: >-
+  The -in affix is the workhorse of object focus. In the contemplated form it
+  is a suffix — "kakainin", "bibilhin" — and in the completed and progressive
+  it turns into the infix -in-: "kinain", "kinakain". Use it when the thing is
+  consumed, changed, or moved by the action: "Kinain ko ang mangga". If the
+  root ends in a vowel you often see -hin instead, as in "bilhin" and "dalhin".
+lessons:
+  - id: verb-in-affix-1
+    title: Suffix and infix
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: kakainin, en: will be eaten }
+          - { tl: kinakain, en: is being eaten }
+          - { tl: kinain, en: was eaten }
+          - { tl: kainin mo, en: eat it }
+      - type: choice
+        prompt: "In the completed form, -in shows up as..."
+        answer: the infix -in- after the first consonant
+        distractors: ["a suffix at the end", "the prefix na-", "nothing at all"]
+      - type: translate
+        prompt_tl: Kinain ng aso ang tinapay.
+        answer_en: The dog ate the bread.
+        extra_words: ["drank", "cat", "tomorrow"]
+        audio: kinain_ng_aso_ang_tinapay
+        grading: { ng_nang: true }
+      - type: fill_blank
+        sentence: "___ ko ang gamot kanina."
+        translation: "I drank the medicine earlier."
+        answer: Ininom
+        options: ["Ininom", "Iinumin", "Iniinom"]
+        grading: { ng_nang: true }
+      - type: translate
+        prompt_en: I will eat the rice.
+        answer_tl: Kakainin ko ang kanin.
+        extra_words: ["ako", "ng", "tubig"]
+        grading: { ng_nang: true }
+      - type: listen
+        audio: kinain_ng_aso_ang_tinapay
+        answer_tl: Kinain ng aso ang tinapay
+        extra_words: ["pusa", "ininom"]
+        grading: { ng_nang: true }
+      - type: choice
+        prompt: "Which is the -in form of 'basa'?"
+        answer: basahin
+        distractors: ["bumasa", "magbasa", "basaan"]
+      - type: fill_blank
+        sentence: "___ mo ang liham bago ka umalis."
+        translation: "Read the letter before you leave."
+        answer: Basahin
+        options: ["Basahin", "Binasa", "Bumasa"]
+        grading: { ng_nang: true }
+  - id: verb-in-affix-2
+    title: The -hin variant
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "Which spelling is right for 'bili' plus -in?"
+        answer: bilhin
+        distractors: ["biliin", "bilihin ka", "bumilhin"]
+        hint: The vowel drops out and -hin attaches.
+      - type: match
+        pairs:
+          - { tl: bilhin, en: buy it }
+          - { tl: dalhin, en: bring it }
+          - { tl: kunin, en: get it }
+          - { tl: gawin, en: do it }
+      - type: translate
+        prompt_tl: Dalhin mo ang payong, uulan mamaya.
+        answer_en: Bring the umbrella, it will rain later.
+        extra_words: ["left", "bag", "yesterday"]
+        audio: dalhin_mo_ang_payong_uulan_mamaya
+      - type: fill_blank
+        sentence: "___ mo ang susi sa mesa."
+        translation: "Get the key from the table."
+        answer: Kunin
+        options: ["Kunin", "Kinuha", "Kumuha"]
+        grading: { ng_nang: true }
+      - type: translate
+        prompt_en: What will you do tomorrow?
+        answer_tl: Ano ang gagawin mo bukas?
+        extra_words: ["saan", "kahapon", "siya"]
+        grading: { ng_nang: true }
+      - type: listen
+        audio: dalhin_mo_ang_payong
+        answer_tl: Dalhin mo ang payong
+        extra_words: ["bag", "kunin"]
+      - type: choice
+        prompt: "'Kunin' comes from which root?"
+        answer: kuha
+        distractors: ["kain", "kanin", "kulit"]
+      - type: fill_blank
+        sentence: "___ natin ang bagong tindahan sa kanto."
+        translation: "Let us try the new store on the corner."
+        answer: Subukan
+        options: ["Subukan", "Sinubukan", "Sinusubukan"]
+        grading: { ng_nang: true }
+  - id: verb-in-affix-3
+    title: Commands and requests
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: Kainin mo na., en: Go ahead and eat it. }
+          - { tl: Basahin mo ito., en: Read this. }
+          - { tl: Kunin mo iyan., en: Get that. }
+          - { tl: Dalhin mo dito., en: Bring it here. }
+      - type: choice
+        prompt: "The polite request form 'Pakikuha' means..."
+        answer: please get it
+        distractors: ["I got it", "he will get it", "do not get it"]
+        audio: pakikuha_po
+        audio_text: Pakikuha po.
+        hint: '"paki-" softens an -in verb into a request.'
+      - type: translate
+        prompt_tl: Pakisara mo ang pinto.
+        answer_en: Please close the door.
+        extra_words: ["open", "window", "yesterday"]
+        audio: pakisara_mo_ang_pinto
+      - type: fill_blank
+        sentence: "___ mo naman ang bag ko."
+        translation: "Please hold my bag."
+        answer: Pakihawak
+        options: ["Pakihawak", "Hinawakan", "Humawak"]
+        grading: { ng_nang: true }
+      - type: translate
+        prompt_en: Please buy rice at the store.
+        answer_tl: Pakibili ng bigas sa tindahan.
+        extra_words: ["ako", "ang", "kahapon"]
+        grading: { ng_nang: true }
+      - type: listen
+        audio: pakisara_mo_ang_pinto
+        answer_tl: Pakisara mo ang pinto
+        extra_words: ["bintana", "pakibukas"]
+      - type: choice
+        prompt: "Adding 'po' to 'Pakikuha mo' gives..."
+        answer: Pakikuha mo po.
+        distractors: ["Po pakikuha mo.", "Pakikuha po mo ng.", "Mo po pakikuha."]
+      - type: fill_blank
+        sentence: "Pakiabot ___ ng asin."
+        translation: "Please pass the salt."
+        answer: mo
+        options: ["mo", "ko", "siya"]
+        grading: { ng_nang: true }
+  - id: verb-in-affix-4
+    title: -in versus -um- in the same story
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Bumili ako ng libro' and 'Binili ko ang libro' differ in..."
+        answer: which participant is the topic
+        distractors: ["tense", "politeness", "number"]
+      - type: match
+        pairs:
+          - { tl: Kumuha ako ng tubig., en: I got some water. }
+          - { tl: Kinuha ko ang tubig., en: I got the water. }
+          - { tl: Bumasa ako ng libro., en: I read a book. }
+          - { tl: Binasa ko ang libro., en: I read the book. }
+      - type: translate
+        prompt_tl: Bumili ako ng gulay, tapos niluto ko agad.
+        answer_en: I bought vegetables, then I cooked them right away.
+        extra_words: ["sold", "tomorrow", "letter"]
+        audio: bumili_ako_ng_gulay_tapos_niluto_ko_agad
+        grading: { ng_nang: true }
+      - type: fill_blank
+        sentence: "Kumuha siya ng mangga at ___ niya agad."
+        translation: "She got a mango and ate it right away."
+        answer: kinain
+        options: ["kinain", "kumain", "kakainin"]
+        grading: { ng_nang: true }
+      - type: translate
+        prompt_en: I wrote a letter and sent it yesterday.
+        answer_tl: Sumulat ako ng liham at ipinadala ko kahapon.
+        extra_words: ["ang", "bukas", "bahay"]
+        grading: { ng_nang: true }
+      - type: listen
+        audio: bumili_ako_ng_gulay_tapos_niluto_ko
+        answer_tl: Bumili ako ng gulay tapos niluto ko
+        extra_words: ["prutas", "kinain"]
+        grading: { ng_nang: true }
+      - type: choice
+        prompt: "Once a thing has been introduced with 'ng', a follow-up sentence usually..."
+        answer: switches to object focus with ang
+        distractors: ["drops the marker", "repeats ng forever", "uses sa instead"]
+        hint: Old information is definite, so it moves into the "ang" slot.
+      - type: fill_blank
+        sentence: "Nagluto ako ng sopas at ___ namin sa hapunan."
+        translation: "I cooked soup and we ate it for dinner."
+        answer: kinain
+        options: ["kinain", "kumain", "kakainin"]
+        grading: { ng_nang: true }
+  - id: verb-in-affix-5
+    title: Mixed practice
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: linisin, en: clean it }
+          - { tl: ayusin, en: fix it }
+          - { tl: hanapin, en: look for it }
+          - { tl: tapusin, en: finish it }
+      - type: choice
+        prompt: "Which one is NOT an -in verb?"
+        answer: naglinis
+        distractors: ["linisin", "hanapin", "tapusin"]
+      - type: translate
+        prompt_tl: Hinanap ko ang susi buong umaga.
+        answer_en: I looked for the key all morning.
+        extra_words: ["found", "evening", "tomorrow"]
+        audio: hinanap_ko_ang_susi_buong_umaga
+      - type: fill_blank
+        sentence: "___ mo muna ang trabaho bago ka maglaro."
+        translation: "Finish your work first before you play."
+        answer: Tapusin
+        options: ["Tapusin", "Tinapos", "Natapos"]
+        grading: { ng_nang: true }
+      - type: translate
+        prompt_en: Fix your room, please.
+        answer_tl: Ayusin mo naman ang kwarto mo.
+        extra_words: ["ako", "ng", "bahay"]
+        grading: { ng_nang: true }
+      - type: listen
+        audio: hinanap_ko_ang_susi_buong_umaga
+        answer_tl: Hinanap ko ang susi buong umaga
+        extra_words: ["gabi", "nakita"]
+      - type: choice
+        prompt: "The progressive of 'hanapin' is..."
+        answer: hinahanap
+        distractors: ["hahanapin", "hinanap", "naghahanap"]
+      - type: fill_blank
+        sentence: "___ pa niya ang telepono niya kanina."
+        translation: "He was still looking for his phone earlier."
+        answer: Hinahanap
+        options: ["Hinahanap", "Hinanap", "Hahanapin"]
+        grading: { ng_nang: true }
+  - id: verb-in-affix-6
+    title: Getting things done at home
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "Your mother says 'Kainin mo na ang pagkain mo.' She wants you to..."
+        answer: eat your food already
+        distractors: ["cook the food", "keep the food", "share the food"]
+        audio: kainin_mo_na_ang_pagkain_mo
+        audio_text: Kainin mo na ang pagkain mo.
+      - type: translate
+        prompt_en: Please close the window, it is cold.
+        answer_tl: Pakisara ang bintana, malamig.
+        extra_words: ["ako", "ng", "mainit"]
+        grading: { ng_nang: true }
+      - type: match
+        pairs:
+          - { tl: Buksan mo ang ilaw., en: Turn on the light. }
+          - { tl: Patayin mo ang ilaw., en: Turn off the light. }
+          - { tl: Isara mo ang pinto., en: Close the door. }
+          - { tl: Ligpitin mo ang mesa., en: Clear the table. }
+      - type: fill_blank
+        sentence: "___ mo ang ilaw bago ka matulog."
+        translation: "Turn off the light before you sleep."
+        answer: Patayin
+        options: ["Patayin", "Pinatay", "Papatayin"]
+        grading: { ng_nang: true }
+      - type: translate
+        prompt_tl: Linisin natin ang sala bago dumating sina Tita.
+        answer_en: Let us clean the living room before Auntie and company arrive.
+        extra_words: ["cooked", "kitchen", "yesterday"]
+        audio: linisin_natin_ang_sala
+        grading: { ng_nang: true }
+      - type: listen
+        audio: kainin_mo_na_ang_pagkain_mo
+        answer_tl: Kainin mo na ang pagkain mo
+        extra_words: ["inumin", "tubig"]
+        grading: { ng_nang: true }
+      - type: choice
+        prompt: "Which softens a command the most?"
+        answer: Pakiligpit naman po ng mesa.
+        distractors: ["Ligpitin mo.", "Ligpitin mo ngayon.", "Ligpit."]
+      - type: fill_blank
+        sentence: "___ mo ang bintana, ang init dito."
+        translation: "Open the window, it is hot in here."
+        answer: Buksan
+        options: ["Buksan", "Binuksan", "Bubuksan"]
+        grading: { ng_nang: true }

@@ -1,0 +1,604 @@
+# Generated from 404-commands-requests.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: commands-requests-review-01
+title: Commands & requests - Review 1
+section: grammar-core
+description: "Review commands & requests. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: commands-requests-1-review-01
+    title: Plain imperatives - Recognition
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: Tumayo ka.
+            en: Stand up.
+          - tl: Maupo ka.
+            en: Sit down.
+          - tl: Tumingin ka.
+            en: Look.
+      - audio: kumain_ka_na
+        type: translate
+        prompt_tl: Kumain ka na.
+        answer_en: Go ahead and eat.
+        accept:
+          - Eat now
+          - Go on and eat
+        extra_words:
+          - sleep
+          - later
+          - do not
+      - hint: The imperative uses the completed (um-) form, not the future.
+        type: fill_blank
+        sentence: ___ ka ng tubig.
+        translation: Drink some water.
+        answer: Uminom
+        options:
+          - Uminom
+          - Umiinom
+          - Iinom
+        grading:
+          ng_nang: true
+      - audio: maghintay_ka_dito
+        type: translate
+        prompt_en: Wait here.
+        answer_tl: Maghintay ka dito.
+        accept:
+          - Maghintay ka rito
+        extra_words:
+          - huwag
+          - bukas
+          - siya
+      - audio: halika_dito
+        type: listen
+        answer_tl: Halika dito
+        accept:
+          - Halika dito!
+        extra_words:
+          - tumayo
+          - maupo
+      - hint: Bare roots like "alis", "kain", "tara" work as casual commands.
+        type: fill_blank
+        sentence: ___ na tayo.
+        translation: Let us go now.
+        answer: Alis
+        options:
+          - Alis
+          - Umalis
+          - Aalis
+      - audio: tara
+        audio_text: Tara!
+        type: choice
+        prompt: Your friend says 'Tara!' — they mean...
+        answer: Let's go!
+        distractors:
+          - Stop!
+          - Thank you!
+          - Wait for me!
+      - audio: halika_dito
+        audio_text: Halika dito!
+        type: choice
+        prompt: "'Halika dito!' means..."
+        answer: Come here!
+        distractors:
+          - Go away!
+          - Sit down!
+          - Look at this!
+  - id: commands-requests-2-review-01
+    title: Paki- requests - Recognition
+    xp: 10
+    exercises:
+      - audio: pakisara_mo_ang_pinto
+        type: fill_blank
+        sentence: ___ mo ang pinto.
+        translation: Please close the door.
+        answer: Pakisara
+        options:
+          - Pakisara
+          - Sumara
+          - Huwag
+      - audio: pakiabot_ang_asin
+        type: translate
+        prompt_en: Please pass the salt.
+        answer_tl: Pakiabot ang asin.
+        accept:
+          - Pakiabot mo ang asin
+          - Pakiabot nga ang asin
+        extra_words:
+          - huwag
+          - tubig
+          - po
+      - audio: pakisara_mo_ang_pinto
+        type: listen
+        answer_tl: Pakisara mo ang pinto
+        extra_words:
+          - pakibukas
+          - bintana
+      - audio: pakidala_mo_ito_sa_kusina
+        type: translate
+        prompt_tl: Pakidala mo ito sa kusina.
+        answer_en: Please take this to the kitchen.
+        accept:
+          - Please bring this to the kitchen
+        extra_words:
+          - room
+          - do not
+          - later
+      - audio: para_po
+        audio_text: Para po!
+        hint: '"Para" (from Spanish) is the standard jeepney stop signal.'
+        type: choice
+        prompt: "You are on a jeepney and want the driver to stop. You say:"
+        answer: Para po!
+        distractors:
+          - Tara po!
+          - Halika po!
+          - Sige po!
+      - type: fill_blank
+        sentence: ___ mo ang bintana, ang init.
+        translation: Please open the window, it is hot.
+        answer: Pakibukas
+        options:
+          - Pakibukas
+          - Pakisara
+          - Huwag
+      - type: match
+        pairs:
+          - tl: pakiabot
+            en: please pass
+          - tl: pakibukas
+            en: please open
+          - tl: pakisara
+            en: please close
+      - hint: "Attach it straight onto the root: paki + abot = pakiabot."
+        type: choice
+        prompt: The prefix 'paki-' turns a verb into...
+        answer: A polite request — "please do it"
+        distractors:
+          - A past-tense verb
+          - A question
+          - A negative command
+  - id: commands-requests-3-review-01
+    title: Maki- and joining in - Recognition
+    xp: 10
+    exercises:
+      - audio: makikiraan_po_papasok_lang_ako
+        hint: What you say squeezing past people in a crowded aisle.
+        type: fill_blank
+        sentence: ___ po, papasok lang ako.
+        translation: Excuse me, let me pass through.
+        answer: Makikiraan
+        options:
+          - Makikiraan
+          - Makikain
+          - Pakisara
+      - audio: kain_tayo
+        audio_text: Kain tayo!
+        hint: '"Kain tayo!" can invite someone to join the meal.'
+        type: choice
+        prompt: "A neighbour arrives while you are eating. The polite thing to offer is:"
+        answer: Kain tayo!
+        distractors:
+          - Wala nang pagkain.
+          - Huwag ka dito.
+          - Umalis ka na.
+      - audio: makikiraan_po
+        type: listen
+        answer_tl: Makikiraan po
+        extra_words:
+          - makikain
+          - salamat
+      - audio: pahiram_ng_bolpen_mo
+        type: translate
+        prompt_en: May I borrow your pen?
+        answer_tl: Pahiram ng bolpen mo?
+        accept:
+          - Pahiram ng bolpen
+          - Pwede bang mahiram ang bolpen mo?
+        extra_words:
+          - huwag
+          - libro
+          - wala
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: ___ na ako sa handa ninyo.
+        translation: I will join you for the meal.
+        answer: Makikikain
+        options:
+          - Makikikain
+          - Makikiraan
+          - Pakiabot
+      - hint: makikain = ask to share a meal; makisakay = ask for a ride.
+        type: choice
+        prompt: "'maki-' means you are asking to..."
+        answer: Join in or share in someone's action
+        distractors:
+          - Do something for someone
+          - Forbid an action
+          - Repeat an action
+      - audio: makikisakay_ako_sa_inyo
+        type: translate
+        prompt_tl: Makikisakay ako sa inyo.
+        answer_en: I would like to ride along with you.
+        accept:
+          - I'll ride with you
+          - May I ride along with you
+        extra_words:
+          - walk
+          - alone
+          - tomorrow
+      - type: match
+        pairs:
+          - tl: makikain
+            en: to ask to share a meal
+          - tl: makisakay
+            en: to ride along
+          - tl: makiraan
+            en: to ask to pass through
+  - id: commands-requests-4-review-01
+    title: Po and ho - Recognition
+    xp: 10
+    exercises:
+      - audio: maupo_po_kayo
+        type: listen
+        answer_tl: Maupo po kayo
+        extra_words:
+          - halika
+          - salamat
+      - audio: pasensya_na_po_kayo
+        type: translate
+        prompt_tl: Pasensya na po kayo.
+        answer_en: Please forgive me.
+        accept:
+          - I'm sorry
+          - My apologies
+        extra_words:
+          - thank
+          - again
+          - later
+      - hint: '"Po" is more widespread; use of "ho" varies by speaker and region.'
+        type: choice
+        prompt: How is 'ho' best understood?
+        answer: As a conversational or regional alternative to po
+        distractors:
+          - As a marker used only in writing
+          - As a word for children
+          - As a formal speech ending
+      - type: fill_blank
+        sentence: Salamat ___ sa tulong ninyo.
+        translation: Thank you for your help (polite).
+        answer: po
+        options:
+          - po
+          - nga
+          - lang
+      - type: match
+        pairs:
+          - tl: po
+            en: respect marker
+          - tl: ho
+            en: conversational respect marker
+          - tl: opo
+            en: yes (respectful)
+      - audio: maupo_po_kayo
+        audio_text: Maupo po kayo.
+        hint: Respect uses "kayo" for one person plus "po".
+        type: choice
+        prompt: "You are asking an elderly woman to sit. The respectful version is:"
+        answer: Maupo po kayo.
+        distractors:
+          - Maupo ka.
+          - Maupo tayo.
+          - Umupo!
+      - audio: pakiabot_po_ang_tubig
+        type: fill_blank
+        sentence: Pakiabot ___ ang tubig.
+        translation: Please pass the water (polite).
+        answer: po
+        options:
+          - po
+          - ba
+          - na
+      - audio: sandali_lang_po
+        type: translate
+        prompt_en: Please wait a moment, sir.
+        answer_tl: Sandali lang po.
+        accept:
+          - Sandali lang po, sir
+          - Teka lang po
+        extra_words:
+          - huwag
+          - bukas
+          - ho
+  - id: commands-requests-5-review-01
+    title: Softening with naman and nga - Recognition
+    xp: 10
+    exercises:
+      - audio: tulungan_mo_naman_ako
+        type: listen
+        answer_tl: Tulungan mo naman ako
+        extra_words:
+          - nga
+          - po
+      - type: translate
+        prompt_en: Please give me a little, just a bit.
+        answer_tl: Bigyan mo naman ako ng konti.
+        extra_words:
+          - huwag
+          - marami
+          - po
+        grading:
+          ng_nang: true
+      - audio: pakiulit_nga_po
+        type: fill_blank
+        sentence: Pakiulit ___ po.
+        translation: Please say that again.
+        answer: nga
+        options:
+          - nga
+          - ba
+          - pala
+      - audio: tulungan_mo_naman_ako
+        audio_text: Tulungan mo naman ako.
+        type: choice
+        prompt: "'Tulungan mo naman ako.' sounds..."
+        answer: Like a friendly plea
+        distractors:
+          - Like an angry order
+          - Like a question
+          - Like a refusal
+      - audio: pakita_mo_nga_sa_akin
+        type: translate
+        prompt_tl: Pakita mo nga sa akin.
+        answer_en: Show it to me, go on.
+        accept:
+          - Let me see it
+          - Show me, please
+        extra_words:
+          - do not
+          - later
+          - again
+      - type: match
+        pairs:
+          - tl: naman
+            en: softens — "come on, please"
+          - tl: nga
+            en: nudges — "go on, do it"
+          - tl: lang
+            en: shrinks — "just"
+      - type: fill_blank
+        sentence: Bilisan mo ___, mahuhuli na tayo.
+        translation: Hurry up, please, we are going to be late.
+        answer: naman
+        options:
+          - naman
+          - pala
+          - daw
+      - hint: The bare command with nothing attached is the blunt one.
+        type: choice
+        prompt: Which sounds most demanding?
+        answer: Bigyan mo ako.
+        distractors:
+          - Bigyan mo naman ako.
+          - Pakibigay nga sa akin.
+          - Pakibigay po.
+  - id: commands-requests-6-review-01
+    title: Pwede ba? - Recognition
+    xp: 10
+    exercises:
+      - hint: '"Maaari po bang..." is the register of offices and announcements.'
+        type: choice
+        prompt: The formal cousin of 'pwede' that you see on signs is...
+        answer: maaari
+        distractors:
+          - marunong
+          - malapit
+          - marami
+      - type: fill_blank
+        sentence: ___ manigarilyo sa loob.
+        translation: Smoking inside is forbidden.
+        answer: Bawal
+        options:
+          - Bawal
+          - Pwede
+          - Huwag
+      - type: match
+        pairs:
+          - tl: Pwede ba?
+            en: Is it allowed? / May I?
+          - tl: Pwede po ba
+            en: May I, please
+          - tl: Bawal
+            en: Forbidden
+      - audio: pwede_bang_magtanong
+        audio_text: Pwede bang magtanong?
+        hint: '"pwede" + -ng linker + verb is the standard permission frame.'
+        type: choice
+        prompt: "'Pwede bang magtanong?' means..."
+        answer: May I ask a question?
+        distractors:
+          - Do you have a question?
+          - I cannot ask.
+          - Ask me a question.
+      - audio: pwede_po_bang_umupo_dito
+        type: fill_blank
+        sentence: ___ po bang umupo dito?
+        translation: May I sit here?
+        answer: Pwede
+        options:
+          - Pwede
+          - Bawal
+          - Huwag
+      - type: translate
+        prompt_en: Can you help me?
+        answer_tl: Pwede mo ba akong tulungan?
+        accept:
+          - Pwede ba akong tulungan mo?
+          - Maaari mo ba akong tulungan?
+        extra_words:
+          - bawal
+          - huwag
+          - bukas
+      - audio: pwede_bang_magtanong
+        type: listen
+        answer_tl: Pwede bang magtanong
+        accept:
+          - Pwede bang magtanong?
+        extra_words:
+          - bawal
+          - po
+      - audio: bawal_pumarada_dito
+        type: translate
+        prompt_tl: Bawal pumarada dito.
+        answer_en: Parking is not allowed here.
+        accept:
+          - No parking here
+          - You cannot park here
+        extra_words:
+          - allowed
+          - tomorrow
+          - free
+  - id: commands-requests-7-review-01
+    title: Saying no gracefully - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Baka sa ibang ___ na lang.
+        translation: Maybe another day instead.
+        answer: araw
+        options:
+          - araw
+          - tao
+          - bahay
+      - audio: sa_susunod_na_lang
+        audio_text: Sa susunod na lang.
+        hint: A brief reason plus "sa susunod na lang" can soften a refusal.
+        type: choice
+        prompt: "A friend invites you out but you cannot go. The kindest reply is:"
+        answer: Sa susunod na lang, may lakad kasi ako.
+        distractors:
+          - Hindi.
+          - Ayaw ko.
+          - Huwag mo akong tanungin.
+      - audio: pasensya_na_hindi_ako_makakapunta
+        type: translate
+        prompt_tl: Pasensya na, hindi ako makakapunta.
+        answer_en: Sorry, I will not be able to come.
+        accept:
+          - Sorry, I can't come
+          - I'm sorry, I cannot go
+        extra_words:
+          - will
+          - gladly
+          - tomorrow
+      - type: match
+        pairs:
+          - tl: Sa susunod na lang.
+            en: Next time instead.
+          - tl: Pasensya na.
+            en: Sorry / bear with me.
+          - tl: Baka sa ibang araw.
+            en: Maybe another day.
+      - type: fill_blank
+        sentence: ___ na po, hindi ko kaya.
+        translation: Sorry, I cannot manage it.
+        answer: Pasensya
+        options:
+          - Pasensya
+          - Salamat
+          - Sige
+      - audio: sige
+        audio_text: Sige.
+        type: choice
+        prompt: "'Sige' in a reply usually means..."
+        answer: Okay / go ahead
+        distractors:
+          - No thanks
+          - Wait
+          - I am sorry
+      - audio: sa_susunod_na_lang
+        type: listen
+        answer_tl: Sa susunod na lang
+        extra_words:
+          - pasensya
+          - sige
+      - hint: '"Busog pa ako" gives a simple, polite reason for declining food.'
+        type: translate
+        prompt_en: Thank you, but I am full.
+        answer_tl: Salamat, busog pa ako.
+        accept:
+          - Salamat po, busog pa ako
+        extra_words:
+          - gutom
+          - huwag
+          - sige
+  - id: commands-requests-8-review-01
+    title: Putting a request together - Recognition
+    xp: 15
+    exercises:
+      - audio: pakiabot_nga_po_ang_asin_salamat
+        type: translate
+        prompt_tl: Pakiabot nga po ang asin, salamat.
+        answer_en: Please pass the salt, thank you.
+        accept:
+          - Please hand me the salt, thanks
+        extra_words:
+          - sugar
+          - later
+          - do not
+      - hint: Permission first, question second.
+        type: choice
+        prompt: Which is the most polite way to ask a stranger for directions?
+        answer: Excuse me po, puwede po bang magtanong?
+        distractors:
+          - Sabihin mo sa akin.
+          - Saan?
+          - Tulungan mo ako!
+      - type: fill_blank
+        sentence: Pakihintay ___ po ako sa labas.
+        translation: Please wait for me outside.
+        answer: nga
+        options:
+          - nga
+          - ba
+          - daw
+      - type: match
+        pairs:
+          - tl: paki-
+            en: please do this
+          - tl: maki-
+            en: let me join in
+          - tl: bawal
+            en: not allowed
+      - audio: tulungan_mo_naman_ako_hindi_ko_kaya
+        type: translate
+        prompt_en: Please help me, I cannot carry this.
+        answer_tl: Tulungan mo naman ako, hindi ko kaya ito.
+        extra_words:
+          - huwag
+          - bukas
+          - po
+      - audio: pakiabot_nga_po_ang_asin
+        type: listen
+        answer_tl: Pakiabot nga po ang asin
+        extra_words:
+          - tubig
+          - salamat
+      - type: choice
+        prompt: "Your boss asks you to work Sunday. You cannot. Say:"
+        answer: Pasensya na po, may lakad po kasi ako.
+        distractors:
+          - Ayaw ko po.
+          - Huwag po.
+          - Wala po.
+      - type: fill_blank
+        sentence: ___ po ninyo ang pinto pagkaalis.
+        translation: Please close the door on your way out.
+        answer: Pakisara
+        options:
+          - Pakisara
+          - Pakibukas
+          - Makikiraan

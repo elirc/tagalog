@@ -1,0 +1,410 @@
+# Generated from 325-emails-and-memos.yaml. Review pass 3 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: emails-and-memos-review-03
+title: Emails and memos - Review 3
+section: people-and-work
+description: "Review emails and memos. Recommended interval: three days later."
+tip: Answer from memory before using choices or hints. This active recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: emails-and-memos-3-review-03
+    title: Making a request - Active recall
+    xp: 10
+    exercises:
+      - audio: paki_reply_na_lang_po
+        type: listen
+        answer_tl: Paki-reply na lang po
+        extra_words:
+          - huwag
+          - bukas
+      - audio: maaari_po_bang_pakitingnan_kapag_may_oras_kayo
+        audio_text: Maaari po bang pakitingnan kapag may oras kayo?
+        type: choice
+        prompt: Which is the most polite request?
+        answer: Maaari po bang pakitingnan kapag may oras kayo?
+        distractors:
+          - Gawin mo ngayon din
+          - Bakit hindi mo pa ginagawa?
+          - Ayaw mo ba talaga?
+      - type: translate
+        prompt_en: I need it by Wednesday.
+        answer_tl: Kailangan ko po ito bago mag-Miyerkules.
+        extra_words:
+          - Lunes
+          - hindi
+          - sila
+      - type: match
+        pairs:
+          - tl: kahilingan
+            en: request
+          - tl: aprubahan
+            en: to approve
+          - tl: kumpirmahin
+            en: to confirm
+          - tl: sagot
+            en: response
+      - audio: pakikumpirma_po_kung_natanggap_ninyo
+        audio_text: Pakikumpirma po kung natanggap ninyo.
+        type: choice
+        prompt: "'Pakikumpirma po kung natanggap ninyo' asks..."
+        answer: Please confirm you received it
+        distractors:
+          - Please pay for it
+          - Please forward it
+          - Please delete it
+      - type: translate
+        prompt_en: Please approve this before Friday.
+        answer_tl: Pakiaprubahan po ito bago mag-Biyernes.
+        extra_words:
+          - pagkatapos
+          - huwag
+          - sila
+      - type: fill_blank
+        sentence: Kailangan po namin ng inyong ___.
+        translation: We need your approval.
+        answer: pag-apruba
+        options:
+          - pag-apruba
+          - pagkain
+          - sasakyan
+      - type: translate
+        prompt_tl: Maaari po bang makahingi ng kopya?
+        answer_en: May I request a copy?
+        extra_words:
+          - money
+          - tomorrow
+          - never
+  - id: emails-and-memos-4-review-03
+    title: Replying - Active recall
+    xp: 10
+    exercises:
+      - hint: It is a very common short acknowledgment.
+        type: choice
+        prompt: "'Noted po' in office Taglish means..."
+        answer: Understood, I've taken note
+        distractors:
+          - I disagree
+          - I'm busy
+          - I'll ask someone else
+      - type: translate
+        prompt_en: Thanks for the clarification.
+        answer_tl: Salamat po sa paglilinaw.
+        extra_words:
+          - pera
+          - bukas
+          - sila
+      - type: match
+        pairs:
+          - tl: tugon
+            en: reply
+          - tl: nabasa
+            en: read
+          - tl: sinusuri
+            en: reviewing
+          - tl: naantala
+            en: delayed
+      - audio: sinusuri_ko_pa_po
+        audio_text: Sinusuri ko pa po.
+        type: choice
+        prompt: "'Sinusuri ko pa po' means..."
+        answer: I'm still reviewing it
+        distractors:
+          - I already approved it
+          - I never saw it
+          - I forwarded it
+      - type: translate
+        prompt_en: I'll get back to you tomorrow.
+        answer_tl: Babalikan ko po kayo bukas.
+        extra_words:
+          - kahapon
+          - hindi
+          - sila
+      - type: fill_blank
+        sentence: Pasensya po sa ___ ng sagot ko.
+        translation: Sorry for my late reply.
+        answer: pagkaantala
+        options:
+          - pagkaantala
+          - bilis
+          - ganda
+      - type: translate
+        prompt_tl: Naipasa ko na po sa team namin.
+        answer_en: I've already passed it to our team.
+        extra_words:
+          - forgot
+          - tomorrow
+          - buy
+      - audio: noted_po_gagawin_ko_agad
+        type: listen
+        answer_tl: Noted po gagawin ko agad
+        extra_words:
+          - bukas
+          - hindi
+  - id: emails-and-memos-5-review-03
+    title: Memos and notices - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Ipaalam po ninyo ito sa inyong mga kasamahan.
+        answer_en: Please pass this on to your colleagues.
+        extra_words:
+          - hide
+          - buy
+          - never
+      - type: match
+        pairs:
+          - tl: paunawa
+            en: notice
+          - tl: patalastas
+            en: announcement
+          - tl: kinauukulan
+            en: whom it may concern
+          - tl: bisa
+            en: effectivity
+      - audio: sa_kinauukulan
+        audio_text: Sa kinauukulan.
+        type: choice
+        prompt: "'Sa kinauukulan' opens..."
+        answer: A formal notice to whom it may concern
+        distractors:
+          - A message to a friend
+          - A meeting invitation
+          - A thank-you note
+      - type: translate
+        prompt_tl: May bagong patakaran simula sa Lunes.
+        answer_en: There's a new policy starting Monday.
+        extra_words:
+          - ended
+          - yesterday
+          - expensive
+      - type: fill_blank
+        sentence: Magkakabisa po ito sa ___ ng buwan.
+        translation: This takes effect at the start of the month.
+        answer: simula
+        options:
+          - simula
+          - katapusan
+          - gitna
+      - type: translate
+        prompt_en: Please read the notice on the board.
+        answer_tl: Pakibasa po ang paunawa sa board.
+        extra_words:
+          - isulat
+          - bukas
+          - sila
+      - audio: sarado_ang_opisina_sa_martes
+        type: listen
+        answer_tl: Sarado ang opisina sa Martes
+        extra_words:
+          - bukas
+          - Lunes
+      - audio: bawal_pumasok_nang_walang_id
+        audio_text: Bawal pumasok nang walang ID.
+        type: choice
+        prompt: "'Bawal pumasok nang walang ID' means..."
+        answer: No entry without an ID
+        distractors:
+          - ID cards are free
+          - Bring an ID tomorrow
+          - IDs are being replaced
+  - id: emails-and-memos-6-review-03
+    title: Writing one - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Magandang umaga po, tungkol po ito sa report ng Marso.
+        answer_en: Good morning, this is about the March report.
+        extra_words:
+          - tomorrow
+          - money
+          - house
+      - audio: kahilingan_ng_aprubasyon_sa_badyet_ng_marso
+        audio_text: Kahilingan ng aprubasyon sa badyet ng Marso.
+        type: choice
+        prompt: Which subject line is clearest?
+        answer: Kahilingan ng aprubasyon sa badyet ng Marso
+        distractors:
+          - Tungkol sa isang bagay
+          - Basahin mo ito agad
+          - Wala lang
+      - type: fill_blank
+        sentence: Nakalakip po ang ___ para sa inyong pagsusuri.
+        translation: The document is attached for your review.
+        answer: dokumento
+        options:
+          - dokumento
+          - pagkain
+          - susi
+      - type: translate
+        prompt_en: Please reply before the end of the day.
+        answer_tl: Pakisagot po bago matapos ang araw.
+        extra_words:
+          - bukas
+          - huwag
+          - sila
+      - type: match
+        pairs:
+          - tl: pagsusuri
+            en: review
+          - tl: aprubasyon
+            en: approval
+          - tl: badyet
+            en: budget
+          - tl: kalakip
+            en: attachment
+      - audio: ipapadala_ko_po_ang_buod_mamaya
+        type: listen
+        answer_tl: Ipapadala ko po ang buod mamaya
+        extra_words:
+          - bukas
+          - hindi
+      - audio: salamat_po_sa_pag_unawa_at_sa_inyong_oras
+        audio_text: Salamat po sa pag-unawa at sa inyong oras.
+        type: choice
+        prompt: Which closes a request email well?
+        answer: Salamat po sa pag-unawa at sa inyong oras
+        distractors:
+          - Wala akong pakialam
+          - Sagutin ninyo ngayon din
+          - Huwag na po kayong sumagot
+      - type: translate
+        prompt_tl: Kung may katanungan po kayo, malaya po kayong magtanong.
+        answer_en: If you have questions, feel free to ask.
+        extra_words:
+          - never
+          - money
+          - buy
+  - id: emails-and-memos-1-review-03
+    title: Parts of a message - Active recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Wala pong ___ sa email na ito.
+        translation: There's no attachment in this email.
+        answer: kalakip
+        options:
+          - kalakip
+          - pagkain
+          - mesa
+      - type: translate
+        prompt_tl: Pakisuri po ang nakalakip na dokumento.
+        answer_en: Please review the attached document.
+        extra_words:
+          - delete
+          - tomorrow
+          - buy
+      - audio: natanggap_ko_na_po_ang_email_ninyo
+        type: listen
+        answer_tl: Natanggap ko na po ang email ninyo
+        extra_words:
+          - hindi
+          - bukas
+      - audio: para_po_sa_inyong_kaalaman
+        audio_text: Para po sa inyong kaalaman.
+        type: choice
+        prompt: "'Para po sa inyong kaalaman' means..."
+        answer: For your information
+        distractors:
+          - For your approval
+          - For your signature
+          - For your payment
+      - type: translate
+        prompt_en: I'll resend it now.
+        answer_tl: Ipapadala ko po ulit ngayon.
+        extra_words:
+          - kahapon
+          - hindi
+          - sila
+      - type: match
+        pairs:
+          - tl: paksa
+            en: subject
+          - tl: nilalaman
+            en: body
+          - tl: nakalakip
+            en: attached
+          - tl: pirma
+            en: signature
+      - audio: nakalakip_po_ang_file
+        audio_text: Nakalakip po ang file.
+        type: choice
+        prompt: "'Nakalakip po ang file' means..."
+        answer: The file is attached
+        distractors:
+          - The file is missing
+          - The file is large
+          - The file is late
+      - type: translate
+        prompt_en: What is the subject of the email?
+        answer_tl: Ano po ang paksa ng email?
+        extra_words:
+          - oras
+          - sino
+          - bukas
+  - id: emails-and-memos-2-review-03
+    title: Greetings and closings - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Umaasa po ako sa inyong tugon.
+        answer_en: I look forward to your reply.
+        extra_words:
+          - money
+          - buy
+          - never
+      - audio: salamat_po_sa_pag_unawa
+        type: listen
+        answer_tl: Salamat po sa pag-unawa
+        extra_words:
+          - bukas
+          - hindi
+      - audio: uy_quick_question_lang
+        audio_text: Uy, quick question lang.
+        type: choice
+        prompt: A message to a close teammate can open with...
+        answer: Uy, quick question lang
+        distractors:
+          - Lubos na gumagalang po
+          - Sa kinauukulan
+          - Bilang pormal na paunawa
+      - type: translate
+        prompt_en: Please let me know.
+        answer_tl: Pakisabi po sa akin.
+        extra_words:
+          - huwag
+          - bukas
+          - sila
+      - type: match
+        pairs:
+          - tl: bati
+            en: greeting
+          - tl: pagbati
+            en: salutation
+          - tl: lubos na gumagalang
+            en: respectfully yours
+          - tl: pagtatapos
+            en: closing
+      - audio: lubos_na_gumagalang
+        audio_text: Lubos na gumagalang.
+        type: choice
+        prompt: Which is a formal Tagalog sign-off?
+        answer: Lubos na gumagalang
+        distractors:
+          - Ingat ka
+          - Sige lang
+          - Kita tayo
+      - type: translate
+        prompt_en: Good day, sir.
+        answer_tl: Magandang araw po.
+        extra_words:
+          - gabi
+          - hindi
+          - ako
+      - type: fill_blank
+        sentence: Salamat po sa inyong ___.
+        translation: Thank you for your time.
+        answer: oras
+        options:
+          - oras
+          - pera
+          - bahay

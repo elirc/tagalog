@@ -1,0 +1,444 @@
+# Generated from 741-ba-daw-po.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: ba-daw-po-review-01
+title: Ba, daw, po - Review 1
+section: mastery
+description: "Review ba, daw, po. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: ba-daw-po-1-review-01
+    title: Questions with ba - Recognition
+    xp: 10
+    exercises:
+      - hint: A question word already signals the question.
+        type: choice
+        prompt: Which question does not need 'ba'?
+        answer: Sino ang tumawag kanina?
+        distractors:
+          - Tapos ka na?
+          - Sasama ka?
+          - Malayo pa?
+      - audio: kumain_ka_na_ba
+        audio_text: Kumain ka na ba?
+        type: choice
+        prompt: "'Kumain ka na ba?' asks..."
+        answer: Whether you have already eaten
+        distractors:
+          - What you ate
+          - When you will eat
+          - Who ate with you
+      - hint: May tubig pa ba is fuller; in quick speech pa alone can carry the question with rising intonation.
+        type: fill_blank
+        sentence: May tubig ___ sa ref?
+        translation: Is there water in the fridge?
+        answer: pa
+        options:
+          - pa
+          - po
+          - nga
+      - type: translate
+        prompt_en: Is the store still open?
+        answer_tl: Bukas pa ba ang tindahan?
+        extra_words:
+          - sarado
+          - bukas
+          - hindi
+      - audio: nakabili_ka_na_ba_ng_tiket
+        type: translate
+        prompt_tl: Nakabili ka na ba ng tiket para sa Sabado?
+        answer_en: Have you bought a ticket for Saturday yet?
+        accept:
+          - Did you already get a ticket for Saturday?
+        extra_words:
+          - sold
+          - Sunday
+          - refused
+          - cooked
+        grading:
+          ng_nang: true
+      - audio: kumain_ka_na_ba
+        type: listen
+        answer_tl: Kumain ka na ba
+        extra_words:
+          - hindi
+          - pa
+          - siya
+      - type: fill_blank
+        sentence: Alam mo ___ kung saan siya nakatira?
+        translation: Do you know where he lives?
+        answer: ba
+        options:
+          - ba
+          - daw
+          - po
+      - type: match
+        pairs:
+          - tl: Sasama ka ba?
+            en: Are you coming?
+          - tl: Tapos na ba?
+            en: Is it done?
+          - tl: May pasok ba bukas?
+            en: Is there work tomorrow?
+          - tl: Malayo ba?
+            en: Is it far?
+  - id: ba-daw-po-2-review-01
+    title: Reporting with daw and raw - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Sarado ___ ang kalsada dahil sa parada.
+        translation: They say the road is closed because of the parade.
+        answer: daw
+        options:
+          - daw
+          - raw
+          - ba
+      - type: translate
+        prompt_en: They say the price went up again.
+        answer_tl: Tumaas daw ulit ang presyo.
+        extra_words:
+          - bumaba
+          - bukas
+          - hindi
+      - type: choice
+        prompt: Using daw signals that...
+        answer: The information came from someone else
+        distractors:
+          - The speaker is certain of it
+          - The event is in the future
+          - The speaker is being polite
+      - audio: hindi_raw_sila_makakarating
+        type: translate
+        prompt_tl: Hindi raw sila makakarating dahil may bagyo sa probinsiya.
+        answer_en: They say they cannot come because there is a storm in the province.
+        accept:
+          - Apparently they will not make it because of a storm in the province
+        extra_words:
+          - arrived
+          - sunny
+          - refused
+          - cooked
+      - audio: sino_raw_ang_pupunta
+        type: listen
+        answer_tl: Sino raw ang pupunta
+        extra_words:
+          - daw
+          - siya
+          - bukas
+      - type: fill_blank
+        sentence: Ano ___ ang sabi ng doktor tungkol sa resulta?
+        translation: What did the doctor say about the result?
+        answer: raw
+        options:
+          - raw
+          - daw
+          - po
+      - audio: sino_raw_ang_pupunta
+        audio_text: Sino raw ang pupunta?
+        hint: Aalis daw siya, but Sino raw?
+        type: choice
+        prompt: Which spelling is right after a vowel?
+        answer: raw
+        distractors:
+          - daw
+          - law
+          - ra
+      - type: match
+        pairs:
+          - tl: Aalis daw siya
+            en: He says he is leaving
+          - tl: Wala raw silang pasok
+            en: They say they have no work
+          - tl: Mahal daw doon
+            en: They say it is expensive there
+          - tl: Bukas daw ulit
+            en: They say tomorrow again
+  - id: ba-daw-po-3-review-01
+    title: Po and ho - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Yes, I understand.
+        answer_tl: Opo, naiintindihan ko.
+        extra_words:
+          - hindi
+          - bukas
+          - salamat
+      - type: choice
+        prompt: "'Ho' compared with 'po' is..."
+        answer: A softer, more casual politeness heard mostly in speech
+        distractors:
+          - More formal than po
+          - Used only in writing
+          - A question particle
+      - audio: pasensiya_na_po
+        type: translate
+        prompt_tl: Pasensiya na po, hindi ko po sinasadya ang nangyari.
+        answer_en: I am sorry, I did not mean for that to happen.
+        accept:
+          - Forgive me
+          - what happened was not intentional
+        extra_words:
+          - deliberate
+          - refused
+          - tomorrow
+          - cooked
+      - audio: magandang_umaga_po
+        type: listen
+        answer_tl: Magandang umaga po
+        extra_words:
+          - hapon
+          - salamat
+          - opo
+      - type: fill_blank
+        sentence: ___ po kayo, may upuan pa dito.
+        translation: Please sit down, there is still a seat here.
+        answer: Maupo
+        options:
+          - Maupo
+          - Umupo
+          - Upuan
+      - type: match
+        pairs:
+          - tl: Opo.
+            en: Yes (respectful).
+          - tl: Hindi po.
+            en: No (respectful).
+          - tl: Salamat po.
+            en: Thank you (respectful).
+          - tl: Paumanhin po.
+            en: Excuse me (respectful).
+      - audio: magandang_umaga_po
+        audio_text: Magandang umaga po.
+        type: choice
+        prompt: Who normally gets 'po' in Metro Manila?
+        answer: Elders, strangers, and customers or officials
+        distractors:
+          - Only your own parents
+          - Only children
+          - Nobody in the city
+      - type: fill_blank
+        sentence: Magandang hapon ___, may tanong lang ako.
+        translation: Good afternoon, I just have a question.
+        answer: po
+        options:
+          - po
+          - ba
+          - daw
+  - id: ba-daw-po-4-review-01
+    title: Stacking with po - Recognition
+    xp: 10
+    exercises:
+      - hint: Po marks respect toward whoever you are talking to, not toward the people described.
+        type: choice
+        prompt: In 'Aalis na raw po sila', who is speaking politely?
+        answer: The speaker, to the listener
+        distractors:
+          - The people leaving
+          - The doctor
+          - Nobody
+      - audio: sarado_na_raw_po_ang_opisina
+        type: translate
+        prompt_tl: Sarado na raw po ang opisina, bukas na lang daw kami bumalik.
+        answer_en: They say the office is closed already and that we should come back tomorrow.
+        accept:
+          - Apparently the office has closed and we should return tomorrow
+        extra_words:
+          - open
+          - yesterday
+          - refused
+          - cooked
+      - audio: kumain_na_po_ba_kayo
+        type: listen
+        answer_tl: Kumain na po ba kayo
+        extra_words:
+          - hindi
+          - pa
+          - salamat
+      - type: fill_blank
+        sentence: May bakante ___ po ba sa Sabado?
+        translation: Is there an opening on Saturday?
+        answer: pa
+        options:
+          - pa
+          - na
+          - daw
+      - audio: kumain_na_po_ba_kayo
+        audio_text: Kumain na po ba kayo?
+        type: choice
+        prompt: Which is the right order?
+        answer: Kumain na po ba kayo?
+        distractors:
+          - Kumain po na ba kayo?
+          - Kumain ba na po kayo?
+          - Po kumain na ba kayo?
+      - type: match
+        pairs:
+          - tl: Tapos na po.
+            en: It is done, sir or ma'am.
+          - tl: Hindi pa po.
+            en: Not yet, sir or ma'am.
+          - tl: Sandali lang po.
+            en: Just a moment, please.
+          - tl: Sige po.
+            en: All right then.
+      - type: fill_blank
+        sentence: Nandito na ___ ba ang order namin?
+        translation: Is our order here already?
+        answer: po
+        options:
+          - po
+          - daw
+          - nga
+      - type: translate
+        prompt_en: They say the doctor is not here yet.
+        answer_tl: Wala pa raw po ang doktor.
+        extra_words:
+          - nandito
+          - bukas
+          - siya
+  - id: ba-daw-po-5-review-01
+    title: Reporting a chain - Recognition
+    xp: 10
+    exercises:
+      - audio: ayon_sa_balita_magtataas_daw_ng_pamasahe
+        type: translate
+        prompt_tl: Ayon sa balita, magtataas daw ng pamasahe sa susunod na buwan.
+        answer_en: According to the news, they will raise the fare next month.
+        accept:
+          - The news says the fare will go up next month
+        extra_words:
+          - lower
+          - yesterday
+          - refused
+          - cooked
+        grading:
+          ng_nang: true
+      - audio: mahal_daw_doon
+        type: listen
+        answer_tl: Mahal daw doon
+        extra_words:
+          - mura
+          - dito
+          - raw
+      - type: fill_blank
+        sentence: ___ sa kanya, wala raw silang natanggap na sulat.
+        translation: According to him, they received no letter.
+        answer: Ayon
+        options:
+          - Ayon
+          - Dahil
+          - Kaya
+      - type: match
+        pairs:
+          - tl: Sabi niya, uuwi na siya.
+            en: He said he is going home.
+          - tl: Uuwi na raw siya.
+            en: He says he is going home.
+          - tl: Sabi ng iba, kanselado.
+            en: Others said it is cancelled.
+          - tl: Kanselado raw.
+            en: They say it is cancelled.
+      - type: choice
+        prompt: "'Sabi niya' and 'daw' differ because..."
+        answer: Sabi niya names the source, daw leaves it vague
+        distractors:
+          - Daw is only for bad news
+          - Sabi niya is a question
+          - They cannot appear together
+      - type: fill_blank
+        sentence: Sabi ng guro, may pagsusulit ___ bukas.
+        translation: The teacher said there is an exam tomorrow.
+        answer: daw
+        options:
+          - daw
+          - ba
+          - nga
+      - type: translate
+        prompt_en: She said she would call after lunch.
+        answer_tl: Sabi niya, tatawag siya pagkatapos ng tanghalian.
+        extra_words:
+          - susulat
+          - agahan
+          - hindi
+      - audio: mahal_daw_doon_hindi_ko_pa_napupuntahan
+        audio_text: Mahal daw doon, hindi ko pa napupuntahan.
+        type: choice
+        prompt: Which report keeps the most distance from the claim?
+        answer: Mahal daw doon, hindi ko pa napupuntahan.
+        distractors:
+          - Mahal doon, nakita ko mismo.
+          - Mahal doon talaga.
+          - Alam kong mahal doon.
+  - id: ba-daw-po-6-review-01
+    title: Handling a counter - Recognition
+    xp: 10
+    exercises:
+      - audio: sabi_po_ng_nasa_counter
+        type: listen
+        answer_tl: Sabi po ng nasa counter
+        extra_words:
+          - bumalik
+          - ako
+          - daw
+      - type: fill_blank
+        sentence: Salamat ___ sa pasensiya ninyo sa amin.
+        translation: Thank you for your patience with us.
+        answer: po
+        options:
+          - po
+          - ba
+          - nga
+      - audio: magandang_umaga_po_tatanong_lang_po_sana_ako
+        audio_text: Magandang umaga po, tatanong lang po sana ako.
+        type: choice
+        prompt: "You are at a government office asking about your papers. Best opening:"
+        answer: Magandang umaga po, tatanong lang po sana ako.
+        distractors:
+          - Hoy, nasaan ang papeles ko?
+          - Bakit ang tagal?
+          - Ikaw ba ang may hawak nito?
+      - type: match
+        pairs:
+          - tl: Nasaan po ang linya?
+            en: Where is the line?
+          - tl: Kailangan po ba ng ID?
+            en: Is an ID required?
+          - tl: Gaano po katagal?
+            en: How long will it take?
+          - tl: Salamat po sa tulong.
+            en: Thank you for the help.
+      - type: translate
+        prompt_en: Is an appointment required?
+        answer_tl: Kailangan po ba ng appointment?
+        extra_words:
+          - wala
+          - bukas
+          - ako
+      - type: fill_blank
+        sentence: Gaano ___ katagal ang proseso?
+        translation: How long does the process take?
+        answer: po
+        options:
+          - po
+          - ba
+          - daw
+      - audio: sabi_po_ng_nasa_counter_bumalik_daw_ako
+        type: translate
+        prompt_tl: Sabi po ng nasa counter, bumalik daw ako pagkatapos ng tanghalian.
+        answer_en: The person at the counter said I should come back after lunch.
+        accept:
+          - They told me at the counter to return after lunch
+        extra_words:
+          - morning
+          - refused
+          - cooked
+          - walked
+      - type: choice
+        prompt: "The clerk says 'Kulang po ang requirements ninyo.' A good reply is:"
+        answer: Ano po ang kulang, para maihanda ko bukas?
+        distractors:
+          - Sino ka ba?
+          - Wala akong pakialam po.
+          - Tapos na po ako, salamat.

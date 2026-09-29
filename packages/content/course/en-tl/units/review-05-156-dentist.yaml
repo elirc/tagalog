@@ -1,0 +1,409 @@
+# Generated from 156-dentist.yaml. Review pass 5 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: dentist-review-05
+title: At the dentist - Review 5
+section: everyday
+description: "Review at the dentist. Recommended interval: two weeks later."
+tip: Answer from memory before using choices or hints. This production pass changes the exercise order between
+  reviews.
+lessons:
+  - id: dentist-5-review-05
+    title: Aftercare - Production
+    xp: 15
+    exercises:
+      - type: match
+        pairs:
+          - tl: mainit
+            en: hot
+          - tl: malamig
+            en: cold
+          - tl: matigas
+            en: hard
+          - tl: malambot
+            en: soft
+      - type: translate
+        prompt_tl: Iwasan po muna ang matigas na pagkain.
+        answer_en: Avoid hard food for now.
+        extra_words:
+          - soft
+          - always
+          - drink
+      - type: translate
+        prompt_en: Eat soft food for two days.
+        answer_tl: Kumain po kayo ng malambot na pagkain ng dalawang araw.
+        extra_words:
+          - matigas
+          - linggo
+          - wala
+      - type: fill_blank
+        sentence: Kung dumugo pa rin, ___ kayo agad.
+        translation: If it keeps bleeding, come back right away.
+        answer: bumalik
+        options:
+          - bumalik
+          - matulog
+          - kumain
+      - audio: hanggang_kailan_po_ang_sakit
+        audio_text: Hanggang kailan po ang sakit?
+        type: choice
+        prompt: How do you ask when the pain should stop?
+        answer: Hanggang kailan po ang sakit
+        distractors:
+          - Magkano po ang gamot
+          - Saan po ang banyo
+          - Sino po ang susunod
+      - audio: iwasan_po_ang_matigas
+        type: listen
+        answer_tl: Iwasan po ang matigas
+        extra_words:
+          - malambot
+          - mainit
+      - type: translate
+        prompt_tl: Uminom po kayo ng gamot kung sumakit mamaya.
+        answer_en: Take medicine if it hurts later.
+        extra_words:
+          - never
+          - tomorrow
+          - food
+      - audio: huwag_munang_kumain_ng_isang_oras
+        audio_text: Huwag munang kumain ng isang oras.
+        type: choice
+        prompt: "'Huwag munang kumain ng isang oras' means..."
+        answer: Don't eat for one hour
+        distractors:
+          - Eat right away
+          - Don't drink water today
+          - Brush after one hour only
+  - id: dentist-6-review-05
+    title: Dental habits - Production
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_en: I brush twice a day and use floss.
+        answer_tl: Dalawang beses akong nagsisipilyo at gumagamit ng floss.
+        extra_words:
+          - isang
+          - gabi
+          - hindi
+      - type: fill_blank
+        sentence: Palitan mo ang ___ kada tatlong buwan.
+        translation: Change your toothbrush every three months.
+        answer: sipilyo
+        options:
+          - sipilyo
+          - tuwalya
+          - sabon
+      - type: match
+        pairs:
+          - tl: floss
+            en: floss
+          - tl: palitan
+            en: to replace
+          - tl: matamis
+            en: sweets
+          - tl: malinis
+            en: clean
+      - audio: nagsisipilyo_ako_gabi_gabi
+        type: listen
+        answer_tl: Nagsisipilyo ako gabi-gabi
+        extra_words:
+          - umaga
+          - ngipin
+      - type: choice
+        prompt: How do you say sweets caused the cavity?
+        answer: Ang matamis ang dahilan ng sira kong ngipin
+        distractors:
+          - Ang tubig ang dahilan ng sira kong ngipin
+          - Walang dahilan ang sira kong ngipin
+          - Malinis ang ngipin ko kaya masakit
+      - type: translate
+        prompt_tl: Mas mura ang pag-iwas kaysa sa pagpapaayos.
+        answer_en: Prevention costs less than repair.
+        extra_words:
+          - dentist
+          - tooth
+          - tomorrow
+      - type: translate
+        prompt_tl: Kailan ka huling nagpalinis ng ngipin?
+        answer_en: When did you last get your teeth cleaned?
+        extra_words:
+          - where
+          - price
+          - pulled
+      - audio: kada_anim_na_buwan_ako_nagpapa_check
+        audio_text: Kada anim na buwan ako nagpapa-check.
+        type: choice
+        prompt: A friend says "Kada anim na buwan ako nagpapa-check." She means...
+        answer: She gets a check-up every six months
+        distractors:
+          - She goes once a year
+          - She never goes
+          - She goes every six days
+  - id: dentist-1-review-05
+    title: Teeth words - Production
+    xp: 10
+    exercises:
+      - audio: masakit_ang_ngipin_ko
+        type: listen
+        answer_tl: Masakit ang ngipin ko
+        extra_words:
+          - ulo
+          - gilagid
+      - audio: sira_ang_ngipin
+        audio_text: Sira ang ngipin.
+        type: choice
+        prompt: "'Sira ang ngipin' means..."
+        answer: The tooth has a cavity
+        distractors:
+          - The tooth is clean
+          - The tooth is new
+          - The tooth is straight
+      - type: translate
+        prompt_en: I need to see a dentist.
+        answer_tl: Kailangan kong magpatingin sa dentista.
+        extra_words:
+          - doktor
+          - bukas
+          - wala
+      - type: match
+        pairs:
+          - tl: ngipin
+            en: tooth
+          - tl: dentista
+            en: dentist
+          - tl: gilagid
+            en: gums
+          - tl: bagang
+            en: molar
+      - audio: dentista
+        audio_text: Dentista.
+        type: choice
+        prompt: "'Dentista' means..."
+        answer: Dentist
+        distractors:
+          - Doctor
+          - Nurse
+          - Pharmacist
+      - audio: gilagid
+        audio_text: Gilagid.
+        type: choice
+        prompt: "'Gilagid' means..."
+        answer: Gums
+        distractors:
+          - Tongue
+          - Molar
+          - Lip
+      - type: translate
+        prompt_tl: Masakit ang ngipin ko.
+        answer_en: My tooth hurts.
+        extra_words:
+          - head
+          - fine
+          - gums
+      - type: fill_blank
+        sentence: Namamaga ang ___ ko.
+        translation: My gums are swollen.
+        answer: gilagid
+        options:
+          - gilagid
+          - tainga
+          - paa
+  - id: dentist-2-review-05
+    title: Tooth problems - Production
+    xp: 10
+    exercises:
+      - audio: nangingilo_ang_ngipin_ko
+        type: listen
+        answer_tl: Nangingilo ang ngipin ko
+        extra_words:
+          - malinis
+          - gilagid
+      - type: translate
+        prompt_tl: Ilang araw ko nang tiniis ang sakit.
+        answer_en: I've been putting up with the pain for days.
+        extra_words:
+          - weeks
+          - dentist
+          - medicine
+      - type: match
+        pairs:
+          - tl: nangingilo
+            en: sensitive
+          - tl: butas
+            en: hole
+          - tl: namamaga
+            en: swollen
+          - tl: dumudugo
+            en: bleeding
+      - audio: nangingilo_ako_sa_malamig
+        audio_text: Nangingilo ako sa malamig.
+        type: choice
+        prompt: "'Nangingilo ako sa malamig' means..."
+        answer: Cold things make my teeth sensitive
+        distractors:
+          - I like cold drinks
+          - My teeth are clean
+          - I have a fever
+      - type: translate
+        prompt_tl: May butas po ang bagang ko.
+        answer_en: My molar has a hole.
+        extra_words:
+          - clean
+          - gums
+          - tomorrow
+      - type: translate
+        prompt_en: My gums bleed when I brush.
+        answer_tl: Dumudugo ang gilagid ko kapag nagsisipilyo ako.
+        extra_words:
+          - ngipin
+          - gabi
+          - hindi
+      - type: fill_blank
+        sentence: ___ ang mukha ko dahil sa ngipin.
+        translation: My face is swollen because of the tooth.
+        answer: Namamaga
+        options:
+          - Namamaga
+          - Maganda
+          - Malinis
+      - type: choice
+        prompt: How do you say the pain keeps you awake?
+        answer: Hindi ako makatulog sa sakit ng ngipin
+        distractors:
+          - Mahimbing ang tulog ko kahit masakit
+          - Wala akong sakit ng ngipin
+          - Natutulog ako sa dentista
+  - id: dentist-3-review-05
+    title: At the clinic - Production
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Magmumumog po kayo pagkatapos.
+        answer_en: Please rinse afterwards.
+        extra_words:
+          - before
+          - brush
+          - tomorrow
+      - type: match
+        pairs:
+          - tl: magpalinis
+            en: to have a cleaning
+          - tl: magpabunot
+            en: to have a tooth pulled
+          - tl: pasta
+            en: filling
+          - tl: anesthesia
+            en: anesthesia
+      - audio: magpapabunot_ako
+        audio_text: Magpapabunot ako.
+        type: choice
+        prompt: "'Magpapabunot ako' means..."
+        answer: I'm having a tooth pulled
+        distractors:
+          - I'm having a cleaning
+          - I'm getting braces
+          - I'm buying toothpaste
+      - type: translate
+        prompt_tl: Magpapalinis po ako ng ngipin.
+        answer_en: I'd like to have my teeth cleaned.
+        extra_words:
+          - pulled
+          - tomorrow
+          - price
+      - type: translate
+        prompt_en: How much is a filling?
+        answer_tl: Magkano po ang pasta?
+        extra_words:
+          - bunot
+          - linis
+          - kailan
+      - type: fill_blank
+        sentence: Bibigyan po kita ng ___ para hindi masakit.
+        translation: I'll give you anesthesia so it won't hurt.
+        answer: anesthesia
+        options:
+          - anesthesia
+          - gamot
+          - tubig
+      - audio: ibuka_po_ninyo_ang_bibig
+        audio_text: Ibuka po ninyo ang bibig.
+        type: choice
+        prompt: The dentist says "Ibuka po ninyo ang bibig." She means...
+        answer: Please open your mouth
+        distractors:
+          - Please close your eyes
+          - Please sit up
+          - Please rinse now
+      - audio: magpapalinis_po_ako
+        type: listen
+        answer_tl: Magpapalinis po ako
+        extra_words:
+          - magpapabunot
+          - ngipin
+  - id: dentist-4-review-05
+    title: Being nervous - Production
+    xp: 15
+    exercises:
+      - type: match
+        pairs:
+          - tl: kinakabahan
+            en: nervous
+          - tl: takot
+            en: afraid
+          - tl: masakit ba
+            en: will it hurt
+          - tl: dahan-dahan
+            en: gently
+      - audio: kinakabahan_po_ako
+        audio_text: Kinakabahan po ako.
+        type: choice
+        prompt: "'Kinakabahan po ako' means..."
+        answer: I'm nervous
+        distractors:
+          - I'm in pain
+          - I'm ready
+          - I'm late
+      - type: translate
+        prompt_tl: Masakit po ba ito?
+        answer_en: Will this hurt?
+        extra_words:
+          - expensive
+          - long
+          - clean
+      - type: translate
+        prompt_en: Please go gently.
+        answer_tl: Dahan-dahan lang po.
+        extra_words:
+          - mabilis
+          - bukas
+          - malakas
+      - type: fill_blank
+        sentence: Takot po ako sa ___ ng dentista.
+        translation: I'm afraid of the dentist's drill.
+        answer: drill
+        options:
+          - drill
+          - upuan
+          - ilaw
+      - audio: sandali_lang_po_hindi_masakit
+        audio_text: Sandali lang po, hindi masakit.
+        type: choice
+        prompt: How does the dentist reassure you?
+        answer: Sandali lang po, hindi masakit
+        distractors:
+          - Matagal po ito at masakit
+          - Huwag kayong gagalaw kahit masakit
+          - Wala akong magagawa
+      - audio: kinakabahan_ako
+        type: listen
+        answer_tl: Kinakabahan ako
+        extra_words:
+          - masaya
+          - takot
+      - type: translate
+        prompt_tl: Itaas mo ang kamay mo kung masakit.
+        answer_en: Raise your hand if it hurts.
+        extra_words:
+          - lower
+          - mouth
+          - later

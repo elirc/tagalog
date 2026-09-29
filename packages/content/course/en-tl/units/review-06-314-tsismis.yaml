@@ -1,0 +1,415 @@
+# Generated from 314-tsismis.yaml. Review pass 6 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: tsismis-review-06
+title: Gossip - Review 6
+section: people-and-work
+description: "Review gossip. Recommended interval: one month later."
+tip: Answer from memory before using choices or hints. This durable recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: tsismis-6-review-06
+    title: A conversation - Durable recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Sabi ___ ni Ana, aalis daw siya.
+        translation: Ana herself said she's leaving.
+        answer: mismo
+        options:
+          - mismo
+          - hindi
+          - bukas
+      - audio: ano_iyon_ikwento_mo_nga
+        audio_text: Ano iyon? Ikwento mo nga.
+        type: choice
+        prompt: Someone opens with 'May balita ako.' You reply...
+        answer: Ano iyon? Ikwento mo nga
+        distractors:
+          - Wala akong pera
+          - Bukas na lang ang trabaho
+          - Nasa bahay ang susi
+      - type: translate
+        prompt_tl: Alam mo ba ang tungkol kay Ana?
+        answer_en: Do you know about Ana?
+        extra_words:
+          - where
+          - buy
+          - work
+      - type: translate
+        prompt_tl: Sige na nga, pero huwag mong ipagkakalat ha.
+        answer_en: Fine, I'll tell you, but don't spread it around.
+        accept:
+          - Okay but don't tell anyone
+        extra_words:
+          - never
+          - money
+          - sleep
+      - audio: sa_atin_lang_ito
+        audio_text: Sa atin lang ito.
+        type: choice
+        prompt: "'Sa atin lang ito' means..."
+        answer: Keep this between us
+        distractors:
+          - This is for everyone
+          - This is mine only
+          - This is from them
+      - audio: sa_atin_lang_ito_ha
+        type: listen
+        answer_tl: Sa atin lang ito ha
+        extra_words:
+          - lahat
+          - hindi
+      - type: match
+        pairs:
+          - tl: ikwento
+            en: to tell
+          - tl: kumalat
+            en: to spread
+          - tl: mismo
+            en: oneself
+          - tl: sikreto
+            en: secret
+      - type: translate
+        prompt_en: Please don't tell anyone I said this.
+        answer_tl: Huwag mong sabihin sa kanila na ako ang nagsabi.
+        extra_words:
+          - tanungin
+          - bukas
+          - siya
+  - id: tsismis-1-review-06
+    title: Have you heard? - Durable recall
+    xp: 10
+    exercises:
+      - audio: may_balita_ako
+        type: listen
+        answer_tl: May balita ako
+        extra_words:
+          - wala
+          - siya
+      - type: translate
+        prompt_en: Who told you?
+        answer_tl: Sino ang nagsabi sa iyo?
+        extra_words:
+          - saan
+          - kailan
+          - ako
+      - type: fill_blank
+        sentence: ___ ba iyan?
+        translation: Is that true?
+        answer: Totoo
+        options:
+          - Totoo
+          - Mahal
+          - Malayo
+      - type: translate
+        prompt_tl: May tsismis ako sa iyo.
+        answer_en: I have some gossip for you.
+        extra_words:
+          - money
+          - question
+          - tomorrow
+      - audio: narinig_mo_ba_ang_balita
+        audio_text: Narinig mo ba ang balita?
+        type: choice
+        prompt: "'Narinig mo ba ang balita?' means..."
+        answer: Did you hear the news?
+        distractors:
+          - Did you read the paper?
+          - Did you call her?
+          - Did you tell them?
+      - type: match
+        pairs:
+          - tl: tsismis
+            en: gossip
+          - tl: balita
+            en: news
+          - tl: narinig
+            en: heard
+          - tl: totoo
+            en: "true"
+      - type: translate
+        prompt_tl: Huwag mong ipagkalat.
+        answer_en: Don't spread it around.
+        extra_words:
+          - buy
+          - tell me
+          - forget
+      - audio: chismosa
+        audio_text: Chismosa.
+        type: choice
+        prompt: "'Chismosa' describes someone who..."
+        answer: Loves to gossip
+        distractors:
+          - Keeps secrets well
+          - Works very hard
+          - Talks very softly
+  - id: tsismis-2-review-06
+    title: They say - Durable recall
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: Which form follows a word ending in a vowel?
+        answer: raw
+        distractors:
+          - daw
+          - naman
+          - lang
+      - audio: hindi_raw_sila_pupunta
+        type: listen
+        answer_tl: Hindi raw sila pupunta
+        extra_words:
+          - oo
+          - bukas
+      - type: translate
+        prompt_tl: Sabi ng kapitbahay namin, lilipat na sila.
+        answer_en: Our neighbor said they're moving out.
+        extra_words:
+          - teacher
+          - staying
+          - yesterday
+      - type: fill_blank
+        sentence: Buntis ___ siya.
+        translation: She's supposedly pregnant.
+        answer: daw
+        options:
+          - daw
+          - ba
+          - na
+      - type: translate
+        prompt_en: They say he has a new job.
+        answer_tl: May bago raw siyang trabaho.
+        extra_words:
+          - luma
+          - wala
+          - ako
+      - audio: aalis_daw_siya
+        audio_text: Aalis daw siya.
+        type: choice
+        prompt: "'Aalis daw siya' means..."
+        answer: They say she's leaving
+        distractors:
+          - She wants to leave
+          - She already left
+          - She can't leave
+      - type: match
+        pairs:
+          - tl: daw
+            en: reportedly
+          - tl: raw
+            en: reportedly after a vowel
+          - tl: sabi
+            en: said
+          - tl: baka
+            en: maybe
+      - type: translate
+        prompt_en: Maybe it's not true.
+        answer_tl: Baka hindi totoo.
+        extra_words:
+          - oo
+          - siya
+          - bukas
+  - id: tsismis-3-review-06
+    title: Reacting - Durable recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Matagal ko na palang alam iyan.
+        answer_en: Turns out I've known that for a while.
+        accept:
+          - It seems I already knew that
+        extra_words:
+          - never
+          - tomorrow
+          - expensive
+      - type: choice
+        prompt: "'Sus' expresses..."
+        answer: Mild disbelief
+        distractors:
+          - Deep sadness
+          - Formal agreement
+          - A polite greeting
+      - audio: ano_ba_yan_nakakahiya
+        type: listen
+        answer_tl: Ano ba yan nakakahiya
+        extra_words:
+          - maganda
+          - siya
+      - type: translate
+        prompt_en: I don't believe that.
+        answer_tl: Hindi ako naniniwala diyan.
+        extra_words:
+          - oo
+          - siya
+          - bukas
+      - type: fill_blank
+        sentence: ___ ako, akala ko masaya sila.
+        translation: I'm surprised, I thought they were happy.
+        answer: Nagulat
+        options:
+          - Nagulat
+          - Natulog
+          - Nagbayad
+      - type: translate
+        prompt_tl: Grabe naman iyon.
+        answer_en: That's too much.
+        accept:
+          - Wow that's a lot
+        extra_words:
+          - small
+          - quiet
+          - tomorrow
+      - type: match
+        pairs:
+          - tl: talaga
+            en: really
+          - tl: grabe
+            en: wow
+          - tl: nakakagulat
+            en: shocking
+          - tl: sus
+            en: oh please
+      - audio: talaga_hindi_ako_makapaniwala
+        audio_text: Talaga? Hindi ako makapaniwala.
+        type: choice
+        prompt: Which shows surprise at gossip?
+        answer: Talaga? Hindi ako makapaniwala
+        distractors:
+          - Alam ko na iyan noon pa
+          - Wala akong oras
+          - Bayaran mo na
+  - id: tsismis-4-review-06
+    title: Hedging - Durable recall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: siguro
+            en: probably
+          - tl: parang
+            en: it seems
+          - tl: sigurado
+            en: certain
+          - tl: haka-haka
+            en: speculation
+      - type: translate
+        prompt_tl: Baka mali lang ang narinig ko.
+        answer_en: Maybe I just heard it wrong.
+        extra_words:
+          - correct
+          - again
+          - expensive
+      - audio: narinig_ko_lang_din_2
+        audio_text: Narinig ko lang din.
+        type: choice
+        prompt: "'Narinig ko lang din' distances you by saying..."
+        answer: I only heard it too
+        distractors:
+          - I saw it myself
+          - I told them first
+          - I asked them directly
+      - audio: narinig_ko_lang_din
+        type: listen
+        answer_tl: Narinig ko lang din
+        extra_words:
+          - nakita
+          - hindi
+      - type: translate
+        prompt_en: That's just speculation.
+        answer_tl: Haka-haka lang iyan.
+        extra_words:
+          - totoo
+          - hindi
+          - siya
+      - type: fill_blank
+        sentence: Hindi ko alam kung ___ iyan.
+        translation: I don't know if that's true.
+        answer: totoo
+        options:
+          - totoo
+          - mahal
+          - malapit
+      - type: translate
+        prompt_tl: Parang may problema sila.
+        answer_en: It seems like they have a problem.
+        extra_words:
+          - money
+          - house
+          - tomorrow
+      - audio: hindi_ako_sigurado
+        audio_text: Hindi ako sigurado.
+        type: choice
+        prompt: "'Hindi ako sigurado' means..."
+        answer: I'm not sure
+        distractors:
+          - I'm certain
+          - I'm late
+          - I'm ready
+  - id: tsismis-5-review-06
+    title: Shutting it down - Durable recall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: tigil
+            en: stop
+          - tl: pakialam
+            en: business
+          - tl: paratang
+            en: accusation
+          - tl: respeto
+            en: respect
+      - audio: tigilan_na_natin_baka_hindi_totoo
+        audio_text: Tigilan na natin, baka hindi totoo.
+        type: choice
+        prompt: Which stops a rumor politely?
+        answer: Tigilan na natin, baka hindi totoo
+        distractors:
+          - Ikwento mo pa
+          - Sino pa ang alam mo?
+          - Sabihin mo sa lahat
+      - type: translate
+        prompt_tl: Kawawa naman siya kung kumalat ito.
+        answer_en: It would be rough on her if this spread.
+        accept:
+          - Poor her if this gets around
+        extra_words:
+          - happy
+          - money
+          - tomorrow
+      - audio: baka_marinig_niya
+        audio_text: Baka marinig niya.
+        type: choice
+        prompt: "'Baka marinig niya' warns that..."
+        answer: She might hear it
+        distractors:
+          - She might come
+          - She might pay
+          - She might forget
+      - audio: hindi_maganda_ang_magtsismis
+        type: listen
+        answer_tl: Hindi maganda ang magtsismis
+        extra_words:
+          - masaya
+          - siya
+      - type: translate
+        prompt_en: Let's ask her directly.
+        answer_tl: Tanungin na lang natin siya nang diretso.
+        extra_words:
+          - huwag
+          - bukas
+          - sila
+      - type: fill_blank
+        sentence: Huwag na nating ___ iyan.
+        translation: Let's not talk about that anymore.
+        answer: pag-usapan
+        options:
+          - pag-usapan
+          - bilhin
+          - kainin
+      - type: translate
+        prompt_tl: Wala tayong pakialam diyan.
+        answer_en: That's not our business.
+        extra_words:
+          - money
+          - work
+          - tomorrow

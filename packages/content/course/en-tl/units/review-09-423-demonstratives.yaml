@@ -1,0 +1,441 @@
+# Generated from 423-demonstratives.yaml. Review pass 9 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: demonstratives-review-09
+title: Ito, iyan and iyon - Review 9
+section: grammar-core
+description: "Review ito, iyan and iyon. Recommended interval: at the mastery checkpoint."
+tip: Answer from memory before using choices or hints. This mastery check pass changes the exercise order
+  between reviews.
+lessons:
+  - id: demonstratives-2-review-09
+    title: With a noun and a linker - Mastery check
+    xp: 10
+    exercises:
+      - audio: maganda_ang_bulaklak_na_ito
+        type: translate
+        prompt_tl: Maganda ang bulaklak na ito.
+        answer_en: This flower is beautiful.
+        extra_words:
+          - ugly
+          - tree
+          - tomorrow
+      - type: fill_blank
+        sentence: ___ damit ang gusto ko.
+        translation: This is the dress I want.
+        answer: Itong
+        options:
+          - Itong
+          - Ito
+          - Iyong
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: I like that shirt of yours.
+        answer_tl: Gusto ko ang damit mong iyan.
+        extra_words:
+          - ito
+          - ng
+          - bahay
+        grading:
+          ng_nang: true
+      - audio: maganda_ang_bulaklak_na_ito
+        type: listen
+        answer_tl: Maganda ang bulaklak na ito
+        extra_words:
+          - pangit
+          - puno
+      - type: choice
+        prompt: Both 'itong libro' and 'ang librong ito' are...
+        answer: correct and equally common
+        distractors:
+          - only the first is correct
+          - only the second is correct
+          - both are wrong
+      - type: fill_blank
+        sentence: Kanino ang bag ___ iyan?
+        translation: Whose bag is that?
+        answer: na
+        options:
+          - na
+          - ng
+          - sa
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: Which is correct?
+        answer: ang bahay na ito
+        distractors:
+          - ang bahay ito
+          - ang ito bahay
+          - ang bahay ng ito
+      - type: match
+        pairs:
+          - tl: itong bahay
+            en: this house (ito first)
+          - tl: ang bahay na ito
+            en: this house (ito last)
+          - tl: iyang libro
+            en: that book of yours
+          - tl: ang libro na iyon
+            en: that book over there
+  - id: demonstratives-1-review-09
+    title: Three distances - Mastery check
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: You are holding a book. You say...
+        answer: Libro ito.
+        distractors:
+          - Libro iyan.
+          - Libro iyon.
+          - Libro doon.
+      - audio: ano_iyan_sa_kamay_mo
+        type: translate
+        prompt_tl: Ano iyan sa kamay mo?
+        answer_en: What is that in your hand?
+        extra_words:
+          - this
+          - foot
+          - tomorrow
+      - type: fill_blank
+        sentence: Magkano ___ bag na hawak mo?
+        translation: How much is that bag you are holding?
+        answer: iyang
+        options:
+          - iyang
+          - itong
+          - iyong
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: That house over there is old.
+        answer_tl: Luma ang bahay na iyon.
+        extra_words:
+          - ang
+          - ito
+          - bago
+        grading:
+          ng_nang: true
+      - audio: ano_iyan_sa_kamay_mo
+        type: listen
+        answer_tl: Ano iyan sa kamay mo
+        extra_words:
+          - ito
+          - paa
+      - type: choice
+        prompt: Which do you use for something across the street from both of you?
+        answer: iyon
+        distractors:
+          - ito
+          - iyan
+          - dito
+      - type: fill_blank
+        sentence: Masarap ___ kape na ito.
+        translation: This coffee is delicious.
+        answer: ang
+        options:
+          - ang
+          - ng
+          - sa
+        grading:
+          ng_nang: true
+      - type: match
+        pairs:
+          - tl: ito
+            en: this (near me)
+          - tl: iyan
+            en: that (near you)
+          - tl: iyon
+            en: that (far from both)
+          - tl: ang mga ito
+            en: these
+  - id: demonstratives-6-review-09
+    title: Shopping and pointing - Mastery check
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: Which asks a vendor to lower the price politely?
+        answer: Pwede po bang tawad?
+        distractors:
+          - Mura po ito.
+          - Mahal ako po.
+          - Tawad ako po ba?
+      - type: fill_blank
+        sentence: Ito na lang po, salamat ___.
+        translation: I will just take this one, thank you.
+        answer: po
+        options:
+          - po
+          - ba
+          - na
+        grading:
+          ng_nang: true
+      - audio: pakita_nga_po_niyan
+        audio_text: Pakita nga po niyan.
+        type: choice
+        prompt: At a stall, you point at something behind the vendor and say...
+        answer: Pakita nga po niyan.
+        distractors:
+          - Pakita nga po nito.
+          - Pakita nga po ako.
+          - Nito po pakita nga.
+      - type: translate
+        prompt_en: How much is this one?
+        answer_tl: Magkano po ito?
+        extra_words:
+          - iyan
+          - ng
+          - bahay
+        grading:
+          ng_nang: true
+      - type: match
+        pairs:
+          - tl: Magkano po ito?
+            en: How much is this?
+          - tl: Meron pa po ba niyan?
+            en: Do you still have that?
+          - tl: Kukunin ko ito.
+            en: I will take this one.
+          - tl: Iyon na lang po.
+            en: I will take that one instead.
+      - type: fill_blank
+        sentence: Kukunin ko na lang ___ isang mas malaki.
+        translation: I will just take that bigger one.
+        answer: iyong
+        options:
+          - iyong
+          - itong
+          - iyang
+        grading:
+          ng_nang: true
+      - audio: mas_mura_iyan_kaysa_dito
+        type: translate
+        prompt_tl: Mas mura iyan kaysa dito.
+        answer_en: That one is cheaper than this one.
+        extra_words:
+          - expensive
+          - tomorrow
+          - market
+      - audio: magkano_po_ito
+        type: listen
+        answer_tl: Magkano po ito
+        extra_words:
+          - iyan
+          - meron
+  - id: demonstratives-5-review-09
+    title: Mixed practice - Mastery check
+    xp: 10
+    exercises:
+      - audio: ang_mga_librong_ito
+        type: listen
+        answer_tl: Ang mga librong ito
+        extra_words:
+          - iyon
+          - tindahan
+      - type: choice
+        prompt: The plural of 'ito' is...
+        answer: ang mga ito
+        distractors:
+          - itos
+          - mga itong
+          - nito lahat
+      - type: fill_blank
+        sentence: Alin ang gusto mo, ito o ___?
+        translation: Which do you want, this or that?
+        answer: iyan
+        options:
+          - iyan
+          - nito
+          - dito
+        grading:
+          ng_nang: true
+      - type: match
+        pairs:
+          - tl: ito / nito / dito
+            en: this / of this / here
+          - tl: iyan / niyan / diyan
+            en: that / of that / there by you
+          - tl: iyon / niyon / doon
+            en: that / of that / over there
+          - tl: ganito / ganyan / ganoon
+            en: like this / like that / like that
+      - type: choice
+        prompt: Which set is consistent?
+        answer: iyan, niyan, diyan
+        distractors:
+          - ito, niyan, doon, iyon, nito, diyan, ito
+          - niyon
+          - diyan
+      - audio: ang_mga_librong_ito_ay_galing_sa_aklatan
+        type: translate
+        prompt_tl: Ang mga librong ito ay galing sa aklatan.
+        answer_en: These books are from the library.
+        extra_words:
+          - store
+          - those
+          - tomorrow
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Kanino ___ payong sa may pinto?
+        translation: Whose umbrella is that by the door?
+        answer: iyang
+        options:
+          - iyang
+          - itong
+          - iyong
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: How much are these?
+        answer_tl: Magkano ang mga ito?
+        extra_words:
+          - iyan
+          - ng
+          - bahay
+        grading:
+          ng_nang: true
+  - id: demonstratives-4-review-09
+    title: Casual short forms - Mastery check
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: It is like that here.
+        answer_tl: Ganyan dito.
+        extra_words:
+          - ito
+          - ng
+          - doon
+        grading:
+          ng_nang: true
+      - audio: ano_ba_yan
+        type: listen
+        answer_tl: Ano ba yan
+        extra_words:
+          - ito
+          - saan
+      - type: choice
+        prompt: "'Ganoon' means..."
+        answer: like that, the far one
+        distractors:
+          - like this
+          - over here
+          - not at all
+      - type: fill_blank
+        sentence: ___ pala ang tamang paraan.
+        translation: So this is the right way.
+        answer: Ganito
+        options:
+          - Ganito
+          - Ganyan
+          - Ganoon
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: In casual speech 'iyan' often becomes...
+        answer: yan
+        distractors:
+          - ito
+          - doon
+          - niyan
+      - type: match
+        pairs:
+          - tl: yan
+            en: casual for iyan
+          - tl: yun
+            en: casual for iyon
+          - tl: to
+            en: casual for ito
+          - tl: ganyan
+            en: like that
+      - audio: ano_ba_yan
+        type: translate
+        prompt_tl: Ano ba yan?
+        answer_en: What on earth is that?
+        extra_words:
+          - this
+          - where
+          - tomorrow
+      - type: fill_blank
+        sentence: Ganito ___ gawin, hindi ganyan.
+        translation: Do it like this, not like that.
+        answer: ang
+        options:
+          - ang
+          - ng
+          - sa
+        grading:
+          ng_nang: true
+  - id: demonstratives-3-review-09
+    title: The ng forms - Mastery check
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Ang kulay ___ ay asul.
+        translation: The color of this is blue.
+        answer: nito
+        options:
+          - nito
+          - ito
+          - dito
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: I do not know the price of that.
+        answer_tl: Hindi ko alam ang presyo niyan.
+        extra_words:
+          - ito
+          - sa
+          - bahay
+        grading:
+          ng_nang: true
+      - audio: magkano_ang_presyo_nito
+        type: listen
+        answer_tl: Magkano ang presyo nito
+        extra_words:
+          - niyan
+          - kulay
+      - type: choice
+        prompt: The ng form of 'ito' is...
+        answer: nito
+        distractors:
+          - dito
+          - ng ito
+          - itong
+      - type: fill_blank
+        sentence: Ang may-ari ___ ay kapitbahay namin.
+        translation: The owner of that one over there is our neighbor.
+        answer: niyon
+        options:
+          - niyon
+          - nito
+          - doon
+        grading:
+          ng_nang: true
+      - type: match
+        pairs:
+          - tl: nito
+            en: of this
+          - tl: niyan
+            en: of that (near you)
+          - tl: niyon
+            en: of that (far)
+          - tl: presyo nito
+            en: the price of this
+      - audio: magkano_ang_presyo_nito
+        audio_text: Magkano ang presyo nito?
+        type: choice
+        prompt: "'Magkano ang presyo nito?' asks..."
+        answer: How much is this?
+        distractors:
+          - Where is this?
+          - Whose is this?
+          - What is this?
+      - audio: ano_ang_lasa_niyan
+        type: translate
+        prompt_tl: Ano ang lasa niyan?
+        answer_en: What does that taste like?
+        extra_words:
+          - color
+          - this
+          - tomorrow

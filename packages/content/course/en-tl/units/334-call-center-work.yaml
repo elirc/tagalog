@@ -1,0 +1,272 @@
+id: call-center-work
+title: Call center work
+section: people-and-work
+description: Talk about BPO life — shifts, accounts, metrics, angry callers and night-shift routines.
+tip: >-
+  BPO workers in Metro Manila speak heavy Taglish, and the shop terms stay in
+  English: account, queue, metrics, sked. What stays Tagalog is the frame:
+  "Ang hirap ng account ko ngayon." = My account is really hard right now. Note
+  "Ang hirap ng ..." — this "ang + adjective" pattern is the everyday way to say
+  "how hard ... is".
+lessons:
+  - id: call-center-work-1
+    title: On the floor
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: tawag, en: call }
+          - { tl: kostumer, en: customer }
+          - { tl: ahente, en: agent }
+          - { tl: account, en: account }
+      - type: choice
+        prompt: "'Ahente' means..."
+        answer: Agent
+        distractors: [Manager, Client, Trainer]
+        audio: ahente
+        audio_text: Ahente.
+      - type: choice
+        prompt: "'Call center agent ako' means..."
+        answer: I'm a call center agent
+        distractors: [I called the call center, I train agents, I quit the call center]
+        audio: call_center_agent_ako
+        audio_text: Call center agent ako.
+      - type: translate
+        prompt_tl: Marami akong tawag ngayon.
+        answer_en: I have a lot of calls today.
+        extra_words: [few, meetings, tomorrow]
+      - type: fill_blank
+        sentence: "Bago ang ___ ko ngayong buwan."
+        translation: "My account is new this month."
+        answer: account
+        options: [account, bahay, kotse]
+      - type: listen
+        audio: call_center_agent_ako
+        answer_tl: Call center agent ako
+        extra_words: [guro, wala]
+      - type: choice
+        prompt: "'Kostumer' means..."
+        answer: Customer
+        distractors: [Coworker, Supervisor, Trainee]
+        audio: kostumer
+        audio_text: Kostumer.
+      - type: translate
+        prompt_en: I work in a BPO in Makati.
+        answer_tl: Nagtatrabaho ako sa BPO sa Makati.
+        extra_words: [bahay, ayoko, tawag]
+  - id: call-center-work-2
+    title: Shifts and schedules
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: gabi, en: night }
+          - { tl: pahinga, en: break }
+          - { tl: sked, en: schedule }
+          - { tl: sundo, en: shuttle pickup }
+      - type: choice
+        prompt: "'Graveyard shift ako' means..."
+        answer: I'm on the overnight shift
+        distractors: [I'm on the morning shift, I'm on leave, I'm on training]
+        audio: graveyard_shift_ako
+        audio_text: Graveyard shift ako.
+      - type: translate
+        prompt_en: My shift ends at six in the morning.
+        answer_tl: Natatapos ang shift ko nang alas-sais ng umaga.
+        extra_words: [gabi, nagsisimula, wala]
+      - type: fill_blank
+        sentence: "Labinlimang minuto lang ang ___ namin."
+        translation: "Our break is only fifteen minutes."
+        answer: pahinga
+        options: [pahinga, tawag, sahod]
+      - type: translate
+        prompt_tl: Iba ang sked ko sa susunod na linggo.
+        answer_en: My schedule is different next week.
+        extra_words: [same, month, break]
+      - type: listen
+        audio: graveyard_shift_ako
+        answer_tl: Graveyard shift ako
+        extra_words: [umaga, wala]
+      - type: choice
+        prompt: "'May sundo ba mamaya?' means..."
+        answer: Is there a shuttle later?
+        distractors: [Is there overtime later?, Is there a meeting later?, Is there food later?]
+        audio: may_sundo_ba_mamaya
+        audio_text: May sundo ba mamaya?
+      - type: translate
+        prompt_en: I sleep in the daytime.
+        answer_tl: Sa araw ako natutulog.
+        extra_words: [gabi, wala, tawag]
+  - id: call-center-work-3
+    title: Handling a call
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: reklamo, en: complaint }
+          - { tl: hold, en: hold }
+          - { tl: ilipat, en: to transfer }
+          - { tl: tulong, en: help }
+      - type: choice
+        prompt: "Which is the polite opener to a caller?"
+        answer: "Magandang gabi po, ano po ang maitutulong ko?"
+        distractors: ["Bakit ka tumawag?", "Wala akong alam diyan.", "Tapos na ang shift ko."]
+        audio: magandang_gabi_po_ano_po_ang_maitutulong_ko
+        audio_text: "Magandang gabi po, ano po ang maitutulong ko?"
+      - type: translate
+        prompt_en: Please stay on the line.
+        answer_tl: Manatili po kayo sa linya.
+        extra_words: [umalis, bukas, tawag]
+      - type: fill_blank
+        sentence: "Ilalipat ko po kayo sa aking ___."
+        translation: "I'll transfer you to my supervisor."
+        answer: superbisor
+        options: [superbisor, kostumer, kaibigan]
+      - type: translate
+        prompt_tl: Pasensya na po sa abala.
+        answer_en: Sorry for the inconvenience.
+        accept: ["I'm sorry for the trouble"]
+        extra_words: [thanks, hold, call]
+      - type: listen
+        audio: manatili_po_kayo_sa_linya
+        answer_tl: Manatili po kayo sa linya
+        extra_words: [umalis, bukas]
+      - type: choice
+        prompt: "'Naiintindihan ko po ang inyong reklamo' means..."
+        answer: I understand your complaint
+        distractors: [I refuse your complaint, I will file a complaint, I did not hear you]
+        audio: naiintindihan_ko_po_ang_inyong_reklamo
+        audio_text: Naiintindihan ko po ang inyong reklamo.
+      - type: translate
+        prompt_en: I'll check your account now.
+        answer_tl: Titingnan ko po ang account ninyo ngayon.
+        extra_words: [bukas, ayoko, sahod]
+  - id: call-center-work-4
+    title: Angry callers
+    xp: 15
+    exercises:
+      - type: match
+        pairs:
+          - { tl: galit, en: angry }
+          - { tl: sigaw, en: shout }
+          - { tl: kalma, en: calm }
+          - { tl: paumanhin, en: apology }
+      - type: choice
+        prompt: "'Galit na galit ang kostumer' means..."
+        answer: The customer is furious
+        distractors: [The customer is confused, The customer is happy, The customer hung up]
+        audio: galit_na_galit_ang_kostumer
+        audio_text: Galit na galit ang kostumer.
+      - type: translate
+        prompt_en: Please calm down, sir.
+        answer_tl: Kumalma po kayo, sir.
+        extra_words: [sumigaw, bukas, tawag]
+      - type: fill_blank
+        sentence: "___ po kami sa nangyari."
+        translation: "We apologize for what happened."
+        answer: Humihingi ng paumanhin
+        options: [Humihingi ng paumanhin, Nagpapasalamat, Nagtatanong]
+      - type: translate
+        prompt_tl: Sinigawan ako ng kostumer kagabi.
+        answer_en: A customer shouted at me last night.
+        extra_words: [thanked, manager, tomorrow]
+      - type: listen
+        audio: kumalma_po_kayo
+        answer_tl: Kumalma po kayo
+        extra_words: [sumigaw, bukas]
+      - type: choice
+        prompt: "Which promises a fix?"
+        answer: Aayusin po namin ito agad
+        distractors: [Wala po kaming magagawa, Tawag po kayo bukas, Hindi po namin problema iyan]
+        audio: aayusin_po_namin_ito_agad
+        audio_text: Aayusin po namin ito agad.
+      - type: translate
+        prompt_en: I stayed calm the whole time.
+        answer_tl: Kalmado ako sa buong tawag.
+        extra_words: [galit, ayoko, bukas]
+  - id: call-center-work-5
+    title: Metrics and pressure
+    xp: 15
+    exercises:
+      - type: match
+        pairs:
+          - { tl: puntos, en: score }
+          - { tl: pila, en: queue }
+          - { tl: bonus, en: bonus }
+          - { tl: presyur, en: pressure }
+      - type: choice
+        prompt: "'Mahaba ang pila ng tawag' means..."
+        answer: The call queue is long
+        distractors: [The call was long, The line is busy, The shift is long]
+        audio: mahaba_ang_pila_ng_tawag
+        audio_text: Mahaba ang pila ng tawag.
+      - type: translate
+        prompt_en: My score went up this month.
+        answer_tl: Tumaas ang puntos ko ngayong buwan.
+        extra_words: [bumaba, kahapon, tawag]
+      - type: fill_blank
+        sentence: "May ___ kami kapag maganda ang metrics."
+        translation: "We get a bonus when the metrics are good."
+        answer: bonus
+        options: [bonus, pila, reklamo]
+      - type: translate
+        prompt_tl: Ang laki ng presyur sa amin.
+        answer_en: The pressure on us is huge.
+        extra_words: [small, salary, queue]
+      - type: listen
+        audio: tumaas_ang_puntos_ko
+        answer_tl: Tumaas ang puntos ko
+        extra_words: [bumaba, wala]
+      - type: choice
+        prompt: "'Bumaba ang rating ko' means..."
+        answer: My rating went down
+        distractors: [My rating went up, My rating is fixed, I lost my rating]
+        audio: bumaba_ang_rating_ko
+        audio_text: Bumaba ang rating ko.
+      - type: translate
+        prompt_en: I need to answer more calls.
+        answer_tl: Kailangan kong sumagot ng mas maraming tawag.
+        extra_words: [konti, ayoko, gabi]
+  - id: call-center-work-6
+    title: After the shift
+    xp: 15
+    exercises:
+      - type: choice
+        prompt: "Which is a natural end-of-shift line to a teammate?"
+        answer: "Uwi na tayo, ang haba ng gabi."
+        distractors: ["Pasok pa tayo, umaga pa.", "Wala akong tawag ngayon.", "Bagong account ito."]
+        audio: uwi_na_tayo_ang_haba_ng_gabi
+        audio_text: "Uwi na tayo, ang haba ng gabi."
+      - type: match
+        pairs:
+          - { tl: almusal, en: breakfast }
+          - { tl: puyat, en: sleep-deprived }
+          - { tl: kape, en: coffee }
+          - { tl: uwi, en: going home }
+      - type: translate
+        prompt_en: I'm sleep-deprived again.
+        answer_tl: Puyat na naman ako.
+        extra_words: [ayoko, gabi, tawag]
+      - type: translate
+        prompt_tl: Kumain tayo ng almusal bago umuwi.
+        answer_en: Let's eat breakfast before going home.
+        extra_words: [dinner, work, after]
+      - type: fill_blank
+        sentence: "Kailangan ko ng ___ para gumising."
+        translation: "I need coffee to wake up."
+        answer: kape
+        options: [kape, tubig, kanin]
+      - type: listen
+        audio: puyat_na_naman_ako
+        answer_tl: Puyat na naman ako
+        extra_words: [masaya, gabi]
+      - type: choice
+        prompt: "'Matutulog na ako pagdating sa bahay' means..."
+        answer: I'll sleep as soon as I get home
+        distractors: [I'll cook when I get home, I'll work when I get home, I'll go out when I get home]
+        audio: matutulog_na_ako_pagdating_sa_bahay
+        audio_text: Matutulog na ako pagdating sa bahay.
+      - type: translate
+        prompt_en: See you tonight at the same shift.
+        answer_tl: Kita tayo mamayang gabi sa parehong shift.
+        extra_words: [kahapon, ayoko, iba]

@@ -1,0 +1,616 @@
+# Generated from 503-folklore-myths.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: folklore-myths-review-01
+title: Folklore & myths - Review 1
+section: culture-and-media
+description: "Review folklore & myths. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: folklore-myths-1-review-01
+    title: Mga nilalang - Recognition
+    xp: 10
+    exercises:
+      - audio: nilalang
+        audio_text: nilalang
+        hint: From "lalang", to create — a nilalang is a created thing.
+        type: choice
+        prompt: "'Nilalang' means..."
+        answer: A creature / being
+        distractors:
+          - A village
+          - A storyteller
+          - A superstition
+      - audio: aswang_daw_ang_kapitbahay_namin
+        hint: '"daw/raw" = so they say — the speaker is only reporting.'
+        type: translate
+        prompt_tl: Aswang daw ang kapitbahay namin.
+        answer_en: They say our neighbor is an aswang.
+        accept:
+          - Our neighbor is supposedly an aswang
+          - They say that our neighbor is an aswang
+        extra_words:
+          - tree
+          - giant
+          - believes
+      - type: fill_blank
+        sentence: May ___ daw sa lumang puno sa likod ng bahay.
+        translation: They say there's a kapre in the old tree behind the house.
+        answer: kapre
+        options:
+          - kapre
+          - duwende
+          - diwata
+      - type: translate
+        prompt_en: The tikbalang lives in the forest.
+        answer_tl: Sa gubat nakatira ang tikbalang.
+        accept:
+          - Nakatira ang tikbalang sa gubat
+          - Nakatira sa gubat ang tikbalang
+        extra_words:
+          - dagat
+          - aswang
+          - bundok
+      - audio: nilalang
+        type: listen
+        answer_tl: nilalang
+        extra_words:
+          - alamat
+          - kuwento
+      - audio: duwende
+        audio_text: duwende
+        type: choice
+        prompt: A small, easily offended being that lives in an anthill is a...
+        answer: duwende
+        distractors:
+          - tikbalang
+          - kapre
+          - multo
+      - audio: takot_ang_mga_bata_sa_aswang
+        type: fill_blank
+        sentence: Takot ang mga bata sa ___ na gumagala tuwing gabi.
+        translation: The children are afraid of the aswang that roams at night.
+        answer: aswang
+        options:
+          - aswang
+          - duwende
+          - diwata
+      - type: match
+        pairs:
+          - tl: aswang
+            en: shapeshifting monster
+          - tl: tikbalang
+            en: horse-headed creature
+          - tl: kapre
+            en: giant tree-dwelling smoker
+  - id: folklore-myths-2-review-01
+    title: Diwata at engkanto - Recognition
+    xp: 10
+    exercises:
+      - audio: may_diwata_raw_na_nagbabantay_sa_ilog
+        hint: After the vowel of "raw" you still get "na" as the linker before a verb.
+        type: translate
+        prompt_en: They say a diwata guards the river.
+        answer_tl: May diwata raw na nagbabantay sa ilog.
+        extra_words:
+          - gubat
+          - aswang
+          - kumakain
+      - audio: tabi_tabi_po
+        audio_text: Tabi-tabi po.
+        hint: A courtesy so you don't offend an engkanto you cannot see.
+        type: choice
+        prompt: Someone passing an anthill murmurs 'Tabi-tabi po.' This means...
+        answer: Excuse me, please step aside (to unseen spirits)
+        distractors:
+          - Good evening, sir
+          - Please help me
+          - I don't believe in you
+      - type: fill_blank
+        sentence: Bago dumaan sa ___, sabihin mong tabi-tabi po.
+        translation: Before passing the anthill, say tabi-tabi po.
+        answer: punso
+        options:
+          - punso
+          - gubat
+          - ilog
+      - audio: hindi_ako_naniniwala_sa_engkanto
+        type: translate
+        prompt_tl: Hindi ako naniniwala sa engkanto, pero magalang pa rin ako.
+        answer_en: I don't believe in enchanted spirits, but I'm still respectful.
+        accept:
+          - I don't believe in engkanto, but I am still respectful
+          - I do not believe in enchanted spirits but I am still polite
+        extra_words:
+          - afraid
+          - forest
+          - story
+      - audio: tabi_tabi_po
+        type: listen
+        answer_tl: Tabi-tabi po
+        accept:
+          - Tabi tabi po
+          - Tabi-tabi po.
+        extra_words:
+          - salamat
+          - diwata
+        grading:
+          hyphens: true
+      - audio: naniniwala_ka_ba_sa_multo
+        type: fill_blank
+        sentence: ___ ka ba sa multo?
+        translation: Do you believe in ghosts?
+        answer: Naniniwala
+        options:
+          - Naniniwala
+          - Nagkukuwento
+          - Natatakot
+      - audio: diwata
+        audio_text: diwata
+        type: choice
+        prompt: A 'diwata' is...
+        answer: A nature goddess or fairy
+        distractors:
+          - A ghost of an ancestor
+          - A village elder
+          - A cursed object
+      - type: match
+        pairs:
+          - tl: engkanto
+            en: enchanted spirit
+          - tl: punso
+            en: anthill mound
+          - tl: multo
+            en: ghost
+  - id: folklore-myths-3-review-01
+    title: Ang alamat - Recognition
+    xp: 10
+    exercises:
+      - audio: ito_ang_alamat_ng_pinya
+        type: fill_blank
+        sentence: Ito ang ___ ng pinya.
+        translation: This is the legend of the pineapple.
+        answer: alamat
+        options:
+          - alamat
+          - kuwento
+          - paniniwala
+      - hint: In this focus the doer takes "ng" and the one acted on takes "ang".
+        type: translate
+        prompt_en: The mother cursed her child.
+        answer_tl: Isinumpa ng ina ang kanyang anak.
+        extra_words:
+          - tinawag
+          - ama
+          - bahay
+        grading:
+          ng_nang: true
+      - audio: noong_unang_panahon
+        type: listen
+        answer_tl: Noong unang panahon
+        extra_words:
+          - alamat
+          - kuwento
+      - audio: kaya_raw_maraming_mata_ang_pinya
+        audio_text: Kaya raw maraming mata ang pinya.
+        hint: '"kaya" closes a legend: that is why things are the way they are.'
+        type: choice
+        prompt: "'Kaya raw maraming mata ang pinya' means..."
+        answer: That's supposedly why the pineapple has many eyes
+        distractors:
+          - The pineapple can see everything
+          - They say pineapples are expensive
+          - The child ate many pineapples
+      - type: fill_blank
+        sentence: ___ raw hindi na siya bumalik sa nayon.
+        translation: That's why, they say, he never returned to the village.
+        answer: Kaya
+        options:
+          - Kaya
+          - Kasi
+          - Kung
+      - type: match
+        pairs:
+          - tl: alamat
+            en: legend
+          - tl: kuwento
+            en: story
+          - tl: paniniwala
+            en: belief
+      - audio: noong_unang_panahon
+        audio_text: Noong unang panahon...
+        hint: Literally "in the first time" — once upon a time.
+        type: choice
+        prompt: A common opening for a Filipino folktale is...
+        answer: Noong unang panahon
+        distractors:
+          - Kaya pala
+          - Sa tingin ko
+          - Pagkatapos noon
+      - audio: noong_unang_panahon_may_isang_batang_tamad
+        type: translate
+        prompt_tl: Noong unang panahon, may isang batang tamad na nagngangalang Pina.
+        answer_en: Once upon a time, there was a lazy child named Pina.
+        accept:
+          - Long ago there was a lazy child named Pina
+        extra_words:
+          - rich
+          - mother
+          - forest
+  - id: folklore-myths-4-review-01
+    title: Mga pamahiin - Recognition
+    xp: 10
+    exercises:
+      - hint: '"raw" reports what someone else said, even mid-sentence.'
+        type: fill_blank
+        sentence: Pamahiin lang iyan, pero sinusunod pa rin ___ ni Lola.
+        translation: That's just a superstition, but Lola still follows it.
+        answer: raw
+        options:
+          - raw
+          - ba
+          - na
+      - type: translate
+        prompt_tl: Maraming pamahiin ang sinusunod ng pamilya namin tuwing Bagong Taon.
+        answer_en: Our family follows many superstitions every New Year.
+        accept:
+          - My family follows a lot of superstitions every New Year
+        extra_words:
+          - legend
+          - forbidden
+          - ghost
+        grading:
+          ng_nang: true
+      - audio: pamahiin
+        type: listen
+        answer_tl: pamahiin
+        extra_words:
+          - sumpa
+          - alamat
+      - type: fill_blank
+        sentence: ___ daw ang bata kaya siya sinuob.
+        translation: They say the child got usog, so they gave her a traditional smoke treatment.
+        answer: Nausog
+        options:
+          - Nausog
+          - Nasumpa
+          - Natakot
+      - audio: pamahiin
+        audio_text: pamahiin
+        type: choice
+        prompt: "'Pamahiin' means..."
+        answer: Superstition
+        distractors:
+          - Legend
+          - Prayer
+          - Warning sign
+      - type: match
+        pairs:
+          - tl: usog
+            en: illness from a stranger's greeting
+          - tl: sumpa
+            en: curse
+          - tl: bawal
+            en: forbidden
+      - type: translate
+        prompt_en: Don't sing in front of the stove.
+        answer_tl: Bawal kumanta sa harap ng kalan.
+        extra_words:
+          - gabi
+          - matulog
+          - mesa
+        grading:
+          ng_nang: true
+      - audio: bawal_maglinis_ng_gabi
+        audio_text: Bawal maglinis ng gabi.
+        hint: '"bawal" + verb = it is not allowed, no pronoun needed.'
+        type: choice
+        prompt: Your lola says 'Bawal maglinis ng gabi.' She is telling you...
+        answer: You must not clean at night
+        distractors:
+          - You should clean at night
+          - The house is clean already
+          - Cleaning at night is tiring
+  - id: folklore-myths-5-review-01
+    title: Pagkukuwento - Recognition
+    xp: 10
+    exercises:
+      - audio: tapos_bigla
+        type: listen
+        answer_tl: tapos bigla
+        extra_words:
+          - pagkatapos
+          - kaya
+      - audio: tapos
+        audio_text: Tapos?
+        type: choice
+        prompt: Your friend pauses and says 'Tapos?' They want...
+        answer: You to continue the story
+        distractors:
+          - You to stop talking
+          - To tell their own story
+          - To know the time
+      - audio: pagkatapos_noon_hindi_na_kami_bumalik
+        type: fill_blank
+        sentence: ___ noon, hindi na kami bumalik sa lumang bahay.
+        translation: After that, we never went back to the old house.
+        answer: Pagkatapos
+        options:
+          - Pagkatapos
+          - Bago
+          - Habang
+      - type: match
+        pairs:
+          - tl: nagkukuwento
+            en: is telling a story
+          - tl: bigla
+            en: suddenly
+          - tl: pagkatapos
+            en: afterwards
+      - audio: tapos_bigla
+        audio_text: tapos bigla
+        type: choice
+        prompt: "Which word pushes a ghost story forward: 'and then suddenly'?"
+        answer: tapos bigla
+        distractors:
+          - kaya raw
+          - noong una
+          - sa tingin ko
+      - audio: naglalakad_kami_sa_palayan_nang_bigla
+        hint: '"nang" joins the two clauses here — not "ng".'
+        type: translate
+        prompt_tl: Naglalakad kami sa palayan nang bigla kaming may narinig.
+        answer_en: We were walking in the rice field when we suddenly heard something.
+        accept:
+          - We were walking through the rice fields when suddenly we heard something
+        extra_words:
+          - forest
+          - saw
+          - tomorrow
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Tumakbo kami pauwi, ___ hindi na kami lumingon.
+        translation: We ran home, and then we didn't look back anymore.
+        answer: tapos
+        options:
+          - tapos
+          - kasi
+          - kung
+      - hint: '"Bigla" marks an abrupt or unexpected event.'
+        type: translate
+        prompt_en: Suddenly the light went out.
+        answer_tl: Bigla na lang namatay ang ilaw.
+        accept:
+          - Biglang namatay ang ilaw
+        extra_words:
+          - umaga
+          - bahay
+          - tumakbo
+  - id: folklore-myths-6-review-01
+    title: Si Malakas at si Maganda - Recognition
+    xp: 10
+    exercises:
+      - audio: malakas_at_maganda
+        type: listen
+        answer_tl: Malakas at Maganda
+        extra_words:
+          - kawayan
+          - langit
+      - type: fill_blank
+        sentence: ___ sa alamat, dito nagsimula ang lahat.
+        translation: According to the legend, everything began here.
+        answer: Ayon
+        options:
+          - Ayon
+          - Dahil
+          - Habang
+      - audio: isang_kawayan
+        audio_text: isang kawayan
+        hint: kawayan = bamboo; a bird pecked it open.
+        type: choice
+        prompt: In one well-known creation-story retelling, the first man and woman came out of...
+        answer: isang kawayan
+        distractors:
+          - isang bato
+          - isang ulap
+          - isang ilog
+      - type: match
+        pairs:
+          - tl: kawayan
+            en: bamboo
+          - tl: ibon
+            en: bird
+          - tl: langit
+            en: sky
+      - type: translate
+        prompt_en: The first man was named Malakas.
+        answer_tl: Malakas ang pangalan ng unang lalaki.
+        accept:
+          - Ang pangalan ng unang lalaki ay Malakas
+        extra_words:
+          - babae
+          - Maganda
+          - ibon
+        grading:
+          ng_nang: true
+      - audio: malakas_at_maganda
+        audio_text: Malakas at Maganda
+        type: choice
+        prompt: "'Malakas at Maganda' translates as..."
+        answer: Strong and Beautiful
+        distractors:
+          - Sky and Sea
+          - First and Last
+          - Brother and Sister
+      - audio: tinuka_ng_ibon_ang_kawayan
+        type: fill_blank
+        sentence: Tinuka ng ___ ang kawayan hanggang mabuka ito.
+        translation: The bird pecked the bamboo until it split open.
+        answer: ibon
+        options:
+          - ibon
+          - isda
+          - ahas
+      - audio: ayon_sa_alamat_galit_ang_langit_at_ang
+        hint: '"ayon sa" = according to.'
+        type: translate
+        prompt_tl: Ayon sa alamat, galit ang langit at ang dagat noon.
+        answer_en: According to the legend, the sky and the sea were angry back then.
+        accept:
+          - According to the legend, the sky and sea were angry then
+        extra_words:
+          - bird
+          - bamboo
+          - village
+  - id: folklore-myths-7-review-01
+    title: Kuwentong-bayan ngayon - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Sa ___ namin, may isang lumang balete na iniuugnay sa mga kuwento.
+        translation: In our village, an old balete tree is associated with local stories.
+        answer: nayon
+        options:
+          - nayon
+          - lungsod
+          - dagat
+      - type: match
+        pairs:
+          - tl: kuwentong-bayan
+            en: folk tale
+          - tl: nayon
+            en: village
+          - tl: gumagala
+            en: roaming around
+      - audio: kuwentong_bayan
+        audio_text: kuwentong-bayan
+        type: choice
+        prompt: "'Kuwentong-bayan' means..."
+        answer: Folktale or community story
+        distractors:
+          - Story of the night
+          - Long story
+          - Children's story
+      - audio: sa_probinsya_buhay_pa_rin_ang_mga_kuwentong_bayan
+        type: translate
+        prompt_tl: Sa probinsya, buhay pa rin ang mga kuwentong-bayan.
+        answer_en: In the province, folk tales are still alive.
+        accept:
+          - Folk tales are still alive in the province
+        extra_words:
+          - city
+          - dead
+          - children
+      - type: fill_blank
+        sentence: Sinasabi ng matatanda na ___ pa rin ang aswang tuwing gabi.
+        translation: The old folks say the aswang still roams at night.
+        answer: gumagala
+        options:
+          - gumagala
+          - natutulog
+          - nagluluto
+        grading:
+          ng_nang: true
+      - hint: '"ikinuwento" puts the story itself in focus.'
+        type: translate
+        prompt_en: My grandmother told that story to us.
+        answer_tl: Ikinuwento sa amin ni Lola ang kuwentong iyon.
+        accept:
+          - Ikinuwento ni Lola sa amin ang kuwentong iyon
+        extra_words:
+          - narinig
+          - bata
+          - gabi
+      - audio: kuwentong_bayan
+        type: listen
+        answer_tl: kuwentong-bayan
+        accept:
+          - kuwentong bayan
+        extra_words:
+          - alamat
+          - nayon
+        grading:
+          hyphens: true
+      - audio: kuwento_lang_iyan
+        audio_text: Kuwento lang iyan.
+        type: choice
+        prompt: "A friend from the city says 'Kuwento lang iyan.' They mean:"
+        answer: That's just a story
+        distractors:
+          - Tell me the story
+          - That story is scary
+          - I believe that story
+  - id: folklore-myths-8-review-01
+    title: Buong kuwento - Recognition
+    xp: 15
+    exercises:
+      - audio: noong_unang_panahon_may_isang_mangingisda
+        audio_text: Noong unang panahon, may isang mangingisda...
+        type: choice
+        prompt: Which opening belongs to a legend, not to gossip?
+        answer: Noong unang panahon, may isang mangingisda...
+        distractors:
+          - Alam mo ba ang balita kahapon?
+          - Sa tingin ko, mali siya.
+          - Pwede ba tayong mag-usap?
+      - type: match
+        pairs:
+          - tl: noong unang panahon
+            en: once upon a time
+          - tl: kaya raw
+            en: that's supposedly why
+          - tl: ayon sa alamat
+            en: according to the legend
+      - audio: bigla_raw_nawala_ang_bata_sa_gubat
+        type: translate
+        prompt_tl: Bigla raw nawala ang bata sa gubat, at hindi na siya nakita muli.
+        answer_en: They say the child suddenly disappeared in the forest, and was never seen again.
+        accept:
+          - They say the child suddenly vanished in the forest and was never seen again
+        extra_words:
+          - village
+          - morning
+          - laughed
+      - type: fill_blank
+        sentence: Noong unang panahon, may isang diwatang naninirahan sa ___.
+        translation: Once upon a time, there was a diwata living on the mountain.
+        answer: bundok
+        options:
+          - bundok
+          - palengke
+          - opisina
+      - type: translate
+        prompt_en: That's why, they say, the mountain is sacred.
+        answer_tl: Kaya raw sagrado ang bundok.
+        extra_words:
+          - alamat
+          - ilog
+          - hindi
+      - audio: ayon_sa_alamat_galit_ang_langit_at_ang_dagat
+        type: listen
+        answer_tl: Ayon sa alamat, galit ang langit at ang dagat
+        accept:
+          - Ayon sa alamat galit ang langit at ang dagat
+        extra_words:
+          - kaya
+          - noon
+      - audio: at_iyon_daw_ang_pinagmulan_ng_lahat
+        audio_text: At iyon daw ang pinagmulan ng lahat.
+        hint: pinagmulan = origin, where something came from.
+        type: choice
+        prompt: You've finished retelling a legend. How do you close it?
+        answer: At iyon daw ang pinagmulan ng lahat.
+        distractors:
+          - Noong unang panahon, may isang hari.
+          - Tapos bigla siyang nawala.
+          - Naniniwala ka ba sa multo?
+      - audio: hanggang_ngayon_may_mga_taong_naniniwala_pa_rin
+        type: fill_blank
+        sentence: Hanggang ngayon, may mga taong ___ pa rin sa mga kuwentong ito.
+        translation: Even now, there are people who still believe in these stories.
+        answer: naniniwala
+        options:
+          - naniniwala
+          - natatakot
+          - nagkukuwento

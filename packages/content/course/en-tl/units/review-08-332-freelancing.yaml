@@ -1,0 +1,419 @@
+# Generated from 332-freelancing.yaml. Review pass 8 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: freelancing-review-08
+title: Freelancing - Review 8
+section: people-and-work
+description: "Review freelancing. Recommended interval: three months later."
+tip: Answer from memory before using choices or hints. This long-term retention pass changes the exercise
+  order between reviews.
+lessons:
+  - id: freelancing-2-review-08
+    title: Quoting a rate - Long-term retention
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: presyo
+            en: price
+          - tl: kada oras
+            en: per hour
+          - tl: singil
+            en: charge
+          - tl: bayad
+            en: fee
+      - type: translate
+        prompt_en: That is my final price.
+        answer_tl: Iyon na ang huling presyo ko.
+        extra_words:
+          - una
+          - wala
+          - bukas
+      - audio: fixed_na_ang_presyo
+        audio_text: Fixed na ang presyo.
+        type: choice
+        prompt: How do you say the price is fixed?
+        answer: Fixed na ang presyo
+        distractors:
+          - Mababa ang presyo
+          - Wala pang presyo
+          - Mataas ang presyo
+      - audio: magkano_ang_singil_mo
+        type: listen
+        answer_tl: Magkano ang singil mo
+        extra_words:
+          - saan
+          - kailan
+      - type: translate
+        prompt_tl: Pwede pa bang tumawad?
+        answer_en: Can the price still be lowered?
+        accept:
+          - Can I still haggle?
+        extra_words:
+          - pay
+          - faster
+          - client
+      - type: fill_blank
+        sentence: Tatlong libo ___ proyekto ang bayad.
+        translation: The fee is three thousand per project.
+        answer: kada
+        options:
+          - kada
+          - wala
+          - tuwing
+      - type: translate
+        prompt_en: I charge five hundred per hour.
+        answer_tl: Limang daan kada oras ang singil ko.
+        extra_words:
+          - libo
+          - araw
+          - wala
+      - audio: magkano_ang_singil_mo
+        audio_text: Magkano ang singil mo?
+        type: choice
+        prompt: "'Magkano ang singil mo?' means..."
+        answer: How much do you charge?
+        distractors:
+          - When do you finish?
+          - Who is your client?
+          - Where do you work?
+  - id: freelancing-3-review-08
+    title: Scope and deadlines - Long-term retention
+    xp: 10
+    exercises:
+      - audio: ilang_rebisyon_ang_kasama
+        audio_text: Ilang rebisyon ang kasama?
+        type: choice
+        prompt: "'Ilang rebisyon ang kasama?' means..."
+        answer: How many revisions are included?
+        distractors:
+          - How many hours are included?
+          - How many clients do you have?
+          - How many days will it take?
+      - type: match
+        pairs:
+          - tl: saklaw
+            en: scope
+          - tl: pasahan
+            en: submission
+          - tl: rebisyon
+            en: revision
+          - tl: aprubado
+            en: approved
+      - type: translate
+        prompt_en: I will send it on Friday.
+        answer_tl: Ipapadala ko ito sa Biyernes.
+        extra_words:
+          - kahapon
+          - ayoko
+          - presyo
+      - audio: may_dagdag_na_bayad_po_sa_labas_ng_saklaw
+        audio_text: May dagdag na bayad po sa labas ng saklaw.
+        type: choice
+        prompt: Which asks for extra pay for extra work?
+        answer: May dagdag na bayad po sa labas ng saklaw
+        distractors:
+          - Libre po ang lahat
+          - Wala po akong singil
+          - Tapos na po ang trabaho
+      - audio: dalawang_rebisyon_ang_kasama
+        type: listen
+        answer_tl: Dalawang rebisyon ang kasama
+        extra_words:
+          - tatlo
+          - wala
+      - type: translate
+        prompt_tl: Aprubado na ang disenyo.
+        answer_en: The design is approved already.
+        accept:
+          - The design has been approved
+        extra_words:
+          - rejected
+          - price
+          - client
+      - type: fill_blank
+        sentence: Sa Lunes ang ___ ng unang draft.
+        translation: The submission of the first draft is on Monday.
+        answer: pasahan
+        options:
+          - pasahan
+          - presyo
+          - kliyente
+      - type: translate
+        prompt_en: Two revisions are included.
+        answer_tl: Dalawang rebisyon ang kasama.
+        extra_words:
+          - tatlo
+          - wala
+          - presyo
+  - id: freelancing-4-review-08
+    title: Getting paid - Long-term retention
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_en: I need fifty percent up front.
+        answer_tl: Kailangan ko ng singkwenta porsyento na paunang bayad.
+        extra_words:
+          - wala
+          - bukas
+          - kliyente
+      - audio: paunang_bayad
+        audio_text: Paunang bayad.
+        type: choice
+        prompt: "'Paunang bayad' means..."
+        answer: Down payment
+        distractors:
+          - Final payment
+          - Late fee
+          - Refund
+      - type: match
+        pairs:
+          - tl: paunang bayad
+            en: down payment
+          - tl: invoice
+            en: invoice
+          - tl: bangko
+            en: bank
+          - tl: naipadala
+            en: was sent
+      - type: translate
+        prompt_en: The payment has not arrived yet.
+        answer_tl: Hindi pa dumarating ang bayad.
+        extra_words:
+          - maaga
+          - kliyente
+          - ayoko
+      - audio: sir_follow_up_lang_po_sa_bayad
+        audio_text: Sir, follow up lang po sa bayad.
+        type: choice
+        prompt: How do you politely follow up on a late payment?
+        answer: Sir, follow up lang po sa bayad.
+        distractors:
+          - Sir, bayaran mo na ako ngayon.
+          - Sir, ayoko na sa inyo.
+          - Sir, wala akong pakialam.
+      - audio: naipadala_ko_na_ang_bayad
+        type: listen
+        answer_tl: Naipadala ko na ang bayad
+        extra_words:
+          - bukas
+          - kliyente
+      - type: translate
+        prompt_tl: Naipadala ko na ang bayad kahapon.
+        answer_en: I already sent the payment yesterday.
+        extra_words:
+          - tomorrow
+          - project
+          - refuse
+      - type: fill_blank
+        sentence: Padadalhan ko po kayo ng ___ mamaya.
+        translation: I'll send you an invoice later.
+        answer: invoice
+        options:
+          - invoice
+          - kliyente
+          - rebisyon
+  - id: freelancing-5-review-08
+    title: The freelance life - Long-term retention
+    xp: 15
+    exercises:
+      - type: fill_blank
+        sentence: ___ ang trabaho ko ngayong linggo.
+        translation: My work is piled up this week.
+        answer: Tambak
+        options:
+          - Tambak
+          - Konti
+          - Tapos
+      - type: translate
+        prompt_tl: Maganda ang kalayaan pero hindi sigurado ang kita.
+        answer_en: The freedom is nice but the income is uncertain.
+        extra_words:
+          - boring
+          - salary
+          - office
+      - audio: sarili_kong_iskedyul
+        audio_text: Sarili kong iskedyul.
+        type: choice
+        prompt: "'Sarili kong iskedyul' means..."
+        answer: My own schedule
+        distractors:
+          - A tight schedule
+          - The office schedule
+          - A new schedule
+      - type: match
+        pairs:
+          - tl: iskedyul
+            en: schedule
+          - tl: kalayaan
+            en: freedom
+          - tl: hindi sigurado
+            en: uncertain
+          - tl: tambak
+            en: piled up
+      - type: translate
+        prompt_tl: Tatlong kliyente ang hawak ko ngayon.
+        answer_en: I'm handling three clients right now.
+        extra_words:
+          - two
+          - later
+          - project
+      - audio: nagtitipid_ako_para_sa_tahimik_na_buwan
+        audio_text: Nagtitipid ako para sa tahimik na buwan.
+        type: choice
+        prompt: "'Nagtitipid ako para sa tahimik na buwan' means..."
+        answer: I save up for the slow months
+        distractors:
+          - I borrow during slow months
+          - I stop working in slow months
+          - I raise prices in slow months
+      - audio: sarili_kong_iskedyul_ako
+        type: listen
+        answer_tl: Sarili kong iskedyul ako
+        extra_words:
+          - opisina
+          - amo
+      - type: translate
+        prompt_en: Some months are slow.
+        answer_tl: May mga buwan na tahimik.
+        extra_words:
+          - wala
+          - mabilis
+          - kliyente
+  - id: freelancing-6-review-08
+    title: Talking to a new client - Long-term retention
+    xp: 15
+    exercises:
+      - type: fill_blank
+        sentence: May ___ po ako tungkol sa proyekto.
+        translation: I have a question about the project.
+        answer: tanong
+        options:
+          - tanong
+          - sagot
+          - presyo
+      - type: translate
+        prompt_tl: Ano po ang kailangan ninyo?
+        answer_en: What do you need?
+        accept:
+          - What is it that you need?
+        extra_words:
+          - who
+          - when
+          - pay
+      - type: translate
+        prompt_en: I can send you my portfolio.
+        answer_tl: Pwede ko pong ipadala ang portfolio ko.
+        extra_words:
+          - ayoko
+          - bukas
+          - presyo
+      - type: match
+        pairs:
+          - tl: portfolio
+            en: portfolio
+          - tl: sample
+            en: sample
+          - tl: tanong
+            en: question
+          - tl: sagot
+            en: answer
+      - audio: magandang_araw_po_freelance_designer_po_ako
+        audio_text: Magandang araw po, freelance designer po ako.
+        type: choice
+        prompt: Which is a good opening line to a new client?
+        answer: Magandang araw po, freelance designer po ako.
+        distractors:
+          - Bayaran mo na ako.
+          - Wala akong oras.
+          - Mahal ang singil ko.
+      - type: translate
+        prompt_en: Let's start next week.
+        answer_tl: Magsimula tayo sa susunod na linggo.
+        extra_words:
+          - nakaraan
+          - ayoko
+          - presyo
+      - audio: kaya_ko_po_iyan
+        audio_text: Kaya ko po iyan.
+        type: choice
+        prompt: "'Kaya ko po iyan' means..."
+        answer: I can do that
+        distractors:
+          - I don't want that
+          - I don't understand that
+          - I finished that
+      - audio: pwede_ko_pong_ipadala_ang_portfolio_ko
+        type: listen
+        answer_tl: Pwede ko pong ipadala ang portfolio ko
+        extra_words:
+          - ayoko
+          - bukas
+  - id: freelancing-1-review-08
+    title: Freelance words - Long-term retention
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I work from home.
+        answer_tl: Sa bahay ako nagtatrabaho.
+        extra_words:
+          - opisina
+          - bukas
+          - kliyente
+      - audio: walang_amo
+        audio_text: Walang amo.
+        type: choice
+        prompt: "'Walang amo' describes a freelancer as..."
+        answer: Having no boss
+        distractors:
+          - Having no job
+          - Having no money
+          - Having no client
+      - audio: may_raket_ako_ngayong_buwan
+        type: listen
+        answer_tl: May raket ako ngayong buwan
+        extra_words:
+          - wala
+          - bukas
+      - type: fill_blank
+        sentence: May bagong ___ ako ngayong buwan.
+        translation: I have a new project this month.
+        answer: proyekto
+        options:
+          - proyekto
+          - pahinga
+          - kotse
+      - type: translate
+        prompt_tl: Freelancer ako.
+        answer_en: I am a freelancer.
+        extra_words:
+          - student
+          - teacher
+          - driver
+      - audio: kliyente
+        audio_text: Kliyente.
+        type: choice
+        prompt: "'Kliyente' means..."
+        answer: Client
+        distractors:
+          - Coworker
+          - Boss
+          - Supplier
+      - audio: raket
+        audio_text: Raket.
+        type: choice
+        prompt: "'Raket' means..."
+        answer: A side gig
+        distractors:
+          - A full-time job
+          - A holiday
+          - A promotion
+      - type: match
+        pairs:
+          - tl: kliyente
+            en: client
+          - tl: proyekto
+            en: project
+          - tl: raket
+            en: side gig
+          - tl: kontrata
+            en: contract

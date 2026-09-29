@@ -1,0 +1,295 @@
+id: phone-load
+title: Load and data
+section: everyday
+description: Buy prepaid load, register a data promo, and deal with running out of credit or signal.
+tip: >-
+  "Load" is prepaid phone credit, and the everyday verb is "mag-load":
+  "Mag-load ka muna bago tayo umalis." At a small store people simply say
+  "Load po ng singkwenta." A data
+  offer is a "promo" and you sign up for it with "magparehistro". When credit
+  runs out, say "Naubusan ako ng load"; when the signal is poor, "Mahina ang
+  signal dito."
+lessons:
+  - id: phone-load-1
+    title: Load words
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: load, en: prepaid credit }
+          - { tl: mag-load, en: to top up }
+          - { tl: numero, en: phone number }
+          - { tl: promo, en: a call or data offer }
+      - type: choice
+        prompt: "'Naubusan ako ng load' means..."
+        answer: I ran out of load
+        distractors:
+          - "I ran out of money"
+          - "I ran out of battery"
+          - "I ran out of time"
+        audio: naubusan_ako_ng_load
+        audio_text: Naubusan ako ng load.
+      - type: translate
+        prompt_en: I will buy load later.
+        answer_tl: Bibili ako ng load mamaya.
+        extra_words: [bukas, pera, promo]
+      - type: fill_blank
+        sentence: "Wala na akong ___ kaya hindi ako makatawag."
+        translation: "I have no load left so I cannot call."
+        answer: load
+        options: [load, promo, numero]
+      - type: translate
+        prompt_tl: Mahina ang signal dito sa loob.
+        answer_en: The signal is weak here inside.
+        extra_words: [strong, outside, phone]
+      - type: listen
+        audio: bibili_ako_ng_load_mamaya
+        answer_tl: Bibili ako ng load mamaya
+        extra_words: [bukas, pera]
+      - type: choice
+        prompt: "Which asks how much load you still have?"
+        answer: Magkano pa ang load mo?
+        distractors:
+          - "Magkano ang load mo kahapon?"
+          - "Saan ka bumili ng load?"
+          - "Kailan ka bumili ng load?"
+      - type: translate
+        prompt_en: Please put load on my number.
+        answer_tl: Lagyan mo po ng load ang numero ko.
+        extra_words: [pera, bukas, promo]
+  - id: phone-load-2
+    title: At the store
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: tindahan, en: small store }
+          - { tl: barya, en: coins }
+          - { tl: sukli, en: change }
+          - { tl: singkwenta, en: fifty }
+      - type: choice
+        prompt: "'Meron po ba kayong load?' asks..."
+        answer: Do you sell load here?
+        distractors:
+          - "Do you sell phones here?"
+          - "Do you have change here?"
+          - "Do you accept cards here?"
+        audio: meron_po_ba_kayong_load
+        audio_text: Meron po ba kayong load?
+      - type: translate
+        prompt_en: One hundred pesos of load, please.
+        answer_tl: Load po ng isang daan.
+        extra_words: [singkwenta, tubig, barya]
+      - type: fill_blank
+        sentence: "Wala akong ___ kaya hindi ako makabili ng load."
+        translation: "I have no coins so I cannot buy load."
+        answer: barya
+        options: [barya, sukli, load]
+      - type: translate
+        prompt_tl: Hindi pa dumarating ang load ko.
+        answer_en: My load has not arrived yet.
+        extra_words: [money, store, tomorrow]
+      - type: listen
+        audio: load_po_ng_isang_daan
+        answer_tl: Load po ng isang daan
+        extra_words: [singkwenta, barya]
+      - type: choice
+        prompt: "Which gives the seller your number?"
+        answer: Ito po ang numero ko
+        distractors:
+          - "Ito po ang pera ko"
+          - "Ito po ang sukli ko"
+          - "Ito po ang selpon ko"
+      - type: translate
+        prompt_en: Here is the fifty pesos.
+        answer_tl: Heto po ang singkwenta.
+        extra_words: [barya, sukli, load]
+  - id: phone-load-3
+    title: Data promos
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: magparehistro, en: to register }
+          - { tl: data, en: mobile data }
+          - { tl: ubos, en: used up }
+          - { tl: araw, en: day }
+      - type: choice
+        prompt: "'Ano pong promo ang meron?' asks..."
+        answer: What promos do you have?
+        distractors:
+          - "How much is the promo?"
+          - "When does the promo end?"
+          - "Where do I buy the promo?"
+        audio: ano_pong_promo_ang_meron
+        audio_text: Ano pong promo ang meron?
+      - type: translate
+        prompt_en: I registered for a promo yesterday.
+        answer_tl: Nagparehistro ako sa promo kahapon.
+        extra_words: [bukas, load, numero]
+      - type: fill_blank
+        sentence: "Tapos na ang ___ ko kaya mabagal ang internet."
+        translation: "My promo has ended so the internet is slow."
+        answer: promo
+        options: [promo, barya, numero]
+      - type: translate
+        prompt_tl: Ubos na ang data ko ngayong araw.
+        answer_en: My data is used up for today.
+        extra_words: [load, slow, tomorrow]
+      - type: listen
+        audio: nagparehistro_ako_sa_promo_kahapon
+        answer_tl: Nagparehistro ako sa promo kahapon
+        extra_words: [bukas, load]
+      - type: choice
+        prompt: "Which asks how many days the promo lasts?"
+        answer: Ilang araw ang promo na ito?
+        distractors:
+          - "Magkano ang promo na ito?"
+          - "Paano ang promo na ito?"
+          - "Sino ang may promo na ito?"
+      - type: translate
+        prompt_en: The promo ends tomorrow.
+        answer_tl: Matatapos ang promo bukas.
+        accept: [Matatapos bukas ang promo.]
+        extra_words: [ngayon, load, mabilis]
+  - id: phone-load-4
+    title: Bad signal
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: signal, en: signal }
+          - { tl: mahina, en: weak }
+          - { tl: naputol, en: got cut off }
+          - { tl: tawag, en: a call }
+      - type: choice
+        prompt: "'Putol-putol ang boses mo' means..."
+        answer: Your voice keeps breaking up
+        distractors:
+          - "Your voice is very loud"
+          - "Your voice sounds sleepy"
+          - "Your voice is too soft"
+        audio: putol_putol_ang_boses_mo
+        audio_text: Putol-putol ang boses mo.
+      - type: translate
+        prompt_en: I will go outside, the signal is weak.
+        answer_tl: Lalabas ako, mahina ang signal.
+        extra_words: [malakas, bukas, load]
+      - type: fill_blank
+        sentence: "Mahina ang ___ sa loob ng bahay."
+        translation: "The signal is weak inside the house."
+        answer: signal
+        options: [signal, load, promo]
+      - type: translate
+        prompt_tl: Tawagan mo na lang ako mamaya.
+        answer_en: Just call me later.
+        extra_words: [tomorrow, text, now]
+      - type: listen
+        audio: lalabas_ako_mahina_ang_signal
+        answer_tl: Lalabas ako mahina ang signal
+        extra_words: [malakas, bukas]
+      - type: choice
+        prompt: "Which says the call got cut off?"
+        answer: Naputol ang tawag natin
+        distractors:
+          - "Narinig ko ang tawag mo"
+          - "Sinagot ko ang tawag niya"
+          - "Natapos na ang tawag namin"
+      - type: translate
+        prompt_en: I cannot hear you clearly.
+        answer_tl: Hindi kita marinig nang maayos.
+        extra_words: [nakikita, bukas, malakas]
+  - id: phone-load-5
+    title: Asking for load
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: pasaload, en: load shared to another number }
+          - { tl: kaunti, en: a little }
+          - { tl: bayaran, en: to pay back }
+          - { tl: tulong, en: help }
+      - type: choice
+        prompt: "'Pahingi naman ng kaunting load' means..."
+        answer: Please give me a little load
+        distractors:
+          - "Please give me a little money"
+          - "Please give me a little water"
+          - "Please give me a little time"
+        audio: pahingi_naman_ng_kaunting_load
+        audio_text: Pahingi naman ng kaunting load.
+      - type: translate
+        prompt_en: I will pay you back tomorrow.
+        answer_tl: Babayaran kita bukas.
+        extra_words: [ngayon, load, pera]
+      - type: fill_blank
+        sentence: "Pahingi naman ng kaunting ___, wala na ako."
+        translation: "Please give me a little load, I have none left."
+        answer: load
+        options: [load, signal, sukli]
+      - type: translate
+        prompt_tl: Salamat sa load, malaking tulong iyon.
+        answer_en: Thanks for the load, that was a big help.
+        extra_words: [money, small, tomorrow]
+      - type: listen
+        audio: babayaran_kita_bukas
+        answer_tl: Babayaran kita bukas
+        extra_words: [ngayon, pera]
+      - type: choice
+        prompt: "Which offers to send someone load?"
+        answer: Papadalhan kita ng load mamaya
+        distractors:
+          - "Hihingi ako ng load sa iyo mamaya"
+          - "Bibili ako ng load mamaya"
+          - "Ubos na ang load ko mamaya"
+      - type: translate
+        prompt_en: Do you still have load?
+        answer_tl: May load ka pa ba?
+        extra_words: [pera, wala, promo]
+  - id: phone-load-6
+    title: A whole errand
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "You are at the store to buy load. Which do you say?"
+        answer: Bibili po sana ako ng load
+        distractors:
+          - "Bibili po sana ako ng tubig"
+          - "Bibili po sana ako ng gatas"
+          - "Bibili po sana ako ng kendi"
+        audio: bibili_po_sana_ako_ng_load
+        audio_text: Bibili po sana ako ng load.
+      - type: match
+        pairs:
+          - { tl: mabilis na internet, en: fast internet }
+          - { tl: mabagal, en: slow }
+          - { tl: sapat, en: enough }
+          - { tl: kahapon, en: yesterday }
+      - type: translate
+        prompt_en: I bought load this morning.
+        answer_tl: Bumili ako ng load kaninang umaga.
+        extra_words: [gabi, bukas, promo]
+      - type: fill_blank
+        sentence: "Hindi pa dumarating ang ___ ko kahit isang oras na."
+        translation: "My load has not arrived even after an hour."
+        answer: load
+        options: [load, tawag, araw]
+      - type: translate
+        prompt_tl: Mabagal ang internet mula kaninang umaga.
+        answer_en: The internet has been slow since this morning.
+        extra_words: [fast, evening, phone]
+      - type: listen
+        audio: bumili_ako_ng_load_kaninang_umaga
+        answer_tl: Bumili ako ng load kaninang umaga
+        extra_words: [gabi, bukas]
+      - type: choice
+        prompt: "Which says the load has arrived?"
+        answer: Dumating na ang load ko
+        distractors:
+          - "Naubos na ang load ko"
+          - "Hindi pa dumarating ang load ko"
+          - "Bibili pa ako ng load"
+      - type: translate
+        prompt_en: Thank you, the load arrived.
+        answer_tl: Salamat po, dumating na ang load.
+        extra_words: [wala, bukas, promo]

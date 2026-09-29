@@ -1,0 +1,417 @@
+# Generated from 639-giving-a-presentation.yaml. Review pass 5 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: giving-a-presentation-review-05
+title: Giving a presentation - Review 5
+section: fluency
+description: "Review giving a presentation. Recommended interval: two weeks later."
+tip: Answer from memory before using choices or hints. This production pass changes the exercise order between
+  reviews.
+lessons:
+  - id: giving-a-presentation-5-review-05
+    title: Tanungan - Production
+    xp: 10
+    exercises:
+      - audio: magandang_tanong_po_iyan_hindi_ko_po_kabisado
+        type: translate
+        prompt_tl: Magandang tanong po iyan — hindi ko po kabisado ang eksaktong numero, pero babalikan ko kayo.
+        answer_en: That's a good question — I don't know the exact figure by heart, but I'll get back to you.
+        accept:
+          - Good question; I don't have the exact number memorized, but I'll follow up
+        extra_words:
+          - refuse, cheaper, tomorrow
+      - audio: salamat_po_sa_puna_ipapadala_ko_po_ang_buong_datos
+        audio_text: Salamat po sa puna — ipapadala ko po ang buong datos para makita ninyo mismo.
+        type: choice
+        prompt: Someone challenges your numbers. Which reply is calm and credible?
+        answer: Salamat po sa puna — ipapadala ko po ang buong datos para makita ninyo mismo.
+        distractors:
+          - Mali po kayo.
+          - Wala po kayong alam diyan.
+          - Ayoko pong sagutin iyan.
+      - type: fill_blank
+        sentence: May ___ po ba kayo bago tayo magtapos?
+        translation: Do you have any questions before we finish?
+        answer: tanong
+        options:
+          - tanong
+          - tanghalian
+          - tulog
+      - type: translate
+        prompt_en: Did that answer your question, or shall I explain further?
+        answer_tl: Nasagot ko po ba ang tanong ninyo, o ipapaliwanag ko pa?
+        extra_words:
+          - tapos, mahal, bukas
+      - audio: magandang_tanong_po_iyan
+        type: listen
+        answer_tl: Magandang tanong po iyan
+        extra_words:
+          - babalikan, nasagot
+      - audio: babalikan_ko_po_iyan
+        audio_text: Babalikan ko po iyan.
+        type: choice
+        prompt: "'Babalikan ko po iyan' is useful when..."
+        answer: You need to check before answering
+        distractors:
+          - You want to end the meeting
+          - You disagree strongly
+          - You didn't hear the question
+      - audio: salamat_po_sa_magandang_puna
+        type: fill_blank
+        sentence: ___ po sa magandang puna, malaking tulong iyon.
+        translation: Thank you for the good comment, that's a big help.
+        answer: Salamat
+        options:
+          - Salamat
+          - Paalam
+          - Pasensiya
+      - type: match
+        pairs:
+          - tl: may tanong po ba kayo
+            en: do you have any questions
+          - tl: magandang tanong
+            en: good question
+          - tl: babalikan ko po iyan
+            en: I'll get back to you on that
+          - tl: nasagot ko po ba
+            en: did that answer it
+  - id: giving-a-presentation-6-review-05
+    title: Pagwawakas - Production
+    xp: 10
+    exercises:
+      - audio: sa_pagwawakas_po_isang_bagay_lang_ang_hihilingin
+        type: translate
+        prompt_tl: Sa pagwawakas po, isang bagay lang ang hihilingin ko sa inyo.
+        answer_en: In closing, I'll ask just one thing of you.
+        accept:
+          - To close, I have only one request for you
+        extra_words:
+          - nothing, cheaper, angry
+      - type: fill_blank
+        sentence: Ito po ang ___ ng lahat ng sinabi ko ngayon.
+        translation: This is the summary of everything I said today.
+        answer: buod
+        options:
+          - buod
+          - bukas
+          - bahay
+      - type: translate
+        prompt_en: Thank you very much for your time and attention.
+        answer_tl: Maraming salamat po sa inyong oras at atensyon.
+        extra_words:
+          - paalam, mahal, bukas
+      - audio: sa_pagwawakas_po_isang_bagay_lang_ang_hihilingin_ko
+        type: listen
+        answer_tl: Sa pagwawakas po, isang bagay lang ang hihilingin ko
+        accept:
+          - Sa pagwawakas po isang bagay lang ang hihilingin ko
+        extra_words:
+          - buod, atensyon
+      - audio: nasa_akin_po_ang_buong_ulat
+        audio_text: Nasa akin po ang buong ulat kung may gustong tumingin pagkatapos.
+        type: choice
+        prompt: Which line offers a follow-up after the talk?
+        answer: Nasa akin po ang buong ulat kung may gustong tumingin pagkatapos.
+        distractors:
+          - Wala na po akong ibibigay.
+          - Huwag na po kayong magtanong.
+          - Kalimutan na po natin ito.
+      - audio: ang_mahalagang_punto_po_kailangan_nating_magpasya
+        type: fill_blank
+        sentence: Ang mahalagang ___ po, kailangan nating magpasya ngayong linggo.
+        translation: The key point is that we need to decide this week.
+        answer: punto
+        options:
+          - punto
+          - pinto
+          - pinggan
+      - audio: sa_madaling_salita_po_mataas_ang_gastos
+        audio_text: "Sa madaling salita po: mataas ang gastos, may solusyon tayo, at kailangan lang ng aprubasyon."
+        type: choice
+        prompt: Which closing summarises and lands the point?
+        answer: "Sa madaling salita po: mataas ang gastos, may solusyon tayo, at kailangan lang ng aprubasyon."
+        distractors:
+          - Ayan po, tapos na.
+          - Salamat, uwian na.
+          - Nakalimutan ko po ang huling slide.
+      - type: match
+        pairs:
+          - tl: sa pagwawakas
+            en: in closing
+          - tl: ang mahalagang punto
+            en: the key point
+          - tl: maraming salamat po
+            en: thank you very much
+          - tl: buod
+            en: summary
+  - id: giving-a-presentation-1-review-05
+    title: Pambungad - Production
+    xp: 10
+    exercises:
+      - audio: tatlong_bagay_po_ang_tatalakayin_ko_ngayon
+        type: listen
+        answer_tl: Tatlong bagay po ang tatalakayin ko ngayon
+        extra_words:
+          - paksa, layunin
+      - audio: bago_tayo_magsimula
+        audio_text: Bago tayo magsimula
+        type: choice
+        prompt: "'Bago tayo magsimula' introduces..."
+        answer: A housekeeping note before the main talk
+        distractors:
+          - The conclusion
+          - A question from the floor
+          - The final slide
+      - audio: mga_labinlimang_minuto_lang_po_ito
+        type: fill_blank
+        sentence: Mga ___ minuto lang po ito, tapos tanungan na.
+        translation: This will only take about fifteen minutes, then questions.
+        answer: labinlimang
+        options:
+          - labinlimang
+          - tatlong
+          - isandaang
+      - type: match
+        pairs:
+          - tl: magandang hapon po sa inyong lahat
+            en: good afternoon everyone
+          - tl: tatalakayin ko
+            en: I will discuss
+          - tl: paksa
+            en: topic
+          - tl: layunin
+            en: objective
+      - audio: tatlong_bagay_po_ang_tatalakayin_ko_ngayon_ang
+        audio_text: "Tatlong bagay po ang tatalakayin ko ngayon: ang problema, ang solusyon, at ang gastos."
+        type: choice
+        prompt: Which opening tells the audience what is coming?
+        answer: "Tatlong bagay po ang tatalakayin ko ngayon: ang problema, ang solusyon, at ang gastos."
+        distractors:
+          - Magsisimula na po tayo.
+          - Pasensiya po, hindi ako handa.
+          - Basahin na lang po ninyo ang slide.
+      - audio: ang_layunin_ko_po_ngayong_hapon
+        type: translate
+        prompt_tl: Ang layunin ko po ngayong hapon ay ipakita kung saan napupunta ang budget.
+        answer_en: My objective this afternoon is to show where the budget goes.
+        accept:
+          - My goal today is to show where the budget is spent
+        extra_words:
+          - hide, cheaper, yesterday
+      - type: fill_blank
+        sentence: Ang ___ po natin ngayon ay tungkol sa kaligtasan sa trabaho.
+        translation: Our topic today is about safety at work.
+        answer: paksa
+        options:
+          - paksa
+          - pagkain
+          - panahon
+      - type: translate
+        prompt_en: Good afternoon everyone, thank you for being here.
+        answer_tl: Magandang hapon po sa inyong lahat, salamat po sa pagdalo.
+        extra_words:
+          - umaga, ayoko, mahal
+  - id: giving-a-presentation-2-review-05
+    title: Pagsunod-sunod - Production
+    xp: 10
+    exercises:
+      - audio: sa_slide_na_ito_makikita_ninyo
+        audio_text: Sa slide na ito, makikita ninyo...
+        type: choice
+        prompt: "'Sa slide na ito, makikita ninyo...' is doing what?"
+        answer: Directing attention to what's on screen
+        distractors:
+          - Ending the talk
+          - Asking a question
+          - Apologising
+      - audio: pangalawa_po_tignan_natin_ang_bilang_ng_customer
+        type: fill_blank
+        sentence: ___ po, tignan natin ang bilang ng customer.
+        translation: Second, let's look at the number of customers.
+        answer: Pangalawa
+        options:
+          - Pangalawa
+          - Panghuli
+          - Palagi
+      - audio: lumipat_naman_tayo_sa_pangalawang_bahagi
+        audio_text: Lumipat naman tayo sa pangalawang bahagi.
+        type: choice
+        prompt: Which phrase moves the audience to the next section?
+        answer: Lumipat naman tayo sa pangalawang bahagi.
+        distractors:
+          - Tapos na tayo.
+          - Balik tayo sa umpisa.
+          - Wala na akong sasabihin.
+      - type: match
+        pairs:
+          - tl: una sa lahat
+            en: first of all
+          - tl: pangalawa
+            en: second
+          - tl: panghuli
+            en: lastly
+          - tl: balikan natin
+            en: let's go back to
+      - type: translate
+        prompt_en: Lastly, let me show you the numbers for this quarter.
+        answer_tl: Panghuli, ipapakita ko po sa inyo ang mga numero para sa quarter na ito.
+        extra_words:
+          - una, ayoko, kahapon
+      - type: fill_blank
+        sentence: ___ natin ang sinabi ko kanina tungkol sa gastos.
+        translation: Let's go back to what I said earlier about the cost.
+        answer: Balikan
+        options:
+          - Balikan
+          - Kalimutan
+          - Itapon
+      - audio: una_sa_lahat_gusto_ko_pong_linawin
+        type: translate
+        prompt_tl: Una sa lahat, gusto ko pong linawin kung ano ang hindi kasama dito.
+        answer_en: First of all, I'd like to clarify what is not included here.
+        accept:
+          - To begin with, let me make clear what's excluded
+        extra_words:
+          - lastly, cheaper, refused
+      - audio: lumipat_naman_tayo_sa_pangalawang_bahagi
+        type: listen
+        answer_tl: Lumipat naman tayo sa pangalawang bahagi
+        extra_words:
+          - panghuli, balikan
+  - id: giving-a-presentation-3-review-05
+    title: Paliwanag ng datos - Production
+    xp: 10
+    exercises:
+      - audio: nanatili_ang_bilang_sa_loob_ng_tatlong_buwan
+        type: fill_blank
+        sentence: ___ ang bilang sa loob ng tatlong buwan, walang pagbabago.
+        translation: The number stayed the same for three months, no change.
+        answer: Nanatili
+        options:
+          - Nanatili
+          - Tumaas
+          - Bumaba
+      - type: match
+        pairs:
+          - tl: datos
+            en: data
+          - tl: tumaas
+            en: it rose
+          - tl: bumaba
+            en: it fell
+          - tl: nanatili
+            en: it stayed the same
+      - audio: tumaas_po_ng_labindalawang_porsyento_ang_benta
+        audio_text: Tumaas po ng labindalawang porsyento ang benta mula Enero hanggang Marso.
+        type: choice
+        prompt: Which sentence reports a trend with a number?
+        answer: Tumaas po ng labindalawang porsyento ang benta mula Enero hanggang Marso.
+        distractors:
+          - Tumaas po ang benta.
+          - Maganda po ang benta.
+          - Wala pong benta.
+      - audio: bumaba_nang_bahagya_ang_gastos_pero_nanatili_ang
+        type: translate
+        prompt_tl: Bumaba nang bahagya ang gastos, pero nanatili ang bilang ng tauhan.
+        answer_en: Costs went down slightly, but headcount stayed the same.
+        accept:
+          - Expenses dipped a little while staffing stayed flat
+        extra_words:
+          - doubled, cheaper, tomorrow
+      - type: fill_blank
+        sentence: Ipinapakita ng ___ na mas marami ang bumibili sa gabi.
+        translation: The data shows more people buy at night.
+        answer: datos
+        options:
+          - datos
+          - damit
+          - daan
+      - type: translate
+        prompt_en: The numbers here come from last year's report.
+        answer_tl: Ang mga numerong ito ay mula sa ulat noong isang taon.
+        extra_words:
+          - bukas, mahal, malaki
+      - audio: bumaba_nang_bahagya_ang_gastos
+        type: listen
+        answer_tl: Bumaba nang bahagya ang gastos
+        extra_words:
+          - tumaas, nanatili
+        grading:
+          ng_nang: true
+      - audio: ibig_sabihin_nito
+        audio_text: Ibig sabihin nito
+        type: choice
+        prompt: "'Ibig sabihin nito' before a number tells the audience..."
+        answer: What the figure means in practice
+        distractors:
+          - Where the data came from
+          - When the talk ends
+          - Who prepared the slide
+  - id: giving-a-presentation-4-review-05
+    title: Panghihikayat - Production
+    xp: 10
+    exercises:
+      - audio: ang_mungkahi_ko_po_aprubahan_natin_ang_budget_bago_matapos_ang_buwan
+        audio_text: Ang mungkahi ko po, aprubahan natin ang budget bago matapos ang buwan.
+        type: choice
+        prompt: Which line asks the audience to act, not just to listen?
+        answer: Ang mungkahi ko po, aprubahan natin ang budget bago matapos ang buwan.
+        distractors:
+          - Ganoon po ang datos.
+          - Salamat po sa pakikinig.
+          - Nakikita ninyo po ang numero.
+      - type: match
+        pairs:
+          - tl: mungkahi
+            en: recommendation
+          - tl: aprubahan
+            en: to approve
+          - tl: kailangan nating kumilos
+            en: we need to act
+          - tl: benepisyo
+            en: benefit
+      - audio: kung_gagawin_natin_ito_ngayon_makakatipid_tayo
+        type: translate
+        prompt_tl: Kung gagawin natin ito ngayon, makakatipid tayo ng malaki sa susunod na taon.
+        answer_en: If we do this now, we'll save a lot next year.
+        accept:
+          - Doing this now would save us a great deal next year
+        extra_words:
+          - spend, cheaper, yesterday
+      - type: fill_blank
+        sentence: Malaki po ang ___ nito para sa mga tauhan sa field.
+        translation: This has a big benefit for the field staff.
+        answer: benepisyo
+        options:
+          - benepisyo
+          - bilang
+          - bahay
+      - type: translate
+        prompt_en: My recommendation is that we start with one branch.
+        answer_tl: Ang mungkahi ko po, magsimula tayo sa isang sangay.
+        extra_words:
+          - tapusin, mahal, bukas
+      - audio: ang_mungkahi_ko_po_aprubahan_natin_ang_budget
+        type: listen
+        answer_tl: Ang mungkahi ko po, aprubahan natin ang budget
+        accept:
+          - Ang mungkahi ko po aprubahan natin ang budget
+        extra_words:
+          - benepisyo, kumilos
+      - audio: kailangan_nating_kumilos_ngayon
+        audio_text: Kailangan nating kumilos ngayon.
+        type: choice
+        prompt: "'Kailangan nating kumilos ngayon' adds what to a recommendation?"
+        answer: Urgency
+        distractors:
+          - A cost estimate
+          - A joke
+          - An apology
+      - audio: sana_po_ay_aprubahan_ninyo_ang_panukalang_ito
+        type: fill_blank
+        sentence: Sana po ay ___ ninyo ang panukalang ito.
+        translation: I hope you'll approve this proposal.
+        answer: aprubahan
+        options:
+          - aprubahan
+          - itapon
+          - kalimutan

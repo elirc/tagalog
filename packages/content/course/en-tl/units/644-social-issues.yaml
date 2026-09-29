@@ -1,0 +1,333 @@
+id: social-issues
+title: Social issues
+section: fluency
+description: Discuss poverty, work, housing, and fairness with the vocabulary and care the topic needs.
+tip: >-
+  Social issues have a fixed vocabulary worth learning as blocks: "kahirapan"
+  (poverty), "hindi pagkakapantay-pantay" (inequality), "karapatan" (rights),
+  "aksyon ng gobyerno" (government action). Filipinos usually anchor the
+  abstract in the concrete — "Sa amin sa Tondo, ganito ang nangyayari" — and an
+  argument that stays abstract tends to sound hollow in Tagalog.
+lessons:
+  - id: social-issues-1
+    title: Mga suliranin
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: suliranin, en: social problem }
+          - { tl: kahirapan, en: poverty }
+          - { tl: kawalan ng trabaho, en: unemployment }
+          - { tl: karapatan, en: right / entitlement }
+      - type: choice
+        prompt: "Which sentence names an issue and grounds it in a place?"
+        answer: Sa amin sa probinsya, ang pinakamalaking suliranin ay kawalan ng trabaho.
+        distractors:
+          - May suliranin ang bansa.
+          - Mahirap ang buhay.
+          - Ganoon talaga.
+        audio: sa_amin_sa_probinsya_ang_pinakamalaking_suliranin
+        audio_text: Sa amin sa probinsya, ang pinakamalaking suliranin ay kawalan ng trabaho.
+      - type: translate
+        prompt_tl: Hindi lang tungkol sa pera ang kahirapan, tungkol din ito sa pagkakataon.
+        answer_en: Poverty isn't only about money, it's also about opportunity.
+        accept: ["Poverty is not just a money question, it's about opportunity too"]
+        extra_words: [never, cheaper, tomorrow]
+        audio: hindi_lang_tungkol_sa_pera_ang_kahirapan_tungkol
+      - type: fill_blank
+        sentence: "May ___ ang bawat manggagawa sa ligtas na lugar ng trabaho."
+        translation: "Every worker has a right to a safe workplace."
+        answer: karapatan
+        options: [karapatan, kasalanan, kalungkutan]
+      - type: translate
+        prompt_en: Unemployment is high among young people.
+        answer_tl: Mataas ang kawalan ng trabaho sa mga kabataan.
+        extra_words: [mababa, mahal, bukas]
+      - type: listen
+        audio: hindi_lang_tungkol_sa_pera_ang_kahirapan
+        answer_tl: Hindi lang tungkol sa pera ang kahirapan
+        extra_words: [suliranin, karapatan]
+      - type: choice
+        prompt: "'Kapos sa pang-araw-araw' describes a household that is..."
+        answer: Struggling to cover daily needs
+        distractors:
+          - Comfortably off
+          - Wasteful
+          - Newly arrived
+        audio: kapos_sa_pang_araw_araw
+        audio_text: Kapos sa pang-araw-araw.
+      - type: fill_blank
+        sentence: "Malaking ___ pa rin ang kahirapan sa bansa natin."
+        translation: "Poverty is still a big problem in our country."
+        answer: suliranin
+        options: [suliranin, sasakyan, sapatos]
+        audio: malaking_suliranin_pa_rin_ang_kahirapan
+  - id: social-issues-2
+    title: Hindi pagkakapantay-pantay
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "Which sentence describes inequality concretely?"
+        answer: Sampung minuto ang layo, pero magkaibang mundo ang dalawang barangay.
+        distractors:
+          - Magkaiba ang mga tao.
+          - Malaki ang bansa.
+          - Ganoon talaga ang buhay.
+        audio: sampung_minuto_ang_layo_pero_magkaibang_mundo
+        audio_text: Sampung minuto ang layo, pero magkaibang mundo ang dalawang barangay.
+      - type: match
+        pairs:
+          - { tl: pagkakapantay-pantay, en: equality }
+          - { tl: agwat sa kita, en: income gap }
+          - { tl: pagkakataon, en: opportunity }
+          - { tl: naiiwan, en: left behind }
+      - type: translate
+        prompt_tl: Lumalaki ang agwat sa kita sa pagitan ng mayaman at mahirap.
+        answer_en: The income gap between rich and poor is widening.
+        accept: ["The gap in income between the wealthy and the poor keeps growing"]
+        extra_words: [shrinking, cheaper, yesterday]
+        audio: lumalaki_ang_agwat_sa_kita_sa_pagitan_ng
+      - type: fill_blank
+        sentence: "Madalas ___ ang mga taga-bukid pagdating sa serbisyo."
+        translation: "Rural people are often left behind when it comes to services."
+        answer: naiiwan
+        options: [naiiwan, nauuna, nakakain]
+      - type: translate
+        prompt_en: Everyone deserves the same chance at school.
+        answer_tl: Karapat-dapat ang lahat sa parehong pagkakataon sa paaralan.
+        extra_words: [walang, mahal, bukas]
+        grading: { hyphens: true }
+      - type: listen
+        audio: lumalaki_ang_agwat_sa_kita
+        answer_tl: Lumalaki ang agwat sa kita
+        extra_words: [pagkakataon, naiiwan]
+      - type: choice
+        prompt: "'Pantay ang laban' means..."
+        answer: It's a level playing field
+        distractors:
+          - The fight is over
+          - It's very cheap
+          - It's dangerous
+        audio: pantay_ang_laban
+        audio_text: Pantay ang laban.
+      - type: fill_blank
+        sentence: "Ang ___ ay hindi lang pagbibigay, kundi pagbubukas ng pinto."
+        translation: "Equality isn't just giving, it's opening doors."
+        answer: pagkakapantay-pantay
+        options: [pagkakapantay-pantay, pagkakaibigan, pagkakamali]
+        grading: { hyphens: true }
+        audio: ang_pagkakapantay_pantay_ay_hindi_lang_pagbibigay
+  - id: social-issues-3
+    title: Trabaho at manggagawa
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: manggagawa, en: worker }
+          - { tl: sahod, en: wage }
+          - { tl: kontraktuwalisasyon, en: contractualization }
+          - { tl: unyon, en: union }
+      - type: choice
+        prompt: "Which describes the practical harm of short contracts?"
+        answer: Anim na buwan lang ang kontrata, kaya walang benepisyo at walang katiyakan.
+        distractors:
+          - May trabaho naman sila.
+          - Mahirap ang kontrata.
+          - Ganoon talaga ang batas.
+        audio: anim_na_buwan_lang_ang_kontrata
+        audio_text: Anim na buwan lang ang kontrata, kaya walang benepisyo at walang katiyakan.
+      - type: translate
+        prompt_tl: Hindi sapat ang minimum na sahod para sa isang pamilya sa Maynila.
+        answer_en: The minimum wage isn't enough for a family in Manila.
+        accept: ["Minimum pay doesn't cover a family's needs in Manila"]
+        extra_words: [plenty, cheaper, tomorrow]
+        audio: hindi_sapat_ang_minimum_na_sahod_para_sa
+      - type: fill_blank
+        sentence: "Ang ___ ang tumutulong sa mga manggagawa sa negosasyon."
+        translation: "The union helps workers in negotiations."
+        answer: unyon
+        options: [unyon, ulan, uwi]
+      - type: translate
+        prompt_en: Workers deserve benefits, not just a wage.
+        answer_tl: Karapat-dapat ang mga manggagawa sa benepisyo, hindi lang sa sahod.
+        extra_words: [walang, mahal, bukas]
+        grading: { hyphens: true }
+      - type: listen
+        audio: hindi_sapat_ang_minimum_na_sahod
+        answer_tl: Hindi sapat ang minimum na sahod
+        extra_words: [manggagawa, unyon]
+      - type: choice
+        prompt: "'Walang katiyakan sa trabaho' means..."
+        answer: There's no job security
+        distractors:
+          - The job is easy
+          - The pay is high
+          - The office is far
+        audio: walang_katiyakan_sa_trabaho
+        audio_text: Walang katiyakan sa trabaho.
+      - type: fill_blank
+        sentence: "Mababa pa rin ang ___ kahit tumaas ang presyo ng bilihin."
+        translation: "Wages are still low even though prices have gone up."
+        answer: sahod
+        options: [sahod, sapatos, sabaw]
+        audio: mababa_pa_rin_ang_sahod
+  - id: social-issues-4
+    title: Pabahay at lungsod
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "Which sentence explains why relocation often fails?"
+        answer: Malayo sa trabaho ang bagong pabahay, kaya bumabalik ang mga tao sa lungsod.
+        distractors:
+          - May bagong pabahay.
+          - Maganda ang bahay doon.
+          - Mahal ang upa.
+        audio: malayo_sa_trabaho_ang_bagong_pabahay
+        audio_text: Malayo sa trabaho ang bagong pabahay, kaya bumabalik ang mga tao sa lungsod.
+      - type: match
+        pairs:
+          - { tl: pabahay, en: housing }
+          - { tl: upa, en: rent }
+          - { tl: siksikan, en: overcrowded }
+          - { tl: paglilipat, en: relocation }
+      - type: translate
+        prompt_tl: Kalahati ng sahod ang napupunta sa upa ng maraming pamilya rito.
+        answer_en: Half the salary goes to rent for many families here.
+        accept: ["For many families here, half their pay goes to rent"]
+        extra_words: [quarter, cheaper, yesterday]
+        audio: kalahati_ng_sahod_ang_napupunta_sa_upa_ng
+      - type: fill_blank
+        sentence: "___ na ang mga bahay dito, apat na pamilya sa isang bubong."
+        translation: "The houses here are overcrowded, four families under one roof."
+        answer: Siksikan
+        options: [Siksikan, Maluwag, Malinis]
+      - type: translate
+        prompt_en: Housing near work should be the priority.
+        answer_tl: Ang pabahay na malapit sa trabaho ang dapat unahin.
+        extra_words: [malayo, mahal, bukas]
+      - type: listen
+        audio: kalahati_ng_sahod_ang_napupunta_sa_upa
+        answer_tl: Kalahati ng sahod ang napupunta sa upa
+        extra_words: [pabahay, siksikan]
+      - type: choice
+        prompt: "'Iskwater' as used in the news refers to..."
+        answer: Informal settlers
+        distractors:
+          - Landlords
+          - Construction workers
+          - City officials
+        audio: iskwater
+        audio_text: Iskwater
+        hint: The neutral term in policy documents is "impormal na naninirahan".
+      - type: fill_blank
+        sentence: "Mataas ang ___ kaya marami ang nakikitira sa kamag-anak."
+        translation: "Rent is high so many live with relatives."
+        answer: upa
+        options: [upa, ulam, ulan]
+        audio: mataas_ang_upa
+  - id: social-issues-5
+    title: Solusyon at aksyon
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: solusyon, en: solution }
+          - { tl: patakaran, en: policy }
+          - { tl: pondo, en: funding }
+          - { tl: pananagutan, en: accountability }
+      - type: translate
+        prompt_tl: Hindi sapat ang programa kung walang pondo at walang pananagutan.
+        answer_en: A program isn't enough without funding and accountability.
+        accept: ["Programs mean little without money and accountability"]
+        extra_words: [plenty, cheaper, refused]
+        audio: hindi_sapat_ang_programa_kung_walang_pondo_at
+      - type: choice
+        prompt: "Which proposal is specific enough to argue about?"
+        answer: Doblehin ang badyet sa pampublikong transportasyon sa loob ng tatlong taon.
+        distractors:
+          - Dapat may gawin ang gobyerno.
+          - Sana ayusin nila iyan.
+          - Mahirap ang sitwasyon.
+        audio: doblehin_ang_badyet_sa_pampublikong_transportasyon
+        audio_text: Doblehin ang badyet sa pampublikong transportasyon sa loob ng tatlong taon.
+      - type: fill_blank
+        sentence: "Kailangan ng malinaw na ___ hindi lang magandang pananalita."
+        translation: "We need a clear policy, not just fine words."
+        answer: patakaran
+        options: [patakaran, pagkain, panahon]
+      - type: translate
+        prompt_en: Who is accountable if it fails?
+        answer_tl: Sino ang mananagot kung mabigo ito?
+        extra_words: [walang, mahal, bukas]
+      - type: listen
+        audio: hindi_sapat_ang_programa_kung_walang_pondo
+        answer_tl: Hindi sapat ang programa kung walang pondo
+        extra_words: [patakaran, pananagutan]
+      - type: choice
+        prompt: "'Ningas kugon' criticises an effort for being..."
+        answer: Enthusiastic at first, then abandoned
+        distractors:
+          - Too expensive
+          - Too slow to start
+          - Handled by outsiders
+        audio: ningas_kugon
+        audio_text: Ningas kugon
+      - type: fill_blank
+        sentence: "Walang mangyayari kung walang sapat na ___."
+        translation: "Nothing will happen without enough funding."
+        answer: pondo
+        options: [pondo, pinto, pusa]
+        audio: walang_mangyayari_kung_walang_sapat_na_pondo
+  - id: social-issues-6
+    title: Usapang lipunan
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "A friend blames poor people for their poverty. Which reply pushes back respectfully?"
+        answer: Naiintindihan ko ang punto mo, pero tingnan din natin kung anong pagkakataon ang meron sila.
+        distractors:
+          - Wala kang alam sa buhay.
+          - Ganoon nga sila, tamad.
+          - Ayoko nang makipag-usap sa iyo.
+        audio: naiintindihan_ko_ang_punto_mo_pero_tingnan_din_natin
+        audio_text: Naiintindihan ko ang punto mo, pero tingnan din natin kung anong pagkakataon ang meron sila.
+      - type: match
+        pairs:
+          - { tl: sisihin, en: to blame }
+          - { tl: unawain, en: to understand }
+          - { tl: karanasan ng iba, en: other people's experience }
+          - { tl: "tulong, hindi awa", en: "help, not pity" }
+      - type: translate
+        prompt_tl: Mas madaling sisihin kaysa unawain, pero hindi iyon nakakatulong.
+        answer_en: It's easier to blame than to understand, but that doesn't help.
+        accept: ["Blaming is easier than understanding, and it changes nothing"]
+        extra_words: [harder, cheaper, tomorrow]
+        audio: mas_madaling_sisihin_kaysa_unawain_pero_hindi_iyon
+      - type: fill_blank
+        sentence: "___ ang kailangan nila, hindi awa."
+        translation: "What they need is help, not pity."
+        answer: Tulong
+        options: [Tulong, Tawa, Tanong]
+      - type: translate
+        prompt_en: Have you talked to someone who actually lives there?
+        answer_tl: May nakausap ka na bang talagang nakatira doon?
+        extra_words: [wala, bukas, mahal]
+      - type: listen
+        audio: mas_madaling_sisihin_kaysa_unawain
+        answer_tl: Mas madaling sisihin kaysa unawain
+        extra_words: [tulong, karanasan]
+      - type: choice
+        prompt: "Which closing keeps the friendship and the topic open?"
+        answer: Hindi tayo magkakasundo ngayon, pero salamat sa mahinahong usapan.
+        distractors:
+          - Ikaw talaga, walang pakiramdam.
+          - Tapos na, huwag na nating ulitin.
+          - Ako ang tama, aminin mo na.
+        audio: hindi_tayo_magkakasundo_ngayon
+        audio_text: Hindi tayo magkakasundo ngayon, pero salamat sa mahinahong usapan.
+      - type: fill_blank
+        sentence: "Subukan nating ___ muna bago tayo humusga."
+        translation: "Let's try to understand first before we judge."
+        answer: unawain
+        options: [unawain, sisihin, kalimutan]
+        audio: subukan_nating_unawain_muna_bago_tayo_humusga

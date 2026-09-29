@@ -1,0 +1,415 @@
+# Generated from 269-bookstore.yaml. Review pass 3 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: bookstore-review-03
+title: Bookstore - Review 3
+section: out-and-about
+description: "Review bookstore. Recommended interval: three days later."
+tip: Answer from memory before using choices or hints. This active recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: bookstore-3-review-03
+    title: Sections and shelves - Active recall
+    xp: 10
+    exercises:
+      - audio: pwede_po_ba_ninyo_akong_tulungan_hanapin
+        audio_text: Pwede po ba ninyo akong tulungan hanapin?
+        type: choice
+        prompt: How do you ask a staff member to help you find it?
+        answer: Pwede po ba ninyo akong tulungan hanapin?
+        distractors:
+          - Pwede po ba ninyong ibalik ito?
+          - Pwede po ba ninyong balutin ito?
+          - Pwede po ba ninyong bilhin ito?
+      - audio: nasa_ikalawang_istante_po
+        type: listen
+        answer_tl: Nasa ikalawang istante po
+        extra_words:
+          - seksyon
+          - libro
+      - type: translate
+        prompt_en: I am just browsing.
+        answer_tl: Tumitingin lang po ako.
+        extra_words:
+          - bumibili
+          - mamaya
+          - magkano
+      - type: match
+        pairs:
+          - tl: istante
+            en: shelf
+          - tl: seksyon
+            en: section
+          - tl: kasaysayan
+            en: history
+          - tl: pambata
+            en: for children
+      - audio: nasa_seksyon_po_ng_kasaysayan
+        audio_text: Nasa seksyon po ng kasaysayan.
+        type: choice
+        prompt: "'Nasa seksyon po ng kasaysayan' means..."
+        answer: It is in the history section
+        distractors:
+          - It is in the children's section
+          - It is out of stock
+          - It is on the top shelf
+      - type: translate
+        prompt_en: Where is the children's section?
+        answer_tl: Saan po ang seksyon ng pambata?
+        extra_words:
+          - kasaysayan
+          - magkano
+          - mamaya
+      - type: fill_blank
+        sentence: Nasa itaas po ng ___ ang mga diksyunaryo.
+        translation: The dictionaries are on the upper shelf.
+        answer: istante
+        options:
+          - istante
+          - mesa
+          - kahon
+      - type: translate
+        prompt_tl: Sa kabilang pasilyo po ang mga nobela.
+        answer_en: The novels are in the next aisle.
+        extra_words:
+          - upstairs
+          - closed
+          - sold
+  - id: bookstore-4-review-03
+    title: Price and condition - Active recall
+    xp: 10
+    exercises:
+      - audio: bago_pa_po_ang_edisyon_na_ito
+        type: listen
+        answer_tl: Bago pa po ang edisyon na ito
+        extra_words:
+          - luma
+          - mura
+      - type: translate
+        prompt_en: Is there a student discount?
+        answer_tl: Meron po bang diskwento para sa estudyante?
+        extra_words:
+          - senior
+          - presyo
+          - mamaya
+      - type: match
+        pairs:
+          - tl: bago
+            en: new
+          - tl: segunda mano
+            en: second-hand
+          - tl: sira ang pabalat
+            en: damaged cover
+          - tl: edisyon
+            en: edition
+      - audio: segunda_mano_po_ito
+        audio_text: Segunda mano po ito.
+        type: choice
+        prompt: "'Segunda mano po ito' means..."
+        answer: This is second-hand
+        distractors:
+          - This is brand new
+          - This is imported
+          - This is the last copy
+      - type: translate
+        prompt_en: How much is the new edition?
+        answer_tl: Magkano po ang bagong edisyon?
+        extra_words:
+          - luma
+          - saan
+          - kailan
+      - type: fill_blank
+        sentence: Medyo ___ po ang pabalat nito.
+        translation: The cover of this one is a bit damaged.
+        answer: sira
+        options:
+          - sira
+          - bago
+          - malinis
+      - type: translate
+        prompt_tl: Mas mura po ang lumang edisyon.
+        answer_en: The old edition is cheaper.
+        extra_words:
+          - newer
+          - thicker
+          - faster
+      - audio: meron_po_bang_mas_malinis_na_kopya
+        audio_text: Meron po bang mas malinis na kopya?
+        type: choice
+        prompt: How do you ask for a cleaner copy?
+        answer: Meron po bang mas malinis na kopya?
+        distractors:
+          - Meron po bang mas mahal na kopya?
+          - Meron po bang mas mabigat na kopya?
+          - Meron po bang mas luma na kopya?
+  - id: bookstore-5-review-03
+    title: Ordering and wrapping - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Leave my number, please.
+        answer_tl: Iiwan ko po ang numero ko.
+        extra_words:
+          - pangalan
+          - bayad
+          - mamaya
+      - type: match
+        pairs:
+          - tl: iorder
+            en: to order in
+          - tl: balutin
+            en: to wrap
+          - tl: regalo
+            en: gift
+          - tl: reserbahin
+            en: to reserve
+      - audio: pwede_po_bang_iorder
+        audio_text: Pwede po bang iorder?
+        type: choice
+        prompt: "'Pwede po bang iorder?' asks..."
+        answer: Can you order it in for me?
+        distractors:
+          - Can I return it?
+          - Can I pay later?
+          - Can you wrap it?
+      - type: translate
+        prompt_en: Please wrap it, it is a gift.
+        answer_tl: Pakibalot po, regalo kasi.
+        extra_words:
+          - resibo
+          - mamaya
+          - bayad
+      - type: fill_blank
+        sentence: Pwede po bang ___ hanggang bukas?
+        translation: Can you reserve it until tomorrow?
+        answer: reserbahin
+        options:
+          - reserbahin
+          - balutin
+          - ibalik
+      - type: translate
+        prompt_tl: Isang linggo po bago dumating ang order.
+        answer_en: The order takes a week to arrive.
+        extra_words:
+          - month
+          - hour
+          - never
+      - audio: tatawagan_po_namin_kayo_kapag_dumating
+        audio_text: Tatawagan po namin kayo kapag dumating.
+        type: choice
+        prompt: "'Tatawagan po namin kayo kapag dumating' means..."
+        answer: We will call you when it arrives
+        distractors:
+          - We will deliver it to your house
+          - We will refund you tomorrow
+          - We will keep it for a month
+      - audio: pakibalot_po_regalo_kasi
+        type: listen
+        answer_tl: Pakibalot po regalo kasi
+        extra_words:
+          - reserbahin
+          - iorder
+  - id: bookstore-6-review-03
+    title: Buying school supplies - Active recall
+    xp: 10
+    exercises:
+      - audio: meron_po_akong_listahan_ng_school_supplies
+        audio_text: Meron po akong listahan ng school supplies.
+        type: choice
+        prompt: "You are buying supplies from a school list. Say:"
+        answer: Meron po akong listahan ng school supplies
+        distractors:
+          - Wala po akong pera ngayon
+          - Sarado na po ba kayo
+          - Tumitingin lang po ako
+      - type: translate
+        prompt_en: I need ten notebooks and five pens.
+        answer_tl: Kailangan ko po ng sampung notebook at limang bolpen.
+        extra_words:
+          - lapis
+          - papel
+          - tatlong
+      - type: match
+        pairs:
+          - tl: listahan
+            en: list
+          - tl: pambura
+            en: eraser
+          - tl: gunting
+            en: scissors
+          - tl: krayola
+            en: crayons
+      - type: translate
+        prompt_tl: Ubos na po ang krayola tuwing enrollment.
+        answer_en: Crayons sell out during enrollment season.
+        accept:
+          - The crayons run out during enrollment
+        extra_words:
+          - cheap
+          - tomorrow
+          - plenty
+      - type: fill_blank
+        sentence: Pahingi po ng ___ at gunting.
+        translation: May I have an eraser and scissors.
+        answer: pambura
+        options:
+          - pambura
+          - krayola
+          - libro
+      - audio: sa_taas_po_ang_mga_school_supplies
+        audio_text: Sa taas po ang mga school supplies.
+        type: choice
+        prompt: "'Sa taas po ang mga school supplies' means..."
+        answer: The school supplies are upstairs
+        distractors:
+          - The school supplies are sold out
+          - The school supplies are on sale
+          - The school supplies are outside
+      - audio: sampung_notebook_po_sana
+        type: listen
+        answer_tl: Sampung notebook po sana
+        extra_words:
+          - bolpen
+          - lapis
+      - type: translate
+        prompt_en: That is all on my list.
+        answer_tl: Yun na po lahat sa listahan ko.
+        extra_words:
+          - kulang
+          - mamaya
+          - bayad
+  - id: bookstore-1-review-03
+    title: Books and supplies - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Bumibili ako ng lapis at papel.
+        answer_en: I am buying pencils and paper.
+        extra_words:
+          - books
+          - selling
+          - later
+      - type: fill_blank
+        sentence: Kailangan ko po ng bagong ___.
+        translation: I need a new notebook.
+        answer: notebook
+        options:
+          - notebook
+          - lapis
+          - libro
+      - audio: lapis_at_bolpen_po
+        type: listen
+        answer_tl: Lapis at bolpen po
+        extra_words:
+          - papel
+          - libro
+      - audio: aklatan
+        audio_text: Aklatan.
+        type: choice
+        prompt: "'Aklatan' means..."
+        answer: Library
+        distractors:
+          - Bookstore
+          - Classroom
+          - Publisher
+      - type: translate
+        prompt_en: Where are the notebooks?
+        answer_tl: Saan po ang mga notebook?
+        extra_words:
+          - libro
+          - magkano
+          - mamaya
+      - type: match
+        pairs:
+          - tl: libro
+            en: book
+          - tl: papel
+            en: paper
+          - tl: lapis
+            en: pencil
+          - tl: bolpen
+            en: ballpen
+      - audio: libro
+        audio_text: Libro.
+        type: choice
+        prompt: "'Libro' means..."
+        answer: Book
+        distractors:
+          - Library
+          - Notebook
+          - Page
+      - audio: bolpen
+        audio_text: Bolpen.
+        type: choice
+        prompt: "'Bolpen' means..."
+        answer: Ballpoint pen
+        distractors:
+          - Pencil
+          - Eraser
+          - Marker
+  - id: bookstore-2-review-03
+    title: Looking for a title - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Hahanapin ko po sa sistema.
+        answer_en: I will look it up in the system.
+        extra_words:
+          - tomorrow
+          - shelf
+          - order
+      - audio: wala_na_po_kaming_kopya
+        audio_text: Wala na po kaming kopya.
+        type: choice
+        prompt: "'Wala na po kaming kopya' means..."
+        answer: We have no copies left
+        distractors:
+          - We have many copies
+          - The book is new
+          - The book is expensive
+      - audio: hahanapin_ko_po_sa_sistema
+        type: listen
+        answer_tl: Hahanapin ko po sa sistema
+        extra_words:
+          - pamagat
+          - kopya
+      - type: translate
+        prompt_en: Do you have it in Tagalog?
+        answer_tl: Meron po ba nito sa Tagalog?
+        extra_words:
+          - Ingles
+          - libro
+          - mamaya
+      - type: match
+        pairs:
+          - tl: pamagat
+            en: title
+          - tl: may-akda
+            en: author
+          - tl: hanapin
+            en: to look for
+          - tl: nobela
+            en: novel
+      - audio: meron_po_ba_kayong_librong_ito
+        audio_text: Meron po ba kayong librong ito?
+        type: choice
+        prompt: How do you ask if they have a certain book?
+        answer: Meron po ba kayong librong ito?
+        distractors:
+          - Magkano po ang librong ito?
+          - Saan po ang librong ito?
+          - Bakit po ang librong ito?
+      - type: translate
+        prompt_en: The title is Noli Me Tangere.
+        answer_tl: Ang pamagat po ay Noli Me Tangere.
+        extra_words:
+          - may-akda
+          - magkano
+          - saan
+      - type: fill_blank
+        sentence: Sino po ang ___ ng librong ito?
+        translation: Who is the author of this book?
+        answer: may-akda
+        options:
+          - may-akda
+          - pamagat
+          - presyo

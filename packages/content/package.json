@@ -1,0 +1,30 @@
+{
+  "name": "@aral/content",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./bundle": "./dist/course_en_tl.json"
+  },
+  "scripts": {
+    "build": "tsx src/compile.ts",
+    "reviews:generate": "tsx scripts/generate-spaced-reviews.mjs",
+    "reviews:validate": "tsx scripts/validate-spaced-reviews.ts",
+    "qa": "tsx scripts/qa-units.mjs",
+    "typecheck": "tsc --noEmit",
+    "validate:web": "node scripts/validate-web-chunks.mjs",
+    "test": "node scripts/validate-web-chunks.mjs"
+  },
+  "dependencies": {
+    "@aral/core": "workspace:*",
+    "yaml": "^2.5.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.1",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}

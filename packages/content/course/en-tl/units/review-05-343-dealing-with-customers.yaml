@@ -1,0 +1,375 @@
+# Generated from 343-dealing-with-customers.yaml. Review pass 5 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: dealing-with-customers-review-05
+title: Dealing with customers - Review 5
+section: people-and-work
+description: "Review dealing with customers. Recommended interval: two weeks later."
+tip: Answer from memory before using choices or hints. This production pass changes the exercise order between
+  reviews.
+lessons:
+  - id: dealing-with-customers-5-review-05
+    title: Difficult moments - Production
+    xp: 15
+    exercises:
+      - audio: mahaba_po_ang_pila_pasensya_na
+        audio_text: Mahaba po ang pila, pasensya na.
+        type: choice
+        prompt: "'Mahaba po ang pila, pasensya na' means..."
+        answer: The line is long, sorry
+        distractors:
+          - The line is short, please wait
+          - We are closed, sorry
+          - The price is high, sorry
+      - type: translate
+        prompt_en: I'll call the manager.
+        answer_tl: Tatawagin ko po ang tagapamahala.
+        extra_words:
+          - ayoko, bukas, pila
+      - type: fill_blank
+        sentence: Konting ___ lang po, malapit na kayo.
+        translation: Just a little patience, you're almost up.
+        answer: pasensya
+        options:
+          - pasensya
+          - presyo
+          - resibo
+      - type: translate
+        prompt_tl: Hindi po namin sinasadya iyon.
+        answer_en: We didn't mean that.
+        accept:
+          - We did not do that on purpose
+        extra_words:
+          - again, refund, manager
+      - audio: tatawagin_ko_po_ang_tagapamahala
+        type: listen
+        answer_tl: Tatawagin ko po ang tagapamahala
+        extra_words:
+          - ayoko, bukas
+      - audio: tama_po_kayo_aayusin_namin_ito
+        audio_text: Tama po kayo, aayusin namin ito.
+        type: choice
+        prompt: Which de-escalates best?
+        answer: Tama po kayo, aayusin namin ito.
+        distractors:
+          - Mali po ang naiintindihan ninyo.
+          - Ganyan po talaga dito.
+          - Wala po kaming magagawa.
+      - type: translate
+        prompt_en: Thank you for your patience.
+        answer_tl: Salamat po sa pasensya ninyo.
+        extra_words:
+          - ayoko, bukas, galit
+      - type: match
+        pairs:
+          - tl: galit
+            en: angry
+          - tl: pila
+            en: line
+          - tl: pasensya
+            en: patience
+          - tl: tagapamahala
+            en: manager
+  - id: dealing-with-customers-6-review-05
+    title: Regulars - Production
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_en: You're our regular, so this is on us.
+        answer_tl: Suki po kayo, libre na po ito.
+        extra_words:
+          - ayoko, bayad, bukas
+      - type: translate
+        prompt_tl: Salamat sa tiwala ninyo sa amin.
+        answer_en: Thank you for your trust in us.
+        extra_words:
+          - money, again, sorry
+      - type: fill_blank
+        sentence: ___ po ninyo kami sa mga kaibigan ninyo.
+        translation: Please recommend us to your friends.
+        answer: Irekomenda
+        options:
+          - Irekomenda
+          - Iwasan
+          - Kalimutan
+      - audio: salamat_sa_tiwala_ninyo_sa_amin
+        type: listen
+        answer_tl: Salamat sa tiwala ninyo sa amin
+        extra_words:
+          - ayoko, bukas
+      - audio: balik_po_kayo_ha
+        audio_text: Balik po kayo ha.
+        type: choice
+        prompt: "'Balik po kayo ha' means..."
+        answer: Please come back
+        distractors:
+          - Please pay now
+          - Please wait here
+          - Please leave now
+      - type: translate
+        prompt_en: We'll set one aside for you.
+        answer_tl: Ititira po namin ang isa para sa inyo.
+        extra_words:
+          - ayoko, bukas, resibo
+      - audio: uy_suki_kumusta_po_kayo
+        audio_text: Uy, suki! Kumusta po kayo?
+        type: choice
+        prompt: Which welcomes back a regular?
+        answer: Uy, suki! Kumusta po kayo?
+        distractors:
+          - Sino po kayo?
+          - Bakit po kayo bumalik?
+          - Sarado na po kami.
+      - type: match
+        pairs:
+          - tl: suki
+            en: regular customer
+          - tl: tiwala
+            en: trust
+          - tl: rekomenda
+            en: to recommend
+          - tl: balik
+            en: to come back
+  - id: dealing-with-customers-1-review-05
+    title: Greeting and serving - Production
+    xp: 10
+    exercises:
+      - audio: ano_po_ang_maitutulong_ko
+        type: listen
+        answer_tl: Ano po ang maitutulong ko
+        extra_words:
+          - wala, bukas
+      - audio: magandang_umaga_po_tuloy_po_kayo
+        audio_text: Magandang umaga po, tuloy po kayo.
+        type: choice
+        prompt: Which greets a customer at the door?
+        answer: Magandang umaga po, tuloy po kayo.
+        distractors:
+          - Sarado na po kami.
+          - Bakit po kayo nandito?
+          - Wala po kaming paninda.
+      - type: translate
+        prompt_en: I'll get it for you right away.
+        answer_tl: Kukunin ko po iyan agad.
+        extra_words:
+          - bukas, ayoko, kostumer
+      - type: match
+        pairs:
+          - tl: kostumer
+            en: customer
+          - tl: maligayang pagdating
+            en: welcome
+          - tl: maghintay
+            en: to wait
+          - tl: tulong
+            en: help
+      - audio: ano_po_ang_maitutulong_ko
+        audio_text: Ano po ang maitutulong ko?
+        type: choice
+        prompt: "'Ano po ang maitutulong ko?' means..."
+        answer: How can I help you?
+        distractors:
+          - What is your name?
+          - Where are you going?
+          - How much do you want?
+      - audio: sandali_lang_po
+        audio_text: Sandali lang po.
+        type: choice
+        prompt: "'Sandali lang po' means..."
+        answer: Just a moment
+        distractors:
+          - Come back tomorrow
+          - Please leave
+          - Wait outside
+      - type: translate
+        prompt_tl: Maligayang pagdating po sa tindahan namin.
+        answer_en: Welcome to our shop.
+        extra_words:
+          - goodbye, office, tomorrow
+      - type: fill_blank
+        sentence: ___ po kayo sandali, kukunin ko lang.
+        translation: Please wait a moment, I'll just get it.
+        answer: Maghintay
+        options:
+          - Maghintay
+          - Umalis
+          - Bumalik
+  - id: dealing-with-customers-2-review-05
+    title: Answering questions - Production
+    xp: 10
+    exercises:
+      - audio: ito_po_ang_pwedeng_kapalit
+        audio_text: Ito po ang pwedeng kapalit.
+        type: choice
+        prompt: Which offers an alternative?
+        answer: Ito po ang pwedeng kapalit
+        distractors:
+          - Wala po akong alam
+          - Bumalik na lang po kayo
+          - Mahal po iyan
+      - type: translate
+        prompt_en: Would you like to try it?
+        answer_tl: Gusto po ba ninyong subukan?
+        extra_words:
+          - ayoko, bukas, sukat
+      - type: match
+        pairs:
+          - tl: stock
+            en: stock
+          - tl: ubos
+            en: sold out
+          - tl: sukat
+            en: size
+          - tl: kulay
+            en: color
+      - audio: ubos_na_po_ang_stock
+        audio_text: Ubos na po ang stock.
+        type: choice
+        prompt: "'Ubos na po ang stock' means..."
+        answer: The stock is sold out
+        distractors:
+          - The stock just arrived
+          - The stock is on sale
+          - The stock is upstairs
+      - type: translate
+        prompt_en: What size do you need?
+        answer_tl: Anong sukat po ang kailangan ninyo?
+        extra_words:
+          - kulay, wala, bukas
+      - type: fill_blank
+        sentence: May ibang ___ po kami sa loob.
+        translation: We have another color inside.
+        answer: kulay
+        options:
+          - kulay
+          - presyo
+          - kostumer
+      - type: translate
+        prompt_tl: Darating po ang bago sa Miyerkules.
+        answer_en: The new stock arrives on Wednesday.
+        extra_words:
+          - left, yesterday, size
+      - audio: ubos_na_po_ang_stock
+        type: listen
+        answer_tl: Ubos na po ang stock
+        extra_words:
+          - marami, bukas
+  - id: dealing-with-customers-3-review-05
+    title: Complaints - Production
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Let me check it first.
+        answer_tl: Titingnan ko po muna.
+        extra_words:
+          - ayoko, bukas, mali
+      - type: match
+        pairs:
+          - tl: reklamo
+            en: complaint
+          - tl: sira
+            en: defective
+          - tl: mali
+            en: wrong
+          - tl: papalitan
+            en: will replace
+      - audio: sira_po_ang_binili_ko
+        audio_text: Sira po ang binili ko.
+        type: choice
+        prompt: "'Sira po ang binili ko' means..."
+        answer: What I bought is defective
+        distractors:
+          - What I bought is expensive
+          - What I bought is missing
+          - What I bought is heavy
+      - type: translate
+        prompt_en: I'm sorry about that.
+        answer_tl: Pasensya na po sa nangyari.
+        extra_words:
+          - salamat, bukas, sira
+      - type: fill_blank
+        sentence: ___ po namin ito nang libre.
+        translation: We'll replace this for free.
+        answer: Papalitan
+        options:
+          - Papalitan
+          - Ibebenta
+          - Itatapon
+      - type: translate
+        prompt_tl: Mali po ang naibigay sa akin.
+        answer_en: The wrong one was given to me.
+        extra_words:
+          - right, expensive, tomorrow
+      - audio: pasensya_na_po_sa_nangyari
+        type: listen
+        answer_tl: Pasensya na po sa nangyari
+        extra_words:
+          - salamat, bukas
+      - audio: naiintindihan_ko_po_kayo
+        audio_text: Naiintindihan ko po kayo.
+        type: choice
+        prompt: Which acknowledges a complaint without arguing?
+        answer: Naiintindihan ko po kayo
+        distractors:
+          - Mali po kayo
+          - Wala po akong pakialam
+          - Hindi po namin problema iyan
+  - id: dealing-with-customers-4-review-05
+    title: Refunds and exchanges - Production
+    xp: 15
+    exercises:
+      - type: match
+        pairs:
+          - tl: resibo
+            en: receipt
+          - tl: isauli
+            en: to return
+          - tl: ibalik ang bayad
+            en: to refund
+          - tl: palitan
+            en: to exchange
+      - audio: may_resibo_po_ba_kayo
+        audio_text: May resibo po ba kayo?
+        type: choice
+        prompt: "'May resibo po ba kayo?' means..."
+        answer: Do you have a receipt?
+        distractors:
+          - Do you have change?
+          - Do you have a bag?
+          - Do you have an ID?
+      - type: translate
+        prompt_en: We can exchange it within seven days.
+        answer_tl: Pwede po namin itong palitan sa loob ng pitong araw.
+        extra_words:
+          - ayoko, bukas, resibo
+      - type: fill_blank
+        sentence: ___ po namin ang bayad ninyo.
+        translation: We'll refund your payment.
+        answer: Ibabalik
+        options:
+          - Ibabalik
+          - Kukunin
+          - Itataas
+      - type: translate
+        prompt_tl: Hindi po pwedeng isauli kung walang resibo.
+        answer_en: It can't be returned without a receipt.
+        extra_words:
+          - exchanged, tomorrow, free
+      - audio: may_resibo_po_ba_kayo
+        type: listen
+        answer_tl: May resibo po ba kayo
+        extra_words:
+          - wala, bukas
+      - audio: pasensya_po_lampas_na_po_sa_pitong_araw
+        audio_text: Pasensya po, lampas na po sa pitong araw.
+        type: choice
+        prompt: Which explains a refusal politely?
+        answer: Pasensya po, lampas na po sa pitong araw.
+        distractors:
+          - Hindi po pwede, tapos.
+          - Bahala po kayo.
+          - Umalis na po kayo.
+      - type: translate
+        prompt_en: Please sign here.
+        answer_tl: Pumirma po kayo dito.
+        extra_words:
+          - doon, ayoko, resibo

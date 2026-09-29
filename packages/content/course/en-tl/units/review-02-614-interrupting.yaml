@@ -1,0 +1,456 @@
+# Generated from 614-interrupting.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: interrupting-review-02
+title: Interrupting - Review 2
+section: fluency
+description: "Review interrupting. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: interrupting-2-review-02
+    title: May idadagdag lang ako - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Related to that, we saw the same pattern in Cebu last year.
+        answer_tl: Kaugnay niyan, ganoon din ang nakita namin sa Cebu noong isang taon.
+        extra_words:
+          - iba
+          - bukas
+          - malayo
+      - type: match
+        pairs:
+          - tl: may idadagdag lang ako
+            en: I just want to add
+          - tl: kaugnay niyan
+            en: related to that
+          - tl: sang-ayon ako diyan at
+            en: I agree with that, and
+          - tl: balik tayo sa sinasabi mo
+            en: back to what you were saying
+      - audio: may_idadagdag_lang_ako_doon
+        audio_text: May idadagdag lang ako doon — nangyari na iyan sa amin noong Enero.
+        type: choice
+        prompt: Which interruption adds to the speaker instead of derailing them?
+        answer: May idadagdag lang ako doon — nangyari na iyan sa amin noong Enero.
+        distractors:
+          - Mali ang sinasabi mo.
+          - Iba ang pag-usapan natin.
+          - Tapos ka na ba?
+      - audio: kaugnay_niyan_may_report_akong_naipadala
+        type: fill_blank
+        sentence: ___ niyan, may report akong naipadala kanina.
+        translation: Related to that, I sent a report earlier.
+        answer: Kaugnay
+        options:
+          - Kaugnay
+          - Kabaligtaran
+          - Kasama
+      - audio: balik_tayo_sa_sinasabi_mo
+        audio_text: Balik tayo sa sinasabi mo.
+        type: choice
+        prompt: "'Balik tayo sa sinasabi mo' does what?"
+        answer: hands the floor back to the previous speaker
+        distractors:
+          - takes the floor for longer
+          - ends the meeting
+          - changes the subject
+      - audio: kaugnay_niyan_may_isa_pa
+        type: listen
+        answer_tl: Kaugnay niyan, may isa pa
+        accept:
+          - Kaugnay niyan may isa pa
+        extra_words:
+          - idadagdag
+          - balik
+      - audio: balik_tayo_sa_sinasabi_mo_hindi_ko_sinasadyang
+        type: translate
+        prompt_tl: Balik tayo sa sinasabi mo, hindi ko sinasadyang putulin ang kwento.
+        answer_en: Back to what you were saying, I didn't mean to cut your story off.
+        accept:
+          - Let's return to your point, I didn't mean to interrupt your story
+        extra_words:
+          - forward
+          - cheaper
+          - angrily
+      - type: fill_blank
+        sentence: May ___ lang ako bago mo ituloy, isang linya lang.
+        translation: I just want to add something before you continue, just one line.
+        answer: idadagdag
+        options:
+          - idadagdag
+          - itatapon
+          - ikakain
+  - id: interrupting-3-review-02
+    title: Tapusin ko lang - Guided recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Sandali, hindi pa ako ___ sa sinasabi ko.
+        translation: Hold on, I'm not done with what I'm saying.
+        answer: tapos
+        options:
+          - tapos
+          - gutom
+          - pagod
+      - audio: pakinggan_mo_muna_ako_hanggang_dulo
+        type: translate
+        prompt_tl: Pakinggan mo muna ako hanggang dulo, saka ka magtanong.
+        answer_en: Hear me out to the end first, then ask your questions.
+        accept:
+          - Let me finish first, then you can ask
+        extra_words:
+          - never
+          - quietly
+          - cheaper
+      - audio: sandali_tapusin_ko_lang_ang_punto_ko
+        audio_text: Sandali, tapusin ko lang ang punto ko — pagkatapos, ikaw naman.
+        hint: Promising them a turn is what keeps it from sounding harsh.
+        type: choice
+        prompt: You were cut off mid-point. Which reply reclaims the floor politely?
+        answer: Sandali, tapusin ko lang ang punto ko — pagkatapos, ikaw naman.
+        distractors:
+          - Huwag mo akong putulin.
+          - Bastos ka.
+          - Sige, ikaw na lang ang magsalita.
+      - type: match
+        pairs:
+          - tl: tapusin ko lang
+            en: let me just finish
+          - tl: sandali, hindi pa ako tapos
+            en: hold on, I'm not done
+          - tl: pakinggan mo muna ako
+            en: hear me out first
+          - tl: pagkatapos ko, ikaw naman
+            en: after me, it's your turn
+      - audio: pakinggan_mo_muna_ako_may_punto_ako
+        type: fill_blank
+        sentence: ___ mo muna ako, may punto akong hindi pa nasasabi.
+        translation: Hear me out first, I have a point I haven't said yet.
+        answer: Pakinggan
+        options:
+          - Pakinggan
+          - Kalimutan
+          - Iwasan
+      - audio: pagkatapos_ikaw_naman
+        audio_text: Pagkatapos, ikaw naman.
+        type: choice
+        prompt: Adding 'pagkatapos, ikaw naman' has what effect?
+        answer: it promises the other person a turn, so the pushback feels fair
+        distractors:
+          - it silences the other person for good
+          - it changes the topic
+          - it apologizes for speaking
+      - audio: tapusin_ko_lang_ang_punto_ko
+        type: listen
+        answer_tl: Tapusin ko lang ang punto ko
+        extra_words:
+          - pakinggan
+          - sandali
+      - type: translate
+        prompt_en: Let me just finish, it's only two more sentences.
+        answer_tl: Tapusin ko lang, dalawang pangungusap na lang ito.
+        extra_words:
+          - marami
+          - bukas
+          - malayo
+  - id: interrupting-4-review-02
+    title: Pagbibigay ng pagkakataon - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Go ahead and speak, we have time.
+        answer_tl: Sige, magsalita ka, may oras pa tayo.
+        extra_words:
+          - tumahimik
+          - bukas
+          - wala
+      - type: fill_blank
+        sentence: Hindi pa ___ si Ana, pakinggan muna natin siya.
+        translation: Ana hasn't spoken yet, let's hear her first.
+        answer: nakakapagsalita
+        options:
+          - nakakapagsalita
+          - nakakakain
+          - nakakatulog
+      - audio: may_sasabihin_ka_ba
+        type: translate
+        prompt_tl: May sasabihin ka ba? Parang matagal ka nang gustong sumingit.
+        answer_en: Did you want to say something? It looks like you've been wanting to cut in.
+        accept:
+          - Do you have something to say? You seem to have been waiting to jump in
+        extra_words:
+          - nothing
+          - cheaper
+          - tomorrow
+      - type: match
+        pairs:
+          - tl: ikaw naman
+            en: your turn now
+          - tl: may sasabihin ka ba
+            en: did you want to say something
+          - tl: sige, magsalita ka
+            en: go ahead, speak
+          - tl: hindi pa nakakapagsalita
+            en: hasn't had a chance to speak
+      - audio: sandali_si_jun_yata_ang_gustong_magsalita
+        audio_text: Sandali, si Jun yata ang gustong magsalita — sige, Jun.
+        type: choice
+        prompt: Someone quiet has been trying to speak. Which line brings them in?
+        answer: Sandali, si Jun yata ang gustong magsalita — sige, Jun.
+        distractors:
+          - Ako muna ulit.
+          - Wala nang oras para sa iba.
+          - Tapos na ang usapan.
+      - audio: magsasalita_ka_ba_parang_may_gusto_kang_idagdag
+        type: fill_blank
+        sentence: ___ ka ba? Parang may gusto kang idagdag.
+        translation: Did you want to say something? You look like you have something to add.
+        answer: Magsasalita
+        options:
+          - Magsasalita
+          - Aalis
+          - Kakain
+      - audio: anyayahan_ang_tahimik_na_magsalita
+        audio_text: Anyayahan ang tahimik na magsalita.
+        type: choice
+        prompt: Why deliberately invite quieter people to speak in a meeting?
+        answer: in group settings many will not cut in on their own
+        distractors:
+          - it fills the remaining time
+          - it makes the meeting shorter
+          - it is required by protocol
+      - audio: ikaw_naman_sige
+        type: listen
+        answer_tl: Ikaw naman, sige
+        accept:
+          - Ikaw naman sige
+        extra_words:
+          - magsalita
+          - sasabihin
+  - id: interrupting-5-review-02
+    title: Pagsingit sa telepono - Guided recall
+    xp: 10
+    exercises:
+      - audio: putol_putol_ang_linya_pakiulit
+        type: listen
+        answer_tl: Putol-putol ang linya, pakiulit
+        accept:
+          - Putol putol ang linya pakiulit
+        extra_words:
+          - marinig
+          - overlap
+        grading:
+          hyphens: true
+      - type: translate
+        prompt_en: Go ahead, you first — I'll wait for you to finish.
+        answer_tl: Sige, ikaw muna — hihintayin kong matapos ka.
+        extra_words:
+          - hindi
+          - bukas
+          - malayo
+      - type: fill_blank
+        sentence: Hindi kita ___, mahina ang signal dito.
+        translation: I can't hear you, the signal is weak here.
+        answer: marinig
+        options:
+          - marinig
+          - makita
+          - mahawakan
+      - audio: putol_putol_ang_linya
+        type: translate
+        prompt_tl: Putol-putol ang linya, pakiulit na lang ang huling sinabi mo.
+        answer_en: The line keeps breaking up, please repeat the last thing you said.
+        accept:
+          - The connection is choppy, could you repeat your last sentence
+        extra_words:
+          - clearer
+          - tomorrow
+          - refuse
+      - audio: nag_o_overlap_tayo_sige_ikaw_muna
+        audio_text: Nag-o-overlap tayo — sige, ikaw muna, tapos ako.
+        type: choice
+        prompt: You and the other caller keep talking over each other. Which line fixes it?
+        answer: Nag-o-overlap tayo — sige, ikaw muna, tapos ako.
+        distractors:
+          - Tumahimik ka muna.
+          - Bakit ka ba nagsasalita?
+          - Ibababa ko na.
+      - type: match
+        pairs:
+          - tl: hindi kita marinig
+            en: I can't hear you
+          - tl: nag-o-overlap tayo
+            en: we're talking over each other
+          - tl: sige, ikaw muna
+            en: go ahead, you first
+          - tl: putol-putol ang linya
+            en: the line keeps breaking up
+      - audio: putol_putol_ang_linya_tatawag_na_lang_ako_ulit
+        type: fill_blank
+        sentence: ___ ang linya, tatawag na lang ako ulit mamaya.
+        translation: The line keeps breaking up, I'll just call again later.
+        answer: Putol-putol
+        options:
+          - Putol-putol
+          - Malinaw
+          - Tahimik
+        grading:
+          hyphens: true
+      - audio: nag_o_overlap_tayo
+        audio_text: Nag-o-overlap tayo.
+        type: choice
+        prompt: "'Nag-o-overlap tayo' describes..."
+        answer: both people speaking at the same time
+        distractors:
+          - a dropped call
+          - a scheduling conflict
+          - a mistaken number
+  - id: interrupting-6-review-02
+    title: Pulong sa trabaho - Guided recall
+    xp: 10
+    exercises:
+      - audio: itabi_muna_natin_iyan
+        audio_text: Itabi muna natin iyan.
+        type: choice
+        prompt: "'Itabi muna natin iyan' promises that the topic will be..."
+        answer: taken up later, not dropped
+        distractors:
+          - thrown out entirely
+          - decided right now
+          - handed to someone else
+      - audio: bumalik_tayo_sa_agenda
+        type: listen
+        answer_tl: Bumalik tayo sa agenda
+        extra_words:
+          - kulang
+          - itabi
+      - type: translate
+        prompt_en: Let's get back to the agenda, we can talk about this over lunch.
+        answer_tl: Bumalik tayo sa agenda, pwede natin itong pag-usapan sa tanghalian.
+        extra_words:
+          - umalis
+          - malayo
+          - bukas
+      - type: fill_blank
+        sentence: ___ na ang oras, tatlong item pa ang natitira.
+        translation: We're running out of time, three items are still left.
+        answer: Kulang
+        options:
+          - Kulang
+          - Sobra
+          - Tapos
+      - audio: itabi_muna_natin_iyan_at_pag_usapan_pagkatapos
+        type: translate
+        prompt_tl: Itabi muna natin iyan at pag-usapan pagkatapos ng pulong.
+        answer_en: Let's park that for now and discuss it after the meeting.
+        accept:
+          - Let's set that aside and talk about it after the meeting
+        extra_words:
+          - never
+          - louder
+          - cheaper
+      - type: match
+        pairs:
+          - tl: bumalik tayo sa agenda
+            en: let's get back to the agenda
+          - tl: kulang na ang oras
+            en: we're running out of time
+          - tl: itabi muna natin iyan
+            en: let's park that for now
+          - tl: pag-usapan natin pagkatapos
+            en: let's discuss it afterwards
+      - audio: baka_pwede_tayong_bumalik_sa_agenda
+        audio_text: Pasensiya na sa pagputol — baka pwede tayong bumalik sa agenda, kulang na ang oras.
+        type: choice
+        prompt: The meeting is drifting. Which interruption brings it back on track?
+        answer: Pasensiya na sa pagputol — baka pwede tayong bumalik sa agenda, kulang na ang oras.
+        distractors:
+          - Wala tayong napapala dito.
+          - Ang tagal naman ninyo.
+          - Aalis na ako.
+      - audio: pag_usapan_natin_pagkatapos_ng_pulong
+        type: fill_blank
+        sentence: ___ natin pagkatapos ng pulong para hindi tayo maubusan ng oras.
+        translation: Let's discuss it after the meeting so we don't run out of time.
+        answer: Pag-usapan
+        options:
+          - Pag-usapan
+          - Kalimutan
+          - Ipagbili
+        grading:
+          hyphens: true
+  - id: interrupting-1-review-02
+    title: Sandali lang - Guided recall
+    xp: 10
+    exercises:
+      - audio: pasensiya_na_po_sa_pagputol
+        audio_text: Pasensiya na po sa pagputol — may maidadagdag lang po sana ako.
+        type: choice
+        prompt: Which interruption fits a meeting with a client?
+        answer: Pasensiya na po sa pagputol — may maidadagdag lang po sana ako.
+        distractors:
+          - Teka nga.
+          - Hoy, sandali.
+          - Tumigil ka muna.
+      - type: match
+        pairs:
+          - tl: sandali lang
+            en: just a second
+          - tl: teka
+            en: hold on (casual)
+          - tl: saglit lang po
+            en: just a moment (polite)
+          - tl: pasensiya na sa pagputol
+            en: sorry for cutting in
+      - audio: pasensiya_na_sa_pagputol_mahalaga_lang_talaga
+        type: fill_blank
+        sentence: Pasensiya na sa ___, mahalaga lang talaga ito.
+        translation: Sorry for cutting in, this really is important.
+        answer: pagputol
+        options:
+          - pagputol
+          - pagkain
+          - pagtulog
+      - audio: teka_nga
+        audio_text: Teka nga.
+        type: choice
+        prompt: Which is the most casual of these interruptions?
+        answer: Teka nga.
+        distractors:
+          - Saglit lang po.
+          - Pasensiya na po sa pagputol.
+          - Kung papayagan po ninyo.
+      - audio: sandali_lang_may_idadagdag_ako
+        type: listen
+        answer_tl: Sandali lang, may idadagdag ako
+        accept:
+          - Sandali lang may idadagdag ako
+        extra_words:
+          - saglit
+          - pagputol
+      - type: translate
+        prompt_en: Sorry for cutting in, but this changes the numbers.
+        answer_tl: Pasensiya na sa pagputol, pero nagbabago nito ang mga numero.
+        extra_words:
+          - salamat
+          - bukas
+          - malayo
+      - type: fill_blank
+        sentence: ___ lang po, may tanong lang ako sa unang bahagi.
+        translation: Just a moment, I have a question about the first part.
+        answer: Saglit
+        options:
+          - Saglit
+          - Salamat
+          - Sayang
+      - audio: sandali_lang_gusto_ko_lang_linawin
+        type: translate
+        prompt_tl: Sandali lang, gusto ko lang linawin ang isang bagay bago tayo tumuloy.
+        answer_en: Just a second, I only want to clarify one thing before we continue.
+        accept:
+          - Hold on, I just want to clear up one thing before we move on
+        extra_words:
+          - afterwards
+          - louder
+          - cheaper

@@ -1,0 +1,278 @@
+id: breakfast-foods
+title: Breakfast
+section: foundations
+description: Name common Filipino breakfast dishes and say what you eat in the morning.
+tip: >-
+  Breakfast is "almusal", and the verb for eating breakfast is "mag-almusal".
+  Many breakfast names are blends of a viand and "sinangag" (garlic fried rice)
+  plus egg — "tapsilog" is tapa, sinangag, itlog. To say what you eat, use the
+  habitual form: "Kumakain ako ng tinapay tuwing umaga." = I eat bread every
+  morning.
+lessons:
+  - id: breakfast-foods-1
+    title: Breakfast words
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: almusal, en: breakfast }
+          - { tl: sinangag, en: garlic fried rice }
+          - { tl: itlog, en: egg }
+          - { tl: tinapay, en: bread }
+      - type: choice
+        prompt: "'Almusal' means..."
+        answer: Breakfast
+        distractors: [Lunch, Dinner, Snack]
+        audio: almusal
+        audio_text: Almusal.
+      - type: choice
+        prompt: "'Sinangag' means..."
+        answer: Garlic fried rice
+        distractors: [Plain rice, Rice porridge, Sticky rice]
+        audio: sinangag
+        audio_text: Sinangag.
+      - type: translate
+        prompt_tl: Masarap ang almusal.
+        answer_en: The breakfast is delicious.
+        extra_words: [lunch, cheap, cold]
+      - type: fill_blank
+        sentence: "Kumakain ako ng ___ tuwing umaga."
+        translation: "I eat bread every morning."
+        answer: tinapay
+        options: [tinapay, kanin, isda]
+      - type: listen
+        audio: masarap_ang_almusal
+        answer_tl: Masarap ang almusal
+        extra_words: [hapunan, mura]
+      - type: choice
+        prompt: "Which word means 'egg'?"
+        answer: Itlog
+        distractors: [Isda, Gatas, Kanin]
+        audio: itlog
+        audio_text: Itlog.
+      - type: translate
+        prompt_en: I want bread.
+        answer_tl: Gusto ko ng tinapay.
+        extra_words: [kanin, ayaw, itlog]
+  - id: breakfast-foods-2
+    title: Rice and eggs
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: kanin, en: cooked rice }
+          - { tl: pritong itlog, en: fried egg }
+          - { tl: asin, en: salt }
+          - { tl: mantika, en: cooking oil }
+      - type: choice
+        prompt: "'Pritong itlog' means..."
+        answer: Fried egg
+        distractors: [Boiled egg, Salted egg, Egg soup]
+        audio: pritong_itlog
+        audio_text: Pritong itlog.
+      - type: translate
+        prompt_tl: May itlog at kanin ako.
+        answer_en: I have egg and rice.
+        extra_words: [bread, milk, coffee]
+      - type: translate
+        prompt_en: The fried rice is hot.
+        answer_tl: Mainit ang sinangag.
+        extra_words: [malamig, kanin, masarap]
+      - type: fill_blank
+        sentence: "Kulang ng ___ ang itlog."
+        translation: "The egg needs more salt."
+        answer: asin
+        options: [asin, gatas, tubig]
+        hint: '"Kulang ng" means it lacks something.'
+      - type: choice
+        prompt: "How do you say 'I am eating rice'?"
+        answer: Kumakain ako ng kanin
+        distractors: [Umiinom ako ng kanin, Kumain ka ng kanin, Kanin ako ng kumakain]
+        audio: kumakain_ako_ng_kanin
+        audio_text: Kumakain ako ng kanin.
+      - type: listen
+        audio: mainit_ang_sinangag
+        answer_tl: Mainit ang sinangag
+        extra_words: [malamig, kanin]
+      - type: translate
+        prompt_tl: Gusto ko ng pritong itlog.
+        answer_en: I want a fried egg.
+        accept: ["I would like a fried egg"]
+        extra_words: [bread, cold, buy]
+  - id: breakfast-foods-3
+    title: Silog dishes
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: tapsilog, en: beef tapa with rice and egg }
+          - { tl: tocino, en: sweet cured pork }
+          - { tl: longganisa, en: Filipino sausage }
+          - { tl: daing, en: dried fish }
+      - type: choice
+        prompt: "'Longganisa' means..."
+        answer: Filipino sausage
+        distractors: [Dried fish, Cured beef, Rice cake]
+        audio: longganisa
+        audio_text: Longganisa.
+      - type: translate
+        prompt_en: I want tapsilog.
+        answer_tl: Gusto ko ng tapsilog.
+        extra_words: [tocino, ayaw, tubig]
+      - type: translate
+        prompt_tl: Matamis ang tocino.
+        answer_en: The tocino is sweet.
+        extra_words: [salty, sour, sausage]
+      - type: fill_blank
+        sentence: "Maalat ang ___."
+        translation: "The dried fish is salty."
+        answer: daing
+        options: [daing, tocino, tinapay]
+      - type: choice
+        prompt: "Which dish is sweet cured pork?"
+        answer: Tocino
+        distractors: [Daing, Longganisa, Sinangag]
+        audio: tocino
+        audio_text: Tocino.
+      - type: listen
+        audio: gusto_ko_ng_longganisa
+        answer_tl: Gusto ko ng longganisa
+        extra_words: [ayaw, tocino]
+      - type: translate
+        prompt_tl: Ayaw ko ng daing.
+        answer_en: I don't like dried fish.
+        accept: ["I don't want dried fish"]
+        extra_words: [sausage, sweet, morning]
+  - id: breakfast-foods-4
+    title: Morning drinks
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: kape, en: coffee }
+          - { tl: gatas, en: milk }
+          - { tl: asukal, en: sugar }
+          - { tl: tsokolate, en: hot chocolate }
+      - type: choice
+        prompt: "'Asukal' means..."
+        answer: Sugar
+        distractors: [Salt, Milk, Butter]
+        audio: asukal
+        audio_text: Asukal.
+      - type: translate
+        prompt_en: I drink coffee every morning.
+        answer_tl: Umiinom ako ng kape tuwing umaga.
+        extra_words: [gatas, gabi, kumakain]
+        hint: '"Tuwing" marks a habit.'
+      - type: translate
+        prompt_tl: Walang asukal ang kape ko.
+        answer_en: My coffee has no sugar.
+        extra_words: [milk, hot, sweet]
+      - type: fill_blank
+        sentence: "Gusto ko ng kape na may ___."
+        translation: "I want coffee with milk."
+        answer: gatas
+        options: [gatas, asin, mantika]
+      - type: choice
+        prompt: "'Mainit na tsokolate' means..."
+        answer: Hot chocolate
+        distractors: [Cold chocolate, Chocolate cake, Sweet coffee]
+        audio: mainit_na_tsokolate
+        audio_text: Mainit na tsokolate.
+      - type: listen
+        audio: umiinom_ako_ng_kape
+        answer_tl: Umiinom ako ng kape
+        extra_words: [gatas, tubig]
+      - type: translate
+        prompt_tl: Matamis ang tsokolate.
+        answer_en: The hot chocolate is sweet.
+        accept: ["The chocolate is sweet"]
+        extra_words: [bitter, coffee, milk]
+  - id: breakfast-foods-5
+    title: Putting it together
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: mag-almusal, en: to eat breakfast }
+          - { tl: lugaw, en: rice porridge }
+          - { tl: prutas, en: fruit }
+          - { tl: saging, en: banana }
+      - type: choice
+        prompt: "'Nag-almusal na ako' means..."
+        answer: I already ate breakfast
+        distractors: [I will eat breakfast, I am eating breakfast, I skipped breakfast]
+        audio: nag_almusal_na_ako
+        audio_text: Nag-almusal na ako.
+      - type: translate
+        prompt_en: I ate breakfast at home.
+        answer_tl: Nag-almusal ako sa bahay.
+        extra_words: [opisina, kakain, kape]
+      - type: translate
+        prompt_tl: Kumakain ako ng saging tuwing umaga.
+        answer_en: I eat a banana every morning.
+        extra_words: [bread, night, drink]
+      - type: fill_blank
+        sentence: "Mainit ang ___ kapag maulan."
+        translation: "Rice porridge is warm when it is rainy."
+        answer: lugaw
+        options: [lugaw, saging, asukal]
+      - type: choice
+        prompt: "Which one is a fruit?"
+        answer: Saging
+        distractors: [Longganisa, Sinangag, Asin]
+        audio: saging
+        audio_text: Saging.
+      - type: listen
+        audio: nag_almusal_ako_sa_bahay
+        answer_tl: Nag-almusal ako sa bahay
+        extra_words: [opisina, kape]
+      - type: translate
+        prompt_tl: Ano ang almusal mo?
+        answer_en: What is your breakfast?
+        accept: ["What did you have for breakfast?"]
+        extra_words: [where, dinner, who]
+  - id: breakfast-foods-6
+    title: Breakfast talk
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "A friend asks 'Nag-almusal ka na ba?' A natural reply is..."
+        answer: Oo, kanina pa
+        distractors: [Sa palengke po, Hindi ko alam ang oras, Wala akong bahay]
+        audio: oo_kanina_pa
+        audio_text: Oo, kanina pa.
+      - type: translate
+        prompt_en: Not yet, I am still cooking.
+        answer_tl: Hindi pa, nagluluto pa ako.
+        extra_words: [oo, kumain, mamaya]
+      - type: match
+        pairs:
+          - { tl: Nag-almusal ka na ba?, en: Have you had breakfast? }
+          - { tl: Hindi pa., en: Not yet. }
+          - { tl: Kanina pa., en: A while ago already. }
+          - { tl: Sarap!, en: Yum! }
+      - type: translate
+        prompt_tl: Sabay tayong mag-almusal.
+        answer_en: Let's have breakfast together.
+        extra_words: [dinner, cook, alone]
+        hint: '"Sabay" means doing something at the same time.'
+      - type: fill_blank
+        sentence: "___ ka na ba ng kape?"
+        translation: "Have you had coffee already?"
+        answer: Uminom
+        options: [Uminom, Kumain, Bumili]
+      - type: listen
+        audio: hindi_pa_ako_nag_almusal
+        answer_tl: Hindi pa ako nag-almusal
+        extra_words: [tanghalian, kape]
+      - type: choice
+        prompt: "How do you offer someone breakfast politely?"
+        answer: Mag-almusal po tayo
+        distractors: [Mag-almusal ako lang, Wala pong almusal, Ayaw ko po ng almusal]
+        audio: mag_almusal_po_tayo
+        audio_text: Mag-almusal po tayo.
+      - type: translate
+        prompt_en: The breakfast is ready.
+        answer_tl: Handa na ang almusal.
+        extra_words: [hapunan, wala, mainit]

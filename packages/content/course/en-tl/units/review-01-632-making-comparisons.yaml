@@ -1,0 +1,447 @@
+# Generated from 632-making-comparisons.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: making-comparisons-review-01
+title: Making comparisons - Review 1
+section: fluency
+description: "Review making comparisons. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: making-comparisons-1-review-01
+    title: Mas at kaysa - Recognition
+    xp: 10
+    exercises:
+      - audio: mas_mabilis_ang_tren_kaysa_sa_bus
+        audio_text: Mas mabilis ang tren kaysa sa bus.
+        type: choice
+        prompt: Which sentence compares two things correctly?
+        answer: Mas mabilis ang tren kaysa sa bus.
+        distractors:
+          - Mas mabilis ang tren sa bus na mas.
+          - Kaysa mabilis ang tren bus.
+          - Ang tren mas kaysa bus mabilis.
+      - audio: mas_mahal_ang_bagong_modelo_pero_mas_matibay_naman
+        type: translate
+        prompt_tl: Mas mahal ang bagong modelo, pero mas matibay naman.
+        answer_en: The new model is more expensive, but it's sturdier.
+        accept:
+          - The newer model costs more, but it lasts better
+        extra_words:
+          - cheaper
+          - weaker
+          - tomorrow
+      - type: fill_blank
+        sentence: Mas malapit ang palengke ___ sa mall.
+        translation: The market is closer than the mall.
+        answer: kaysa
+        options:
+          - kaysa
+          - kasing
+          - pinaka
+      - type: translate
+        prompt_en: This one is bigger than the one we saw yesterday.
+        answer_tl: Mas malaki ito kaysa sa nakita natin kahapon.
+        extra_words:
+          - maliit
+          - mura
+          - bukas
+      - audio: mas_mabilis_ang_tren_kaysa_sa_bus
+        type: listen
+        answer_tl: Mas mabilis ang tren kaysa sa bus
+        extra_words:
+          - mahal
+          - matibay
+      - audio: kasingmahal_ng_luma
+        audio_text: Kasingmahal ng luma.
+        type: choice
+        prompt: "'Kasingmahal ng luma' means..."
+        answer: Just as expensive as the old one
+        distractors:
+          - Cheaper than the old one
+          - Older than this one
+          - Not for sale
+      - audio: siya_ang_pinakamabait_sa_buong_pamilya
+        type: fill_blank
+        sentence: Siya ang ___mabait sa buong pamilya.
+        translation: She is the kindest in the whole family.
+        answer: pinaka
+        options:
+          - pinaka
+          - mas
+          - kasing
+      - type: match
+        pairs:
+          - tl: mas
+            en: more
+          - tl: kaysa sa
+            en: than
+          - tl: pinaka
+            en: the most (prefix)
+          - tl: kasing
+            en: as ... as (prefix)
+  - id: making-comparisons-2-review-01
+    title: Pareho o magkaiba - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: They look alike, but they're not the same brand.
+        answer_tl: Magkamukha sila, pero hindi pareho ang tatak.
+        extra_words:
+          - ibang
+          - mahal
+          - bukas
+      - type: fill_blank
+        sentence: Malaki ang ___ ng presyo nila, halos doble.
+        translation: The gap in their prices is big, almost double.
+        answer: agwat
+        options:
+          - agwat
+          - gabi
+          - gutom
+      - audio: magkatulad_ang_laki_pero_magkaiba_ang_bigat
+        type: translate
+        prompt_tl: Magkatulad ang laki, pero magkaiba ang bigat.
+        answer_en: They're the same size, but different weights.
+        accept:
+          - The sizes match but the weights differ
+        extra_words:
+          - color
+          - cheaper
+          - later
+      - audio: halos_wala_namang_pinagkaiba
+        type: listen
+        answer_tl: Halos wala namang pinagkaiba
+        extra_words:
+          - agwat
+          - magkatulad
+      - audio: doble_ang_presyo
+        audio_text: Doble ang presyo.
+        type: choice
+        prompt: "'Doble ang presyo' means..."
+        answer: The price is twice as much
+        distractors:
+          - The price is half
+          - The price dropped
+          - The price is fixed
+      - audio: pareho_lang_naman_sila_para_sa_akin
+        type: fill_blank
+        sentence: ___ lang naman sila para sa akin, kahit alin okay.
+        translation: They're the same to me, either one is fine.
+        answer: Pareho
+        options:
+          - Pareho
+          - Magkaiba
+          - Malayo
+      - audio: halos_wala_namang_pinagkaiba_pareho_lang_ang_kalidad
+        audio_text: Halos wala namang pinagkaiba, pareho lang ang kalidad.
+        type: choice
+        prompt: Which line says the two options are effectively equal?
+        answer: Halos wala namang pinagkaiba, pareho lang ang kalidad.
+        distractors:
+          - Malayo ang agwat nila.
+          - Mas mabuti ang una.
+          - Ayoko sa dalawa.
+      - type: match
+        pairs:
+          - tl: pinagkaiba
+            en: difference
+          - tl: pareho
+            en: the same
+          - tl: magkatulad
+            en: alike
+          - tl: agwat
+            en: gap
+  - id: making-comparisons-3-review-01
+    title: Sukat ng pagkakaiba - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ lang ang pagkakaiba, mga limang piso siguro.
+        translation: The difference is small, maybe about five pesos.
+        answer: Kaunti
+        options:
+          - Kaunti
+          - Malaki
+          - Doble
+      - type: translate
+        prompt_en: It's a little slower, but much cheaper.
+        answer_tl: Medyo mas mabagal, pero mas mura nang malaki.
+        extra_words:
+          - mabilis
+          - mahal
+          - kahapon
+      - audio: malayo_ang_lamang_ng_luma_pagdating_sa_tibay
+        type: listen
+        answer_tl: Malayo ang lamang ng luma pagdating sa tibay
+        extra_words:
+          - bahagya
+          - kaunti
+      - audio: pagdating_sa_kalidad
+        audio_text: Pagdating sa kalidad
+        type: choice
+        prompt: "'Pagdating sa' introduces..."
+        answer: The aspect being compared
+        distractors:
+          - A time of arrival
+          - A destination
+          - A price
+      - audio: sobra_sobra_na_ang_laki_nito
+        type: fill_blank
+        sentence: ___-sobra na ang laki nito para sa kuwarto ko.
+        translation: This is excessively big for my room.
+        answer: Sobra
+        options:
+          - Sobra
+          - Kulang
+          - Konti
+      - type: match
+        pairs:
+          - tl: kaunti lang
+            en: only slightly
+          - tl: malayo ang lamang
+            en: far ahead
+          - tl: bahagya
+            en: marginally
+          - tl: sobra-sobra
+            en: excessively
+      - audio: bahagya_lang_siyang_mas_mahal
+        audio_text: Bahagya lang siyang mas mahal, halos hindi mo mapapansin.
+        type: choice
+        prompt: Which describes a small difference?
+        answer: Bahagya lang siyang mas mahal, halos hindi mo mapapansin.
+        distractors:
+          - Sobrang layo ng presyo.
+          - Doble ang presyo niya.
+          - Libre ang isa.
+      - audio: malayo_ang_lamang_ng_luma_pagdating_sa_tibay
+        type: translate
+        prompt_tl: Malayo ang lamang ng luma pagdating sa tibay.
+        answer_en: The old one is far ahead when it comes to durability.
+        accept:
+          - In terms of durability, the old one wins by a lot
+        extra_words:
+          - price
+          - behind
+          - tomorrow
+  - id: making-comparisons-4-review-01
+    title: Kalamangan at kahinaan - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Both have good points, so it's a fair fight.
+        answer_tl: Pareho silang may magandang punto, kaya patas ang laban.
+        extra_words:
+          - walang
+          - mahal
+          - bukas
+      - audio: mas_mura_ito_pero_mas_mabilis_masira
+        type: listen
+        answer_tl: Mas mura ito, pero mas mabilis masira
+        accept:
+          - Mas mura ito pero mas mabilis masira
+        extra_words:
+          - kalamangan
+          - kahinaan
+      - audio: sulit_naman_sa_presyo
+        audio_text: Sulit naman sa presyo.
+        type: choice
+        prompt: "'Sulit naman sa presyo' means..."
+        answer: It's worth the price
+        distractors:
+          - It's overpriced
+          - It's free
+          - It's out of stock
+      - audio: malaking_kalamangan_ang_garantiya
+        type: fill_blank
+        sentence: Malaking ___ ang garantiya ng dalawang taon.
+        translation: The two-year warranty is a big advantage.
+        answer: kalamangan
+        options:
+          - kalamangan
+          - kahinaan
+          - kalungkutan
+      - audio: mas_mura_ito_pero_mas_mabilis_masira
+        audio_text: Mas mura ito, pero mas mabilis masira.
+        type: choice
+        prompt: Which sentence states a trade-off rather than a plain preference?
+        answer: Mas mura ito, pero mas mabilis masira.
+        distractors:
+          - Mas mura ito.
+          - Gusto ko ito.
+          - Mahal talaga iyan.
+      - type: match
+        pairs:
+          - tl: kalamangan
+            en: advantage
+          - tl: kahinaan
+            en: weakness
+          - tl: sulit
+            en: worth it
+          - tl: patas
+            en: even / fair
+      - audio: ang_kalamangan_ng_maliit
+        type: translate
+        prompt_tl: Ang kalamangan ng maliit, madali mong madadala kahit saan.
+        answer_en: The advantage of the small one is you can carry it anywhere easily.
+        accept:
+          - The small one's advantage is that it's easy to bring anywhere
+        extra_words:
+          - heavier
+          - never
+          - cheaper
+      - type: fill_blank
+        sentence: Ang tanging ___ nito ay maingay siya sa gabi.
+        translation: Its only weakness is that it's noisy at night.
+        answer: kahinaan
+        options:
+          - kahinaan
+          - kalamangan
+          - kaibigan
+  - id: making-comparisons-5-review-01
+    title: Pagpili - Recognition
+    xp: 10
+    exercises:
+      - audio: sa_dalawa_pipiliin_ko_ang_mas_matibay
+        type: listen
+        answer_tl: Sa dalawa, pipiliin ko ang mas matibay
+        accept:
+          - Sa dalawa pipiliin ko ang mas matibay
+        extra_words:
+          - depende
+          - huli
+      - audio: kung_ako_sa_iyo
+        audio_text: Kung ako sa iyo
+        type: choice
+        prompt: "'Kung ako sa iyo' introduces..."
+        answer: Advice framed as what I'd do in your place
+        distractors:
+          - A complaint
+          - An apology
+          - A question about price
+      - audio: pipiliin_ko_na_lang_ang_mas_simple
+        type: fill_blank
+        sentence: ___ ko na lang ang mas simple para hindi komplikado.
+        translation: I'll just choose the simpler one so it isn't complicated.
+        answer: Pipiliin
+        options:
+          - Pipiliin
+          - Ibebenta
+          - Itatapon
+      - type: match
+        pairs:
+          - tl: pipiliin ko
+            en: I'd choose
+          - tl: sa dalawa
+            en: between the two
+          - tl: depende sa
+            en: depending on
+          - tl: sa huli
+            en: in the end
+      - audio: sa_dalawa_pipiliin_ko_ang_mas_matibay_kahit
+        type: translate
+        prompt_tl: Sa dalawa, pipiliin ko ang mas matibay kahit mas mahal.
+        answer_en: Between the two, I'd pick the sturdier one even if it costs more.
+        accept:
+          - Of the two, I'd choose the more durable one despite the price
+        extra_words:
+          - cheaper
+          - never
+          - yesterday
+      - audio: depende_sa_gagamitin_mo
+        audio_text: Depende sa gagamitin mo — kung pang-araw-araw, kunin mo ang matibay.
+        type: choice
+        prompt: Which answer makes the choice conditional on the buyer's needs?
+        answer: Depende sa gagamitin mo — kung pang-araw-araw, kunin mo ang matibay.
+        distractors:
+          - Basta kunin mo ito.
+          - Wala akong masabi.
+          - Pareho lang, bahala ka.
+      - type: fill_blank
+        sentence: Sa ___, ang budget mo pa rin ang magdedesisyon.
+        translation: In the end, your budget is still what decides.
+        answer: huli
+        options:
+          - huli
+          - umaga
+          - kanto
+      - type: translate
+        prompt_en: If I were you, I'd take the cheaper one for now.
+        answer_tl: Kung ako sa iyo, kukunin ko muna ang mas mura.
+        extra_words:
+          - mahal
+          - bukas
+          - malaki
+  - id: making-comparisons-6-review-01
+    title: Paghahambing sa usapan - Recognition
+    xp: 10
+    exercises:
+      - audio: hindi_ko_masasabi_kung_alin_ang_mas_mabuti
+        audio_text: Hindi ko masasabi kung alin ang mas mabuti — magkaiba kasi ang gamit nila.
+        type: choice
+        prompt: Which line refuses to rank them without sounding evasive?
+        answer: Hindi ko masasabi kung alin ang mas mabuti — magkaiba kasi ang gamit nila.
+        distractors:
+          - Ayoko sagutin iyan.
+          - Wala akong pakialam.
+          - Bakit ba ako tinatanong?
+      - audio: sa_totoo_lang_medyo_nabigo_ako_sa_bago
+        type: fill_blank
+        sentence: Sa ___ lang, medyo nabigo ako sa bago.
+        translation: Honestly, I was a bit disappointed with the new one.
+        answer: totoo
+        options:
+          - totoo
+          - gabi
+          - tabi
+      - audio: mas_mabilis_ang_buhay_sa_maynila_pero_mas_mura_sa_cebu
+        audio_text: Mas mabilis ang buhay sa Maynila, pero mas mura sa Cebu — Cebu ang pipiliin ko.
+        type: choice
+        prompt: A friend asks Manila or Cebu. Which reply compares and then commits?
+        answer: Mas mabilis ang buhay sa Maynila, pero mas mura sa Cebu — Cebu ang pipiliin ko.
+        distractors:
+          - Maynila.
+          - Hindi ko alam.
+          - Pareho silang lungsod.
+      - type: match
+        pairs:
+          - tl: kung ikukumpara
+            en: if you compare them
+          - tl: sa karanasan ko
+            en: in my experience
+          - tl: sa totoo lang
+            en: honestly
+          - tl: hindi ko masasabi
+            en: I couldn't say
+      - audio: sa_karanasan_ko_mas_maganda_ang_serbisyo_sa
+        type: translate
+        prompt_tl: Sa karanasan ko, mas maganda ang serbisyo sa maliit na tindahan.
+        answer_en: In my experience, the service is better at the small shop.
+        accept:
+          - From what I've experienced, small shops give better service
+        extra_words:
+          - worse
+          - tomorrow
+          - expensive
+      - type: fill_blank
+        sentence: Kung ___, mas praktikal talaga ang lumang paraan.
+        translation: If you compare them, the old way really is more practical.
+        answer: ikukumpara
+        options:
+          - ikukumpara
+          - kakainin
+          - bibilhin
+      - type: translate
+        prompt_en: Honestly, I liked the first one better.
+        answer_tl: Sa totoo lang, mas nagustuhan ko ang una.
+        extra_words:
+          - huli
+          - mahal
+          - bukas
+      - audio: sa_karanasan_ko_mas_maganda_ang_serbisyo
+        type: listen
+        answer_tl: Sa karanasan ko, mas maganda ang serbisyo
+        accept:
+          - Sa karanasan ko mas maganda ang serbisyo
+        extra_words:
+          - ikukumpara
+          - totoo

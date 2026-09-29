@@ -1,0 +1,407 @@
+# Generated from 212-domestic-flights.yaml. Review pass 8 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: domestic-flights-review-08
+title: Domestic flights - Review 8
+section: out-and-about
+description: "Review domestic flights. Recommended interval: three months later."
+tip: Answer from memory before using choices or hints. This long-term retention pass changes the exercise
+  order between reviews.
+lessons:
+  - id: domestic-flights-2-review-08
+    title: Booking a flight - Long-term retention
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: mag-book
+            en: to book
+          - tl: promo
+            en: promo fare
+          - tl: petsa
+            en: date
+          - tl: pabalik
+            en: return
+      - type: translate
+        prompt_en: I booked two seats.
+        answer_tl: Nag-book ako ng dalawang upuan.
+        extra_words:
+          - isa
+          - petsa
+          - pabalik
+      - type: choice
+        prompt: You want the cheapest date. You ask...
+        answer: Anong petsa ang pinakamura?
+        distractors:
+          - Anong oras ang boarding?
+          - Nasaan ang gate?
+          - Ilang bagahe ang pwede?
+      - audio: may_promo_hanggang_biyernes
+        type: listen
+        answer_tl: May promo hanggang Biyernes
+        extra_words:
+          - Lunes
+          - pasahe
+      - type: translate
+        prompt_tl: May promo hanggang Biyernes.
+        answer_en: There is a promo until Friday.
+        extra_words:
+          - Monday
+          - ticket
+          - expensive
+      - type: fill_blank
+        sentence: Anong ___ ang flight mo?
+        translation: What date is your flight?
+        answer: petsa
+        options:
+          - petsa
+          - promo
+          - pasahe
+      - type: translate
+        prompt_en: I want a return flight.
+        answer_tl: Gusto ko ng pabalik na flight.
+        extra_words:
+          - promo
+          - petsa
+          - eroplano
+      - audio: nag_book_ako_ng_flight_papuntang_cebu
+        audio_text: Nag-book ako ng flight papuntang Cebu.
+        type: choice
+        prompt: "'Nag-book ako ng flight papuntang Cebu' means..."
+        answer: I booked a flight to Cebu
+        distractors:
+          - I cancelled my flight to Cebu
+          - I missed my flight to Cebu
+          - I landed in Cebu
+  - id: domestic-flights-3-review-08
+    title: Schedules - Long-term retention
+    xp: 10
+    exercises:
+      - audio: napalitan_ang_iskedyul_ng_flight_ko
+        audio_text: Napalitan ang iskedyul ng flight ko.
+        type: choice
+        prompt: "'Napalitan ang iskedyul ng flight ko' means..."
+        answer: My flight schedule was changed
+        distractors:
+          - My flight was cancelled
+          - I changed my seat
+          - I missed my flight
+      - type: match
+        pairs:
+          - tl: sakay ng eroplano
+            en: boarding
+          - tl: pagdating
+            en: landing
+          - tl: iskedyul
+            en: schedule
+          - tl: napalitan
+            en: changed
+      - type: translate
+        prompt_en: How long is the flight?
+        answer_tl: Gaano katagal ang lipad?
+        extra_words:
+          - iskedyul
+          - petsa
+          - mura
+      - audio: boarding_na_po
+        audio_text: Boarding na po.
+        type: choice
+        prompt: "'Boarding na po' means..."
+        answer: Boarding has started
+        distractors:
+          - The flight is delayed
+          - The gate has changed
+          - The plane has landed
+      - audio: alas_sais_ng_umaga_ang_flight_ko
+        type: listen
+        answer_tl: Alas-sais ng umaga ang flight ko
+        extra_words:
+          - gabi
+          - hapon
+      - type: translate
+        prompt_tl: Alas-diyes ang pagdating sa Davao.
+        answer_en: The landing in Davao is at ten.
+        extra_words:
+          - nine
+          - departure
+          - ticket
+      - type: fill_blank
+        sentence: Isang oras ang ___ papuntang Bacolod.
+        translation: The flight to Bacolod is one hour.
+        answer: lipad
+        options:
+          - lipad
+          - petsa
+          - upuan
+      - type: translate
+        prompt_en: My flight is at six in the morning.
+        answer_tl: Alas-sais ng umaga ang flight ko.
+        extra_words:
+          - gabi
+          - iskedyul
+          - eroplano
+  - id: domestic-flights-4-review-08
+    title: Delays - Long-term retention
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Dalawang oras kaming naghihintay.
+        answer_en: We have been waiting two hours.
+        extra_words:
+          - three
+          - flying
+          - gate
+      - audio: nalipat_ang_gate_namin
+        audio_text: Nalipat ang gate namin.
+        type: choice
+        prompt: "'Nalipat ang gate namin' means..."
+        answer: Our gate was moved
+        distractors:
+          - Our flight was cancelled
+          - We changed airlines
+          - We lost our tickets
+      - type: match
+        pairs:
+          - tl: delayed
+            en: delayed
+          - tl: naghihintay
+            en: waiting
+          - tl: gate
+            en: gate
+          - tl: nalipat
+            en: moved
+      - type: translate
+        prompt_tl: Baka maabutan pa natin ang connecting flight.
+        answer_en: We might still catch the connecting flight.
+        extra_words:
+          - missed
+          - cheap
+          - gate
+      - audio: nasa_gate_siyete_na_po_ang_flight
+        audio_text: Nasa gate siyete na po ang flight.
+        type: choice
+        prompt: The announcement says 'Nasa gate siyete na po ang flight.' You should...
+        answer: Go to gate seven
+        distractors:
+          - Wait seven minutes
+          - Pay seven hundred
+          - Take seat seven
+      - audio: delayed_ang_flight_namin
+        type: listen
+        answer_tl: Delayed ang flight namin
+        extra_words:
+          - maaga
+          - gate
+      - type: translate
+        prompt_en: Which gate is our flight?
+        answer_tl: Anong gate ang flight namin?
+        extra_words:
+          - petsa
+          - naantala
+          - upuan
+      - type: fill_blank
+        sentence: ___ ang flight namin nang tatlong oras.
+        translation: Our flight was delayed by three hours.
+        answer: Naantala
+        options:
+          - Naantala
+          - Kanselado
+          - Maaga
+  - id: domestic-flights-5-review-08
+    title: On board - Long-term retention
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: May ___ , kaya kabado ako.
+        translation: There is turbulence, so I am nervous.
+        answer: alog
+        options:
+          - alog
+          - sinturon
+          - pasilyo
+      - type: translate
+        prompt_en: I prefer the window seat.
+        answer_tl: Mas gusto ko sa bintana.
+        extra_words:
+          - pasilyo
+          - sinturon
+          - upuan
+      - audio: isuot_ang_sinturon
+        audio_text: Isuot ang sinturon.
+        type: choice
+        prompt: "'Isuot ang sinturon' means..."
+        answer: Fasten your seat belt
+        distractors:
+          - Store your bag
+          - Turn off your phone
+          - Stay in your seat
+      - type: match
+        pairs:
+          - tl: sinturon
+            en: seat belt
+          - tl: bintana ng eroplano
+            en: plane window
+          - tl: pasilyo
+            en: aisle
+          - tl: alog
+            en: turbulence
+      - type: translate
+        prompt_en: We are landing in twenty minutes.
+        answer_tl: Dadaong tayo sa loob ng dalawampung minuto.
+        extra_words:
+          - aalis
+          - gate
+          - sinturon
+      - type: choice
+        prompt: You want to swap seats with someone. You say...
+        answer: Pwede po bang magpalit tayo ng upuan?
+        distractors:
+          - Nasaan po ang gate namin?
+          - Delayed po ba ang flight?
+          - Magkano po ang pasahe?
+      - audio: isuot_po_ang_sinturon
+        type: listen
+        answer_tl: Isuot po ang sinturon
+        extra_words:
+          - bintana
+          - pasilyo
+      - type: translate
+        prompt_tl: Nasa pasilyo ang upuan ko.
+        answer_en: My seat is on the aisle.
+        extra_words:
+          - window
+          - flight
+          - ticket
+  - id: domestic-flights-6-review-08
+    title: Talking about a trip - Long-term retention
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Sino ang susundo sa iyo sa paliparan?
+        answer_en: Who will pick you up at the airport?
+        extra_words:
+          - drop
+          - ticket
+          - gate
+      - type: fill_blank
+        sentence: Tatlong araw lang ako doon, ___ ako sa Linggo.
+        translation: I will only be there three days, I will be back on Sunday.
+        answer: babalik
+        options:
+          - babalik
+          - aalis
+          - lilipad
+      - type: translate
+        prompt_en: I am flying to Cebu on Friday.
+        answer_tl: Lilipad ako papuntang Cebu sa Biyernes.
+        extra_words:
+          - Lunes
+          - eroplano
+          - gate
+      - audio: salamat_babalik_ako_sa_linggo
+        audio_text: Salamat, babalik ako sa Linggo.
+        type: choice
+        prompt: A friend says 'Ingat sa biyahe.' You reply...
+        answer: Salamat, babalik ako sa Linggo.
+        distractors:
+          - Naantala po ang flight.
+          - Nasa gate siyete po.
+          - Wala akong bagahe.
+      - type: match
+        pairs:
+          - tl: Saan ka pupunta?
+            en: Where are you going?
+          - tl: Sa Cebu, tatlong araw.
+            en: To Cebu, three days.
+          - tl: Anong oras ang flight?
+            en: What time is the flight?
+          - tl: Ingat sa biyahe.
+            en: Have a safe trip.
+      - type: translate
+        prompt_en: Text me when you land.
+        answer_tl: I-text mo ako pagdating mo.
+        extra_words:
+          - aalis
+          - paliparan
+          - bukas
+      - type: choice
+        prompt: Someone asks 'Gaano katagal ang lipad?' You answer...
+        answer: Isang oras at kalahati.
+        distractors:
+          - Sa gate siyete po.
+          - Mura ang pasahe.
+          - Nag-book ako kahapon.
+      - audio: ingat_sa_biyahe
+        type: listen
+        answer_tl: Ingat sa biyahe
+        extra_words:
+          - salamat
+          - lipad
+  - id: domestic-flights-1-review-08
+    title: Plane words - Long-term retention
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: The airport is far from the city.
+        answer_tl: Malayo ang paliparan sa siyudad.
+        extra_words:
+          - malapit
+          - eroplano
+          - pasahe
+      - audio: mabilis_lumipad_ang_eroplano
+        audio_text: Mabilis lumipad ang eroplano.
+        type: choice
+        prompt: "'Mabilis lumipad ang eroplano' means..."
+        answer: The plane flies fast
+        distractors:
+          - The plane is landing
+          - The airport is busy
+          - The flight is cheap
+      - audio: unang_lipad_ko_ito
+        type: listen
+        answer_tl: Unang lipad ko ito
+        extra_words:
+          - pangalawa
+          - eroplano
+      - type: fill_blank
+        sentence: Mura ang ___ kung maaga kang mag-book.
+        translation: The airfare is cheap if you book early.
+        answer: pasahe
+        options:
+          - pasahe
+          - lipad
+          - eroplano
+      - type: translate
+        prompt_tl: Unang lipad ko ito.
+        answer_en: This is my first flight.
+        extra_words:
+          - second
+          - airport
+          - plane
+      - audio: paliparan
+        audio_text: Paliparan.
+        type: choice
+        prompt: "'Paliparan' means..."
+        answer: Airport
+        distractors:
+          - Airplane
+          - Terminal fee
+          - Boarding pass
+      - audio: eroplano
+        audio_text: Eroplano.
+        type: choice
+        prompt: "'Eroplano' means..."
+        answer: Airplane
+        distractors:
+          - Airport
+          - Ticket
+          - Runway
+      - type: match
+        pairs:
+          - tl: eroplano
+            en: airplane
+          - tl: lipad
+            en: flight
+          - tl: paliparan
+            en: airport
+          - tl: pasahe
+            en: airfare

@@ -1,0 +1,277 @@
+id: mending-clothes
+title: Mending clothes
+section: everyday
+description: Sew on a button, patch a tear, and have clothes altered at the dressmaker.
+tip: >-
+  "Tahiin" is to sew something: "Tahiin mo ang punit." When someone else does
+  it for you, use the pa- forms: "Ipapatahi ko ang pantalon." = I will have the
+  trousers sewn. A "mananahi" sews and alters clothes; a "sastre" traditionally
+  makes men's trousers and suits. "Pakitahi po" is a polite way to ask.
+lessons:
+  - id: mending-clothes-1
+    title: The sewing kit
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: karayom, en: needle }
+          - { tl: sinulid, en: thread }
+          - { tl: gunting, en: scissors }
+          - { tl: butones, en: button }
+      - type: choice
+        prompt: "'Sinulid' means..."
+        answer: Thread
+        distractors: [Needle, Button, Cloth]
+        audio: sinulid
+        audio_text: Sinulid.
+      - type: fill_blank
+        sentence: "Ipasok mo ang sinulid sa ___."
+        translation: "Put the thread through the needle."
+        answer: karayom
+        options: [karayom, gunting, butones]
+      - type: translate
+        prompt_tl: May karayom ka ba diyan?
+        answer_en: Do you have a needle there?
+        extra_words: [thread, scissors, tomorrow]
+      - type: translate
+        prompt_en: I will sew the button later.
+        answer_tl: Tatahiin ko ang butones mamaya.
+        extra_words: [ngayon, punit, gunting]
+      - type: listen
+        audio: may_karayom_ka_ba_diyan
+        answer_tl: May karayom ka ba diyan
+        extra_words: [sinulid, gunting]
+      - type: choice
+        prompt: "Which one do you use to cut the thread?"
+        answer: Gunting
+        distractors: [Karayom, Sinulid, Butones]
+      - type: translate
+        prompt_en: The thread is too short.
+        answer_tl: Masyadong maikli ang sinulid.
+        extra_words: [mahaba, karayom, bago]
+  - id: mending-clothes-2
+    title: Buttons
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: natanggal, en: came off }
+          - { tl: tahiin, en: to sew }
+          - { tl: nawala, en: got lost }
+          - { tl: kapareho, en: matching }
+      - type: choice
+        prompt: "'Natanggal ang butones ng polo ko' means..."
+        answer: The button of my shirt came off
+        distractors:
+          - "The button of my shirt is new"
+          - "I sewed the button of my shirt"
+          - "I bought a button for my shirt"
+        audio: natanggal_ang_butones_ng_polo_ko
+        audio_text: Natanggal ang butones ng polo ko.
+      - type: translate
+        prompt_en: Can you sew this button?
+        answer_tl: Pwede mo bang tahiin ang butones na ito?
+        extra_words: [gunting, bukas, punit]
+      - type: fill_blank
+        sentence: "___ ang butones ng bag ko kahapon."
+        translation: "The button of my bag came off yesterday."
+        answer: Natanggal
+        options: [Natanggal, Nabili, Nalinis]
+      - type: translate
+        prompt_tl: Wala akong butones na kapareho nito.
+        answer_en: I do not have a button that matches this.
+        extra_words: [buy, sew, tomorrow]
+      - type: listen
+        audio: natanggal_ang_butones_ng_polo_ko
+        answer_tl: Natanggal ang butones ng polo ko
+        extra_words: [gunting, kahapon]
+      - type: choice
+        prompt: "Which asks someone else to sew it for you?"
+        answer: Pwede po bang ipatahi ito
+        distractors:
+          - "Pwede po bang itapon ito"
+          - "Pwede po bang hiramin ito"
+          - "Pwede po bang bilhin ito"
+      - type: translate
+        prompt_en: I sewed the button myself.
+        answer_tl: Ako mismo ang tumahi ng butones.
+        extra_words: [mananahi, bukas, punit]
+  - id: mending-clothes-3
+    title: Tears and holes
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: punit, en: tear }
+          - { tl: butas, en: hole }
+          - { tl: tagpi, en: patch }
+          - { tl: luma, en: worn out }
+      - type: choice
+        prompt: "'Punit ang manggas ko' means..."
+        answer: My sleeve is torn
+        distractors: [My sleeve is wet, My sleeve is long, My sleeve is new]
+        audio: punit_ang_manggas_ko
+        audio_text: Punit ang manggas ko.
+      - type: translate
+        prompt_tl: May butas sa bulsa ng pantalon ko.
+        answer_en: There is a hole in the pocket of my pants.
+        extra_words: [sleeve, new, small]
+      - type: fill_blank
+        sentence: "Tinagpian ko ang ___ sa tuhod."
+        translation: "I patched the hole at the knee."
+        answer: butas
+        options: [butas, butones, sinulid]
+      - type: translate
+        prompt_en: The tear is getting bigger.
+        answer_tl: Lumalaki na ang punit.
+        extra_words: [maliit, butones, bukas]
+      - type: listen
+        audio: punit_ang_manggas_ko
+        answer_tl: Punit ang manggas ko
+        extra_words: [butas, bago]
+      - type: choice
+        prompt: "Which one says the shirt can still be mended?"
+        answer: Kaya pa itong tahiin
+        distractors: [Hindi na ito matatahi, Itatapon ko na ito, Bibili na lang ako]
+      - type: translate
+        prompt_en: Do not throw it away, I will sew it.
+        answer_tl: Huwag mong itapon, tatahiin ko.
+        extra_words: [bibilhin, bukas, punit]
+  - id: mending-clothes-4
+    title: At the dressmaker
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: mananahi, en: dressmaker }
+          - { tl: sukat, en: measurement }
+          - { tl: paikliin, en: to shorten }
+          - { tl: laylayan, en: hem }
+      - type: choice
+        prompt: "'Pwede po bang paikliin ang pantalon?' asks the dressmaker to..."
+        answer: Shorten the trousers
+        distractors: [Widen the trousers, Wash the trousers, Return the trousers]
+        audio: pwede_po_bang_paikliin_ang_pantalon
+        audio_text: Pwede po bang paikliin ang pantalon?
+      - type: translate
+        prompt_en: Please take in the waist a little.
+        answer_tl: Pakiliitan po nang kaunti ang baywang.
+        extra_words: [luwagan, bukas, manggas]
+      - type: fill_blank
+        sentence: "Kailan po ___ ang pantalon ko?"
+        translation: "When will my trousers be finished?"
+        answer: matatapos
+        options: [matatapos, magsisimula, mababayaran]
+      - type: translate
+        prompt_tl: Kukunin ko na lang bukas ng hapon.
+        answer_en: I will just get it tomorrow afternoon.
+        extra_words: [morning, yesterday, pay]
+      - type: listen
+        audio: magkano_po_ang_pagpapaikli_ng_pantalon
+        answer_tl: Magkano po ang pagpapaikli ng pantalon
+        extra_words: [manggas, laylayan]
+      - type: choice
+        prompt: "Which asks to let the sleeves out?"
+        answer: Paluwagan po ninyo ang manggas
+        distractors:
+          - "Paikliin po ninyo ang manggas"
+          - "Tanggalin po ninyo ang manggas"
+          - "Tahiin po ninyo ang bulsa"
+      - type: translate
+        prompt_en: The dress is a little tight.
+        answer_tl: Medyo masikip ang damit.
+        extra_words: [maluwag, mahaba, bago]
+  - id: mending-clothes-5
+    title: Zippers and quick fixes
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: siper, en: zipper }
+          - { tl: imperdible, en: safety pin }
+          - { tl: palitan, en: to replace }
+          - { tl: pansamantala, en: temporary }
+      - type: choice
+        prompt: "'Sira ang siper ng bag ko' means..."
+        answer: The zipper of my bag is broken
+        distractors:
+          - "The handle of my bag is broken"
+          - "The zipper of my bag is new"
+          - "The pocket of my bag is torn"
+        audio: sira_ang_siper_ng_bag_ko
+        audio_text: Sira ang siper ng bag ko.
+      - type: translate
+        prompt_en: Can the zipper still be replaced?
+        answer_tl: Pwede pa bang palitan ang siper?
+        extra_words: [tahiin, bukas, bago]
+      - type: fill_blank
+        sentence: "Gumamit muna ako ng ___ para hindi bumuka."
+        translation: "I used a safety pin first so it would not open."
+        answer: imperdible
+        options: [imperdible, gunting, sinulid]
+      - type: translate
+        prompt_tl: Pansamantala lang ito hanggang mapalitan.
+        answer_en: This is only temporary until it is replaced.
+        extra_words: [broken, forever, tomorrow]
+      - type: listen
+        audio: sira_ang_siper_ng_bag_ko
+        answer_tl: Sira ang siper ng bag ko
+        extra_words: [bago, bulsa]
+      - type: choice
+        prompt: "Which is cheaper than buying a new bag?"
+        answer: Papalitan na lang ang siper
+        distractors:
+          - "Bumili na lang ng bago"
+          - "Itapon na lang ang bag"
+          - "Ipahiram na lang ang bag"
+      - type: translate
+        prompt_en: My bag is old but it can still be used.
+        answer_tl: Luma na ang bag ko pero pwede pang gamitin.
+        extra_words: [bago, sira, bukas]
+  - id: mending-clothes-6
+    title: Getting it mended
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "Which asks your mother to sew the tear tonight?"
+        answer: Ma, pakitahi po mamayang gabi
+        distractors:
+          - "Ma, pakilaba po mamayang gabi"
+          - "Ma, pakiplantsa po mamayang gabi"
+          - "Ma, pakibili po mamayang gabi"
+        audio: ma_pakitahi_po_mamayang_gabi
+        audio_text: Ma, pakitahi po mamayang gabi.
+      - type: match
+        pairs:
+          - { tl: pakitahi, en: please sew this }
+          - { tl: pakilaba, en: please wash this }
+          - { tl: pakiplantsa, en: please iron this }
+          - { tl: pakibili, en: please buy this }
+      - type: translate
+        prompt_en: Please sew the tear before Monday comes.
+        answer_tl: Pakitahi po ang punit bago dumating ang Lunes.
+        extra_words: [Sabado, damit, bukas]
+      - type: fill_blank
+        sentence: "___ ko ang damit sa mananahi."
+        translation: "I will have the dress sewn at the dressmaker."
+        answer: Ipapatahi
+        options: [Ipapatahi, Ibibili, Ipapalaba]
+      - type: translate
+        prompt_tl: Kinabukasan ko na lang kinuha ang damit.
+        answer_en: I just got the dress the next day.
+        extra_words: [night, bought, sewed]
+      - type: listen
+        audio: pakitahi_po_ang_punit_ng_damit
+        answer_tl: Pakitahi po ang punit ng damit
+        extra_words: [butones, bukas]
+      - type: choice
+        prompt: "The dressmaker finished early. What do you say?"
+        answer: Salamat po, ang bilis ninyo
+        distractors:
+          - "Salamat po, ang tagal ninyo"
+          - "Salamat po, ang mahal ninyo"
+          - "Salamat po, ang layo ninyo"
+      - type: translate
+        prompt_en: The size is right now.
+        answer_tl: Tama na ang sukat ngayon.
+        extra_words: [mali, malaki, bukas]

@@ -1,0 +1,401 @@
+# Generated from 519-superstitions.yaml. Review pass 5 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: superstitions-review-05
+title: Superstitions - Review 5
+section: culture-and-media
+description: "Review superstitions. Recommended interval: two weeks later."
+tip: Answer from memory before using choices or hints. This production pass changes the exercise order between
+  reviews.
+lessons:
+  - id: superstitions-5-review-05
+    title: Putting it together - Production
+    xp: 10
+    exercises:
+      - audio: nakasanayan_na_lang_namin_iyon
+        audio_text: Nakasanayan na lang namin iyon.
+        type: choice
+        prompt: Which sentence means 'we follow it out of habit'?
+        answer: Nakasanayan na lang namin iyon
+        distractors:
+          - Naniniwala kaming lahat doon
+          - Ayaw namin ng ganoon
+          - Bago pa lang iyon sa amin
+      - type: translate
+        prompt_tl: Hindi ako naniniwala pero sumusunod pa rin ako.
+        answer_en: I don't believe it, but I still go along with it.
+        extra_words:
+          - always
+          - never
+          - house
+      - type: fill_blank
+        sentence: Iba-iba ang ___ sa bawat lugar.
+        translation: The beliefs differ from place to place.
+        answer: pamahiin
+        options:
+          - pamahiin
+          - pagkain
+          - panahon
+      - type: translate
+        prompt_en: My mother laughs at it but still does it.
+        answer_tl: Tinatawanan iyon ng nanay ko pero ginagawa pa rin niya.
+        extra_words:
+          - walang
+          - bukas
+          - bahay
+      - audio: iba_iba_ang_paniniwala
+        type: listen
+        answer_tl: Iba-iba ang paniniwala
+        extra_words:
+          - pareho
+          - bukas
+      - type: choice
+        prompt: "'Nakasanayan' means..."
+        answer: Something one has grown used to
+        distractors:
+          - Something forbidden
+          - Something new
+          - Something expensive
+      - type: translate
+        prompt_tl: Walang masamang mag-ingat, sabi nila.
+        answer_en: There's no harm in being careful, they say.
+        extra_words:
+          - danger
+          - sweep
+          - night
+      - type: match
+        pairs:
+          - tl: naniniwala
+            en: believes
+          - tl: sinusunod
+            en: is followed
+          - tl: nakasanayan
+            en: something one is used to
+          - tl: kahit paano
+            en: at least a little
+  - id: superstitions-6-review-05
+    title: Asking about a belief - Production
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: bakit
+            en: why
+          - tl: totoo
+            en: "true"
+          - tl: baka
+            en: maybe
+          - tl: siguro
+            en: probably
+      - type: fill_blank
+        sentence: ___ po ba iyan o kuwento lang?
+        translation: Is that true or just a story?
+        answer: Totoo
+        options:
+          - Totoo
+          - Malas
+          - Bago
+      - audio: naniniwala_ka_ba_diyan
+        type: listen
+        answer_tl: Naniniwala ka ba diyan
+        extra_words:
+          - saan
+          - bukas
+      - type: translate
+        prompt_tl: Sabi ng lola ko, mas mabuti nang sumunod.
+        answer_en: My grandmother says it's better to go along with it.
+        extra_words:
+          - worse
+          - refuse
+          - tomorrow
+      - audio: iginagalang_ko_po_pero_iba_ang_tingin_ko
+        audio_text: Iginagalang ko po pero iba ang tingin ko.
+        type: choice
+        prompt: A polite way to disagree is...
+        answer: Iginagalang ko po pero iba ang tingin ko
+        distractors:
+          - Mali po kayo
+          - Kalokohan po iyan
+          - Ayoko pong makinig
+      - type: translate
+        prompt_en: Every family has its own beliefs.
+        answer_tl: May sariling paniniwala ang bawat pamilya.
+        extra_words:
+          - walang
+          - bago
+          - malaki
+      - type: choice
+        prompt: How do you ask what a belief is about?
+        answer: Ano ang ibig sabihin ng pamahiing iyan?
+        distractors:
+          - Saan ka pupunta?
+          - Magkano po ito?
+          - Anong oras na po?
+      - type: translate
+        prompt_en: Do you believe in that?
+        answer_tl: Naniniwala ka ba diyan?
+        extra_words:
+          - saan
+          - bukas
+          - bahay
+  - id: superstitions-1-review-05
+    title: Luck and hearsay - Production
+    xp: 10
+    exercises:
+      - audio: pamahiin_lang_iyan
+        type: listen
+        answer_tl: Pamahiin lang iyan
+        extra_words:
+          - totoo
+          - bukas
+      - type: translate
+        prompt_en: Some people still believe it.
+        answer_tl: May naniniwala pa rin diyan.
+        extra_words:
+          - walang
+          - bahay
+          - bukas
+      - type: choice
+        prompt: "'Sabi ng iba' means..."
+        answer: According to some people
+        distractors:
+          - According to the law
+          - In my opinion
+          - Everyone agrees
+      - type: match
+        pairs:
+          - tl: pamahiin
+            en: superstition
+          - tl: suwerte
+            en: good luck
+          - tl: malas
+            en: bad luck
+          - tl: daw
+            en: they say
+      - type: choice
+        prompt: Which particle reports something you heard?
+        answer: daw
+        distractors:
+          - ba
+          - pa
+          - nga
+      - audio: malas_daw_iyon
+        audio_text: Malas daw iyon.
+        type: choice
+        prompt: "'Malas daw iyon' means..."
+        answer: They say that's bad luck
+        distractors:
+          - That is definitely bad luck
+          - That was lucky
+          - I don't believe that
+      - type: translate
+        prompt_tl: Suwerte raw ang bilog na barya.
+        answer_en: They say round coins are lucky.
+        extra_words:
+          - square
+          - unlucky
+          - heavy
+      - type: fill_blank
+        sentence: Malas ___ ang magwalis sa gabi.
+        translation: They say sweeping at night is bad luck.
+        answer: daw
+        options:
+          - daw
+          - ba
+          - na
+  - id: superstitions-2-review-05
+    title: In the house - Production
+    xp: 10
+    exercises:
+      - audio: sinusunod_iyon_ng_lola_ko
+        audio_text: Sinusunod iyon ng lola ko.
+        type: choice
+        prompt: How do you say 'my grandmother follows it'?
+        answer: Sinusunod iyon ng lola ko
+        distractors:
+          - Hindi iyon alam ng lola ko
+          - Tinatawanan iyon ng lola ko
+          - Binili iyon ng lola ko
+      - type: translate
+        prompt_tl: Ako, hindi ako naniniwala diyan.
+        answer_en: Me, I don't believe in that.
+        extra_words:
+          - always
+          - house
+          - night
+      - type: match
+        pairs:
+          - tl: magwalis
+            en: to sweep
+          - tl: hagdan
+            en: stairs
+          - tl: salamin
+            en: mirror
+          - tl: basag
+            en: broken
+      - audio: oro_plata_mata
+        audio_text: Oro, plata, mata.
+        type: choice
+        prompt: "'Oro, plata, mata' is counted on..."
+        answer: The steps of a staircase
+        distractors:
+          - The coins in a wallet
+          - The candles on a cake
+          - The guests at a table
+      - type: translate
+        prompt_tl: Hindi raw dapat magtapos sa mata ang hagdan.
+        answer_en: They say the staircase shouldn't end on mata.
+        extra_words:
+          - begin
+          - window
+          - door
+      - type: fill_blank
+        sentence: Malas daw kapag nabasag ang ___.
+        translation: They say it's bad luck when a mirror breaks.
+        answer: salamin
+        options:
+          - salamin
+          - hagdan
+          - walis
+      - type: translate
+        prompt_en: Don't sweep after dark.
+        answer_tl: Huwag magwalis pagdilim.
+        extra_words:
+          - umaga
+          - kumain
+          - bahay
+      - audio: huwag_magwalis_sa_gabi
+        type: listen
+        answer_tl: Huwag magwalis sa gabi
+        extra_words:
+          - umaga
+          - kumain
+  - id: superstitions-3-review-05
+    title: Around a wake - Production
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Pinaghintay kami hanggang mag-alas-dose.
+        answer_en: They made us wait until twelve o'clock.
+        extra_words:
+          - left
+          - early
+          - home
+      - audio: pagpag
+        audio_text: Pagpag.
+        type: choice
+        prompt: "'Pagpag' after a wake means..."
+        answer: Stopping somewhere else before going home
+        distractors:
+          - Washing your hands at the door
+          - Leaving before midnight
+          - Giving money to the family
+      - type: match
+        pairs:
+          - tl: pagpag
+            en: a stop-off on the way home
+          - tl: sukob
+            en: sharing a rite in one year
+          - tl: dumaan
+            en: to drop by
+          - tl: diretso
+            en: straight home
+      - type: translate
+        prompt_tl: Huwag daw dumiretso ng uwi pagkatapos ng lamay.
+        answer_en: They say you shouldn't go straight home after a wake.
+        extra_words:
+          - church
+          - early
+          - run
+      - type: fill_blank
+        sentence: Dumaan muna kami sa tindahan bago umuwi, ___ daw.
+        translation: We stopped at a shop first before going home, for pagpag they say.
+        answer: pagpag
+        options:
+          - pagpag
+          - sukob
+          - malas
+      - type: choice
+        prompt: The belief called 'sukob' warns against...
+        answer: Two siblings marrying in the same year
+        distractors:
+          - Sweeping at night
+          - Breaking a mirror
+          - Counting stairs
+      - audio: dumaan_muna_tayo
+        type: listen
+        answer_tl: Dumaan muna tayo
+        extra_words:
+          - umuwi
+          - bukas
+      - type: translate
+        prompt_en: My aunt takes it seriously.
+        answer_tl: Seryoso ang tita ko diyan.
+        extra_words:
+          - tumatawa
+          - bahay
+          - bukas
+  - id: superstitions-4-review-05
+    title: Outside and on the road - Production
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: tabi-tabi po
+            en: pardon me as I pass
+          - tl: punso
+            en: an earth mound
+          - tl: nuno
+            en: the unseen dweller of a mound
+          - tl: dumaan
+            en: to pass by
+      - audio: tabi_tabi_po
+        audio_text: Tabi-tabi po.
+        type: choice
+        prompt: "'Tabi-tabi po' is said when..."
+        answer: Passing a mound or an old tree, to ask leave of unseen dwellers
+        distractors:
+          - Entering a church
+          - Greeting a stranger
+          - Crossing a busy street
+      - type: translate
+        prompt_tl: Nagsasabi sila ng tabi-tabi po bago dumaan.
+        answer_en: They say tabi-tabi po before passing.
+        extra_words:
+          - after
+          - shout
+          - house
+      - type: fill_blank
+        sentence: May ___ daw sa lumang puno sa kanto.
+        translation: They say something unseen lives in the old tree at the corner.
+        answer: nuno
+        options:
+          - nuno
+          - bisita
+          - kapitbahay
+      - type: translate
+        prompt_en: Children are told not to play there at noon.
+        answer_tl: Pinagbabawalan ang mga bata na maglaro doon tuwing tanghali.
+        extra_words:
+          - gabi
+          - bahay
+          - walang
+      - audio: tabi_tabi_po_muna
+        type: listen
+        answer_tl: Tabi-tabi po muna
+        extra_words:
+          - salamat
+          - bukas
+      - type: choice
+        prompt: "'Pinagbabawalan' means..."
+        answer: Is being forbidden
+        distractors:
+          - Is being invited
+          - Is being paid
+          - Is being taught
+      - type: translate
+        prompt_tl: Kuwento lang daw iyan ng matatanda.
+        answer_en: They say that's just an old people's story.
+        extra_words:
+          - "true"
+          - new
+          - children

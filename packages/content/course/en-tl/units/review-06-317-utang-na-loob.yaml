@@ -1,0 +1,415 @@
+# Generated from 317-utang-na-loob.yaml. Review pass 6 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: utang-na-loob-review-06
+title: Favors and utang na loob - Review 6
+section: people-and-work
+description: "Review favors and utang na loob. Recommended interval: one month later."
+tip: Answer from memory before using choices or hints. This durable recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: utang-na-loob-6-review-06
+    title: A favor in real life - Durable recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Salamat ha, malaking ___ ito sa akin.
+        translation: Thanks, this is a big help to me.
+        answer: tulong
+        options:
+          - tulong
+          - gastos
+          - problema
+      - audio: pakibantayan_nga_ang_bag_ko_sandali
+        audio_text: Pakibantayan nga ang bag ko sandali.
+        type: choice
+        prompt: You need someone to watch your bag. You say...
+        answer: Pakibantayan nga ang bag ko sandali
+        distractors:
+          - Pakibili nga ng bag ko
+          - Pakikain nga ng bag ko
+          - Pakitapon nga ng bag ko
+      - type: translate
+        prompt_tl: Pwede ba kitang hingan ng pabor?
+        answer_en: Can I ask you a favor?
+        extra_words:
+          - money
+          - tomorrow
+          - work
+      - type: translate
+        prompt_tl: Sabihin mo lang kung kailan mo ako kailangan, susuklian ko ito.
+        answer_en: Just say when you need me, I'll repay this.
+        accept:
+          - Tell me when you need me and I'll return the favor
+        extra_words:
+          - never
+          - food
+          - sleep
+      - audio: ikaw_lang_ang_maaasahan_ko
+        audio_text: Ikaw lang ang maaasahan ko.
+        type: choice
+        prompt: "'Ikaw lang ang maaasahan ko' means..."
+        answer: You're the only one I can count on
+        distractors:
+          - You're the only one who paid
+          - You're the only one who came
+          - You're the only one who knows
+      - audio: umaasa_ako_sa_iyo
+        type: listen
+        answer_tl: Umaasa ako sa iyo
+        extra_words:
+          - hindi
+          - sila
+      - type: match
+        pairs:
+          - tl: bantayan
+            en: to watch over
+          - tl: pabor
+            en: favor
+          - tl: sandali
+            en: a moment
+          - tl: umaasa
+            en: relying
+      - type: translate
+        prompt_en: I'll never forget this.
+        answer_tl: Hindi ko ito kailanman makakalimutan.
+        extra_words:
+          - bukas
+          - siya
+          - pera
+  - id: utang-na-loob-1-review-06
+    title: Asking a small favor - Durable recall
+    xp: 10
+    exercises:
+      - audio: pakisabi_nga_sa_kanya
+        type: listen
+        answer_tl: Pakisabi nga sa kanya
+        extra_words:
+          - huwag
+          - bukas
+      - type: translate
+        prompt_tl: May pakiusap sana ako sa iyo.
+        answer_en: I have a favor to ask you.
+        extra_words:
+          - question
+          - money
+          - tomorrow
+      - type: fill_blank
+        sentence: ___ mo nga ako ng tubig.
+        translation: Please get me some water.
+        answer: Pakikuha
+        options:
+          - Pakikuha
+          - Pakibili
+          - Pakibayad
+      - type: translate
+        prompt_en: Can you help me for a moment?
+        answer_tl: Pwede mo ba akong tulungan sandali?
+        extra_words:
+          - bukas
+          - hindi
+          - sila
+      - audio: pakibukas_nga_ng_pinto
+        audio_text: Pakibukas nga ng pinto.
+        type: choice
+        prompt: "'Pakibukas nga ng pinto' means..."
+        answer: Please open the door
+        distractors:
+          - Please close the door
+          - Please lock the door
+          - Please paint the door
+      - type: match
+        pairs:
+          - tl: paki-
+            en: please do
+          - tl: pakisuyo
+            en: a request
+          - tl: pwede ba
+            en: is it okay
+          - tl: tulong
+            en: help
+      - type: translate
+        prompt_en: Please wait for me.
+        answer_tl: Pakihintay mo ako.
+        extra_words:
+          - pakitawag
+          - bukas
+          - sila
+      - type: choice
+        prompt: Adding 'nga' to a request makes it...
+        answer: Softer and more casual
+        distractors:
+          - Angrier
+          - More formal
+          - A question about time
+  - id: utang-na-loob-2-review-06
+    title: Asking a big favor - Durable recall
+    xp: 10
+    exercises:
+      - audio: kung_hindi_masyadong_abala_sa_iyo
+        audio_text: Kung hindi masyadong abala sa iyo.
+        type: choice
+        prompt: Which softens a big request?
+        answer: Kung hindi masyadong abala sa iyo
+        distractors:
+          - Kailangan mo itong gawin
+          - Ayoko nang maghintay
+          - Ngayon din
+      - audio: huwag_kang_mahihiya_sa_akin
+        type: listen
+        answer_tl: Huwag kang mahihiya sa akin
+        extra_words:
+          - magalit
+          - siya
+      - type: translate
+        prompt_tl: Kung hindi ka abala, pwede ba kitang samahan?
+        answer_en: If you're not busy, can I come along with you?
+        accept:
+          - If you're free, may I go with you?
+        extra_words:
+          - money
+          - tomorrow
+          - never
+      - type: fill_blank
+        sentence: Malaking ___ sana ang hihingin ko.
+        translation: It's a big favor I'm about to ask.
+        answer: pabor
+        options:
+          - pabor
+          - pera
+          - oras
+      - type: translate
+        prompt_en: Sorry to bother you.
+        answer_tl: Pasensya na sa abala.
+        extra_words:
+          - salamat
+          - bukas
+          - siya
+      - audio: pahiram_naman_ng_payong
+        audio_text: Pahiram naman ng payong.
+        type: choice
+        prompt: "'Pahiram naman ng payong' means..."
+        answer: Can I borrow an umbrella
+        distractors:
+          - Can I buy an umbrella
+          - I lost my umbrella
+          - Give back the umbrella
+      - type: match
+        pairs:
+          - tl: hiram
+            en: to borrow
+          - tl: hingi
+            en: to ask for
+          - tl: abala
+            en: bother
+          - tl: kailangan
+            en: need
+      - type: translate
+        prompt_en: I don't want to impose.
+        answer_tl: Ayokong makaabala.
+        extra_words:
+          - gusto
+          - siya
+          - bukas
+  - id: utang-na-loob-3-review-06
+    title: Saying yes or no - Durable recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Itatanong ko muna sa asawa ko.
+        answer_en: I'll check with my spouse first.
+        extra_words:
+          - buy
+          - never
+          - money
+      - audio: gusto_ko_sana_kaso_may_lakad_ako
+        audio_text: Gusto ko sana, kaso may lakad ako.
+        type: choice
+        prompt: How do you decline without being rude?
+        answer: Gusto ko sana, kaso may lakad ako
+        distractors:
+          - Ayoko talaga sa iyo
+          - Bakit hindi iba na lang
+          - Wala akong sasabihin
+      - audio: gagawin_ko_agad
+        type: listen
+        answer_tl: Gagawin ko agad
+        extra_words:
+          - bukas
+          - hindi
+      - type: translate
+        prompt_en: Maybe next time.
+        answer_tl: Sa susunod na lang siguro.
+        extra_words:
+          - ngayon
+          - hindi
+          - sila
+      - type: fill_blank
+        sentence: Pasensya na, hindi ko ___ ngayon.
+        translation: Sorry, I can't manage it today.
+        answer: kaya
+        options:
+          - kaya
+          - gusto
+          - alam
+      - type: translate
+        prompt_tl: Ako na ang bahala diyan.
+        answer_en: I'll take care of that.
+        extra_words:
+          - you
+          - tomorrow
+          - money
+      - type: match
+        pairs:
+          - tl: walang problema
+            en: no problem
+          - tl: sandali lang
+            en: just a moment
+          - tl: pasensya
+            en: sorry
+          - tl: hindi ko kaya
+            en: I can't manage it
+      - audio: sige_walang_problema
+        audio_text: Sige walang problema.
+        type: choice
+        prompt: Which agrees to a favor warmly?
+        answer: Sige walang problema
+        distractors:
+          - Bakit ako?
+          - Wala akong oras
+          - Huwag mo akong guluhin
+  - id: utang-na-loob-4-review-06
+    title: Thanking properly - Durable recall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: salamat
+            en: thanks
+          - tl: maraming salamat
+            en: many thanks
+          - tl: utang na loob
+            en: debt of gratitude
+          - tl: wala iyon
+            en: it was nothing
+      - type: translate
+        prompt_tl: Sabihin mo lang kung may kailangan ka.
+        answer_en: Just tell me if you need anything.
+        extra_words:
+          - never
+          - money
+          - buy
+      - audio: nakakahiya_na_sa_iyo
+        audio_text: Nakakahiya na sa iyo.
+        type: choice
+        prompt: "'Nakakahiya na sa iyo' after repeated help means..."
+        answer: I feel bad about troubling you again
+        distractors:
+          - You embarrassed me
+          - I'm angry with you
+          - You should be ashamed
+      - audio: hindi_ko_ito_makakalimutan
+        type: listen
+        answer_tl: Hindi ko ito makakalimutan
+        extra_words:
+          - bukas
+          - siya
+      - type: translate
+        prompt_en: Thank you so much for your help.
+        answer_tl: Maraming salamat sa tulong mo.
+        extra_words:
+          - pera
+          - bukas
+          - sila
+      - type: fill_blank
+        sentence: ___ iyon, huwag mo nang isipin.
+        translation: It was nothing, don't think about it.
+        answer: Wala
+        options:
+          - Wala
+          - Malaki
+          - Mahal
+      - type: translate
+        prompt_tl: Utang na loob ko sa iyo ito.
+        answer_en: I owe you for this.
+        accept:
+          - I am indebted to you for this
+        extra_words:
+          - money
+          - tomorrow
+          - never
+      - audio: utang_na_loob
+        audio_text: Utang na loob.
+        type: choice
+        prompt: "'Utang na loob' refers to..."
+        answer: A lasting debt of gratitude
+        distractors:
+          - A cash loan
+          - A written contract
+          - A rental fee
+  - id: utang-na-loob-5-review-06
+    title: Returning the favor - Durable recall
+    xp: 10
+    exercises:
+      - audio: gaganti_ako_sa_susunod
+        audio_text: Gaganti ako sa susunod.
+        type: choice
+        prompt: "'Gaganti ako sa susunod' means..."
+        answer: I'll return the favor next time
+        distractors:
+          - I'll get revenge next time
+          - I'll pay next time
+          - I'll refuse next time
+      - type: match
+        pairs:
+          - tl: ganti
+            en: to return a favor
+          - tl: bayad
+            en: payment
+          - tl: suklian
+            en: to repay
+          - tl: bukas-palad
+            en: generous
+      - type: translate
+        prompt_en: You've helped me many times.
+        answer_tl: Marami ka nang naitulong sa akin.
+        extra_words:
+          - wala
+          - bukas
+          - siya
+      - audio: huwag_na_gagawin_ko_rin_naman_iyon_para_sa_iyo
+        audio_text: Huwag na, gagawin ko rin naman iyon para sa iyo.
+        type: choice
+        prompt: Which refuses repayment gracefully?
+        answer: Huwag na, gagawin ko rin naman iyon para sa iyo
+        distractors:
+          - Bayaran mo ngayon din
+          - Doble ang bayad mo
+          - Wala akong kailangan sa iyo
+      - audio: huwag_mo_nang_bayaran
+        type: listen
+        answer_tl: Huwag mo nang bayaran
+        extra_words:
+          - dapat
+          - bukas
+      - type: translate
+        prompt_tl: Bukas-palad siyang tao.
+        answer_en: He's a generous person.
+        extra_words:
+          - stingy
+          - tall
+          - tired
+      - type: fill_blank
+        sentence: Ako naman ang ___ sa susunod.
+        translation: I'll be the one to treat next time.
+        answer: manlilibre
+        options:
+          - manlilibre
+          - magluluto
+          - magbabayad
+      - type: translate
+        prompt_en: How can I repay you?
+        answer_tl: Paano kita masusuklian?
+        extra_words:
+          - kailan
+          - hindi
+          - sila

@@ -1,0 +1,401 @@
+# Generated from 542-filipino-films.yaml. Review pass 5 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: filipino-films-review-05
+title: Filipino films - Review 5
+section: culture-and-media
+description: "Review filipino films. Recommended interval: two weeks later."
+tip: Answer from memory before using choices or hints. This production pass changes the exercise order between
+  reviews.
+lessons:
+  - id: filipino-films-5-review-05
+    title: Giving an opinion - Production
+    xp: 15
+    exercises:
+      - audio: sa_tingin_ko_naman
+        audio_text: Sa tingin ko naman.
+        type: choice
+        prompt: Which opens an opinion politely?
+        answer: Sa tingin ko naman
+        distractors:
+          - Mali kayong lahat
+          - Wala kayong alam
+          - Tumahimik ka
+      - type: translate
+        prompt_tl: Nakakaantig ang kuwento pero mabagal.
+        answer_en: The story is moving but slow.
+        extra_words:
+          - funny
+          - fast
+          - cheap
+      - type: fill_blank
+        sentence: ___ ang pagganap ng bida.
+        translation: The lead's acting was believable.
+        answer: Kapani-paniwala
+        options:
+          - Kapani-paniwala
+          - Nakakaantok
+          - Nakakainis
+      - type: choice
+        prompt: Which is a fair criticism rather than an insult?
+        answer: Mahaba ang gitna, sana pinaikli
+        distractors:
+          - Walang kwenta ang lahat
+          - Bobo ang direktor
+          - Huwag na kayong manood
+      - audio: nakakaantig_ang_kuwento
+        type: listen
+        answer_tl: Nakakaantig ang kuwento
+        extra_words:
+          - mabagal
+          - hindi
+      - type: translate
+        prompt_en: The music suited the scene.
+        answer_tl: Bagay ang musika sa eksena.
+        extra_words:
+          - hindi
+          - mahal
+          - bukas
+      - type: translate
+        prompt_tl: Sulit ang bayad sa tiket.
+        answer_en: The ticket was worth the price.
+        accept:
+          - The ticket price was worth it
+        extra_words:
+          - wasted
+          - free
+          - long
+      - type: match
+        pairs:
+          - tl: sa tingin ko
+            en: in my opinion
+          - tl: nakakaantig
+            en: moving
+          - tl: mabagal
+            en: slow
+          - tl: kapani-paniwala
+            en: believable
+  - id: filipino-films-6-review-05
+    title: Planning a movie night - Production
+    xp: 15
+    exercises:
+      - type: match
+        pairs:
+          - tl: upuan
+            en: seat
+          - tl: pila
+            en: queue
+          - tl: popcorn
+            en: popcorn
+          - tl: subtitle
+            en: subtitle
+      - type: fill_blank
+        sentence: May ___ ba ang pelikula sa Ingles?
+        translation: Does the film have English subtitles?
+        answer: subtitle
+        options:
+          - subtitle
+          - upuan
+          - tiket
+      - audio: anong_oras_ang_huling_palabas
+        type: listen
+        answer_tl: Anong oras ang huling palabas
+        extra_words:
+          - una
+          - magkano
+      - type: choice
+        prompt: The cinema is full. A practical suggestion is...
+        answer: Sa susunod na palabas na lang tayo
+        distractors:
+          - Umuwi na tayo habambuhay
+          - Pumasok tayo nang walang tiket
+          - Huwag na tayong manood kailanman
+      - type: translate
+        prompt_tl: Nakaupo kami sa likod kaya malayo.
+        answer_en: We sat at the back, so it was far.
+        extra_words:
+          - front
+          - near
+          - stood
+      - type: translate
+        prompt_en: Let us eat before the movie.
+        answer_tl: Kumain tayo bago ang pelikula.
+        extra_words:
+          - pagkatapos
+          - huwag
+          - siya
+      - audio: manood_tayo_ng_pelikula
+        audio_text: Manood tayo ng pelikula.
+        type: choice
+        prompt: Inviting a friend to a film, you say...
+        answer: Manood tayo ng pelikula sa Sabado
+        distractors:
+          - Nanood ako kahapon
+          - Ayaw kong manood
+          - Magkano ang pagkain
+      - type: translate
+        prompt_en: What time is the last screening?
+        answer_tl: Anong oras ang huling palabas?
+        extra_words:
+          - una
+          - magkano
+          - saan
+  - id: filipino-films-1-review-05
+    title: At the cinema - Production
+    xp: 10
+    exercises:
+      - audio: nanood_kami_ng_pelikula
+        type: listen
+        answer_tl: Nanood kami ng pelikula
+        extra_words:
+          - kumain
+          - kagabi
+      - type: choice
+        prompt: "'Direktor' is the person who..."
+        answer: Directs the film
+        distractors:
+          - Sells tickets
+          - Acts the lead
+          - Writes the review
+      - type: translate
+        prompt_en: The film is two hours long.
+        answer_tl: Dalawang oras ang haba ng pelikula.
+        extra_words:
+          - isa
+          - maikli
+          - hindi
+      - type: match
+        pairs:
+          - tl: pelikula
+            en: film
+          - tl: sinehan
+            en: cinema
+          - tl: direktor
+            en: director
+          - tl: tiket
+            en: ticket
+      - audio: sinehan
+        audio_text: Sinehan.
+        type: choice
+        prompt: "'Sinehan' means..."
+        answer: Movie theater
+        distractors:
+          - Television
+          - Radio station
+          - Newspaper
+      - type: choice
+        prompt: How do you ask what time the film starts?
+        answer: Anong oras magsisimula ang pelikula?
+        distractors:
+          - Magkano ang pelikula?
+          - Sino ang direktor?
+          - Nasaan ang sinehan?
+      - type: translate
+        prompt_tl: Nanood kami ng pelikula kagabi.
+        answer_en: We watched a film last night.
+        extra_words:
+          - read
+          - tomorrow
+          - play
+      - type: fill_blank
+        sentence: Bumili tayo ng ___ bago pumasok.
+        translation: Let us buy tickets before going in.
+        answer: tiket
+        options:
+          - tiket
+          - kanin
+          - damit
+  - id: filipino-films-2-review-05
+    title: Classics - Production
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: That film is from the 1980s.
+        answer_tl: Mula sa dekada otsenta ang pelikulang iyon.
+        extra_words:
+          - bago
+          - hindi
+          - bukas
+      - type: choice
+        prompt: "'Kuko ng liwanag' in the Brocka title means..."
+        answer: Claws of light
+        distractors:
+          - Ring of fire
+          - Wall of glass
+          - Door of hope
+      - type: match
+        pairs:
+          - tl: ang pelikulang Himala
+            en: Ishmael Bernal film
+          - tl: Maynila sa mga Kuko ng Liwanag
+            en: Lino Brocka film
+          - tl: Nora Aunor
+            en: celebrated lead actress
+          - tl: himala
+            en: miracle
+      - audio: walang_himala
+        audio_text: Walang himala.
+        type: choice
+        prompt: The line "Walang himala" comes from which film?
+        answer: Himala
+        distractors:
+          - Oro Plata Mata
+          - Bagong Buwan
+          - Anak
+      - type: choice
+        prompt: Lino Brocka's films are known for showing...
+        answer: The hardships of the urban poor
+        distractors:
+          - Royal palaces
+          - Space travel
+          - Cartoon animals
+      - type: translate
+        prompt_tl: Ang himala ay nasa puso ng tao.
+        answer_en: The miracle is in the human heart.
+        extra_words:
+          - hand
+          - city
+          - sky
+      - type: fill_blank
+        sentence: Walang ___, sabi ng bida.
+        translation: There is no miracle, said the lead.
+        answer: himala
+        options:
+          - himala
+          - pera
+          - tubig
+      - audio: walang_himala_sabi_niya
+        type: listen
+        answer_tl: Walang himala, sabi niya
+        extra_words:
+          - puso
+          - hindi
+  - id: filipino-films-3-review-05
+    title: Genres - Production
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: A "dokumentaryo" presents...
+        answer: Real events and people
+        distractors:
+          - Invented heroes
+          - Cartoon stories
+          - Song numbers only
+      - type: match
+        pairs:
+          - tl: drama
+            en: drama
+          - tl: komedya
+            en: comedy
+          - tl: takot
+            en: horror
+          - tl: aksyon
+            en: action
+      - audio: komedya
+        audio_text: Komedya.
+        type: choice
+        prompt: Which genre would you pick to laugh?
+        answer: Komedya
+        distractors:
+          - Takot
+          - Drama
+          - Dokumentaryo
+      - type: choice
+        prompt: "'Pelikulang pang-indie' usually means a film that is..."
+        answer: Made outside the big studios
+        distractors:
+          - Made for children
+          - Shown only abroad
+          - Filmed in one day
+      - type: translate
+        prompt_tl: Mahilig ako sa pelikulang katatakutan.
+        answer_en: I am fond of horror films.
+        extra_words:
+          - comedy
+          - hate
+          - songs
+      - type: fill_blank
+        sentence: ___ ang paborito kong klase ng pelikula.
+        translation: Comedy is my favorite kind of film.
+        answer: Komedya
+        options:
+          - Komedya
+          - Aksyon
+          - Drama
+      - audio: mahilig_ako_sa_komedya
+        type: listen
+        answer_tl: Mahilig ako sa komedya
+        extra_words:
+          - drama
+          - hindi
+      - type: translate
+        prompt_en: I do not like scary movies.
+        answer_tl: Ayaw ko ng nakakatakot na pelikula.
+        extra_words:
+          - gusto
+          - kanta
+          - siya
+  - id: filipino-films-4-review-05
+    title: Festivals and awards - Production
+    xp: 15
+    exercises:
+      - type: match
+        pairs:
+          - tl: pagdiriwang ng pelikula
+            en: film festival
+          - tl: parangal
+            en: award
+          - tl: nagwagi
+            en: won
+          - tl: kalahok
+            en: entry or participant
+      - type: choice
+        prompt: The Metro Manila Film Festival runs every...
+        answer: December
+        distractors:
+          - June
+          - March
+          - September
+      - audio: nagwagi_ng_parangal
+        audio_text: Nagwagi ng parangal.
+        type: choice
+        prompt: Which sentence says a film won an award?
+        answer: Nagwagi ng parangal ang pelikula
+        distractors:
+          - Natalo ang pelikula
+          - Hindi pinalabas ang pelikula
+          - Binura ang pelikula
+      - type: translate
+        prompt_tl: Walong pelikula ang kalahok ngayong taon.
+        answer_en: Eight films are entries this year.
+        extra_words:
+          - nine
+          - month
+          - none
+      - type: fill_blank
+        sentence: Tuwing ___ ang pagdiriwang ng pelikula sa Maynila.
+        translation: The film festival in Manila is every December.
+        answer: Disyembre
+        options:
+          - Disyembre
+          - Hunyo
+          - Enero
+      - audio: nagwagi_ang_pelikula
+        type: listen
+        answer_tl: Nagwagi ang pelikula
+        extra_words:
+          - natalo
+          - hindi
+      - type: translate
+        prompt_en: She won best actress.
+        answer_tl: Nanalo siya ng pinakamahusay na aktres.
+        extra_words:
+          - aktor
+          - hindi
+          - bukas
+      - type: translate
+        prompt_tl: Marami ang pumila para sa unang palabas.
+        answer_en: Many lined up for the first screening.
+        extra_words:
+          - few
+          - ate
+          - tomorrow

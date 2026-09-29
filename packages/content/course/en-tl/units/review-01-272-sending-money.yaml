@@ -1,0 +1,413 @@
+# Generated from 272-sending-money.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: sending-money-review-01
+title: Sending money - Review 1
+section: out-and-about
+description: "Review sending money. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: sending-money-1-review-01
+    title: Money words - Recognition
+    xp: 10
+    exercises:
+      - audio: magpapadala_po_ako_ng_pera
+        audio_text: Magpapadala po ako ng pera.
+        type: choice
+        prompt: "'Magpapadala po ako ng pera' means..."
+        answer: I am going to send money
+        distractors:
+          - I am going to claim money
+          - I am going to borrow money
+          - I am going to save money
+      - audio: bayad_sa_padala
+        audio_text: Bayad sa padala.
+        type: choice
+        prompt: "'Bayad sa padala' means..."
+        answer: The sending fee
+        distractors:
+          - The amount sent
+          - The exchange rate
+          - The receipt
+      - type: translate
+        prompt_tl: Kukuha po ako ng padala.
+        answer_en: I am here to claim a remittance.
+        extra_words:
+          - send
+          - borrow
+          - deposit
+      - type: fill_blank
+        sentence: Magkano po ang ___ sa limang libo?
+        translation: How much is the fee on five thousand?
+        answer: bayad
+        options:
+          - bayad
+          - padala
+          - pera
+      - audio: magpapadala_po_ako_ng_pera
+        type: listen
+        answer_tl: Magpapadala po ako ng pera
+        extra_words:
+          - kukuha
+          - bayad
+      - audio: pera_padala
+        audio_text: Pera padala.
+        type: choice
+        prompt: The service of sending money at a remittance counter is advertised as...
+        answer: Pera padala
+        distractors:
+          - Pera bayad
+          - Pera utang
+          - Pera tabi
+      - type: translate
+        prompt_en: Where can I send money?
+        answer_tl: Saan po ako pwedeng magpadala ng pera?
+        extra_words:
+          - bangko
+          - magkano
+          - mamaya
+      - type: match
+        pairs:
+          - tl: pera
+            en: money
+          - tl: padala
+            en: remittance
+          - tl: bayad
+            en: fee
+          - tl: sanla
+            en: pawn
+  - id: sending-money-2-review-01
+    title: At the counter - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: The amount is three thousand pesos.
+        answer_tl: Tatlong libong piso po ang halaga.
+        extra_words:
+          - limang
+          - bayad
+          - padala
+      - type: fill_blank
+        sentence: Kailangan po ng ___ na ID.
+        translation: A valid ID is required.
+        answer: balido
+        options:
+          - balido
+          - luma
+          - sira
+      - type: translate
+        prompt_tl: Ano po ang pangalan ng tatanggap?
+        answer_en: What is the name of the receiver?
+        extra_words:
+          - sender
+          - amount
+          - address
+      - audio: magkano_po_ang_service_fee
+        audio_text: Magkano po ang service fee?
+        type: choice
+        prompt: How do you ask about the fee before sending?
+        answer: Magkano po ang service fee?
+        distractors:
+          - Saan po ang service fee?
+          - Kailan po ang service fee?
+          - Sino po ang service fee?
+      - audio: punan_po_ninyo_ang_form
+        type: listen
+        answer_tl: Punan po ninyo ang form
+        extra_words:
+          - pirma
+          - ID
+      - type: translate
+        prompt_en: Here is my ID and the money.
+        answer_tl: Heto po ang ID ko at ang pera.
+        extra_words:
+          - form
+          - resibo
+          - mamaya
+      - type: match
+        pairs:
+          - tl: form
+            en: form
+          - tl: pangalan ng tatanggap
+            en: receiver name
+          - tl: halaga
+            en: amount
+          - tl: balido
+            en: valid
+      - audio: punan_po_ninyo_ang_form
+        audio_text: Punan po ninyo ang form.
+        type: choice
+        prompt: "'Punan po ninyo ang form' means..."
+        answer: Please fill out the form
+        distractors:
+          - Please sign the receipt
+          - Please count the money
+          - Please wait outside
+  - id: sending-money-3-review-01
+    title: Reference numbers - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Dumating na po ang ___ sa cellphone ko.
+        translation: The confirmation has arrived on my phone.
+        answer: kumpirmasyon
+        options:
+          - kumpirmasyon
+          - resibo
+          - halaga
+      - type: translate
+        prompt_tl: Sampung numero po ang reference.
+        answer_en: The reference is ten digits.
+        extra_words:
+          - five
+          - letters
+          - minutes
+      - audio: nawala_po_ang_reference_number_ko
+        audio_text: Nawala po ang reference number ko.
+        type: choice
+        prompt: How do you say you lost the reference number?
+        answer: Nawala po ang reference number ko
+        distractors:
+          - Nakuha ko na po ang pera
+          - Bukas na lang po ako babalik
+          - Mali po ang pangalan ko
+      - audio: itago_po_ninyo_ang_resibo
+        type: listen
+        answer_tl: Itago po ninyo ang resibo
+        extra_words:
+          - reference
+          - numero
+      - type: translate
+        prompt_en: Please repeat the number slowly.
+        answer_tl: Pakiulit po ang numero nang dahan-dahan.
+        extra_words:
+          - mabilis
+          - sulat
+          - mamaya
+      - type: match
+        pairs:
+          - tl: reference number
+            en: reference number
+          - tl: itext
+            en: to text
+          - tl: kumpirmasyon
+            en: confirmation
+          - tl: itago
+            en: to keep
+      - audio: itago_po_ninyo_ang_reference_number
+        audio_text: Itago po ninyo ang reference number.
+        type: choice
+        prompt: "'Itago po ninyo ang reference number' means..."
+        answer: Keep the reference number
+        distractors:
+          - Send the reference number to us
+          - Write the reference number here
+          - Say the reference number aloud
+      - type: translate
+        prompt_en: I will text the number to my brother.
+        answer_tl: Itetext ko po ang numero sa kapatid ko.
+        extra_words:
+          - tatawagan
+          - bukas
+          - padala
+  - id: sending-money-4-review-01
+    title: Claiming money - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Pakipakita po ang ID at ang reference number.
+        answer_en: Please show your ID and the reference number.
+        extra_words:
+          - receipt
+          - money
+          - form
+      - audio: kulang_po_ang_natanggap_ko
+        audio_text: Kulang po ang natanggap ko.
+        type: choice
+        prompt: How do you say the amount is short?
+        answer: Kulang po ang natanggap ko
+        distractors:
+          - Sobra po ang natanggap ko
+          - Kumpleto po ang natanggap ko
+          - Wala pa pong dumating
+      - audio: pakibilang_po_sa_harap_ko
+        type: listen
+        answer_tl: Pakibilang po sa harap ko
+        extra_words:
+          - kumpleto
+          - resibo
+      - type: translate
+        prompt_en: How long is the queue today?
+        answer_tl: Gaano po kahaba ang pila ngayon?
+        extra_words:
+          - magkano
+          - saan
+          - kailan
+      - type: match
+        pairs:
+          - tl: kunin
+            en: to claim
+          - tl: pila
+            en: queue
+          - tl: bilangin
+            en: to count
+          - tl: kumpleto
+            en: complete
+      - audio: kukunin_ko_po_ang_padala_sa_akin
+        audio_text: Kukunin ko po ang padala sa akin.
+        type: choice
+        prompt: "'Kukunin ko po ang padala sa akin' means..."
+        answer: I am claiming a remittance sent to me
+        distractors:
+          - I am sending money to someone
+          - I am opening an account
+          - I am paying a bill
+      - type: translate
+        prompt_en: Please count it in front of me.
+        answer_tl: Pakibilang po sa harap ko.
+        extra_words:
+          - itago
+          - mamaya
+          - resibo
+      - type: fill_blank
+        sentence: ___ po ang natanggap ko, salamat.
+        translation: What I received is complete, thank you.
+        answer: Kumpleto
+        options:
+          - Kumpleto
+          - Kulang
+          - Sobra
+  - id: sending-money-5-review-01
+    title: E-wallets - Recognition
+    xp: 10
+    exercises:
+      - audio: pakiulit_po_ng_numero_bago_ipadala
+        audio_text: Pakiulit po ng numero bago ipadala.
+        type: choice
+        prompt: How do you confirm the number before sending?
+        answer: Pakiulit po ng numero bago ipadala
+        distractors:
+          - Ipadala na po ninyo agad
+          - Huwag na po ninyong ulitin
+          - Bukas na lang po ipadala
+      - audio: icash_out_ko_po_ang_isang_libo
+        type: listen
+        answer_tl: Icash-out ko po ang isang libo
+        extra_words:
+          - cash in
+          - balanse
+      - type: translate
+        prompt_en: The transfer went through.
+        answer_tl: Nakapasok na po ang padala.
+        extra_words:
+          - hindi
+          - mamaya
+          - bayad
+      - type: match
+        pairs:
+          - tl: cash in
+            en: to top up
+          - tl: cash out
+            en: to withdraw
+          - tl: numero ng cellphone
+            en: mobile number
+          - tl: balanse
+            en: balance
+      - audio: icash_in_ko_po_sa_gcash
+        audio_text: Icash-in ko po sa GCash.
+        type: choice
+        prompt: "'Icash-in ko po sa GCash' means..."
+        answer: I want to top up my GCash
+        distractors:
+          - I want to withdraw from GCash
+          - I want to open a GCash account
+          - I want to close my GCash
+      - type: translate
+        prompt_en: Please send it to this mobile number.
+        answer_tl: Pakipadala po sa numerong ito.
+        extra_words:
+          - address
+          - pangalan
+          - mamaya
+      - type: fill_blank
+        sentence: Magkano po ang ___ ko ngayon?
+        translation: How much is my balance now?
+        answer: balanse
+        options:
+          - balanse
+          - bayad
+          - padala
+      - type: translate
+        prompt_tl: May bayad pong bente sa cash out.
+        answer_en: There is a twenty-peso fee for cashing out.
+        extra_words:
+          - free
+          - hundred
+          - none
+  - id: sending-money-6-review-01
+    title: A remittance errand - Recognition
+    xp: 10
+    exercises:
+      - audio: makukuha_na_po_agad
+        type: listen
+        answer_tl: Makukuha na po agad
+        extra_words:
+          - bukas
+          - sangay
+      - type: translate
+        prompt_en: Thank you, that is all.
+        answer_tl: Salamat po, yun lang.
+        extra_words:
+          - dagdag
+          - mamaya
+          - bayad
+      - audio: magpapadala_po_ako_ng_dalawang_libo
+        audio_text: Magpapadala po ako ng dalawang libo sa nanay ko sa probinsya.
+        type: choice
+        prompt: "You are sending two thousand pesos to your mother in the province. Say:"
+        answer: Magpapadala po ako ng dalawang libo sa nanay ko sa probinsya
+        distractors:
+          - Kukuha po ako ng dalawang libo
+          - Magbabayad po ako ng bill
+          - Magbubukas po ako ng account
+      - type: translate
+        prompt_en: When can she claim it?
+        answer_tl: Kailan po niya makukuha?
+        extra_words:
+          - magkano
+          - saan
+          - sino
+      - type: match
+        pairs:
+          - tl: probinsya
+            en: province
+          - tl: agad
+            en: right away
+          - tl: sangay
+            en: branch
+          - tl: bukas ng umaga
+            en: tomorrow morning
+      - type: translate
+        prompt_tl: Makukuha na po agad sa kahit anong sangay.
+        answer_en: It can be claimed right away at any branch.
+        extra_words:
+          - tomorrow
+          - only
+          - bank
+      - type: fill_blank
+        sentence: Sa ___ pa po makukuha ang padala.
+        translation: The remittance can only be claimed tomorrow morning.
+        answer: bukas ng umaga
+        options:
+          - bukas ng umaga
+          - kahapon ng gabi
+          - noong Linggo
+      - audio: itext_ko_na_lang_po_sa_kanya_ang_code
+        audio_text: Itext ko na lang po sa kanya ang code.
+        type: choice
+        prompt: "'Itext ko na lang po sa kanya ang code' means..."
+        answer: I will just text her the code
+        distractors:
+          - I will call the branch myself
+          - I will claim it for her
+          - I will send it tomorrow

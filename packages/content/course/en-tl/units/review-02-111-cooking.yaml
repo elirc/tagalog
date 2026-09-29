@@ -1,0 +1,553 @@
+# Generated from 111-cooking.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: cooking-review-02
+title: Cooking - Review 2
+section: everyday
+description: "Review cooking. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: cooking-2-review-02
+    title: Cutting and preparing - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Wash the vegetables first.
+        answer_tl: Hugasan mo muna ang gulay.
+        extra_words:
+          - hiwain
+          - karne
+          - siya
+      - audio: hiwain_mo_ang_sibuyas
+        audio_text: Hiwain mo ang sibuyas.
+        type: choice
+        prompt: "'Hiwain mo ang sibuyas' means..."
+        answer: Slice the onions
+        distractors:
+          - Fry the onions
+          - Wash the onions
+          - Buy the onions
+      - type: match
+        pairs:
+          - tl: hiwain
+            en: to slice
+          - tl: tadtarin
+            en: to chop finely
+          - tl: hugasan
+            en: to wash
+      - type: fill_blank
+        sentence: ___ mo ang kamay bago magluto.
+        translation: Wash your hands before cooking.
+        answer: Hugasan
+        options:
+          - Hugasan
+          - Hiwain
+          - Lutuin
+      - audio: hiwain_mo_ang_sibuyas
+        type: listen
+        answer_tl: Hiwain mo ang sibuyas
+        extra_words:
+          - hugasan
+          - bawang
+      - hint: -in and -an forms often place the object in focus in recipe instructions.
+        type: choice
+        prompt: The -in ending in 'hiwain' means the focus is on...
+        answer: The thing being sliced
+        distractors:
+          - The person slicing
+          - The knife
+          - The time
+      - type: translate
+        prompt_tl: Balatan mo ang patatas.
+        answer_en: Peel the potatoes.
+        extra_words:
+          - slice
+          - wash
+          - tomatoes
+      - hint: '"pino" = fine; "nang pino" = finely.'
+        type: fill_blank
+        sentence: ___ ang bawang nang pino.
+        translation: Chop the garlic finely.
+        answer: Tadtarin
+        options:
+          - Tadtarin
+          - Hugasan
+          - Iprito
+        grading:
+          ng_nang: true
+  - id: cooking-3-review-02
+    title: Heat and fire - Guided recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ ang tubig bago ilagay ang pansit.
+        translation: Boil the water before putting in the noodles.
+        answer: Pakuluan
+        options:
+          - Pakuluan
+          - Iprito
+          - Ihawin
+      - type: match
+        pairs:
+          - tl: iprito
+            en: to fry
+          - tl: pakuluan
+            en: to boil
+          - tl: ihawin
+            en: to grill
+      - audio: iprito_mo_ang_isda
+        type: translate
+        prompt_tl: Iprito mo ang isda.
+        answer_en: Fry the fish.
+        extra_words:
+          - boil
+          - chicken
+          - chop
+      - audio: pakuluan
+        audio_text: pakuluan
+        type: choice
+        prompt: "'Pakuluan' means..."
+        answer: To boil something
+        distractors:
+          - To fry something
+          - To freeze something
+          - To bake something
+      - type: fill_blank
+        sentence: Hayaang ___ nang sampung minuto.
+        translation: Let it boil for ten minutes.
+        answer: kumulo
+        options:
+          - kumulo
+          - matulog
+          - umalis
+        grading:
+          ng_nang: true
+      - audio: iprito_mo_ang_isda
+        type: listen
+        answer_tl: Iprito mo ang isda
+        extra_words:
+          - pakuluan
+          - manok
+      - hint: '"hinaan" = make it low; "lakasan" = make it strong.'
+        type: choice
+        prompt: "'Hinaan mo ang apoy' means..."
+        answer: Lower the fire
+        distractors:
+          - Raise the fire
+          - Put out the fire
+          - Light the fire
+      - hint: '"Uling" means charcoal and is used for grilling.'
+        type: translate
+        prompt_en: Grill the pork over charcoal.
+        answer_tl: Ihawin mo ang baboy sa uling.
+        extra_words:
+          - iprito
+          - isda
+          - siya
+  - id: cooking-4-review-02
+    title: Seasoning - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Masyadong maalat ang ulam.
+        answer_en: The dish is too salty.
+        accept:
+          - The viand is too salty
+        extra_words:
+          - sweet
+          - sour
+          - cold
+      - hint: '"sabaw" = broth or soup.'
+        type: fill_blank
+        sentence: Kulang pa ng ___ ang sabaw.
+        translation: The soup still needs salt.
+        answer: asin
+        options:
+          - asin
+          - tubig
+          - mantika
+      - type: translate
+        prompt_en: Add a little salt.
+        answer_tl: Lagyan mo ng kaunting asin.
+        extra_words:
+          - paminta
+          - toyo
+          - siya
+        grading:
+          ng_nang: true
+      - audio: suka
+        audio_text: suka
+        type: choice
+        prompt: "'Suka' means..."
+        answer: Vinegar
+        distractors:
+          - Sugar
+          - Oil
+          - Water
+      - type: match
+        pairs:
+          - tl: asin
+            en: salt
+          - tl: paminta
+            en: pepper
+          - tl: toyo
+            en: soy sauce
+      - type: fill_blank
+        sentence: Init mo muna ang ___ sa kawali.
+        translation: Heat the oil in the pan first.
+        answer: mantika
+        options:
+          - mantika
+          - tubig
+          - suka
+      - audio: lagyan_mo_ng_asin
+        type: listen
+        answer_tl: Lagyan mo ng asin
+        extra_words:
+          - paminta
+          - suka
+        grading:
+          ng_nang: true
+      - hint: '"Sawsawan" is a dipping sauce served with many dishes.'
+        type: choice
+        prompt: Toyo and kalamansi together make a common Filipino...
+        answer: Dipping sauce (sawsawan)
+        distractors:
+          - Dessert
+          - Soup base
+          - Marinade for bread
+  - id: cooking-5-review-02
+    title: Cooking adobo - Guided recall
+    xp: 10
+    exercises:
+      - hint: This sentence tells the listener to wait before stirring.
+        type: choice
+        prompt: "'Huwag haluin agad ang adobo' means..."
+        answer: Don't stir the adobo right away
+        distractors:
+          - Stir the adobo right away
+          - Don't eat the adobo yet
+          - Add water immediately
+      - hint: '"dahan-dahan" = slowly, gently.'
+        type: translate
+        prompt_en: Stir it slowly.
+        answer_tl: Haluin mo nang dahan-dahan.
+        extra_words:
+          - mabilis
+          - gisahin
+          - siya
+        grading:
+          ng_nang: true
+          hyphens: true
+      - type: fill_blank
+        sentence: ___ ang manok sa toyo at suka.
+        translation: Marinate the chicken in soy sauce and vinegar.
+        answer: Ibabad
+        options:
+          - Ibabad
+          - Iprito
+          - Hiwain
+      - type: match
+        pairs:
+          - tl: gisahin
+            en: to sauté
+          - tl: ibabad
+            en: to marinate
+          - tl: haluin
+            en: to stir
+      - audio: gisahin_mo_ang_bawang_at_sibuyas
+        type: translate
+        prompt_tl: Gisahin mo ang bawang at sibuyas.
+        answer_en: Sauté the garlic and onions.
+        extra_words:
+          - boil
+          - fish
+          - salt
+      - hint: Adobo recipes vary; some versions do not use soy sauce.
+        type: choice
+        prompt: Which seasoning pair is common in soy-based adobo?
+        answer: Toyo at suka
+        distractors:
+          - Gatas at asukal
+          - Mantika at asin
+          - Tubig at kanin
+      - type: fill_blank
+        sentence: Lutuin nang ___ para lumambot ang karne.
+        translation: Cook it long so the meat gets tender.
+        answer: matagal
+        options:
+          - matagal
+          - mabilis
+          - kaunti
+        grading:
+          ng_nang: true
+      - audio: gisahin_mo_ang_bawang
+        type: listen
+        answer_tl: Gisahin mo ang bawang
+        extra_words:
+          - sibuyas
+          - haluin
+  - id: cooking-6-review-02
+    title: Cooking sinigang - Guided recall
+    xp: 10
+    exercises:
+      - audio: maasim_ang_sabaw
+        type: listen
+        answer_tl: Maasim ang sabaw
+        extra_words:
+          - matamis
+          - gulay
+      - hint: '"patis" = fish sauce; "timplahan" = to season or adjust.'
+        type: choice
+        prompt: "'Timplahan mo ng patis' means..."
+        answer: Season it with fish sauce
+        distractors:
+          - Cover it with a lid
+          - Serve it with rice
+          - Cool it down
+      - hint: '"huli" = last; "una" = first.'
+        type: translate
+        prompt_en: Add the fish last.
+        answer_tl: Ilagay mo ang isda sa huli.
+        extra_words:
+          - una
+          - gulay
+          - siya
+      - type: match
+        pairs:
+          - tl: sabaw
+            en: broth
+          - tl: sampalok
+            en: tamarind
+          - tl: kangkong
+            en: water spinach
+      - type: fill_blank
+        sentence: Ilagay ang ___ kapag kumulo na ang tubig.
+        translation: Put in the vegetables once the water is boiling.
+        answer: gulay
+        options:
+          - gulay
+          - asukal
+          - mantika
+      - hint: Guava, calamansi and green mango are regional alternatives.
+        type: choice
+        prompt: What makes sinigang sour, traditionally?
+        answer: Sampalok (tamarind)
+        distractors:
+          - Asukal
+          - Gatas
+          - Toyo
+      - audio: maasim_ang_sabaw_ng_sinigang
+        type: translate
+        prompt_tl: Maasim ang sabaw ng sinigang.
+        answer_en: The sinigang broth is sour.
+        extra_words:
+          - sweet
+          - sauce
+          - salty
+      - type: fill_blank
+        sentence: Mainam ang sinigang kapag ___ ang panahon.
+        translation: Sinigang is best when the weather is cold.
+        answer: malamig
+        options:
+          - malamig
+          - mainit
+          - tuyo
+  - id: cooking-7-review-02
+    title: Serving and tasting - Guided recall
+    xp: 10
+    exercises:
+      - hint: '"sunog" = burnt.'
+        type: fill_blank
+        sentence: Sunog ang ___ — masyadong mainit ang apoy.
+        translation: The fish is burnt — the fire was too hot.
+        answer: isda
+        options:
+          - isda
+          - kanin
+          - sabaw
+      - audio: tikman_mo
+        type: listen
+        answer_tl: Tikman mo
+        extra_words:
+          - ihain
+          - sarap
+      - type: choice
+        prompt: Someone says 'Kulang sa timpla.' The dish is...
+        answer: Underseasoned
+        distractors:
+          - Overcooked
+          - Too spicy
+          - Burnt
+      - type: translate
+        prompt_en: This is really delicious.
+        answer_tl: Ang sarap talaga nito.
+        extra_words:
+          - maalat
+          - ulam
+          - siya
+      - type: fill_blank
+        sentence: ___ na ang pagkain, kain na tayo!
+        translation: The food is ready, let's eat!
+        answer: Handa
+        options:
+          - Handa
+          - Bulok
+          - Hilaw
+      - type: match
+        pairs:
+          - tl: tikman
+            en: to taste
+          - tl: ihain
+            en: to serve
+          - tl: ulam
+            en: the main dish with rice
+      - type: translate
+        prompt_tl: Ihain mo na ang ulam.
+        answer_en: Serve the dish now.
+        extra_words:
+          - cook
+          - wash
+          - later
+      - audio: tikman_mo
+        audio_text: Tikman mo.
+        type: choice
+        prompt: "'Tikman mo' means..."
+        answer: Taste it
+        distractors:
+          - Cook it
+          - Serve it
+          - Throw it out
+  - id: cooking-8-review-02
+    title: Cooking together - Guided recall
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_tl: Gisahin mo ang bawang, tapos ilagay ang manok at toyo.
+        answer_en: Sauté the garlic, then put in the chicken and soy sauce.
+        accept:
+          - Saute the garlic then add the chicken and soy sauce
+        extra_words:
+          - boil
+          - fish
+          - vinegar
+      - type: fill_blank
+        sentence: Natutunan ko ang resipi sa ___ ko.
+        translation: I learned the recipe from my grandmother.
+        answer: lola
+        options:
+          - lola
+          - guro
+          - kaibigan
+      - hint: '"marunong" = knows how to.'
+        type: choice
+        prompt: "'Marunong kang magluto?' asks..."
+        answer: Do you know how to cook?
+        distractors:
+          - Do you want to cook?
+          - Did you cook?
+          - Will you cook tomorrow?
+      - audio: nasa_kusina_ang_kaldero
+        type: listen
+        answer_tl: Nasa kusina ang kaldero
+        extra_words:
+          - kawali
+          - sandok
+      - type: translate
+        prompt_en: What are you cooking for dinner?
+        answer_tl: Ano ang niluluto mo para sa hapunan?
+        extra_words:
+          - almusal
+          - kanin
+          - siya
+      - type: match
+        pairs:
+          - tl: gisahin
+            en: sauté
+          - tl: pakuluan
+            en: boil
+          - tl: ihawin
+            en: grill
+          - tl: tikman
+            en: taste
+      - type: fill_blank
+        sentence: Ako ang magluluto, ikaw ang ___ ng pinggan.
+        translation: I'll cook, you wash the dishes.
+        answer: maghuhugas
+        options:
+          - maghuhugas
+          - magluluto
+          - kakain
+      - hint: Marinate first, then sauté, then simmer.
+        type: choice
+        prompt: "Order the adobo steps: ibabad, gisahin, pakuluan. Which comes first?"
+        answer: Ibabad
+        distractors:
+          - Gisahin
+          - Pakuluan
+          - They are simultaneous
+  - id: cooking-1-review-02
+    title: In the kitchen - Guided recall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: kawali
+            en: frying pan
+          - tl: kutsilyo
+            en: knife
+          - tl: sandok
+            en: ladle
+      - audio: kaldero
+        audio_text: kaldero
+        type: choice
+        prompt: "'Kaldero' is..."
+        answer: A cooking pot
+        distractors:
+          - A knife
+          - A plate
+          - A spoon
+      - type: fill_blank
+        sentence: Kailangan natin ng ___ para sa kanin.
+        translation: We need a pot for the rice.
+        answer: kaldero
+        options:
+          - kaldero
+          - kutsilyo
+          - plato
+      - audio: nasa_kusina_ang_kaldero
+        type: listen
+        answer_tl: Nasa kusina ang kaldero
+        extra_words:
+          - kawali
+          - mesa
+      - type: translate
+        prompt_en: The pan is hot already.
+        answer_tl: Mainit na ang kawali.
+        extra_words:
+          - malamig
+          - kaldero
+          - siya
+      - type: choice
+        prompt: You fry something in a...
+        answer: Kawali
+        distractors:
+          - Kutsilyo
+          - Plato
+          - Baso
+      - type: fill_blank
+        sentence: Gamitin mo ang ___ para sa karne.
+        translation: Use the knife for the meat.
+        answer: kutsilyo
+        options:
+          - kutsilyo
+          - sandok
+          - kawali
+      - audio: nasa_kusina_ang_kaldero
+        type: translate
+        prompt_tl: Nasa kusina ang kaldero.
+        answer_en: The pot is in the kitchen.
+        extra_words:
+          - bedroom
+          - knife
+          - table

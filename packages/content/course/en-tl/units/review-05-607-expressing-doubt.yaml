@@ -1,0 +1,447 @@
+# Generated from 607-expressing-doubt.yaml. Review pass 5 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: expressing-doubt-review-05
+title: Expressing doubt - Review 5
+section: fluency
+description: "Review expressing doubt. Recommended interval: two weeks later."
+tip: Answer from memory before using choices or hints. This production pass changes the exercise order between
+  reviews.
+lessons:
+  - id: expressing-doubt-5-review-05
+    title: Baka nga, baka hindi - Production
+    xp: 10
+    exercises:
+      - audio: baka_nga_pero_baka_hindi_rin
+        audio_text: Baka nga, pero baka hindi rin — hintayin natin ang anunsiyo.
+        type: choice
+        prompt: Which sentence holds both possibilities open?
+        answer: Baka nga, pero baka hindi rin — hintayin natin ang anunsiyo.
+        distractors:
+          - Sigurado na iyon.
+          - Imposible iyan.
+          - Tapos na ang usapan.
+      - audio: hindi_pa_tapos_ang_usapan
+        type: translate
+        prompt_tl: Hindi pa tapos ang usapan, kaya huwag muna tayong magpakalat ng balita.
+        answer_en: The matter isn't settled yet, so let's not spread the news around.
+        accept:
+          - It's not final yet, so let's not go spreading the news
+        extra_words:
+          - already
+          - louder
+          - cheaply
+      - type: fill_blank
+        sentence: ___ natin ang opisyal na resulta bago tayo magsaya.
+        translation: Let's wait for the official result before we celebrate.
+        answer: Hintayin
+        options:
+          - Hintayin
+          - Kalimutan
+          - Ipagsigawan
+      - type: translate
+        prompt_en: It might well be true, but I'd rather wait one more day.
+        answer_tl: Baka totoo nga, pero mas gusto kong maghintay pa ng isang araw.
+        extra_words:
+          - mali
+          - ngayon
+          - tumakbo
+      - audio: hintayin_muna_natin_ang_anunsiyo
+        type: listen
+        answer_tl: Hintayin muna natin ang anunsiyo
+        extra_words:
+          - usapan
+          - baka
+      - audio: baka_nga
+        audio_text: Baka nga.
+        type: choice
+        prompt: "'Baka nga' is closest in force to..."
+        answer: you may actually be right
+        distractors:
+          - you are definitely right
+          - you are definitely wrong
+          - I didn't hear you
+      - audio: baka_nga_pero_baka_hindi_rin_wala_pang_kumpirmasyon
+        type: fill_blank
+        sentence: Baka ___, pero baka hindi rin — wala pang kumpirmasyon.
+        translation: It might be, then again maybe not — there's no confirmation yet.
+        answer: nga
+        options:
+          - nga
+          - lang
+          - pa
+      - type: match
+        pairs:
+          - tl: baka nga
+            en: it might well be
+          - tl: baka hindi
+            en: then again maybe not
+          - tl: hindi pa tapos ang usapan
+            en: the matter isn't settled
+          - tl: hintayin natin
+            en: let's wait and see
+  - id: expressing-doubt-6-review-05
+    title: Duda sa alok - Production
+    xp: 10
+    exercises:
+      - audio: basahin_ko_muna_ang_buong_detalye
+        type: translate
+        prompt_tl: Basahin ko muna ang buong detalye bago ako pumirma ng kahit ano.
+        answer_en: Let me read the full details before I sign anything.
+        accept:
+          - I'll read all the details first before signing anything
+        extra_words:
+          - afterwards
+          - quickly
+          - refuse
+      - type: fill_blank
+        sentence: May ___ ba dito, o talagang libre?
+        translation: Is there a catch here, or is it really free?
+        answer: catch
+        options:
+          - catch
+          - oras
+          - tao
+      - type: translate
+        prompt_en: I'm just being careful, I've been burned by an offer like this before.
+        answer_tl: Nag-iingat lang ako, may ganitong alok nang nakalusot sa akin dati.
+        extra_words:
+          - bukas
+          - malaki
+          - tumawa
+      - audio: may_catch_ba_dito
+        type: listen
+        answer_tl: May catch ba dito
+        extra_words:
+          - alok
+          - detalye
+      - audio: masyadong_maganda_para_maging_totoo
+        audio_text: Masyadong maganda para maging totoo.
+        type: choice
+        prompt: "'Masyadong maganda para maging totoo' warns that..."
+        answer: something this good is probably not genuine
+        distractors:
+          - the item is beautiful and real
+          - the price is fair
+          - the speaker is delighted
+      - audio: nag_iingat_lang_ako_marami_kasing_nabibiktima
+        type: fill_blank
+        sentence: ___ lang ako, marami kasing nabibiktima ngayon.
+        translation: I'm just being careful, a lot of people are getting scammed these days.
+        answer: Nag-iingat
+        options:
+          - Nag-iingat
+          - Natutulog
+          - Nagagalit
+        grading:
+          hyphens: true
+      - audio: maganda_ang_alok_kaso_parang_masyadong_maganda
+        audio_text: Maganda ang alok, kaso parang masyadong maganda — may catch ba?
+        type: choice
+        prompt: An offer sounds too good. Which reply expresses suspicion politely?
+        answer: Maganda ang alok, kaso parang masyadong maganda — may catch ba?
+        distractors:
+          - Scam iyan, alam ko na.
+          - Sige, oo na.
+          - Wala akong tiwala sa iyo.
+      - type: match
+        pairs:
+          - tl: may catch ba
+            en: is there a catch
+          - tl: masyadong maganda para maging totoo
+            en: too good to be true
+          - tl: basahin ko muna ang detalye
+            en: let me read the details first
+          - tl: mag-iingat lang ako
+            en: I'm just being careful
+  - id: expressing-doubt-1-review-05
+    title: Totoo kaya iyon - Production
+    xp: 10
+    exercises:
+      - audio: totoo_kaya_iyon_parang_malabo
+        type: listen
+        answer_tl: Totoo kaya iyon? Parang malabo
+        accept:
+          - Totoo kaya iyon parang malabo
+        extra_words:
+          - sigurado
+          - balita
+      - audio: malabo
+        audio_text: Malabo.
+        type: choice
+        prompt: "'Malabo' about a claim means..."
+        answer: doubtful, unlikely to be so
+        distractors:
+          - clearly proven
+          - very loud
+          - already finished
+      - audio: saan_ba_galing_ang_impormasyong_iyan
+        type: fill_blank
+        sentence: ___ ba galing ang impormasyong iyan?
+        translation: Where did that information come from?
+        answer: Saan
+        options:
+          - Saan
+          - Sino
+          - Kailan
+      - type: match
+        pairs:
+          - tl: totoo kaya iyon
+            en: I wonder if that's true
+          - tl: hindi ako sigurado
+            en: I'm not sure
+          - tl: parang hindi tama
+            en: that doesn't seem right
+          - tl: saan galing iyan
+            en: where did that come from
+      - audio: totoo_kaya_iyon
+        audio_text: Totoo kaya iyon?
+        type: choice
+        prompt: What does 'kaya' add to 'Totoo iyon?'
+        answer: it turns the question into wondering aloud
+        distractors:
+          - it makes the question a command
+          - it makes the sentence past tense
+          - it marks the speaker as certain
+      - audio: hindi_ako_sigurado_kung_totoo_iyon
+        type: translate
+        prompt_tl: Hindi ako sigurado kung totoo iyon, wala pa akong nababasang kumpirmasyon.
+        answer_en: I'm not sure if that's true, I haven't read any confirmation yet.
+        accept:
+          - I'm not certain that's true, I haven't seen any confirmation
+        extra_words:
+          - already
+          - louder
+          - cheaper
+      - type: fill_blank
+        sentence: Totoo ___ ang balitang iyan? Parang malabo.
+        translation: I wonder if that news is true. It seems doubtful.
+        answer: kaya
+        options:
+          - kaya
+          - lang
+          - pa
+      - type: translate
+        prompt_en: That doesn't seem right to me, where did you hear it?
+        answer_tl: Parang hindi tama sa akin iyon, saan mo ba narinig?
+        extra_words:
+          - alam
+          - bukas
+          - malayo
+  - id: expressing-doubt-2-review-05
+    title: Yata at ata - Production
+    xp: 10
+    exercises:
+      - audio: ganoon_ata_hindi_ko_rin_sigurado
+        audio_text: Ganoon ata, hindi ko rin sigurado.
+        type: choice
+        prompt: Which of these commits you least to the claim?
+        answer: Ganoon ata, hindi ko rin sigurado.
+        distractors:
+          - Ganoon nga.
+          - Sigurado ako diyan.
+          - Nakita ko mismo.
+      - audio: mukhang_pagod_siya_tahimik_siya_buong_hapon
+        type: fill_blank
+        sentence: ___ pagod siya, tahimik siya buong hapon.
+        translation: It looks like she's tired, she's been quiet all afternoon.
+        answer: Mukhang
+        options:
+          - Mukhang
+          - Sigurado
+          - Talagang
+      - audio: umalis_na_yata_siya
+        audio_text: Umalis na yata siya.
+        type: choice
+        prompt: "'Umalis na yata siya' means..."
+        answer: I think she's left, but I'm not certain
+        distractors:
+          - She definitely left
+          - She is about to leave
+          - She never leaves
+      - type: match
+        pairs:
+          - tl: yata
+            en: I think / apparently
+          - tl: ata
+            en: casual form of yata
+          - tl: siguro
+            en: maybe
+          - tl: mukhang
+            en: it looks like
+      - type: translate
+        prompt_en: I think the store is closed today, I saw the gate down.
+        answer_tl: Sarado yata ang tindahan ngayon, nakita kong nakababa ang gate.
+        extra_words:
+          - bukas
+          - malaki
+          - tumakbo
+      - type: fill_blank
+        sentence: Nakalimutan ko ___ ang susi ko sa opisina.
+        translation: I think I left my keys at the office.
+        answer: yata
+        options:
+          - yata
+          - nga
+          - lang
+      - audio: mukhang_uulan_mamaya_ang_dilim_ng_langit
+        type: translate
+        prompt_tl: Mukhang uulan mamaya, ang dilim ng langit sa bandang doon.
+        answer_en: It looks like it'll rain later, the sky is very dark over there.
+        accept:
+          - Looks like rain later, the sky is really dark over that way
+        extra_words:
+          - bright
+          - yesterday
+          - refuse
+      - audio: sarado_yata_ang_tindahan_ngayon
+        type: listen
+        answer_tl: Sarado yata ang tindahan ngayon
+        extra_words:
+          - mukhang
+          - siguro
+  - id: expressing-doubt-3-review-05
+    title: Paano mo nalaman - Production
+    xp: 10
+    exercises:
+      - audio: tingnan_muna_natin_ang_datos
+        type: fill_blank
+        sentence: ___ muna natin ang datos bago tayo maglabas ng anunsiyo.
+        translation: Let's check the data first before we release an announcement.
+        answer: Tingnan
+        options:
+          - Tingnan
+          - Kalimutan
+          - Itapon
+      - type: match
+        pairs:
+          - tl: paano mo nalaman
+            en: how did you find out
+          - tl: may patunay ka ba
+            en: do you have proof
+          - tl: sabi-sabi lang
+            en: it's only hearsay
+          - tl: tingnan muna natin
+            en: let's check first
+      - audio: paano_mo_nalaman_curious_lang_ako
+        audio_text: Paano mo nalaman? Curious lang ako.
+        type: choice
+        prompt: Which question asks for evidence without accusing anyone?
+        answer: Paano mo nalaman? Curious lang ako.
+        distractors:
+          - Nagsisinungaling ka ba?
+          - Wala kang alam.
+          - Bakit ka pa nagsasalita?
+      - audio: sabi_sabi_lang_iyan_wala_pang_patunay
+        type: translate
+        prompt_tl: Sabi-sabi lang iyan, wala pa akong nakikitang patunay.
+        answer_en: That's only hearsay, I haven't seen any proof yet.
+        accept:
+          - That's just talk, I haven't seen any evidence yet
+        extra_words:
+          - everywhere
+          - tomorrow
+          - louder
+      - type: fill_blank
+        sentence: May ___ ka ba, o narinig mo lang sa iba?
+        translation: Do you have proof, or did you just hear it from someone?
+        answer: patunay
+        options:
+          - patunay
+          - pera
+          - panahon
+      - type: translate
+        prompt_en: Let's check first before we tell anyone else.
+        answer_tl: Tingnan muna natin bago tayo magsabi sa iba.
+        extra_words:
+          - ngayon
+          - mabilis
+          - tumawa
+      - audio: paano_mo_nalaman_iyan
+        type: listen
+        answer_tl: Paano mo nalaman iyan
+        extra_words:
+          - patunay
+          - sabi-sabi
+        grading:
+          hyphens: true
+      - audio: sabi_sabi_lang
+        audio_text: sabi-sabi lang
+        type: choice
+        prompt: "'Sabi-sabi lang' describes information that is..."
+        answer: passed around without a verified source
+        distractors:
+          - printed in the newspaper
+          - confirmed by an official
+          - written in a contract
+  - id: expressing-doubt-4-review-05
+    title: Hindi ako kumbinsido - Production
+    xp: 10
+    exercises:
+      - audio: hindi_ako_kumbinsido_sa_datos_pero_baka_may_hindi_ako_nakikita
+        audio_text: Hindi ako kumbinsido sa datos, pero baka may hindi lang ako nakikita.
+        type: choice
+        prompt: Which reply doubts the argument, not the person?
+        answer: Hindi ako kumbinsido sa datos, pero baka may hindi lang ako nakikita.
+        distractors:
+          - Hindi kita pinapaniwalaan.
+          - Sinungaling ka.
+          - Wala kang kredibilidad.
+      - type: match
+        pairs:
+          - tl: hindi ako kumbinsido
+            en: I'm not convinced
+          - tl: kulang ang ebidensiya
+            en: the evidence is thin
+          - tl: may butas ang argumento
+            en: the argument has a hole
+          - tl: kumbinsihin mo ako
+            en: convince me
+      - audio: may_butas_ang_argumento_sa_dulo
+        type: translate
+        prompt_tl: May butas ang argumento sa dulo, hindi sumusunod ang konklusyon.
+        answer_en: There's a hole in the argument at the end, the conclusion doesn't follow.
+        accept:
+          - The argument has a gap at the end, the conclusion doesn't follow
+        extra_words:
+          - beginning
+          - cheaper
+          - quietly
+      - type: fill_blank
+        sentence: ___ pa ang ebidensiya para tayo magdesisyon ngayon.
+        translation: The evidence is still too thin for us to decide now.
+        answer: Kulang
+        options:
+          - Kulang
+          - Sobra
+          - Tapos
+      - type: translate
+        prompt_en: Convince me — give me one number I can check myself.
+        answer_tl: Kumbinsihin mo ako — bigyan mo ako ng isang numerong kaya kong tingnan mismo.
+        extra_words:
+          - wala
+          - malaki
+          - bukas
+      - audio: kulang_pa_ang_ebidensiya
+        type: listen
+        answer_tl: Kulang pa ang ebidensiya
+        extra_words:
+          - butas
+          - kumbinsido
+      - audio: baka_may_hindi_lang_ako_nakikita
+        audio_text: Baka may hindi lang ako nakikita.
+        type: choice
+        prompt: "'Baka may hindi lang ako nakikita' added at the end does what?"
+        answer: leaves room for the speaker to be the one who is wrong
+        distractors:
+          - accuses the other person of hiding something
+          - ends the conversation
+          - repeats the earlier claim
+      - audio: hindi_ako_kumbinsido_hanggat_wala_akong_nakikitang_resulta
+        type: fill_blank
+        sentence: Hindi ako ___ hangga't wala akong nakikitang resulta.
+        translation: I'm not convinced until I see results.
+        answer: kumbinsido
+        options:
+          - kumbinsido
+          - masaya
+          - pagod

@@ -1,0 +1,409 @@
+# Generated from 162-karaoke.yaml. Review pass 7 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: karaoke-review-07
+title: Karaoke - Review 7
+section: everyday
+description: "Review karaoke. Recommended interval: six weeks later."
+tip: Answer from memory before using choices or hints. This interleaved practice pass changes the exercise
+  order between reviews.
+lessons:
+  - id: karaoke-6-review-07
+    title: A turn at the mic - Interleaved practice
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ na, gabi na, matutulog pa ang mga bata.
+        translation: That's enough, it's late and the kids still need to sleep.
+        answer: Tama
+        options:
+          - Tama
+          - Sige
+          - Isa
+      - audio: baka_mamaya_na_lang_ako_kakanta
+        type: listen
+        answer_tl: Baka mamaya na lang ako kakanta
+        extra_words:
+          - ngayon
+          - sige
+      - type: choice
+        prompt: Which thanks the host after a videoke night?
+        answer: Salamat sa videoke, ang saya
+        distractors:
+          - Sintunado kayong lahat
+          - Ayaw ko na bumalik
+          - Wala akong narinig
+      - type: translate
+        prompt_tl: Salamat, ang saya ng gabi na 'to.
+        answer_en: Thanks, tonight was so much fun.
+        extra_words:
+          - morning
+          - boring
+          - song
+      - audio: sige_kanta_ka_naman
+        audio_text: Sige, kanta ka naman.
+        type: choice
+        prompt: Someone says 'Sige, kanta ka naman.' What are they doing?
+        answer: Encouraging you to sing
+        distractors:
+          - Asking you to stop
+          - Asking for the remote
+          - Telling you to go home
+      - type: translate
+        prompt_en: I'll pass, I'm shy.
+        answer_tl: Pass muna ako, nahihiya ako.
+        extra_words:
+          - magaling
+          - kanta
+          - bukas
+      - type: match
+        pairs:
+          - tl: baka mamaya
+            en: maybe later
+          - tl: sige na
+            en: come on
+          - tl: isa pa
+            en: one more
+          - tl: tama na
+            en: that's enough
+      - type: translate
+        prompt_tl: Isa pa, request ko naman.
+        answer_en: One more, it's my request.
+        extra_words:
+          - enough
+          - last
+          - next
+  - id: karaoke-5-review-07
+    title: Videoke night mix - Interleaved practice
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Hindi ko makita ang ___ sa iskrin.
+        translation: I can't see the lyrics on the screen.
+        answer: lyrics
+        options:
+          - lyrics
+          - iskor
+          - numero
+      - type: translate
+        prompt_tl: Duet tayo sa susunod na kanta.
+        answer_en: Let's do a duet on the next song.
+        extra_words:
+          - alone
+          - last
+          - dance
+      - audio: sabay_tayo_sa_chorus
+        type: listen
+        answer_tl: Sabay tayo sa chorus
+        extra_words:
+          - duet
+          - kanta
+      - type: choice
+        prompt: Which says you don't know the words?
+        answer: Hindi ko kabisado ang lyrics
+        distractors:
+          - Kabisado ko ang lyrics
+          - Maganda ang lyrics
+          - Mahaba ang lyrics
+      - type: translate
+        prompt_en: One more song and then we'll eat.
+        answer_tl: Isang kanta pa tapos kakain na tayo.
+        extra_words:
+          - uuwi
+          - dalawa
+          - mamaya
+      - type: match
+        pairs:
+          - tl: duet
+            en: duet
+          - tl: sabay
+            en: together
+          - tl: lyrics
+            en: lyrics
+          - tl: kabisado
+            en: memorized
+      - type: translate
+        prompt_en: Let's sing together.
+        answer_tl: Sabay tayong kumanta.
+        extra_words:
+          - mag-isa
+          - bukas
+          - kanta
+      - audio: kabisado_ko_ang_kanta
+        audio_text: Kabisado ko ang kanta.
+        type: choice
+        prompt: "'Kabisado ko ang kanta' means..."
+        answer: I know the song by heart
+        distractors:
+          - I wrote the song
+          - I hate the song
+          - I chose the song
+  - id: karaoke-4-review-07
+    title: Working the machine - Interleaved practice
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Please type in my number.
+        answer_tl: Pakitype ang numero ko.
+        extra_words:
+          - kanselahin
+          - kanta
+          - mamaya
+      - type: translate
+        prompt_tl: Kanselahin mo na 'yang kanta.
+        answer_en: Go ahead and cancel that song.
+        extra_words:
+          - start
+          - type
+          - number
+      - type: fill_blank
+        sentence: Mataas masyado ang ___ ng kantang ito.
+        translation: This song's key is too high.
+        answer: tono
+        options:
+          - tono
+          - iskor
+          - numero
+      - audio: siyamnapu_ang_iskor_ko
+        type: listen
+        answer_tl: Siyamnapu ang iskor ko
+        extra_words:
+          - tono
+          - kanta
+      - audio: ayaw_gumana_ng_videoke
+        audio_text: Ayaw gumana ng videoke.
+        type: choice
+        prompt: How do you say the machine isn't working?
+        answer: Ayaw gumana ng videoke
+        distractors:
+          - Bago ang videoke
+          - Malakas ang videoke
+          - Mahal ang videoke
+      - type: translate
+        prompt_en: Lower the key a little.
+        answer_tl: Hinaan mo nang konti ang tono.
+        extra_words:
+          - lakasan
+          - iskor
+          - bukas
+      - type: match
+        pairs:
+          - tl: i-type
+            en: to type in
+          - tl: kanselahin
+            en: to cancel
+          - tl: iskor
+            en: score
+          - tl: tono
+            en: key or pitch
+      - audio: ilan_ang_iskor_mo
+        audio_text: Ilan ang iskor mo?
+        type: choice
+        prompt: "'Ilan ang iskor mo?' means..."
+        answer: What was your score?
+        distractors:
+          - What is your number?
+          - Which song is yours?
+          - Who sang with you?
+  - id: karaoke-3-review-07
+    title: Cheering and teasing - Interleaved practice
+    xp: 10
+    exercises:
+      - audio: sintunado_ka
+        audio_text: Sintunado ka.
+        type: choice
+        prompt: "'Sintunado ka' means..."
+        answer: You're off-key
+        distractors:
+          - You're loud
+          - You're fast
+          - You're shy
+      - type: translate
+        prompt_en: You sing well.
+        answer_tl: Magaling kang kumanta.
+        extra_words:
+          - sintunado
+          - sayaw
+          - bukas
+      - type: translate
+        prompt_tl: Ang galing mo naman.
+        answer_en: You're really good.
+        accept:
+          - Wow, you're so good
+        extra_words:
+          - bad
+          - loud
+          - tired
+      - type: fill_blank
+        sentence: Sige na, huwag kang ___.
+        translation: Come on, don't be shy.
+        answer: mahiya
+        options:
+          - mahiya
+          - matulog
+          - magalit
+      - audio: ang_ganda_ng_boses_mo
+        type: listen
+        answer_tl: Ang ganda ng boses mo
+        extra_words:
+          - sintunado
+          - kanta
+      - type: choice
+        prompt: Which is a friendly tease, not an insult?
+        answer: Sintunado ka pero masaya
+        distractors:
+          - Tumigil ka na
+          - Ayaw ka naming pakinggan
+          - Umalis ka na
+      - type: translate
+        prompt_en: Your voice is beautiful.
+        answer_tl: Maganda ang boses mo.
+        extra_words:
+          - pangit
+          - kanta
+          - malakas
+      - type: match
+        pairs:
+          - tl: sintunado
+            en: off-key
+          - tl: ang galing
+            en: so good
+          - tl: magaling
+            en: skilled
+          - tl: hiyang-hiya
+            en: very shy
+  - id: karaoke-2-review-07
+    title: Whose turn is it? - Interleaved practice
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: susunod
+            en: next
+          - tl: turno
+            en: turn
+          - tl: ako muna
+            en: me first
+          - tl: ikaw naman
+            en: your turn now
+      - audio: sinong_susunod
+        audio_text: Sino'ng susunod?
+        type: choice
+        prompt: "'Sino'ng susunod?' means..."
+        answer: Who's next?
+        distractors:
+          - Who sang?
+          - What's next?
+          - Where next?
+      - type: translate
+        prompt_tl: Ikaw naman, kanta ka na.
+        answer_en: Your turn now, go ahead and sing.
+        extra_words:
+          - later
+          - dance
+          - mine
+      - type: translate
+        prompt_en: It's my turn after you.
+        answer_tl: Turno ko pagkatapos mo.
+        extra_words:
+          - bago
+          - kanta
+          - susunod
+      - type: fill_blank
+        sentence: ___ muna ako, isang kanta lang.
+        translation: Let me go first, just one song.
+        answer: Ako
+        options:
+          - Ako
+          - Ikaw
+          - Siya
+      - audio: turno_mo_na_daw
+        type: listen
+        answer_tl: Turno mo na daw
+        extra_words:
+          - susunod
+          - kanta
+      - audio: sayo_na_ang_mikropono
+        audio_text: Sa'yo na ang mikropono.
+        type: choice
+        prompt: Which offers the mic to someone?
+        answer: Sa'yo na ang mikropono
+        distractors:
+          - Akin na ang mikropono
+          - Wala nang mikropono
+          - Nasira ang mikropono
+      - type: translate
+        prompt_tl: Isang kanta na lang, pagod na ako.
+        answer_en: Just one more song, I'm tired.
+        extra_words:
+          - hungry
+          - two
+          - first
+  - id: karaoke-1-review-07
+    title: Videoke words - Interleaved practice
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I like this song.
+        answer_tl: Gusto ko ang kantang ito.
+        extra_words:
+          - ayaw
+          - videoke
+          - bukas
+      - type: match
+        pairs:
+          - tl: videoke
+            en: karaoke machine
+          - tl: mikropono
+            en: microphone
+          - tl: kanta
+            en: song
+          - tl: numero
+            en: number
+      - audio: mikropono
+        audio_text: Mikropono.
+        type: choice
+        prompt: "'Mikropono' means..."
+        answer: Microphone
+        distractors:
+          - Speaker
+          - Song
+          - Screen
+      - audio: numero
+        audio_text: Numero.
+        type: choice
+        prompt: "'Numero' means..."
+        answer: Number
+        distractors:
+          - Name
+          - Song
+          - Turn
+      - type: translate
+        prompt_tl: Nasaan ang mikropono?
+        answer_en: Where is the microphone?
+        extra_words:
+          - song
+          - machine
+          - who
+      - type: fill_blank
+        sentence: Ano'ng ___ ng kanta mo?
+        translation: What's the number of your song?
+        answer: numero
+        options:
+          - numero
+          - pangalan
+          - oras
+      - audio: kumakanta_sila_ng_videoke
+        type: listen
+        answer_tl: Kumakanta sila ng videoke
+        extra_words:
+          - mikropono
+          - numero
+      - audio: kumanta_tayo
+        audio_text: Kumanta tayo.
+        type: choice
+        prompt: How do you say let's sing?
+        answer: Kumanta tayo
+        distractors:
+          - Sumayaw tayo
+          - Kumain tayo
+          - Umuwi tayo

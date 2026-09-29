@@ -1,0 +1,375 @@
+# Generated from 357-homework.yaml. Review pass 8 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: homework-review-08
+title: Homework - Review 8
+section: people-and-work
+description: "Review homework. Recommended interval: three months later."
+tip: Answer from memory before using choices or hints. This long-term retention pass changes the exercise
+  order between reviews.
+lessons:
+  - id: homework-2-review-08
+    title: Done or not done - Long-term retention
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: tapos na
+            en: already done
+          - tl: hindi pa
+            en: not yet
+          - tl: nagsisimula
+            en: starting
+          - tl: kalahati
+            en: half
+      - type: translate
+        prompt_tl: Nakalimutan kong gawin ang takdang-aralin.
+        answer_en: I forgot to do the homework.
+        extra_words:
+          - remembered, test, teacher
+      - audio: gagawin_ko_mamayang_gabi
+        audio_text: Gagawin ko mamayang gabi.
+        type: choice
+        prompt: Which says you'll do it later tonight?
+        answer: Gagawin ko mamayang gabi
+        distractors:
+          - Ginawa ko kagabi
+          - Ginagawa ko kanina
+          - Hindi ko gagawin kailanman
+      - audio: tapos_na_ang_assignment_ko
+        type: listen
+        answer_tl: Tapos na ang assignment ko
+        extra_words:
+          - hindi, bukas
+      - type: translate
+        prompt_en: I finished it last night.
+        answer_tl: Natapos ko ito kagabi.
+        extra_words:
+          - bukas, sisimulan, siya
+      - type: fill_blank
+        sentence: ___ pa lang ako sa assignment.
+        translation: I'm only starting on the assignment.
+        answer: Nagsisimula
+        options:
+          - Nagsisimula
+          - Tapos
+          - Puyat
+      - type: translate
+        prompt_tl: Kalahati pa lang ang natapos ko.
+        answer_en: I've only finished half of it.
+        extra_words:
+          - all, started, tomorrow
+      - audio: hindi_pa_ako_tapos
+        audio_text: Hindi pa ako tapos.
+        type: choice
+        prompt: "'Hindi pa ako tapos' means..."
+        answer: I'm not done yet
+        distractors:
+          - I'm done already
+          - I won't do it
+          - I just started yesterday
+  - id: homework-3-review-08
+    title: Asking for help - Long-term retention
+    xp: 10
+    exercises:
+      - audio: tulungan_mo_naman_ako
+        audio_text: Tulungan mo naman ako.
+        type: choice
+        prompt: You need help with number five. You say...
+        answer: Tulungan mo naman ako sa numero lima
+        distractors:
+          - Tinulungan kita sa numero lima
+          - Wala akong numero lima
+          - Madali ang numero lima
+      - type: match
+        pairs:
+          - tl: tulungan
+            en: to help
+          - tl: turuan
+            en: to teach
+          - tl: mahirap
+            en: difficult
+          - tl: madali
+            en: easy
+      - type: translate
+        prompt_tl: Salamat sa tulong mo sa assignment ko.
+        answer_en: Thanks for your help with my assignment.
+        extra_words:
+          - sorry, teacher, tomorrow
+      - audio: madali_lang_pala
+        audio_text: Madali lang pala.
+        type: choice
+        prompt: "'Madali lang pala' means..."
+        answer: It turns out it's easy
+        distractors:
+          - It's really hard
+          - I gave up
+          - I need a teacher
+      - audio: tulungan_mo_ako_sa_assignment
+        type: listen
+        answer_tl: Tulungan mo ako sa assignment
+        extra_words:
+          - turuan, bukas
+      - type: translate
+        prompt_en: I don't understand number three.
+        answer_tl: Hindi ko maintindihan ang numero tres.
+        extra_words:
+          - madali, tulong, bukas
+      - type: fill_blank
+        sentence: Puwede mo ba akong ___ nito?
+        translation: Can you teach me this?
+        answer: turuan
+        options:
+          - turuan
+          - tulungan
+          - tanungin
+      - type: translate
+        prompt_tl: Mahirap ang assignment namin sa Math.
+        answer_en: Our Math assignment is difficult.
+        extra_words:
+          - easy
+          - English, test
+  - id: homework-4-review-08
+    title: Late work - Long-term retention
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Puwede po bang humingi ng palugit?
+        answer_en: May I ask for an extension?
+        extra_words:
+          - grade, submit, yesterday
+      - audio: palugit
+        audio_text: Palugit.
+        type: choice
+        prompt: "'Palugit' means..."
+        answer: Extension of time
+        distractors:
+          - Punishment
+          - Grade
+          - Attendance
+      - type: match
+        pairs:
+          - tl: huli
+            en: late
+          - tl: palugit
+            en: extension
+          - tl: dahilan
+            en: reason
+          - tl: bawas
+            en: deduction
+      - type: translate
+        prompt_tl: Binigyan ako ng guro ng dalawang araw na palugit.
+        answer_en: The teacher gave me a two-day extension.
+        extra_words:
+          - three, week, deduction
+      - audio: pasensiya_po_huli_ang_pasa_ko
+        audio_text: Pasensiya po, huli ang pasa ko.
+        type: choice
+        prompt: Which apologizes for late homework?
+        answer: Pasensiya po, huli ang pasa ko
+        distractors:
+          - Salamat po sa palugit
+          - Maaga po ang pasa ko
+          - Wala po akong assignment
+      - audio: huli_ang_pasa_ko
+        type: listen
+        answer_tl: Huli ang pasa ko
+        extra_words:
+          - maaga, bukas
+      - type: translate
+        prompt_en: I have a good reason.
+        answer_tl: May maganda akong dahilan.
+        extra_words:
+          - wala, huli, bukas
+      - type: fill_blank
+        sentence: May ___ kapag huli ang pasa.
+        translation: There's a deduction if you submit late.
+        answer: bawas
+        options:
+          - bawas
+          - palugit
+          - dahilan
+  - id: homework-5-review-08
+    title: Mixed practice - Long-term retention
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Huwag mong ___ ang sagot ng iba.
+        translation: Don't copy someone else's answer.
+        answer: kopyahin
+        options:
+          - kopyahin
+          - isulat
+          - sagutin
+      - type: translate
+        prompt_tl: Isulat mo ang sagot sa kuwaderno.
+        answer_en: Write the answer in the notebook.
+        extra_words:
+          - erase, book, teacher
+      - audio: sagutin_mo_ang_lahat_ng_tanong
+        audio_text: Sagutin mo ang lahat ng tanong.
+        type: choice
+        prompt: "'Sagutin mo ang lahat ng tanong' means..."
+        answer: Answer all the questions
+        distractors:
+          - Ask all the questions
+          - Erase all the answers
+          - Copy all the questions
+      - type: match
+        pairs:
+          - tl: sagutin
+            en: to answer
+          - tl: burahin
+            en: to erase
+          - tl: kopyahin
+            en: to copy
+          - tl: isulat
+            en: to write down
+      - type: translate
+        prompt_tl: Marami akong ginagawang assignment ngayon.
+        answer_en: I'm doing a lot of assignments right now.
+        extra_words:
+          - few, yesterday, teacher
+      - audio: madali_ang_assignment_ngayong_linggo
+        audio_text: Madali ang assignment ngayong linggo.
+        type: choice
+        prompt: Which sentence says the homework is easy this week?
+        answer: Madali ang assignment ngayong linggo
+        distractors:
+          - Mahirap ang assignment ngayong linggo
+          - Wala tayong assignment
+          - Huli ang assignment ko
+      - audio: isulat_mo_ang_sagot
+        type: listen
+        answer_tl: Isulat mo ang sagot
+        extra_words:
+          - burahin, tanong
+      - type: translate
+        prompt_en: Erase your wrong answer.
+        answer_tl: Burahin mo ang maling sagot mo.
+        extra_words:
+          - isulat, tama, bukas
+  - id: homework-6-review-08
+    title: Talking with a classmate - Long-term retention
+    xp: 10
+    exercises:
+      - audio: nakalimutan_ko_ang_libro_ko
+        type: listen
+        answer_tl: Nakalimutan ko ang libro ko
+        extra_words:
+          - dala, bag
+      - type: fill_blank
+        sentence: Nasa ___ na sampu ang takdang-aralin.
+        translation: The homework is on page ten.
+        answer: pahina
+        options:
+          - pahina
+          - numero
+          - bag
+      - type: match
+        pairs:
+          - tl: pahina
+            en: page
+          - tl: numero
+            en: number
+          - tl: libro
+            en: book
+          - tl: bag
+            en: bag
+      - type: translate
+        prompt_tl: Anong pahina ba ang assignment natin?
+        answer_en: What page is our assignment on?
+        extra_words:
+          - who, book, teacher
+      - audio: hindi_pa_gagawin_ko_mamaya
+        audio_text: Hindi pa, gagawin ko mamaya.
+        type: choice
+        prompt: "Classmate: 'Tapos ka na ba sa assignment?' Best reply..."
+        answer: Hindi pa, gagawin ko mamaya
+        distractors:
+          - Oo, wala tayong assignment
+          - Guro ako sa Math
+          - Bukas ang bakasyon
+      - type: translate
+        prompt_tl: Sige, magkita tayo pagkatapos ng klase.
+        answer_en: Okay, let's meet after class.
+        extra_words:
+          - before, tomorrow, teacher
+      - audio: gawin_natin_nang_sabay
+        audio_text: Gawin natin nang sabay.
+        type: choice
+        prompt: Which offers to work together tonight?
+        answer: Gawin natin nang sabay mamayang gabi
+        distractors:
+          - Ginawa ko na kahapon
+          - Wala akong oras kailanman
+          - Ipasa mo na lang sa akin
+      - type: translate
+        prompt_en: Can I borrow your book?
+        answer_tl: Puwede ko bang hiramin ang libro mo?
+        extra_words:
+          - bag, ipasa, bukas
+  - id: homework-1-review-08
+    title: Assignment words - Long-term retention
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I'll submit it tomorrow.
+        answer_tl: Ipapasa ko ito bukas.
+        extra_words:
+          - ngayon, guro, wala
+      - audio: kailan_ang_deadline
+        audio_text: Kailan ang deadline?
+        type: choice
+        prompt: "'Kailan ang deadline?' means..."
+        answer: When is the deadline?
+        distractors:
+          - Where is the deadline?
+          - What is the deadline for?
+          - Who set the deadline?
+      - audio: may_assignment_tayo_bukas
+        type: listen
+        answer_tl: May assignment tayo bukas
+        extra_words:
+          - wala, ngayon
+      - type: fill_blank
+        sentence: ___ ko na ang assignment ko.
+        translation: I've already done my assignment.
+        answer: Tapos
+        options:
+          - Tapos
+          - Bukas
+          - Mahirap
+      - type: translate
+        prompt_tl: May takdang-aralin tayo sa Filipino.
+        answer_en: We have Filipino homework.
+        extra_words:
+          - test
+          - English, they
+      - audio: ipasa
+        audio_text: Ipasa.
+        type: choice
+        prompt: "'Ipasa' means..."
+        answer: To submit
+        distractors:
+          - To copy
+          - To read
+          - To erase
+      - audio: takdang_aralin
+        audio_text: Takdang-aralin.
+        type: choice
+        prompt: "'Takdang-aralin' means..."
+        answer: Homework
+        distractors:
+          - Test
+          - Report card
+          - Recess
+      - type: match
+        pairs:
+          - tl: takdang-aralin
+            en: homework
+          - tl: ipasa
+            en: to submit
+          - tl: deadline
+            en: deadline
+          - tl: gawin
+            en: to do

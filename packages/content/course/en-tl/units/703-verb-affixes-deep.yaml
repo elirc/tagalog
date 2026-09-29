@@ -1,0 +1,403 @@
+id: verb-affixes-deep
+title: Verb affixes in depth
+section: mastery
+description: >-
+  Choose between mag-, -um-, i-, -an and -in on purpose, and use the ma-,
+  maka- and makapag- ability forms without guessing.
+tip: >-
+  Verbal affixes interact with focus and aspect. Compare "Bumili ako ng
+  tinapay" (actor focus) with "Binili ko ang tinapay" (object focus). Ability
+  forms follow additional patterns: "nakakain" can mean managed to eat, while
+  "nakapagluto" means was able to cook.
+lessons:
+  - id: verb-affixes-deep-1
+    title: mag- versus -um-
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "Which pair is correct for 'to buy' in actor focus?"
+        answer: bumili / bumibili / bibili
+        distractors: [binili / binibili / bibilhin, magbili / nagbibili / bibilhin, bilhin / binili / bibili]
+        audio: bumili_bumibili_bibili
+        audio_text: bumili, bumibili, bibili
+        hint: "-um- infixes after the first consonant: b-um-ili."
+      - type: match
+        pairs:
+          - { tl: nagluto, en: "cooked (mag-, deliberate)" }
+          - { tl: lumuto, en: "cooked (-um-, rare/regional)" }
+          - { tl: niluto, en: was cooked (object focus) }
+      - type: translate
+        prompt_tl: Nagluto ako ng adobo habang naglilinis siya ng kusina.
+        answer_en: I cooked adobo while he was cleaning the kitchen.
+        accept: ["I cooked adobo while she cleaned the kitchen"]
+        extra_words: [bought, garden, tomorrow, sleeping]
+        audio: nagluto_ako_ng_adobo_habang_naglilinis_siya_ng
+        grading: { ng_nang: true }
+      - type: fill_blank
+        sentence: "___ siya ng bagong sapatos kahapon."
+        translation: "He bought new shoes yesterday."
+        answer: Bumili
+        options: [Bumili, Binili, Bibili]
+        grading: { ng_nang: true }
+        hint: "Actor focus + 'ng' object, so -um- in the completed aspect."
+      - type: translate
+        prompt_en: She is studying while I am working.
+        answer_tl: Nag-aaral siya habang nagtatrabaho ako.
+        extra_words: [natulog, kumakain, bukas]
+      - type: listen
+        audio: nagluto_ako_ng_adobo
+        answer_tl: Nagluto ako ng adobo
+        grading: { ng_nang: true }
+        extra_words: [bumili, sapatos, siya]
+      - type: fill_blank
+        sentence: "___ ang bata sa harap ng klase."
+        translation: "The child stood in front of the class."
+        answer: Tumayo
+        options: [Tumayo, Nagtayo, Itinayo]
+        hint: '"Tumayo" = stood up; "nagtayo" = built / erected something.'
+      - type: choice
+        prompt: "'Nagtayo siya ng gusali' versus 'Tumayo siya' â€” the difference is..."
+        answer: The first means he erected a building, the second that he stood up
+        distractors: ["They mean the same thing", "The first is past, the second future", "The second is polite"]
+        audio: nagtayo_siya_ng_gusali
+        audio_text: Nagtayo siya ng gusali.
+  - id: verb-affixes-deep-2
+    title: Object focus with -in
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "In 'Kinain ko ang mangga', what does 'ang' mark?"
+        answer: The mango â€” the sentence is about it
+        distractors: [The eater, The time, The place]
+        audio: kinain_ko_ang_mangga
+        audio_text: Kinain ko ang mangga.
+        hint: Object focus moves the spotlight to the thing acted on.
+      - type: translate
+        prompt_tl: Binasa ko ang buong ulat bago ang pulong.
+        answer_en: I read the whole report before the meeting.
+        accept: ["I read the entire report before the meeting"]
+        extra_words: [wrote, half, after, cooked]
+        audio: binasa_ko_ang_buong_ulat
+      - type: match
+        pairs:
+          - { tl: kakainin, en: will be eaten }
+          - { tl: kinakain, en: is being eaten }
+          - { tl: kinain, en: was eaten }
+      - type: fill_blank
+        sentence: "___ ko ang liham bukas ng umaga."
+        translation: "I will write the letter tomorrow morning."
+        answer: Susulatin
+        options: [Susulatin, Sinulat, Sumusulat]
+        grading: { ng_nang: true }
+      - type: translate
+        prompt_en: The teacher will check the essays tonight.
+        answer_tl: Titingnan ng guro ang mga sanaysay ngayong gabi.
+        extra_words: [bukas, mag-aaral, hindi]
+        grading: { ng_nang: true }
+        hint: '"Tingnan" is object-focus; its contemplated form repeats the first syllable: titingnan.'
+      - type: listen
+        audio: kinain_ko_ang_mangga
+        answer_tl: Kinain ko ang mangga
+        extra_words: [binasa, ulat, ko]
+      - type: fill_blank
+        sentence: "___ mo ba ang pinto pagkatapos?"
+        translation: "Will you close the door afterwards?"
+        answer: Isasara
+        options: [Isasara, Sumara, Nagsara]
+      - type: choice
+        prompt: "Why does the actor become 'ko' and not 'ako' in object focus?"
+        answer: The non-focus actor takes the ng-set pronoun
+        distractors: [Because it is past tense, Because it is polite, Because it is plural]
+        hint: "ang-set: ako, ka, siya. ng-set: ko, mo, niya."
+  - id: verb-affixes-deep-3
+    title: i- and the thing conveyed
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: ibigay, en: to give (the thing) }
+          - { tl: ilagay, en: to put (the thing) }
+          - { tl: ipadala, en: to send (the thing) }
+      - type: choice
+        prompt: "The i- prefix usually spotlights..."
+        answer: The thing moved, given, or conveyed
+        distractors: [The person who acts, The location, The time]
+        hint: Think of i- as "the object that travels".
+      - type: translate
+        prompt_en: Please give the envelope to my mother.
+        answer_tl: Pakibigay ang sobre sa nanay ko.
+        extra_words: [kunin, itapon, bukas]
+        audio: pakibigay_ang_sobre_sa_nanay_ko
+      - type: fill_blank
+        sentence: "___ mo ang mga plato sa mesa."
+        translation: "Put the plates on the table."
+        answer: Ilagay
+        options: [Ilagay, Lagyan, Maglagay]
+        hint: "i- = put the plates; -an = put something onto the table."
+      - type: choice
+        prompt: "'Lagyan mo ng asin ang sabaw' means..."
+        answer: Put salt into the soup
+        distractors: [Put the soup somewhere, Remove salt from the soup, Cook the soup]
+        audio: lagyan_mo_ng_asin_ang_sabaw
+        audio_text: Lagyan mo ng asin ang sabaw.
+      - type: listen
+        audio: pakibigay_ang_sobre
+        answer_tl: Pakibigay ang sobre
+        extra_words: [ilagay, plato, mesa]
+      - type: translate
+        prompt_tl: Ipinadala niya ang pera sa pamilya niya sa probinsiya.
+        answer_en: He sent the money to his family in the province.
+        accept: ["She sent the money to her family in the province"]
+        extra_words: [received, city, bought, letter]
+        audio: ipinadala_niya_ang_pera
+      - type: fill_blank
+        sentence: "___ ko sa iyo ang susi mamaya."
+        translation: "I will hand you the key later."
+        answer: Iaabot
+        options: [Iaabot, Abutin, Umabot]
+  - id: verb-affixes-deep-4
+    title: -an and the place or receiver
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "The -an suffix usually spotlights..."
+        answer: The location or the recipient of the action
+        distractors: [The actor, The instrument, The time]
+        hint: '"Bilhan" means to buy from or for someone; "bilhin" places the thing being bought in focus.'
+      - type: match
+        pairs:
+          - { tl: bigyan, en: to give to (someone) }
+          - { tl: tulungan, en: to help (someone) }
+          - { tl: linisan, en: to clean (a place) }
+      - type: translate
+        prompt_en: Help your younger sibling with the homework.
+        answer_tl: Tulungan mo ang kapatid mo sa takdang-aralin.
+        extra_words: [pabayaan, magulang, bukas]
+        grading: { hyphens: true }
+      - type: fill_blank
+        sentence: "___ mo ng tubig ang mga halaman tuwing umaga."
+        translation: "Water the plants every morning."
+        answer: Diligan
+        options: [Diligan, Idilig, Magdilig]
+        grading: { ng_nang: true }
+        hint: The plants receive, so -an takes the focus.
+      - type: choice
+        prompt: "'Bigyan mo siya ng pagkakataon' means..."
+        answer: Give him a chance
+        distractors: [Take his chance, He gave a chance, Ask him a question]
+        audio: bigyan_mo_siya_ng_pagkakataon
+        audio_text: Bigyan mo siya ng pagkakataon.
+      - type: listen
+        audio: bigyan_mo_siya_ng_pagkakataon
+        answer_tl: Bigyan mo siya ng pagkakataon
+        grading: { ng_nang: true }
+        extra_words: [tulungan, linisan, ako]
+      - type: translate
+        prompt_tl: Nilinisan namin ang buong bulwagan bago dumating ang bisita.
+        answer_en: We cleaned the whole hall before the guests arrived.
+        accept: ["We cleaned the entire hall before the guests came"]
+        extra_words: [dirtied, kitchen, after, sold]
+        audio: nilinisan_namin_ang_buong_bulwagan
+      - type: fill_blank
+        sentence: "___ mo ako ng kape mamayang hapon."
+        translation: "Buy me a coffee this afternoon."
+        answer: Ibili
+        options: [Ibili, Bilhin, Bumili]
+        grading: { ng_nang: true }
+        hint: '"Ibili" = buy on someone''s behalf â€” the beneficiary form.'
+  - id: verb-affixes-deep-5
+    title: The ma- ability form
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Nakita ko siya' rather than 'Tiningnan ko siya' means..."
+        answer: I happened to see him (not that I deliberately looked)
+        distractors: [I refused to see him, I will see him, I never saw him]
+        audio: nakita_ko_siya
+        audio_text: Nakita ko siya.
+        hint: In "nakita," na- presents seeing as a result or perception; other ma-/na- verbs follow their own patterns.
+      - type: match
+        pairs:
+          - { tl: makita, en: to see (happen to) }
+          - { tl: marinig, en: to hear }
+          - { tl: matulog, en: to sleep }
+      - type: translate
+        prompt_en: I heard the news on the radio last night.
+        answer_tl: Narinig ko ang balita sa radyo kagabi.
+        extra_words: [nakita, bukas, diyaryo]
+        audio: narinig_ko_ang_balita_sa_radyo_kagabi
+      - type: fill_blank
+        sentence: "Hindi ko ___ ang susi kahit saan."
+        translation: "I could not find the key anywhere."
+        answer: makita
+        options: [makita, tingnan, kunin]
+        audio: hindi_ko_makita_ang_susi
+      - type: choice
+        prompt: "'Nabasa ko ang libro' is ambiguous. It can mean..."
+        answer: I got to read the book, or the book got wet
+        distractors: [I wrote the book, I bought the book, I sold the book]
+        hint: '"Basa" is both "read" and "wet" â€” stress distinguishes them in speech.'
+      - type: listen
+        audio: narinig_ko_ang_balita
+        answer_tl: Narinig ko ang balita
+        extra_words: [nakita, susi, hindi]
+      - type: translate
+        prompt_tl: Natulog ako nang maaga dahil napagod ako sa biyahe.
+        answer_en: I slept early because I got tired from the trip.
+        accept: ["I went to sleep early because the trip tired me"]
+        extra_words: [late, rested, cooked, bought]
+        audio: natulog_ako_nang_maaga_dahil_napagod_ako_sa_biyahe
+        grading: { ng_nang: true }
+      - type: fill_blank
+        sentence: "___ ang baso kaya may basag sa sahig."
+        translation: "The glass broke, so there are shards on the floor."
+        answer: Nabasag
+        options: [Nabasag, Binasag, Bumasag]
+        hint: ma- here means it happened without an agent.
+  - id: verb-affixes-deep-6
+    title: maka- and makapag-
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: nakakain, en: was able to eat }
+          - { tl: nakapagluto, en: was able to cook }
+          - { tl: nakabili, en: managed to buy }
+      - type: choice
+        prompt: "Which prefix pairs with a mag- verb to make the ability form?"
+        answer: makapag-
+        distractors: [maka-, ma-, i-]
+        hint: "magluto â†’ nakapagluto; kumain â†’ nakakain."
+      - type: translate
+        prompt_en: I was not able to cook dinner last night.
+        answer_tl: Hindi ako nakapagluto ng hapunan kagabi.
+        extra_words: [bukas, agahan, nakabili]
+        grading: { ng_nang: true }
+        audio: hindi_ako_nakapagluto_ng_hapunan_kagabi
+      - type: fill_blank
+        sentence: "___ ka bang matulog kahapon?"
+        translation: "Were you able to sleep yesterday?"
+        answer: Nakatulog
+        options: [Nakatulog, Natulog, Tumulog]
+        hint: '"Natulog" = slept; "nakatulog" = managed to fall asleep.'
+      - type: choice
+        prompt: "'Makakapunta ako bukas' means..."
+        answer: I will be able to go tomorrow
+        distractors: [I went yesterday, I cannot go, I am going now]
+        audio: makakapunta_ako_bukas
+        audio_text: Makakapunta ako bukas.
+      - type: listen
+        audio: hindi_ako_nakapagluto
+        answer_tl: Hindi ako nakapagluto
+        extra_words: [nakakain, nakabili, siya]
+      - type: translate
+        prompt_tl: Nakapagsalita siya ng Tagalog pagkatapos ng anim na buwan.
+        answer_en: He was able to speak Tagalog after six months.
+        accept: ["She could speak Tagalog after six months"]
+        extra_words: [write, three, before, refused]
+        audio: nakapagsalita_siya_ng_tagalog
+        grading: { ng_nang: true }
+      - type: fill_blank
+        sentence: "Sana ___ tayong mag-usap bago ka umalis."
+        translation: "I hope we can talk before you leave."
+        answer: makapag
+        options: [makapag, maka, magka]
+        hint: Read the blank as joining with the following word.
+  - id: verb-affixes-deep-7
+    title: Choosing the right focus
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "You want to emphasise the letter, not the writer. Choose:"
+        answer: Sinulat ko ang liham.
+        distractors: [Sumulat ako ng liham., Nagsulat ako., Susulat ako.]
+        audio: sinulat_ko_ang_liham
+        audio_text: Sinulat ko ang liham.
+      - type: translate
+        prompt_tl: Ibinigay ng guro sa akin ang gantimpala sa harap ng lahat.
+        answer_en: The teacher gave me the prize in front of everyone.
+        accept: ["The prize was given to me by the teacher in front of everyone"]
+        extra_words: [took, behind, nobody, bought]
+        audio: ibinigay_ng_guro_sa_akin
+        grading: { ng_nang: true }
+      - type: match
+        pairs:
+          - { tl: Bumili ako ng bahay, en: I bought a house (about me) }
+          - { tl: Binili ko ang bahay, en: I bought the house (about the house) }
+          - { tl: Ibinili ko siya ng bahay, en: I bought him a house }
+      - type: fill_blank
+        sentence: "___ ng nanay ang bata ng gatas."
+        translation: "The mother gave the child milk."
+        answer: Binigyan
+        options: [Binigyan, Ibinigay, Nagbigay]
+        grading: { ng_nang: true }
+        hint: The child receives, so -an focuses the recipient.
+      - type: translate
+        prompt_en: The house was cleaned by my siblings.
+        answer_tl: Nilinis ng mga kapatid ko ang bahay.
+        extra_words: [dinumihan, paaralan, bukas]
+        grading: { ng_nang: true }
+      - type: listen
+        audio: sinulat_ko_ang_liham
+        answer_tl: Sinulat ko ang liham
+        extra_words: [sumulat, ako, ng]
+      - type: fill_blank
+        sentence: "___ ang bintana kaya pumasok ang hangin."
+        translation: "The window was opened, so the wind came in."
+        answer: Binuksan
+        options: [Binuksan, Bumukas, Magbukas]
+      - type: choice
+        prompt: "Which sentence is ungrammatical?"
+        answer: Bumili ako ang tinapay.
+        distractors: [Bumili ako ng tinapay., Binili ko ang tinapay., Ibinili ko siya ng tinapay.]
+        hint: An actor-focus verb cannot take a second "ang" phrase as its object.
+  - id: verb-affixes-deep-8
+    title: Affixes under pressure
+    xp: 15
+    exercises:
+      - type: choice
+        prompt: "Turn 'Naglinis siya ng kwarto' into object focus."
+        answer: Nilinis niya ang kwarto.
+        distractors: [Naglinis niya ang kwarto., Linisin siya ng kwarto., Nakalinis siya ng kwarto.]
+        audio: nilinis_niya_ang_kwarto
+        audio_text: Nilinis niya ang kwarto.
+      - type: translate
+        prompt_tl: Ipinaliwanag ng propesor ang teorya nang dahan-dahan sa mga estudyante.
+        answer_en: The professor explained the theory slowly to the students.
+        accept: ["The professor slowly explained the theory to the students"]
+        extra_words: [quickly, hid, parents, bought]
+        audio: ipinaliwanag_ng_propesor_ang_teorya
+        grading: { ng_nang: true }
+      - type: match
+        pairs:
+          - { tl: pinag-usapan, en: was discussed }
+          - { tl: pinagtulungan, en: was worked on together }
+          - { tl: pinaghandaan, en: was prepared for }
+      - type: fill_blank
+        sentence: "___ namin ang pagsusulit nang isang buong linggo."
+        translation: "We prepared for the exam for a whole week."
+        answer: Pinaghandaan
+        options: [Pinaghandaan, Naghanda, Ihanda]
+        grading: { ng_nang: true }
+        hint: '"Pinaghandaan" places the event or task prepared for in focus.'
+      - type: translate
+        prompt_en: The problem was discussed by the whole council.
+        answer_tl: Pinag-usapan ng buong konseho ang problema.
+        extra_words: [itinago, kalahati, bukas]
+        grading: { ng_nang: true }
+      - type: listen
+        audio: nilinis_niya_ang_kwarto
+        answer_tl: Nilinis niya ang kwarto
+        extra_words: [naglinis, siya, ng]
+      - type: fill_blank
+        sentence: "Hindi ___ ipaliwanag ang lahat sa loob ng sampung minuto."
+        translation: "It is not possible to explain everything within ten minutes."
+        answer: maaaring
+        options: [maaaring, gustong, ayaw]
+      - type: choice
+        prompt: "'Napagtanto ko' means..."
+        answer: I came to realise
+        distractors: [I forgot, I refused, I asked]
+        audio: napagtanto_ko
+        audio_text: Napagtanto ko.
+        hint: '"Napagtanto" is a lexicalized verb meaning to come to realize something.'

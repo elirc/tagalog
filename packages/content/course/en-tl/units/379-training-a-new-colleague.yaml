@@ -1,0 +1,279 @@
+id: training-a-new-colleague
+title: Training a new colleague
+section: people-and-work
+description: Show a new hire the ropes — the welcome, the steps, checking they understood and correcting them kindly.
+tip: >-
+  When you teach a task, the usual frame is "Ganito" (like this) plus an order
+  of steps: "Una... tapos... huling hakbang." "Ituro" is to teach or point out
+  ("Ituturo ko sa iyo ang sistema") and "sanayin" is to train a person
+  ("Sinasanay ko ang bago"). "Paki-" softens an instruction: "Pakisunod ang mga
+  hakbang."
+lessons:
+  - id: training-a-new-colleague-1
+    title: Welcoming the new hire
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: bagong kasama, en: new colleague }
+          - { tl: sanayin, en: to train someone }
+          - { tl: ituro, en: to teach }
+          - { tl: gabay, en: guide }
+      - type: choice
+        prompt: "'Ako ang magsasanay sa iyo ngayong linggo' means..."
+        answer: I'll be the one training you this week
+        distractors: [I'll be the one hiring you this week, I'll be the one paying you this week, I'll be the one replacing you this week]
+        audio: ako_ang_magsasanay_sa_iyo_ngayong_linggo
+        audio_text: Ako ang magsasanay sa iyo ngayong linggo.
+      - type: translate
+        prompt_tl: Ipapakilala kita sa mga kasama natin sa team.
+        answer_en: I'll introduce you to our teammates.
+        extra_words: [yesterday, manager, forgot]
+      - type: fill_blank
+        sentence: "Ako ang magiging ___ mo sa unang buwan."
+        translation: "I'll be your guide for the first month."
+        answer: gabay
+        options: [gabay, bisita, kliyente]
+      - type: listen
+        audio: ipapakilala_kita_sa_team
+        answer_tl: Ipapakilala kita sa team
+        extra_words: [kliyente, bukas]
+      - type: choice
+        prompt: "Which welcomes a new hire warmly?"
+        answer: Maligayang pagdating, tanungin mo lang ako kahit ano
+        distractors: [Huwag mo akong istorbohin habang may trabaho ako, Alamin mo na lang ang lahat nang mag-isa, Mabilis lang ito dahil wala akong oras]
+        audio: maligayang_pagdating_tanungin_mo_lang_ako_kahit_ano
+        audio_text: Maligayang pagdating, tanungin mo lang ako kahit ano.
+      - type: translate
+        prompt_en: Don't be shy about asking questions.
+        answer_tl: Huwag kang mahiyang magtanong.
+        extra_words: [matakot, bukas, sila]
+      - type: choice
+        prompt: "'Sinasanay ko ang bago sa printer' means..."
+        answer: I'm training the new one on the printer
+        distractors: [I'm fixing the printer with the new one, I'm buying a new printer today, I'm showing the printer to a client]
+        audio: sinasanay_ko_ang_bago_sa_printer
+        audio_text: Sinasanay ko ang bago sa printer.
+  - id: training-a-new-colleague-2
+    title: Step by step
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: una, en: first }
+          - { tl: tapos, en: then }
+          - { tl: huling hakbang, en: last step }
+          - { tl: sistema, en: system }
+      - type: choice
+        prompt: "'Una, buksan mo ang sistema' means..."
+        answer: "First, open the system"
+        distractors: ["First, close the system", "Later, open the system", "First, call the client"]
+        audio: una_buksan_mo_ang_sistema
+        audio_text: Una, buksan mo ang sistema.
+      - type: translate
+        prompt_tl: Tapos, i-type mo ang pangalan ng kliyente.
+        answer_en: Then, type the name of the client.
+        extra_words: [first, address, delete]
+      - type: fill_blank
+        sentence: "___ hakbang, i-save mo ang file."
+        translation: "Last step, save the file."
+        answer: Huling
+        options: [Huling, Unang, Bagong]
+      - type: listen
+        audio: tandaan_mo_ang_mga_hakbang
+        answer_tl: Tandaan mo ang mga hakbang
+        extra_words: [kalimutan, bukas]
+      - type: choice
+        prompt: "'Huwag mong laktawan ang ikatlong hakbang' means..."
+        answer: Don't skip the third step
+        distractors: [Don't repeat the third step, Don't write the third step, Don't count the third step]
+        audio: huwag_mong_laktawan_ang_ikatlong_hakbang
+        audio_text: Huwag mong laktawan ang ikatlong hakbang.
+      - type: translate
+        prompt_en: This task has five steps.
+        answer_tl: May limang hakbang ang gawaing ito.
+        extra_words: [tatlong, mamaya, sila]
+      - type: choice
+        prompt: "'Pakisunod ang mga hakbang sa listahan' means..."
+        answer: Please follow the steps on the list
+        distractors: [Please print the steps on the list, Please count the steps on the list, Please change the steps on the list]
+        audio: pakisunod_ang_mga_hakbang_sa_listahan
+        audio_text: Pakisunod ang mga hakbang sa listahan.
+  - id: training-a-new-colleague-3
+    title: Showing and trying
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: subukan mo, en: give it a try }
+          - { tl: panoorin mo muna, en: watch first }
+          - { tl: ganito, en: like this }
+          - { tl: ulitin mo, en: do it again }
+      - type: choice
+        prompt: "'Panoorin mo muna ako, tapos ikaw naman' means..."
+        answer: "Watch me first, then it's your turn"
+        distractors: ["Help me first, then it's your turn", "Wait for me first, then go home", "Watch the video first, then rest"]
+        audio: panoorin_mo_muna_ako_tapos_ikaw_naman
+        audio_text: Panoorin mo muna ako, tapos ikaw naman.
+      - type: translate
+        prompt_tl: Ganito ang tamang paglagay ng papel sa printer.
+        answer_en: This is the right way to put paper in the printer.
+        extra_words: [wrong, remove, tomorrow]
+      - type: fill_blank
+        sentence: "___ mo nga, nandito lang ako."
+        translation: "Go ahead and try it, I'm right here."
+        answer: Subukan
+        options: [Subukan, Kalimutan, Ipadala]
+      - type: listen
+        audio: ulitin_mo_ang_huling_hakbang
+        answer_tl: Ulitin mo ang huling hakbang
+        extra_words: [kalimutan, bukas]
+      - type: choice
+        prompt: "The trainee hesitates. Which encourages them to try?"
+        answer: "Sige, gawin mo, ako naman ang bahala kung may mali"
+        distractors: ["Ako na lang ang gagawa niyan, tulad ng dati", "Huwag mo nang subukan, mahirap talaga iyan", "Hintayin mo na lang ang ibang tao dito"]
+        audio: sige_gawin_mo_ako_naman_ang_bahala_kung_may_mali
+        audio_text: Sige, gawin mo, ako naman ang bahala kung may mali.
+      - type: translate
+        prompt_en: Try it once more while I watch.
+        answer_tl: Subukan mo ulit habang nanonood ako.
+        extra_words: [natutulog, bukas, kami]
+      - type: choice
+        prompt: "'Ganito, hindi ganyan' means..."
+        answer: "Like this, not like that"
+        distractors: ["Here, not there", "Now, not later", "Mine, not yours"]
+        audio: ganito_hindi_ganyan
+        audio_text: Ganito, hindi ganyan.
+  - id: training-a-new-colleague-4
+    title: Checking understanding
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: naiintindihan, en: understood }
+          - { tl: tanong, en: question }
+          - { tl: malinaw, en: clear }
+          - { tl: ipaliwanag, en: to explain }
+      - type: choice
+        prompt: "'Malinaw ba, o uulitin ko?' means..."
+        answer: "Is it clear, or should I repeat it?"
+        distractors: ["Is it clear, or are you done?", "Is it hard, or is it easy?", "Is it late, or should I wait?"]
+        audio: malinaw_ba_o_uulitin_ko
+        audio_text: Malinaw ba, o uulitin ko?
+      - type: translate
+        prompt_tl: Ipaliwanag mo sa akin kung paano mo ito gagawin.
+        answer_en: Explain to me how you will do this.
+        extra_words: [where, yesterday, show]
+      - type: fill_blank
+        sentence: "May ___ ka ba bago tayo magsimula?"
+        translation: "Do you have a question before we start?"
+        answer: tanong
+        options: [tanong, gabay, hakbang]
+      - type: listen
+        audio: naiintindihan_mo_ba_ang_unang_bahagi
+        answer_tl: Naiintindihan mo ba ang unang bahagi
+        extra_words: [tapos, bukas]
+      - type: choice
+        prompt: "The trainee says 'Medyo nalilito pa ako.' They mean..."
+        answer: I'm still a bit confused
+        distractors: [I'm already finished here, I'm a little tired today, I'm not interested in this]
+        audio: medyo_nalilito_pa_ako
+        audio_text: Medyo nalilito pa ako.
+      - type: translate
+        prompt_en: Tell me if I'm going too fast.
+        answer_tl: Sabihin mo kung masyado akong mabilis.
+        extra_words: [mabagal, bukas, sila]
+      - type: choice
+        prompt: "Which checks understanding without embarrassing anyone?"
+        answer: Pakiulit nga sa akin, para malaman ko kung malinaw ako
+        distractors: [Bakit ba hindi mo maintindihan ang simpleng bagay na ito, Sabihin mo na lang kung hindi mo talaga ito kaya, Huwag ka nang magtanong at basahin mo na lang lahat]
+        audio: pakiulit_nga_sa_akin_para_malaman_ko_kung_malinaw_ako
+        audio_text: Pakiulit nga sa akin, para malaman ko kung malinaw ako.
+  - id: training-a-new-colleague-5
+    title: Correcting kindly
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: mali, en: wrong }
+          - { tl: tama, en: correct }
+          - { tl: ayusin, en: to fix }
+          - { tl: normal lang, en: that's normal }
+      - type: choice
+        prompt: "'Malapit na, konti na lang' means..."
+        answer: "You're close, just a little more"
+        distractors: ["You're done, nothing more", "You're late, hurry up now", "You're wrong, start again"]
+        audio: malapit_na_konti_na_lang
+        audio_text: Malapit na, konti na lang.
+      - type: translate
+        prompt_tl: Mali ang pinindot mo, pero madaling ayusin.
+        answer_en: You pressed the wrong one, but it's easy to fix.
+        extra_words: [right, hard, tomorrow]
+      - type: fill_blank
+        sentence: "___ natin ito nang sabay para matuto ka."
+        translation: "Let's fix this together so you learn."
+        answer: Ayusin
+        options: [Ayusin, Kalimutan, Ipasa]
+      - type: listen
+        audio: normal_lang_iyan_sa_bago
+        answer_tl: Normal lang iyan sa bago
+        extra_words: [mahirap, bukas]
+      - type: choice
+        prompt: "Which correction is gentle and specific?"
+        answer: "Tama ang una, ang pangalawa lang ang kailangang ayusin"
+        distractors: ["Mali ang lahat ng ginawa mo kanina umaga", "Hayaan mo na, ako na lang ang gagawa niyan", "Bakit ba hindi ka nakikinig sa akin kanina?"]
+        audio: tama_ang_una_ang_pangalawa_lang_ang_kailangang_ayusin
+        audio_text: Tama ang una, ang pangalawa lang ang kailangang ayusin.
+      - type: translate
+        prompt_en: It's all right, everyone makes mistakes at the start.
+        answer_tl: Ayos lang, lahat ay nagkakamali sa simula.
+        extra_words: [walang, bukas, sila]
+      - type: choice
+        prompt: "'Nakalimutan mong i-save' means..."
+        answer: You forgot to save it
+        distractors: [You forgot to send it, You forgot to sign it, You forgot to answer it]
+        audio: nakalimutan_mong_i_save
+        audio_text: Nakalimutan mong i-save.
+  - id: training-a-new-colleague-6
+    title: Letting them work alone
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "Which tells a trainee they can work on their own now?"
+        answer: "Kaya mo na ito, tawagin mo lang ako kung kailangan"
+        distractors: ["Hindi mo pa kaya ito, ako na lang ang gagawa", "Huwag kang gagalaw hangga't wala ako dito", "Ibang tao na lang ang magtuturo nito sa iyo"]
+        audio: kaya_mo_na_ito_tawagin_mo_lang_ako_kung_kailangan
+        audio_text: Kaya mo na ito, tawagin mo lang ako kung kailangan.
+      - type: translate
+        prompt_tl: Isang linggo ka pa lang dito, pero mabilis kang natuto.
+        answer_en: You've only been here a week, but you learned fast.
+        extra_words: [month, slowly, tomorrow]
+      - type: match
+        pairs:
+          - { tl: kaya mo na, en: you can do it now }
+          - { tl: sanay na, en: used to it now }
+          - { tl: tawagin mo ako, en: call me }
+          - { tl: pagtitiyaga, en: patience }
+      - type: fill_blank
+        sentence: "Simula bukas, ikaw na ang ___ ng ulat."
+        translation: "Starting tomorrow, you'll be the one doing the report."
+        answer: gagawa
+        options: [gagawa, gumagawa, ginawa]
+      - type: listen
+        audio: kaya_mo_na_iyan
+        answer_tl: Kaya mo na iyan
+        extra_words: [hindi, bukas]
+      - type: translate
+        prompt_en: Call me if something goes wrong.
+        answer_tl: Tawagan mo ako kung may mali.
+        extra_words: [sumulat, bukas, sila]
+      - type: choice
+        prompt: "'Sanay ka na sa sistema' means..."
+        answer: You're used to the system now
+        distractors: [You're tired of the system now, You're new to the system still, You're fixing the system today]
+        audio: sanay_ka_na_sa_sistema
+        audio_text: Sanay ka na sa sistema.
+      - type: translate
+        prompt_tl: Salamat sa pagtitiyaga mo sa akin noong bago ako.
+        answer_en: Thank you for your patience with me when I was new.
+        extra_words: [money, left, tomorrow]

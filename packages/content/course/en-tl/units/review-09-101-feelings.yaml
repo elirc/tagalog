@@ -1,0 +1,333 @@
+# Generated from 101-feelings.yaml. Review pass 9 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: feelings-review-09
+title: Feelings & opinions - Review 9
+section: everyday
+description: "Review feelings & opinions. Recommended interval: at the mastery checkpoint."
+tip: Answer from memory before using choices or hints. This mastery check pass changes the exercise order
+  between reviews.
+lessons:
+  - id: feelings-4-review-09
+    title: Sa tingin ko - Mastery check
+    xp: 15
+    exercises:
+      - type: fill_blank
+        sentence: ___ pagod ako ngayon.
+        translation: I'm a bit tired today.
+        answer: Medyo
+        options:
+          - Medyo
+          - Sobra
+          - Talaga
+      - type: translate
+        prompt_en: The rain is annoying.
+        answer_tl: Nakakainis ang ulan.
+        extra_words:
+          - nakakatawa
+          - maganda
+          - araw
+      - audio: nakakatawa_ang_libro
+        type: listen
+        answer_tl: Nakakatawa ang libro
+        extra_words:
+          - nakakainis
+          - maganda
+      - audio: nakakatawa_siya
+        audio_text: Nakakatawa siya.
+        type: choice
+        prompt: "Your friend says 'Nakakatawa siya.' They mean:"
+        answer: He's funny
+        distractors:
+          - He's annoying
+          - He's tired
+          - He's angry
+      - type: translate
+        prompt_en: I'm so tired.
+        answer_tl: Sobrang pagod ako.
+        extra_words:
+          - medyo
+          - masaya
+          - talaga
+      - type: fill_blank
+        sentence: Masaya ___ ako!
+        translation: I'm really happy!
+        answer: talaga
+        options:
+          - talaga
+          - medyo
+          - kasi
+      - type: match
+        pairs:
+          - tl: nakakatawa
+            en: funny
+          - tl: nakakainis
+            en: annoying
+          - tl: medyo
+            en: a bit
+          - tl: talaga
+            en: really
+      - audio: sa_tingin_ko
+        audio_text: Sa tingin ko.
+        type: choice
+        prompt: "'Sa tingin ko' means..."
+        answer: I think / In my opinion
+        distractors:
+          - I don't know
+          - I like it
+          - Really?
+      - type: translate
+        prompt_tl: Sa tingin ko, maganda ang libro.
+        answer_en: I think the book is beautiful.
+        accept:
+          - I think the book is nice
+          - I think the book is good
+          - In my opinion, the book is beautiful
+        extra_words:
+          - small
+          - coffee
+          - expensive
+  - id: feelings-3-review-09
+    title: Bakit? Kasi... - Mastery check
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Masaya ako kasi may kape.
+        answer_en: I'm happy because there's coffee.
+        accept:
+          - I am happy because there is coffee
+          - I'm happy because there is coffee
+        extra_words:
+          - sad
+          - water
+          - tired
+      - type: fill_blank
+        sentence: Malungkot ako ___ umuulan.
+        translation: I'm sad because it's raining.
+        answer: kasi
+        options:
+          - kasi
+          - bakit
+          - tapos
+      - type: translate
+        prompt_en: Why are you tired?
+        answer_tl: Bakit ka pagod?
+        extra_words:
+          - ako
+          - masaya
+          - kasi
+      - audio: bakit_ka_malungkot
+        type: listen
+        answer_tl: Bakit ka malungkot
+        extra_words:
+          - pagod
+          - kasi
+      - audio: pagod_ako_kasi_nagtatrabaho_ako
+        audio_text: Pagod ako kasi nagtatrabaho ako.
+        type: choice
+        prompt: "You're tired because you work. You say:"
+        answer: Pagod ako kasi nagtatrabaho ako
+        distractors:
+          - Gutom na ako
+          - Bakit ka pagod?
+          - Ayos lang ako
+      - type: translate
+        prompt_tl: Galit siya dahil mahal ang kape.
+        answer_en: She's angry because the coffee is expensive.
+        accept:
+          - He's angry because the coffee is expensive
+          - She is angry because the coffee is expensive
+          - He is angry because the coffee is expensive
+        extra_words:
+          - happy
+          - water
+          - cheap
+      - type: fill_blank
+        sentence: ___ ka galit?
+        translation: Why are you angry?
+        answer: Bakit
+        options:
+          - Bakit
+          - Kasi
+          - Ilan
+      - type: match
+        pairs:
+          - tl: bakit
+            en: why
+          - tl: kasi
+            en: because
+          - tl: dahil sa
+            en: because of
+          - tl: ayos lang
+            en: it is fine
+      - audio: bakit_ka_malungkot
+        audio_text: Bakit ka malungkot?
+        type: choice
+        prompt: "'Bakit ka malungkot?' means..."
+        answer: Why are you sad?
+        distractors:
+          - Are you sad?
+          - Who is sad?
+          - I am sad
+  - id: feelings-2-review-09
+    title: Kumusta ang pakiramdam mo? - Mastery check
+    xp: 10
+    exercises:
+      - audio: gutom_na_ako
+        audio_text: Gutom na ako.
+        type: choice
+        prompt: "'Gutom na ako' means..."
+        answer: I'm hungry now
+        distractors:
+          - I'm thirsty
+          - I'm tired
+          - I already ate
+      - type: translate
+        prompt_tl: Uhaw ako. Gusto ko ng tubig.
+        answer_en: I'm thirsty. I want water.
+        accept:
+          - I am thirsty. I want water
+        extra_words:
+          - hungry
+          - coffee
+          - milk
+      - type: fill_blank
+        sentence: ___ ako sa bagyo.
+        translation: I'm afraid of storms.
+        answer: Takot
+        options:
+          - Takot
+          - Sabik
+          - Gutom
+      - audio: kumusta_ang_pakiramdam_mo
+        audio_text: Kumusta ang pakiramdam mo?
+        type: choice
+        prompt: "'Kumusta ang pakiramdam mo?' asks..."
+        answer: How do you feel?
+        distractors:
+          - What is your name?
+          - How much is it?
+          - Where are you going?
+      - type: translate
+        prompt_en: I'm okay, thanks.
+        answer_tl: Ayos lang ako, salamat.
+        extra_words:
+          - masaya
+          - pagod
+          - hindi
+      - audio: ayos_lang_ako
+        type: listen
+        answer_tl: Ayos lang ako
+        extra_words:
+          - gutom
+          - takot
+      - type: translate
+        prompt_tl: Sabik akong pumunta sa dagat.
+        answer_en: I'm excited to go to the sea.
+        accept:
+          - I am excited to go to the sea
+        extra_words:
+          - tired
+          - mountain
+          - market
+      - type: fill_blank
+        sentence: ___ ka ba? May tubig dito.
+        translation: Are you thirsty? There's water here.
+        answer: Uhaw
+        options:
+          - Uhaw
+          - Gutom
+          - Sabik
+      - type: match
+        pairs:
+          - tl: gutom
+            en: hungry
+          - tl: uhaw
+            en: thirsty
+          - tl: takot
+            en: afraid
+          - tl: sabik
+            en: excited
+  - id: feelings-1-review-09
+    title: How I feel - Mastery check
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: masaya
+            en: happy
+          - tl: malungkot
+            en: sad
+          - tl: pagod
+            en: tired
+          - tl: galit
+            en: angry
+      - audio: malungkot
+        audio_text: Malungkot
+        type: choice
+        prompt: "'Malungkot' means..."
+        answer: Sad
+        distractors:
+          - Happy
+          - Tired
+          - Angry
+      - audio: masaya_ako_ngayon
+        type: translate
+        prompt_tl: Masaya ako ngayon.
+        answer_en: I'm happy today.
+        accept:
+          - I am happy today
+          - I'm happy now
+          - I am happy now
+        extra_words:
+          - sad
+          - tired
+          - family
+      - type: translate
+        prompt_en: She is sad.
+        answer_tl: Malungkot siya.
+        extra_words:
+          - masaya
+          - ako
+          - pagod
+      - type: fill_blank
+        sentence: ___ ba si Ben?
+        translation: Is Ben angry?
+        answer: Galit
+        options:
+          - Galit
+          - Masaya
+          - Pagod
+      - audio: pagod_na_ako
+        audio_text: Pagod na ako.
+        type: choice
+        prompt: "You worked all day. You say:"
+        answer: Pagod na ako
+        distractors:
+          - Masaya ako
+          - Malungkot ako
+          - Galit ako
+      - audio: masaya_ako_ngayon
+        type: listen
+        answer_tl: Masaya ako ngayon
+        extra_words:
+          - pagod
+          - galit
+      - type: translate
+        prompt_tl: Hindi ako galit.
+        answer_en: I'm not angry.
+        accept:
+          - I am not angry
+          - I'm not mad
+          - I am not mad
+        extra_words:
+          - happy
+          - sad
+          - tired
+      - type: fill_blank
+        sentence: Pagod ___ ako.
+        translation: I'm tired now.
+        answer: na
+        options:
+          - na
+          - ba
+          - ang

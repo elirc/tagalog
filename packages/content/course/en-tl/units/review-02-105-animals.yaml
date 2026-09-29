@@ -1,0 +1,297 @@
+# Generated from 105-animals.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: animals-review-02
+title: Animals - Review 2
+section: everyday
+description: "Review animals. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: animals-2-review-02
+    title: Describing animals - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Malaki ang kalabaw.
+        answer_en: The carabao is big.
+        extra_words:
+          - small
+          - fast
+          - cat
+      - audio: kalabaw
+        audio_text: Kalabaw.
+        type: choice
+        prompt: "'Kalabaw' means..."
+        answer: Carabao
+        distractors:
+          - Horse
+          - Cow
+          - Goat
+      - type: match
+        pairs:
+          - tl: kalabaw
+            en: carabao
+          - tl: kabayo
+            en: horse
+          - tl: daga
+            en: rat
+          - tl: mabagal
+            en: slow
+      - type: translate
+        prompt_tl: Malakas ang kalabaw.
+        answer_en: The carabao is strong.
+        accept:
+          - The water buffalo is strong
+        extra_words:
+          - fast
+          - slow
+          - small
+      - audio: mabagal_ang_kalabaw
+        type: listen
+        answer_tl: Mabagal ang kalabaw
+        extra_words:
+          - mabilis
+          - kabayo
+      - audio: mabilis_ang_aso
+        audio_text: Mabilis ang aso.
+        type: choice
+        prompt: How do you say a dog is fast?
+        answer: Mabilis ang aso
+        distractors:
+          - Mabagal ang aso
+          - Malaki ang aso
+          - Maliit ang aso
+      - type: fill_blank
+        sentence: ___ ang daga.
+        translation: The rat is small.
+        answer: Maliit
+        options:
+          - Maliit
+          - Malaki
+          - Mabilis
+      - type: translate
+        prompt_en: The horse is fast.
+        answer_tl: Mabilis ang kabayo.
+        extra_words:
+          - mabagal
+          - aso
+          - malaki
+  - id: animals-3-review-02
+    title: I have a pet - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Wala akong pusa.
+        answer_en: I don't have a cat.
+        accept:
+          - I have no cat
+        extra_words:
+          - dog
+          - bird
+          - have
+      - hint: '"alaga" takes a "-ng" linker before the animal.'
+        type: translate
+        prompt_en: I have a pet dog.
+        answer_tl: May alagang aso ako.
+        extra_words:
+          - pusa
+          - wala
+          - si
+      - type: match
+        pairs:
+          - tl: may
+            en: have
+          - tl: wala
+            en: don't have
+          - tl: alaga
+            en: pet
+          - tl: ilan
+            en: how many
+      - audio: alaga
+        audio_text: Alaga.
+        type: choice
+        prompt: "'Alaga' means..."
+        answer: Pet
+        distractors:
+          - Animal
+          - Wild
+          - Farm
+      - type: translate
+        prompt_tl: Ilan ang alaga mo?
+        answer_en: How many pets do you have?
+        extra_words:
+          - who
+          - where
+          - dog
+      - audio: wala_akong_ibon
+        audio_text: Wala akong ibon.
+        type: choice
+        prompt: How do you say you DON'T have a bird?
+        answer: Wala akong ibon
+        distractors:
+          - May ibon ako
+          - Ibon ko ito
+          - Wala si ibon
+      - audio: may_alagang_pusa_ako
+        type: listen
+        answer_tl: May alagang pusa ako
+        extra_words:
+          - aso
+          - wala
+      - hint: '"May ... ka ba?" asks if you have something.'
+        type: fill_blank
+        sentence: ___ alaga ka ba?
+        translation: Do you have a pet?
+        answer: May
+        options:
+          - May
+          - Wala
+          - Sino
+  - id: animals-4-review-02
+    title: On the farm - Guided recall
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_en: The cat has a tail.
+        answer_tl: May buntot ang pusa.
+        extra_words:
+          - pakpak
+          - ibon
+          - wala
+      - type: fill_blank
+        sentence: May ___ ang ibon.
+        translation: The bird has wings.
+        answer: pakpak
+        options:
+          - pakpak
+          - buntot
+          - alaga
+      - type: translate
+        prompt_tl: Kumakain ang baboy.
+        answer_en: The pig is eating.
+        extra_words:
+          - drinking
+          - cow
+          - goat
+      - audio: baboy
+        audio_text: Baboy.
+        type: choice
+        prompt: "'Baboy' means..."
+        answer: Pig
+        distractors:
+          - Goat
+          - Cow
+          - Carabao
+      - type: match
+        pairs:
+          - tl: baboy
+            en: pig
+          - tl: kambing
+            en: goat
+          - tl: baka
+            en: cow
+          - tl: manok
+            en: chicken
+      - type: translate
+        prompt_tl: May alagang kambing kami.
+        answer_en: We have a pet goat.
+        accept:
+          - We have a goat as a pet
+        extra_words:
+          - dog
+          - pig
+          - sky
+      - type: match
+        pairs:
+          - tl: kalabaw
+            en: carabao
+          - tl: kabayo
+            en: horse
+          - tl: buntot
+            en: tail
+          - tl: pakpak
+            en: wings
+      - audio: lumilipad_ang_ibon
+        audio_text: Lumilipad ang ibon.
+        type: choice
+        prompt: "'Lumilipad ang ibon' means..."
+        answer: The bird is flying
+        distractors:
+          - The bird is eating
+          - The bird is sleeping
+          - The dog is barking
+      - audio: tumatahol_ang_aso
+        type: listen
+        answer_tl: Tumatahol ang aso
+        extra_words:
+          - lumilipad
+          - ibon
+  - id: animals-1-review-02
+    title: Pets and animals - Guided recall
+    xp: 10
+    exercises:
+      - audio: aso
+        audio_text: Aso.
+        type: choice
+        prompt: "'Aso' means..."
+        answer: Dog
+        distractors:
+          - Cat
+          - Bird
+          - Pig
+      - type: match
+        pairs:
+          - tl: aso
+            en: dog
+          - tl: pusa
+            en: cat
+          - tl: ibon
+            en: bird
+          - tl: hayop
+            en: animal
+      - type: translate
+        prompt_en: The cat is beautiful.
+        answer_tl: Maganda ang pusa.
+        extra_words:
+          - aso
+          - malaki
+          - ito
+      - audio: hayop
+        audio_text: Hayop.
+        type: choice
+        prompt: "'Hayop' means..."
+        answer: Animal
+        distractors:
+          - Pet
+          - Bird
+          - Fish
+      - audio: aso
+        type: listen
+        answer_tl: Aso
+        extra_words:
+          - pusa
+          - ibon
+      - type: fill_blank
+        sentence: May ___ ako sa bahay.
+        translation: I have a cat at home.
+        answer: pusa
+        options:
+          - pusa
+          - isda
+          - ibon
+      - type: translate
+        prompt_tl: Ito ang aso ko.
+        answer_en: This is my dog.
+        extra_words:
+          - cat
+          - bird
+          - my
+      - audio: pusa
+        audio_text: Pusa.
+        type: choice
+        prompt: "'Pusa' means..."
+        answer: Cat
+        distractors:
+          - Dog
+          - Goat
+          - Fish

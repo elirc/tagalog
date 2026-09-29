@@ -1,0 +1,313 @@
+id: leaving-things-out
+title: Leaving things out
+section: mastery
+description: >-
+  Drop pronouns, verbs and markers the way fluent speakers do, and know when
+  leaving something out changes the meaning.
+tip: >-
+  Tagalog leaves out anything the context already supplies. Answers rarely
+  repeat the verb: "Kumain ka na?" gets "Oo" or "Hindi pa" rather than a full
+  sentence. Whole verbs disappear in short replies like "Ako, kape lang" and
+  markers drop in casual speech and signs, so "Wala akong pera" can shorten to
+  "Wala pera" in a headline. The one thing you cannot drop is the enclitic
+  order, since "na ba" and "ba na" are not interchangeable.
+lessons:
+  - id: leaving-things-out-1
+    title: Short answers
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Oo, kanina pa.", en: "Yes, a while ago." }
+          - { tl: "Hindi pa.", en: Not yet. }
+          - { tl: "Mamaya na lang.", en: Later instead. }
+          - { tl: "Ako na.", en: I will do it. }
+      - type: choice
+        prompt: "'Kumain ka na ba?' The most natural short answer if you have is..."
+        answer: Oo, kanina pa.
+        distractors:
+          - "Oo, kumain na ako ng pagkain kanina pa sa bahay."
+          - "Kumain ka na ba rin?"
+          - "Ako ay kumain na."
+        audio: kumain_ka_na_ba
+        audio_text: Kumain ka na ba?
+      - type: choice
+        prompt: "Why do full-sentence answers sound stiff in Tagalog?"
+        answer: The context already supplies what is left out
+        distractors:
+          - "They are grammatically wrong"
+          - "They are only for children"
+          - "Tagalog has no full sentences"
+      - type: fill_blank
+        sentence: "Sino ang pupunta? ___ na lang."
+        translation: "Who is going? I will just go."
+        answer: Ako
+        options: [Ako, Ko, Akin]
+      - type: translate
+        prompt_en: Not yet, maybe later.
+        answer_tl: Hindi pa, mamaya siguro.
+        extra_words: [oo, kanina, tapos]
+      - type: translate
+        prompt_tl: Ikaw na lang, pagod na ako.
+        answer_en: You do it, I am tired already.
+        accept: ["You take over, I am already tired"]
+        extra_words: [rested, tomorrow, cooked, quickly]
+        audio: ikaw_na_lang_pagod_na_ako
+      - type: listen
+        audio: kumain_ka_na_ba
+        answer_tl: Kumain ka na ba
+        extra_words: [hindi, pa, ako]
+      - type: fill_blank
+        sentence: "Sasama ka ba? ___ na lang ako, may lakad kasi."
+        translation: "Are you coming? I will pass, I have somewhere to be."
+        answer: Hindi
+        options: [Hindi, Oo, Sige]
+  - id: leaving-things-out-2
+    title: Dropping the pronoun
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Nasaan si Ana?' 'Umalis na.' The missing word is..."
+        answer: siya
+        distractors: [ako, natin, nila]
+        audio: umalis_na
+        audio_text: Umalis na.
+      - type: match
+        pairs:
+          - { tl: "Tapos na.", en: It is done. }
+          - { tl: "Nandiyan na.", en: It is there already. }
+          - { tl: "Nawala na.", en: It is gone. }
+          - { tl: "Dumating na.", en: It arrived. }
+      - type: fill_blank
+        sentence: "Nasaan ang susi? ___ ko na kanina sa mesa."
+        translation: "Where is the key? I already put it on the table."
+        answer: Inilagay
+        options: [Inilagay, Naglagay, Ilalagay]
+      - type: translate
+        prompt_en: It is finished, do not worry.
+        answer_tl: Tapos na, huwag kang mag-alala.
+        extra_words: [hindi, bukas, gutom]
+        grading: { hyphens: true }
+      - type: choice
+        prompt: "Which reply keeps only what is new?"
+        answer: Bukas na lang.
+        distractors:
+          - "Ang gagawin ko bukas na lang ay iyon."
+          - "Bukas ay gagawin ko ang bagay na iyon."
+          - "Ako ay gagawa niyan bukas."
+      - type: translate
+        prompt_tl: Nakalimutan ko, sorry, bukas ko na dadalhin.
+        answer_en: I forgot, sorry, I will bring it tomorrow instead.
+        accept: ["Sorry, I forgot, I will just bring it tomorrow"]
+        extra_words: [remembered, yesterday, refused, cooked]
+        audio: nakalimutan_ko_sorry
+      - type: listen
+        audio: umalis_na
+        answer_tl: Umalis na
+        extra_words: [dumating, siya, hindi]
+      - type: fill_blank
+        sentence: "Kanino ito? ___ Ana, ibalik mo mamaya."
+        translation: "Whose is this? It is Ana's, return it later."
+        answer: Kay
+        options: [Kay, Ni, Si]
+        hint: '"Kay Ana" and "kay Ana ito" both work for saying it belongs to her.'
+  - id: leaving-things-out-3
+    title: Sign and headline style
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Bawal pumarada", en: No parking }
+          - { tl: "Sarado ngayon", en: Closed today }
+          - { tl: "Walang pasok", en: No classes or work }
+          - { tl: "Bukas 24 oras", en: Open 24 hours }
+      - type: choice
+        prompt: "'Walang pasok bukas' on a school notice means..."
+        answer: There are no classes tomorrow
+        distractors: [The school opens tomorrow, Classes are longer tomorrow, The gate is locked forever]
+        audio: walang_pasok_bukas
+        audio_text: Walang pasok bukas.
+      - type: fill_blank
+        sentence: "___ tumawid, gamitin ang overpass."
+        translation: "No crossing, use the overpass."
+        answer: Bawal
+        options: [Bawal, Puwede, Libre]
+      - type: translate
+        prompt_en: No entry, construction ongoing.
+        answer_tl: Bawal pumasok, may konstruksiyon.
+        extra_words: [libre, tapos, bukas]
+      - type: choice
+        prompt: "Headlines often drop 'ang' and 'ay' because..."
+        answer: Space is short and the reader can fill in the gaps
+        distractors:
+          - "Those words are ungrammatical in writing"
+          - "Headlines are always questions"
+          - "It makes the news polite"
+      - type: translate
+        prompt_tl: Sarado ang tindahan tuwing Lunes, bukas ulit sa Martes.
+        answer_en: The store is closed on Mondays and opens again on Tuesday.
+        accept: ["The shop closes every Monday and reopens Tuesday"]
+        extra_words: [Sunday, forever, refused, cooked]
+        audio: sarado_ang_tindahan_tuwing_lunes_bukas_ulit_sa
+      - type: listen
+        audio: walang_pasok_bukas
+        answer_tl: Walang pasok bukas
+        extra_words: [sarado, tindahan, ngayon]
+      - type: fill_blank
+        sentence: "___ 24 oras ang botika sa kanto."
+        translation: "The drugstore at the corner is open 24 hours."
+        answer: Bukas
+        options: [Bukas, Sarado, Bawal]
+        hint: '"Bukas" is both "open" and "tomorrow"; the stress differs in speech.'
+  - id: leaving-things-out-4
+    title: Ellipsis in conversation
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Ano'ng order mo?' 'Kape lang.' The full sentence would be..."
+        answer: Kape lang ang oorderin ko.
+        distractors:
+          - "Kape lang ang inumin niya."
+          - "Kape lang ang ibinigay nila."
+          - "Wala akong kape."
+        audio: kape_lang
+        audio_text: Kape lang.
+      - type: match
+        pairs:
+          - { tl: "Ako rin.", en: Me too. }
+          - { tl: "Ako naman.", en: My turn. }
+          - { tl: "Ikaw muna.", en: You first. }
+          - { tl: "Sila na lang.", en: Let them do it instead. }
+      - type: fill_blank
+        sentence: "Gusto ko ng kanin. ___ rin."
+        translation: "I want rice. Me too."
+        answer: Ako
+        options: [Ako, Ko, Akin]
+        grading: { ng_nang: true }
+      - type: translate
+        prompt_en: Your turn, I already went.
+        answer_tl: Ikaw naman, nauna na ako.
+        extra_words: [siya, bukas, hindi]
+      - type: choice
+        prompt: "'Ako naman' and 'Ako rin' differ because..."
+        answer: The first claims a turn, the second agrees
+        distractors:
+          - "The first is polite, the second rude"
+          - "They are the same"
+          - "The second is a question"
+      - type: translate
+        prompt_tl: Sige, ikaw muna, susunod na lang ako pagkatapos mo.
+        answer_en: All right, you go first, I will follow after you.
+        accept: ["Fine, you first, I will go after you"]
+        extra_words: [refused, before, tomorrow, cooked]
+        audio: sige_ikaw_muna
+      - type: listen
+        audio: kape_lang
+        answer_tl: Kape lang
+        extra_words: [tubig, ako, rin]
+      - type: fill_blank
+        sentence: "Sino ang maghuhugas? ___ na lang, kayo ang nagluto."
+        translation: "Who will wash up? I will, since you cooked."
+        answer: Ako
+        options: [Ako, Ikaw, Kami]
+  - id: leaving-things-out-5
+    title: What you cannot drop
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: Kumain ka na ba, en: Have you eaten already }
+          - { tl: Kumain ka ba, en: Did you eat }
+          - { tl: Kumain na ba siya, en: Has he eaten already }
+          - { tl: Kumain siya, en: He ate }
+      - type: choice
+        prompt: "Which order of particles is correct?"
+        answer: Tapos ka na ba?
+        distractors: ["Tapos ba ka na?", "Tapos na ka ba?", "Ba tapos ka na?"]
+        audio: tapos_ka_na_ba
+        audio_text: Tapos ka na ba?
+        hint: The pronoun comes first, then na, then ba.
+      - type: fill_blank
+        sentence: "Nandiyan ___ ba ang bag ko?"
+        translation: "Is my bag there already?"
+        answer: na
+        options: [na, pa, daw]
+      - type: translate
+        prompt_en: Is he not coming anymore?
+        answer_tl: Hindi na ba siya sasama?
+        extra_words: [oo, kanina, kumain]
+      - type: choice
+        prompt: "Dropping 'ang' in 'Kinain ko mangga' is a problem because..."
+        answer: The focus marker is what tells you the mango is the topic
+        distractors:
+          - "Mangga cannot follow a verb"
+          - "The verb needs ng instead"
+          - "It becomes a question"
+      - type: translate
+        prompt_tl: Hindi pa raw siya nakakauwi kaya nag-aalala ang nanay niya.
+        answer_en: They say he has not made it home yet, so his mother is worried.
+        accept: ["Apparently she is not home yet, and her mother is worried"]
+        extra_words: [arrived, calm, tomorrow, refused]
+        audio: hindi_pa_raw_siya_nakakauwi_kaya_nag_aalala
+        grading: { hyphens: true }
+      - type: listen
+        audio: tapos_ka_na_ba
+        answer_tl: Tapos ka na ba
+        extra_words: [hindi, pa, siya]
+      - type: fill_blank
+        sentence: "Kumain ___ ba kayo bago umalis?"
+        translation: "Did you eat before leaving?"
+        answer: na
+        options: [na, pa, lang]
+  - id: leaving-things-out-6
+    title: Natural exchanges
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "A vendor asks 'Ilan po?' and you want two. Say:"
+        answer: Dalawa po.
+        distractors:
+          - "Bibili po ako ng dalawang piraso ng produkto."
+          - "Ang gusto ko po ay dalawa na piraso."
+          - "Dalawa po ba kayo?"
+        audio: dalawa_po
+        audio_text: Dalawa po.
+      - type: match
+        pairs:
+          - { tl: "Magkano po?", en: How much? }
+          - { tl: "Singkuwenta po.", en: Fifty. }
+          - { tl: "Pahingi po ng supot.", en: May I have a bag? }
+          - { tl: "Salamat po.", en: Thank you. }
+      - type: translate
+        prompt_en: Two please, and one bag.
+        answer_tl: Dalawa po, at isang supot.
+        extra_words: [tatlo, salamat, hindi]
+      - type: fill_blank
+        sentence: "Magkano po ang isa? ___ po."
+        translation: "How much is one? Twenty-five."
+        answer: Bente singko
+        options: [Bente singko, Bente, Singkuwenta]
+      - type: translate
+        prompt_tl: Wala akong barya, pasensiya na po, pang-isang libo lang meron ako.
+        answer_en: I have no small change, sorry, all I have is a thousand.
+        accept: ["Sorry, I have no coins, only a thousand-peso bill"]
+        extra_words: [plenty, refused, tomorrow, cooked]
+        audio: wala_akong_barya_pasensiya_na_po_pang_isang
+        grading: { hyphens: true }
+      - type: choice
+        prompt: "A friend texts 'Punta ka?' The shortest natural yes is:"
+        answer: Oo, mamaya.
+        distractors:
+          - "Ako ay pupunta mamaya sa lugar na iyon."
+          - "Pupunta ba ako?"
+          - "Hindi ako pupunta mamaya."
+      - type: listen
+        audio: dalawa_po
+        answer_tl: Dalawa po
+        extra_words: [tatlo, salamat, isa]
+      - type: fill_blank
+        sentence: "Tara na? ___ mo na lang ako ng limang minuto."
+        translation: "Shall we go? Just give me five more minutes."
+        answer: Hintayin
+        options: [Hintayin, Bigyan, Tawagan]
+        grading: { ng_nang: true }

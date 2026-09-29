@@ -1,0 +1,604 @@
+# Generated from 204-phones-internet.yaml. Review pass 4 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: phones-internet-review-04
+title: Phones & internet - Review 4
+section: out-and-about
+description: "Review phones & internet. Recommended interval: one week later."
+tip: Answer from memory before using choices or hints. This mixed retrieval pass changes the exercise order
+  between reviews.
+lessons:
+  - id: phones-internet-4-review-04
+    title: Calls - Mixed retrieval
+    xp: 10
+    exercises:
+      - audio: busy_ang_linya
+        audio_text: Busy ang linya.
+        type: choice
+        prompt: "'Busy ang linya' means..."
+        answer: The line is busy
+        distractors:
+          - The line is free
+          - The phone is dead
+          - Nobody answered
+      - audio: tawagan_mo_ako_mamaya
+        type: listen
+        answer_tl: Tawagan mo ako mamaya
+        accept:
+          - Tawagan mo ako mamaya.
+        extra_words:
+          - bukas
+          - huwag
+      - type: translate
+        prompt_en: Please call me back.
+        answer_tl: Pakitawagan mo ako ulit.
+        extra_words:
+          - huwag
+          - bukas
+          - text
+      - type: fill_blank
+        sentence: Hindi niya ___ ang tawag ko.
+        translation: He didn't answer my call.
+        answer: sinagot
+        options:
+          - sinagot
+          - tinawag
+          - binili
+      - audio: tumawag_ang_boss_ko_kanina
+        type: translate
+        prompt_tl: Tumawag ang boss ko kanina.
+        answer_en: My boss called earlier.
+        accept:
+          - My boss rang earlier
+        extra_words:
+          - texted
+          - tomorrow
+          - mother
+      - type: match
+        pairs:
+          - tl: tumawag
+            en: to call
+          - tl: sagutin
+            en: to answer
+          - tl: ibaba
+            en: to hang up
+      - audio: tatawagan_kita_mamaya
+        audio_text: Tatawagan kita mamaya.
+        type: choice
+        prompt: "'Tatawagan kita mamaya' means..."
+        answer: I'll call you later
+        distractors:
+          - You called me earlier
+          - Call me now
+          - I texted you
+      - type: fill_blank
+        sentence: ___ ako sa iyo bukas ng umaga.
+        translation: I'll call you tomorrow morning.
+        answer: Tatawag
+        options:
+          - Tatawag
+          - Tumawag
+          - Tumatawag
+        grading:
+          ng_nang: true
+  - id: phones-internet-5-review-04
+    title: Texting - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Basahin mo ang ___ ko sa Messenger.
+        translation: Read my message on Messenger.
+        answer: mensahe
+        options:
+          - mensahe
+          - tawag
+          - sulat
+      - type: choice
+        prompt: In a chat, 'G' from a Filipino friend means...
+        answer: I'm game / let's do it
+        distractors:
+          - Goodbye
+          - I'm going home
+          - Give me money
+      - audio: nag_text_na_ako
+        type: listen
+        answer_tl: Nag-text na ako
+        accept:
+          - Nag-text na ako.
+        extra_words:
+          - tumawag
+          - bukas
+        grading:
+          hyphens: true
+      - type: translate
+        prompt_en: Send me the address by message.
+        answer_tl: I-message mo sa akin ang adres.
+        extra_words:
+          - tawag
+          - huwag
+          - bukas
+      - type: fill_blank
+        sentence: Wala pa siyang ___ sa mensahe ko.
+        translation: He still has no reply to my message.
+        answer: sagot
+        options:
+          - sagot
+          - load
+          - pera
+        grading:
+          ng_nang: true
+      - audio: nag_text_ako_sa_iyo_kagabi
+        type: translate
+        prompt_tl: Nag-text ako sa iyo kagabi.
+        answer_en: I texted you last night.
+        accept:
+          - I sent you a text last night
+        extra_words:
+          - called
+          - tomorrow
+          - nothing
+        grading:
+          hyphens: true
+      - audio: i_text_mo_na_lang_ako
+        audio_text: I-text mo na lang ako.
+        type: choice
+        prompt: "'I-text mo na lang ako' means..."
+        answer: Just text me instead
+        distractors:
+          - Don't text me
+          - Call me instead
+          - I texted you already
+      - type: match
+        pairs:
+          - tl: mag-text
+            en: to text
+          - tl: mensahe
+            en: message
+          - tl: sagot
+            en: reply
+  - id: phones-internet-6-review-04
+    title: Battery and charging - Mixed retrieval
+    xp: 10
+    exercises:
+      - audio: lowbat_na_ako
+        audio_text: Lowbat na ako.
+        type: choice
+        prompt: "'Lowbat na ako' means..."
+        answer: My phone battery is low
+        distractors:
+          - I'm sleepy
+          - I have no load
+          - My phone is broken
+      - type: fill_blank
+        sentence: Mabilis maubos ang ___ ng telepono ko.
+        translation: My phone's battery runs out fast.
+        answer: baterya
+        options:
+          - baterya
+          - load
+          - signal
+        grading:
+          ng_nang: true
+      - audio: pwede_pa_charge
+        audio_text: Pwede pa-charge?
+        type: choice
+        prompt: "'Pwede pa-charge?' is asking to..."
+        answer: Borrow a socket to charge
+        distractors:
+          - Borrow a phone
+          - Buy a charger
+          - Pay the bill
+      - audio: lowbat_na_ang_telepono_ko
+        type: listen
+        answer_tl: Lowbat na ang telepono ko
+        accept:
+          - Lowbat na ang telepono ko.
+        extra_words:
+          - bago
+          - wala
+      - type: translate
+        prompt_en: My phone is dead.
+        answer_tl: Patay ang telepono ko.
+        extra_words:
+          - bago
+          - buhay
+          - load
+      - type: fill_blank
+        sentence: Isaksak mo ang ___ sa kusina.
+        translation: Plug the charger in in the kitchen.
+        answer: charger
+        options:
+          - charger
+          - telepono
+          - ilaw
+      - audio: nakalimutan_ko_ang_charger_ko_sa_opisina
+        type: translate
+        prompt_tl: Nakalimutan ko ang charger ko sa opisina.
+        answer_en: I forgot my charger at the office.
+        accept:
+          - I left my charger at the office
+        extra_words:
+          - phone
+          - tomorrow
+          - bought
+      - type: match
+        pairs:
+          - tl: baterya
+            en: battery
+          - tl: charger
+            en: charger
+          - tl: saksak
+            en: to plug in
+  - id: phones-internet-7-review-04
+    title: Apps and social media - Mixed retrieval
+    xp: 10
+    exercises:
+      - audio: nag_post_siya_ng_larawan_kagabi
+        audio_text: Nag-post siya ng larawan kagabi.
+        type: choice
+        prompt: "'Nag-post siya ng larawan kagabi' means..."
+        answer: She posted a photo last night
+        distractors:
+          - She deleted a photo
+          - She sent me a photo
+          - She took a photo of me
+      - type: match
+        pairs:
+          - tl: larawan
+            en: photo
+          - tl: mag-post
+            en: to post
+          - tl: sundan
+            en: to follow
+      - type: fill_blank
+        sentence: Huwag mong ___ ang larawan ko.
+        translation: Don't post my photo.
+        answer: i-post
+        options:
+          - i-post
+          - kunin
+          - basahin
+        grading:
+          hyphens: true
+      - type: choice
+        prompt: "'Seen lang niya ako' means..."
+        answer: He read my message and didn't reply
+        distractors:
+          - He blocked me
+          - He replied quickly
+          - He called me instead
+      - audio: nag_post_ako_kanina
+        type: listen
+        answer_tl: Nag-post ako kanina
+        accept:
+          - Nag-post ako kanina.
+        extra_words:
+          - bukas
+          - siya
+        grading:
+          hyphens: true
+      - type: translate
+        prompt_en: I downloaded a new app.
+        answer_tl: Nag-download ako ng bagong app.
+        extra_words:
+          - luma
+          - binura
+          - bukas
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Ang dami niyang ___ sa Facebook.
+        translation: She has so many photos on Facebook.
+        answer: larawan
+        options:
+          - larawan
+          - kaibigan
+          - mensahe
+        grading:
+          ng_nang: true
+      - audio: sundan_mo_ako_sa_instagram
+        type: translate
+        prompt_tl: Sundan mo ako sa Instagram.
+        answer_en: Follow me on Instagram.
+        accept:
+          - Follow me on IG
+        extra_words:
+          - unfollow
+          - photo
+          - tomorrow
+  - id: phones-internet-8-review-04
+    title: When it breaks - Mixed retrieval
+    xp: 15
+    exercises:
+      - audio: basag_ang_screen_ng_telepono_ko
+        type: translate
+        prompt_tl: Basag ang screen ng telepono ko.
+        answer_en: My phone screen is cracked.
+        accept:
+          - The screen of my phone is cracked
+        extra_words:
+          - new
+          - battery
+          - bought
+      - type: match
+        pairs:
+          - tl: sira
+            en: broken
+          - tl: ayusin
+            en: to fix
+          - tl: basag
+            en: cracked
+      - audio: nag_hang_ang_telepono_ko
+        audio_text: Nag-hang ang telepono ko.
+        type: choice
+        prompt: "'Nag-hang ang telepono ko' means..."
+        answer: My phone froze
+        distractors:
+          - My phone rang
+          - My phone fell
+          - I hung up the phone
+      - type: translate
+        prompt_tl: Nawala ang lahat ng litrato ko.
+        answer_en: All of my photos are gone.
+        accept:
+          - I lost all my photos
+        extra_words:
+          - saved
+          - message
+          - tomorrow
+        grading:
+          ng_nang: true
+      - audio: i_restart_mo_muna
+        audio_text: I-restart mo muna.
+        type: choice
+        prompt: "'I-restart mo muna' suggests you should..."
+        answer: Restart it first
+        distractors:
+          - Throw it away
+          - Charge it first
+          - Sell it
+      - audio: sira_ang_telepono_ko
+        type: listen
+        answer_tl: Sira ang telepono ko
+        accept:
+          - Sira ang telepono ko.
+        extra_words:
+          - bago
+          - maganda
+      - type: translate
+        prompt_en: How much is the repair?
+        answer_tl: Magkano ang pagkukumpuni?
+        extra_words:
+          - bago
+          - telepono
+          - saan
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Ipapa-___ ko ang telepono ko bukas.
+        translation: I'll have my phone fixed tomorrow.
+        answer: ayos
+        options:
+          - ayos
+          - bili
+          - luto
+  - id: phones-internet-1-review-04
+    title: Load and sim - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Bibili ako ng ___ na piso na load.
+        translation: I'll buy fifty pesos of load.
+        answer: limampu
+        options:
+          - limampu
+          - sampu
+          - dalawa
+        grading:
+          ng_nang: true
+      - audio: magloload_muna_ako_sa_tindahan
+        type: translate
+        prompt_tl: Magloload muna ako sa tindahan.
+        answer_en: I'll buy load at the store first.
+        accept:
+          - I'll load up at the store first
+        extra_words:
+          - later
+          - bank
+          - sold
+      - audio: wala_akong_load
+        audio_text: Wala akong load.
+        type: choice
+        prompt: "'Wala akong load' means..."
+        answer: I have no prepaid credit
+        distractors:
+          - I have no phone
+          - I have no signal
+          - I have no money
+      - type: match
+        pairs:
+          - tl: load
+            en: prepaid credit
+          - tl: sim
+            en: sim card
+          - tl: telepono
+            en: phone
+      - type: fill_blank
+        sentence: Ubos na ang ___ ko, hindi ako makatawag.
+        translation: My load is used up, I can't call.
+        answer: load
+        options:
+          - load
+          - pera
+          - tubig
+      - audio: pa_load_po_singkuwenta
+        audio_text: Pa-load po, singkuwenta.
+        type: choice
+        prompt: "'Pa-load po, singkuwenta' at a sari-sari store means..."
+        answer: Fifty pesos of load, please
+        distractors:
+          - I lost fifty pesos
+          - Fifty pesos change please
+          - Load is fifty pesos cheaper
+      - audio: wala_akong_load
+        type: listen
+        answer_tl: Wala akong load
+        accept:
+          - Wala akong load.
+        extra_words:
+          - marami
+          - pera
+      - type: translate
+        prompt_en: My sim card is new.
+        answer_tl: Bago ang sim ko.
+        extra_words:
+          - luma
+          - telepono
+          - wala
+  - id: phones-internet-2-review-04
+    title: Signal - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I can't hear you, the signal is bad.
+        answer_tl: Hindi kita marinig, masama ang signal.
+        extra_words:
+          - maganda
+          - salamat
+          - bukas
+      - type: fill_blank
+        sentence: Lumabas ka, ___ ang signal sa labas.
+        translation: Go outside, the signal is stronger outside.
+        answer: malakas
+        options:
+          - malakas
+          - mahina
+          - mainit
+      - audio: walang_signal_sa_bundok
+        type: translate
+        prompt_tl: Walang signal sa bundok.
+        answer_en: There is no signal in the mountains.
+        accept:
+          - There's no signal up the mountain
+        extra_words:
+          - strong
+          - city
+          - water
+        grading:
+          ng_nang: true
+      - type: match
+        pairs:
+          - tl: signal
+            en: signal
+          - tl: mahina
+            en: weak
+          - tl: malakas
+            en: strong
+      - audio: mahina_ang_signal_dito
+        audio_text: Mahina ang signal dito.
+        type: choice
+        prompt: "'Mahina ang signal dito' means..."
+        answer: The signal is weak here
+        distractors:
+          - The signal is strong here
+          - There is no phone here
+          - The volume is low
+      - type: fill_blank
+        sentence: ___ ang signal sa loob ng elevator.
+        translation: The signal is weak inside the elevator.
+        answer: Mahina
+        options:
+          - Mahina
+          - Malakas
+          - Mainit
+        grading:
+          ng_nang: true
+      - audio: naputol_ang_tawag
+        audio_text: Naputol ang tawag.
+        type: choice
+        prompt: "'Naputol ang tawag' means..."
+        answer: The call got cut off
+        distractors:
+          - The call was long
+          - I hung up politely
+          - The phone rang
+      - audio: walang_signal_dito
+        type: listen
+        answer_tl: Walang signal dito
+        accept:
+          - Walang signal dito.
+        extra_words:
+          - doon
+          - marami
+        grading:
+          ng_nang: true
+  - id: phones-internet-3-review-04
+    title: Wifi - Mixed retrieval
+    xp: 10
+    exercises:
+      - audio: mabagal_ang_wifi
+        type: listen
+        answer_tl: Mabagal ang wifi
+        accept:
+          - Mabagal ang wifi.
+        extra_words:
+          - mabilis
+          - internet
+      - type: translate
+        prompt_en: I can't connect to the wifi.
+        answer_tl: Hindi ako makakonekta sa wifi.
+        extra_words:
+          - oo
+          - mabilis
+          - password
+      - type: fill_blank
+        sentence: May libreng ___ ba dito?
+        translation: Is there free wifi here?
+        answer: wifi
+        options:
+          - wifi
+          - tubig
+          - kape
+      - audio: mabagal_ang_internet_dito
+        type: translate
+        prompt_tl: Mabagal ang internet dito.
+        answer_en: The internet here is slow.
+        accept:
+          - The internet is slow here
+        extra_words:
+          - fast
+          - free
+          - phone
+      - audio: ano_po_ang_wifi_password
+        audio_text: Ano po ang wifi password?
+        type: choice
+        prompt: "'Ano po ang wifi password?' asks for..."
+        answer: The wifi password
+        distractors:
+          - The wifi name
+          - The bill
+          - The address
+      - type: match
+        pairs:
+          - tl: wifi
+            en: wifi
+          - tl: password
+            en: password
+          - tl: mabagal
+            en: slow
+      - type: fill_blank
+        sentence: Ang ___ ay walong numero.
+        translation: The password is eight digits.
+        answer: password
+        options:
+          - password
+          - wifi
+          - telepono
+      - audio: naka_off_ang_data_ko
+        audio_text: Naka-off ang data ko.
+        type: choice
+        prompt: "'Naka-off ang data ko' means..."
+        answer: My mobile data is turned off
+        distractors:
+          - My data is unlimited
+          - I have no phone
+          - My phone is broken

@@ -1,0 +1,270 @@
+id: balikbayan-box
+title: The balikbayan box
+section: people-and-work
+description: Pack, send and receive a balikbayan box, and talk about what's inside.
+tip: >-
+  A "balikbayan box" is the big carton an overseas Filipino ships home, usually
+  by sea, taking one to three months. The verb for sending it is "ipadala":
+  "Ipapadala ko ang box sa Nobyembre." Items inside are "laman", and gifts for
+  specific people are "pasalubong".
+lessons:
+  - id: balikbayan-box-1
+    title: The box
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: kahon, en: box }
+          - { tl: laman, en: contents }
+          - { tl: ipadala, en: to send }
+          - { tl: barko, en: ship }
+      - type: choice
+        prompt: "'Balikbayan box' is..."
+        answer: A big box of goods sent home by an overseas Filipino
+        distractors: [A suitcase for a flight, A souvenir shop, A package from a store]
+        audio: balikbayan_box
+        audio_text: Balikbayan box.
+      - type: choice
+        prompt: "'Laman' means..."
+        answer: Contents
+        distractors: [Label, Lid, Weight]
+        audio: laman
+        audio_text: Laman.
+      - type: translate
+        prompt_tl: Malaki ang kahon na ipapadala ko.
+        answer_en: The box I'll send is big.
+        extra_words: [small, letter, tomorrow]
+      - type: fill_blank
+        sentence: "Sa ___ ipapadala ang kahon, hindi sa eroplano."
+        translation: "The box will be sent by ship, not by plane."
+        answer: barko
+        options: [barko, bus, tren]
+      - type: listen
+        audio: malaki_ang_kahon_ko
+        answer_tl: Malaki ang kahon ko
+        extra_words: [maliit, bukas]
+      - type: choice
+        prompt: "'Ipapadala ko sa Nobyembre' means..."
+        answer: I'll send it in November
+        distractors: [I received it in November, I'll open it in November, I bought it in November]
+        audio: ipapadala_ko_sa_nobyembre
+        audio_text: Ipapadala ko sa Nobyembre.
+      - type: translate
+        prompt_en: The box is heavy.
+        answer_tl: Mabigat ang kahon.
+        extra_words: [magaan, laman, bukas]
+  - id: balikbayan-box-2
+    title: What goes inside
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: sabon, en: soap }
+          - { tl: tsokolate, en: chocolate }
+          - { tl: damit, en: clothes }
+          - { tl: gamot, en: medicine }
+      - type: choice
+        prompt: "'Puno ng tsokolate ang kahon' means..."
+        answer: The box is full of chocolate
+        distractors: [The box has no chocolate, The chocolate is expensive, The box is for chocolate only]
+        audio: puno_ng_tsokolate_ang_kahon
+        audio_text: Puno ng tsokolate ang kahon.
+      - type: translate
+        prompt_tl: Naglagay ako ng damit para sa mga bata.
+        answer_en: I put in clothes for the children.
+        extra_words: [took, adults, tomorrow]
+      - type: fill_blank
+        sentence: "May ___ din ako para kay Lola."
+        translation: "I also have medicine for Grandma."
+        answer: gamot
+        options: [gamot, sabon, kahon]
+      - type: translate
+        prompt_en: I bought soap and coffee.
+        answer_tl: Bumili ako ng sabon at kape.
+        extra_words: [gamot, kahon, sila]
+      - type: listen
+        audio: naglagay_ako_ng_damit
+        answer_tl: Naglagay ako ng damit
+        extra_words: [gamot, bukas]
+      - type: choice
+        prompt: "Which is a practical packing tip?"
+        answer: Ilagay mo ang mabibigat sa ilalim
+        distractors: [Ilagay mo ang mabibigat sa itaas, Huwag kang maglagay ng kahit ano, Buksan mo ang kahon bago ipadala]
+        audio: ilagay_mo_ang_mabibigat_sa_ilalim
+        audio_text: Ilagay mo ang mabibigat sa ilalim.
+      - type: translate
+        prompt_tl: Wala akong nilagay na pagkaing madaling masira.
+        answer_en: I didn't put in food that spoils easily.
+        extra_words: [always, clothes, tomorrow]
+  - id: balikbayan-box-3
+    title: Sending it
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: kargador, en: forwarder }
+          - { tl: bayad sa padala, en: shipping fee }
+          - { tl: sunduin, en: to pick up }
+          - { tl: adres, en: address }
+      - type: choice
+        prompt: "'Susunduin nila ang kahon sa bahay' means..."
+        answer: They'll pick up the box at the house
+        distractors: [They'll deliver the box today, They'll open the box at the house, They'll return the box]
+        audio: susunduin_nila_ang_kahon_sa_bahay
+        audio_text: Susunduin nila ang kahon sa bahay.
+      - type: translate
+        prompt_tl: Isulat mong malinaw ang adres sa kahon.
+        answer_en: Write the address clearly on the box.
+        extra_words: [erase, name, tomorrow]
+      - type: fill_blank
+        sentence: "Magkano po ang ___ papuntang Cebu?"
+        translation: "How much is the shipping fee to Cebu?"
+        answer: bayad
+        options: [bayad, adres, laman]
+      - type: translate
+        prompt_en: It will take two months.
+        answer_tl: Dalawang buwan ang aabutin nito.
+        extra_words: [linggo, mabilis, sila]
+      - type: listen
+        audio: dalawang_buwan_ang_aabutin
+        answer_tl: Dalawang buwan ang aabutin
+        extra_words: [linggo, bukas]
+      - type: choice
+        prompt: "Which asks the forwarder the right question?"
+        answer: Kailan po ito darating sa Pilipinas?
+        distractors: [Ano po ang laman nito?, Sino po ang bumili nito?, Bakit po may kahon?]
+        audio: kailan_po_ito_darating_sa_pilipinas
+        audio_text: Kailan po ito darating sa Pilipinas?
+      - type: translate
+        prompt_tl: Nawala ang isang kahon namin noong isang taon.
+        answer_en: One of our boxes was lost last year.
+        extra_words: [found, month, address]
+  - id: balikbayan-box-4
+    title: Receiving it
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: dumating, en: arrived }
+          - { tl: buksan, en: to open }
+          - { tl: hatiin, en: to divide }
+          - { tl: pasalubong, en: gift from a traveler }
+      - type: choice
+        prompt: "'Dumating na ang box!' means..."
+        answer: The box has arrived
+        distractors: [The box was sent, The box is late, The box is empty]
+        audio: dumating_na_ang_box
+        audio_text: Dumating na ang box.
+      - type: translate
+        prompt_tl: Buksan natin ang kahon mamaya.
+        answer_en: Let's open the box later.
+        extra_words: [close, send, yesterday]
+      - type: fill_blank
+        sentence: "___ natin ang laman sa lahat ng pinsan."
+        translation: "Let's divide the contents among all the cousins."
+        answer: Hatiin
+        options: [Hatiin, Itago, Ibalik]
+      - type: translate
+        prompt_en: Where is my gift?
+        answer_tl: Nasaan ang pasalubong ko?
+        extra_words: [kahon, bukas, sila]
+      - type: listen
+        audio: nasaan_ang_pasalubong_ko
+        answer_tl: Nasaan ang pasalubong ko
+        extra_words: [kahon, bukas]
+      - type: choice
+        prompt: "Which is the excited reaction of a child?"
+        answer: Ang dami-dami, salamat po, Tita!
+        distractors: [Ayaw ko nito lahat, Bakit po may kahon, Wala akong nakita]
+        audio: ang_dami_dami_salamat_po
+        audio_text: Ang dami-dami, salamat po.
+      - type: translate
+        prompt_tl: May sulat sa loob ng kahon mula kay Nanay.
+        answer_en: There's a letter inside the box from Mom.
+        extra_words: [outside, Dad, gift]
+  - id: balikbayan-box-5
+    title: Mixed practice
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: masira, en: to get damaged }
+          - { tl: kumpleto, en: complete }
+          - { tl: kulang, en: missing }
+          - { tl: naantala, en: delayed }
+      - type: choice
+        prompt: "'Naantala ang kahon' means..."
+        answer: The box was delayed
+        distractors: [The box was opened, The box was cheap, The box was returned]
+        audio: naantala_ang_kahon
+        audio_text: Naantala ang kahon.
+      - type: translate
+        prompt_tl: Kumpleto naman ang laman nang dumating.
+        answer_en: The contents were complete when it arrived.
+        extra_words: [missing, late, tomorrow]
+      - type: fill_blank
+        sentence: "___ ang isang bote ng gamot sa loob."
+        translation: "One bottle of medicine inside got damaged."
+        answer: Nasira
+        options: [Nasira, Nawala, Nakalimutan]
+      - type: translate
+        prompt_en: Two items were missing.
+        answer_tl: Dalawang gamit ang kulang.
+        extra_words: [kumpleto, kahon, sila]
+      - type: listen
+        audio: kumpleto_ang_laman_ng_kahon
+        answer_tl: Kumpleto ang laman ng kahon
+        extra_words: [kulang, bukas]
+      - type: choice
+        prompt: "Which reports a problem to the forwarder calmly?"
+        answer: May kulang po sa laman, puwede po bang itanong kung saan nawala?
+        distractors: [Kayo po ang magnanakaw, Wala po akong padala, Hindi ko po alam ang kahon]
+        audio: may_kulang_po_sa_laman
+        audio_text: May kulang po sa laman.
+      - type: translate
+        prompt_tl: Isang buwan na naantala pero dumating din.
+        answer_en: It was delayed by a month but it did arrive.
+        extra_words: [never, week, damaged]
+  - id: balikbayan-box-6
+    title: A call about the box
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "Mother abroad: 'Nakuha na ba ninyo ang kahon?' Best reply..."
+        answer: Opo, kahapon po dumating, salamat po
+        distractors: [Wala po kaming kahon kailanman, Bukas po ang alis ko, Sino po kayo]
+        audio: opo_kahapon_po_dumating
+        audio_text: Opo, kahapon po dumating.
+      - type: translate
+        prompt_tl: Nagustuhan ng mga bata ang lahat ng laman.
+        answer_en: The children liked everything inside.
+        extra_words: [disliked, adults, tomorrow]
+      - type: match
+        pairs:
+          - { tl: nagustuhan, en: liked }
+          - { tl: sukat, en: size }
+          - { tl: kasya, en: fits }
+          - { tl: susunod, en: next time }
+      - type: fill_blank
+        sentence: "___ na ang sapatos kay Miguel."
+        translation: "The shoes fit Miguel."
+        answer: Kasya
+        options: [Kasya, Malaki, Nawala]
+      - type: listen
+        audio: nagustuhan_nila_ang_pasalubong
+        answer_tl: Nagustuhan nila ang pasalubong
+        extra_words: [ayaw, bukas]
+      - type: translate
+        prompt_en: Next time send bigger sizes.
+        answer_tl: Sa susunod magpadala ka ng mas malalaking sukat.
+        extra_words: [maliliit, kahon, sila]
+      - type: choice
+        prompt: "Which thanks the sender in the warmest way?"
+        answer: Salamat po, ramdam namin na naaalala ninyo kami
+        distractors: [Kulang pa po ito, Huwag na po kayong magpadala, Bakit po ninyo ginawa iyon]
+        audio: ramdam_namin_na_naaalala_ninyo_kami
+        audio_text: Ramdam namin na naaalala ninyo kami.
+      - type: translate
+        prompt_tl: Huwag kang magpadala nang sobra, mag-ipon ka rin diyan.
+        answer_en: Don't send too much, save some for yourself there.
+        extra_words: [more, box, tomorrow]

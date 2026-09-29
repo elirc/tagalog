@@ -1,0 +1,266 @@
+id: chores-at-home
+title: Chores at home
+section: foundations
+description: Talk about cleaning, dishes, and laundry, and ask someone at home for help.
+tip: >-
+  Chores use mag- verbs when the doer is the focus: "Naglilinis ako.",
+  "Naglalaba siya." When you tell someone to do the chore, the thing being
+  worked on takes the focus and the verb takes an ending: "Walisin mo ang
+  sahig.", "Hugasan mo ang pinggan.", "Punasan mo ang mesa." After "tuwing"
+  use the ongoing form: "Naglilinis kami tuwing Sabado."
+lessons:
+  - id: chores-at-home-1
+    title: Chore words
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: maglinis, en: to clean }
+          - { tl: magwalis, en: to sweep }
+          - { tl: maglaba, en: to do laundry }
+          - { tl: maghugas, en: to wash }
+      - type: choice
+        prompt: "'Naglilinis ako ng kwarto' means..."
+        answer: I am cleaning the room
+        distractors: [I am sweeping the room, I am painting the room, I am leaving the room]
+        audio: naglilinis_ako_ng_kwarto
+        audio_text: Naglilinis ako ng kwarto.
+      - type: translate
+        prompt_tl: Naglalaba si Nanay ngayon.
+        answer_en: Mom is doing the laundry now.
+        extra_words: [cooking, later]
+      - type: translate
+        prompt_en: I am sweeping the floor.
+        answer_tl: Nagwawalis ako ng sahig.
+        extra_words: [naglilinis, mesa]
+      - type: fill_blank
+        sentence: "___ ako ng pinggan pagkatapos kumain."
+        translation: "I wash the dishes after eating."
+        answer: Naghuhugas
+        options: [Naghuhugas, Nagwawalis, Naglalaba]
+      - type: listen
+        audio: marumi_ang_sahig_sa_kusina
+        answer_tl: Marumi ang sahig sa kusina
+        extra_words: [malinis, banyo]
+      - type: choice
+        prompt: "'Basura' means..."
+        answer: Trash
+        distractors: [Broom, Soap, Bucket]
+      - type: choice
+        prompt: "Which chore do you do with a walis?"
+        answer: Nagwawalis
+        distractors: [Naglalaba, Nagluluto, Naghuhugas]
+  - id: chores-at-home-2
+    title: Cleaning the house
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: walis, en: broom }
+          - { tl: basahan, en: rag }
+          - { tl: sahig, en: floor }
+          - { tl: alikabok, en: dust }
+      - type: choice
+        prompt: "'Punasan mo ang mesa' means..."
+        answer: Wipe the table
+        distractors: [Sweep the floor, Move the table, Wash the plates]
+        audio: punasan_mo_ang_mesa
+        audio_text: Punasan mo ang mesa.
+      - type: translate
+        prompt_tl: Naglilinis kami ng bahay tuwing Sabado.
+        answer_en: We clean the house every Saturday.
+        extra_words: [Sunday, garden]
+      - type: translate
+        prompt_en: Sweep the floor.
+        answer_tl: Walisin mo ang sahig.
+        extra_words: [punasan, mesa]
+      - type: fill_blank
+        sentence: "___ mo ang bintana gamit ang basahan."
+        translation: "Wipe the window with the rag."
+        answer: Punasan
+        options: [Punasan, Walisin, Hugasan]
+      - type: listen
+        audio: maraming_alikabok_sa_ilalim_ng_kama
+        answer_tl: Maraming alikabok sa ilalim ng kama
+        extra_words: [malinis, mesa]
+      - type: choice
+        prompt: "'Malinis na ang bahay' means..."
+        answer: The house is clean now
+        distractors: [The house is dirty now, The house is empty now, The house is quiet now]
+      - type: choice
+        prompt: "What do you use to sweep?"
+        answer: Walis
+        distractors: [Basahan, Sabon, Timba]
+  - id: chores-at-home-3
+    title: Dishes and tidying
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: pinggan, en: plate }
+          - { tl: baso, en: glass }
+          - { tl: lababo, en: sink }
+          - { tl: laruan, en: toy }
+      - type: choice
+        prompt: "'Hugasan mo ang mga baso' means..."
+        answer: Wash the glasses
+        distractors: [Wipe the glasses, Fill the glasses, Count the glasses]
+        audio: hugasan_mo_ang_mga_baso
+        audio_text: Hugasan mo ang mga baso.
+      - type: translate
+        prompt_tl: Naghuhugas ako ng pinggan tuwing gabi.
+        answer_en: I wash the dishes every night.
+        extra_words: [morning, cook]
+      - type: translate
+        prompt_en: Tidy up the toys.
+        answer_tl: Ligpitin mo ang mga laruan.
+        extra_words: [hugasan, libro]
+      - type: fill_blank
+        sentence: "Nasa ___ ang maruruming pinggan."
+        translation: "The dirty plates are in the sink."
+        answer: lababo
+        options: [lababo, bintana, hagdan]
+      - type: listen
+        audio: itapon_mo_na_ang_basura
+        answer_tl: Itapon mo na ang basura
+        extra_words: [ligpitin, pinggan]
+      - type: choice
+        prompt: "'Ligpitin mo ang mesa' means..."
+        answer: Clear the table
+        distractors: [Set the table, Paint the table, Buy a table]
+      - type: choice
+        prompt: "Which sentence says you are the one who washes the dishes?"
+        answer: "Ako ang naghuhugas ng pinggan"
+        distractors:
+          - "Siya ang naghuhugas ng pinggan"
+          - "Ako ang naglalaba ng damit"
+          - "Ako ang nagluluto ng hapunan"
+  - id: chores-at-home-4
+    title: Laundry day
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: maglaba, en: to do the laundry }
+          - { tl: magsampay, en: to hang clothes up }
+          - { tl: magplantsa, en: to iron }
+          - { tl: magtupi, en: to fold }
+      - type: choice
+        prompt: "'Naglalaba ako tuwing Linggo' means..."
+        answer: I do the laundry every Sunday
+        distractors:
+          - I do the laundry every Saturday
+          - I iron the clothes every Sunday
+          - I clean the house every Sunday
+        audio: naglalaba_ako_tuwing_linggo
+        audio_text: Naglalaba ako tuwing Linggo.
+      - type: translate
+        prompt_tl: Basa pa ang mga damit.
+        answer_en: The clothes are still wet.
+        extra_words: [dry, dirty]
+      - type: translate
+        prompt_en: I will hang the clothes outside.
+        answer_tl: Magsasampay ako ng damit sa labas.
+        extra_words: [maglalaba, loob]
+      - type: fill_blank
+        sentence: "___ ako ng damit bukas."
+        translation: "I will do the laundry tomorrow."
+        answer: Maglalaba
+        options: [Maglalaba, Naglalaba, Naglaba]
+      - type: listen
+        audio: tuyo_na_ang_mga_damit
+        answer_tl: Tuyo na ang mga damit
+        extra_words: [basa, mesa]
+      - type: choice
+        prompt: "'Magplantsa' means..."
+        answer: To iron
+        distractors: [To fold, To hang, To wash]
+      - type: choice
+        prompt: "'Magsampay' means..."
+        answer: To hang clothes to dry
+        distractors: [To fold clothes neatly, To wash clothes by hand, To buy clothes for work]
+  - id: chores-at-home-5
+    title: Asking for help
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Tulungan mo ako.", en: "Help me." }
+          - { tl: "Ako na ang bahala.", en: "I will take care of it." }
+          - { tl: "Tapos na ako.", en: "I am done." }
+          - { tl: "Salamat sa tulong.", en: "Thanks for the help." }
+      - type: choice
+        prompt: "'Tulungan mo akong maglinis' means..."
+        answer: Help me clean
+        distractors: [Help me cook, Teach me to clean, Wait for me outside]
+        audio: tulungan_mo_akong_maglinis
+        audio_text: Tulungan mo akong maglinis.
+      - type: translate
+        prompt_tl: Tutulong ako sa paglilinis mamaya.
+        answer_en: I will help with the cleaning later.
+        extra_words: [cooking, now]
+      - type: translate
+        prompt_en: Help me wash the dishes.
+        answer_tl: Tulungan mo akong maghugas ng pinggan.
+        extra_words: [maglaba, siya]
+      - type: fill_blank
+        sentence: "___ mo ako sa paglilinis ng bahay."
+        translation: "Help me clean the house."
+        answer: Tulungan
+        options: [Tulungan, Hugasan, Punasan]
+      - type: listen
+        audio: tapos_na_akong_maglinis
+        answer_tl: Tapos na akong maglinis
+        extra_words: [maglaba, bukas]
+      - type: choice
+        prompt: "'Ako na ang bahala sa basura' means..."
+        answer: I will take care of the trash
+        distractors: [I forgot about the trash, I threw out the trash, I will buy a trash can]
+      - type: choice
+        prompt: "A cousin helped you clean. You say..."
+        answer: "Salamat sa tulong mo"
+        distractors: ["Marumi pa ang bahay", "Bukas na lang tayo", "Wala akong basahan"]
+  - id: chores-at-home-6
+    title: Who does what
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: sino, en: who }
+          - { tl: palagi, en: always }
+          - { tl: kaninang umaga, en: earlier this morning }
+          - { tl: tuwing Sabado, en: every Saturday }
+      - type: choice
+        prompt: "'Sino ang naglinis ng banyo?' asks..."
+        answer: Who cleaned the bathroom?
+        distractors: [Who cleaned the kitchen?, Who will clean the bathroom?, Where is the bathroom?]
+        audio: sino_ang_naglinis_ng_banyo
+        audio_text: Sino ang naglinis ng banyo?
+      - type: translate
+        prompt_tl: Palagi siyang nagwawalis sa umaga.
+        answer_en: He always sweeps in the morning.
+        extra_words: [evening, never]
+      - type: translate
+        prompt_en: My older sister does the laundry every Sunday.
+        answer_tl: Naglalaba ang ate ko tuwing Linggo.
+        extra_words: [naglilinis, Sabado]
+      - type: fill_blank
+        sentence: "Tuwing Sabado kami ___ ng bahay."
+        translation: "We clean the house every Saturday."
+        answer: naglilinis
+        options: [naglilinis, naglinis, maglilinis]
+      - type: listen
+        audio: si_tatay_ang_nagtatapon_ng_basura
+        answer_tl: Si Tatay ang nagtatapon ng basura
+        extra_words: [naglilinis, kapatid]
+      - type: choice
+        prompt: "After 'tuwing', which verb form do you use?"
+        answer: The ongoing form
+        distractors: [The completed form, The future form, The command form]
+      - type: choice
+        prompt: "'Ako ang nagwalis kaninang umaga' means..."
+        answer: I swept earlier this morning
+        distractors:
+          - I will sweep later this morning
+          - She swept earlier this morning
+          - I sweep here every morning

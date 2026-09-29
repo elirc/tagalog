@@ -1,0 +1,293 @@
+id: locking-up
+title: Locking up
+section: everyday
+description: Lock the door and the gate, keep track of the keys, and ask a neighbor to watch the house.
+tip: >-
+  "Isara" is to close and "ikandado" is to lock with a padlock: "Isara mo ang
+  bintana" but "Ikandado mo ang gate." A key is "susi", and in everyday Taglish
+  people also say "i-lock mo ang pinto". Many houses in Metro Manila have an
+  outer gate as well as a door, and a neighbor may be asked to "bantayan ang
+  bahay" for a few days.
+lessons:
+  - id: locking-up-1
+    title: Keys and locks
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: susi, en: key }
+          - { tl: kandado, en: padlock }
+          - { tl: pinto, en: door }
+          - { tl: nakasara, en: closed }
+      - type: choice
+        prompt: "'Nasaan ang susi ng pinto?' asks..."
+        answer: Where is the door key?
+        distractors:
+          - "Who has the door key?"
+          - "Whose door key is this?"
+          - "When did you lock the door?"
+        audio: nasaan_ang_susi_ng_pinto
+        audio_text: Nasaan ang susi ng pinto?
+      - type: translate
+        prompt_en: I lost my key.
+        answer_tl: Nawala ang susi ko.
+        extra_words: [kandado, bukas, bahay]
+      - type: fill_blank
+        sentence: "___ mo ang pinto bago tayo umalis."
+        translation: "Lock the door before we leave."
+        answer: Ikandado
+        options: [Ikandado, Buksan, Linisin]
+      - type: translate
+        prompt_tl: Nakasara na ba ang lahat ng bintana?
+        answer_en: Are all the windows closed already?
+        extra_words: [doors, open, night]
+      - type: listen
+        audio: nawala_ang_susi_ko
+        answer_tl: Nawala ang susi ko
+        extra_words: [kandado, bahay]
+      - type: choice
+        prompt: "Which asks who has the key?"
+        answer: Sino ang may hawak ng susi?
+        distractors:
+          - "Saan mo nilagay ang susi?"
+          - "Kailan mo nakita ang susi?"
+          - "Bakit mo dinala ang susi?"
+      - type: translate
+        prompt_en: I have a spare key.
+        answer_tl: May ekstrang susi ako.
+        extra_words: [kandado, wala, bahay]
+  - id: locking-up-2
+    title: Before leaving the house
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: patayin, en: to switch off }
+          - { tl: ilaw, en: light }
+          - { tl: gripo, en: faucet }
+          - { tl: kalan, en: stove }
+      - type: choice
+        prompt: "'Patayin mo ang ilaw bago umalis' means..."
+        answer: Switch off the light before leaving
+        distractors:
+          - "Switch on the light before leaving"
+          - "Close the window before leaving"
+          - "Lock the door before leaving"
+        audio: patayin_mo_ang_ilaw_bago_umalis
+        audio_text: Patayin mo ang ilaw bago umalis.
+      - type: translate
+        prompt_en: Check if the stove is off.
+        answer_tl: Tingnan mo kung patay na ang kalan.
+        extra_words: [ilaw, bukas, gripo]
+      - type: fill_blank
+        sentence: "Sarado ba ang ___ sa banyo?"
+        translation: "Is the faucet in the bathroom closed?"
+        answer: gripo
+        options: [gripo, ilaw, susi]
+      - type: translate
+        prompt_tl: Nakalimutan kong isara ang bintana sa itaas.
+        answer_en: I forgot to close the window upstairs.
+        extra_words: [door, open, downstairs]
+      - type: listen
+        audio: tingnan_mo_kung_patay_na_ang_kalan
+        answer_tl: Tingnan mo kung patay na ang kalan
+        extra_words: [ilaw, gripo]
+      - type: choice
+        prompt: "Which says everything is locked?"
+        answer: Nakakandado na ang lahat
+        distractors:
+          - "Nakabukas pa ang lahat"
+          - "Nakalimutan ko ang lahat"
+          - "Nakahanda na ang lahat"
+      - type: translate
+        prompt_en: Do not forget to lock the gate.
+        answer_tl: Huwag mong kalimutang ikandado ang gate.
+        extra_words: [pinto, bukas, susi]
+  - id: locking-up-3
+    title: Asking a neighbor
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: bantayan, en: to watch over }
+          - { tl: kapitbahay, en: neighbor }
+          - { tl: iwan, en: to leave behind }
+          - { tl: tiwala, en: trust }
+      - type: choice
+        prompt: "'Pwede mo bang bantayan ang bahay namin?' asks..."
+        answer: Can you watch our house?
+        distractors:
+          - "Can you clean our house?"
+          - "Can you paint our house?"
+          - "Can you rent our house?"
+        audio: pwede_mo_bang_bantayan_ang_bahay_namin
+        audio_text: Pwede mo bang bantayan ang bahay namin?
+      - type: translate
+        prompt_en: We will be away for three days.
+        answer_tl: Tatlong araw kaming wala.
+        extra_words: [isang, bukas, bahay]
+      - type: fill_blank
+        sentence: "___ ko sa iyo ang susi habang wala kami."
+        translation: "I will leave the key with you while we are away."
+        answer: Iiwan
+        options: [Iiwan, Ibebenta, Ibabalik]
+      - type: translate
+        prompt_tl: Pakibantayan po ang bahay hanggang Linggo.
+        answer_en: Please watch the house until Sunday.
+        extra_words: [clean, Saturday, gate]
+      - type: listen
+        audio: tatlong_araw_kaming_wala
+        answer_tl: Tatlong araw kaming wala
+        extra_words: [isang, bukas]
+      - type: choice
+        prompt: "Which thanks the neighbor for watching the house?"
+        answer: Salamat po sa pagbantay sa bahay
+        distractors:
+          - "Salamat po sa pagluto sa bahay"
+          - "Salamat po sa paglinis sa bahay"
+          - "Salamat po sa pagdalaw sa bahay"
+      - type: translate
+        prompt_en: Just call me if something happens.
+        answer_tl: Tawagan mo lang ako kung may mangyari.
+        extra_words: [bukas, susi, bahay]
+  - id: locking-up-4
+    title: Coming home at night
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: madilim, en: dark }
+          - { tl: buksan, en: to open }
+          - { tl: kumatok, en: to knock }
+          - { tl: maghintay, en: to wait }
+      - type: choice
+        prompt: "'Kumatok ka na lang, tulog na sila' means..."
+        answer: Just knock, they are asleep
+        distractors:
+          - "Just call, they are asleep"
+          - "Just come back, they are asleep"
+          - "Just be quiet, they are asleep"
+        audio: kumatok_ka_na_lang_tulog_na_sila
+        audio_text: Kumatok ka na lang, tulog na sila.
+      - type: translate
+        prompt_en: Please open the gate.
+        answer_tl: Pakibuksan po ang gate.
+        extra_words: [pinto, isara, bukas]
+      - type: fill_blank
+        sentence: "Madilim sa labas kaya ___ mo ang ilaw."
+        translation: "It is dark outside so switch on the light."
+        answer: buksan
+        options: [buksan, patayin, isara]
+      - type: translate
+        prompt_tl: Huwag mong kalimutang i-lock ang pinto mamaya.
+        answer_en: Do not forget to lock the door later.
+        extra_words: [gate, open, tomorrow]
+      - type: listen
+        audio: pakibuksan_po_ang_gate
+        answer_tl: Pakibuksan po ang gate
+        extra_words: [pinto, isara]
+      - type: choice
+        prompt: "Which says you are already outside the gate?"
+        answer: Nandito na ako sa labas
+        distractors:
+          - "Papunta pa lang ako diyan"
+          - "Malapit na akong makauwi"
+          - "Hindi pa ako makakauwi"
+      - type: translate
+        prompt_en: I got home late at night.
+        answer_tl: Gabi na ako nakauwi.
+        extra_words: [umaga, maaga, bukas]
+  - id: locking-up-5
+    title: Keeping things safe
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: itago, en: to put away }
+          - { tl: pitaka, en: wallet }
+          - { tl: magnanakaw, en: thief }
+          - { tl: aparador, en: cabinet }
+      - type: choice
+        prompt: "'Itago mo ang pitaka mo' means..."
+        answer: Put your wallet away
+        distractors:
+          - "Open your wallet now"
+          - "Hand me your wallet"
+          - "Leave your wallet here"
+        audio: itago_mo_ang_pitaka_mo
+        audio_text: Itago mo ang pitaka mo.
+      - type: translate
+        prompt_en: Do not leave your phone on the table.
+        answer_tl: Huwag mong iwan ang selpon sa mesa.
+        extra_words: [pitaka, bukas, bahay]
+      - type: fill_blank
+        sentence: "May ___ daw sa kabilang kalye kagabi."
+        translation: "They say there was a thief on the next street last night."
+        answer: magnanakaw
+        options: [magnanakaw, kapitbahay, bisita]
+      - type: translate
+        prompt_tl: Ingat ka sa gabi, madilim sa kanto.
+        answer_en: Be careful at night, it is dark at the corner.
+        extra_words: [bright, morning, street]
+      - type: listen
+        audio: huwag_mong_iwan_ang_selpon_sa_mesa
+        answer_tl: Huwag mong iwan ang selpon sa mesa
+        extra_words: [pitaka, bahay]
+      - type: choice
+        prompt: "Which reminds someone to lock up before sleeping?"
+        answer: Ikandado mo muna bago matulog
+        distractors:
+          - "Maligo ka muna bago matulog"
+          - "Kumain ka muna bago matulog"
+          - "Magbihis ka muna bago matulog"
+      - type: translate
+        prompt_en: Keep the money in the cabinet.
+        answer_tl: Itago mo ang pera sa aparador.
+        extra_words: [mesa, pitaka, bukas]
+  - id: locking-up-6
+    title: Away for a few days
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "You will be away for two days. Which do you ask the neighbor?"
+        answer: Pakitingin po ang bahay namin paminsan-minsan
+        distractors:
+          - "Pakilinis po ang bahay namin paminsan-minsan"
+          - "Pakibuksan po ang bahay namin paminsan-minsan"
+          - "Pakigamit po ang bahay namin paminsan-minsan"
+        audio: pakitingin_po_ang_bahay_namin_paminsan_minsan
+        audio_text: Pakitingin po ang bahay namin paminsan-minsan.
+      - type: match
+        pairs:
+          - { tl: umalis, en: to leave }
+          - { tl: bumalik, en: to come back }
+          - { tl: siguraduhin, en: to make sure }
+          - { tl: ligtas, en: safe }
+      - type: translate
+        prompt_en: Make sure the gate is locked.
+        answer_tl: Siguraduhin mong nakakandado ang gate.
+        extra_words: [pinto, bukas, susi]
+      - type: fill_blank
+        sentence: "___ kami sa Martes ng gabi."
+        translation: "We will come back on Tuesday night."
+        answer: Babalik
+        options: [Babalik, Aalis, Matutulog]
+      - type: translate
+        prompt_tl: May dalawang susi lang kami.
+        answer_en: We only have two keys.
+        extra_words: [three, doors, one]
+      - type: listen
+        audio: siguraduhin_mong_nakakandado_ang_gate
+        answer_tl: Siguraduhin mong nakakandado ang gate
+        extra_words: [pinto, susi]
+      - type: choice
+        prompt: "Which says the house was all right while you were away?"
+        answer: Ayos lang ang bahay habang wala kami
+        distractors:
+          - "Magulo ang bahay habang wala kami"
+          - "Bukas ang bahay habang wala kami"
+          - "Madilim ang bahay habang wala kami"
+      - type: translate
+        prompt_en: Thank you for watching over it.
+        answer_tl: Salamat po sa pagbantay ninyo.
+        extra_words: [bukas, susi, gate]

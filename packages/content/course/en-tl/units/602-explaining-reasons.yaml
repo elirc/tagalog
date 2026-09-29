@@ -1,0 +1,416 @@
+id: explaining-reasons
+title: Explaining reasons
+section: fluency
+description: Link cause and result with kasi, dahil, kaya, para and upang, and justify a choice.
+tip: >-
+  "Kasi" and "dahil" introduce a cause, while "kaya" introduces a result.
+  "Para" and the more formal "upang" can introduce a purpose. "Kasi" commonly
+  begins answers and conversational sentences; "dahil" is more flexible in
+  formal writing.
+lessons:
+  - id: explaining-reasons-1
+    title: Kasi at dahil
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: kasi, en: because (casual) }
+          - { tl: dahil, en: because (neutral) }
+          - { tl: dahilan, en: reason }
+      - type: choice
+        prompt: "Which pair is interchangeable in meaning?"
+        answer: kasi / dahil
+        distractors: [kasi / kaya, dahil / para, kaya / upang]
+        audio: kasi_dahil
+        audio_text: kasi, dahil
+        hint: '"kasi" is chattier; "dahil" fits writing and formal speech.'
+      - type: translate
+        prompt_tl: Hindi ako pumasok kasi may lagnat ako.
+        answer_en: I didn't go in because I had a fever.
+        accept: ["I didn't come in because I had a fever", "I did not go to work because I had a fever"]
+        extra_words: [tomorrow, happy, market]
+        audio: hindi_ako_pumasok_kasi_may_lagnat_ako
+      - type: fill_blank
+        sentence: "Nahuli ako ___ sa trapik."
+        translation: "I was late because of the traffic."
+        answer: dahil
+        options: [dahil, kaya, para]
+        hint: '"dahil sa" + noun = because of that thing.'
+      - type: translate
+        prompt_en: We stayed home because it was raining.
+        answer_tl: Nanatili kami sa bahay kasi umuulan.
+        accept: ["Nanatili kami sa bahay dahil umuulan"]
+        extra_words: [lumabas, mainit, bukas]
+      - type: listen
+        audio: hindi_ako_pumasok_kasi_may_lagnat_ako
+        answer_tl: Hindi ako pumasok kasi may lagnat ako
+        extra_words: [dahil, trapik]
+      - type: choice
+        prompt: "'Ano ang dahilan?' asks for..."
+        answer: The reason
+        distractors: [The result, The time, The price]
+        audio: ano_ang_dahilan
+        audio_text: Ano ang dahilan?
+      - type: fill_blank
+        sentence: "May ___ siya kung bakit siya umalis nang maaga."
+        translation: "He has a reason why he left early."
+        answer: dahilan
+        options: [dahilan, tanong, kaibigan]
+        grading: { ng_nang: true }
+  - id: explaining-reasons-2
+    title: Kaya
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Kaya' between two clauses means..."
+        answer: so / that's why
+        distractors: [because, although, if]
+        audio: kaya
+        audio_text: kaya
+      - type: match
+        pairs:
+          - { tl: kaya, en: so / that's why }
+          - { tl: kaya pala, en: "ah, that explains it" }
+          - { tl: bunga, en: result }
+      - type: translate
+        prompt_en: It rained, so the game was cancelled.
+        answer_tl: Umulan kaya kinansela ang laro.
+        extra_words: [dahil, bukas, nanalo]
+      - type: choice
+        prompt: "Someone explains the blackout. You realize why the lights are off:"
+        answer: Ah, kaya pala!
+        distractors: [Bakit naman?, Sang-ayon ako., Hindi ko alam iyan.]
+        audio: ah_kaya_pala
+        audio_text: Ah, kaya pala!
+        hint: '"pala" marks new information you just fitted into place.'
+      - type: fill_blank
+        sentence: "Walang kuryente, ___ maaga kaming natulog."
+        translation: "There was no electricity, so we slept early."
+        answer: kaya
+        options: [kaya, kasi, kung]
+      - type: translate
+        prompt_tl: Mahal ang bigas ngayon, kaya nagtitipid ang mga pamilya.
+        answer_en: Rice is expensive now, so families are cutting back.
+        accept: ["Rice is expensive these days, so families are economizing"]
+        extra_words: [cheap, laughing, forgot]
+        audio: mahal_ang_bigas_ngayon_kaya_nagtitipid
+      - type: listen
+        audio: ah_kaya_pala
+        answer_tl: Ah, kaya pala
+        accept: ["Ah kaya pala"]
+        extra_words: [kasi, dahil]
+      - type: fill_blank
+        sentence: "Iyon ang ___ ng pagkakamali namin."
+        translation: "That was the result of our mistake."
+        answer: bunga
+        options: [bunga, dahilan, tanong]
+        grading: { ng_nang: true }
+  - id: explaining-reasons-3
+    title: Sanhi at bunga
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: sanhi, en: cause }
+          - { tl: bunga, en: consequence }
+          - { tl: dahil dito, en: because of this }
+      - type: choice
+        prompt: "Which sentence puts the cause FIRST?"
+        answer: Nasira ang tulay kaya hindi kami nakadaan.
+        distractors:
+          - Hindi kami nakadaan kaya nasira ang tulay.
+          - Kaya nasira ang tulay hindi kami nakadaan.
+          - Hindi kami nakadaan nasira ang tulay kasi.
+        audio: nasira_ang_tulay_kaya_hindi_kami_nakadaan
+        audio_text: Nasira ang tulay kaya hindi kami nakadaan.
+        hint: cause + kaya + result. Reverse it and you flip the meaning.
+      - type: translate
+        prompt_tl: Ang sanhi ng sunog ay sirang kable.
+        answer_en: The cause of the fire was a broken cable.
+        accept: ["The cause of the fire was a faulty wire"]
+        extra_words: [result, water, house]
+        audio: ang_sanhi_ng_sunog_ay_sirang_kable
+        grading: { ng_nang: true }
+      - type: fill_blank
+        sentence: "Dahil ___, kailangan nating baguhin ang plano."
+        translation: "Because of this, we need to change the plan."
+        answer: dito
+        options: [dito, doon, diyan]
+      - type: translate
+        prompt_en: What caused the delay?
+        answer_tl: Ano ang naging sanhi ng pagkaantala?
+        accept: ["Ano ang sanhi ng pagkaantala?"]
+        extra_words: [bunga, saan, bukas]
+        grading: { ng_nang: true }
+      - type: listen
+        audio: nasira_ang_tulay_kaya_hindi_kami_nakadaan
+        answer_tl: Nasira ang tulay kaya hindi kami nakadaan
+        extra_words: [sanhi, bunga]
+      - type: choice
+        prompt: "'Bunga ng pagod' means..."
+        answer: A result of exhaustion
+        distractors: [A cause of exhaustion, A cure for exhaustion, A kind of fruit dish]
+        audio: bunga_ng_pagod
+        audio_text: bunga ng pagod
+        hint: bunga literally means fruit — the fruit of something.
+      - type: fill_blank
+        sentence: "Ang kakulangan sa tulog ang ___ ng sakit ng ulo ko."
+        translation: "Lack of sleep is the cause of my headache."
+        answer: sanhi
+        options: [sanhi, bunga, dahil]
+  - id: explaining-reasons-4
+    title: Para at upang
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Para' before a verb expresses..."
+        answer: purpose — in order to
+        distractors: [cause — because, time — when, contrast — but]
+        audio: para
+        audio_text: para
+      - type: match
+        pairs:
+          - { tl: para, en: in order to (casual) }
+          - { tl: upang, en: in order to (formal) }
+          - { tl: layunin, en: goal / purpose }
+      - type: translate
+        prompt_tl: Maaga akong gumising para hindi ako mahuli.
+        answer_en: I woke up early so I wouldn't be late.
+        accept: ["I got up early so that I wouldn't be late"]
+        extra_words: [because, angry, market]
+        audio: maaga_akong_gumising_para_hindi_ako_mahuli
+      - type: fill_blank
+        sentence: "Nag-ipon kami ___ makabili ng bahay."
+        translation: "We saved up in order to buy a house."
+        answer: para
+        options: [para, kaya, kasi]
+        grading: { ng_nang: true }
+      - type: translate
+        prompt_en: The law was made in order to protect workers.
+        answer_tl: Ginawa ang batas upang protektahan ang mga manggagawa.
+        extra_words: [para, kasi, kahapon]
+        hint: '"upang" is the formal twin of "para" — news and laws use it.'
+      - type: listen
+        audio: maaga_akong_gumising_para_hindi_ako_mahuli
+        answer_tl: Maaga akong gumising para hindi ako mahuli
+        extra_words: [upang, layunin]
+      - type: choice
+        prompt: "Which sentence states a PURPOSE, not a cause?"
+        answer: Nag-aaral ako ng Tagalog para makausap ang lola ko.
+        distractors:
+          - Nag-aaral ako ng Tagalog kasi Pilipina ang lola ko.
+          - Pilipina ang lola ko kaya nag-aaral ako ng Tagalog.
+          - Nag-aral ako ng Tagalog dahil sa lola ko.
+        audio: nag_aaral_ako_ng_tagalog_para_makausap_ang_lola_ko
+        audio_text: Nag-aaral ako ng Tagalog para makausap ang lola ko.
+      - type: fill_blank
+        sentence: "Ano ba ang ___ ng pulong na ito?"
+        translation: "What is the purpose of this meeting?"
+        answer: layunin
+        options: [layunin, dahilan, bunga]
+        audio: ano_ba_ang_layunin_ng_pulong_na_ito
+  - id: explaining-reasons-5
+    title: Pagbibigay-katwiran
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: katwiran, en: reasoning / justification }
+          - { tl: pasensya na, en: sorry / bear with me }
+          - { tl: kailangan, en: needed }
+      - type: choice
+        prompt: "You must justify skipping a party. Which is the smoothest excuse?"
+        answer: Pasensya na, may lakad kami ng pamilya sa araw na iyon.
+        distractors:
+          - Ayoko lang pumunta.
+          - Wala akong dahilan.
+          - Bakit ba kasi ngayon pa?
+        audio: pasensya_na_may_lakad_kami_ng_pamilya_sa
+        audio_text: Pasensya na, may lakad kami ng pamilya sa araw na iyon.
+      - type: translate
+        prompt_en: I chose this one because it's cheaper and closer.
+        answer_tl: Pinili ko ito kasi mas mura at mas malapit.
+        extra_words: [mahal, malayo, bukas]
+      - type: fill_blank
+        sentence: "May ___ naman ako kung bakit ko ginawa iyon."
+        translation: "I do have my reasoning for why I did that."
+        answer: katwiran
+        options: [katwiran, layunin, bunga]
+      - type: translate
+        prompt_tl: Kailangan kong umuwi nang maaga dahil mag-isa lang ang nanay ko.
+        answer_en: I need to go home early because my mother is alone.
+        accept: ["I have to go home early because my mom is by herself"]
+        extra_words: [late, brother, happy]
+        audio: kailangan_kong_umuwi_nang_maaga
+        grading: { ng_nang: true }
+      - type: listen
+        audio: pasensya_na_may_lakad_kami_ng_pamilya
+        answer_tl: Pasensya na, may lakad kami ng pamilya
+        accept: ["Pasensya na may lakad kami ng pamilya"]
+        extra_words: [katwiran, araw]
+        grading: { ng_nang: true }
+      - type: choice
+        prompt: "'Wala akong choice' in Taglish means..."
+        answer: I had no choice
+        distractors: [I made a choice, I don't want to choose, I chose wrong]
+        audio: wala_akong_choice
+        audio_text: Wala akong choice.
+      - type: fill_blank
+        sentence: "___ ko lang naman ang mabuti para sa lahat."
+        translation: "I only wanted what's good for everyone."
+        answer: Gusto
+        options: [Gusto, Ayaw, Alam]
+  - id: explaining-reasons-6
+    title: Dahil kaya
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "Which version states the cause and then the result most directly?"
+        answer: Late na ako kaya nagmadali ako.
+        distractors:
+          - Dahil nagmadali ako kaya late ako.
+          - Nagmadali ako kasi kaya late ako.
+          - Kaya late ako nagmadali ako dahil.
+        audio: late_na_ako_kaya_nagmadali_ako
+        audio_text: Late na ako kaya nagmadali ako.
+      - type: match
+        pairs:
+          - { tl: dahil sa, en: because of (a noun) }
+          - { tl: dahil, en: because (a clause) }
+          - { tl: kung kaya't, en: and thus (formal) }
+      - type: translate
+        prompt_tl: Dahil sa bagyo, kinansela ang lahat ng biyahe.
+        answer_en: Because of the storm, all the trips were cancelled.
+        accept: ["Due to the storm, all trips were cancelled"]
+        extra_words: [sunny, arrived, later]
+        audio: dahil_sa_bagyo_kinansela_ang_lahat_ng_biyahe
+        grading: { ng_nang: true }
+      - type: fill_blank
+        sentence: "Dahil ___ init, hindi kami naglakad."
+        translation: "Because of the heat, we didn't walk."
+        answer: sa
+        options: [sa, ng, ang]
+        hint: '"dahil sa" takes a noun; plain "dahil" takes a whole clause.'
+      - type: translate
+        prompt_en: The road was closed, and thus we took another route.
+        answer_tl: Sarado ang daan, kung kaya't ibang ruta ang dinaanan namin.
+        extra_words: [bukas, mabilis, kasi]
+      - type: listen
+        audio: dahil_sa_bagyo_kinansela_ang_lahat_ng_biyahe
+        answer_tl: Dahil sa bagyo, kinansela ang lahat ng biyahe
+        accept: ["Dahil sa bagyo kinansela ang lahat ng biyahe"]
+        extra_words: [kaya, sanhi]
+        grading: { ng_nang: true }
+      - type: choice
+        prompt: "Which uses 'dahil' correctly with a full clause?"
+        answer: Umalis siya dahil tinawag siya ng boss.
+        distractors:
+          - Umalis siya dahil sa tinawag siya ng boss.
+          - Umalis siya kaya tinawag ng boss.
+          - Dahil sa umalis siya tinawag siya.
+        audio: umalis_siya_dahil_tinawag_siya_ng_boss
+        audio_text: Umalis siya dahil tinawag siya ng boss.
+      - type: fill_blank
+        sentence: "Masipag siya, ___ mabilis siyang na-promote."
+        translation: "She's hardworking, so she got promoted quickly."
+        answer: kaya
+        options: [kaya, kasi, para]
+  - id: explaining-reasons-7
+    title: Bakit ganoon?
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: bakit kaya, en: I wonder why }
+          - { tl: kung bakit, en: the reason why }
+          - { tl: ganoon, en: like that }
+      - type: choice
+        prompt: "'Bakit kaya siya umalis?' is..."
+        answer: I wonder why he left
+        distractors: [Why did he leave? (direct question), He left because of that, Where did he go?]
+        audio: bakit_kaya_siya_umalis
+        audio_text: Bakit kaya siya umalis?
+        hint: '"kaya" after a question word turns it into wondering aloud.'
+      - type: translate
+        prompt_en: I don't know why it happened.
+        answer_tl: Hindi ko alam kung bakit iyon nangyari.
+        extra_words: [saan, kailan, bukas]
+      - type: fill_blank
+        sentence: "Hindi ko maintindihan kung ___ siya nagalit."
+        translation: "I don't understand why he got angry."
+        answer: bakit
+        options: [bakit, saan, sino]
+      - type: translate
+        prompt_tl: Ganoon talaga dito — walang paliwanag, basta ganoon.
+        answer_en: That's just how it is here — no explanation, it just is.
+        accept: ["That's really how it is here, no explanation, that's just it"]
+        extra_words: [always, question, tomorrow]
+        audio: ganoon_talaga_dito
+      - type: listen
+        audio: bakit_kaya_siya_umalis
+        answer_tl: Bakit kaya siya umalis
+        extra_words: [ganoon, alam]
+      - type: choice
+        prompt: "'Basta' as a reason means..."
+        answer: Just because — no further explanation
+        distractors: [Because of the rain, In order to, Since yesterday]
+        audio: basta
+        audio_text: Basta.
+      - type: fill_blank
+        sentence: "___ mo ba sa akin kung bakit?"
+        translation: "Can you explain to me why?"
+        answer: Maipapaliwanag
+        options: [Maipapaliwanag, Matatanong, Makikita]
+        audio: maipapaliwanag_mo_ba_sa_akin_kung_bakit
+  - id: explaining-reasons-8
+    title: Buong paliwanag
+    xp: 15
+    exercises:
+      - type: choice
+        prompt: "Which fully explains a decision: reason, result and purpose?"
+        answer: Mahal ang upa kaya lumipat kami para makaipon.
+        distractors:
+          - Lumipat kami kahapon.
+          - Mahal ang upa dito.
+          - Gusto naming makaipon.
+        audio: mahal_ang_upa_kaya_lumipat_kami_para_makaipon
+        audio_text: Mahal ang upa kaya lumipat kami para makaipon.
+      - type: match
+        pairs:
+          - { tl: paliwanag, en: explanation }
+          - { tl: dahilan, en: reason }
+          - { tl: layunin, en: purpose }
+      - type: translate
+        prompt_tl: Umalis ako sa trabaho dahil sa stress, kaya ngayon nagpapahinga muna ako.
+        answer_en: I left the job because of stress, so right now I'm resting first.
+        accept: ["I quit my job because of stress, so for now I'm resting"]
+        extra_words: [money, laughed, arrived]
+        audio: umalis_ako_sa_trabaho_dahil_sa_stress
+      - type: fill_blank
+        sentence: "Nag-aral siya nang mabuti ___ makapasa sa pagsusulit."
+        translation: "She studied hard in order to pass the exam."
+        answer: para
+        options: [para, kaya, kasi]
+        grading: { ng_nang: true }
+      - type: translate
+        prompt_en: There's no signal here, that's why my message didn't send.
+        answer_tl: Walang signal dito, kaya hindi napadala ang mensahe ko.
+        extra_words: [dahil, mabilis, bukas]
+      - type: listen
+        audio: mahal_ang_upa_kaya_lumipat_kami_para_makaipon
+        answer_tl: Mahal ang upa kaya lumipat kami para makaipon
+        extra_words: [dahil, upang]
+      - type: choice
+        prompt: "Your boss asks for the reason. The most complete answer is:"
+        answer: Nagkaproblema sa supplier, kaya naantala ang delivery.
+        distractors:
+          - Naantala po.
+          - Basta, naantala.
+          - Bukas na lang po.
+        audio: nagkaproblema_sa_supplier_kaya_naantala_ang_delivery
+        audio_text: Nagkaproblema sa supplier, kaya naantala ang delivery.
+      - type: fill_blank
+        sentence: "Ganito ang buong ___: umulan, bumaha, at hindi kami nakalabas."
+        translation: "Here is the explanation: it rained, it flooded, and we could not get out."
+        answer: paliwanag
+        options: [paliwanag, kuwento, tanong]

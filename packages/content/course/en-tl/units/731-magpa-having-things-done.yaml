@@ -1,0 +1,309 @@
+id: magpa-having-things-done
+title: magpa- and having things done
+section: mastery
+description: >-
+  Use magpa-, pa- and ipa- to say that you had someone else do something, and
+  keep the causer and the doer straight.
+tip: >-
+  Magpa- makes the subject the one who causes an action rather than the one who
+  performs it: "Nagpagupit ako" is I got a haircut, not I cut hair. The doer, if
+  you name it, takes "sa" or "ng": "Nagpaayos ako ng gripo sa tubero." When the
+  thing acted on is the topic you switch to ipa- or pa- -in: "Ipinaayos ko ang
+  gripo." Learners often say "Nagupit ako" for a haircut, which sounds like you
+  did the cutting yourself.
+lessons:
+  - id: magpa-having-things-done-1
+    title: Getting something done
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: magpagupit, en: to get a haircut }
+          - { tl: magpaayos, en: to have something fixed }
+          - { tl: magpaluto, en: to have someone cook }
+          - { tl: magpalinis, en: to have something cleaned }
+      - type: choice
+        prompt: "'Nagpagupit ako kahapon' means..."
+        answer: I had my hair cut yesterday
+        distractors: [I cut someone's hair yesterday, I bought scissors yesterday, I grew my hair out]
+        audio: nagpagupit_ako_kahapon
+        audio_text: Nagpagupit ako kahapon.
+      - type: choice
+        prompt: "In a magpa- sentence, the subject is..."
+        answer: The one who causes the action, not the one who does it
+        distractors: [The one who performs the action, The thing acted on, The place]
+        hint: "The barber cuts; you only cause the cutting."
+      - type: translate
+        prompt_tl: Nagpaayos ako ng aircon dahil hindi na lumalamig.
+        answer_en: I had the air conditioner fixed because it stopped cooling.
+        accept: ["I got the aircon repaired because it was not cooling anymore"]
+        extra_words: [sold, heater, tomorrow, cleaned]
+        audio: nagpaayos_ako_ng_aircon
+        grading: { ng_nang: true }
+      - type: fill_blank
+        sentence: "___ kami ng lechon para sa handaan."
+        translation: "We had lechon made for the party."
+        answer: Nagpaluto
+        options: [Nagpaluto, Nagluto, Niluto]
+        grading: { ng_nang: true }
+      - type: translate
+        prompt_en: I will have the car washed this afternoon.
+        answer_tl: Magpapahugas ako ng kotse mamayang hapon.
+        extra_words: [naghugas, bisikleta, kahapon]
+        grading: { ng_nang: true }
+      - type: listen
+        audio: nagpagupit_ako_kahapon
+        answer_tl: Nagpagupit ako kahapon
+        extra_words: [nagupit, buhok, siya]
+      - type: choice
+        prompt: "Which sentence says you did the cooking yourself?"
+        answer: Nagluto ako ng hapunan.
+        distractors:
+          - "Nagpaluto ako ng hapunan."
+          - "Ipinaluto ko ang hapunan."
+          - "Pinaluto ko siya ng hapunan."
+  - id: magpa-having-things-done-2
+    title: Naming the doer
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "In 'Nagpaayos ako ng gripo sa tubero', who does the fixing?"
+        answer: The plumber
+        distractors: [The speaker, The tap, Nobody]
+        audio: nagpaayos_ako_ng_gripo_sa_tubero
+        audio_text: Nagpaayos ako ng gripo sa tubero.
+      - type: match
+        pairs:
+          - { tl: sa tubero, en: by the plumber }
+          - { tl: sa karpintero, en: by the carpenter }
+          - { tl: sa mananahi, en: by the seamstress }
+          - { tl: sa kapatid ko, en: by my sibling }
+      - type: fill_blank
+        sentence: "Nagpatahi ako ng barong ___ mananahi sa kanto."
+        translation: "I had a barong sewn by the tailor at the corner."
+        answer: sa
+        options: [sa, ng, ang]
+        grading: { ng_nang: true }
+      - type: translate
+        prompt_en: She had the shelves built by a carpenter.
+        answer_tl: Nagpagawa siya ng istante sa karpintero.
+        extra_words: [nagbili, mesa, bukas]
+        grading: { ng_nang: true }
+      - type: choice
+        prompt: "'Pinaluto ko siya ng adobo' means..."
+        answer: I had her cook adobo
+        distractors: [I cooked adobo for her, She cooked adobo for herself, I taught her adobo]
+        hint: "pa- -in makes the doer the topic."
+      - type: translate
+        prompt_tl: Pinasundo ko ang anak ko sa kapatid ko dahil umuulan.
+        answer_en: I had my sibling pick up my child because it was raining.
+        accept: ["I asked my sibling to fetch my child since it was raining"]
+        extra_words: [drove, sunny, refused, tomorrow]
+        audio: pinasundo_ko_ang_anak_ko
+      - type: listen
+        audio: nagpaayos_ako_ng_gripo_sa_tubero
+        answer_tl: Nagpaayos ako ng gripo sa tubero
+        grading: { ng_nang: true }
+        extra_words: [nagpaluto, bahay, kahapon]
+      - type: fill_blank
+        sentence: "___ ko ang bata ng gamot dahil nilalagnat siya."
+        translation: "I had the child take medicine because he had a fever."
+        answer: Pinainom
+        options: [Pinainom, Uminom, Ininom]
+        grading: { ng_nang: true }
+  - id: magpa-having-things-done-3
+    title: ipa- for the thing
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: ipagawa, en: to have (it) made }
+          - { tl: ipaayos, en: to have (it) fixed }
+          - { tl: ipalinis, en: to have (it) cleaned }
+          - { tl: ipasulat, en: to have (it) written }
+      - type: choice
+        prompt: "'Ipinaayos ko ang sapatos' puts the spotlight on..."
+        answer: The shoes
+        distractors: [The shoemaker, The speaker, The price]
+      - type: fill_blank
+        sentence: "___ ko ang lumang relo sa relohero sa palengke."
+        translation: "I had the old watch repaired by the watchmaker at the market."
+        answer: Ipinaayos
+        options: [Ipinaayos, Nagpaayos, Inayos]
+      - type: translate
+        prompt_en: We had the roof repaired before the rainy season.
+        answer_tl: Ipinaayos namin ang bubong bago ang tag-ulan.
+        extra_words: [ipinagawa, sahig, bukas]
+        grading: { hyphens: true }
+      - type: choice
+        prompt: "Which pair is the closest in meaning?"
+        answer: "Nagpaayos ako ng bubong / Ipinaayos ko ang bubong"
+        distractors:
+          - "Nagpaayos ako ng bubong / Inayos ko ang bubong"
+          - "Ipinaayos ko ang bubong / Umayos ako ng bubong"
+          - "Nagpaayos ako ng bubong / Naayos ang bubong"
+        hint: The two differ in focus, not in who does the work.
+      - type: translate
+        prompt_tl: Ipinasulat niya sa kalihim ang mga imbitasyon para sa kasal.
+        answer_en: She had the secretary write the invitations for the wedding.
+        accept: ["He had the invitations for the wedding written by the secretary"]
+        extra_words: [printed, birthday, refused, quickly]
+        audio: ipinasulat_niya_sa_kalihim_ang_mga_imbitasyon_para
+      - type: listen
+        audio: ipinasulat_niya_sa_kalihim
+        answer_tl: Ipinasulat niya sa kalihim
+        extra_words: [ipinaayos, sulat, kasal]
+      - type: fill_blank
+        sentence: "___ ko na lang ang damit sa labandera."
+        translation: "I will just have the clothes washed by the laundrywoman."
+        answer: Ipalalaba
+        options: [Ipalalaba, Nilabhan, Naglaba]
+  - id: magpa-having-things-done-4
+    title: Letting and allowing
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Pinayagan ko siyang umalis' means..."
+        answer: I let her leave
+        distractors: [I made her stay, I forced her to leave, I left with her]
+        audio: pinayagan_ko_siyang_umalis
+        audio_text: Pinayagan ko siyang umalis.
+      - type: match
+        pairs:
+          - { tl: pumayag, en: to agree }
+          - { tl: payagan, en: to allow (someone) }
+          - { tl: pabayaan, en: to leave alone }
+          - { tl: pahintulutan, en: to permit (formal) }
+      - type: fill_blank
+        sentence: "Huwag mo nang ___ ang bata, matutulog na siya."
+        translation: "Do not disturb the child anymore, he is about to sleep."
+        answer: gambalain
+        options: [gambalain, pabayaan, payagan]
+      - type: translate
+        prompt_en: My parents will not let me go out tonight.
+        answer_tl: Hindi ako papayagan ng magulang ko na lumabas ngayong gabi.
+        extra_words: [pumasok, umaga, gusto]
+        grading: { ng_nang: true }
+      - type: choice
+        prompt: "'Pabayaan mo na' is closest to..."
+        answer: Let it go
+        distractors: [Fix it now, Give it to me, Tell them about it]
+        audio: pabayaan_mo_na
+        audio_text: Pabayaan mo na.
+      - type: translate
+        prompt_tl: Pinabayaan niyang tumubo ang damo sa likod-bahay.
+        answer_en: He let the grass grow in the backyard.
+        accept: ["She allowed the grass to grow in the backyard"]
+        extra_words: [cut, garden, quickly, sold]
+        audio: pinabayaan_niyang_tumubo_ang_damo
+        grading: { hyphens: true }
+      - type: listen
+        audio: pabayaan_mo_na
+        answer_tl: Pabayaan mo na
+        extra_words: [payagan, siya, huwag]
+      - type: fill_blank
+        sentence: "___ mo ba akong sumama sa kanila?"
+        translation: "Will you let me go with them?"
+        answer: Papayagan
+        options: [Papayagan, Pumayag, Pinayagan]
+  - id: magpa-having-things-done-5
+    title: Causer and doer under pressure
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: Nagpakain ako ng bisita, en: I fed the guests }
+          - { tl: Kumain ang bisita, en: The guests ate }
+          - { tl: Pinakain ko ang bisita, en: I fed the guests (about them) }
+          - { tl: Ipinakain ko ang pansit, en: I served the pancit to be eaten }
+      - type: choice
+        prompt: "Which sentence says the speaker ate?"
+        answer: Kumain ako sa kanila.
+        distractors:
+          - "Nagpakain ako sa kanila."
+          - "Pinakain ko sila."
+          - "Ipinakain ko sa kanila ang ulam."
+      - type: fill_blank
+        sentence: "___ kami ng mga bata sa handaan kahapon."
+        translation: "We fed the children at the party yesterday."
+        answer: Nagpakain
+        options: [Nagpakain, Kumain, Kinain]
+        grading: { ng_nang: true }
+      - type: translate
+        prompt_en: The manager had us finish the report overnight.
+        answer_tl: Pinatapos sa amin ng manedyer ang ulat magdamag.
+        extra_words: [pinasimulan, bukas, hindi]
+        grading: { ng_nang: true }
+      - type: choice
+        prompt: "'Nagpaturo ako ng Tagalog' means..."
+        answer: I arranged for someone to teach me Tagalog
+        distractors: [I taught Tagalog, I learned Tagalog alone, I refused to study Tagalog]
+        hint: "Compare nagturo (taught) with nagpaturo (had someone teach)."
+      - type: translate
+        prompt_tl: Nagpaturo siya ng gitara sa pinsan niya tuwing Sabado.
+        answer_en: He had his cousin teach him guitar every Saturday.
+        accept: ["She got her cousin to teach her guitar on Saturdays"]
+        extra_words: [bought, piano, Sunday, refused]
+        audio: nagpaturo_siya_ng_gitara_sa_pinsan_niya_tuwing
+        grading: { ng_nang: true }
+      - type: listen
+        audio: nagpaturo_siya_ng_gitara
+        answer_tl: Nagpaturo siya ng gitara
+        grading: { ng_nang: true }
+        extra_words: [nagturo, pinsan, Sabado]
+      - type: fill_blank
+        sentence: "___ ko siya ng sulat para sa amo namin."
+        translation: "I had her write a letter for our boss."
+        answer: Pinasulat
+        options: [Pinasulat, Ipinasulat, Sumulat]
+        grading: { ng_nang: true }
+  - id: magpa-having-things-done-6
+    title: Arranging your week
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "You are at the salon and want a trim. Say:"
+        answer: Magpapagupit po ako nang kaunti.
+        distractors:
+          - "Gugupitin ko po kayo."
+          - "Nagupit po ako kanina."
+          - "Papuputulin ko po kayo."
+        audio: magpapagupit_po_ako_nang_kaunti
+        audio_text: Magpapagupit po ako nang kaunti.
+      - type: match
+        pairs:
+          - { tl: magpatingin sa doktor, en: to see a doctor }
+          - { tl: magpasuri, en: to get tested }
+          - { tl: magpareseta, en: to get a prescription }
+          - { tl: magpabakuna, en: to get vaccinated }
+      - type: translate
+        prompt_en: I will see a doctor on Monday because my cough will not go away.
+        answer_tl: Magpapatingin ako sa doktor sa Lunes dahil ayaw mawala ng ubo ko.
+        extra_words: [magpapagupit, Martes, masaya]
+        grading: { ng_nang: true }
+      - type: fill_blank
+        sentence: "___ muna ako ng dugo bago ang operasyon."
+        translation: "I will have my blood tested first before the operation."
+        answer: Magpapasuri
+        options: [Magpapasuri, Susuriin, Nagsuri]
+        grading: { ng_nang: true }
+      - type: translate
+        prompt_tl: Nagpabakuna kami ng buong pamilya noong nakaraang buwan.
+        answer_en: We had the whole family vaccinated last month.
+        accept: ["Our entire family got vaccinated last month"]
+        extra_words: [refused, next, cooked, sold]
+        audio: nagpabakuna_kami_ng_buong_pamilya
+        grading: { ng_nang: true }
+      - type: choice
+        prompt: "A friend says 'Nagpaluto ako para bukas.' They..."
+        answer: Arranged for food to be cooked for tomorrow
+        distractors: [Cooked everything themselves, Cancelled the party, Ate out last night]
+      - type: listen
+        audio: magpapagupit_po_ako_nang_kaunti
+        answer_tl: Magpapagupit po ako nang kaunti
+        extra_words: [magpapatingin, doktor, salamat]
+      - type: fill_blank
+        sentence: "Sino ang ___ mo ng bahay noong isang taon?"
+        translation: "Who did you have build the house last year?"
+        answer: pinagawa
+        options: [pinagawa, ginawa, gumawa]

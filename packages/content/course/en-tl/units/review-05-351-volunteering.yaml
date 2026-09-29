@@ -1,0 +1,413 @@
+# Generated from 351-volunteering.yaml. Review pass 5 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: volunteering-review-05
+title: Volunteering - Review 5
+section: people-and-work
+description: "Review volunteering. Recommended interval: two weeks later."
+tip: Answer from memory before using choices or hints. This production pass changes the exercise order between
+  reviews.
+lessons:
+  - id: volunteering-5-review-05
+    title: Regular service - Production
+    xp: 15
+    exercises:
+      - audio: nagtuturo_ako_ng_libre_tuwing_sabado
+        audio_text: Nagtuturo ako ng libre tuwing Sabado.
+        type: choice
+        prompt: "'Nagtuturo ako ng libre tuwing Sabado' means..."
+        answer: I teach for free every Saturday
+        distractors:
+          - I study every Saturday
+          - I get paid on Saturdays
+          - I rest every Saturday
+      - type: translate
+        prompt_en: We visit the elderly weekly.
+        answer_tl: Dinadalaw namin ang matatanda linggu-linggo.
+        extra_words:
+          - ayoko
+          - bukas
+          - bata
+      - type: fill_blank
+        sentence: Nagluluto kami ng pagkain para sa mga ___.
+        translation: We cook food for the children.
+        answer: bata
+        options:
+          - bata
+          - guro
+          - lider
+      - type: translate
+        prompt_tl: Kahit konti, malaking tulong na.
+        answer_en: Even a little is a big help.
+        extra_words:
+          - nothing
+          - money
+          - weekly
+      - audio: nagtuturo_ako_ng_libre_tuwing_sabado
+        type: listen
+        answer_tl: Nagtuturo ako ng libre tuwing Sabado
+        extra_words:
+          - Linggo
+          - wala
+      - audio: hindi_bayad_pero_masaya_ako
+        audio_text: Hindi bayad pero masaya ako.
+        type: choice
+        prompt: "'Hindi bayad pero masaya ako' means..."
+        answer: It's unpaid but I'm happy
+        distractors:
+          - It pays well and I'm happy
+          - It's unpaid and I'm tired
+          - It's paid but I'm sad
+      - type: translate
+        prompt_en: Anyone can join us.
+        answer_tl: Pwedeng sumali ang kahit sino.
+        extra_words:
+          - ayoko
+          - bukas
+          - bayad
+      - type: match
+        pairs:
+          - tl: linggu-linggo
+            en: weekly
+          - tl: paaralan
+            en: school
+          - tl: matatanda
+            en: the elderly
+          - tl: bata
+            en: child
+  - id: volunteering-6-review-05
+    title: Thanking volunteers - Production
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_en: We finished because of all of you.
+        answer_tl: Natapos namin ito dahil sa inyong lahat.
+        extra_words:
+          - ayoko
+          - bukas
+          - pera
+      - type: translate
+        prompt_tl: Sama-sama nating nagawa ito.
+        answer_en: We did this together.
+        extra_words:
+          - alone
+          - tomorrow
+          - paid
+      - type: fill_blank
+        sentence: Taos-___ po ang pasasalamat namin.
+        translation: Our thanks come from the heart.
+        answer: puso
+        options:
+          - puso
+          - kamay
+          - bahay
+      - audio: sama_sama_nating_nagawa_ito
+        type: listen
+        answer_tl: Sama-sama nating nagawa ito
+        extra_words:
+          - mag-isa
+          - bukas
+      - audio: sana_makasama_pa_kayo_sa_susunod
+        audio_text: Sana makasama pa kayo sa susunod.
+        type: choice
+        prompt: "'Sana makasama pa kayo sa susunod' means..."
+        answer: I hope you can join us again next time
+        distractors:
+          - I hope you rest next time
+          - I hope you pay next time
+          - I hope you lead next time
+      - type: translate
+        prompt_en: Rest well, you all deserve it.
+        answer_tl: Magpahinga kayo nang mabuti, karapat-dapat kayo.
+        extra_words:
+          - ayoko
+          - bukas
+          - donasyon
+      - audio: maraming_salamat_po_sa_oras_at_lakas_ninyo
+        audio_text: Maraming salamat po sa oras at lakas ninyo.
+        type: choice
+        prompt: Which thanks a group of volunteers?
+        answer: Maraming salamat po sa oras at lakas ninyo.
+        distractors:
+          - Kulang pa ang ginawa ninyo.
+          - Bayaran ninyo ang pagkain.
+          - Huwag na kayong bumalik.
+      - type: match
+        pairs:
+          - tl: pasasalamat
+            en: thanks
+          - tl: puso
+            en: heart
+          - tl: sama-sama
+            en: together
+          - tl: nagawa
+            en: accomplished
+  - id: volunteering-1-review-05
+    title: Offering help - Production
+    xp: 10
+    exercises:
+      - audio: tutulong_ako_sa_sabado
+        type: listen
+        answer_tl: Tutulong ako sa Sabado
+        extra_words:
+          - Linggo
+          - wala
+      - audio: ako_na_ang_bahala_diyan
+        audio_text: Ako na ang bahala diyan.
+        type: choice
+        prompt: Which offers help without being asked?
+        answer: Ako na ang bahala diyan
+        distractors:
+          - Ikaw na ang bahala diyan
+          - Wala akong oras diyan
+          - Bayaran mo muna ako
+      - type: translate
+        prompt_tl: Libre kami ngayong hapon.
+        answer_en: We're free this afternoon.
+        extra_words:
+          - busy
+          - tomorrow
+          - morning
+      - type: match
+        pairs:
+          - tl: bolunteer
+            en: volunteer
+          - tl: tumulong
+            en: to help
+          - tl: libre
+            en: free
+          - tl: oras
+            en: time
+      - audio: tutulong_ako_sa_sabado
+        audio_text: Tutulong ako sa Sabado.
+        type: choice
+        prompt: "'Tutulong ako sa Sabado' means..."
+        answer: I'll help on Saturday
+        distractors:
+          - I helped last Saturday
+          - I can't help on Saturday
+          - I'll be paid on Saturday
+      - audio: bayanihan
+        audio_text: Bayanihan.
+        type: choice
+        prompt: "'Bayanihan' refers to..."
+        answer: Neighbors working together without pay
+        distractors:
+          - A government office
+          - A paid job program
+          - A church service
+      - type: translate
+        prompt_tl: Bolunteer ako sa barangay.
+        answer_en: I'm a volunteer at the barangay.
+        extra_words:
+          - employee
+          - school
+          - tomorrow
+      - type: fill_blank
+        sentence: May ___ ako tuwing Linggo.
+        translation: I have time every Sunday.
+        answer: oras
+        options:
+          - oras
+          - pera
+          - trabaho
+  - id: volunteering-2-review-05
+    title: Relief drives - Production
+    xp: 10
+    exercises:
+      - audio: saan_po_pwedeng_magdala_ng_donasyon
+        audio_text: Saan po pwedeng magdala ng donasyon?
+        type: choice
+        prompt: Which asks where to drop off donations?
+        answer: Saan po pwedeng magdala ng donasyon?
+        distractors:
+          - Magkano po ang donasyon?
+          - Sino po ang biktima?
+          - Kailan po ang bagyo?
+      - type: translate
+        prompt_en: We'll deliver them tomorrow morning.
+        answer_tl: Ihahatid namin ito bukas ng umaga.
+        extra_words:
+          - kahapon
+          - ayoko
+          - donasyon
+      - type: match
+        pairs:
+          - tl: relief goods
+            en: relief goods
+          - tl: donasyon
+            en: donation
+          - tl: biktima
+            en: victim
+          - tl: bagyo
+            en: typhoon
+      - audio: nangangalap_kami_ng_donasyon
+        audio_text: Nangangalap kami ng donasyon.
+        type: choice
+        prompt: "'Nangangalap kami ng donasyon' means..."
+        answer: We're collecting donations
+        distractors:
+          - We're giving out donations
+          - We need donations ourselves
+          - We refused the donations
+      - type: translate
+        prompt_en: These are for the typhoon victims.
+        answer_tl: Para ito sa mga biktima ng bagyo.
+        extra_words:
+          - ayoko
+          - bukas
+          - pera
+      - type: fill_blank
+        sentence: Nagpa-pack kami ng ___ sa covered court.
+        translation: We're packing relief goods at the covered court.
+        answer: relief goods
+        options:
+          - relief goods
+          - donasyon
+          - bolunteer
+      - type: translate
+        prompt_tl: Kailangan ng tubig at bigas.
+        answer_en: Water and rice are needed.
+        extra_words:
+          - clothes
+          - money
+          - tomorrow
+      - audio: nangangalap_kami_ng_donasyon
+        type: listen
+        answer_tl: Nangangalap kami ng donasyon
+        extra_words:
+          - wala
+          - bukas
+  - id: volunteering-3-review-05
+    title: Organizing people - Production
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: We need ten more people.
+        answer_tl: Kailangan pa namin ng sampung tao.
+        extra_words:
+          - wala
+          - konti
+          - gawain
+      - type: match
+        pairs:
+          - tl: grupo
+            en: group
+          - tl: lider
+            en: leader
+          - tl: talaan
+            en: roster
+          - tl: gawain
+            en: task
+      - audio: sino_ang_lider_ng_grupo
+        audio_text: Sino ang lider ng grupo?
+        type: choice
+        prompt: "'Sino ang lider ng grupo?' means..."
+        answer: Who is the group leader?
+        distractors:
+          - Where is the group?
+          - How many in the group?
+          - When does the group meet?
+      - type: translate
+        prompt_en: Please sign the roster.
+        answer_tl: Pakipirma po ang talaan.
+        extra_words:
+          - ayoko
+          - bukas
+          - grupo
+      - type: fill_blank
+        sentence: Hatiin natin ang ___ sa tatlong grupo.
+        translation: Let's split the tasks into three groups.
+        answer: gawain
+        options:
+          - gawain
+          - donasyon
+          - oras
+      - type: translate
+        prompt_tl: Ikaw ang bahala sa pagkain.
+        answer_en: You take charge of the food.
+        extra_words:
+          - water
+          - later
+          - group
+      - audio: sino_ang_lider_ng_grupo
+        type: listen
+        answer_tl: Sino ang lider ng grupo
+        extra_words:
+          - saan
+          - kailan
+      - audio: magkita_tayo_dito_nang_alas_sais_ng_umaga
+        audio_text: Magkita tayo dito nang alas-sais ng umaga.
+        type: choice
+        prompt: Which assigns a meeting time?
+        answer: Magkita tayo dito nang alas-sais ng umaga
+        distractors:
+          - Wala tayong tagpuan
+          - Bahala na kung kailan
+          - Huwag na tayong magkita
+  - id: volunteering-4-review-05
+    title: On the ground - Production
+    xp: 15
+    exercises:
+      - type: match
+        pairs:
+          - tl: mag-ayos
+            en: to arrange
+          - tl: magbuhat
+            en: to carry
+          - tl: magbigay
+            en: to give out
+          - tl: pila
+            en: line
+      - audio: ayusin_natin_ang_pila
+        audio_text: Ayusin natin ang pila.
+        type: choice
+        prompt: "'Ayusin natin ang pila' means..."
+        answer: Let's straighten out the line
+        distractors:
+          - Let's stop the line
+          - Let's count the line
+          - Let's leave the line
+      - type: translate
+        prompt_en: One pack per family, please.
+        answer_tl: Isang pakete po kada pamilya.
+        extra_words:
+          - dalawa
+          - ayoko
+          - pila
+      - type: fill_blank
+        sentence: Tulungan mo akong ___ ng mga sako.
+        translation: Help me carry the sacks.
+        answer: magbuhat
+        options:
+          - magbuhat
+          - magbilang
+          - magbayad
+      - type: translate
+        prompt_tl: Marami pang naghihintay sa labas.
+        answer_en: Many more are waiting outside.
+        extra_words:
+          - few
+          - inside
+          - finished
+      - audio: isang_pakete_po_kada_pamilya
+        type: listen
+        answer_tl: Isang pakete po kada pamilya
+        extra_words:
+          - dalawa
+          - bukas
+      - audio: dahan_dahan_lang_po_may_para_sa_lahat
+        audio_text: Dahan-dahan lang po, may para sa lahat.
+        type: choice
+        prompt: Which keeps order kindly?
+        answer: Dahan-dahan lang po, may para sa lahat.
+        distractors:
+          - Magsiksikan na po kayo.
+          - Ubos na po, umuwi na kayo.
+          - Bayaran po ninyo ito.
+      - type: translate
+        prompt_en: Give the elderly priority.
+        answer_tl: Unahin natin ang matatanda.
+        extra_words:
+          - ayoko
+          - bukas
+          - pila

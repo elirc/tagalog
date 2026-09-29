@@ -1,0 +1,405 @@
+# Generated from 157-first-aid.yaml. Review pass 9 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: first-aid-review-09
+title: First aid - Review 9
+section: everyday
+description: "Review first aid. Recommended interval: at the mastery checkpoint."
+tip: Answer from memory before using choices or hints. This mastery check pass changes the exercise order
+  between reviews.
+lessons:
+  - id: first-aid-2-review-09
+    title: Calling for help - Mastery check
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Tulong, may naaksidente dito.
+        answer_en: Help, someone had an accident here.
+        extra_words:
+          - nobody
+          - tomorrow
+          - fine
+      - type: translate
+        prompt_en: Where is the nearest hospital?
+        answer_tl: Nasaan ang pinakamalapit na ospital?
+        extra_words:
+          - botika
+          - malayo
+          - bukas
+      - type: fill_blank
+        sentence: ___ na ng tulong, mabilis!
+        translation: Get help now, quickly!
+        answer: Humingi
+        options:
+          - Humingi
+          - Maghintay
+          - Matulog
+      - audio: huminahon_ka_nandito_ako
+        audio_text: Huminahon ka, nandito ako.
+        type: choice
+        prompt: How do you tell someone to stay calm?
+        answer: Huminahon ka, nandito ako
+        distractors:
+          - Takbo ka na
+          - Huwag kang lalapit
+          - Wala akong pakialam
+      - audio: tumawag_ka_ng_tulong
+        type: listen
+        answer_tl: Tumawag ka ng tulong
+        extra_words:
+          - ambulansya
+          - ospital
+      - type: translate
+        prompt_tl: Sabihin mo ang eksaktong lugar sa telepono.
+        answer_en: Say the exact location on the phone.
+        extra_words:
+          - name
+          - later
+          - hospital
+      - type: match
+        pairs:
+          - tl: tulong
+            en: help
+          - tl: ambulansya
+            en: ambulance
+          - tl: emergency
+            en: emergency
+          - tl: barangay
+            en: barangay office
+      - audio: tumawag_ka_ng_ambulansya
+        audio_text: Tumawag ka ng ambulansya.
+        type: choice
+        prompt: "'Tumawag ka ng ambulansya' means..."
+        answer: Call an ambulance
+        distractors:
+          - Drive to the hospital
+          - Call the police
+          - Wait a moment
+  - id: first-aid-1-review-09
+    title: Injuries - Mastery check
+    xp: 10
+    exercises:
+      - audio: may_sugat_ako_sa_kamay
+        audio_text: May sugat ako sa kamay.
+        type: choice
+        prompt: "'May sugat ako sa kamay' means..."
+        answer: I have a cut on my hand
+        distractors:
+          - I burned my hand
+          - I sprained my ankle
+          - My hand is fine
+      - audio: paso
+        audio_text: Paso.
+        type: choice
+        prompt: "'Paso' means..."
+        answer: A burn
+        distractors:
+          - A sprain
+          - A bruise
+          - A cough
+      - type: translate
+        prompt_tl: Napilay ang paa ko.
+        answer_en: I sprained my foot.
+        extra_words:
+          - hand
+          - burned
+          - fine
+      - type: fill_blank
+        sentence: May ___ sa braso niya.
+        translation: There's a bruise on his arm.
+        answer: pasa
+        options:
+          - pasa
+          - gamot
+          - tubig
+      - audio: may_sugat_siya
+        type: listen
+        answer_tl: May sugat siya
+        extra_words:
+          - paso
+          - pilay
+      - audio: nadulas_ako
+        audio_text: Nadulas ako.
+        type: choice
+        prompt: "'Nadulas ako' means..."
+        answer: I slipped
+        distractors:
+          - I got burned
+          - I fainted
+          - I ran
+      - type: translate
+        prompt_en: He fell from the stairs.
+        answer_tl: Nahulog siya sa hagdan.
+        extra_words:
+          - tumakbo
+          - bahay
+          - wala
+      - type: match
+        pairs:
+          - tl: sugat
+            en: wound
+          - tl: paso
+            en: burn
+          - tl: pilay
+            en: sprain
+          - tl: pasa
+            en: bruise
+  - id: first-aid-6-review-09
+    title: Telling what happened - Mastery check
+    xp: 15
+    exercises:
+      - type: choice
+        prompt: How do you say you already went to the hospital?
+        answer: Nagpunta na ako sa ospital kanina
+        distractors:
+          - Hindi pa ako nagpapatingin
+          - Pupunta pa lang ako sa palengke
+          - Wala akong nangyaring aksidente
+      - type: translate
+        prompt_tl: Mag-ingat ka sa susunod, madulas ang sahig.
+        answer_en: Be careful next time, the floor is slippery.
+        extra_words:
+          - dry
+          - wound
+          - hospital
+      - type: translate
+        prompt_tl: Ano ang nangyari sa iyo?
+        answer_en: What happened to you?
+        extra_words:
+          - where
+          - when
+          - medicine
+      - audio: nadulas_ako_sa_banyo_kanina
+        audio_text: Nadulas ako sa banyo kanina.
+        type: choice
+        prompt: A friend says "Nadulas ako sa banyo kanina." He means...
+        answer: He slipped in the bathroom earlier
+        distractors:
+          - He burned his hand cooking
+          - He fell off his bike
+          - He got sick last night
+      - type: translate
+        prompt_en: I cut my finger while cooking.
+        answer_tl: Nasugatan ang daliri ko habang nagluluto.
+        extra_words:
+          - paa
+          - kahapon
+          - wala
+      - type: fill_blank
+        sentence: Buti na lang ___ naman ang sugat.
+        translation: Good thing the wound is only shallow.
+        answer: mababaw
+        options:
+          - mababaw
+          - malalim
+          - malaki
+      - type: match
+        pairs:
+          - tl: nangyari
+            en: happened
+          - tl: buti na lang
+            en: good thing
+          - tl: mababaw
+            en: shallow
+          - tl: malalim
+            en: deep
+      - audio: ano_ang_nangyari
+        type: listen
+        answer_tl: Ano ang nangyari
+        extra_words:
+          - kailan
+          - saan
+  - id: first-aid-5-review-09
+    title: First aid kit - Mastery check
+    xp: 15
+    exercises:
+      - type: choice
+        prompt: How do you say every home should have one?
+        answer: Dapat may first aid kit ang bawat bahay
+        distractors:
+          - Hindi kailangan ng first aid kit
+          - Sa ospital lang dapat ang first aid kit
+          - Isang bahay lang ang may first aid kit
+      - audio: nasaan_ang_first_aid_kit
+        type: listen
+        answer_tl: Nasaan ang first aid kit
+        extra_words:
+          - gamot
+          - kusina
+      - type: translate
+        prompt_tl: Palitan mo ang laman kapag naubos na.
+        answer_en: Replace the contents when they run out.
+        extra_words:
+          - never
+          - buy
+          - kitchen
+      - audio: may_first_aid_kit_ba_kayo
+        audio_text: May first aid kit ba kayo?
+        type: choice
+        prompt: "'May first aid kit ba kayo?' asks..."
+        answer: Do you have a first aid kit
+        distractors:
+          - Do you have medicine
+          - Do you have a doctor
+          - Do you have water
+      - type: match
+        pairs:
+          - tl: band-aid
+            en: adhesive bandage
+          - tl: alcohol
+            en: rubbing alcohol
+          - tl: gunting
+            en: scissors
+          - tl: pamahid
+            en: ointment
+      - type: translate
+        prompt_tl: Nasa kusina ang first aid kit namin.
+        answer_en: Our first aid kit is in the kitchen.
+        extra_words:
+          - bedroom
+          - missing
+          - hospital
+      - type: translate
+        prompt_en: Check if the medicines are expired.
+        answer_tl: Tingnan mo kung expired na ang mga gamot.
+        extra_words:
+          - bago
+          - itapon
+          - bukas
+      - type: fill_blank
+        sentence: Maglagay ka ng ___ sa maliit na sugat.
+        translation: Put an adhesive bandage on the small cut.
+        answer: band-aid
+        options:
+          - band-aid
+          - yelo
+          - gunting
+  - id: first-aid-4-review-09
+    title: Burns and sprains - Mastery check
+    xp: 15
+    exercises:
+      - type: fill_blank
+        sentence: ___ mo ang paa para bumaba ang pamamaga.
+        translation: Elevate the foot so the swelling goes down.
+        answer: Itaas
+        options:
+          - Itaas
+          - Ibaba
+          - Ihagis
+      - type: choice
+        prompt: How do you say the burn is small and shallow?
+        answer: Maliit at mababaw lang ang paso
+        distractors:
+          - Malaki at malalim ang paso
+          - Wala namang paso
+          - Namamaga ang buong braso
+      - audio: lagyan_mo_ng_yelo
+        type: listen
+        answer_tl: Lagyan mo ng yelo
+        extra_words:
+          - tubig
+          - gamot
+      - type: translate
+        prompt_tl: Kung malaki ang paso, huwag mong lagyan ng kahit ano.
+        answer_en: If the burn is large, don't put anything on it.
+        extra_words:
+          - small
+          - water
+          - ice
+      - type: match
+        pairs:
+          - tl: yelo
+            en: ice
+          - tl: malamig na tubig
+            en: cool water
+          - tl: itaas
+            en: to elevate
+          - tl: huwag galawin
+            en: don't move it
+      - audio: ilagay_sa_malamig_na_tubig
+        audio_text: Ilagay sa malamig na tubig.
+        type: choice
+        prompt: What do you do first for a small burn?
+        answer: Ilagay sa malamig na tubig
+        distractors:
+          - Lagyan ng toothpaste
+          - Balutan agad ng tela
+          - Kuskusin nang malakas
+      - type: translate
+        prompt_tl: Lagyan mo ng yelo ang namamagang paa.
+        answer_en: Put ice on the swollen foot.
+        extra_words:
+          - hot
+          - hand
+          - later
+      - type: translate
+        prompt_en: Don't move the injured arm.
+        answer_tl: Huwag mong galawin ang nasaktang braso.
+        extra_words:
+          - paa
+          - bukas
+          - hugasan
+  - id: first-aid-3-review-09
+    title: Treating a wound - Mastery check
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Wash it with clean water.
+        answer_tl: Hugasan mo ng malinis na tubig.
+        extra_words:
+          - marumi
+          - gamot
+          - bukas
+      - type: fill_blank
+        sentence: Takpan mo ng ___ ang sugat.
+        translation: Cover the wound with gauze.
+        answer: gasa
+        options:
+          - gasa
+          - tuwalya
+          - papel
+      - type: choice
+        prompt: How do you say don't touch it with dirty hands?
+        answer: Huwag mong hawakan ng maruming kamay
+        distractors:
+          - Hawakan mo ng maruming kamay
+          - Balutan mo ng maruming tela
+          - Hayaan mo lang na dumugo
+      - audio: linisin_mo_ang_sugat
+        type: listen
+        answer_tl: Linisin mo ang sugat
+        extra_words:
+          - takpan
+          - benda
+      - type: translate
+        prompt_tl: Kung malalim ang sugat, kailangan ng tahi.
+        answer_en: If the wound is deep, it needs stitches.
+        extra_words:
+          - shallow
+          - water
+          - tomorrow
+      - type: match
+        pairs:
+          - tl: linisin
+            en: to clean
+          - tl: benda
+            en: bandage
+          - tl: gasa
+            en: gauze
+          - tl: diinan
+            en: to press
+      - audio: linisin_mo_muna_ang_sugat
+        audio_text: Linisin mo muna ang sugat.
+        type: choice
+        prompt: "'Linisin mo muna ang sugat' means..."
+        answer: Clean the wound first
+        distractors:
+          - Cover it right away
+          - Ignore the wound
+          - Put ice on it
+      - type: translate
+        prompt_tl: Diinan mo ang sugat para tumigil ang dugo.
+        answer_en: Press the wound so the bleeding stops.
+        extra_words:
+          - release
+          - water
+          - later

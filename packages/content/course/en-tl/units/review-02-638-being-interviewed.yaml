@@ -1,0 +1,419 @@
+# Generated from 638-being-interviewed.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: being-interviewed-review-02
+title: Being interviewed - Review 2
+section: fluency
+description: "Review being interviewed. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: being-interviewed-2-review-02
+    title: Karanasan sa trabaho - Guided recall
+    xp: 10
+    exercises:
+      - audio: namahala_po_ako_sa_isang_team_na_may
+        type: translate
+        prompt_tl: Namahala po ako sa isang team na may pitong miyembro.
+        answer_en: I was in charge of a team of seven members.
+        accept:
+          - I managed a seven-person team
+        extra_words:
+          - alone, cheaper, tomorrow
+      - type: match
+        pairs:
+          - tl: responsibilidad
+            en: responsibility
+          - tl: namahala ako sa
+            en: I was in charge of
+          - tl: nakipagtulungan
+            en: collaborated
+          - tl: resulta
+            en: result
+      - audio: noong_nasa_dati_kong_trabaho_kulang_kami_sa_tao
+        audio_text: Noong nasa dati kong trabaho, kulang kami sa tao, kaya nag-ayos ako ng bagong schedule at bumaba
+          ang overtime.
+        type: choice
+        prompt: Which answer gives a situation, an action, and a result?
+        answer: Noong nasa dati kong trabaho, kulang kami sa tao, kaya nag-ayos ako ng bagong schedule at bumaba ang
+          overtime.
+        distractors:
+          - Marami akong ginawa doon.
+          - Mahirap po ang dati kong trabaho.
+          - Wala po akong maalala.
+      - audio: malaki_po_ang_responsibilidad_ko
+        type: fill_blank
+        sentence: Malaki po ang ___ ko sa proyektong iyon.
+        translation: I had a big responsibility in that project.
+        answer: responsibilidad
+        options:
+          - responsibilidad
+          - restawran
+          - relasyon
+      - audio: normal_lang_ang_taglish_sa_opisina
+        audio_text: Normal lang ang Taglish sa opisina.
+        type: choice
+        prompt: Using English words like 'deadline' and 'report' in this interview is...
+        answer: Normal — Taglish is expected in most offices
+        distractors:
+          - A serious mistake
+          - Only for casual chats
+          - Considered rude
+      - audio: namahala_po_ako_sa_isang_team
+        type: listen
+        answer_tl: Namahala po ako sa isang team
+        extra_words:
+          - resulta, responsibilidad
+      - type: translate
+        prompt_en: I worked closely with the finance department.
+        answer_tl: Malapit po akong nakipagtulungan sa departamento ng pinansya.
+        extra_words:
+          - malayo, mahal, bukas
+      - type: fill_blank
+        sentence: Ang naging ___ po, bumaba ng tatlumpung porsyento ang reklamo.
+        translation: The result was that complaints dropped by thirty percent.
+        answer: resulta
+        options:
+          - resulta
+          - regalo
+          - resibo
+  - id: being-interviewed-3-review-02
+    title: Lakas at kahinaan - Guided recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Matiyaga po ako, hindi ako basta ___ sa mahirap na gawain.
+        translation: I'm persistent, I don't just give up on a hard task.
+        answer: sumusuko
+        options:
+          - sumusuko
+          - natutulog
+          - umuuwi
+      - audio: ang_lakas_ko_po_ay_ang_pakikitungo
+        type: translate
+        prompt_tl: Ang lakas ko po ay ang pakikitungo sa mga taong galit na kliyente.
+        answer_en: My strength is dealing with angry clients.
+        accept:
+          - I'm strong at handling upset customers
+        extra_words:
+          - weakness, cheaper, tomorrow
+      - audio: dati_po_akong_mahirapan_mag_delegate_pero_pinagbubuti
+        audio_text: Dati po akong mahirapan mag-delegate, pero pinagbubuti ko na iyon ngayon.
+        type: choice
+        prompt: Which weakness answer is honest and shows growth?
+        answer: Dati po akong mahirapan mag-delegate, pero pinagbubuti ko na iyon ngayon.
+        distractors:
+          - Wala po akong kahinaan.
+          - Masyado po akong perpekto.
+          - Ayoko pong sagutin iyan.
+      - type: match
+        pairs:
+          - tl: lakas ko
+            en: my strength
+          - tl: kahinaan ko
+            en: my weakness
+          - tl: pinagbubuti ko
+            en: I'm working on it
+          - tl: matiyaga
+            en: patient and persistent
+      - audio: pinagbubuti_ko_po_iyon
+        type: fill_blank
+        sentence: ___ ko po iyon sa pamamagitan ng training at feedback.
+        translation: I'm working on that through training and feedback.
+        answer: Pinagbubuti
+        options:
+          - Pinagbubuti
+          - Kinakalimutan
+          - Itinatago
+      - audio: wala_po_akong_kahinaan
+        audio_text: Wala po akong kahinaan.
+        type: choice
+        prompt: Why is 'Wala po akong kahinaan' a weak answer?
+        answer: It sounds unreflective and untrue
+        distractors:
+          - It's grammatically wrong
+          - It's too polite
+          - It's too long
+      - audio: dati_po_akong_mahirapan_mag_delegate
+        type: listen
+        answer_tl: Dati po akong mahirapan mag-delegate
+        accept:
+          - Dati po akong mahirapan mag delegate
+        extra_words:
+          - lakas, kahinaan
+        grading:
+          hyphens: true
+      - type: translate
+        prompt_en: I still need to improve my written English.
+        answer_tl: Kailangan ko pa pong pagbutihin ang pasulat kong Ingles.
+        extra_words:
+          - tapos, mahal, bukas
+  - id: being-interviewed-4-review-02
+    title: Mahihirap na tanong - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I'd rather not speak badly about my old company.
+        answer_tl: Mas gusto ko pong huwag magsalita ng masama tungkol sa dati kong kompanya.
+        extra_words:
+          - maganda, bukas, mahal
+      - type: fill_blank
+        sentence: Ang inaasahan ko pong ___ ay nasa saklaw ng industriya.
+        translation: My expected salary is within the industry range.
+        answer: sahod
+        options:
+          - sahod
+          - sapatos
+          - sabaw
+      - audio: bukas_po_ako_sa_usapan_tungkol_sa_sahod
+        type: translate
+        prompt_tl: Bukas po ako sa usapan tungkol sa sahod, batay sa saklaw ng trabaho.
+        answer_en: I'm open to discussing salary, based on the scope of the role.
+        accept:
+          - I'm willing to talk about pay depending on the scope of work
+        extra_words:
+          - refuse, cheaper, yesterday
+      - type: match
+        pairs:
+          - tl: hamon
+            en: challenge
+          - tl: lumago
+            en: to grow
+          - tl: inaasahang sahod
+            en: expected salary
+          - tl: bakit ka umalis
+            en: why did you leave
+      - audio: naghahanap_po_ako_ng_mas_malaking_hamon_at
+        audio_text: Naghahanap po ako ng mas malaking hamon at pagkakataong lumago.
+        type: choice
+        prompt: Asked why you left your last job, which reply is professional?
+        answer: Naghahanap po ako ng mas malaking hamon at pagkakataong lumago.
+        distractors:
+          - Ang sama po ng boss ko doon.
+          - Sinipa po nila ako.
+          - Ayoko na pong pag-usapan iyon.
+      - audio: gusto_ko_pong_lumago_kasama_ang_kompanya
+        type: fill_blank
+        sentence: Gusto ko pong ___ kasama ang kompanya, hindi lang manatili.
+        translation: I want to grow with the company, not just stay put.
+        answer: lumago
+        options:
+          - lumago
+          - lumabas
+          - lumipat
+      - audio: hindi_ko_po_alam_ang_sagot_diyan
+        audio_text: Hindi ko po alam ang sagot diyan, pero handa po akong matuto.
+        type: choice
+        prompt: Which handles a question you can't answer gracefully?
+        answer: Hindi ko po alam ang sagot diyan, pero handa po akong matuto.
+        distractors:
+          - Basta, alam ko po.
+          - Susunod na tanong po.
+          - Mali po ang tanong ninyo.
+      - audio: naghahanap_po_ako_ng_mas_malaking_hamon
+        type: listen
+        answer_tl: Naghahanap po ako ng mas malaking hamon
+        extra_words:
+          - lumago, sahod
+  - id: being-interviewed-5-review-02
+    title: Mga tanong mo - Guided recall
+    xp: 10
+    exercises:
+      - audio: may_tanong_po_sana_ako_tungkol_sa_kultura
+        type: listen
+        answer_tl: May tanong po sana ako tungkol sa kultura
+        extra_words:
+          - hakbang, hamon
+      - type: translate
+        prompt_en: How would you describe a typical day in this role?
+        answer_tl: Paano po ninyo ilalarawan ang karaniwang araw sa trabahong ito?
+        extra_words:
+          - saan, mahal, bukas
+      - type: fill_blank
+        sentence: Ano po ang ___ na hakbang pagkatapos ng interbyu?
+        translation: What's the next step after the interview?
+        answer: susunod
+        options:
+          - susunod
+          - nakaraan
+          - kahapon
+      - audio: ano_po_ang_pinakamalaking_hamon_ng_team_ngayong_taon
+        audio_text: Ano po ang pinakamalaking hamon ng team ngayong taon?
+        type: choice
+        prompt: Which candidate question shows real interest in the work?
+        answer: Ano po ang pinakamalaking hamon ng team ngayong taon?
+        distractors:
+          - Ilan po kayo dito?
+          - May libre po bang kape?
+          - Anong oras po ang uwian?
+      - audio: may_tanong_po_sana_ako_tungkol_sa_kultura_ng_team
+        type: translate
+        prompt_tl: May tanong po sana ako tungkol sa kultura ng team.
+        answer_en: I'd like to ask about the team's culture.
+        accept:
+          - I have a question about the culture of the team
+        extra_words:
+          - salary, refused, cheaper
+      - type: match
+        pairs:
+          - tl: may tanong po ako
+            en: I have a question
+          - tl: kultura ng kompanya
+            en: company culture
+          - tl: susunod na hakbang
+            en: next step
+          - tl: sino ang magiging boss ko
+            en: who would my manager be
+      - audio: sino_po_kaya_ang_magiging_superbisor_ko
+        type: fill_blank
+        sentence: Sino po kaya ang magiging ___ ko sa araw-araw?
+        translation: Who would be my day-to-day manager?
+        answer: superbisor
+        options:
+          - superbisor
+          - kaibigan
+          - kapitbahay
+      - audio: wala_po_akong_tanong
+        audio_text: Wala po akong tanong.
+        type: choice
+        prompt: "'Wala po akong tanong' at the end of an interview usually reads as..."
+        answer: A missed chance to show interest
+        distractors:
+          - Confidence
+          - Politeness
+          - Efficiency
+  - id: being-interviewed-6-review-02
+    title: Pagtatapos - Guided recall
+    xp: 10
+    exercises:
+      - audio: nagtatanong_lang_po_ako_kung_may_update_na
+        audio_text: Nagtatanong lang po ako kung may update na sa aplikasyon ko.
+        type: choice
+        prompt: A week later with no reply. Which follow-up is appropriate?
+        answer: Magandang umaga po. Nagtatanong lang po ako kung may update na sa aplikasyon ko.
+        distractors:
+          - Bakit hindi kayo sumasagot?
+          - Tinatanggap ninyo ba ako o hindi?
+          - Kalimutan na natin.
+      - audio: aasahan_ko_po_ang_inyong_balita
+        type: listen
+        answer_tl: Aasahan ko po ang inyong balita
+        extra_words:
+          - interesado, paalam
+      - type: translate
+        prompt_en: Thank you again, and have a good day.
+        answer_tl: Maraming salamat po ulit, at magandang araw po sa inyo.
+        extra_words:
+          - gabi, mahal, bukas
+      - type: fill_blank
+        sentence: Lubos po akong ___ sa posisyong ito.
+        translation: I'm very interested in this position.
+        answer: interesado
+        options:
+          - interesado
+          - inaantok
+          - ininis
+      - audio: aasahan_ko_po_ang_inyong_balita_at_nandito
+        type: translate
+        prompt_tl: Aasahan ko po ang inyong balita, at nandito lang po ako kung may kailangan pa kayo.
+        answer_en: I'll look forward to your update, and I'm here if you need anything else.
+        accept:
+          - I'll wait for your news, and I'm available for anything more you need
+        extra_words:
+          - never, cheaper, angry
+      - type: match
+        pairs:
+          - tl: salamat sa oras ninyo
+            en: thank you for your time
+          - tl: aasahan ko po ang balita
+            en: I'll look forward to your update
+          - tl: interesado po ako
+            en: I'm interested
+          - tl: paalam po
+            en: goodbye (polite)
+      - audio: salamat_po_sa_oras_ninyo_mas_lalo_po
+        audio_text: Salamat po sa oras ninyo — mas lalo po akong naging interesado sa posisyon.
+        type: choice
+        prompt: Which closing line is warm and leaves a good impression?
+        answer: Salamat po sa oras ninyo — mas lalo po akong naging interesado sa posisyon.
+        distractors:
+          - Sana matanggap ninyo ako.
+          - Tapos na po ba?
+          - Kailan po ang sahod?
+      - audio: salamat_po_sa_oras_at_pagkakataon_ninyo
+        type: fill_blank
+        sentence: ___ po sa oras at pagkakataon ninyo.
+        translation: Thank you for your time and the opportunity.
+        answer: Salamat
+        options:
+          - Salamat
+          - Paalam
+          - Pasensiya
+  - id: being-interviewed-1-review-02
+    title: Pagpapakilala - Guided recall
+    xp: 10
+    exercises:
+      - audio: magandang_umaga_po_ako_po_si_marco_at
+        audio_text: Magandang umaga po. Ako po si Marco, at salamat po sa pagkakataon.
+        type: choice
+        prompt: Which opening is right for a panel interview?
+        answer: Magandang umaga po. Ako po si Marco, at salamat po sa pagkakataon.
+        distractors:
+          - Uy, kumusta.
+          - Ano ba ito?
+          - Tara na, simulan na natin.
+      - type: match
+        pairs:
+          - tl: magandang umaga po
+            en: good morning (polite)
+          - tl: ako po si
+            en: I am (polite)
+          - tl: salamat sa pagkakataon
+            en: thank you for the opportunity
+          - tl: karanasan
+            en: experience
+      - audio: nagtapos_po_ako_ng_kurso
+        type: fill_blank
+        sentence: Nagtapos po ako ng ___ sa Unibersidad ng Pilipinas.
+        translation: I graduated with a degree from the University of the Philippines.
+        answer: kurso
+        options:
+          - kurso
+          - kanto
+          - kotse
+      - audio: ikuwento_mo_ang_sarili_mo
+        audio_text: Ikuwento mo ang sarili mo.
+        type: choice
+        prompt: "'Ikuwento mo ang sarili mo' in an interview is asking for..."
+        answer: A short professional summary
+        distractors:
+          - Your family history
+          - Your salary
+          - Your address
+      - audio: magandang_umaga_po_ako_po_si_marco
+        type: listen
+        answer_tl: Magandang umaga po. Ako po si Marco
+        accept:
+          - Magandang umaga po Ako po si Marco
+        extra_words:
+          - salamat, pagkakataon
+      - type: translate
+        prompt_en: Thank you for having me today.
+        answer_tl: Salamat po sa pagtanggap sa akin ngayong araw.
+        extra_words:
+          - ayoko, bukas, mahal
+      - type: fill_blank
+        sentence: Ako po si Liza, ___ po sa Naga pero nasa Maynila na ako ngayon.
+        translation: I'm Liza, originally from Naga but I'm in Manila now.
+        answer: taga
+        options:
+          - taga
+          - hindi
+          - walang
+      - audio: limang_taon_na_po_akong_nagtatrabaho
+        type: translate
+        prompt_tl: Limang taon na po akong nagtatrabaho sa larangan ng logistics.
+        answer_en: I've been working in the logistics field for five years.
+        accept:
+          - I have five years of experience in logistics
+        extra_words:
+          - months, refused, cheaper

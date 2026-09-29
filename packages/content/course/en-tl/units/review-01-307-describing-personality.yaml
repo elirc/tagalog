@@ -1,0 +1,425 @@
+# Generated from 307-describing-personality.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: describing-personality-review-01
+title: Describing personality - Review 1
+section: people-and-work
+description: "Review describing personality. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: describing-personality-1-review-01
+    title: Good qualities - Recognition
+    xp: 10
+    exercises:
+      - audio: mabait_siya
+        audio_text: Mabait siya.
+        type: choice
+        prompt: "'Mabait siya' means..."
+        answer: She is kind
+        distractors:
+          - She is smart
+          - She is brave
+          - She is busy
+      - audio: masipag
+        audio_text: Masipag.
+        type: choice
+        prompt: "'Masipag' means..."
+        answer: Hardworking
+        distractors:
+          - Lazy
+          - Patient
+          - Honest
+      - type: translate
+        prompt_tl: Matalino ang kapatid ko.
+        answer_en: My sibling is smart.
+        extra_words:
+          - kind
+          - lazy
+          - friend
+      - type: fill_blank
+        sentence: ___ siya sa trabaho.
+        translation: He is hardworking at his job.
+        answer: Masipag
+        options:
+          - Masipag
+          - Tamad
+          - Mabagal
+      - audio: mabait_ang_guro_namin
+        type: listen
+        answer_tl: Mabait ang guro namin
+        extra_words:
+          - masungit
+          - kaibigan
+      - type: translate
+        prompt_en: My mother is patient.
+        answer_tl: Matiyaga ang nanay ko.
+        extra_words:
+          - masipag
+          - tatay
+          - mabait
+      - audio: matapat
+        audio_text: Matapat.
+        type: choice
+        prompt: "'Matapat' means..."
+        answer: Honest
+        distractors:
+          - Tall
+          - Funny
+          - Sleepy
+      - type: match
+        pairs:
+          - tl: mabait
+            en: kind
+          - tl: masipag
+            en: hardworking
+          - tl: matapang
+            en: brave
+          - tl: matalino
+            en: smart
+  - id: describing-personality-2-review-01
+    title: Difficult qualities - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Mayabang siya minsan.
+        answer_en: He is boastful sometimes.
+        accept:
+          - Sometimes he is boastful
+        extra_words:
+          - always
+          - kind
+          - quiet
+      - type: fill_blank
+        sentence: Huwag kang ___, tulungan mo ako.
+        translation: Don't be lazy, help me.
+        answer: tamad
+        options:
+          - tamad
+          - mabait
+          - masipag
+      - type: translate
+        prompt_en: The children are noisy.
+        answer_tl: Maingay ang mga bata.
+        extra_words:
+          - tahimik
+          - matanda
+          - mabait
+      - audio: medyo_masungit_siya
+        type: listen
+        answer_tl: Medyo masungit siya
+        extra_words:
+          - mabait
+          - talaga
+      - audio: tahimik
+        audio_text: Tahimik.
+        type: choice
+        prompt: Which is the opposite of 'maingay'?
+        answer: tahimik
+        distractors:
+          - malakas
+          - masaya
+          - mabilis
+      - type: translate
+        prompt_tl: Hindi naman siya masama, pasaway lang.
+        answer_en: He's not a bad person, just hard to handle.
+        accept:
+          - He isn't bad, just unruly
+        extra_words:
+          - kind
+          - always
+          - sleepy
+      - type: match
+        pairs:
+          - tl: tamad
+            en: lazy
+          - tl: masungit
+            en: grumpy
+          - tl: maingay
+            en: noisy
+          - tl: mayabang
+            en: boastful
+      - audio: masungit_ang_boss_namin
+        audio_text: Masungit ang boss namin.
+        type: choice
+        prompt: "'Masungit ang boss namin' means..."
+        answer: Our boss is grumpy
+        distractors:
+          - Our boss is generous
+          - Our boss is quiet
+          - Our boss is new
+  - id: describing-personality-3-review-01
+    title: Moods and habits - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ siya kaya madali siyang kausapin.
+        translation: She smiles a lot, so she's easy to talk to.
+        answer: Palangiti
+        options:
+          - Palangiti
+          - Masungit
+          - Mahiyain
+      - audio: madaldal
+        audio_text: Madaldal.
+        type: choice
+        prompt: "'Madaldal' means..."
+        answer: Talkative
+        distractors:
+          - Quiet
+          - Curious
+          - Careless
+      - audio: mainitin_ang_ulo_niya
+        type: listen
+        answer_tl: Mainitin ang ulo niya
+        extra_words:
+          - malamig
+          - puso
+      - type: translate
+        prompt_tl: Mainitin ang ulo niya kapag gutom.
+        answer_en: He has a short temper when he's hungry.
+        accept:
+          - He gets angry easily when hungry
+        extra_words:
+          - cold
+          - sleepy
+          - tall
+      - audio: madaling_pakisamahan_siya
+        audio_text: Madaling pakisamahan siya.
+        type: choice
+        prompt: How do you say someone is easygoing?
+        answer: Madaling pakisamahan siya
+        distractors:
+          - Mahirap siyang gisingin
+          - Mabilis siyang magalit
+          - Malayo siya sa amin
+      - type: match
+        pairs:
+          - tl: palangiti
+            en: always smiling
+          - tl: palabiro
+            en: always joking
+          - tl: mahiyain
+            en: shy
+          - tl: madaldal
+            en: talkative
+      - audio: palabiro_siya
+        audio_text: Palabiro siya.
+        type: choice
+        prompt: "'Palabiro siya' means..."
+        answer: He is always joking
+        distractors:
+          - He is always late
+          - He is always tired
+          - He is always angry
+      - type: translate
+        prompt_en: My little sister is shy.
+        answer_tl: Mahiyain ang bunso ko.
+        extra_words:
+          - madaldal
+          - kuya
+          - matapang
+  - id: describing-personality-4-review-01
+    title: Comparing people - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Kasingtahimik siya ng ate niya.
+        answer_en: He is as quiet as his older sister.
+        extra_words:
+          - louder
+          - brother
+          - kinder
+      - audio: mas_madaldal_ako_kaysa_sa_kanya
+        type: listen
+        answer_tl: Mas madaldal ako kaysa sa kanya
+        extra_words:
+          - tahimik
+          - siya
+      - audio: pareho_silang_mabait
+        audio_text: Pareho silang mabait.
+        type: choice
+        prompt: Which says 'they are both kind'?
+        answer: Pareho silang mabait
+        distractors:
+          - Mas mabait sila
+          - Wala silang bait
+          - Iba sila sa akin
+      - type: translate
+        prompt_en: He is the most talkative in the office.
+        answer_tl: Siya ang pinakamadaldal sa opisina.
+        extra_words:
+          - tahimik
+          - bahay
+          - mas
+      - type: match
+        pairs:
+          - tl: mas
+            en: more
+          - tl: kaysa
+            en: than
+          - tl: pinaka-
+            en: most
+          - tl: kasing-
+            en: as as
+      - audio: mas_mabait_siya_kaysa_sa_akin
+        audio_text: Mas mabait siya kaysa sa akin.
+        type: choice
+        prompt: "'Mas mabait siya kaysa sa akin' means..."
+        answer: She is kinder than me
+        distractors:
+          - She is as kind as me
+          - She is less kind than me
+          - She is kind to me
+      - type: translate
+        prompt_en: My brother is more hardworking than me.
+        answer_tl: Mas masipag ang kuya ko kaysa sa akin.
+        extra_words:
+          - tamad
+          - ate
+          - mabait
+      - hint: '"Pinaka-" attaches to the adjective to make a superlative.'
+        type: fill_blank
+        sentence: Siya ang ___ mabait sa amin.
+        translation: She is the kindest among us.
+        answer: pinaka
+        options:
+          - pinaka
+          - mas
+          - kasing
+  - id: describing-personality-5-review-01
+    title: Agreeing and disagreeing - Recognition
+    xp: 10
+    exercises:
+      - audio: hindi_ko_siya_masyadong_kilala
+        type: listen
+        answer_tl: Hindi ko siya masyadong kilala
+        extra_words:
+          - kaibigan
+          - oo
+      - audio: hindi_ko_siya_masyadong_kilala_2
+        audio_text: Hindi ko siya masyadong kilala.
+        type: choice
+        prompt: "'Hindi ko siya masyadong kilala' means..."
+        answer: I don't know him very well
+        distractors:
+          - I don't like him
+          - I've never met him
+          - I forgot his name
+      - type: translate
+        prompt_tl: Oo nga, medyo mayabang siya minsan.
+        answer_en: True, he can be a bit boastful sometimes.
+        extra_words:
+          - kind
+          - never
+          - quiet
+      - audio: mabait_naman_siya_sa_akin
+        audio_text: Mabait naman siya sa akin.
+        type: choice
+        prompt: Someone says 'Masungit siya.' You disagree gently with...
+        answer: Mabait naman siya sa akin
+        distractors:
+          - Tama ka masungit talaga
+          - Wala akong pakialam
+          - Hindi ko siya kilala
+      - type: match
+        pairs:
+          - tl: sang-ayon
+            en: agree
+          - tl: oo nga
+            en: that's true
+          - tl: baka
+            en: maybe
+          - tl: sa tingin ko
+            en: I think
+      - type: translate
+        prompt_tl: Sa tingin ko, mabait siya.
+        answer_en: I think she is kind.
+        extra_words:
+          - grumpy
+          - know
+          - tomorrow
+      - type: fill_blank
+        sentence: ___ ko rin, masipag talaga siya.
+        translation: I agree, he really is hardworking.
+        answer: Sang-ayon
+        options:
+          - Sang-ayon
+          - Salamat
+          - Sabihin
+      - type: translate
+        prompt_en: Maybe he was just tired that day.
+        answer_tl: Baka pagod lang siya noong araw na iyon.
+        extra_words:
+          - galit
+          - bukas
+          - ako
+  - id: describing-personality-6-review-01
+    title: Talking about a friend - Recognition
+    xp: 10
+    exercises:
+      - hint: '"Ugali" is character or habits, not looks.'
+        type: choice
+        prompt: "'Maganda ang ugali niya' praises her..."
+        answer: Character
+        distractors:
+          - Face
+          - Clothes
+          - Cooking
+      - type: translate
+        prompt_tl: Nagkakasundo kami dahil pareho kaming palabiro.
+        answer_en: We get along because we're both jokers.
+        accept:
+          - We get along since we both like to joke
+        extra_words:
+          - quiet
+          - never
+          - brother
+      - type: translate
+        prompt_tl: Kumusta ang bagong kasama niyo sa opisina?
+        answer_en: What is your new officemate like?
+        accept:
+          - How is your new officemate?
+        extra_words:
+          - teacher
+          - house
+          - yesterday
+      - audio: mabait_at_masipag_pero_medyo_tahimik
+        audio_text: Mabait at masipag, pero medyo tahimik.
+        type: choice
+        prompt: Someone asks 'Anong klaseng tao siya?' A natural reply is...
+        answer: Mabait at masipag, pero medyo tahimik
+        distractors:
+          - Alas-otso ng umaga
+          - Sa Maynila siya nakatira
+          - Wala akong pera
+      - type: fill_blank
+        sentence: Anong ___ tao siya?
+        translation: What kind of person is he?
+        answer: klaseng
+        options:
+          - klaseng
+          - araw na
+          - oras na
+      - type: translate
+        prompt_en: She is easy to get along with.
+        answer_tl: Madali siyang pakisamahan.
+        extra_words:
+          - mahirap
+          - hindi
+          - sila
+      - type: match
+        pairs:
+          - tl: kilala
+            en: acquainted with
+          - tl: ugali
+            en: character
+          - tl: pakisama
+            en: getting along
+          - tl: kaibigan
+            en: friend
+      - audio: maganda_ang_ugali_niya
+        type: listen
+        answer_tl: Maganda ang ugali niya
+        extra_words:
+          - pangit
+          - mukha

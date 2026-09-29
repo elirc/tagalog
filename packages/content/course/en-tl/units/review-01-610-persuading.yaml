@@ -1,0 +1,450 @@
+# Generated from 610-persuading.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: persuading-review-01
+title: Persuading - Review 1
+section: fluency
+description: "Review persuading. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: persuading-1-review-01
+    title: Kasi at kaya - Recognition
+    xp: 10
+    exercises:
+      - audio: mura_ngayon_ang_ticket_kasi_off_season
+        audio_text: Mura ngayon ang ticket kasi off-season, kaya ngayon na tayo mag-book.
+        type: choice
+        prompt: Which sentence gives a reason and then a conclusion?
+        answer: Mura ngayon ang ticket kasi off-season, kaya ngayon na tayo mag-book.
+        distractors:
+          - Mura ngayon ang ticket.
+          - Mag-book na tayo.
+          - Off-season ba ngayon?
+      - audio: dahil_dito_mas_makakatipid_tayo
+        type: translate
+        prompt_tl: Dahil dito, mas makakatipid tayo kung isang beses lang tayong bibili.
+        answer_en: Because of this, we'll save more if we buy just once.
+        accept:
+          - For this reason, we'll save more by buying only once
+        extra_words:
+          - twice
+          - slower
+          - refuse
+      - type: fill_blank
+        sentence: Hindi ako pumunta ___ may lagnat ako kahapon.
+        translation: I didn't go because I had a fever yesterday.
+        answer: kasi
+        options:
+          - kasi
+          - kaya
+          - pero
+      - type: translate
+        prompt_en: In short, this saves us time and money at the same time.
+        answer_tl: Sa madaling salita, nakakatipid tayo ng oras at pera nang sabay.
+        extra_words:
+          - nawawala
+          - malayo
+          - bukas
+      - audio: kaya_ngayon_na_tayo_magbook
+        type: listen
+        answer_tl: Kaya ngayon na tayo mag-book
+        accept:
+          - Kaya ngayon na tayo magbook
+        extra_words:
+          - kasi
+          - mura
+        grading:
+          hyphens: true
+      - audio: umulan_kaya_hindi_kami_umalis
+        audio_text: Umulan kaya hindi kami umalis.
+        type: choice
+        prompt: In 'Umulan kaya hindi kami umalis', 'kaya' means...
+        answer: so, introducing the result
+        distractors:
+          - because, introducing the reason
+          - maybe, marking doubt
+          - but, marking contrast
+      - audio: sa_madaling_salita_mas_sulit_ito_kaysa_sa_dati
+        type: fill_blank
+        sentence: Sa madaling ___, mas sulit ito kaysa sa dati.
+        translation: In short, this is better value than before.
+        answer: salita
+        options:
+          - salita
+          - oras
+          - tao
+      - type: match
+        pairs:
+          - tl: kasi
+            en: because
+          - tl: kaya
+            en: so / that's why
+          - tl: dahil dito
+            en: because of this
+          - tl: sa madaling salita
+            en: in short
+  - id: persuading-2-review-01
+    title: Para sa atin ito - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: This will be good for everyone, not just for our team.
+        answer_tl: Makakabuti ito sa lahat, hindi lang sa team natin.
+        extra_words:
+          - masama
+          - bukas
+          - malayo
+      - type: fill_blank
+        sentence: ___ muna natin ng isang buwan bago tayo magdesisyon.
+        translation: Let's try it for a month first before we decide.
+        answer: Subukan
+        options:
+          - Subukan
+          - Itapon
+          - Ipagbili
+      - audio: hindi_ako_ang_makikinabang_dito
+        type: translate
+        prompt_tl: Hindi ako ang makikinabang dito, gusto ko lang gumaan ang trabaho ninyo.
+        answer_en: I'm not the one who benefits from this, I just want your work to get easier.
+        accept:
+          - This isn't for my benefit, I only want to make your work lighter
+        extra_words:
+          - harder
+          - refuse
+          - yesterday
+      - audio: makakabuti_ito_sa_lahat
+        type: listen
+        answer_tl: Makakabuti ito sa lahat
+        extra_words:
+          - subukan
+          - trabaho
+      - audio: para_sa_atin_hindi_para_sa_akin
+        audio_text: para sa atin, hindi para sa akin
+        type: choice
+        prompt: Why does 'para sa atin' persuade better than 'para sa akin'?
+        answer: it frames the benefit as shared
+        distractors:
+          - it is grammatically more correct
+          - it is the polite form
+          - it makes the sentence a question
+      - audio: para_sa_atin_ito_kaya_sama_sama_tayong_magpasya
+        type: fill_blank
+        sentence: ___ sa atin ito, kaya sama-sama tayong magpasya.
+        translation: This is for all of us, so let's decide together.
+        answer: Para
+        options:
+          - Para
+          - Laban
+          - Tapos
+      - audio: para_sa_atin_ito_mas_magaan_ang_trabaho_ng_lahat
+        audio_text: Para sa atin ito — mas magaan ang trabaho ng lahat kapag naayos natin.
+        type: choice
+        prompt: Which appeal is most likely to work in a Filipino workplace?
+        answer: Para sa atin ito — mas magaan ang trabaho ng lahat kapag naayos natin.
+        distractors:
+          - Gawin mo dahil sinabi ko.
+          - Ako lang naman ang makikinabang.
+          - Wala kang choice dito.
+      - type: match
+        pairs:
+          - tl: para sa atin ito
+            en: this is for all of us
+          - tl: makakabuti sa lahat
+            en: it'll be good for everyone
+          - tl: hindi ako ang makikinabang
+            en: I'm not the one who benefits
+          - tl: subukan muna natin
+            en: let's try it first
+  - id: persuading-3-review-01
+    title: Pagsagot sa tutol - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ ko ang alalahanin mo, at may sagot kami diyan.
+        translation: I understand your concern, and we have an answer for it.
+        answer: Naiintindihan
+        options:
+          - Naiintindihan
+          - Nakakalimutan
+          - Iniiwasan
+      - type: translate
+        prompt_en: That's exactly why we changed the process last month.
+        answer_tl: Kaya nga namin binago ang proseso noong isang buwan.
+        extra_words:
+          - hindi
+          - mabagal
+          - bukas
+      - audio: naiintindihan_ko_ang_alalahanin_mo
+        type: listen
+        answer_tl: Naiintindihan ko ang alalahanin mo
+        extra_words:
+          - inisip
+          - proseso
+      - audio: kaya_nga
+        audio_text: Kaya nga.
+        type: choice
+        prompt: "'Kaya nga' at the start of a reply means..."
+        answer: that's precisely the reason
+        distractors:
+          - that is not true
+          - I don't know
+          - please repeat that
+      - audio: iyan_din_ang_inisip_ko_dati
+        type: fill_blank
+        sentence: Iyan din ang ___ ko dati, kaya alam ko ang pakiramdam mo.
+        translation: I thought that too before, so I know how you feel.
+        answer: inisip
+        options:
+          - inisip
+          - kinain
+          - binili
+      - type: match
+        pairs:
+          - tl: naiintindihan ko ang alalahanin mo
+            en: I understand your concern
+          - tl: iyan din ang inisip ko dati
+            en: I thought that too at first
+          - tl: pero heto ang nangyari
+            en: but here's what happened
+          - tl: kaya nga inayos namin
+            en: which is exactly why we fixed it
+      - audio: naiintindihan_ko_ang_alalahanin_mo_iyan_din_ang_inisip_ko
+        audio_text: Naiintindihan ko ang alalahanin mo — iyan din ang inisip ko dati, kaya nga inayos namin.
+        hint: Agree with the worry first, then show it has been handled.
+        type: choice
+        prompt: Which is the strongest way to answer an objection?
+        answer: Naiintindihan ko ang alalahanin mo — iyan din ang inisip ko dati, kaya nga inayos namin.
+        distractors:
+          - Mali ang alalahanin mo.
+          - Huwag mo nang isipin iyan.
+          - Wala akong sagot diyan.
+      - audio: iyan_din_ang_inisip_ko_noong_una
+        type: translate
+        prompt_tl: Iyan din ang inisip ko noong una, pero nagbago ako matapos kong makita ang resulta.
+        answer_en: I thought the same thing at first, but I changed my mind after I saw the results.
+        accept:
+          - That's what I thought initially, but I changed my mind once I saw the results
+        extra_words:
+          - never
+          - louder
+          - cheaper
+  - id: persuading-4-review-01
+    title: Halimbawa at patunay - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: It's plain to see in the results, nobody had to be convinced.
+        answer_tl: Kitang-kita sa resulta, wala nang kailangang kumbinsihin.
+        extra_words:
+          - madilim
+          - bukas
+          - malayo
+      - audio: base_sa_datos_bumaba_ang_gastos
+        type: listen
+        answer_tl: Base sa datos, bumaba ang gastos
+        accept:
+          - Base sa datos bumaba ang gastos
+        extra_words:
+          - halimbawa
+          - resulta
+      - audio: napatunayan_na
+        audio_text: Napatunayan na.
+        type: choice
+        prompt: "'Napatunayan na' claims that..."
+        answer: the point has already been demonstrated
+        distractors:
+          - the point is still a theory
+          - the speaker doubts it
+          - it will be tested next year
+      - audio: kitang_kita_sa_numero_na_gumagana_ang_bagong_sistema
+        type: fill_blank
+        sentence: Kitang-___ sa numero na gumagana ang bagong sistema.
+        translation: You can plainly see in the numbers that the new system works.
+        answer: kita
+        options:
+          - kita
+          - tago
+          - layo
+        grading:
+          hyphens: true
+      - audio: nabawasan_ang_reklamo_ng_kalahati_noong_marso
+        audio_text: Nabawasan ang reklamo ng kalahati nang subukan namin ito noong Marso.
+        type: choice
+        prompt: Which sentence supports a claim with concrete evidence?
+        answer: Nabawasan ang reklamo ng kalahati nang subukan namin ito noong Marso.
+        distractors:
+          - Maganda talaga ito, maniwala ka.
+          - Sabi ng lahat, maganda ito.
+          - Basta, effective iyan.
+      - type: match
+        pairs:
+          - tl: halimbawa
+            en: for example
+          - tl: base sa datos
+            en: based on the data
+          - tl: napatunayan na
+            en: it's already been proven
+          - tl: kitang-kita sa resulta
+            en: it's plain to see in the results
+      - audio: base_sa_datos_ng_nakaraang_taon
+        type: translate
+        prompt_tl: Base sa datos ng nakaraang taon, bumaba ng tatlumpung porsyento ang gastos.
+        answer_en: Based on last year's data, costs went down by thirty percent.
+        accept:
+          - According to last year's data, expenses dropped by thirty percent
+        extra_words:
+          - rose
+          - tomorrow
+          - quietly
+      - type: fill_blank
+        sentence: ___, noong ginawa namin ito sa Cebu, mas mabilis ang serbisyo.
+        translation: For example, when we did this in Cebu, service was faster.
+        answer: Halimbawa
+        options:
+          - Halimbawa
+          - Pasensiya
+          - Salamat
+  - id: persuading-5-review-01
+    title: Huwag mamilit - Recognition
+    xp: 10
+    exercises:
+      - audio: nasa_iyo_pa_rin_ang_desisyon
+        type: listen
+        answer_tl: Nasa iyo pa rin ang desisyon
+        extra_words:
+          - pipilitin
+          - isipin
+      - audio: nasa_iyo_pa_rin
+        audio_text: Nasa iyo pa rin.
+        type: choice
+        prompt: Why does handing back the choice help persuasion here?
+        answer: it removes pressure, so agreeing feels like the listener's own idea
+        distractors:
+          - it makes the offer sound worse
+          - it signals the speaker doesn't care
+          - it ends the negotiation
+      - audio: kahit_hindi_ngayon_pwede_pa_sa_susunod_na_buwan
+        type: fill_blank
+        sentence: ___ hindi ngayon, pwede pa naman sa susunod na buwan.
+        translation: Even if not now, next month is still possible.
+        answer: Kahit
+        options:
+          - Kahit
+          - Dahil
+          - Kaya
+      - type: match
+        pairs:
+          - tl: hindi kita pipilitin
+            en: I won't force you
+          - tl: nasa iyo pa rin
+            en: it's still up to you
+          - tl: isipin mo muna
+            en: think it over first
+          - tl: kahit hindi ngayon
+            en: even if not right now
+      - audio: hindi_kita_pipilitin_isipin_mo_muna
+        audio_text: Hindi kita pipilitin — isipin mo muna, nandito lang ako kung may tanong ka.
+        type: choice
+        prompt: Which closing makes a yes more likely, not less?
+        answer: Hindi kita pipilitin — isipin mo muna, nandito lang ako kung may tanong ka.
+        distractors:
+          - Sagot mo ngayon din.
+          - Kung ayaw mo, wala akong pakialam.
+          - Huling alok ito.
+      - audio: kahit_hindi_ngayon_bukas_ang_pinto
+        type: translate
+        prompt_tl: Kahit hindi ngayon, bukas ang pinto kung magbago ang isip mo.
+        answer_en: Even if not now, the door is open if you change your mind.
+        accept:
+          - Even if it isn't today, the door stays open should you change your mind
+        extra_words:
+          - closed
+          - cheaper
+          - loudly
+      - type: fill_blank
+        sentence: Hindi kita ___, gusto ko lang ipaliwanag.
+        translation: I'm not forcing you, I only want to explain.
+        answer: pipilitin
+        options:
+          - pipilitin
+          - kakalimutan
+          - tatawagan
+      - type: translate
+        prompt_en: Think it over first, we don't need an answer tonight.
+        answer_tl: Isipin mo muna, hindi kailangan ng sagot ngayong gabi.
+        extra_words:
+          - oo
+          - malaki
+          - tumakbo
+  - id: persuading-6-review-01
+    title: Pagkumbinsi sa pamilya - Recognition
+    xp: 10
+    exercises:
+      - audio: paggamit_ng_po_sa_magulang
+        audio_text: paggamit ng po sa magulang
+        type: choice
+        prompt: Why include 'po' throughout this conversation?
+        answer: it keeps the appeal respectful toward elders
+        distractors:
+          - it makes the sentence past tense
+          - it marks the speaker as uncertain
+          - it turns statements into questions
+      - audio: pangako_ko_po_iyan_hindi_ko_kayo_kakalimutan
+        type: fill_blank
+        sentence: ___ ko po iyan, hindi ko kayo kakalimutan.
+        translation: That's my promise, I won't forget you.
+        answer: Pangako
+        options:
+          - Pangako
+          - Pasensiya
+          - Paalam
+      - audio: alam_kong_mahihirapan_tayo_sa_layo
+        audio_text: Alam kong mahihirapan tayo sa layo, pero para rin po ito sa kinabukasan natin.
+        type: choice
+        prompt: You want your parents to agree to a move abroad. Which appeal fits best?
+        answer: Alam kong mahihirapan tayo sa layo, pero para rin po ito sa kinabukasan natin.
+        distractors:
+          - Aalis ako, tapos ang usapan.
+          - Wala kayong pakialam sa buhay ko.
+          - Hindi ninyo maiintindihan.
+      - type: match
+        pairs:
+          - tl: para sa kinabukasan
+            en: for the future
+          - tl: pag-isipan po natin
+            en: let's think it over together
+          - tl: hindi ko kayo iiwan
+            en: I'm not abandoning you
+          - tl: pangako ko po iyan
+            en: that's my promise to you
+      - audio: hindi_ko_po_kayo_iiwan
+        type: translate
+        prompt_tl: Hindi ko po kayo iiwan, tatawag ako kada linggo at uuwi tuwing Pasko.
+        answer_en: I'm not abandoning you, I'll call every week and come home every Christmas.
+        accept:
+          - I won't leave you behind, I'll call weekly and come home each Christmas
+        extra_words:
+          - never
+          - angrily
+          - cheaper
+      - type: fill_blank
+        sentence: Para po ito sa ___ ng buong pamilya natin.
+        translation: This is for the future of our whole family.
+        answer: kinabukasan
+        options:
+          - kinabukasan
+          - kahapon
+          - kalungkutan
+      - type: translate
+        prompt_en: Let's think it over together, I don't want to decide alone.
+        answer_tl: Pag-isipan po natin ito nang sama-sama, ayaw kong mag-isang magdesisyon.
+        extra_words:
+          - bukas
+          - mabilis
+          - malayo
+      - audio: para_po_ito_sa_kinabukasan_natin
+        type: listen
+        answer_tl: Para po ito sa kinabukasan natin
+        extra_words:
+          - pangako
+          - pamilya

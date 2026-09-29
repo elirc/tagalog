@@ -1,0 +1,269 @@
+id: clothes-basics
+title: Everyday clothes
+section: foundations
+description: Name everyday clothing, say what you are wearing, and shop for the right size.
+tip: >-
+  "Suot" is what you have on: "Ano ang suot mo?" = What are you wearing? The
+  verb "magsuot" means to put something on, and "magbihis" means to get changed.
+  In a store the two words you need most are "sukat" (size, and also to try on)
+  and "kasya" (to fit): "Kasya po ba ito sa akin?" = Does this fit me?
+lessons:
+  - id: clothes-basics-1
+    title: What you wear
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: damit, en: clothes }
+          - { tl: kamiseta, en: shirt }
+          - { tl: pantalon, en: pants }
+          - { tl: sapatos, en: shoes }
+      - type: choice
+        prompt: "'Tsinelas' means..."
+        answer: Slippers
+        distractors: [Socks, Boots, Belt]
+        audio: tsinelas
+        audio_text: Tsinelas.
+      - type: translate
+        prompt_tl: Bago ang sapatos ko.
+        answer_en: My shoes are new.
+        extra_words: [old, shirt, pants]
+      - type: fill_blank
+        sentence: "Magsuot ka ng ___ sa labas."
+        translation: "Wear slippers outside."
+        answer: tsinelas
+        options: [tsinelas, sombrero, medyas]
+      - type: listen
+        audio: bago_ang_sapatos_ko
+        answer_tl: Bago ang sapatos ko
+        extra_words: [damit, luma]
+      - type: choice
+        prompt: "Which do you put on your feet first?"
+        answer: medyas
+        distractors: [sapatos, sombrero, pantalon]
+        audio: medyas
+        audio_text: Medyas.
+      - type: translate
+        prompt_en: I like this shirt.
+        answer_tl: Gusto ko ang kamisetang ito.
+        extra_words: [ayaw, pantalon, mura]
+      - type: translate
+        prompt_tl: Puti ang uniporme namin.
+        answer_en: Our uniform is white.
+        extra_words: [black, shoes, new]
+  - id: clothes-basics-2
+    title: More clothing
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: palda, en: skirt }
+          - { tl: bestida, en: dress }
+          - { tl: dyaket, en: jacket }
+          - { tl: sinturon, en: belt }
+      - type: choice
+        prompt: "'Dyaket' is worn when it is..."
+        answer: Cold
+        distractors: [Hot, Sunny, Dry]
+        audio: dyaket
+        audio_text: Dyaket.
+      - type: translate
+        prompt_tl: Maganda ang bestida mo.
+        answer_en: Your dress is beautiful.
+        extra_words: [skirt, new, expensive]
+      - type: fill_blank
+        sentence: "Magdala ka ng ___, malamig sa Baguio."
+        translation: "Bring a jacket, it is cold in Baguio."
+        answer: dyaket
+        options: [dyaket, palda, tsinelas]
+      - type: listen
+        audio: magdala_ka_ng_dyaket
+        answer_tl: Magdala ka ng dyaket
+        extra_words: [sombrero, malamig]
+      - type: choice
+        prompt: "Which holds up your pants?"
+        answer: sinturon
+        distractors: [medyas, sombrero, salamin]
+        audio: sinturon
+        audio_text: Sinturon.
+      - type: translate
+        prompt_en: I am wearing a hat.
+        answer_tl: Nakasuot ako ng sombrero.
+        extra_words: [dyaket, hindi, bago]
+      - type: translate
+        prompt_tl: Nawala ang salamin ko.
+        answer_en: I lost my glasses.
+        extra_words: [found, watch, belt]
+  - id: clothes-basics-3
+    title: Getting dressed
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: magsuot, en: to put on }
+          - { tl: magbihis, en: to get changed }
+          - { tl: maghubad, en: to take off }
+          - { tl: suot, en: worn }
+      - type: choice
+        prompt: "'Magbihis ka na' means..."
+        answer: Get changed now
+        distractors: [Take that off, Wash your clothes, Buy new clothes]
+        audio: magbihis_ka_na
+        audio_text: Magbihis ka na.
+      - type: translate
+        prompt_tl: Ano ang suot mo kanina?
+        answer_en: What were you wearing earlier?
+        extra_words: [tomorrow, bought, washed]
+      - type: fill_blank
+        sentence: "___ ka ng jacket, malamig sa labas."
+        translation: "Put on a jacket, it is cold outside."
+        answer: Magsuot
+        options: [Magsuot, Maghubad, Maglaba]
+      - type: listen
+        audio: ano_ang_suot_mo
+        answer_tl: Ano ang suot mo
+        extra_words: [saan, bago]
+      - type: choice
+        prompt: "Which sentence describes someone in a white shirt?"
+        answer: Nakaputing kamiseta siya
+        distractors: [Nakaitim na kamiseta siya, Nakapalda siya, Nakasombrero siya]
+        audio: nakaputing_kamiseta_siya
+        audio_text: Nakaputing kamiseta siya.
+      - type: translate
+        prompt_en: Take off your shoes at the door.
+        answer_tl: Maghubad ka ng sapatos sa pinto.
+        extra_words: [magsuot, medyas, bahay]
+      - type: translate
+        prompt_tl: Nagbihis ako bago umalis.
+        answer_en: I got changed before leaving.
+        extra_words: [after, arrived, washed]
+  - id: clothes-basics-4
+    title: Sizes and fit
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: sukat, en: size }
+          - { tl: kasya, en: fits }
+          - { tl: masikip, en: tight }
+          - { tl: maluwag, en: loose }
+      - type: choice
+        prompt: "'Masikip po ito' means..."
+        answer: This is too tight
+        distractors: [This is too loose, This is too long, This is too expensive]
+        audio: masikip_po_ito
+        audio_text: Masikip po ito.
+      - type: translate
+        prompt_tl: Kasya po ba ito sa akin?
+        answer_en: Does this fit me?
+        extra_words: [cheap, size, buy]
+      - type: fill_blank
+        sentence: "Masyadong ___ ang pantalon, mahulog na."
+        translation: "The pants are too loose, they are falling down."
+        answer: maluwag
+        options: [maluwag, masikip, maikli]
+      - type: listen
+        audio: kasya_po_ba_ito
+        answer_tl: Kasya po ba ito
+        extra_words: [sukat, masikip]
+      - type: choice
+        prompt: "You need a bigger size. You say..."
+        answer: Meron po bang mas malaki?
+        distractors: [Meron po bang mas mura?, Meron po bang mas maliit?, Meron po bang mas mahaba?]
+        audio: meron_po_bang_mas_malaki
+        audio_text: Meron po bang mas malaki?
+      - type: translate
+        prompt_en: May I try this on?
+        answer_tl: Pwede ko po bang sukatin ito?
+        extra_words: [bilhin, iyan, salamat]
+      - type: translate
+        prompt_tl: Maikli po ang manggas para sa akin.
+        answer_en: The sleeves are short for me.
+        extra_words: [long, tight, pants]
+  - id: clothes-basics-5
+    title: Clothes and weather
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: payong, en: umbrella }
+          - { tl: kapote, en: raincoat }
+          - { tl: sando, en: sleeveless shirt }
+          - { tl: shorts, en: shorts }
+      - type: choice
+        prompt: "What do you bring in tag-ulan?"
+        answer: payong
+        distractors: [sombrero, sinturon, medyas]
+        audio: payong
+        audio_text: Payong.
+      - type: translate
+        prompt_tl: Magdala ka ng payong, uulan mamaya.
+        answer_en: Bring an umbrella, it will rain later.
+        extra_words: [jacket, sunny, yesterday]
+      - type: fill_blank
+        sentence: "Mainit ngayon, magsuot ka na lang ng ___."
+        translation: "It is hot today, just wear a sleeveless shirt."
+        answer: sando
+        options: [sando, dyaket, kapote]
+      - type: listen
+        audio: magdala_ka_ng_payong
+        answer_tl: Magdala ka ng payong
+        extra_words: [kapote, ulan]
+      - type: choice
+        prompt: "Which is best for heavy rain on a motorcycle?"
+        answer: kapote
+        distractors: [sando, palda, salamin]
+        audio: kapote
+        audio_text: Kapote.
+      - type: translate
+        prompt_en: It is hot, I will wear shorts.
+        answer_tl: Mainit, magsusuot ako ng shorts.
+        extra_words: [malamig, dyaket, hindi]
+      - type: translate
+        prompt_tl: Basa ang damit ko sa ulan.
+        answer_en: My clothes are wet from the rain.
+        extra_words: [dry, shoes, sun]
+  - id: clothes-basics-6
+    title: At the ukay-ukay
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Ukay-ukay' is..."
+        answer: A secondhand clothes stall
+        distractors: [A shoe factory, A laundry shop, A tailor's shop]
+        audio: ukay_ukay
+        audio_text: Ukay-ukay.
+      - type: match
+        pairs:
+          - { tl: mura, en: cheap }
+          - { tl: mahal, en: expensive }
+          - { tl: luma, en: old }
+          - { tl: bago, en: new }
+      - type: translate
+        prompt_tl: Magkano po ang kamisetang ito?
+        answer_en: How much is this shirt?
+        extra_words: [dress, size, color]
+      - type: fill_blank
+        sentence: "Mura lang po, ___ pesos lang."
+        translation: "It is cheap, only fifty pesos."
+        answer: singkwenta
+        options: [singkwenta, sien, bente]
+      - type: listen
+        audio: magkano_po_ang_kamisetang_ito
+        answer_tl: Magkano po ang kamisetang ito
+        extra_words: [sukat, kulay]
+      - type: translate
+        prompt_en: Can you lower the price a little?
+        answer_tl: Pwede po bang tawaran nang konti?
+        extra_words: [bilhin, mahal, salamat]
+      - type: choice
+        prompt: "The seller says 'Huling presyo po, dos-syentos.' That means..."
+        answer: The final price is two hundred
+        distractors: [The price is two thousand, There are two left, It costs twelve]
+        audio: huling_presyo_po
+        audio_text: Huling presyo po, dos-syentos.
+      - type: translate
+        prompt_tl: Sige po, kukunin ko ito.
+        answer_en: Okay, I will take this.
+        accept: [Alright I'll take it]
+        extra_words: [leave, cheaper, tomorrow]

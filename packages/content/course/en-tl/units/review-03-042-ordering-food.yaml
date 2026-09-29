@@ -1,0 +1,373 @@
+# Generated from 042-ordering-food.yaml. Review pass 3 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: ordering-food-review-03
+title: Ordering food - Review 3
+section: foundations
+description: "Review ordering food. Recommended interval: three days later."
+tip: Answer from memory before using choices or hints. This active recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: ordering-food-3-review-03
+    title: Answering the staff - Active recall
+    xp: 10
+    exercises:
+      - audio: kakainin_dito
+        audio_text: Kakainin dito.
+        type: choice
+        prompt: "'Kakainin dito' means..."
+        answer: It will be eaten here
+        distractors:
+          - It is to go
+          - It is already cooked
+          - It is not available
+      - audio: iyon_lang_po_salamat
+        type: listen
+        answer_tl: Iyon lang po salamat
+        extra_words:
+          - dagdag, inumin
+      - type: translate
+        prompt_en: Dine-in, please.
+        answer_tl: Dito po kami kakain.
+        extra_words:
+          - take-out, bukas, wala
+      - type: match
+        pairs:
+          - tl: Dine-in po ba?
+            en: Is it for dine-in?
+          - tl: Take-out po.
+            en: To go, please.
+          - tl: Anong inumin po?
+            en: What drink?
+          - tl: Iyon lang po.
+            en: That's all.
+      - audio: tubig_na_lang_po
+        audio_text: Tubig na lang po.
+        type: choice
+        prompt: The staff asks 'Anong inumin po?' A good answer is...
+        answer: Tubig na lang po
+        distractors:
+          - Sa mesa po
+          - Wala pong mesa
+          - Mahal po masyado
+      - type: translate
+        prompt_en: To go, please.
+        answer_tl: Take-out po.
+        extra_words:
+          - dito, wala, mamaya
+      - type: translate
+        prompt_tl: Iyon lang po, salamat.
+        answer_en: That's all, thank you.
+        extra_words:
+          - more, later, sorry
+      - type: fill_blank
+        sentence: Anong ___ po ang gusto ninyo?
+        translation: What drink would you like?
+        answer: inumin
+        options:
+          - inumin
+          - mesa
+          - sukli
+  - id: ordering-food-4-review-03
+    title: Changing your order - Active recall
+    xp: 10
+    exercises:
+      - audio: pwede_po_bang_palitan
+        type: listen
+        answer_tl: Pwede po bang palitan
+        extra_words:
+          - kanselahin, dagdag
+      - type: translate
+        prompt_tl: Isa na lang po, hindi dalawa.
+        answer_en: Just one, not two.
+        extra_words:
+          - three, rice, later
+      - type: match
+        pairs:
+          - tl: palitan
+            en: to replace
+          - tl: kanselahin
+            en: to cancel
+          - tl: bawas
+            en: less
+          - tl: Pwede po ba?
+            en: Is it possible?
+      - audio: pwede_po_bang_palitan
+        audio_text: Pwede po bang palitan?
+        type: choice
+        prompt: "'Pwede po bang palitan?' means..."
+        answer: Can it be changed?
+        distractors:
+          - Can you cook it?
+          - Can I pay later?
+          - Can we sit here?
+      - type: translate
+        prompt_en: Please cancel the soup.
+        answer_tl: Pakikansela po ang sabaw.
+        extra_words:
+          - dagdag, kanin, bukas
+      - type: translate
+        prompt_tl: Bawas po ng asin.
+        answer_en: Less salt, please.
+        extra_words:
+          - more, sugar, water
+      - type: fill_blank
+        sentence: Pwede po bang ___ ng kanin?
+        translation: Can I add rice?
+        answer: dagdag
+        options:
+          - dagdag
+          - bawas
+          - kansela
+      - audio: mali_po_ang_order_ko
+        audio_text: Pasensya po, mali po ang order ko.
+        type: choice
+        prompt: You ordered the wrong dish. You say...
+        answer: Pasensya po, mali po ang order ko
+        distractors:
+          - Salamat po sa order
+          - Mahal po ang order
+          - Wala po akong gutom
+  - id: ordering-food-5-review-03
+    title: Waiting for the food - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Hindi pa dumarating ang order namin.
+        answer_en: Our order has not arrived yet.
+        extra_words:
+          - already, paid, tomorrow
+      - type: match
+        pairs:
+          - tl: Gaano katagal?
+            en: How long?
+          - tl: sandali
+            en: a moment
+          - tl: matagal
+            en: long
+          - tl: darating
+            en: it will arrive
+      - audio: gaano_po_katagal
+        audio_text: Gaano po katagal?
+        type: choice
+        prompt: "'Gaano po katagal?' means..."
+        answer: How long will it take?
+        distractors:
+          - How much is it?
+          - How many are there?
+          - Where is it?
+      - type: translate
+        prompt_en: How long will the food take?
+        answer_tl: Gaano po katagal ang pagkain?
+        extra_words:
+          - magkano, sukli, mesa
+      - type: translate
+        prompt_tl: Limang minuto na lang po.
+        answer_en: Just five more minutes.
+        extra_words:
+          - hours, tomorrow, three
+      - type: fill_blank
+        sentence: ___ po ba ang order namin?
+        translation: Will our order take long?
+        answer: Matagal
+        options:
+          - Matagal
+          - Mahal
+          - Malamig
+      - audio: sandali_lang_po_paparating_na
+        audio_text: Sandali lang po, paparating na.
+        type: choice
+        prompt: The staff says 'Sandali lang po, paparating na.' That means...
+        answer: Just a moment, it's coming
+        distractors:
+          - Sorry, we're out of it
+          - Please pay first
+          - We are closing now
+      - audio: gaano_po_katagal_ang_pagkain
+        type: listen
+        answer_tl: Gaano po katagal ang pagkain
+        extra_words:
+          - magkano, mesa
+  - id: ordering-food-6-review-03
+    title: A full order - Active recall
+    xp: 10
+    exercises:
+      - audio: dalawang_adobo_isang_kanin_at_tubig_po
+        audio_text: Dalawang adobo, isang kanin, at tubig po.
+        type: choice
+        prompt: Order two adobo, one rice, and water. Which is right?
+        answer: Dalawang adobo, isang kanin, at tubig po
+        distractors:
+          - Adobo dalawa kanin tubig wala po
+          - Dalawa po ang tubig lang
+          - Isang adobo po lang salamat
+      - type: translate
+        prompt_en: One order of sinigang and extra rice.
+        answer_tl: Isang order po ng sinigang at dagdag na kanin.
+        extra_words:
+          - adobo, bawas, wala
+      - type: match
+        pairs:
+          - tl: Ano pong order ninyo?
+            en: What is your order?
+          - tl: Iyon na po lahat.
+            en: That's everything.
+          - tl: Ulitin ko po.
+            en: Let me repeat it.
+          - tl: Tama po.
+            en: That's right.
+      - type: translate
+        prompt_tl: Pakiulit po ng order namin.
+        answer_en: Please repeat our order.
+        extra_words:
+          - cancel, pay, tomorrow
+      - type: fill_blank
+        sentence: Tama po, ___ na po lahat.
+        translation: That's right, that's everything.
+        answer: iyon
+        options:
+          - iyon
+          - sino
+          - saan
+      - audio: iyon_na_po_lahat
+        type: listen
+        answer_tl: Iyon na po lahat
+        extra_words:
+          - dagdag, tama
+      - audio: tama_po_salamat
+        audio_text: Tama po, salamat.
+        type: choice
+        prompt: The staff repeats your order. You confirm by saying...
+        answer: Tama po, salamat
+        distractors:
+          - Mali po lahat
+          - Wala po akong order
+          - Bukas na lang po
+      - type: translate
+        prompt_en: We will eat here.
+        answer_tl: Dito po kami kakain.
+        extra_words:
+          - take-out, bukas, bahay
+  - id: ordering-food-1-review-03
+    title: Placing an order - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I will order now.
+        answer_tl: Oorder na po ako.
+        extra_words:
+          - bukas, kakain, wala
+      - type: fill_blank
+        sentence: ___ po ng sinigang.
+        translation: One serving of sinigang, please.
+        answer: Isa
+        options:
+          - Isa
+          - Saan
+          - Sino
+      - audio: isang_adobo_po
+        type: listen
+        answer_tl: Isang adobo po
+        extra_words:
+          - dalawang, sinigang
+      - audio: order_po_ako_ng_adobo
+        audio_text: Order po ako ng adobo.
+        type: choice
+        prompt: Which is a normal way to start your order?
+        answer: Order po ako ng adobo
+        distractors:
+          - Ako ay nag-uutos ng adobo
+          - Adobo ako po ay
+          - Adobo po wala ako
+      - type: translate
+        prompt_tl: Dalawang order po ng pancit.
+        answer_en: Two orders of noodles, please.
+        extra_words:
+          - three, rice, water
+      - type: match
+        pairs:
+          - tl: umorder
+            en: to order
+          - tl: order
+            en: an order
+          - tl: isang order
+            en: one order
+          - tl: dagdag
+            en: extra
+      - audio: isang_adobo_po
+        audio_text: Isang adobo po.
+        type: choice
+        prompt: "'Isang adobo po' means..."
+        answer: One adobo, please
+        distractors:
+          - Adobo is delicious
+          - Where is the adobo?
+          - No adobo, thank you
+      - audio: dagdag_po_ng_kanin
+        audio_text: Dagdag po ng kanin.
+        type: choice
+        prompt: "'Dagdag po ng kanin' means..."
+        answer: Extra rice, please
+        distractors:
+          - Less rice, please
+          - No rice, please
+          - The rice is cold
+  - id: ordering-food-2-review-03
+    title: Common dishes - Active recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Niluto sa gata ang ___.
+        translation: Ginataan is cooked in coconut milk.
+        answer: ginataan
+        options:
+          - ginataan
+          - adobo
+          - lechon
+      - audio: lechon
+        audio_text: Lechon.
+        type: choice
+        prompt: "'Lechon' means..."
+        answer: Roast pig
+        distractors:
+          - Fried chicken
+          - Grilled fish
+          - Beef stew
+      - audio: maasim_ang_sinigang
+        type: listen
+        answer_tl: Maasim ang sinigang
+        extra_words:
+          - matamis, adobo
+      - type: translate
+        prompt_tl: Paborito ko ang adobong manok.
+        answer_en: My favorite is chicken adobo.
+        extra_words:
+          - pork, soup, sweet
+      - type: match
+        pairs:
+          - tl: adobo
+            en: adobo
+          - tl: sinigang
+            en: sour soup
+          - tl: lechon
+            en: roast pig
+          - tl: ginataan
+            en: cooked in coconut milk
+      - audio: sinigang
+        audio_text: Sinigang.
+        type: choice
+        prompt: "'Sinigang' is..."
+        answer: A sour soup
+        distractors:
+          - A grilled dish
+          - A sweet dessert
+          - A fried noodle
+      - type: translate
+        prompt_en: I want sinigang with fish.
+        answer_tl: Gusto ko ng sinigang na isda.
+        extra_words:
+          - baboy, ayaw, kanin
+      - type: translate
+        prompt_tl: Maasim ang sinigang.
+        answer_en: The sinigang is sour.
+        extra_words:
+          - sweet, spicy, cold

@@ -1,0 +1,271 @@
+id: days-of-week
+title: Days of the week
+section: foundations
+description: Name the seven days and say when something happens this week.
+tip: >-
+  The day names come from Spanish, and all of them are capitalized: Lunes,
+  Martes, Miyerkules, Huwebes, Biyernes, Sabado, Linggo. Use "sa" for one coming
+  day — "Sa Sabado ako aalis." = I leave on Saturday — and "tuwing" for a repeat
+  — "Tuwing Linggo kami nagsisimba." = We go to church every Sunday. "Linggo"
+  means both Sunday and week, so listen for context.
+lessons:
+  - id: days-of-week-1
+    title: Lunes to Miyerkules
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: Lunes, en: Monday }
+          - { tl: Martes, en: Tuesday }
+          - { tl: Miyerkules, en: Wednesday }
+          - { tl: araw, en: day }
+      - type: choice
+        prompt: "'Lunes' is..."
+        answer: Monday
+        distractors: [Sunday, Tuesday, Friday]
+        audio: lunes
+        audio_text: Lunes.
+      - type: translate
+        prompt_tl: Sa Lunes ang klase namin.
+        answer_en: Our class is on Monday.
+        extra_words: [Tuesday, work, tomorrow]
+      - type: fill_blank
+        sentence: "___ ngayon, may pasok tayo."
+        translation: "It is Wednesday today, we have work."
+        answer: Miyerkules
+        options: [Miyerkules, Sabado, Linggo]
+      - type: listen
+        audio: sa_martes
+        answer_tl: Sa Martes
+        extra_words: [Lunes, bukas]
+      - type: choice
+        prompt: "Which day comes right after Lunes?"
+        answer: Martes
+        distractors: [Miyerkules, Huwebes, Linggo]
+        audio: martes
+        audio_text: Martes.
+      - type: translate
+        prompt_en: I work on Tuesday.
+        answer_tl: Nagtatrabaho ako sa Martes.
+        extra_words: [Lunes, bahay, hindi]
+      - type: translate
+        prompt_tl: Anong araw ngayon?
+        answer_en: What day is it today?
+        extra_words: [time, tomorrow, month]
+  - id: days-of-week-2
+    title: Huwebes to Linggo
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: Huwebes, en: Thursday }
+          - { tl: Biyernes, en: Friday }
+          - { tl: Sabado, en: Saturday }
+          - { tl: Linggo, en: Sunday }
+      - type: choice
+        prompt: "'Biyernes' is..."
+        answer: Friday
+        distractors: [Thursday, Saturday, Wednesday]
+        audio: biyernes
+        audio_text: Biyernes.
+      - type: translate
+        prompt_tl: Sa Sabado kami pupunta sa dagat.
+        answer_en: We are going to the beach on Saturday.
+        extra_words: [Sunday, mountain, yesterday]
+      - type: fill_blank
+        sentence: "Tuwing ___ kami nagsisimba."
+        translation: "We go to church every Sunday."
+        answer: Linggo
+        options: [Linggo, Biyernes, Huwebes]
+        hint: '"Tuwing" marks something that repeats.'
+      - type: listen
+        audio: sa_biyernes_ng_gabi
+        answer_tl: Sa Biyernes ng gabi
+        extra_words: [Sabado, umaga]
+      - type: choice
+        prompt: "Which two days are the weekend?"
+        answer: Sabado at Linggo
+        distractors: [Biyernes at Sabado, Linggo at Lunes, Huwebes at Biyernes]
+        audio: sabado_at_linggo
+        audio_text: Sabado at Linggo.
+      - type: translate
+        prompt_en: My birthday is on Thursday.
+        answer_tl: Sa Huwebes ang kaarawan ko.
+        extra_words: [Biyernes, bukas, handaan]
+      - type: translate
+        prompt_tl: Sarado ang tindahan tuwing Linggo.
+        answer_en: The store is closed every Sunday.
+        extra_words: [open, Saturday, market]
+  - id: days-of-week-3
+    title: Today, tomorrow, yesterday
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: ngayon, en: today }
+          - { tl: bukas, en: tomorrow }
+          - { tl: kahapon, en: yesterday }
+          - { tl: makalawa, en: the day after tomorrow }
+      - type: choice
+        prompt: "'Kahapon' means..."
+        answer: Yesterday
+        distractors: [Tomorrow, Today, Last week]
+        audio: kahapon
+        audio_text: Kahapon.
+      - type: translate
+        prompt_tl: Bukas na lang tayo pumunta.
+        answer_en: Let's go tomorrow instead.
+        extra_words: [today, yesterday, later]
+      - type: fill_blank
+        sentence: "___ ako dumating, hindi kahapon."
+        translation: "I arrived today, not yesterday."
+        answer: Ngayon
+        options: [Ngayon, Bukas, Makalawa]
+      - type: listen
+        audio: bukas_ng_umaga
+        answer_tl: Bukas ng umaga
+        extra_words: [kahapon, gabi]
+      - type: choice
+        prompt: "'Makalawa' means..."
+        answer: The day after tomorrow
+        distractors: [The day before yesterday, Next week, In two hours]
+        audio: makalawa
+        audio_text: Makalawa.
+      - type: translate
+        prompt_en: I was tired yesterday.
+        answer_tl: Pagod ako kahapon.
+        extra_words: [bukas, masaya, siya]
+      - type: translate
+        prompt_tl: Wala akong pasok bukas.
+        answer_en: I have no work tomorrow.
+        accept: [I have no class tomorrow]
+        extra_words: [today, tired, busy]
+  - id: days-of-week-4
+    title: This week and next
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: ngayong linggo, en: this week }
+          - { tl: sa susunod na linggo, en: next week }
+          - { tl: noong isang linggo, en: last week }
+          - { tl: katapusan ng linggo, en: weekend }
+      - type: choice
+        prompt: "'Sa susunod na linggo' means..."
+        answer: Next week
+        distractors: [Last week, This week, Every week]
+        audio: sa_susunod_na_linggo
+        audio_text: Sa susunod na linggo.
+      - type: translate
+        prompt_tl: Ngayong linggo ako busy.
+        answer_en: I am busy this week.
+        extra_words: [next, free, month]
+      - type: fill_blank
+        sentence: "Noong isang ___ pa siya umalis."
+        translation: "She left as early as last week."
+        answer: linggo
+        options: [linggo, buwan, taon]
+      - type: listen
+        audio: sa_katapusan_ng_linggo
+        answer_tl: Sa katapusan ng linggo
+        extra_words: [susunod, Lunes]
+      - type: choice
+        prompt: "Which phrase talks about the past?"
+        answer: noong isang linggo
+        distractors: [sa susunod na linggo, ngayong linggo, bukas ng umaga]
+      - type: translate
+        prompt_en: See you next week.
+        answer_tl: Magkita tayo sa susunod na linggo.
+        extra_words: [bukas, kahapon, siya]
+      - type: translate
+        prompt_tl: Tuwing katapusan ng linggo kami nagluluto.
+        answer_en: We cook on weekends.
+        extra_words: [Monday, eat, sometimes]
+  - id: days-of-week-5
+    title: Making plans
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: libre, en: free }
+          - { tl: busy, en: busy }
+          - { tl: pasok, en: work or class day }
+          - { tl: bakasyon, en: vacation }
+      - type: choice
+        prompt: "'Libre ka ba sa Sabado?' asks..."
+        answer: Are you free on Saturday?
+        distractors: [Is it free on Saturday?, Do you work on Saturday?, Where are you on Saturday?]
+        audio: libre_ka_ba_sa_sabado
+        audio_text: Libre ka ba sa Sabado?
+      - type: translate
+        prompt_tl: May pasok ako sa Lunes hanggang Biyernes.
+        answer_en: I have work from Monday to Friday.
+        accept: [I have class from Monday to Friday]
+        extra_words: [weekend, rest, night]
+      - type: fill_blank
+        sentence: "___ ako sa Miyerkules, may meeting kasi."
+        translation: "I am busy on Wednesday because I have a meeting."
+        answer: Busy
+        options: [Busy, Libre, Pagod]
+      - type: listen
+        audio: libre_ako_sa_linggo
+        answer_tl: Libre ako sa Linggo
+        extra_words: [busy, Sabado]
+      - type: choice
+        prompt: "Which reply accepts an invitation for Sunday?"
+        answer: Sige, sa Linggo tayo
+        distractors: ["Pasensya na, busy ako", Bukas na lang, Wala akong oras]
+        audio: sige_sa_linggo_tayo
+        audio_text: Sige, sa Linggo tayo.
+      - type: translate
+        prompt_en: Are you free tomorrow?
+        answer_tl: Libre ka ba bukas?
+        extra_words: [Sabado, busy, siya]
+      - type: translate
+        prompt_tl: Sa Huwebes na lang po tayo magkita.
+        answer_en: Let's meet on Thursday instead.
+        extra_words: [Friday, eat, today]
+  - id: days-of-week-6
+    title: A week at a glance
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "A friend asks 'Anong araw ang bakasyon mo?'. They want to know..."
+        answer: What day your holiday falls on
+        distractors: [Where you will go, How long the trip is, Who is coming along]
+        audio: anong_araw_ang_bakasyon_mo
+        audio_text: Anong araw ang bakasyon mo?
+      - type: match
+        pairs:
+          - { tl: iskedyul, en: schedule }
+          - { tl: pahinga, en: rest day }
+          - { tl: umaga, en: morning }
+          - { tl: hapon, en: afternoon }
+      - type: translate
+        prompt_tl: Ang pahinga ko ay tuwing Martes.
+        answer_en: My rest day is every Tuesday.
+        extra_words: [Monday, work, morning]
+      - type: fill_blank
+        sentence: "Sa ___ ng Sabado ako naglalaba."
+        translation: "I do the laundry on Saturday morning."
+        answer: umaga
+        options: [umaga, gabi, hapon]
+      - type: listen
+        audio: tuwing_martes_ang_pahinga_ko
+        answer_tl: Tuwing Martes ang pahinga ko
+        extra_words: [Linggo, trabaho]
+      - type: translate
+        prompt_en: My schedule is full this week.
+        answer_tl: Puno ang iskedyul ko ngayong linggo.
+        extra_words: [bukas, libre, Sabado]
+      - type: choice
+        prompt: "Which sentence says something happens every week?"
+        answer: Tuwing Biyernes may practice kami
+        distractors: [Sa Biyernes may practice kami, Kahapon may practice kami, Bukas may practice kami]
+        audio: tuwing_biyernes_may_practice_kami
+        audio_text: Tuwing Biyernes may practice kami.
+      - type: translate
+        prompt_tl: Salamat, sa Lunes ulit.
+        answer_en: Thanks, see you Monday.
+        accept: ["Thank you, until Monday"]
+        extra_words: [Sunday, tomorrow, sorry]

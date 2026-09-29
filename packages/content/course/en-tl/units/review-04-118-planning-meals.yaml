@@ -1,0 +1,415 @@
+# Generated from 118-planning-meals.yaml. Review pass 4 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: planning-meals-review-04
+title: Planning meals - Review 4
+section: everyday
+description: "Review planning meals. Recommended interval: one week later."
+tip: Answer from memory before using choices or hints. This mixed retrieval pass changes the exercise order
+  between reviews.
+lessons:
+  - id: planning-meals-4-review-04
+    title: Who cooks, who buys - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I'll buy the ingredients this afternoon.
+        answer_tl: Bibilhin ko ang sangkap mamayang hapon.
+        extra_words:
+          - kahapon
+          - magluluto
+          - siya
+      - audio: kumpleto_na_ang_sangkap
+        type: listen
+        answer_tl: Kumpleto na ang sangkap
+        extra_words:
+          - kulang
+          - bukas
+      - audio: ako_na_ang_magluluto_mamayang_gabi
+        audio_text: Ako na ang magluluto mamayang gabi.
+        type: choice
+        prompt: How do you offer to cook tonight?
+        answer: Ako na ang magluluto mamayang gabi
+        distractors:
+          - Ikaw na ang magluluto mamayang gabi
+          - Wala akong lulutuin mamayang gabi
+          - Kumain na ako kaninang gabi
+      - type: fill_blank
+        sentence: Kulang pa ang ___ para sa sinigang.
+        translation: We're still short on ingredients for the sinigang.
+        answer: sangkap
+        options:
+          - sangkap
+          - pinggan
+          - listahan
+      - type: translate
+        prompt_tl: Ikaw ang mamalengke, ako ang magluluto.
+        answer_en: You go to the market, I'll cook.
+        extra_words:
+          - wash
+          - tomorrow
+          - eat
+      - audio: kumpleto_na_ang_sangkap
+        audio_text: Kumpleto na ang sangkap.
+        type: choice
+        prompt: "'Kumpleto na ang sangkap' means..."
+        answer: We have all the ingredients
+        distractors:
+          - The dish is finished
+          - The market is closed
+          - The food is ready
+      - type: match
+        pairs:
+          - tl: mamalengke
+            en: to go to the market
+          - tl: sangkap
+            en: ingredient
+          - tl: handa
+            en: prepared
+          - tl: kasama
+            en: companion
+      - type: translate
+        prompt_tl: Sino ang magluluto ngayon?
+        answer_en: Who is cooking today?
+        extra_words:
+          - where
+          - bought
+          - tomorrow
+  - id: planning-meals-5-review-04
+    title: Mixed practice - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Prutas na lang ang panghimagas.
+        answer_en: Let's just have fruit for dessert.
+        extra_words:
+          - meat
+          - breakfast
+          - cook
+      - type: translate
+        prompt_en: The children don't eat vegetables.
+        answer_tl: Ayaw ng mga bata sa gulay.
+        extra_words:
+          - gusto
+          - karne
+          - kanin
+      - audio: masyadong_maraming_karne
+        type: listen
+        answer_tl: Masyadong maraming karne
+        extra_words:
+          - gulay
+          - kaunti
+      - audio: isda_bukas_at_gulay_sa_miyerkules
+        audio_text: Isda bukas at gulay sa Miyerkules.
+        type: choice
+        prompt: Which sentence balances the plan?
+        answer: Isda bukas at gulay sa Miyerkules
+        distractors:
+          - Karne bukas at karne sa Miyerkules
+          - Wala tayong ulam bukas
+          - Kanin lang ang ulam natin
+      - type: fill_blank
+        sentence: Magdagdag ka ng ___ para masarap.
+        translation: Add some seasoning so it tastes good.
+        answer: pampalasa
+        options:
+          - pampalasa
+          - tubig
+          - yelo
+      - type: translate
+        prompt_tl: Masyadong maraming karne ngayong linggo.
+        answer_en: There's too much meat this week.
+        extra_words:
+          - vegetables
+          - little
+          - month
+      - audio: gulay_naman_ngayon
+        audio_text: Gulay naman ngayon.
+        type: choice
+        prompt: "'Gulay naman ngayon' means..."
+        answer: Let's have vegetables this time
+        distractors:
+          - We had vegetables already
+          - I don't like vegetables
+          - Buy vegetables tomorrow
+      - type: match
+        pairs:
+          - tl: gulay
+            en: vegetables
+          - tl: karne
+            en: meat
+          - tl: prutas
+            en: fruit
+          - tl: pampalasa
+            en: seasoning
+  - id: planning-meals-6-review-04
+    title: Agreeing on a menu - Mixed retrieval
+    xp: 10
+    exercises:
+      - audio: adobong_manok_siguro
+        audio_text: Adobong manok siguro.
+        type: choice
+        prompt: Someone asks 'Ano ang lulutuin natin bukas?' Answer naturally.
+        answer: Adobong manok siguro
+        distractors:
+          - Sa palengke po
+          - Mamaya na lang ako
+          - Malinis na ang kusina
+      - type: translate
+        prompt_en: We'll cook sinigang because the weather is cold.
+        answer_tl: Magluluto tayo ng sinigang kasi malamig ang panahon.
+        extra_words:
+          - mainit
+          - adobo
+          - kahapon
+      - audio: sige_matagal_na_tayong_hindi_kumakain_niyan
+        audio_text: Sige, matagal na tayong hindi kumakain niyan.
+        type: choice
+        prompt: A friend suggests pancit. How do you agree warmly?
+        answer: Sige, matagal na tayong hindi kumakain niyan
+        distractors:
+          - Ayaw ko niyan, mahal kasi
+          - Kahapon lang tayo kumain niyan
+          - Wala tayong pansit sa bahay
+      - audio: sang_ayon_ako_sa_plano_mo
+        type: listen
+        answer_tl: Sang-ayon ako sa plano mo
+        extra_words:
+          - ayaw
+          - bukas
+      - type: fill_blank
+        sentence: ___ ba tayong magluto ng dalawang ulam?
+        translation: Can we cook two dishes?
+        answer: Pwede
+        options:
+          - Pwede
+          - Ayaw
+          - Ubos
+      - type: translate
+        prompt_tl: Sang-ayon ako sa plano mo.
+        answer_en: I agree with your plan.
+        extra_words:
+          - against
+          - cooked
+          - tomorrow
+      - type: translate
+        prompt_en: Maybe something different this time.
+        answer_tl: Iba naman siguro ngayon.
+        extra_words:
+          - pareho
+          - bukas
+          - ayaw
+      - type: match
+        pairs:
+          - tl: siguro
+            en: maybe
+          - tl: pwede
+            en: possible
+          - tl: sang-ayon
+            en: to agree
+          - tl: iba naman
+            en: something different
+  - id: planning-meals-1-review-04
+    title: What's for dinner - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Magluluto ako ng hapunan.
+        answer_en: I'll cook dinner.
+        extra_words:
+          - breakfast
+          - ate
+          - buying
+      - audio: magluluto
+        audio_text: Magluluto.
+        type: choice
+        prompt: "'Magluluto' is which aspect?"
+        answer: Will cook
+        distractors:
+          - Is cooking
+          - Cooked
+          - Has cooked
+      - audio: ano_ang_ulam_natin
+        audio_text: Ano ang ulam natin?
+        type: choice
+        prompt: "'Ano ang ulam natin?' means..."
+        answer: What are we having with rice?
+        distractors:
+          - Where are we eating?
+          - Who is cooking?
+          - When do we eat?
+      - type: match
+        pairs:
+          - tl: ulam
+            en: main dish
+          - tl: pagkain
+            en: food
+          - tl: magluto
+            en: to cook
+          - tl: gutom
+            en: hungry
+      - type: translate
+        prompt_en: I'm cooking fish tonight.
+        answer_tl: Magluluto ako ng isda mamayang gabi.
+        extra_words:
+          - manok
+          - kahapon
+          - kumakain
+      - audio: gutom_na_ako
+        audio_text: Gutom na ako.
+        type: choice
+        prompt: "'Gutom na ako' means..."
+        answer: I'm hungry now
+        distractors:
+          - I'm full now
+          - I'm thirsty now
+          - I'm tired now
+      - audio: ano_ang_ulam_natin
+        type: listen
+        answer_tl: Ano ang ulam natin
+        extra_words:
+          - saan
+          - bukas
+      - type: fill_blank
+        sentence: Ano ang gusto mong ___ bukas?
+        translation: What do you want to eat tomorrow?
+        answer: kainin
+        options:
+          - kainin
+          - lutuin
+          - bilhin
+  - id: planning-meals-2-review-04
+    title: Making suggestions - Mixed retrieval
+    xp: 10
+    exercises:
+      - audio: ayaw_ko_ng_isda_ngayon
+        audio_text: Ayaw ko ng isda ngayon.
+        type: choice
+        prompt: How do you politely turn down a suggestion?
+        answer: Ayaw ko ng isda ngayon
+        distractors:
+          - Sige, isda na lang
+          - Masarap ang isda
+          - Bumili ka ng isda
+      - type: fill_blank
+        sentence: ___ na lang, tamad ako magluto.
+        translation: Let's just order out, I'm too lazy to cook.
+        answer: Magpa-deliver
+        options:
+          - Magpa-deliver
+          - Magluto
+          - Mamalengke
+      - type: translate
+        prompt_en: What if we cook adobo instead?
+        answer_tl: Paano kung adobo na lang ang lutuin natin?
+        extra_words:
+          - sinigang
+          - bukas
+          - ayaw
+      - audio: bakit_hindi_tayo_magluto_ng_sinigang
+        audio_text: Bakit hindi tayo magluto ng sinigang?
+        type: choice
+        prompt: "'Bakit hindi tayo magluto ng sinigang?' means..."
+        answer: Why don't we cook sinigang?
+        distractors:
+          - Do you like sinigang?
+          - Where do we buy sinigang?
+          - Who cooked the sinigang?
+      - type: match
+        pairs:
+          - tl: bakit hindi
+            en: why not
+          - tl: paano kung
+            en: what if
+          - tl: sige
+            en: okay
+          - tl: ayaw ko
+            en: I don't want to
+      - type: translate
+        prompt_tl: Kahit ano, basta masarap.
+        answer_en: Anything, as long as it's tasty.
+        extra_words:
+          - cheap
+          - cooked
+          - nothing
+      - type: translate
+        prompt_tl: Gusto ko sana ng gulay.
+        answer_en: I'd like some vegetables.
+        accept:
+          - I would like vegetables
+        extra_words:
+          - meat
+          - cooked
+          - tomorrow
+      - audio: sige_adobo_na_lang
+        type: listen
+        answer_tl: Sige adobo na lang
+        extra_words:
+          - ayaw
+          - isda
+  - id: planning-meals-3-review-04
+    title: The week's plan - Mixed retrieval
+    xp: 10
+    exercises:
+      - audio: sa_sabado_tayo_mamalengke
+        type: listen
+        answer_tl: Sa Sabado tayo mamalengke
+        extra_words:
+          - Linggo
+          - magluluto
+      - audio: ano_ang_plano_natin_bukas
+        audio_text: Ano ang plano natin bukas?
+        type: choice
+        prompt: Which asks what the plan is for tomorrow?
+        answer: Ano ang plano natin bukas?
+        distractors:
+          - Ano ang kinain natin kahapon?
+          - Saan tayo kakain mamaya?
+          - Sino ang nagluto kagabi?
+      - type: fill_blank
+        sentence: Sa ___ tayo mamalengke.
+        translation: We'll go to the market on Saturday.
+        answer: Sabado
+        options:
+          - Sabado
+          - Lunes
+          - Martes
+      - type: translate
+        prompt_en: On Sunday we cook something special.
+        answer_tl: Tuwing Linggo, may espesyal kaming niluluto.
+        extra_words:
+          - Lunes
+          - mamaya
+          - bumibili
+      - audio: sa_miyerkules_pansit_ang_ulam
+        audio_text: Sa Miyerkules, pansit ang ulam.
+        type: choice
+        prompt: "'Sa Miyerkules, pansit ang ulam' means..."
+        answer: On Wednesday the dish is noodles
+        distractors:
+          - On Monday the dish is noodles
+          - On Wednesday we buy noodles
+          - On Wednesday we eat out
+      - type: match
+        pairs:
+          - tl: Lunes
+            en: Monday
+          - tl: Miyerkules
+            en: Wednesday
+          - tl: Biyernes
+            en: Friday
+          - tl: Linggo
+            en: Sunday
+      - type: translate
+        prompt_en: Let's plan the meals for the week.
+        answer_tl: Planuhin natin ang mga ulam sa isang linggo.
+        extra_words:
+          - bilhin
+          - buwan
+          - bukas
+      - type: translate
+        prompt_tl: Tatlong ulam lang sa isang linggo, paulit-ulit.
+        answer_en: Only three dishes in a week, over and over.
+        extra_words:
+          - four
+          - month
+          - new

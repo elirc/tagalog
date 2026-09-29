@@ -1,0 +1,399 @@
+# Generated from 089-how-you-feel.yaml. Review pass 3 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: how-you-feel-review-03
+title: How you feel - Review 3
+section: foundations
+description: "Review how you feel. Recommended interval: three days later."
+tip: Answer from memory before using choices or hints. This active recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: how-you-feel-3-review-03
+    title: Hungry and thirsty - Active recall
+    xp: 10
+    exercises:
+      - audio: nauuhaw_ako_ngayon
+        type: listen
+        answer_tl: Nauuhaw ako ngayon
+        extra_words:
+          - gutom
+          - siya
+      - type: choice
+        prompt: After a big meal you say...
+        answer: Busog na ako
+        distractors:
+          - Gutom na ako
+          - Uhaw na ako
+          - Pagod na ako
+      - type: choice
+        prompt: "'Uhaw' means..."
+        answer: Thirsty
+        distractors:
+          - Hungry
+          - Full
+          - Sleepy
+      - type: match
+        pairs:
+          - tl: gutom
+            en: hungry
+          - tl: uhaw
+            en: thirsty
+          - tl: busog
+            en: full
+          - tl: tubig
+            en: water
+      - audio: gutom_na_ako
+        audio_text: Gutom na ako.
+        type: choice
+        prompt: "'Gutom na ako' means..."
+        answer: I am hungry now
+        distractors:
+          - I am full now
+          - I am thirsty now
+          - I was hungry then
+      - type: translate
+        prompt_tl: Nauuhaw ako, may tubig ka ba?
+        answer_en: I am thirsty, do you have water?
+        extra_words:
+          - hungry
+          - food
+          - hot
+      - type: translate
+        prompt_en: I am full, thank you.
+        answer_tl: Busog na ako, salamat.
+        extra_words:
+          - gutom
+          - po
+          - uhaw
+      - type: fill_blank
+        sentence: ___ na ako kaya kakain na ako.
+        translation: I am hungry now, so I will eat.
+        answer: Gutom
+        options:
+          - Gutom
+          - Busog
+          - Pagod
+  - id: how-you-feel-4-review-03
+    title: Worried and afraid - Active recall
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Nag-aalala ako sa kanya' means..."
+        answer: I am worried about him
+        distractors:
+          - I am angry at him
+          - I am waiting for him
+          - I am talking about him
+      - type: choice
+        prompt: "'Kinakabahan' means..."
+        answer: Nervous
+        distractors:
+          - Excited
+          - Bored
+          - Angry
+      - type: match
+        pairs:
+          - tl: natatakot
+            en: afraid
+          - tl: kinakabahan
+            en: nervous
+          - tl: nag-aalala
+            en: worried
+          - tl: dilim
+            en: darkness
+      - audio: kinakabahan_ako_ngayon
+        audio_text: Kinakabahan ako ngayon.
+        type: choice
+        prompt: "'Kinakabahan ako ngayon' means..."
+        answer: I am nervous now
+        distractors:
+          - I am afraid now
+          - I am angry now
+          - I am tired now
+      - type: translate
+        prompt_tl: Natatakot ako sa dilim.
+        answer_en: I am afraid of the dark.
+        extra_words:
+          - worried
+          - noise
+          - night
+      - type: translate
+        prompt_en: Do not be afraid, I am here.
+        answer_tl: Huwag kang matakot, nandito ako.
+        extra_words:
+          - malungkot
+          - siya
+          - bukas
+      - type: fill_blank
+        sentence: ___ ako sa aso nila.
+        translation: I am afraid of their dog.
+        answer: Natatakot
+        options:
+          - Natatakot
+          - Nagugutom
+          - Nagagalit
+      - audio: huwag_kang_kabahan
+        type: listen
+        answer_tl: Huwag kang kabahan
+        extra_words:
+          - matulog
+          - ako
+  - id: how-you-feel-5-review-03
+    title: Angry and annoyed - Active recall
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Inis' is..."
+        answer: A mild annoyance
+        distractors:
+          - A strong fear
+          - A deep sadness
+          - A great joy
+      - type: match
+        pairs:
+          - tl: galit
+            en: angry
+          - tl: inis
+            en: annoyance
+          - tl: Pasensya na.
+            en: Sorry about that.
+          - tl: Wala iyon.
+            en: It is nothing.
+      - audio: galit_siya_sa_akin
+        audio_text: Galit siya sa akin.
+        type: choice
+        prompt: "'Galit siya sa akin' means..."
+        answer: He is angry at me
+        distractors:
+          - He is angry at you
+          - He is worried about me
+          - He is laughing at me
+      - type: translate
+        prompt_tl: Nainis ako sa traffic kanina.
+        answer_en: I got annoyed at the traffic earlier.
+        extra_words:
+          - happy
+          - tomorrow
+          - noise
+      - type: translate
+        prompt_en: Do not be angry, it was my mistake.
+        answer_tl: Huwag kang magalit, kasalanan ko.
+        extra_words:
+          - matakot
+          - iyo
+          - pasensya
+      - type: fill_blank
+        sentence: ___ na, hindi ko sinasadya.
+        translation: Sorry, I did not mean it.
+        answer: Pasensya
+        options:
+          - Pasensya
+          - Salamat
+          - Paalam
+      - audio: galit_ang_kapatid_ko
+        type: listen
+        answer_tl: Galit ang kapatid ko
+        extra_words:
+          - masaya
+          - ako
+      - type: choice
+        prompt: Someone apologizes to you and you accept. You say...
+        answer: Ayos lang, wala iyon
+        distractors:
+          - Galit pa rin ako
+          - Hindi kita kilala
+          - Huwag kang magalit
+  - id: how-you-feel-6-review-03
+    title: Asking how someone feels - Active recall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: Kumusta ka na?
+            en: How have you been?
+          - tl: Ayos ka lang ba?
+            en: Are you okay?
+          - tl: Bakit ka malungkot?
+            en: Why are you sad?
+          - tl: Anong nararamdaman mo?
+            en: How do you feel?
+      - audio: ayos_ka_lang_ba
+        audio_text: Ayos ka lang ba?
+        type: choice
+        prompt: "'Ayos ka lang ba?' asks..."
+        answer: Are you okay?
+        distractors:
+          - Are you ready?
+          - Are you coming?
+          - Are you alone?
+      - type: translate
+        prompt_tl: Mukhang pagod ka ngayon.
+        answer_en: You look tired today.
+        extra_words:
+          - happy
+          - yesterday
+          - sick
+      - type: translate
+        prompt_en: I feel good today.
+        answer_tl: Maganda ang pakiramdam ko ngayon.
+        extra_words:
+          - masama
+          - bukas
+          - siya
+      - type: fill_blank
+        sentence: ___ ang pakiramdam ko kaya hindi ako pumasok.
+        translation: I do not feel well, so I did not go to work.
+        answer: Masama
+        options:
+          - Masama
+          - Maganda
+          - Mabait
+      - audio: kumusta_ang_pakiramdam_mo
+        type: listen
+        answer_tl: Kumusta ang pakiramdam mo
+        extra_words:
+          - saan
+          - trabaho
+      - type: choice
+        prompt: A friend looks sad. You ask...
+        answer: Ayos ka lang ba?
+        distractors:
+          - Saan ka pupunta?
+          - Ano ang trabaho mo?
+          - Ilan ang anak mo?
+      - type: choice
+        prompt: "'Nararamdaman' is about..."
+        answer: What you feel
+        distractors:
+          - What you think
+          - What you say
+          - What you hear
+  - id: how-you-feel-1-review-03
+    title: Happy and sad - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I am happy because you are here.
+        answer_tl: Masaya ako dahil nandito ka.
+        extra_words:
+          - malungkot
+          - bukas
+          - siya
+      - type: fill_blank
+        sentence: Bakit ka ___? May problema ba?
+        translation: Why are you sad? Is there a problem?
+        answer: malungkot
+        options:
+          - malungkot
+          - masaya
+          - gutom
+      - audio: masaya_kami_sa_bahay
+        type: listen
+        answer_tl: Masaya kami sa bahay
+        extra_words:
+          - malungkot
+          - sila
+      - type: choice
+        prompt: Someone asks 'Kumusta ka?' and you feel fine. You say...
+        answer: Ayos lang ako
+        distractors:
+          - Wala akong oras
+          - Nandito lang ako
+          - Sino ka ba?
+      - type: choice
+        prompt: "'Malungkot' means..."
+        answer: Sad
+        distractors:
+          - Happy
+          - Angry
+          - Tired
+      - type: match
+        pairs:
+          - tl: masaya
+            en: happy
+          - tl: malungkot
+            en: sad
+          - tl: ayos lang
+            en: fine
+          - tl: problema
+            en: problem
+      - audio: masaya_ako_ngayon
+        audio_text: Masaya ako ngayon.
+        type: choice
+        prompt: "'Masaya ako ngayon' means..."
+        answer: I am happy today
+        distractors:
+          - I am sad today
+          - I am busy today
+          - I was happy before
+      - type: translate
+        prompt_tl: Malungkot siya kanina.
+        answer_en: She was sad earlier.
+        extra_words:
+          - happy
+          - tomorrow
+          - tired
+  - id: how-you-feel-2-review-03
+    title: Tired and sleepy - Active recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ ako kagabi kaya inaantok ako ngayon.
+        translation: I did not get enough sleep last night, so I am sleepy now.
+        answer: Puyat
+        options:
+          - Puyat
+          - Busog
+          - Masaya
+      - audio: pagod_na_pagod_ako_ngayon
+        type: listen
+        answer_tl: Pagod na pagod ako ngayon
+        extra_words:
+          - masaya
+          - siya
+      - type: choice
+        prompt: "'Magpahinga' means..."
+        answer: To rest
+        distractors:
+          - To sleep
+          - To work
+          - To wake up
+      - type: choice
+        prompt: Which word fits someone who slept very little?
+        answer: puyat
+        distractors:
+          - busog
+          - masaya
+          - mabait
+      - type: match
+        pairs:
+          - tl: pagod
+            en: tired
+          - tl: inaantok
+            en: sleepy
+          - tl: magpahinga
+            en: to rest
+          - tl: puyat
+            en: short on sleep
+      - audio: pagod_ako_sa_trabaho
+        audio_text: Pagod ako sa trabaho.
+        type: choice
+        prompt: "'Pagod ako sa trabaho' means..."
+        answer: I am tired from work
+        distractors:
+          - I am late for work
+          - I am busy at work
+          - I am happy at work
+      - type: translate
+        prompt_tl: Inaantok ako tuwing hapon.
+        answer_en: I get sleepy every afternoon.
+        extra_words:
+          - hungry
+          - morning
+          - sometimes
+      - type: translate
+        prompt_en: I want to rest now.
+        answer_tl: Gusto ko nang magpahinga.
+        extra_words:
+          - matulog
+          - bukas
+          - siya

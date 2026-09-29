@@ -1,0 +1,459 @@
+# Generated from 413-verb-mag-affix.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: verb-mag-affix-review-02
+title: The mag- affix - Review 2
+section: grammar-core
+description: "Review the mag- affix. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: verb-mag-affix-2-review-02
+    title: Hyphens before vowels - Guided recall
+    xp: 10
+    exercises:
+      - audio: nag_aral_kami_ng_tagalog_kagabi
+        type: translate
+        prompt_tl: Nag-aral kami ng Tagalog kagabi.
+        answer_en: We studied Tagalog last night.
+        extra_words:
+          - cooked
+          - morning
+          - tomorrow
+        grading:
+          ng_nang: true
+      - type: match
+        pairs:
+          - tl: mag-aral
+            en: to study
+          - tl: mag-ingat
+            en: to be careful
+          - tl: mag-usap
+            en: to talk together
+          - tl: mag-ayos
+            en: to tidy up
+      - hint: A hyphen goes between mag- and a vowel-initial root.
+        type: choice
+        prompt: How do you write mag- plus 'aral'?
+        answer: mag-aral
+        distractors:
+          - magaral
+          - magaaral
+          - mga-aral
+      - type: fill_blank
+        sentence: ___ siya ng kwarto niya bago umalis.
+        translation: She tidied her room before leaving.
+        answer: Nag-ayos
+        options:
+          - Nag-ayos
+          - Mag-aayos
+          - Nag-aayos
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: The progressive of 'mag-ayos' is...
+        answer: nag-aayos
+        distractors:
+          - nag-ayos
+          - mag-aayos
+          - nagayos
+      - audio: nag_aral_kami_ng_tagalog_kagabi
+        type: listen
+        answer_tl: Nag-aral kami ng Tagalog kagabi
+        extra_words:
+          - Ingles
+          - bukas
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: They are talking in the living room.
+        answer_tl: Nag-uusap sila sa sala.
+        extra_words:
+          - ang
+          - ng
+          - kusina
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: ___ ka sa daan, madulas.
+        translation: Be careful on the road, it is slippery.
+        answer: Mag-ingat
+        options:
+          - Mag-ingat
+          - Nag-ingat
+          - Nag-iingat
+        grading:
+          ng_nang: true
+  - id: verb-mag-affix-3-review-02
+    title: mag- with objects - Guided recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Nagdala kami ___ prutas sa piknik.
+        translation: We brought fruit to the picnic.
+        answer: ng
+        options:
+          - ng
+          - ang
+          - sa
+        grading:
+          ng_nang: true
+      - audio: nagbigay_siya_ng_pera_sa_kapatid_ko
+        type: translate
+        prompt_tl: Nagbigay siya ng pera sa kapatid ko.
+        answer_en: He gave money to my sibling.
+        extra_words:
+          - took
+          - teacher
+          - tomorrow
+        grading:
+          ng_nang: true
+      - hint: mag- is actor focus, so the object is unfocused.
+        type: choice
+        prompt: In 'Nagdala ako ng pagkain', 'pagkain' takes which marker?
+        answer: ng
+        distractors:
+          - ang
+          - sa
+          - kay
+      - type: match
+        pairs:
+          - tl: nagdala ng pagkain
+            en: brought food
+          - tl: nagbigay ng regalo
+            en: gave a gift
+          - tl: nagbukas ng pinto
+            en: opened a door
+          - tl: nagbayad ng renta
+            en: paid rent
+      - type: fill_blank
+        sentence: ___ sila ng tulong sa amin noong bagyo.
+        translation: They gave us help during the typhoon.
+        answer: Nagbigay
+        options:
+          - Nagbigay
+          - Binigyan
+          - Magbibigay
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: Which sentence is well-formed?
+        answer: Nagbukas ako ng bintana.
+        distractors:
+          - Nagbukas ako ang bintana.
+          - Nagbukas ko ang bintana.
+          - Nagbukas sa bintana ako ng.
+      - audio: nagbigay_siya_ng_pera
+        type: listen
+        answer_tl: Nagbigay siya ng pera
+        extra_words:
+          - regalo
+          - kumuha
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: I paid the bill this morning.
+        answer_tl: Nagbayad ako ng bill kaninang umaga.
+        extra_words:
+          - ang
+          - sa
+          - bukas
+        grading:
+          ng_nang: true
+  - id: verb-mag-affix-4-review-02
+    title: mag- for reciprocal and repeated actions - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: We will meet again next week.
+        answer_tl: Magkikita ulit tayo sa susunod na linggo.
+        extra_words:
+          - ang
+          - ng
+          - kahapon
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: ___ ang magkapatid dahil sa laruan.
+        translation: The siblings quarreled over a toy.
+        answer: Nag-away
+        options:
+          - Nag-away
+          - Nag-aaway
+          - Mag-aaway
+        grading:
+          ng_nang: true
+      - audio: nagkita_kami_ni_ana_sa_mall_kahapon
+        type: translate
+        prompt_tl: Nagkita kami ni Ana sa mall kahapon.
+        answer_en: Ana and I met at the mall yesterday.
+        extra_words:
+          - quarreled
+          - market
+          - tomorrow
+      - type: match
+        pairs:
+          - tl: nagkita
+            en: met each other
+          - tl: nag-away
+            en: quarreled
+          - tl: nagkamay
+            en: shook hands
+          - tl: nagyakap
+            en: hugged each other
+      - hint: mag- with some roots means both sides do it to each other.
+        type: choice
+        prompt: "'Nagkita kami' means..."
+        answer: We met each other.
+        distractors:
+          - I saw them.
+          - They saw me.
+          - We will meet.
+      - type: fill_blank
+        sentence: ___ kami nang mahigpit bago siya umalis.
+        translation: We hugged tightly before she left.
+        answer: Nagyakap
+        options:
+          - Nagyakap
+          - Nagyayakap
+          - Magyayakap
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: "'Nagkita kami ni Ana' — what does 'ni Ana' do here?"
+        answer: it names the other party in the meeting
+        distractors:
+          - it marks possession
+          - it marks a place
+          - it is the object
+      - audio: nagkita_kami_ni_ana_sa_mall
+        type: listen
+        answer_tl: Nagkita kami ni Ana sa mall
+        extra_words:
+          - palengke
+          - bukas
+  - id: verb-mag-affix-5-review-02
+    title: Mixed practice - Guided recall
+    xp: 10
+    exercises:
+      - audio: nagtrabaho_ako_buong_araw
+        type: listen
+        answer_tl: Nagtrabaho ako buong araw
+        extra_words:
+          - gabi
+          - nagpahinga
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: We will prepare food for the visitors.
+        answer_tl: Maghahanda kami ng pagkain para sa mga bisita.
+        extra_words:
+          - ang
+          - kay
+          - kahapon
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: ___ ang mga bata sa labas ngayon.
+        translation: The children are playing outside now.
+        answer: Naglalaro
+        options:
+          - Naglalaro
+          - Naglaro
+          - Maglalaro
+        grading:
+          ng_nang: true
+      - audio: nagtrabaho_ako_buong_araw_at_nagpahinga_lang_ako
+        type: translate
+        prompt_tl: Nagtrabaho ako buong araw at nagpahinga lang ako kagabi.
+        answer_en: I worked all day and only rested last night.
+        extra_words:
+          - cooked
+          - morning
+          - tomorrow
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: Which one is NOT a mag- verb?
+        answer: kumain
+        distractors:
+          - nagluto
+          - maglinis
+          - nag-aral
+      - type: match
+        pairs:
+          - tl: nagtrabaho
+            en: worked
+          - tl: naglaro
+            en: played
+          - tl: nagpahinga
+            en: rested
+          - tl: naghanda
+            en: prepared
+      - type: fill_blank
+        sentence: ___ muna tayo bago magpatuloy.
+        translation: Let us rest first before continuing.
+        answer: Magpahinga
+        options:
+          - Magpahinga
+          - Nagpahinga
+          - Nagpapahinga
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: Which pair shows the same root with both affixes?
+        answer: bumili / magbili
+        distractors:
+          - kumain / naglinis
+          - umalis / magluto
+          - tumakbo / nagbasa
+  - id: verb-mag-affix-6-review-02
+    title: Chores and daily work - Guided recall
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: Which is the friendliest way to ask for help with chores?
+        answer: Pwede mo bang tulungan ako maglinis?
+        distractors:
+          - Maglinis ka.
+          - Linisan mo ngayon din.
+          - Wala kang ginagawa.
+      - audio: maglilinis_ako_ng_kusina
+        type: listen
+        answer_tl: Maglilinis ako ng kusina
+        extra_words:
+          - banyo
+          - naglinis
+        grading:
+          ng_nang: true
+      - audio: naghati_kami_sa_gawaing_bahay
+        type: translate
+        prompt_tl: Naghati kami sa gawaing bahay tuwing weekend.
+        answer_en: We split the housework every weekend.
+        extra_words:
+          - cooked
+          - morning
+          - market
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Pakisuyo, ___ ka naman ng sahig.
+        translation: Please sweep the floor.
+        answer: magwalis
+        options:
+          - magwalis
+          - nagwalis
+          - nagwawalis
+        grading:
+          ng_nang: true
+      - type: match
+        pairs:
+          - tl: maglaba
+            en: do the laundry
+          - tl: magwalis
+            en: sweep
+          - tl: magluto
+            en: cook
+          - tl: magligpit
+            en: clear the table
+      - type: translate
+        prompt_en: I will clean the kitchen after eating.
+        answer_tl: Maglilinis ako ng kusina pagkatapos kumain.
+        extra_words:
+          - ang
+          - kay
+          - kahapon
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: Your housemate asks who will cook. You volunteer with...
+        answer: Ako na lang ang magluluto ngayon.
+        distractors:
+          - Ako na lang nagluto ngayon.
+          - Nagluluto ako bukas kahapon.
+          - Luto ako na lang.
+      - type: fill_blank
+        sentence: ___ na tayo, dumating na ang mga bisita.
+        translation: Let us clear the table, the guests have arrived.
+        answer: Magligpit
+        options:
+          - Magligpit
+          - Nagligpit
+          - Nagliligpit
+        grading:
+          ng_nang: true
+  - id: verb-mag-affix-1-review-02
+    title: The mag- family - Guided recall
+    xp: 10
+    exercises:
+      - hint: mag- becomes nag- once the action has happened.
+        type: choice
+        prompt: The completed form of 'maglinis' is...
+        answer: naglinis
+        distractors:
+          - maglilinis
+          - naglilinis
+          - linumis
+      - type: match
+        pairs:
+          - tl: magluto
+            en: to cook
+          - tl: nagluto
+            en: cooked
+          - tl: nagluluto
+            en: is cooking
+          - tl: magluluto
+            en: will cook
+      - type: fill_blank
+        sentence: ___ siya ng kotse tuwing Sabado.
+        translation: He washes the car every Saturday.
+        answer: Naghuhugas
+        options:
+          - Naghuhugas
+          - Naghugas
+          - Maghuhugas
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: Which is the progressive of 'magbasa'?
+        answer: nagbabasa
+        distractors:
+          - magbabasa
+          - nagbasa
+          - bumabasa
+      - audio: naglinis_kami_ng_bahay_kahapon
+        type: listen
+        answer_tl: Naglinis kami ng bahay kahapon
+        extra_words:
+          - kusina
+          - bukas
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: Mom is cooking dinner.
+        answer_tl: Nagluluto si Nanay ng hapunan.
+        extra_words:
+          - ang
+          - sa
+          - almusal
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: ___ ako ng damit mamaya.
+        translation: I will do the laundry later.
+        answer: Maglalaba
+        options:
+          - Maglalaba
+          - Naglaba
+          - Naglalaba
+        grading:
+          ng_nang: true
+      - audio: naglinis_kami_ng_bahay_kahapon
+        type: translate
+        prompt_tl: Naglinis kami ng bahay kahapon.
+        answer_en: We cleaned the house yesterday.
+        extra_words:
+          - cooked
+          - market
+          - tomorrow
+        grading:
+          ng_nang: true

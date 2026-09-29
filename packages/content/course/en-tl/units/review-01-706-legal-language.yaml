@@ -1,0 +1,449 @@
+# Generated from 706-legal-language.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: legal-language-review-01
+title: Legal language - Review 1
+section: mastery
+description: "Review legal language. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: legal-language-1-review-01
+    title: Core legal words - Recognition
+    xp: 10
+    exercises:
+      - audio: karapatan
+        audio_text: karapatan
+        type: choice
+        prompt: "'Karapatan' means..."
+        answer: A right
+        distractors:
+          - A punishment
+          - A courtroom
+          - A lawyer
+      - audio: may_karapatan_kang_manahimik_hanggang_dumating_ang_abogado
+        type: translate
+        prompt_tl: May karapatan kang manahimik hanggang dumating ang abogado mo.
+        answer_en: You have the right to remain silent until your lawyer arrives.
+        accept:
+          - You have the right to keep quiet until your lawyer comes
+        extra_words:
+          - shout
+          - leave
+          - expensive
+          - yesterday
+      - type: fill_blank
+        sentence: Ang ___ ay pantay sa lahat, mayaman man o mahirap.
+        translation: The law is equal for all, rich or poor.
+        answer: batas
+        options:
+          - batas
+          - bahay
+          - basura
+      - type: translate
+        prompt_en: Every right carries a duty.
+        answer_tl: Bawat karapatan ay may kaakibat na tungkulin.
+        extra_words:
+          - wala
+          - isang
+          - bukas
+      - audio: may_karapatan_kang_manahimik
+        type: listen
+        answer_tl: May karapatan kang manahimik
+        extra_words:
+          - batas
+          - hukuman
+          - tungkulin
+      - type: fill_blank
+        sentence: Iniharap ang akusado sa ___ noong Martes.
+        translation: The accused was brought before the court on Tuesday.
+        answer: hukuman
+        options:
+          - hukuman
+          - palengke
+          - paaralan
+      - audio: hukom
+        audio_text: hukom
+        hint: '"Hukom" = judge; "hukuman" = the court itself.'
+        type: choice
+        prompt: Which word names the person deciding a case?
+        answer: hukom
+        distractors:
+          - saksi
+          - akusado
+          - abogado
+      - type: match
+        pairs:
+          - tl: batas
+            en: law
+          - tl: karapatan
+            en: right
+          - tl: tungkulin
+            en: duty
+          - tl: hukuman
+            en: court
+  - id: legal-language-2-review-01
+    title: People in a case - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: The complainant did not attend the hearing.
+        answer_tl: Hindi dumalo ang nagsasakdal sa pagdinig.
+        extra_words:
+          - abogado
+          - umuwi
+          - bukas
+      - type: fill_blank
+        sentence: Nagbigay ng patotoo ang ___ sa harap ng hukom.
+        translation: The witness gave testimony before the judge.
+        answer: saksi
+        options:
+          - saksi
+          - sundalo
+          - sekretarya
+      - audio: wala_akong_abogado
+        type: translate
+        prompt_tl: Wala akong abogado kaya humingi ako ng tulong sa PAO.
+        answer_en: I have no lawyer so I asked the Public Attorney's Office for help.
+        accept:
+          - I do not have a lawyer so I sought help from PAO
+        extra_words:
+          - rich
+          - cooking
+          - tomorrow
+          - sold
+      - audio: nagsasakdal_at_nasasakdal
+        type: listen
+        answer_tl: nagsasakdal at nasasakdal
+        extra_words:
+          - abogado
+          - hukom
+          - saksi
+      - type: fill_blank
+        sentence: Nagsalin ang ___ ng testimonya mula Bisaya patungong Filipino.
+        translation: The interpreter translated the testimony from Bisaya into Filipino.
+        answer: tagapagsalin
+        options:
+          - tagapagsalin
+          - tagapagluto
+          - tagapaglinis
+      - type: choice
+        prompt: A witness says 'Hindi ko po alam, hindi ko po nakita.' This is...
+        answer: An honest refusal to guess
+        distractors:
+          - Contempt of court
+          - An admission of guilt
+          - A withdrawal of the case
+      - type: match
+        pairs:
+          - tl: nagsasakdal
+            en: complainant
+          - tl: nasasakdal
+            en: respondent
+          - tl: abogado
+            en: lawyer
+          - tl: tagapagsalin
+            en: interpreter
+      - audio: nasasakdal
+        audio_text: nasasakdal
+        hint: The "na-" form is the one receiving the action of the suit.
+        type: choice
+        prompt: "'Nasasakdal' refers to..."
+        answer: The person being accused
+        distractors:
+          - The person accusing
+          - The judge
+          - The court clerk
+  - id: legal-language-3-review-01
+    title: Contracts and agreements - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: May ___ sa kasunduan na hindi ko napansin.
+        translation: There is a condition in the agreement that I did not notice.
+        answer: kondisyon
+        options:
+          - kondisyon
+          - kandila
+          - karinderya
+      - type: translate
+        prompt_en: Breaking this clause is a violation of the contract.
+        answer_tl: Ang pagsuway sa sugnay na ito ay paglabag sa kontrata.
+        extra_words:
+          - pagsunod
+          - bahay
+          - hindi
+      - audio: basahin_po_ninyo_ang_kontrata
+        type: listen
+        answer_tl: Basahin po ninyo ang kontrata
+        extra_words:
+          - kasunduan
+          - lumagda
+          - kondisyon
+      - hint: '"Taning" = a set period or deadline.'
+        type: fill_blank
+        sentence: Ang ___ ng upa ay tatlong taon simula Enero.
+        translation: The term of the lease is three years beginning January.
+        answer: taning
+        options:
+          - taning
+          - tanim
+          - tanong
+      - audio: nang_walang_pahintulot
+        audio_text: nang walang pahintulot
+        hint: '"Nang" and not "ng" — it is adverbial here.'
+        type: choice
+        prompt: "'Nang walang pahintulot' in a contract means..."
+        answer: Without permission
+        distractors:
+          - With full payment
+          - After the deadline
+          - Under supervision
+      - audio: kasunduan
+        audio_text: kasunduan
+        type: choice
+        prompt: "'Kasunduan' in a document heading means..."
+        answer: Agreement
+        distractors:
+          - Receipt
+          - Complaint
+          - Warning
+      - type: match
+        pairs:
+          - tl: kasunduan
+            en: agreement
+          - tl: kontrata
+            en: contract
+          - tl: kondisyon
+            en: condition
+          - tl: paglabag
+            en: violation
+      - audio: basahin_po_ninyo_nang_mabuti_ang_kontrata_bago
+        type: translate
+        prompt_tl: Basahin po ninyo nang mabuti ang kontrata bago lumagda.
+        answer_en: Please read the contract carefully before signing.
+        accept:
+          - Read the contract well before you sign
+        extra_words:
+          - quickly
+          - tear
+          - tomorrow
+          - cheap
+  - id: legal-language-4-review-01
+    title: The barangay hall - Recognition
+    xp: 10
+    exercises:
+      - audio: tinawag_ng_kapitan_ang_magkabilang_panig
+        type: translate
+        prompt_tl: Tinawag ng kapitan ang magkabilang panig para sa pagsasanggunian.
+        answer_en: The captain called both sides for a mediation session.
+        accept:
+          - The barangay captain summoned both parties for mediation
+        extra_words:
+          - ignored
+          - cheap
+          - tomorrow
+          - cooked
+      - audio: nagkasundo_kami_sa_barangay
+        type: listen
+        answer_tl: Nagkasundo kami sa barangay
+        extra_words:
+          - korte
+          - reklamo
+          - kapitan
+      - type: fill_blank
+        sentence: Nilagdaan ng dalawang panig ang kasulatan ng ___.
+        translation: Both parties signed the deed of settlement.
+        answer: pagkakasundo
+        options:
+          - pagkakasundo
+          - pagkakagulo
+          - pagkakautang
+      - type: choice
+        prompt: Why does barangay mediation exist?
+        answer: To settle small disputes cheaply before they reach the courts
+        distractors:
+          - To collect taxes
+          - To replace the police
+          - To register businesses
+      - type: match
+        pairs:
+          - tl: Lupong Tagapamayapa
+            en: barangay mediation council
+          - tl: pagsasanggunian
+            en: mediation session
+          - tl: sumbong
+            en: grievance
+          - tl: pagkakasundo
+            en: settlement
+      - hint: Barangay conciliation is a legal precondition for many civil suits.
+        type: choice
+        prompt: Small neighbour disputes in the Philippines go first to...
+        answer: Ang barangay, bago ang korte
+        distractors:
+          - Ang Korte Suprema agad
+          - Ang pulisya lamang
+          - Ang simbahan
+      - type: translate
+        prompt_en: We settled the case at the barangay, so we did not go to court.
+        answer_tl: Nagkasundo kami sa barangay, kaya hindi na kami umakyat sa korte.
+        extra_words:
+          - nag-away
+          - palengke
+          - bukas
+        grading:
+          ng_nang: true
+      - audio: maghain_po_kayo_ng_reklamo
+        type: fill_blank
+        sentence: Maghain po kayo ng ___ sa Lupon bukas ng umaga.
+        translation: Please file your complaint with the council tomorrow morning.
+        answer: reklamo
+        options:
+          - reklamo
+          - regalo
+          - resibo
+  - id: legal-language-5-review-01
+    title: Crimes and penalties - Recognition
+    xp: 10
+    exercises:
+      - audio: nagbayad_siya_ng_piyansa
+        type: listen
+        answer_tl: Nagbayad siya ng piyansa
+        extra_words:
+          - multa
+          - parusa
+          - bilangguan
+      - hint: '"Nagkasala" = committed an offence.'
+        type: fill_blank
+        sentence: Inosente hanggang mapatunayang ___ ang bawat akusado.
+        translation: Every accused is innocent until proven guilty.
+        answer: nagkasala
+        options:
+          - nagkasala
+          - nagbayad
+          - nagtrabaho
+      - audio: naitala_ang_insidente
+        audio_text: Naitala ang insidente ganap na alas-dos ng hapon.
+        type: choice
+        prompt: Which sentence would a police blotter use?
+        answer: Naitala ang insidente ganap na alas-dos ng hapon.
+        distractors:
+          - Grabe, ang gulo kagabi.
+          - Chismis lang po iyon.
+          - Wala akong pakialam.
+      - audio: multa
+        audio_text: multa
+        type: choice
+        prompt: "'Multa' is..."
+        answer: A fine
+        distractors:
+          - A pardon
+          - A witness
+          - A summons
+      - type: match
+        pairs:
+          - tl: multa
+            en: fine
+          - tl: parusa
+            en: penalty
+          - tl: bilangguan
+            en: prison
+          - tl: piyansa
+            en: bail
+      - audio: nagbayad_siya_ng_piyansa_kaya_nakalabas_siya_kagabi
+        type: translate
+        prompt_tl: Nagbayad siya ng piyansa kaya nakalabas siya kagabi.
+        answer_en: He posted bail so he got out last night.
+        accept:
+          - She paid bail so she was released last night
+        extra_words:
+          - stayed
+          - expensive
+          - tomorrow
+          - sang
+      - type: fill_blank
+        sentence: Ang ___ sa paglabag ay limang libong piso.
+        translation: The fine for the violation is five thousand pesos.
+        answer: multa
+        options:
+          - multa
+          - mukha
+          - mesa
+      - type: translate
+        prompt_en: The penalty depends on the seriousness of the offence.
+        answer_tl: Nakadepende ang parusa sa bigat ng pagkakasala.
+        extra_words:
+          - gaan
+          - wala
+          - bukas
+  - id: legal-language-6-review-01
+    title: Reading a legal notice - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Huwag pong balewalain ang ___ mula sa hukuman.
+        translation: Please do not ignore the notice from the court.
+        answer: paunawa
+        options:
+          - paunawa
+          - pagkain
+          - panaginip
+      - hint: Deadlines in Philippine legal notices are short and strictly counted.
+        type: choice
+        prompt: A legal notice arrives in dense English. Best first step?
+        answer: Ask for a Filipino explanation of the deadline and what is asked
+        distractors:
+          - Wait for a second copy
+          - Sign it and return it
+          - Throw it away
+      - type: match
+        pairs:
+          - tl: paunawa
+            en: notice
+          - tl: patawag
+            en: summons
+          - tl: hatol
+            en: verdict
+          - tl: apela
+            en: appeal
+      - audio: patawag
+        audio_text: patawag
+        type: choice
+        prompt: You receive a 'patawag' from the court. It means...
+        answer: You are ordered to appear
+        distractors:
+          - Your case was dismissed
+          - You won the case
+          - You owe a fine
+      - type: translate
+        prompt_en: The verdict will be released next month.
+        answer_tl: Ilalabas ang hatol sa susunod na buwan.
+        extra_words:
+          - nakaraang
+          - itatago
+          - hindi
+      - type: fill_blank
+        sentence: Naghain ng ___ ang panig na natalo sa kaso.
+        translation: The losing side in the case filed an appeal.
+        answer: apela
+        options:
+          - apela
+          - aklat
+          - alamat
+      - audio: labinlimang_araw_upang_tumugon
+        type: translate
+        prompt_tl: Binigyan kami ng labinlimang araw upang tumugon sa paunawa.
+        answer_en: We were given fifteen days to respond to the notice.
+        accept:
+          - They gave us fifteen days to answer the notice
+        extra_words:
+          - ignore
+          - cheap
+          - sang
+          - tomorrow
+      - audio: ilalabas_ang_hatol
+        type: listen
+        answer_tl: Ilalabas ang hatol
+        extra_words:
+          - apela
+          - paunawa
+          - patawag

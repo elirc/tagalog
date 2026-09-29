@@ -1,0 +1,300 @@
+# Generated from 007-everyday-actions.yaml. Review pass 3 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: everyday-actions-review-03
+title: Everyday actions - Review 3
+section: foundations
+description: "Review everyday actions. Recommended interval: three days later."
+tip: Answer from memory before using choices or hints. This active recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: everyday-3-review-03
+    title: At home - Active recall
+    xp: 10
+    exercises:
+      - audio: nagluluto
+        type: listen
+        answer_tl: Nagluluto
+        extra_words:
+          - nagbabasa
+          - natutulog
+      - hint: '"nagluluto" = cooking.'
+        type: choice
+        prompt: "'Nagluluto' means you are making..."
+        answer: Food
+        distractors:
+          - A book
+          - A house
+          - Money
+      - type: translate
+        prompt_tl: Nagbabasa siya ng libro sa bahay.
+        answer_en: She is reading a book at home.
+        accept:
+          - He is reading a book at home
+        extra_words:
+          - cooking
+          - sleeping
+          - school
+      - type: match
+        pairs:
+          - tl: natutulog
+            en: sleeping
+          - tl: nagluluto
+            en: cooking
+          - tl: nagbabasa
+            en: reading
+          - tl: libro
+            en: book
+      - audio: natutulog
+        type: choice
+        prompt: "'Natutulog' means..."
+        answer: Sleeping
+        distractors:
+          - Eating
+          - Reading
+          - Cooking
+      - type: translate
+        prompt_tl: Natutulog ang anak ko.
+        answer_en: My child is sleeping.
+        extra_words:
+          - eating
+          - reading
+          - mom
+      - type: translate
+        prompt_en: Mom is cooking fish.
+        answer_tl: Nagluluto ang nanay ng isda.
+        extra_words:
+          - nagbabasa
+          - manok
+          - ako
+      - type: fill_blank
+        sentence: ___ ako ng libro.
+        translation: I am reading a book.
+        answer: Nagbabasa
+        options:
+          - Nagbabasa
+          - Nagluluto
+          - Natutulog
+  - id: everyday-4-review-03
+    title: My daily routine - Active recall
+    xp: 15
+    exercises:
+      - hint: '"nang" links a verb to how it is done.'
+        type: fill_blank
+        sentence: Naglalakad ako sa paaralan ___ mabilis.
+        translation: I walk to school quickly.
+        answer: nang
+        options:
+          - nang
+          - ng
+          - at
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: Every day I work.
+        answer_tl: Araw-araw nagtatrabaho ako.
+        accept:
+          - Nagtatrabaho ako araw-araw
+        extra_words:
+          - nag-aaral
+          - naglalakad
+          - bukas
+        grading:
+          hyphens: true
+      - audio: kumakain_ako_ng_kanin
+        type: listen
+        answer_tl: Kumakain ako ng kanin
+        extra_words:
+          - umiinom
+          - tubig
+      - type: translate
+        prompt_tl: Araw-araw, nag-aaral ako ng Tagalog.
+        answer_en: Every day, I study Tagalog.
+        accept:
+          - I study Tagalog every day
+          - Every day I study Tagalog
+        extra_words:
+          - working
+          - walking
+          - coffee
+        grading:
+          hyphens: true
+      - type: translate
+        prompt_en: In the morning, I drink coffee.
+        answer_tl: Sa umaga, umiinom ako ng kape.
+        extra_words:
+          - gabi
+          - kumakain
+          - tubig
+      - type: fill_blank
+        sentence: Sa gabi, ___ ako.
+        translation: At night, I sleep.
+        answer: natutulog
+        options:
+          - natutulog
+          - nagtatrabaho
+          - kumakain
+      - audio: nagtatrabaho_siya_sa_umaga
+        audio_text: Nagtatrabaho siya sa umaga.
+        type: choice
+        prompt: "'Nagtatrabaho siya sa umaga' means..."
+        answer: She works in the morning
+        distractors:
+          - She sleeps in the morning
+          - She studies at night
+          - She cooks in the evening
+      - type: match
+        pairs:
+          - tl: kumakain
+            en: eats
+          - tl: natutulog
+            en: sleeps
+          - tl: nagtatrabaho
+            en: works
+          - tl: nag-aaral
+            en: studies
+      - type: translate
+        prompt_tl: Kumakain kami sa hapon.
+        answer_en: We eat in the afternoon.
+        extra_words:
+          - morning
+          - drinking
+          - they
+  - id: everyday-1-review-03
+    title: Eating and drinking - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: She is drinking coffee.
+        answer_tl: Umiinom siya ng kape.
+        extra_words:
+          - kumakain
+          - tubig
+          - ako
+      - type: fill_blank
+        sentence: ___ ako ng tubig.
+        translation: I am drinking water.
+        answer: Umiinom
+        options:
+          - Umiinom
+          - Kumakain
+          - Uminom
+      - audio: umiinom_siya_ng_kape
+        type: listen
+        answer_tl: Umiinom siya ng kape
+        extra_words:
+          - kumakain
+          - tubig
+      - type: choice
+        prompt: Past is 'kumain'. What is the present ('eats')?
+        answer: Kumakain
+        distractors:
+          - Uminom
+          - Kumain
+          - Kakain
+      - type: translate
+        prompt_tl: Kumakain kami ng isda.
+        answer_en: We are eating fish.
+        extra_words:
+          - drinking
+          - chicken
+          - they
+      - type: match
+        pairs:
+          - tl: kumakain
+            en: eating
+          - tl: umiinom
+            en: drinking
+          - tl: kumain
+            en: ate
+          - tl: uminom
+            en: drank
+      - audio: kumakain
+        type: choice
+        prompt: "'Kumakain' means..."
+        answer: Eating (eats)
+        distractors:
+          - Ate
+          - Drinking
+          - Cooking
+      - audio: kumakain_ako_ng_kanin
+        type: translate
+        prompt_tl: Kumakain ako ng kanin.
+        answer_en: I am eating rice.
+        accept:
+          - I eat rice
+        extra_words:
+          - drinking
+          - water
+          - bread
+  - id: everyday-2-review-03
+    title: Study, work, walk - Active recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ ako sa paaralan.
+        translation: I am walking to school.
+        answer: Naglalakad
+        options:
+          - Naglalakad
+          - Nagtatrabaho
+          - Nag-aaral
+      - audio: nagtatrabaho
+        type: listen
+        answer_tl: Nagtatrabaho
+        extra_words:
+          - naglalakad
+          - nag-aaral
+      - hint: '"sa paaralan" = at school'
+        type: choice
+        prompt: Where do you 'nag-aaral'?
+        answer: Sa paaralan
+        distractors:
+          - Sa palengke
+          - Sa ospital
+          - Sa simbahan
+      - type: translate
+        prompt_tl: Naglalakad kami araw-araw.
+        answer_en: We walk every day.
+        accept:
+          - We walk everyday
+        extra_words:
+          - studying
+          - working
+          - yesterday
+        grading:
+          hyphens: true
+      - type: match
+        pairs:
+          - tl: nag-aaral
+            en: studying
+          - tl: nagtatrabaho
+            en: working
+          - tl: naglalakad
+            en: walking
+          - tl: trabaho
+            en: work
+      - audio: nag_aaral
+        type: choice
+        prompt: "'Nag-aaral' means..."
+        answer: Studying
+        distractors:
+          - Working
+          - Walking
+          - Sleeping
+      - audio: nag_aaral_ako_ng_tagalog
+        type: translate
+        prompt_tl: Nag-aaral ako ng Tagalog.
+        answer_en: I am studying Tagalog.
+        extra_words:
+          - working
+          - walking
+          - coffee
+        grading:
+          hyphens: true
+      - type: translate
+        prompt_en: My dad is working.
+        answer_tl: Nagtatrabaho ang tatay ko.
+        extra_words:
+          - nanay
+          - naglalakad
+          - ako

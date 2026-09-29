@@ -1,0 +1,375 @@
+# Generated from 347-loans.yaml. Review pass 8 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: loans-review-08
+title: Loans - Review 8
+section: people-and-work
+description: "Review loans. Recommended interval: three months later."
+tip: Answer from memory before using choices or hints. This long-term retention pass changes the exercise
+  order between reviews.
+lessons:
+  - id: loans-2-review-08
+    title: Asking for a loan - Long-term retention
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: hiram
+            en: borrowed
+          - tl: halaga
+            en: amount
+          - tl: dahilan
+            en: reason
+          - tl: sigurado
+            en: sure
+      - type: translate
+        prompt_en: I'll pay you back next payday.
+        answer_tl: Babayaran kita sa susunod na sahod.
+        extra_words:
+          - ayoko, kahapon, halaga
+      - audio: sigurado_po_akong_makakabayad_ako
+        audio_text: Sigurado po akong makakabayad ako.
+        type: choice
+        prompt: "'Sigurado po akong makakabayad ako' means..."
+        answer: I'm sure I can pay it back
+        distractors:
+          - I'm not sure I can pay
+          - I already paid it
+          - I don't want to borrow
+      - audio: magkano_ang_kailangan_mo
+        type: listen
+        answer_tl: Magkano ang kailangan mo
+        extra_words:
+          - kailan, wala
+      - type: translate
+        prompt_tl: Para po ito sa gamot ng nanay ko.
+        answer_en: This is for my mother's medicine.
+        extra_words:
+          - rent, father, tomorrow
+      - type: fill_blank
+        sentence: Limang libo lang po ang ___.
+        translation: The amount is only five thousand.
+        answer: halaga
+        options:
+          - halaga
+          - dahilan
+          - bayad
+      - type: translate
+        prompt_en: How much do you need?
+        answer_tl: Magkano ang kailangan mo?
+        extra_words:
+          - kailan, ayoko, utang
+      - audio: pwede_po_bang_makahiram_ng_konti
+        audio_text: Pasensya na po, pwede po bang makahiram ng konti?
+        type: choice
+        prompt: Which is the most polite way to ask?
+        answer: Pasensya na po, pwede po bang makahiram ng konti?
+        distractors:
+          - Bigyan mo ako ng pera.
+          - Kailangan ko ngayon din.
+          - Wala ka bang pera?
+  - id: loans-3-review-08
+    title: Terms and interest - Long-term retention
+    xp: 10
+    exercises:
+      - audio: limang_porsyento_ang_interes_kada_buwan
+        audio_text: Limang porsyento ang interes kada buwan.
+        type: choice
+        prompt: "'Limang porsyento ang interes kada buwan' means..."
+        answer: The interest is five percent a month
+        distractors:
+          - The loan is five thousand a month
+          - The term is five months
+          - The penalty is five percent
+      - type: match
+        pairs:
+          - tl: interes
+            en: interest
+          - tl: hulog
+            en: installment
+          - tl: buwanan
+            en: monthly
+          - tl: kasunduan
+            en: agreement
+      - type: translate
+        prompt_en: The interest is too high.
+        answer_tl: Sobrang taas ng interes.
+        extra_words:
+          - mababa, ayoko, hulog
+      - audio: five_six
+        audio_text: Five-six.
+        type: choice
+        prompt: "'Five-six' in Philippine street lending means..."
+        answer: Borrow five, repay six
+        distractors:
+          - Borrow six, repay five
+          - Five percent for six months
+          - Five thousand for six weeks
+      - audio: magbabayad_ako_nang_anim_na_hulog
+        type: listen
+        answer_tl: Magbabayad ako nang anim na hulog
+        extra_words:
+          - isa, ayoko
+      - type: translate
+        prompt_tl: Walang interes kung babayaran sa loob ng isang buwan.
+        answer_en: There is no interest if it's paid within a month.
+        extra_words:
+          - high, weekly, penalty
+      - type: fill_blank
+        sentence: Isulat natin ang ___ para malinaw.
+        translation: Let's write down the agreement so it's clear.
+        answer: kasunduan
+        options:
+          - kasunduan
+          - interes
+          - halaga
+      - type: translate
+        prompt_en: I'll pay in six installments.
+        answer_tl: Magbabayad ako nang anim na hulog.
+        extra_words:
+          - ayoko, isa, interes
+  - id: loans-4-review-08
+    title: Repaying - Long-term retention
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_en: I'll pay it in full today.
+        answer_tl: Babayaran ko nang buo ngayon.
+        extra_words:
+          - bukas, hulog, ayoko
+      - audio: bayad_na_ang_lahat
+        audio_text: Bayad na ang lahat.
+        type: choice
+        prompt: "'Bayad na ang lahat' means..."
+        answer: Everything is paid off
+        distractors:
+          - Everything is borrowed
+          - Everything is late
+          - Everything is written down
+      - type: match
+        pairs:
+          - tl: bayaran
+            en: to pay off
+          - tl: buo
+            en: in full
+          - tl: natitira
+            en: remaining
+          - tl: tapos na
+            en: settled
+      - type: translate
+        prompt_en: Thank you for waiting for me.
+        answer_tl: Salamat sa paghihintay ninyo sa akin.
+        extra_words:
+          - ayoko, bukas, interes
+      - audio: natanggap_ko_na_po_ang_bayad_ninyo
+        audio_text: Natanggap ko na po ang bayad ninyo.
+        type: choice
+        prompt: Which confirms receipt of a payment?
+        answer: Natanggap ko na po ang bayad ninyo
+        distractors:
+          - Hindi ko pa po natatanggap
+          - Bukas na lang po
+          - Wala po kayong utang
+      - audio: babayaran_ko_nang_buo_ngayon
+        type: listen
+        answer_tl: Babayaran ko nang buo ngayon
+        extra_words:
+          - bukas, ayoko
+      - type: translate
+        prompt_tl: Tapos na ang utang ko sa kanya.
+        answer_en: My debt to him is settled.
+        accept:
+          - My debt to her is settled
+        extra_words:
+          - starting, growing, monthly
+      - type: fill_blank
+        sentence: Dalawang libo na lang ang ___ ko.
+        translation: My remaining balance is only two thousand.
+        answer: natitira
+        options:
+          - natitira
+          - interes
+          - dahilan
+  - id: loans-5-review-08
+    title: When you can't pay - Long-term retention
+    xp: 15
+    exercises:
+      - type: fill_blank
+        sentence: ___ po ako na babayaran ko sa susunod na buwan.
+        translation: I promise I'll pay next month.
+        answer: Nangangako
+        options:
+          - Nangangako
+          - Nagtatanong
+          - Nagbabayad
+      - type: translate
+        prompt_en: I'm going through a hard time right now.
+        answer_tl: Nahihirapan po ako ngayon.
+        extra_words:
+          - ayoko, masaya, utang
+      - audio: pwede_po_bang_humingi_ng_palugit
+        audio_text: Pwede po bang humingi ng palugit?
+        type: choice
+        prompt: "'Pwede po bang humingi ng palugit?' means..."
+        answer: May I ask for an extension?
+        distractors:
+          - May I borrow more?
+          - May I pay less?
+          - May I cancel the loan?
+      - type: match
+        pairs:
+          - tl: palugit
+            en: extension
+          - tl: hirap
+            en: hardship
+          - tl: mangako
+            en: to promise
+          - tl: pagkakautang
+            en: indebtedness
+      - type: translate
+        prompt_en: I don't want to lose your trust.
+        answer_tl: Ayokong mawala ang tiwala ninyo.
+        extra_words:
+          - bukas, utang, presyo
+      - audio: pasensya_na_po_hindi_ko_po_kaya_ngayon
+        audio_text: Pasensya na po, hindi ko po kaya ngayon pero babayaran ko.
+        type: choice
+        prompt: Which is the honest, respectful thing to say?
+        answer: Pasensya na po, hindi ko po kaya ngayon pero babayaran ko.
+        distractors:
+          - Hindi ko na po babayaran.
+          - Wala po akong utang sa inyo.
+          - Huwag na po kayong maningil.
+      - audio: nahihirapan_po_ako_ngayon
+        type: listen
+        answer_tl: Nahihirapan po ako ngayon
+        extra_words:
+          - masaya, bukas
+      - type: translate
+        prompt_tl: Kalahati muna po, kung pwede.
+        answer_en: Half for now, if that's possible.
+        extra_words:
+          - all, never, interest
+  - id: loans-6-review-08
+    title: Borrowing at the bank - Long-term retention
+    xp: 15
+    exercises:
+      - type: fill_blank
+        sentence: Ang bahay namin ang gagamiting ___.
+        translation: Our house will be used as collateral.
+        answer: kolateral
+        options:
+          - kolateral
+          - interes
+          - aplikasyon
+      - type: translate
+        prompt_tl: Aprubado na ang aplikasyon ko.
+        answer_en: My application is approved.
+        extra_words:
+          - denied, bank, tomorrow
+      - type: translate
+        prompt_en: What are the requirements for a loan?
+        answer_tl: Ano po ang mga kailangan para sa loan?
+        extra_words:
+          - ayoko, bukas, interes
+      - type: match
+        pairs:
+          - tl: bangko
+            en: bank
+          - tl: kolateral
+            en: collateral
+          - tl: aplikasyon
+            en: application
+          - tl: aprubado
+            en: approved
+      - audio: magtatanong_lang_po_ako_tungkol_sa_loan
+        audio_text: Magandang umaga po, magtatanong lang po ako tungkol sa loan.
+        type: choice
+        prompt: Which opens a bank loan inquiry?
+        answer: Magandang umaga po, magtatanong lang po ako tungkol sa loan.
+        distractors:
+          - Bigyan ninyo po ako ng pera.
+          - Ayoko pong magbayad.
+          - Sarado na po kayo?
+      - type: translate
+        prompt_en: I'd rather borrow less.
+        answer_tl: Mas gusto kong umutang ng mas maliit.
+        extra_words:
+          - malaki, ayoko, bangko
+      - audio: ilang_taon_ang_bayaran
+        audio_text: Ilang taon ang bayaran?
+        type: choice
+        prompt: "'Ilang taon ang bayaran?' means..."
+        answer: How many years is the term?
+        distractors:
+          - How much is the interest?
+          - How old are you?
+          - How much can I borrow?
+      - audio: aprubado_na_ang_aplikasyon_ko
+        type: listen
+        answer_tl: Aprubado na ang aplikasyon ko
+        extra_words:
+          - tanggihan, bukas
+  - id: loans-1-review-08
+    title: Borrowing words - Long-term retention
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I need money for the tuition.
+        answer_tl: Kailangan ko ng pera para sa matrikula.
+        extra_words:
+          - ayoko, bukas, utang
+      - audio: nagpahiram_ako_sa_kaibigan_ko
+        audio_text: Nagpahiram ako sa kaibigan ko.
+        type: choice
+        prompt: "'Nagpahiram ako sa kaibigan ko' means..."
+        answer: I lent money to my friend
+        distractors:
+          - I borrowed from my friend
+          - I paid my friend
+          - I owe my friend
+      - audio: may_utang_ako
+        type: listen
+        answer_tl: May utang ako
+        extra_words:
+          - wala, bukas
+      - type: fill_blank
+        sentence: Babayaran ko ang ___ ko sa Biyernes.
+        translation: I'll pay my debt on Friday.
+        answer: utang
+        options:
+          - utang
+          - sahod
+          - gastos
+      - type: translate
+        prompt_tl: Umutang ako sa kapitbahay.
+        answer_en: I borrowed from a neighbor.
+        extra_words:
+          - lent, bank, tomorrow
+      - audio: may_utang_ako
+        audio_text: May utang ako.
+        type: choice
+        prompt: "'May utang ako' means..."
+        answer: I owe money
+        distractors:
+          - I lent money
+          - I saved money
+          - I earned money
+      - audio: pahiram_naman_po
+        audio_text: Pahiram naman po.
+        type: choice
+        prompt: "'Pahiram naman po' means..."
+        answer: Please lend me some
+        distractors:
+          - Please pay me back
+          - Please keep this
+          - Please count this
+      - type: match
+        pairs:
+          - tl: utang
+            en: debt
+          - tl: pahiram
+            en: to lend
+          - tl: pera
+            en: money
+          - tl: bayad
+            en: repayment

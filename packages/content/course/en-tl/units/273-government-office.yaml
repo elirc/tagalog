@@ -1,0 +1,271 @@
+id: government-office
+title: At a government office
+section: out-and-about
+description: Ask which window to go to, what documents are needed, and how long a transaction takes.
+tip: >-
+  Counters are "bintana" or just "window", and each step is a "transaksyon".
+  Ask "Saan po ang unang hakbang?" for the first step and "Anong mga
+  requirements po?" for the document list. Staff often answer with "Doon po sa
+  kabila" — over there on the other side — so listen for direction words.
+lessons:
+  - id: government-office-1
+    title: Offices and windows
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: opisina, en: office }
+          - { tl: bintana, en: service window }
+          - { tl: papeles, en: documents }
+          - { tl: transaksyon, en: transaction }
+      - type: choice
+        prompt: "'Bintana' at a government office means..."
+        answer: A service window
+        distractors: [A waiting room, A form, A staff member]
+        audio: bintana
+        audio_text: Bintana.
+      - type: choice
+        prompt: "'Papeles' means..."
+        answer: Documents
+        distractors: [Photocopies, Stamps, Envelopes]
+        audio: papeles
+        audio_text: Papeles.
+      - type: translate
+        prompt_tl: Nasa ikalawang palapag po ang opisina.
+        answer_en: The office is on the second floor.
+        extra_words: [first, window, closed]
+      - type: fill_blank
+        sentence: "Saan po ang ___ para sa clearance?"
+        translation: "Which window is for the clearance?"
+        answer: bintana
+        options: [bintana, papeles, pila]
+      - type: listen
+        audio: nasa_ikalawang_palapag_po_ang_opisina
+        answer_tl: Nasa ikalawang palapag po ang opisina
+        extra_words: [bintana, papeles]
+      - type: choice
+        prompt: "'Transaksyon' means..."
+        answer: A transaction
+        distractors: [A translation, A transfer of address, A translator]
+        audio: transaksyon
+        audio_text: Transaksyon.
+      - type: translate
+        prompt_en: Which office handles this?
+        answer_tl: Anong opisina po ang humahawak nito?
+        extra_words: [magkano, kailan, sino]
+  - id: government-office-2
+    title: Requirements
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: requirements, en: requirements }
+          - { tl: kopya, en: photocopy }
+          - { tl: orihinal, en: original }
+          - { tl: larawan, en: photo }
+      - type: choice
+        prompt: "How do you ask what documents are needed?"
+        answer: Anong mga requirements po?
+        distractors: [Magkano po ang requirements?, Sino po ang requirements?, Kailan po ang requirements?]
+        audio: anong_mga_requirements_po
+        audio_text: Anong mga requirements po?
+      - type: translate
+        prompt_tl: Kailangan po ng orihinal at dalawang kopya.
+        answer_en: The original and two photocopies are needed.
+        extra_words: [three, photo, none]
+      - type: translate
+        prompt_en: I have my ID and a photo.
+        answer_tl: Meron po akong ID at larawan.
+        extra_words: [kopya, papeles, mamaya]
+      - type: fill_blank
+        sentence: "Nasaan po ang ___ machine?"
+        translation: "Where is the photocopy machine?"
+        answer: kopya
+        options: [kopya, bintana, pila]
+      - type: choice
+        prompt: "'Kulang po ang papeles ninyo' means..."
+        answer: Your documents are incomplete
+        distractors: [Your documents are wrong, Your documents are expired, Your documents are ready]
+        audio: kulang_po_ang_papeles_ninyo
+        audio_text: Kulang po ang papeles ninyo.
+      - type: listen
+        audio: anong_mga_requirements_po
+        answer_tl: Anong mga requirements po
+        extra_words: [kopya, orihinal]
+      - type: translate
+        prompt_en: I will come back with the missing document.
+        answer_tl: Babalik po ako na may dala ng kulang na papel.
+        extra_words: [mamaya, kopya, bayad]
+  - id: government-office-3
+    title: Steps and windows
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: hakbang, en: step }
+          - { tl: una, en: first }
+          - { tl: susunod, en: next }
+          - { tl: huli, en: last }
+      - type: choice
+        prompt: "'Saan po ang unang hakbang?' asks..."
+        answer: Where does the first step happen?
+        distractors: [How much is the first step?, When is the office open?, Who handles the last step?]
+        audio: saan_po_ang_unang_hakbang
+        audio_text: Saan po ang unang hakbang?
+      - type: translate
+        prompt_en: What is the next step?
+        answer_tl: Ano po ang susunod na hakbang?
+        extra_words: [una, magkano, saan]
+      - type: fill_blank
+        sentence: "Doon po sa ___ ang bayaran."
+        translation: "The payment window is over on the other side."
+        answer: kabila
+        options: [kabila, taas, labas]
+      - type: translate
+        prompt_tl: Pagkatapos po ninyong magbayad, bumalik kayo dito.
+        answer_en: After you pay, come back here.
+        extra_words: [before, tomorrow, outside]
+      - type: choice
+        prompt: "'Huling hakbang na po ito' means..."
+        answer: This is the last step
+        distractors: [This is the first step, This is the wrong window, This is closed today]
+        audio: huling_hakbang_na_po_ito
+        audio_text: Huling hakbang na po ito.
+      - type: listen
+        audio: doon_po_sa_kabila_ang_bayaran
+        answer_tl: Doon po sa kabila ang bayaran
+        extra_words: [hakbang, bintana]
+      - type: translate
+        prompt_en: Is this the right window?
+        answer_tl: Tama po ba ang bintanang ito?
+        extra_words: [mali, saan, mamaya]
+  - id: government-office-4
+    title: Fees and payment
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: bayarin, en: fee }
+          - { tl: kahera, en: cashier }
+          - { tl: opisyal na resibo, en: official receipt }
+          - { tl: libre, en: free }
+      - type: choice
+        prompt: "'Magkano po ang bayarin?' asks..."
+        answer: How much is the fee?
+        distractors: [Where do I pay?, When can I pay?, Who receives the payment?]
+        audio: magkano_po_ang_bayarin
+        audio_text: Magkano po ang bayarin?
+      - type: translate
+        prompt_tl: Isang daan at limampung piso po ang bayad.
+        answer_en: The fee is one hundred fifty pesos.
+        extra_words: [free, hundred, change]
+      - type: translate
+        prompt_en: May I have an official receipt?
+        answer_tl: Pahingi po ng opisyal na resibo.
+        extra_words: [kopya, bayad, mamaya]
+      - type: fill_blank
+        sentence: "___ po ang unang kopya."
+        translation: "The first copy is free."
+        answer: Libre
+        options: [Libre, Mahal, Kulang]
+      - type: choice
+        prompt: "'Cash lang po, walang card' means..."
+        answer: "Cash only, no cards"
+        distractors: ["Card only, no cash", Cash or card is fine, Payment is online only]
+        audio: cash_lang_po_walang_card
+        audio_text: Cash lang po, walang card.
+      - type: listen
+        audio: pahingi_po_ng_opisyal_na_resibo
+        answer_tl: Pahingi po ng opisyal na resibo
+        extra_words: [bayarin, kahera]
+      - type: translate
+        prompt_en: Do you have change for a thousand?
+        answer_tl: Meron po ba kayong sukli sa isang libo?
+        extra_words: [barya, bayad, resibo]
+  - id: government-office-5
+    title: How long it takes
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: kailan makukuha, en: when it can be claimed }
+          - { tl: araw ng trabaho, en: working day }
+          - { tl: balik bukas, en: come back tomorrow }
+          - { tl: proseso, en: processing }
+      - type: choice
+        prompt: "'Tatlong araw ng trabaho po ang proseso' means..."
+        answer: Processing takes three working days
+        distractors: [The office is open three days, Come back in three weeks, The fee is for three copies]
+        audio: tatlong_araw_ng_trabaho_po_ang_proseso
+        audio_text: Tatlong araw ng trabaho po ang proseso.
+      - type: translate
+        prompt_en: When can I claim it?
+        answer_tl: Kailan ko po makukuha?
+        extra_words: [magkano, saan, sino]
+      - type: fill_blank
+        sentence: "___ po kayo, tapos na bukas."
+        translation: "Come back tomorrow, it will be done."
+        answer: Balik
+        options: [Balik, Alis, Bayad]
+      - type: translate
+        prompt_tl: Pwede po bang parushan?
+        answer_en: Can it be rushed?
+        accept: ["Is there an express option?"]
+        extra_words: [cancel, refund, repeat]
+      - type: choice
+        prompt: "How do you ask if someone else can claim it for you?"
+        answer: Pwede po bang ibang tao ang kumuha?
+        distractors: [Pwede po bang ibang araw ang bayad?, Pwede po bang ibang opisina?, Pwede po bang ibang form?]
+        audio: pwede_po_bang_ibang_tao_ang_kumuha
+        audio_text: Pwede po bang ibang tao ang kumuha?
+      - type: listen
+        audio: balik_po_kayo_sa_biyernes
+        answer_tl: Balik po kayo sa Biyernes
+        extra_words: [bukas, proseso]
+      - type: translate
+        prompt_en: Please bring an authorization letter.
+        answer_tl: Magdala po kayo ng authorization letter.
+        extra_words: [resibo, ID, mamaya]
+  - id: government-office-6
+    title: A full transaction
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "You just arrived and do not know where to start. Ask:"
+        answer: Pasensya na po, saan po ako magsisimula?
+        distractors: [Magkano po ang bayad dito?, Sarado na po ba kayo?, Ako na po ang susunod?]
+        audio: pasensya_na_po_saan_po_ako_magsisimula
+        audio_text: Pasensya na po, saan po ako magsisimula?
+      - type: translate
+        prompt_en: This is my first time here.
+        answer_tl: Unang beses ko po dito.
+        extra_words: [pangalawa, mamaya, bayad]
+      - type: match
+        pairs:
+          - { tl: magsimula, en: to start }
+          - { tl: unang beses, en: first time }
+          - { tl: gabay, en: guide }
+          - { tl: salamat sa tulong, en: thanks for the help }
+      - type: translate
+        prompt_tl: Sundan po ninyo ang numero sa papel.
+        answer_en: Follow the number on the paper.
+        extra_words: [window, tomorrow, name]
+      - type: fill_blank
+        sentence: "___ po sa tulong ninyo."
+        translation: "Thank you for your help."
+        answer: Salamat
+        options: [Salamat, Pasensya, Paalam]
+      - type: choice
+        prompt: "'Kumpleto na po ang papeles ninyo' means..."
+        answer: Your documents are complete
+        distractors: [Your documents are missing, Your documents expired, Your documents are wrong]
+        audio: kumpleto_na_po_ang_papeles_ninyo
+        audio_text: Kumpleto na po ang papeles ninyo.
+      - type: listen
+        audio: unang_beses_ko_po_dito
+        answer_tl: Unang beses ko po dito
+        extra_words: [gabay, tulong]
+      - type: translate
+        prompt_en: Thank you, that was quick.
+        answer_tl: Salamat po, mabilis pala.
+        extra_words: [matagal, bukas, bayad]

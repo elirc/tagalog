@@ -1,0 +1,373 @@
+# Generated from 237-souvenirs.yaml. Review pass 4 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: souvenirs-review-04
+title: Souvenirs - Review 4
+section: out-and-about
+description: "Review souvenirs. Recommended interval: one week later."
+tip: Answer from memory before using choices or hints. This mixed retrieval pass changes the exercise order
+  between reviews.
+lessons:
+  - id: souvenirs-4-review-04
+    title: Bargaining - Mixed retrieval
+    xp: 10
+    exercises:
+      - audio: sige_na_nga_sa_iyo_na
+        audio_text: Sige na nga, sa iyo na.
+        type: choice
+        prompt: The seller says 'Sige na nga, sa iyo na.' She means...
+        answer: Fine, it's yours at that price
+        distractors:
+          - No, that's too low
+          - Come back tomorrow
+          - I have no change
+      - audio: hindi_na_po_puwedeng_bawasan
+        type: listen
+        answer_tl: Hindi na po puwedeng bawasan
+        extra_words:
+          - dagdagan, presyo
+      - type: translate
+        prompt_tl: Kung kukuha ako ng dalawa, magkano?
+        answer_en: If I take two, how much?
+        extra_words:
+          - three, later, shop
+      - type: fill_blank
+        sentence: Isang daan na lang po, ___ presyo.
+        translation: A hundred, final price.
+        answer: huling
+        options:
+          - huling
+          - unang
+          - mahal
+      - type: translate
+        prompt_en: Please take a bit off.
+        answer_tl: Bawasan mo naman.
+        extra_words:
+          - dagdagan, mahal, bukas
+      - audio: puwede_pang_tawaran
+        audio_text: Puwede pang tawaran?
+        type: choice
+        prompt: "'Puwede pang tawaran?' means..."
+        answer: Can the price still come down?
+        distractors:
+          - Can I pay later?
+          - Can you wrap it?
+          - Can I try it on?
+      - type: match
+        pairs:
+          - tl: tawad
+            en: a discount asked for
+          - tl: bawasan
+            en: to reduce
+          - tl: dagdagan
+            en: to add
+          - tl: huling presyo
+            en: final price
+      - type: translate
+        prompt_en: I'll take it if you make it two hundred.
+        answer_tl: Kukunin ko kung dalawang daan.
+        extra_words:
+          - hindi, bukas, mura
+  - id: souvenirs-5-review-04
+    title: Paying and packing - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Cash lang po kami.
+        answer_en: We only take cash.
+        extra_words:
+          - card, wrap, change
+      - audio: tumatanggap_po_ba_kayo_ng_card
+        audio_text: Tumatanggap po ba kayo ng card?
+        type: choice
+        prompt: Which sentence asks if cards are accepted?
+        answer: Tumatanggap po ba kayo ng card?
+        distractors:
+          - Mayroon po ba kayong card?
+          - Nasaan po ang card ko?
+          - Magkano po ang card?
+      - audio: kulang_po_ang_sukli
+        type: listen
+        answer_tl: Kulang po ang sukli
+        extra_words:
+          - sobra, barya
+      - type: translate
+        prompt_en: Here's five hundred, keep the change small.
+        answer_tl: Heto po ang limang daan, kaunti lang ang sukli.
+        extra_words:
+          - barya, bukas, mahal
+      - type: fill_blank
+        sentence: Puwede po bang humingi ng ___?
+        translation: May I have a bag, please?
+        answer: supot
+        options:
+          - supot
+          - sukli
+          - tawad
+      - type: translate
+        prompt_tl: Balutin po ninyo, regalo ito.
+        answer_en: Please wrap it, it's a gift.
+        extra_words:
+          - open, cheap, later
+      - audio: wala_akong_barya
+        audio_text: Wala akong barya.
+        type: choice
+        prompt: "'Wala akong barya' means..."
+        answer: I don't have small change
+        distractors:
+          - I don't have a bag
+          - I don't have a receipt
+          - I don't have time
+      - type: match
+        pairs:
+          - tl: sukli
+            en: change
+          - tl: barya
+            en: coins
+          - tl: supot
+            en: bag
+          - tl: balutin
+            en: to wrap
+  - id: souvenirs-6-review-04
+    title: A full purchase - Mixed retrieval
+    xp: 10
+    exercises:
+      - audio: tatlong_pamaypay_at_isang_banig_po
+        audio_text: Tatlong pamaypay at isang banig po.
+        type: choice
+        prompt: You want three fans and a mat. Which is correct?
+        answer: Tatlong pamaypay at isang banig po
+        distractors:
+          - Isang pamaypay at tatlong banig po
+          - Tatlong banig lang po
+          - Dalawang pamaypay po
+      - type: translate
+        prompt_en: Thank you, my family will love these.
+        answer_tl: Salamat po, magugustuhan ito ng pamilya ko.
+        extra_words:
+          - hindi, mahal, bukas
+      - audio: bibigyan_kita_ng_dagdag_na_isa
+        audio_text: Bibigyan kita ng dagdag na isa.
+        type: choice
+        prompt: "'Bibigyan kita ng dagdag na isa' means..."
+        answer: I'll throw in one extra
+        distractors:
+          - I'll charge you for one more
+          - I'll take one back
+          - I'll wrap one more
+      - audio: salamat_po_balik_kayo
+        type: listen
+        answer_tl: Salamat po, balik kayo
+        extra_words:
+          - paalam, bukas
+      - type: fill_blank
+        sentence: ___ po ang basket, huwag ipatong ang mabigat.
+        translation: The basket is fragile, don't put anything heavy on it.
+        answer: Marupok
+        options:
+          - Marupok
+          - Matibay
+          - Magaan
+      - type: translate
+        prompt_tl: Magaan lang po ito, kasya sa bag.
+        answer_en: It's light, it fits in the bag.
+        extra_words:
+          - heavy, price, wrap
+      - type: match
+        pairs:
+          - tl: marupok
+            en: fragile
+          - tl: matibay
+            en: sturdy
+          - tl: mabigat
+            en: heavy
+          - tl: magaan
+            en: light
+      - type: translate
+        prompt_en: Is it fragile? We're taking a plane.
+        answer_tl: Marupok po ba ito? Sasakay kami ng eroplano.
+        extra_words:
+          - matibay, bus, bukas
+  - id: souvenirs-1-review-04
+    title: What to bring home - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Bumili ako ng pasalubong para sa nanay ko.
+        answer_en: I bought a gift for my mother.
+        extra_words:
+          - father, sold, shop
+      - audio: ano_ang_sikat_dito
+        audio_text: Ano ang sikat dito?
+        type: choice
+        prompt: "'Ano ang sikat dito?' means..."
+        answer: What is this place known for?
+        distractors:
+          - What time do you close?
+          - Where is the shop?
+          - How much is this?
+      - audio: pasalubong
+        audio_text: Pasalubong.
+        type: choice
+        prompt: "'Pasalubong' means..."
+        answer: A gift you bring home from a trip
+        distractors:
+          - A welcome party
+          - A farewell dinner
+          - A travel voucher
+      - type: match
+        pairs:
+          - tl: pasalubong
+            en: gift brought home
+          - tl: regalo
+            en: present
+          - tl: alaala
+            en: keepsake
+          - tl: tindahan
+            en: shop
+      - type: translate
+        prompt_en: This is a gift for my friend.
+        answer_tl: Regalo ito para sa kaibigan ko.
+        extra_words:
+          - pamilya, binili, bukas
+      - audio: alaala
+        audio_text: Alaala.
+        type: choice
+        prompt: "'Alaala' as a souvenir means..."
+        answer: A keepsake
+        distractors:
+          - A receipt
+          - A discount
+          - A gift wrap
+      - audio: may_pasalubong_ka_ba
+        type: listen
+        answer_tl: May pasalubong ka ba
+        extra_words:
+          - regalo, wala
+      - type: fill_blank
+        sentence: Saan po ang ___ ng pasalubong?
+        translation: Where is the souvenir shop?
+        answer: tindahan
+        options:
+          - tindahan
+          - regalo
+          - alaala
+  - id: souvenirs-2-review-04
+    title: Things on the shelf - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Magkano ang tatlong keychain?
+        answer_en: How much for three keychains?
+        extra_words:
+          - two, fan, cheap
+      - type: fill_blank
+        sentence: Bibili ako ng ___ na yari sa kabibe.
+        translation: I'll buy a necklace made of shell.
+        answer: kuwintas
+        options:
+          - kuwintas
+          - pamaypay
+          - banig
+      - type: translate
+        prompt_en: Do you have shirts with the town's name?
+        answer_tl: May damit po ba kayong may pangalan ng bayan?
+        extra_words:
+          - wala, mahal, bukas
+      - audio: pamaypay
+        audio_text: Pamaypay.
+        type: choice
+        prompt: "'Pamaypay' means..."
+        answer: A hand fan
+        distractors:
+          - A basket
+          - A hat
+          - A sandal
+      - type: match
+        pairs:
+          - tl: banig
+            en: woven mat
+          - tl: kuwintas
+            en: necklace
+          - tl: pamaypay
+            en: fan
+          - tl: keychain
+            en: keychain
+      - type: translate
+        prompt_en: Is this handmade?
+        answer_tl: Gawa po ba ito sa kamay?
+        extra_words:
+          - makina, mahal, bukas
+      - audio: yari_sa_kawayan
+        audio_text: Yari sa kawayan.
+        type: choice
+        prompt: "'Yari sa kawayan' means..."
+        answer: Made of bamboo
+        distractors:
+          - Made of clay
+          - Made of glass
+          - Made of cloth
+      - audio: gawa_po_ito_sa_kahoy
+        type: listen
+        answer_tl: Gawa po ito sa kahoy
+        extra_words:
+          - bakal, bato
+  - id: souvenirs-3-review-04
+    title: Prices - Mixed retrieval
+    xp: 10
+    exercises:
+      - audio: dalawang_daan_po_ang_isa
+        type: listen
+        answer_tl: Dalawang daan po ang isa
+        extra_words:
+          - tatlo, piso
+      - type: translate
+        prompt_en: That's cheaper at the market.
+        answer_tl: Mas mura iyan sa palengke.
+        extra_words:
+          - mahal, bukas, tindahan
+      - type: fill_blank
+        sentence: Ano po ang ___ kapag kumuha ako ng lima?
+        translation: What's the price if I take five?
+        answer: presyo
+        options:
+          - presyo
+          - tindahan
+          - banig
+      - type: translate
+        prompt_tl: Magkano po ang isang piraso?
+        answer_en: How much is one piece?
+        extra_words:
+          - three, box, cheap
+      - audio: masyadong_mahal
+        audio_text: Masyadong mahal.
+        type: choice
+        prompt: "'Masyadong mahal' means..."
+        answer: Too expensive
+        distractors:
+          - Very cheap
+          - Just right
+          - Sold out
+      - type: match
+        pairs:
+          - tl: magkano
+            en: how much
+          - tl: mahal
+            en: expensive
+          - tl: mura
+            en: cheap
+          - tl: presyo
+            en: price
+      - type: translate
+        prompt_tl: Mas mura kapag marami ang kukunin mo.
+        answer_en: It's cheaper if you take a lot.
+        extra_words:
+          - price, shop, tomorrow
+      - audio: magkano_po_lahat
+        audio_text: Magkano po lahat?
+        type: choice
+        prompt: Which sentence asks for the total?
+        answer: Magkano po lahat?
+        distractors:
+          - Magkano po ang isa?
+          - Saan po ang bayaran?
+          - Bukas po ba kayo?

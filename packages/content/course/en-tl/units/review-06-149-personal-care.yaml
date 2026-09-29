@@ -1,0 +1,407 @@
+# Generated from 149-personal-care.yaml. Review pass 6 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: personal-care-review-06
+title: Personal care - Review 6
+section: everyday
+description: "Review personal care. Recommended interval: one month later."
+tip: Answer from memory before using choices or hints. This durable recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: personal-care-6-review-06
+    title: Talking about your routine - Durable recall
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_en: My routine is simple, soap and water only.
+        answer_tl: Simple lang ang gawain ko, sabon at tubig lang.
+        extra_words:
+          - mahaba
+          - mahal
+          - gabi
+      - audio: nagbago_ang_skincare_routine_ko
+        audio_text: Nagbago ang skincare routine ko.
+        type: choice
+        prompt: A friend says "Nagbago ang skincare routine ko." She means...
+        answer: Her skincare routine changed
+        distractors:
+          - She stopped bathing
+          - She bought new clothes
+          - She got a haircut
+      - type: translate
+        prompt_tl: Anong oras ka naliligo tuwing umaga?
+        answer_en: What time do you bathe in the morning?
+        extra_words:
+          - where
+          - night
+          - sleep
+      - type: translate
+        prompt_tl: Kahit abala, huwag mong laktawan ang pag-aalaga sa sarili.
+        answer_en: Even when you're busy, don't skip taking care of yourself.
+        extra_words:
+          - always
+          - morning
+          - soap
+      - type: choice
+        prompt: How do you say you feel refreshed after a bath?
+        answer: Nakakapresko pagkatapos maligo
+        distractors:
+          - Nakakapagod pagkatapos maligo
+          - Ayaw kong maligo kahit kailan
+          - Naliligo ako minsan sa isang buwan
+      - audio: simple_lang_ang_gawain_ko
+        type: listen
+        answer_tl: Simple lang ang gawain ko
+        extra_words:
+          - mahaba
+          - gabi
+      - type: match
+        pairs:
+          - tl: gawain
+            en: routine
+          - tl: simple
+            en: simple
+          - tl: sanayin
+            en: to get used to
+          - tl: parehong oras
+            en: the same time
+      - type: fill_blank
+        sentence: ___ ako sa umaga at sa gabi.
+        translation: I bathe in the morning and at night.
+        answer: Naliligo
+        options:
+          - Naliligo
+          - Natutulog
+          - Nagluluto
+  - id: personal-care-1-review-06
+    title: Toiletries - Durable recall
+    xp: 10
+    exercises:
+      - audio: nasaan_ang_sabon
+        type: listen
+        answer_tl: Nasaan ang sabon
+        extra_words:
+          - tuwalya
+          - banyo
+      - type: fill_blank
+        sentence: Kunin mo ang ___ sa sampayan.
+        translation: Get the towel from the clothesline.
+        answer: tuwalya
+        options:
+          - tuwalya
+          - sabon
+          - sipilyo
+      - type: translate
+        prompt_tl: Ubos na ang sabon sa banyo.
+        answer_en: The soap in the bathroom is used up.
+        extra_words:
+          - new
+          - towel
+          - kitchen
+      - audio: sipilyo
+        audio_text: Sipilyo.
+        type: choice
+        prompt: "'Sipilyo' here means..."
+        answer: Toothbrush
+        distractors:
+          - Razor
+          - Towel
+          - Shampoo
+      - audio: tuwalya
+        audio_text: Tuwalya.
+        type: choice
+        prompt: "'Tuwalya' means..."
+        answer: Towel
+        distractors:
+          - Soap
+          - Comb
+          - Mirror
+      - type: match
+        pairs:
+          - tl: sabon
+            en: soap
+          - tl: shampoo
+            en: shampoo
+          - tl: tuwalya
+            en: towel
+          - tl: toothpaste
+            en: toothpaste
+      - type: translate
+        prompt_en: Buy shampoo and toothpaste.
+        answer_tl: Bumili ka ng shampoo at toothpaste.
+        extra_words:
+          - sabon
+          - kanin
+          - bukas
+      - audio: labaha
+        audio_text: Labaha.
+        type: choice
+        prompt: "'Labaha' means..."
+        answer: Razor
+        distractors:
+          - Nail clipper
+          - Brush
+          - Mirror
+  - id: personal-care-2-review-06
+    title: Morning routine - Durable recall
+    xp: 10
+    exercises:
+      - audio: maligo_ka_na
+        type: listen
+        answer_tl: Maligo ka na
+        extra_words:
+          - kumain
+          - matulog
+      - type: choice
+        prompt: How do you say you take a bath twice a day?
+        answer: Dalawang beses akong naliligo sa isang araw
+        distractors:
+          - Isang beses akong naliligo sa isang linggo
+          - Hindi ako naliligo sa umaga
+          - Naliligo ako tuwing Linggo lang
+      - type: fill_blank
+        sentence: ___ ka muna bago lumabas.
+        translation: Comb your hair first before going out.
+        answer: Magsuklay
+        options:
+          - Magsuklay
+          - Maglaba
+          - Magluto
+      - type: translate
+        prompt_en: I wash my face with cold water.
+        answer_tl: Naghihilamos ako ng malamig na tubig.
+        extra_words:
+          - mainit
+          - sabon
+          - gabi
+      - type: translate
+        prompt_tl: Nagsisipilyo ako pagkatapos kumain.
+        answer_en: I brush my teeth after eating.
+        extra_words:
+          - before
+          - bathe
+          - night
+      - audio: naliligo_ako_tuwing_umaga
+        audio_text: Naliligo ako tuwing umaga.
+        type: choice
+        prompt: "'Naliligo ako tuwing umaga' means..."
+        answer: I take a bath every morning
+        distractors:
+          - I brush my teeth at night
+          - I wash clothes in the morning
+          - I shower once a week
+      - type: match
+        pairs:
+          - tl: maligo
+            en: to bathe
+          - tl: magsipilyo
+            en: to brush teeth
+          - tl: maghilamos
+            en: to wash the face
+          - tl: magsuklay
+            en: to comb
+      - type: translate
+        prompt_tl: Mabilis lang akong maligo kapag late na.
+        answer_en: I bathe quickly when I'm running late.
+        extra_words:
+          - slowly
+          - early
+          - night
+  - id: personal-care-3-review-06
+    title: Hands and teeth - Durable recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Malinis na kamay, kaunting sakit.
+        answer_en: Clean hands mean fewer illnesses.
+        extra_words:
+          - dirty
+          - teeth
+          - water
+      - audio: hugasan_mo_ang_kamay_mo
+        type: listen
+        answer_tl: Hugasan mo ang kamay mo
+        extra_words:
+          - ngipin
+          - sabon
+      - audio: madalas_akong_maghugas_ng_kamay
+        audio_text: Madalas akong maghugas ng kamay.
+        type: choice
+        prompt: How do you say you wash your hands often?
+        answer: Madalas akong maghugas ng kamay
+        distractors:
+          - Bihira akong maghugas ng kamay
+          - Hindi ako naghuhugas ng kamay
+          - Naghuhugas ako ng pinggan lamang
+      - type: fill_blank
+        sentence: Magsipilyo ka ng ___ bago matulog.
+        translation: Brush your teeth before sleeping.
+        answer: ngipin
+        options:
+          - ngipin
+          - kuko
+          - buhok
+      - type: translate
+        prompt_en: Cut your nails, they're long already.
+        answer_tl: Gupitin mo ang kuko mo, mahaba na.
+        extra_words:
+          - maikli
+          - ngipin
+          - bukas
+      - type: translate
+        prompt_tl: Hugasan mo ang kamay bago kumain.
+        answer_en: Wash your hands before eating.
+        extra_words:
+          - after
+          - teeth
+          - sleep
+      - audio: maghugas_ka_ng_kamay
+        audio_text: Maghugas ka ng kamay.
+        type: choice
+        prompt: "'Maghugas ka ng kamay' means..."
+        answer: Wash your hands
+        distractors:
+          - Cut your nails
+          - Brush your teeth
+          - Dry your hair
+      - type: match
+        pairs:
+          - tl: maghugas
+            en: to wash
+          - tl: kamay
+            en: hand
+          - tl: ngipin
+            en: teeth
+          - tl: kuko
+            en: nails
+  - id: personal-care-4-review-06
+    title: Skin and sun - Durable recall
+    xp: 15
+    exercises:
+      - type: match
+        pairs:
+          - tl: balat
+            en: skin
+          - tl: lotion
+            en: lotion
+          - tl: sunblock
+            en: sunscreen
+          - tl: pawis
+            en: sweat
+      - type: translate
+        prompt_tl: Nangitim ang balat ko sa dagat.
+        answer_en: My skin got tanned at the beach.
+        extra_words:
+          - pale
+          - water
+          - sweat
+      - audio: maglagay_ka_ng_sunblock
+        type: listen
+        answer_tl: Maglagay ka ng sunblock
+        extra_words:
+          - lotion
+          - araw
+      - audio: matapang_ang_araw_sa_tanghali
+        audio_text: Matapang ang araw sa tanghali.
+        type: choice
+        prompt: How do you say the sun is harsh at noon?
+        answer: Matapang ang araw sa tanghali
+        distractors:
+          - Malamig ang araw sa tanghali
+          - Walang araw sa tanghali
+          - Umuulan sa tanghali
+      - type: fill_blank
+        sentence: Nagpapahid ako ng ___ pagkatapos maligo.
+        translation: I apply lotion after bathing.
+        answer: lotion
+        options:
+          - lotion
+          - sabon
+          - tubig
+      - type: translate
+        prompt_en: I sweat a lot when it's hot.
+        answer_tl: Pinagpapawisan ako kapag mainit.
+        extra_words:
+          - malamig
+          - gabi
+          - balat
+      - type: translate
+        prompt_tl: Maglagay ka ng sunblock bago lumabas.
+        answer_en: Put on sunscreen before going out.
+        extra_words:
+          - after
+          - lotion
+          - night
+      - audio: tuyo_ang_balat_ko
+        audio_text: Tuyo ang balat ko.
+        type: choice
+        prompt: "'Tuyo ang balat ko' means..."
+        answer: My skin is dry
+        distractors:
+          - My skin is oily
+          - I'm sweating
+          - I got sunburned
+  - id: personal-care-5-review-06
+    title: Before bed - Durable recall
+    xp: 15
+    exercises:
+      - type: match
+        pairs:
+          - tl: pantulog
+            en: sleepwear
+          - tl: magbihis
+            en: to change clothes
+          - tl: kama
+            en: bed
+          - tl: gabi-gabi
+            en: every night
+      - audio: naghuhugas_ako_ng_mukha_bago_matulog
+        audio_text: Naghuhugas ako ng mukha bago matulog.
+        type: choice
+        prompt: "'Naghuhugas ako ng mukha bago matulog' means..."
+        answer: I wash my face before sleeping
+        distractors:
+          - I eat before sleeping
+          - I comb my hair in the morning
+          - I shower at noon
+      - type: translate
+        prompt_tl: Sanayin mo ang sarili mo sa parehong oras.
+        answer_en: Train yourself to keep the same time.
+        extra_words:
+          - never
+          - night
+          - wash
+      - audio: magsipilyo_ka_bago_matulog
+        type: listen
+        answer_tl: Magsipilyo ka bago matulog
+        extra_words:
+          - maligo
+          - umaga
+      - type: choice
+        prompt: How do you say your night routine is short?
+        answer: Maikli lang ang gawain ko bago matulog
+        distractors:
+          - Mahaba ang gawain ko bago matulog
+          - Wala akong ginagawa buong araw
+          - Naliligo ako ng dalawang oras
+      - type: fill_blank
+        sentence: ___ akong nagbabasa bago matulog.
+        translation: I read every night before sleeping.
+        answer: Gabi-gabi
+        options:
+          - Gabi-gabi
+          - Minsan
+          - Bihira
+      - type: translate
+        prompt_en: Don't forget to brush your teeth at night.
+        answer_tl: Huwag mong kalimutang magsipilyo sa gabi.
+        extra_words:
+          - umaga
+          - kumain
+          - maligo
+      - type: translate
+        prompt_tl: Nagbibihis ako ng pantulog bago mahiga.
+        answer_en: I change into sleepwear before lying down.
+        extra_words:
+          - after
+          - morning
+          - bath

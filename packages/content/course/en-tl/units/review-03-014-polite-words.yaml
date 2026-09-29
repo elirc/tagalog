@@ -1,0 +1,421 @@
+# Generated from 014-polite-words.yaml. Review pass 3 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: polite-words-review-03
+title: Please and thank you - Review 3
+section: foundations
+description: "Review please and thank you. Recommended interval: three days later."
+tip: Answer from memory before using choices or hints. This active recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: polite-words-3-review-03
+    title: Excuse me and sorry - Active recall
+    xp: 10
+    exercises:
+      - audio: patawad_po
+        audio_text: Patawad po.
+        type: choice
+        prompt: "'Patawad po' is used when..."
+        answer: You have done something wrong
+        distractors:
+          - You are thanking someone
+          - You are greeting someone
+          - You are leaving a party
+      - hint: '"Excuse me po" is what most Manila speakers actually say.'
+        type: translate
+        prompt_en: Excuse me, sir.
+        answer_tl: Excuse me po.
+        extra_words:
+          - salamat
+          - sandali
+          - pasensya
+      - type: translate
+        prompt_tl: Hindi ko sinasadya.
+        answer_en: I didn't mean it.
+        accept:
+          - It was an accident
+        extra_words:
+          - sorry
+          - again
+          - please
+      - type: match
+        pairs:
+          - tl: makikiraan
+            en: excuse me (passing)
+          - tl: patawad
+            en: forgive me
+          - tl: pasensya na
+            en: sorry
+          - tl: sandali lang
+            en: just a moment
+      - audio: makikiraan_po
+        audio_text: Makikiraan po.
+        type: choice
+        prompt: You need to squeeze past someone in a jeepney. You say...
+        answer: Makikiraan po
+        distractors:
+          - Salamat po
+          - Paalam po
+          - Tuloy po kayo
+      - type: translate
+        prompt_tl: Pasensya na po, nahuli ako.
+        answer_en: Sorry, I was late.
+        extra_words:
+          - early
+          - thanks
+          - tired
+      - type: fill_blank
+        sentence: ___ lang po, may tanong ako.
+        translation: Just a moment, I have a question.
+        answer: Sandali
+        options:
+          - Sandali
+          - Salamat
+          - Paalam
+      - audio: pasensya_na_po
+        type: listen
+        answer_tl: Pasensya na po
+        extra_words:
+          - salamat
+          - sandali
+  - id: polite-words-4-review-03
+    title: Being a good guest - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Take care on the way home.
+        answer_tl: Ingat ka sa daan.
+        extra_words:
+          - salamat
+          - bahay
+          - tayo
+      - type: translate
+        prompt_tl: Salamat po sa pagtanggap sa amin.
+        answer_en: Thank you for having us.
+        extra_words:
+          - food
+          - sorry
+          - later
+      - type: match
+        pairs:
+          - tl: tuloy po kayo
+            en: please come in
+          - tl: kain tayo
+            en: let's eat
+          - tl: maupo po kayo
+            en: please sit down
+          - tl: ingat
+            en: take care
+      - audio: tuloy_po_kayo
+        audio_text: Tuloy po kayo.
+        type: choice
+        prompt: A host says 'Tuloy po kayo.' They are...
+        answer: Inviting you inside
+        distractors:
+          - Saying goodbye
+          - Offering you money
+          - Asking your name
+      - type: translate
+        prompt_tl: Maupo po kayo.
+        answer_en: Please sit down.
+        extra_words:
+          - stand
+          - eat
+          - leave
+      - type: fill_blank
+        sentence: ___ tayo, handa na ang pagkain.
+        translation: Let's eat, the food is ready.
+        answer: Kain
+        options:
+          - Kain
+          - Tulog
+          - Alis
+      - audio: kain_po_tayo
+        type: listen
+        answer_tl: Kain po tayo
+        extra_words:
+          - salamat
+          - maupo
+      - audio: salamat_po_busog_na_ako
+        audio_text: Salamat po, busog na ako.
+        type: choice
+        prompt: How do you politely refuse more food?
+        answer: Salamat po, busog na ako
+        distractors:
+          - Ayaw ko nito
+          - Hindi masarap
+          - Wala akong pera
+  - id: polite-words-5-review-03
+    title: Mixing it up - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Pasensya na sa abala.
+        answer_en: Sorry for the trouble.
+        extra_words:
+          - thanks
+          - help
+          - late
+      - type: match
+        pairs:
+          - tl: nga
+            en: softener
+          - tl: naman
+            en: rather
+          - tl: lang
+            en: just
+          - tl: opo
+            en: yes (polite)
+      - audio: pakiabot_po_ng_tubig
+        audio_text: Pakiabot po ng tubig.
+        type: choice
+        prompt: Which is the most polite way to ask for water?
+        answer: Pakiabot po ng tubig
+        distractors:
+          - Bigay ng tubig
+          - Tubig
+          - Gusto ko ng tubig
+      - type: translate
+        prompt_tl: Pahingi nga po ng kape.
+        answer_en: Could I have some coffee, please.
+        accept:
+          - May I have coffee please
+        extra_words:
+          - water
+          - bread
+          - thanks
+      - type: fill_blank
+        sentence: Salamat ___ sa tulong ninyo.
+        translation: Thank you for your help.
+        answer: po
+        options:
+          - po
+          - ba
+          - nga
+      - audio: walang_anuman_po
+        type: listen
+        answer_tl: Walang anuman po
+        extra_words:
+          - salamat
+          - pasensya
+      - audio: wala_yon
+        audio_text: Wala 'yon.
+        type: choice
+        prompt: "'Wala 'yon' as a reply to thanks means..."
+        answer: It was nothing
+        distractors:
+          - I'm sorry
+          - Not yet
+          - I don't have it
+      - type: translate
+        prompt_en: Please wait a moment.
+        answer_tl: Sandali lang po.
+        extra_words:
+          - salamat
+          - pasensya
+          - tubig
+  - id: polite-words-6-review-03
+    title: A polite exchange - Active recall
+    xp: 10
+    exercises:
+      - audio: pasensya_na_po
+        audio_text: Pasensya na po.
+        type: choice
+        prompt: You step on someone's foot. The first thing you say is...
+        answer: Pasensya na po
+        distractors:
+          - Salamat po
+          - Tuloy po kayo
+          - Ingat po kayo
+      - type: match
+        pairs:
+          - tl: pahingi
+            en: may I have
+          - tl: pakisuyo
+            en: may I ask a favor
+          - tl: pwede po ba
+            en: may I
+          - tl: sige po
+            en: go ahead
+      - type: translate
+        prompt_tl: Pwede po bang magtanong?
+        answer_en: May I ask a question?
+        extra_words:
+          - enter
+          - sit
+          - help
+      - type: fill_blank
+        sentence: ___ po ba akong umupo dito?
+        translation: May I sit here?
+        answer: Pwede
+        options:
+          - Pwede
+          - Gusto
+          - Ayaw
+      - audio: pwede_po_bang_magtanong
+        type: listen
+        answer_tl: Pwede po bang magtanong
+        extra_words:
+          - salamat
+          - umupo
+      - type: translate
+        prompt_en: Yes, go ahead.
+        answer_tl: Sige po.
+        extra_words:
+          - salamat
+          - hindi
+          - pwede
+      - audio: salamat_po_ingat_kayo
+        audio_text: Salamat po, ingat kayo.
+        type: choice
+        prompt: Which sentence thanks someone and says goodbye?
+        answer: Salamat po, ingat kayo
+        distractors:
+          - Pasensya na po
+          - Pakiulit po
+          - Tuloy po kayo
+      - type: translate
+        prompt_tl: Salamat, ha? Ingat ka.
+        answer_en: Thanks, okay? Take care.
+        accept:
+          - Thanks. Take care
+        extra_words:
+          - sorry
+          - please
+          - again
+  - id: polite-words-1-review-03
+    title: Thank you - Active recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Maraming ___ po.
+        translation: Thank you very much.
+        answer: salamat
+        options:
+          - salamat
+          - pasensya
+          - paalam
+      - audio: maraming_salamat_po
+        type: listen
+        answer_tl: Maraming salamat po
+        extra_words:
+          - pasensya
+          - wala
+      - audio: walang_anuman
+        audio_text: Walang anuman.
+        type: choice
+        prompt: Someone thanks you. What do you say back?
+        answer: Walang anuman
+        distractors:
+          - Maraming salamat
+          - Pasensya na
+          - Paalam na
+      - type: translate
+        prompt_en: Thank you for the food.
+        answer_tl: Salamat sa pagkain.
+        extra_words:
+          - tubig
+          - tulong
+          - po
+      - type: translate
+        prompt_tl: Salamat sa lahat.
+        answer_en: Thanks for everything.
+        accept:
+          - Thank you for everything
+        extra_words:
+          - help
+          - food
+          - sorry
+      - type: match
+        pairs:
+          - tl: salamat
+            en: thank you
+          - tl: walang anuman
+            en: you're welcome
+          - tl: pasensya na
+            en: sorry
+          - tl: po
+            en: polite particle
+      - audio: maraming_salamat
+        audio_text: Maraming salamat.
+        type: choice
+        prompt: "'Maraming salamat' means..."
+        answer: Thank you very much
+        distractors:
+          - You're welcome
+          - Excuse me
+          - See you later
+      - type: translate
+        prompt_tl: Salamat po sa tulong.
+        answer_en: Thank you for the help.
+        extra_words:
+          - food
+          - sorry
+          - water
+  - id: polite-words-2-review-03
+    title: Please, with paki- - Active recall
+    xp: 10
+    exercises:
+      - audio: pakiulit_po
+        type: listen
+        answer_tl: Pakiulit po
+        extra_words:
+          - salamat
+          - pakiabot
+      - audio: pakidahan_dahan_po
+        audio_text: Pakidahan-dahan po.
+        type: choice
+        prompt: "'Pakidahan-dahan po' means..."
+        answer: Please slow down
+        distractors:
+          - Please repeat that
+          - Please sit down
+          - Please come in
+      - type: translate
+        prompt_en: Please give me the book.
+        answer_tl: Pakibigay ng libro.
+        extra_words:
+          - tubig
+          - pakiabot
+          - po
+      - type: translate
+        prompt_tl: Pakiulit nga po.
+        answer_en: Could you repeat that, please.
+        accept:
+          - Please say that again
+        extra_words:
+          - slow
+          - water
+          - thanks
+      - type: choice
+        prompt: How does Tagalog usually say 'please'?
+        answer: With "paki-" on the verb
+        distractors:
+          - With "po" only
+          - With "nga" only
+          - With a separate word for please
+      - type: match
+        pairs:
+          - tl: pakiabot
+            en: please pass
+          - tl: pakibigay
+            en: please give
+          - tl: pakiulit
+            en: please repeat
+          - tl: pakidahan-dahan
+            en: please slow down
+      - type: translate
+        prompt_tl: Pakiabot ng tubig.
+        answer_en: Please pass the water.
+        extra_words:
+          - rice
+          - give
+          - slowly
+      - hint: '"Paki-" turns a verb into a polite request.'
+        type: fill_blank
+        sentence: ___ po ng asin.
+        translation: Please pass the salt.
+        answer: Pakiabot
+        options:
+          - Pakiabot
+          - Pakiulit
+          - Pakibukas

@@ -1,0 +1,268 @@
+id: print-and-copy-shop
+title: Print and copy shop
+section: out-and-about
+description: Get documents printed, photocopied and laminated at a small print shop.
+tip: >-
+  Small shops advertise printing, photocopy and lamination together. Ask for a
+  service with "pa-": "Pa-print po", "Pa-photocopy po", "Pa-laminate po".
+  Copies are counted with "kopya" ("Tatlong kopya po") and pages with "pahina",
+  while paper sizes keep their English names: short, long, A4.
+lessons:
+  - id: print-and-copy-shop-1
+    title: At the print shop
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: pa-print, en: please print }
+          - { tl: kopya, en: copy }
+          - { tl: papel, en: paper }
+          - { tl: pahina, en: page }
+      - type: choice
+        prompt: "'Pa-print po ng dalawang kopya' means..."
+        answer: Please print two copies
+        distractors: [Please print two pages, Please photocopy two pages, Please print on two sides]
+        audio: pa_print_po_ng_dalawang_kopya
+        audio_text: Pa-print po ng dalawang kopya.
+      - type: translate
+        prompt_en: How much is it per page?
+        answer_tl: Magkano po kada pahina?
+        extra_words: [kopya, papel, bukas]
+      - type: fill_blank
+        sentence: "Limang ___ po lahat ang file ko."
+        translation: "My file is five pages in total."
+        answer: pahina
+        options: [pahina, kopya, papel]
+      - type: translate
+        prompt_tl: Nasa flash drive ko po ang file.
+        answer_en: The file is on my flash drive.
+        extra_words: [phone, printer, tomorrow]
+      - type: choice
+        prompt: "'Nasa email ko po ang file' means..."
+        answer: The file is in my email
+        distractors: [The file is on my phone, The file is in my folder, The file is on the printer]
+        audio: nasa_email_ko_po_ang_file
+        audio_text: Nasa email ko po ang file.
+      - type: listen
+        audio: magkano_po_kada_pahina
+        answer_tl: Magkano po kada pahina
+        extra_words: [kopya, papel]
+      - type: translate
+        prompt_en: Do you accept files sent by email?
+        answer_tl: Tumatanggap po ba kayo ng file sa email?
+        extra_words: [cellphone, bukas, magkano]
+  - id: print-and-copy-shop-2
+    title: Copies and paper
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: photocopy, en: photocopy }
+          - { tl: makapal na papel, en: thick paper }
+          - { tl: short na papel, en: short bond paper }
+          - { tl: back to back, en: printed on both sides }
+      - type: choice
+        prompt: "'Sampung kopya po nito' means..."
+        answer: "Ten copies of this, please"
+        distractors: ["Ten pages of this, please", "Ten pesos for this, please", "Ten minutes for this, please"]
+        audio: sampung_kopya_po_nito
+        audio_text: Sampung kopya po nito.
+      - type: translate
+        prompt_en: A photocopy of my identification card, please.
+        answer_tl: Photocopy po ng ID ko.
+        extra_words: [pasaporte, dalawa, bukas]
+      - type: fill_blank
+        sentence: "Long po ba o ___ ang papel?"
+        translation: "Is the paper long or short?"
+        answer: short
+        options: [short, makapal, kopya]
+      - type: translate
+        prompt_tl: Back to back po ba ang print?
+        answer_en: Should it be printed on both sides?
+        extra_words: [colored, page, copy]
+      - type: choice
+        prompt: "'Kulang ang papel, bibili muna kami' means..."
+        answer: "We are short of paper, we will buy some first"
+        distractors: ["We are short of ink, we will buy some first", "We are short of copies, we will print more", "We are short of time, we will close first"]
+        audio: kulang_ang_papel_bibili_muna_kami
+        audio_text: Kulang ang papel, bibili muna kami.
+      - type: listen
+        audio: sampung_kopya_po_nito
+        answer_tl: Sampung kopya po nito
+        extra_words: [pahina, papel]
+      - type: translate
+        prompt_en: I only need one copy.
+        answer_tl: Isang kopya lang po ang kailangan ko.
+        extra_words: [dalawang, papel, bukas]
+  - id: print-and-copy-shop-3
+    title: Colour and quality
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: kulay, en: colour }
+          - { tl: itim at puti, en: black and white }
+          - { tl: malabo, en: blurry }
+          - { tl: malinaw, en: clear }
+      - type: choice
+        prompt: "'Colored po o itim at puti?' asks..."
+        answer: Colour or black and white?
+        distractors: [Long or short paper?, One copy or two?, Thick or thin paper?]
+        audio: colored_po_o_itim_at_puti
+        audio_text: Colored po o itim at puti?
+      - type: translate
+        prompt_tl: Malabo po ang print, pakiulit.
+        answer_en: The print is blurry, please do it again.
+        extra_words: [clear, paper, expensive]
+      - type: fill_blank
+        sentence: "Mas mahal po ang ___ kaysa sa itim at puti."
+        translation: "Colour is more expensive than black and white."
+        answer: colored
+        options: [colored, papel, kopya]
+      - type: translate
+        prompt_en: Black and white will do.
+        answer_tl: Itim at puti na lang po.
+        extra_words: [colored, dalawa, bukas]
+      - type: choice
+        prompt: "'Malinaw na po ang kopya' means..."
+        answer: The copy is clear now
+        distractors: [The copy is blurry now, The copy is ready now, The copy is in colour now]
+        audio: malinaw_na_po_ang_kopya
+        audio_text: Malinaw na po ang kopya.
+      - type: listen
+        audio: malabo_po_ang_print
+        answer_tl: Malabo po ang print
+        extra_words: [malinaw, kopya]
+      - type: translate
+        prompt_en: The photo is too dark.
+        answer_tl: Masyadong madilim po ang litrato.
+        extra_words: [maliwanag, kopya, bukas]
+  - id: print-and-copy-shop-4
+    title: ID photos and lamination
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: ID picture, en: ID photo }
+          - { tl: laminate, en: to laminate }
+          - { tl: background, en: background }
+          - { tl: sukat, en: size }
+      - type: choice
+        prompt: "'Pa-laminate po nito' means..."
+        answer: Please laminate this
+        distractors: [Please print this, Please photocopy this, Please scan this]
+        audio: pa_laminate_po_nito
+        audio_text: Pa-laminate po nito.
+      - type: translate
+        prompt_en: I need an ID photo.
+        answer_tl: Kailangan ko po ng ID picture.
+        extra_words: [kopya, laminate, bukas]
+      - type: fill_blank
+        sentence: "Anong ___ po ang kailangan ninyo?"
+        translation: "What size do you need?"
+        answer: sukat
+        options: [sukat, kulay, papel]
+      - type: translate
+        prompt_tl: Puti po ang background ng ID picture.
+        answer_en: The background of the ID photo is white.
+        extra_words: [blue, size, copy]
+      - type: choice
+        prompt: "'Tapos na po ang laminate ninyo' means..."
+        answer: Your lamination is done
+        distractors: [Your printing is done, Your photocopy is done, Your photo is ready]
+        audio: tapos_na_po_ang_laminate_ninyo
+        audio_text: Tapos na po ang laminate ninyo.
+      - type: listen
+        audio: kailangan_ko_po_ng_id_picture
+        answer_tl: Kailangan ko po ng ID picture
+        extra_words: [laminate, kopya]
+      - type: translate
+        prompt_en: How much is the lamination?
+        answer_tl: Magkano po ang laminate?
+        extra_words: [kopya, papel, bukas]
+  - id: print-and-copy-shop-5
+    title: Paying and waiting
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: kada kopya, en: per copy }
+          - { tl: dagdag singil, en: extra charge }
+          - { tl: saglit lang, en: just a moment }
+          - { tl: bayad muna, en: pay first }
+      - type: choice
+        prompt: "'Dalawang piso po kada pahina' means..."
+        answer: It is two pesos per page
+        distractors: [It is two pesos per copy, It is two pesos for the paper, It is twenty pesos per page]
+        audio: dalawang_piso_po_kada_pahina
+        audio_text: Dalawang piso po kada pahina.
+      - type: translate
+        prompt_tl: Bayad muna po bago i-print.
+        answer_en: Please pay before we print it.
+        extra_words: [after, copy, tomorrow]
+      - type: fill_blank
+        sentence: "___ lang po, tatlong minuto."
+        translation: "Just a moment, three minutes."
+        answer: Saglit
+        options: [Saglit, Bukas, Mamaya]
+      - type: translate
+        prompt_en: How much is everything?
+        answer_tl: Magkano po lahat?
+        extra_words: [kopya, pahina, bukas]
+      - type: choice
+        prompt: "'Balikan niyo na lang po mamaya' means..."
+        answer: Just come back for it later
+        distractors: [Just pay for it later, Just print it again later, Just wait for it here]
+        audio: balikan_niyo_na_lang_po_mamaya
+        audio_text: Balikan niyo na lang po mamaya.
+      - type: listen
+        audio: dalawang_piso_po_kada_pahina
+        answer_tl: Dalawang piso po kada pahina
+        extra_words: [tatlong, kopya]
+      - type: translate
+        prompt_en: I will wait here.
+        answer_tl: Dito na lang po ako maghihintay.
+        extra_words: [babalik, mamaya, bukas]
+  - id: print-and-copy-shop-6
+    title: Fixing a mistake
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Mali po ang file na na-print' means..."
+        answer: The wrong file was printed
+        distractors: [The file did not print, The file is too large, The printer is broken]
+        audio: mali_po_ang_file_na_na_print
+        audio_text: Mali po ang file na na-print.
+      - type: translate
+        prompt_en: Can you print it again?
+        answer_tl: Pwede po bang ulitin ang print?
+        extra_words: [kopya, bukas, magkano]
+      - type: match
+        pairs:
+          - { tl: mali, en: wrong }
+          - { tl: ulitin, en: to redo }
+          - { tl: kulang, en: not enough }
+          - { tl: sira ang printer, en: the printer is broken }
+      - type: translate
+        prompt_tl: Sira po ang printer namin ngayon.
+        answer_en: Our printer is broken today.
+        extra_words: [tomorrow, copy, paper]
+      - type: fill_blank
+        sentence: "Kulang po ng isang ___ ang binigay ninyo."
+        translation: "You gave one copy short."
+        answer: kopya
+        options: [kopya, papel, pahina]
+      - type: choice
+        prompt: "'Hindi ko na po sisingilin ang mali' means..."
+        answer: I will not charge you for the mistake
+        distractors: [I will charge you for the extra copy, I will print the correct one tomorrow, I will return your money later]
+        audio: hindi_ko_na_po_sisingilin_ang_mali
+        audio_text: Hindi ko na po sisingilin ang mali.
+      - type: listen
+        audio: sira_po_ang_printer_namin_ngayon
+        answer_tl: Sira po ang printer namin ngayon
+        extra_words: [ayos, kopya]
+      - type: translate
+        prompt_en: Thank you, this one is correct.
+        answer_tl: Salamat po, ito na ang tama.
+        extra_words: [mali, bukas, kopya]

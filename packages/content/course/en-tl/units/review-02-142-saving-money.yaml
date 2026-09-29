@@ -1,0 +1,407 @@
+# Generated from 142-saving-money.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: saving-money-review-02
+title: Saving money - Review 2
+section: everyday
+description: "Review saving money. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: saving-money-2-review-02
+    title: Saving for a goal - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I'm saving for my mother's medicine.
+        answer_tl: Nag-iipon ako para sa gamot ng nanay ko.
+        extra_words:
+          - tatay
+          - bahay
+          - gastos
+      - audio: nag_iipon_ako_para_sa_laptop
+        audio_text: Nag-iipon ako para sa laptop.
+        type: choice
+        prompt: "'Nag-iipon ako para sa laptop' means..."
+        answer: I'm saving up for a laptop
+        distractors:
+          - I bought a laptop
+          - I sold my laptop
+          - I borrowed a laptop
+      - type: match
+        pairs:
+          - tl: para sa
+            en: for
+          - tl: pangarap
+            en: dream
+          - tl: layunin
+            en: goal
+          - tl: hanggang
+            en: up to
+      - type: translate
+        prompt_tl: Kahit maliit, basta tuloy-tuloy.
+        answer_en: Even if it's small, as long as it's steady.
+        extra_words:
+          - big
+          - stop
+          - once
+      - audio: para_sa_pangarap_ko_ito
+        type: listen
+        answer_tl: Para sa pangarap ko ito
+        extra_words:
+          - gastos
+          - bukas
+      - type: choice
+        prompt: How do you say you're saving for an emergency?
+        answer: Nag-iipon ako para sa emergency
+        distractors:
+          - Ginagastos ko lahat sa emergency
+          - Wala akong ipon para sa emergency
+          - Nangungutang ako para sa emergency
+      - type: fill_blank
+        sentence: ___ ko ang biyahe sa Bicol sa susunod na taon.
+        translation: My goal is the trip to Bicol next year.
+        answer: Target
+        options:
+          - Target
+          - Gastos
+          - Utang
+      - type: translate
+        prompt_tl: Ilang buwan pa bago maabot ang target ko.
+        answer_en: A few more months before I reach my target.
+        extra_words:
+          - years
+          - save
+          - spend
+  - id: saving-money-3-review-02
+    title: At the bank - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I want to open an account.
+        answer_tl: Gusto ko pong magbukas ng account.
+        extra_words:
+          - isara
+          - pera
+          - bukas
+      - type: translate
+        prompt_tl: Mahaba ang pila sa bangko tuwing kinsenas.
+        answer_en: The line at the bank is long every fifteenth.
+        extra_words:
+          - short
+          - market
+          - month
+      - audio: magdedeposito_ako
+        audio_text: Magdedeposito ako.
+        type: choice
+        prompt: "'Magdedeposito ako' means..."
+        answer: I'm going to deposit money
+        distractors:
+          - I'm withdrawing money
+          - I'm closing my account
+          - I lost my card
+      - type: match
+        pairs:
+          - tl: magdeposito
+            en: to deposit
+          - tl: mag-withdraw
+            en: to withdraw
+          - tl: account
+            en: account
+          - tl: pila
+            en: queue
+      - type: translate
+        prompt_tl: Mas ligtas sa bangko kaysa sa bahay.
+        answer_en: It's safer at the bank than at home.
+        extra_words:
+          - cheaper
+          - market
+          - money
+      - audio: magdeposito_tayo_bukas
+        type: listen
+        answer_tl: Magdeposito tayo bukas
+        extra_words:
+          - withdraw
+          - pila
+      - audio: anong_mga_papel_po_ang_kailangan
+        audio_text: Anong mga papel po ang kailangan?
+        type: choice
+        prompt: How do you ask what documents are needed?
+        answer: Anong mga papel po ang kailangan
+        distractors:
+          - Magkano po ang kailangan
+          - Kailan po kayo sarado
+          - Saan po ang palengke
+      - type: fill_blank
+        sentence: Mag-___ ako ng dalawang libo mamaya.
+        translation: I'll withdraw two thousand later.
+        answer: withdraw
+        options:
+          - withdraw
+          - deposito
+          - pila
+  - id: saving-money-4-review-02
+    title: Paluwagan and community saving - Guided recall
+    xp: 15
+    exercises:
+      - type: fill_blank
+        sentence: Kasali ako sa ___ sa opisina.
+        translation: I'm in the savings club at the office.
+        answer: paluwagan
+        options:
+          - paluwagan
+          - palengke
+          - pila
+      - type: translate
+        prompt_en: When is my turn to receive?
+        answer_tl: Kailan ang turno kong tumanggap?
+        extra_words:
+          - saan
+          - magbayad
+          - bukas
+      - type: translate
+        prompt_tl: Limang daan ang hulog ko kada linggo.
+        answer_en: My contribution is five hundred a week.
+        extra_words:
+          - month
+          - bank
+          - spend
+      - audio: paluwagan
+        audio_text: Paluwagan.
+        type: choice
+        prompt: "'Paluwagan' is..."
+        answer: A group where members contribute and take turns receiving
+        distractors:
+          - A bank loan with interest
+          - A government pension
+          - A market stall rental
+      - type: match
+        pairs:
+          - tl: paluwagan
+            en: rotating savings club
+          - tl: hulog
+            en: contribution
+          - tl: kapit-bahay
+            en: neighbor
+          - tl: turno
+            en: turn
+      - type: translate
+        prompt_tl: Kailangan ng tiwala sa paluwagan.
+        answer_en: A savings club needs trust.
+        extra_words:
+          - money
+          - bank
+          - office
+      - audio: kailan_ang_turno_ko
+        type: listen
+        answer_tl: Kailan ang turno ko
+        extra_words:
+          - magkano
+          - hulog
+      - type: choice
+        prompt: How do you say you missed a contribution?
+        answer: Nakaligtaan ko ang hulog ko
+        distractors:
+          - Nadoble ang hulog ko
+          - Tapos na ang hulog ko
+          - Wala akong kasali
+  - id: saving-money-5-review-02
+    title: Habits that help - Guided recall
+    xp: 15
+    exercises:
+      - type: choice
+        prompt: How do you say a habit is hard to start but easy to keep?
+        answer: Mahirap simulan pero madaling ituloy ang ugali
+        distractors:
+          - Madaling simulan pero mahirap ituloy ang ugali
+          - Walang saysay ang ugali
+          - Hindi na kailangan ng ugali
+      - type: fill_blank
+        sentence: Kailangan ng ___ para mag-ipon.
+        translation: You need discipline to save.
+        answer: disiplina
+        options:
+          - disiplina
+          - pila
+          - resibo
+      - type: translate
+        prompt_en: I avoid online shopping at night.
+        answer_tl: Iniiwasan ko ang online shopping sa gabi.
+        extra_words:
+          - umaga
+          - bumibili
+          - mahal
+      - type: translate
+        prompt_tl: Unahin mong itabi ang ipon bago gumastos.
+        answer_en: Set aside savings first before spending.
+        extra_words:
+          - after
+          - borrow
+          - bank
+      - type: match
+        pairs:
+          - tl: ugali
+            en: habit
+          - tl: disiplina
+            en: discipline
+          - tl: tukso
+            en: temptation
+          - tl: tiyaga
+            en: perseverance
+      - audio: ilayo_mo_ang_pera_sa_mata
+        audio_text: Ilayo mo ang pera sa mata.
+        type: choice
+        prompt: "'Ilayo mo ang pera sa mata' means..."
+        answer: Keep the money out of sight
+        distractors:
+          - Spend the money quickly
+          - Show the money to others
+          - Count the money again
+      - type: translate
+        prompt_tl: Malaki ang naipon ko dahil sa tiyaga.
+        answer_en: I saved a lot because I kept at it.
+        extra_words:
+          - luck
+          - month
+          - spend
+      - audio: itabi_mo_muna_ang_ipon
+        type: listen
+        answer_tl: Itabi mo muna ang ipon
+        extra_words:
+          - gastos
+          - bukas
+  - id: saving-money-6-review-02
+    title: Talking about your savings - Guided recall
+    xp: 15
+    exercises:
+      - audio: magaling_ituloy_mo_lang_iyan
+        audio_text: Magaling, ituloy mo lang iyan.
+        type: choice
+        prompt: How do you encourage a friend who just started saving?
+        answer: Magaling, ituloy mo lang iyan
+        distractors:
+          - Sayang naman ang oras mo
+          - Huwag ka nang mag-ipon
+          - Kulang pa rin iyan
+      - audio: kaunti_pa_ang_ipon_ko
+        type: listen
+        answer_tl: Kaunti pa ang ipon ko
+        extra_words:
+          - malaki
+          - bangko
+      - type: match
+        pairs:
+          - tl: negosyo
+            en: business
+          - tl: puhunan
+            en: capital
+          - tl: naipon
+            en: saved up
+          - tl: kaunti
+            en: a little
+      - type: fill_blank
+        sentence: Sa ___ pa lang ako, kaunti pa ang naipon ko.
+        translation: I'm only starting, my savings are still small.
+        answer: simula
+        options:
+          - simula
+          - huli
+          - gitna
+      - type: translate
+        prompt_en: I'm saving for a small business.
+        answer_tl: Nag-iipon ako para sa maliit na negosyo.
+        extra_words:
+          - bahay
+          - gastos
+          - kotse
+      - audio: para_saan_ang_ipon_mo
+        audio_text: Para saan ang ipon mo?
+        type: choice
+        prompt: Someone asks "Para saan ang ipon mo?" They want to know...
+        answer: What you're saving for
+        distractors:
+          - How much you saved
+          - Where you bank
+          - When you get paid
+      - type: translate
+        prompt_tl: Nakakaipon ka ba sa sahod mo?
+        answer_en: Are you able to save from your salary?
+        extra_words:
+          - spend
+          - borrow
+          - month
+      - type: translate
+        prompt_tl: Balang araw, makakabili rin tayo ng sarili nating bahay.
+        answer_en: Someday we'll be able to buy our own house too.
+        extra_words:
+          - never
+          - borrow
+          - cheap
+  - id: saving-money-1-review-02
+    title: Words for saving - Guided recall
+    xp: 10
+    exercises:
+      - audio: mag_ipon
+        audio_text: Mag-ipon.
+        type: choice
+        prompt: "'Mag-ipon' means..."
+        answer: To save up
+        distractors:
+          - To borrow
+          - To spend
+          - To sell
+      - type: match
+        pairs:
+          - tl: mag-ipon
+            en: to save up
+          - tl: ipon
+            en: savings
+          - tl: alkansya
+            en: coin bank
+          - tl: bangko
+            en: bank
+      - type: translate
+        prompt_en: I save a little every payday.
+        answer_tl: Nag-iipon ako nang kaunti tuwing sahod.
+        extra_words:
+          - marami
+          - gastos
+          - buwan
+      - audio: wala_akong_ipon
+        audio_text: Wala akong ipon.
+        type: choice
+        prompt: "'Wala akong ipon' means..."
+        answer: I have no savings
+        distractors:
+          - I have a lot saved
+          - I lost my wallet
+          - I don't work
+      - audio: nag_iipon_ako
+        type: listen
+        answer_tl: Nag-iipon ako
+        extra_words:
+          - gumagastos
+          - pera
+      - type: fill_blank
+        sentence: Inilalagay ko ang barya sa ___.
+        translation: I put the coins in the coin bank.
+        answer: alkansya
+        options:
+          - alkansya
+          - resibo
+          - mangkok
+      - type: translate
+        prompt_tl: Nag-iipon ako simula noong isang taon.
+        answer_en: I've been saving since last year.
+        extra_words:
+          - spending
+          - month
+          - bank
+      - audio: alkansya
+        audio_text: Alkansya.
+        type: choice
+        prompt: "'Alkansya' means..."
+        answer: Coin bank
+        distractors:
+          - Wallet
+          - Cash card
+          - Receipt

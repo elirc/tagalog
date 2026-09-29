@@ -1,0 +1,413 @@
+# Generated from 135-internet-at-home.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: internet-at-home-review-01
+title: Internet at home - Review 1
+section: everyday
+description: "Review internet at home. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: internet-at-home-1-review-01
+    title: Connection words - Recognition
+    xp: 10
+    exercises:
+      - audio: mabagal_ang_wifi
+        audio_text: Mabagal ang wifi.
+        type: choice
+        prompt: "'Mabagal ang wifi' means..."
+        answer: The wifi is slow
+        distractors:
+          - The wifi is fast
+          - The wifi is off
+          - The wifi is new
+      - audio: walang_signal
+        audio_text: Walang signal.
+        type: choice
+        prompt: "'Walang signal' means..."
+        answer: There's no signal
+        distractors:
+          - The signal is strong
+          - The signal is back
+          - The phone is off
+      - type: translate
+        prompt_tl: Mabilis ang net dito.
+        answer_en: The internet is fast here.
+        extra_words:
+          - slow
+          - there
+          - broken
+      - type: fill_blank
+        sentence: Mahina ang ___ sa kwarto ko.
+        translation: The signal is weak in my room.
+        answer: signal
+        options:
+          - signal
+          - tubig
+          - ilaw
+      - audio: mabagal_ang_wifi
+        type: listen
+        answer_tl: Mabagal ang wifi
+        extra_words:
+          - mabilis
+          - signal
+      - audio: ano_po_ang_password_ng_wifi
+        audio_text: Ano po ang password ng wifi?
+        type: choice
+        prompt: How do you ask for the wifi password?
+        answer: Ano po ang password ng wifi?
+        distractors:
+          - Magkano po ang wifi?
+          - Nasaan po ang banyo?
+          - Bukas po ba kayo?
+      - type: translate
+        prompt_en: There's no internet at home.
+        answer_tl: Walang internet sa bahay.
+        extra_words:
+          - may
+          - mabilis
+          - opisina
+      - type: match
+        pairs:
+          - tl: wifi
+            en: wifi
+          - tl: signal
+            en: signal
+          - tl: mabagal
+            en: slow
+          - tl: mabilis
+            en: fast
+  - id: internet-at-home-2-review-01
+    title: Troubleshooting - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I already restarted the router.
+        answer_tl: Nag-restart na ako ng router.
+        extra_words:
+          - bumili
+          - bukas
+          - wifi
+      - type: fill_blank
+        sentence: Hindi ___ ang laptop ko sa wifi.
+        translation: My laptop isn't connecting to the wifi.
+        answer: nakakakonekta
+        options:
+          - nakakakonekta
+          - natutulog
+          - naglalakad
+      - audio: patayin_at_buksan_ulit_ang_router
+        audio_text: Patayin at buksan ulit ang router.
+        type: choice
+        prompt: The wifi is down. What's the first thing to try?
+        answer: Patayin at buksan ulit ang router
+        distractors:
+          - Tumawag agad sa provider
+          - Bumili ng bagong laptop
+          - Palitan ang password
+      - audio: nag_restart_na_ako_ng_router
+        type: listen
+        answer_tl: Nag-restart na ako ng router
+        extra_words:
+          - bumili
+          - bukas
+      - type: translate
+        prompt_tl: Nadiskonekta ako sa gitna ng meeting.
+        answer_en: I got disconnected in the middle of a meeting.
+        extra_words:
+          - connected
+          - before
+          - after
+      - type: translate
+        prompt_en: Check if the cable is loose.
+        answer_tl: Tignan mo kung maluwag ang kable.
+        extra_words:
+          - mahigpit
+          - bago
+          - mamaya
+      - type: match
+        pairs:
+          - tl: router
+            en: router
+          - tl: i-restart
+            en: to restart
+          - tl: nakakonekta
+            en: connected
+          - tl: nadiskonekta
+            en: disconnected
+      - audio: i_restart_mo_ang_router
+        audio_text: I-restart mo ang router.
+        type: choice
+        prompt: "'I-restart mo ang router' means..."
+        answer: Restart the router
+        distractors:
+          - Buy a new router
+          - Move the router
+          - Turn off the router forever
+  - id: internet-at-home-3-review-01
+    title: Using it - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Matagal mag-___ ang pelikula.
+        translation: The movie takes a long time to download.
+        answer: download
+        options:
+          - download
+          - luto
+          - laba
+      - audio: putol_putol_ang_boses_mo
+        audio_text: Putol-putol ang boses mo.
+        type: choice
+        prompt: Which complains about a bad video call?
+        answer: Putol-putol ang boses mo
+        distractors:
+          - Malinaw ang boses mo
+          - Malakas ang signal dito
+          - Bago ang laptop ko
+      - audio: nag_lag_ang_video
+        type: listen
+        answer_tl: Nag-lag ang video
+        extra_words:
+          - malinaw
+          - mabilis
+      - type: translate
+        prompt_tl: Ubos na ang data ko.
+        answer_en: I've used up my data.
+        extra_words:
+          - plenty
+          - new
+          - fast
+      - type: translate
+        prompt_en: Turn on your camera, I can't see you.
+        answer_tl: Buksan mo ang camera mo, hindi kita makita.
+        extra_words:
+          - patayin
+          - naririnig
+          - mamaya
+      - type: match
+        pairs:
+          - tl: mag-download
+            en: to download
+          - tl: manood ng video
+            en: to watch a video
+          - tl: mag-video call
+            en: to video call
+          - tl: mag-load
+            en: to buy phone credit
+      - audio: nag_lag_ang_video
+        audio_text: Nag-lag ang video.
+        type: choice
+        prompt: "'Nag-lag ang video' means..."
+        answer: The video kept stalling
+        distractors:
+          - The video finished
+          - The video was deleted
+          - The video was loud
+      - type: translate
+        prompt_en: I'll video call my family tonight.
+        answer_tl: Magva-video call ako sa pamilya ko mamayang gabi.
+        extra_words:
+          - kahapon
+          - umaga
+          - tatawag
+  - id: internet-at-home-4-review-01
+    title: Talking to the provider - Recognition
+    xp: 10
+    exercises:
+      - audio: tatlong_araw_nang_mabagal_ang_connection_namin
+        audio_text: Tatlong araw nang mabagal ang connection namin.
+        type: choice
+        prompt: How do you describe the problem clearly?
+        answer: Tatlong araw nang mabagal ang connection namin
+        distractors:
+          - Ayaw ko na sa inyo
+          - Bakit ganito kayo lagi
+          - Wala akong sasabihin
+      - audio: pwede_po_ba_kayong_magpadala_ng_teknisyan
+        type: listen
+        answer_tl: Pwede po ba kayong magpadala ng teknisyan
+        extra_words:
+          - bukas
+          - hindi
+      - type: translate
+        prompt_tl: Bukas pa raw ang pwedeng bisita ng teknisyan.
+        answer_en: They say the technician can only come tomorrow.
+        extra_words:
+          - today
+          - called
+          - paid
+      - type: translate
+        prompt_en: I want to upgrade our plan.
+        answer_tl: Gusto kong i-upgrade ang plano namin.
+        extra_words:
+          - ayaw
+          - bukas
+          - kanselahin
+      - type: match
+        pairs:
+          - tl: provider
+            en: internet provider
+          - tl: plano
+            en: plan
+          - tl: teknisyan
+            en: technician
+          - tl: reklamo
+            en: complaint
+      - audio: magrereklamo_po_ako_sa_internet_namin
+        audio_text: Magrereklamo po ako sa internet namin.
+        type: choice
+        prompt: "'Magrereklamo po ako sa internet namin' means..."
+        answer: I'd like to file a complaint about our internet
+        distractors:
+          - I'd like to apply for internet
+          - I'd like to pay my bill
+          - I'd like to cancel my plan
+      - type: translate
+        prompt_en: Can you send a technician?
+        answer_tl: Pwede po ba kayong magpadala ng teknisyan?
+        extra_words:
+          - bukas
+          - magkano
+          - hindi
+      - type: fill_blank
+        sentence: Anong ___ po ang meron kayo para sa bahay?
+        translation: What plan do you have for the home?
+        answer: plano
+        options:
+          - plano
+          - multa
+          - resibo
+  - id: internet-at-home-5-review-01
+    title: Mixed practice - Recognition
+    xp: 10
+    exercises:
+      - audio: bumagal_ang_net_tuwing_gabi
+        type: listen
+        answer_tl: Bumagal ang net tuwing gabi
+        extra_words:
+          - umaga
+          - bumilis
+      - type: translate
+        prompt_en: Everyone at home is online at the same time.
+        answer_tl: Sabay-sabay na naka-online ang lahat sa bahay.
+        extra_words:
+          - mag-isa
+          - bukas
+          - patay
+      - type: translate
+        prompt_tl: Mahal ang plano pero maganda ang bilis.
+        answer_en: The plan is expensive but the speed is good.
+        extra_words:
+          - cheap
+          - slow
+          - broken
+      - type: match
+        pairs:
+          - tl: bumagal
+            en: got slower
+          - tl: bumilis
+            en: got faster
+          - tl: naka-off
+            en: switched off
+          - tl: naka-on
+            en: switched on
+      - audio: bumilis_ang_net_pagkatapos_i_restart
+        audio_text: Bumilis ang net pagkatapos i-restart.
+        type: choice
+        prompt: "'Bumilis ang net pagkatapos i-restart' means..."
+        answer: The internet got faster after restarting
+        distractors:
+          - The internet got slower after restarting
+          - The internet stopped after restarting
+          - The internet was fine before restarting
+      - type: translate
+        prompt_tl: Bumagal ang net tuwing gabi.
+        answer_en: The internet slows down at night.
+        extra_words:
+          - morning
+          - faster
+          - stops
+      - type: fill_blank
+        sentence: ___ pa pala ang router, kaya walang wifi.
+        translation: The router was still switched off, that's why there was no wifi.
+        answer: Naka-off
+        options:
+          - Naka-off
+          - Naka-on
+          - Bago
+      - audio: ilapit_mo_ang_router_sa_gitna_ng_bahay
+        audio_text: Ilapit mo ang router sa gitna ng bahay.
+        type: choice
+        prompt: Which sentence gives a practical tip?
+        answer: Ilapit mo ang router sa gitna ng bahay
+        distractors:
+          - Itago mo ang router sa aparador
+          - Patayin mo ang router buong araw
+          - Ilagay mo ang router sa banyo
+  - id: internet-at-home-6-review-01
+    title: Living online at home - Recognition
+    xp: 10
+    exercises:
+      - audio: patayin_muna_natin_ang_camera
+        audio_text: Patayin muna natin ang camera para luminaw.
+        type: choice
+        prompt: Your video call keeps cutting. What do you suggest?
+        answer: Patayin muna natin ang camera para luminaw
+        distractors:
+          - Buksan natin lahat ng video
+          - Mag-download tayo habang tumatawag
+          - Ilayo natin ang router
+      - type: translate
+        prompt_en: We work from home so we need a fast connection.
+        answer_tl: Nagtatrabaho kami sa bahay kaya kailangan namin ng mabilis na koneksyon.
+        extra_words:
+          - opisina
+          - mabagal
+          - bukas
+      - audio: sige_isusulat_ko_na_lang_ang_password
+        audio_text: Sige, isusulat ko na lang ang password.
+        type: choice
+        prompt: A guest asks for your wifi. What's a natural reply?
+        answer: Sige, isusulat ko na lang ang password
+        distractors:
+          - Wala kaming wifi dito
+          - Bayaran mo muna ako
+          - Bukas na lang ulit
+      - type: match
+        pairs:
+          - tl: password
+            en: password
+          - tl: gamitin
+            en: to use
+          - tl: paalala
+            en: reminder
+          - tl: limitado
+            en: limited
+      - type: translate
+        prompt_en: The password is written on the router.
+        answer_tl: Nakasulat sa router ang password.
+        extra_words:
+          - wala
+          - bukas
+          - kwarto
+      - type: translate
+        prompt_tl: Limitado ang data namin kaya tipid tayo.
+        answer_en: Our data is limited so let's use it sparingly.
+        extra_words:
+          - unlimited
+          - fast
+          - free
+      - type: fill_blank
+        sentence: ___ lang po, huwag mag-download ng malalaking file.
+        translation: Just a reminder, don't download large files.
+        answer: Paalala
+        options:
+          - Paalala
+          - Salamat
+          - Paalam
+      - audio: nakasulat_sa_router_ang_password
+        type: listen
+        answer_tl: Nakasulat sa router ang password
+        extra_words:
+          - wala
+          - kwarto

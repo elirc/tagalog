@@ -1,0 +1,406 @@
+# Generated from 071-sari-sari-store.yaml. Review pass 5 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: sari-sari-store-review-05
+title: At the sari-sari store - Review 5
+section: foundations
+description: "Review at the sari-sari store. Recommended interval: two weeks later."
+tip: Answer from memory before using choices or hints. This production pass changes the exercise order between
+  reviews.
+lessons:
+  - id: sari-sari-store-5-review-05
+    title: Prices and change - Production
+    xp: 10
+    exercises:
+      - audio: tumaas_ang_presyo_ng_bigas
+        audio_text: Tumaas ang presyo ng bigas.
+        type: choice
+        prompt: "'Tumaas ang presyo ng bigas' means..."
+        answer: The price of rice went up
+        distractors:
+          - The price of rice went down
+          - Rice is out of stock
+          - Rice is on sale
+      - type: translate
+        prompt_tl: Magkano po ang presyo ngayon?
+        answer_en: What is the price now?
+        extra_words:
+          - yesterday
+          - total
+          - change
+      - type: translate
+        prompt_en: Add one more, please.
+        answer_tl: Dagdagan po ninyo ng isa.
+        extra_words:
+          - bawasan
+          - dalawa
+          - sukli
+      - type: fill_blank
+        sentence: ___ na po ang presyo ng asukal.
+        translation: The price of sugar has gone up.
+        answer: Tumaas
+        options:
+          - Tumaas
+          - Bumaba
+          - Ubos
+          - Kulang
+      - type: choice
+        prompt: "'Pakibawasan po' means..."
+        answer: Please make it less
+        distractors:
+          - Please add more
+          - Please wrap it
+          - Please hurry
+      - audio: magkano_po_ang_presyo_ngayon
+        type: listen
+        answer_tl: Magkano po ang presyo ngayon
+        extra_words:
+          - sukli
+          - bukas
+      - type: choice
+        prompt: If the tindera says 'Dagdag pa po ng lima', you should...
+        answer: Pay five pesos more
+        distractors:
+          - Wait five minutes
+          - Buy five more
+          - Take five pesos change
+      - type: match
+        pairs:
+          - tl: presyo
+            en: price
+          - tl: tumaas
+            en: went up
+          - tl: bumaba
+            en: went down
+          - tl: dagdag
+            en: extra
+  - id: sari-sari-store-6-review-05
+    title: A full transaction - Production
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: That is all, thank you.
+        answer_tl: Iyon lang po, salamat.
+        extra_words:
+          - dagdag
+          - bukas
+          - sukli
+      - type: translate
+        prompt_tl: Ano pa po ang kailangan ninyo?
+        answer_en: What else do you need?
+        extra_words:
+          - want
+          - price
+          - change
+      - type: fill_blank
+        sentence: ___ lang po, salamat.
+        translation: That is all, thank you.
+        answer: Iyon
+        options:
+          - Iyon
+          - Dagdag
+          - Wala
+          - Meron
+      - type: choice
+        prompt: The tindera asks 'Ano pa po?' You are done, so you say...
+        answer: Iyon lang po
+        distractors:
+          - Wala po kayo
+          - Pabili pa po
+          - Sukli ko po
+      - audio: iyon_lang_po_salamat
+        type: listen
+        answer_tl: Iyon lang po salamat
+        extra_words:
+          - dagdag
+          - sukli
+      - type: translate
+        prompt_en: I will come back tomorrow.
+        answer_tl: Babalik po ako bukas.
+        extra_words:
+          - ngayon
+          - tindahan
+          - sukli
+      - audio: pabili_po_ng_tinapay_dalawa
+        audio_text: Pabili po ng tinapay.
+        type: choice
+        prompt: The natural opening line at a sari-sari store window is...
+        answer: Pabili po ng tinapay
+        distractors:
+          - Nasaan po ang tinapay?
+          - Gusto ko ng tinapay
+          - Tinapay po ba kayo?
+      - type: match
+        pairs:
+          - tl: Ano pa po?
+            en: Anything else?
+          - tl: Iyon lang po.
+            en: That is all.
+          - tl: Magkano lahat?
+            en: How much in total?
+          - tl: Salamat po.
+            en: Thank you.
+  - id: sari-sari-store-1-review-05
+    title: The store - Production
+    xp: 10
+    exercises:
+      - audio: suki_po_ako_dito
+        type: listen
+        answer_tl: Suki po ako dito
+        extra_words:
+          - tindera
+          - bago
+      - type: choice
+        prompt: The man who runs the store is the...
+        answer: tindero
+        distractors:
+          - tindera
+          - tindahan
+          - suki
+      - type: translate
+        prompt_en: The store is open until ten.
+        answer_tl: Bukas ang tindahan hanggang alas-diyes.
+        extra_words:
+          - sarado
+          - alas-otso
+          - suki
+      - type: match
+        pairs:
+          - tl: tindahan
+            en: small store
+          - tl: tindera
+            en: woman shopkeeper
+          - tl: suki
+            en: regular customer
+          - tl: tingi
+            en: sold in small portions
+      - audio: tingi
+        audio_text: Tingi.
+        type: choice
+        prompt: "'Tingi' means..."
+        answer: Sold in small single portions
+        distractors:
+          - Sold by the box
+          - Sold on credit
+          - Sold at a discount
+      - audio: suki
+        audio_text: Suki.
+        type: choice
+        prompt: "'Suki' means..."
+        answer: A regular customer
+        distractors:
+          - A shop owner
+          - A delivery man
+          - A new neighbor
+      - type: translate
+        prompt_tl: Suki po ako dito.
+        answer_en: I am a regular customer here.
+        extra_words:
+          - owner
+          - new
+          - market
+      - type: fill_blank
+        sentence: Bumibili ako ng ___ na shampoo.
+        translation: I buy shampoo by the sachet.
+        answer: tingi
+        options:
+          - tingi
+          - suki
+          - mura
+  - id: sari-sari-store-2-review-05
+    title: Pabili po - Production
+    xp: 10
+    exercises:
+      - audio: pabili_po_ng_tinapay
+        type: listen
+        answer_tl: Pabili po ng tinapay
+        extra_words:
+          - itlog
+          - magkano
+      - type: choice
+        prompt: Which is a natural follow-up to 'Wala na po'?
+        answer: Sige po, sa susunod na lang
+        distractors:
+          - Salamat sa yelo po
+          - Bayad po muna
+          - Suki po ako
+      - type: match
+        pairs:
+          - tl: Pabili po.
+            en: I would like to buy.
+          - tl: Meron po ba kayong...?
+            en: Do you have any...?
+          - tl: Wala na po.
+            en: There is none left.
+          - tl: Ubos na po.
+            en: It has run out.
+      - audio: pabili_po
+        audio_text: Pabili po.
+        type: choice
+        prompt: You walk up to the store and say...
+        answer: Pabili po
+        distractors:
+          - Bayad po
+          - Tuloy po
+          - Salamat po
+      - type: translate
+        prompt_en: Do you have eggs?
+        answer_tl: Meron po ba kayong itlog?
+        extra_words:
+          - tinapay
+          - wala
+          - magkano
+      - type: translate
+        prompt_tl: Wala na po kaming asukal.
+        answer_en: We have no more sugar.
+        extra_words:
+          - salt
+          - bread
+          - plenty
+      - type: fill_blank
+        sentence: ___ po kayong yelo?
+        translation: Do you have ice?
+        answer: Meron
+        options:
+          - Meron
+          - Wala
+          - Ubos
+          - Bukas
+      - type: choice
+        prompt: "'Ubos na po' means..."
+        answer: It has run out
+        distractors:
+          - It is too expensive
+          - It is on the way
+          - It is not for sale
+  - id: sari-sari-store-3-review-05
+    title: Small items - Production
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Piso lang po' as an order means..."
+        answer: Just one peso worth
+        distractors:
+          - Only one piece
+          - One peso change
+          - One peso short
+      - type: match
+        pairs:
+          - tl: sachet
+            en: sachet
+          - tl: yelo
+            en: ice
+          - tl: asin
+            en: salt
+          - tl: asukal
+            en: sugar
+      - audio: asin
+        audio_text: Asin.
+        type: choice
+        prompt: "'Asin' means..."
+        answer: Salt
+        distractors:
+          - Sugar
+          - Oil
+          - Vinegar
+      - type: translate
+        prompt_en: One sachet of coffee, please.
+        answer_tl: Isang sachet po ng kape.
+        extra_words:
+          - asukal
+          - yelo
+          - dalawa
+      - type: translate
+        prompt_tl: Pabili po ng dalawang piso na yelo.
+        answer_en: Two pesos worth of ice, please.
+        extra_words:
+          - salt
+          - sugar
+          - bread
+      - type: fill_blank
+        sentence: Pabili po ng kalahating kilong ___.
+        translation: Half a kilo of sugar, please.
+        answer: asukal
+        options:
+          - asukal
+          - asin
+          - yelo
+          - kape
+      - type: choice
+        prompt: How do you ask for three eggs?
+        answer: Tatlong itlog po
+        distractors:
+          - Tatlo pong tinapay
+          - Itlong tatlo po
+          - Tatlo po ng itlog
+      - audio: isang_sachet_po_ng_kape
+        type: listen
+        answer_tl: Isang sachet po ng kape
+        extra_words:
+          - asukal
+          - dalawa
+  - id: sari-sari-store-4-review-05
+    title: Load and errands - Production
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: load
+            en: phone credit
+          - tl: gas
+            en: cooking gas
+          - tl: bigas
+            en: uncooked rice
+          - tl: sabon
+            en: soap
+      - audio: pa_load_po
+        audio_text: Pa-load po.
+        type: choice
+        prompt: "'Pa-load po' means..."
+        answer: Please load my phone credit
+        distractors:
+          - Please carry this
+          - Please charge my phone
+          - Please lend me money
+      - type: translate
+        prompt_en: One kilo of rice, please.
+        answer_tl: Isang kilo po ng bigas.
+        extra_words:
+          - asukal
+          - dalawa
+          - sabon
+      - type: translate
+        prompt_tl: Pa-load po ng singkwenta.
+        answer_en: Fifty pesos of phone credit, please.
+        extra_words:
+          - rice
+          - soap
+          - twenty
+      - type: fill_blank
+        sentence: Pabili po ng isang ___ na panlaba.
+        translation: One bar of laundry soap, please.
+        answer: sabon
+        options:
+          - sabon
+          - bigas
+          - yelo
+          - load
+      - type: choice
+        prompt: Which item would you NOT buy tingi?
+        answer: isang sakong bigas
+        distractors:
+          - isang sachet ng shampoo
+          - isang piraso ng kendi
+          - dalawang piso na suka
+      - audio: pa_load_po_ng_singkwenta
+        type: listen
+        answer_tl: Pa-load po ng singkwenta
+        extra_words:
+          - bigas
+          - sabon
+      - type: choice
+        prompt: "'Pautang po' asks the store to..."
+        answer: Let you buy on credit
+        distractors:
+          - Give you a discount
+          - Deliver to your house
+          - Keep the change

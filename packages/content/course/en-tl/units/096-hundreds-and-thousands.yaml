@@ -1,0 +1,270 @@
+id: hundreds-and-thousands
+title: Hundreds and thousands
+section: foundations
+description: Count in hundreds and thousands, say bigger prices, and handle payment and change.
+tip: >-
+  A hundred on its own is "sandaan". After that, the number takes a linker:
+  "dalawang daan", "limang daan", "pitong daan". After the linker "na" the d
+  commonly softens to r, so you will usually hear "apat na raan", "anim na
+  raan", "siyam na raan".
+  Thousands use "libo": "isang libo", "sampung libo". Join the parts with
+  "at": "isang libo at limang daan".
+lessons:
+  - id: hundreds-and-thousands-1
+    title: Counting in hundreds
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: sandaan, en: "100" }
+          - { tl: dalawang daan, en: "200" }
+          - { tl: tatlong daan, en: "300" }
+          - { tl: limang daan, en: "500" }
+      - type: choice
+        prompt: "'Limang daan ang presyo' means..."
+        answer: The price is five hundred
+        distractors: [The price is five thousand, The price is fifty pesos, The price is four hundred]
+        audio: limang_daan_ang_presyo
+        audio_text: Limang daan ang presyo.
+      - type: translate
+        prompt_tl: Sandaang piso ang isang kilo.
+        answer_en: One kilo is one hundred pesos.
+        extra_words: [two, thousand]
+      - type: translate
+        prompt_en: I have two hundred pesos.
+        answer_tl: May dalawang daang piso ako.
+        extra_words: [limang, wala]
+      - type: fill_blank
+        sentence: "___ piso ang bayad ko."
+        translation: "My payment is one hundred pesos."
+        answer: Sandaang
+        options: [Sandaang, Sampung, Limampung]
+      - type: listen
+        audio: limang_daang_piso_po_lahat
+        answer_tl: Limang daang piso po lahat
+        extra_words: [sandaan, barya]
+      - type: choice
+        prompt: "'Sandaan' means..."
+        answer: One hundred
+        distractors: [One thousand, Ten, Fifty]
+      - type: choice
+        prompt: "Which one is the biggest?"
+        answer: tatlong daan
+        distractors: [dalawang daan, sandaan, limampu]
+  - id: hundreds-and-thousands-2
+    title: The rest of the hundreds
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: apat na raan, en: "400" }
+          - { tl: anim na raan, en: "600" }
+          - { tl: pitong daan, en: "700" }
+          - { tl: siyam na raan, en: "900" }
+      - type: choice
+        prompt: "'Anim na raan ang bayad' means..."
+        answer: The payment is six hundred
+        distractors: [The payment is six thousand, The payment is sixty pesos, The payment is seven hundred]
+        audio: anim_na_raan_ang_bayad
+        audio_text: Anim na raan ang bayad.
+      - type: translate
+        prompt_tl: Walong daan ang upa namin.
+        answer_en: Our rent is eight hundred.
+        extra_words: [nine, thousand]
+      - type: translate
+        prompt_en: The bag costs four hundred.
+        answer_tl: Apat na raan ang bag.
+        extra_words: [anim, mura]
+      - type: fill_blank
+        sentence: "Apat ___ raan ang presyo ng sapatos."
+        translation: "The shoes cost four hundred."
+        answer: na
+        options: [na, ng, at]
+      - type: listen
+        audio: pitong_daan_ang_presyo_nito
+        answer_tl: Pitong daan ang presyo nito
+        extra_words: [limang, mura]
+      - type: choice
+        prompt: "In 'apat na raan', why do most speakers say raan?"
+        answer: The d commonly softens to r after na
+        distractors: [It marks a bigger number, It makes the number polite, It is the plural form]
+      - type: choice
+        prompt: "Which one says nine hundred?"
+        answer: siyam na raan
+        distractors: [siyam na libo, siyamnapu, siyam na piso]
+  - id: hundreds-and-thousands-3
+    title: Counting in thousands
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: isang libo, en: "1,000" }
+          - { tl: dalawang libo, en: "2,000" }
+          - { tl: limang libo, en: "5,000" }
+          - { tl: sampung libo, en: "10,000" }
+      - type: choice
+        prompt: "'Isang libo ang presyo ng tiket' means..."
+        answer: The ticket costs one thousand
+        distractors:
+          - The ticket costs one hundred
+          - The ticket costs two thousand
+          - The ticket costs ten thousand
+        audio: isang_libo_ang_presyo_ng_tiket
+        audio_text: Isang libo ang presyo ng tiket.
+      - type: translate
+        prompt_tl: Dalawang libo ang bayad sa kwarto.
+        answer_en: The payment for the room is two thousand.
+        extra_words: [five, house]
+      - type: translate
+        prompt_en: I have five thousand pesos.
+        answer_tl: May limang libong piso ako.
+        extra_words: [sampung, wala]
+      - type: fill_blank
+        sentence: "Sampung ___ ang naipon ko."
+        translation: "I saved ten thousand."
+        answer: libo
+        options: [libo, daan, sentimo]
+      - type: listen
+        audio: tatlong_libo_ang_presyo_ng_telepono
+        answer_tl: Tatlong libo ang presyo ng telepono
+        extra_words: [limang, mura]
+      - type: choice
+        prompt: "'Sampung libo' means..."
+        answer: Ten thousand
+        distractors: [One thousand, A hundred thousand, Ten hundred]
+      - type: choice
+        prompt: "Which amount is the largest?"
+        answer: limang libo
+        distractors: [limang daan, sandaan, limampu]
+  - id: hundreds-and-thousands-4
+    title: Bigger prices
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Magkano po?", en: "How much is it?" }
+          - { tl: "Isang libo at limang daan.", en: "One thousand five hundred." }
+          - { tl: "Mahal naman.", en: "That is expensive." }
+          - { tl: "Mura ito.", en: "This is cheap." }
+      - type: choice
+        prompt: "'Isang libo at limang daan po' means..."
+        answer: It is one thousand five hundred
+        distractors:
+          - It is one thousand and fifty
+          - It is five thousand one hundred
+          - It is one hundred and fifty
+        audio: isang_libo_at_limang_daan_po
+        audio_text: Isang libo at limang daan po.
+      - type: translate
+        prompt_tl: Dalawang daan at limampu ang lahat.
+        answer_en: Everything is two hundred fifty.
+        extra_words: [three, thousand]
+      - type: translate
+        prompt_en: How much is this bag?
+        answer_tl: Magkano ang bag na ito?
+        extra_words: [presyo, sapatos]
+      - type: fill_blank
+        sentence: "Isang libo ___ limang daan ang lahat."
+        translation: "Everything is one thousand five hundred."
+        answer: at
+        options: [at, na, ng]
+      - type: listen
+        audio: magkano_po_ang_isang_kilo
+        answer_tl: Magkano po ang isang kilo
+        extra_words: [limang, presyo]
+      - type: choice
+        prompt: "'Mahal naman' means..."
+        answer: That is expensive
+        distractors: [That is cheap, That is enough, That is broken]
+      - type: choice
+        prompt: "The seller says 'Isang libo po'. You are being asked for..."
+        answer: One thousand pesos
+        distractors: [One hundred pesos, Ten thousand pesos, One thousand items]
+  - id: hundreds-and-thousands-5
+    title: Paying and change
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: bayad, en: payment }
+          - { tl: sukli, en: change }
+          - { tl: barya, en: coins }
+          - { tl: kulang, en: not enough }
+      - type: choice
+        prompt: "'May sukli ka ba sa isang libo?' asks..."
+        answer: Do you have change for a thousand?
+        distractors:
+          - Do you have change for a hundred?
+          - Do you have a thousand pesos there?
+          - Do you have any coins with you?
+        audio: may_sukli_ka_ba_sa_isang_libo
+        audio_text: May sukli ka ba sa isang libo?
+      - type: translate
+        prompt_tl: Wala akong barya.
+        answer_en: I have no coins.
+        extra_words: [money, change]
+      - type: translate
+        prompt_en: My payment is five hundred.
+        answer_tl: Limang daan ang bayad ko.
+        extra_words: [sukli, kulang]
+      - type: fill_blank
+        sentence: "Kulang ang ___ mo ng sandaang piso."
+        translation: "Your payment is one hundred pesos short."
+        answer: bayad
+        options: [bayad, sukli, barya]
+      - type: listen
+        audio: ito_po_ang_sukli_ninyo
+        answer_tl: Ito po ang sukli ninyo
+        extra_words: [bayad, barya]
+      - type: choice
+        prompt: "You pay a thousand for something that costs seven hundred. Your sukli is..."
+        answer: Tatlong daan
+        distractors: [Pitong daan, Isang libo, Sandaan]
+      - type: choice
+        prompt: "'Sobra ang sukli mo' means..."
+        answer: Your change is too much
+        distractors: [Your change is short, Your payment is short, Your payment is exact]
+  - id: hundreds-and-thousands-6
+    title: Amounts in daily life
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: upa, en: rent }
+          - { tl: pamasahe, en: fare }
+          - { tl: suweldo, en: salary }
+          - { tl: ipon, en: savings }
+      - type: choice
+        prompt: "'Limampung piso ang pamasahe' means..."
+        answer: The fare is fifty pesos
+        distractors:
+          - The fare is fifteen pesos
+          - The fare is five hundred pesos
+          - The fare is one hundred pesos
+        audio: limampung_piso_ang_pamasahe
+        audio_text: Limampung piso ang pamasahe.
+      - type: translate
+        prompt_tl: Limang libo ang upa sa isang buwan.
+        answer_en: The rent is five thousand a month.
+        extra_words: [week, ten]
+      - type: translate
+        prompt_en: I saved two thousand pesos.
+        answer_tl: Nakaipon ako ng dalawang libong piso.
+        extra_words: [limang, bumili]
+      - type: fill_blank
+        sentence: "Sandaang piso ang ___ ko papuntang trabaho."
+        translation: "My fare to work is one hundred pesos."
+        answer: pamasahe
+        options: [pamasahe, suweldo, sukli]
+      - type: listen
+        audio: magkano_ang_upa_sa_bahay_na_ito
+        answer_tl: Magkano ang upa sa bahay na ito
+        extra_words: [pamasahe, libo]
+      - type: choice
+        prompt: "'Suweldo' means..."
+        answer: Salary
+        distractors: [Savings, Rent, Change]
+      - type: choice
+        prompt: "'Nakaipon ako ng sampung libo' means..."
+        answer: I saved ten thousand
+        distractors: [I spent ten thousand, I borrowed ten thousand, I earned ten thousand]

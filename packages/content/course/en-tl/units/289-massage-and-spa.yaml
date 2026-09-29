@@ -1,0 +1,268 @@
+id: massage-and-spa
+title: Massage and spa
+section: out-and-about
+description: Book a massage, say where it hurts, ask for more or less pressure, and pay up.
+tip: >-
+  "Masahe" is the general word; "hilot" is the traditional massage. Use magpa-
+  for having it done to you: "Magpapamasahe ako." Pressure is asked for with
+  paki-, as in "Pakilakasan po" and "Pakihinaan po", and "Tama lang po" means
+  it is just right. If it hurts, say so plainly: "Masakit po."
+lessons:
+  - id: massage-and-spa-1
+    title: Booking a massage
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: masahe, en: massage }
+          - { tl: hilot, en: traditional massage }
+          - { tl: magpamasahe, en: to get a massage }
+          - { tl: isang oras, en: one hour }
+      - type: choice
+        prompt: "'Magkano po ang isang oras na masahe?' asks..."
+        answer: How much is a one-hour massage?
+        distractors: [How long is the massage here?, Where is the massage place?, What time do you close today?]
+        audio: magkano_po_ang_isang_oras_na_masahe
+        audio_text: Magkano po ang isang oras na masahe?
+      - type: translate
+        prompt_tl: Gusto ko pong magpamasahe ngayon.
+        answer_en: I want to get a massage now.
+        extra_words: [tomorrow, haircut, later]
+      - type: fill_blank
+        sentence: "May bakante po ba kayong ___ mamaya?"
+        translation: "Do you have a free slot later?"
+        answer: oras
+        options: [oras, masahe, presyo]
+      - type: translate
+        prompt_en: I want one hour only.
+        answer_tl: Isang oras lang po ang gusto ko.
+        extra_words: [dalawang, bukas, mahal]
+      - type: choice
+        prompt: "'Puno po kami ngayon, bukas na lang po' means..."
+        answer: "We are full today, come tomorrow"
+        distractors: ["We are closed today, come next week", "We are open today until nine", "We are full tomorrow, come today"]
+        audio: puno_po_kami_ngayon_bukas_na_lang_po
+        audio_text: Puno po kami ngayon, bukas na lang po.
+      - type: listen
+        audio: gusto_ko_pong_magpamasahe_ngayon
+        answer_tl: Gusto ko pong magpamasahe ngayon
+        extra_words: [bukas, mamaya]
+      - type: translate
+        prompt_en: Is there a massage for the feet?
+        answer_tl: May masahe po ba para sa paa?
+        extra_words: [kamay, bukas, mahal]
+  - id: massage-and-spa-2
+    title: Where it hurts
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: likod, en: back }
+          - { tl: balikat, en: shoulder }
+          - { tl: batok, en: nape }
+          - { tl: binti, en: lower leg }
+      - type: choice
+        prompt: "'Matigas ang balikat ko' means..."
+        answer: My shoulders are stiff
+        distractors: [My back is stiff, My legs are tired, My neck is itchy]
+        audio: matigas_ang_balikat_ko
+        audio_text: Matigas ang balikat ko.
+      - type: translate
+        prompt_tl: Masakit po ang likod ko simula kahapon.
+        answer_en: My back has hurt since yesterday.
+        extra_words: [shoulder, today, tired]
+      - type: fill_blank
+        sentence: "Masakit po ang ___ ko sa kakaupo sa opisina."
+        translation: "My nape hurts from sitting at the office."
+        answer: batok
+        options: [batok, paa, tiyan]
+      - type: translate
+        prompt_en: Please press on my back.
+        answer_tl: Pakidiinan po ang likod ko.
+        extra_words: [balikat, mamaya, paa]
+      - type: choice
+        prompt: "'Saan po ang masakit?' asks..."
+        answer: Where does it hurt?
+        distractors: [How long has it hurt?, Does it still hurt?, What made it hurt?]
+        audio: saan_po_ang_masakit
+        audio_text: Saan po ang masakit?
+      - type: listen
+        audio: matigas_ang_balikat_ko
+        answer_tl: Matigas ang balikat ko
+        extra_words: [likod, malambot]
+      - type: translate
+        prompt_en: My legs are tired from walking.
+        answer_tl: Pagod po ang binti ko sa paglalakad.
+        extra_words: [braso, bukas, masakit]
+  - id: massage-and-spa-3
+    title: Pressure and comfort
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: malakas, en: strong }
+          - { tl: mahina, en: light }
+          - { tl: tama lang, en: just right }
+          - { tl: mainit na tuwalya, en: hot towel }
+      - type: choice
+        prompt: "'Pakihinaan po' means..."
+        answer: Please make it lighter
+        distractors: [Please make it stronger, Please make it faster, Please stop for now]
+        audio: pakihinaan_po
+        audio_text: Pakihinaan po.
+      - type: translate
+        prompt_tl: Sobrang lakas po, masakit.
+        answer_en: It is too strong, it hurts.
+        extra_words: [light, cold, good]
+      - type: fill_blank
+        sentence: "___ lang po, huwag masyadong malakas."
+        translation: "Just right, not too strong."
+        answer: Tama
+        options: [Tama, Mabilis, Mainit]
+      - type: translate
+        prompt_en: Please make it a bit stronger.
+        answer_tl: Pakilakasan po nang kaunti.
+        extra_words: [pahinaan, bukas, likod]
+      - type: choice
+        prompt: "'Komportable po ba kayo?' asks..."
+        answer: Are you comfortable?
+        distractors: [Are you feeling cold?, Are you in pain now?, Are you ready to start?]
+        audio: komportable_po_ba_kayo
+        audio_text: Komportable po ba kayo?
+      - type: listen
+        audio: pakihinaan_po
+        answer_tl: Pakihinaan po
+        extra_words: [lakasan, masakit]
+      - type: translate
+        prompt_en: It feels good, thank you.
+        answer_tl: Masarap po sa pakiramdam, salamat.
+        extra_words: [masakit, bukas, mainit]
+  - id: massage-and-spa-4
+    title: Oils and extras
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: langis, en: oil }
+          - { tl: losyon, en: lotion }
+          - { tl: mabango, en: fragrant }
+          - { tl: dagdag na bayad, en: an extra charge }
+      - type: choice
+        prompt: "'Gusto po ba ninyo ng langis?' asks..."
+        answer: Would you like oil?
+        distractors: [Would you like a towel?, Would you like water?, Would you like music?]
+        audio: gusto_po_ba_ninyo_ng_langis
+        audio_text: Gusto po ba ninyo ng langis?
+      - type: translate
+        prompt_tl: Mabango po ang langis na ito.
+        answer_en: This oil smells good.
+        extra_words: [lotion, warm, expensive]
+      - type: fill_blank
+        sentence: "Dagdag po ang bayad sa ___ ng paa."
+        translation: "The foot massage costs extra."
+        answer: masahe
+        options: [masahe, langis, tubig]
+      - type: translate
+        prompt_en: I am allergic to that oil.
+        answer_tl: Allergic po ako sa langis na iyan.
+        extra_words: [losyon, bukas, mabango]
+      - type: choice
+        prompt: "'Kasama po ba ang mainit na tuwalya?' asks..."
+        answer: Is the hot towel included?
+        distractors: [Is the oil included?, Is the tip included?, Is the room included?]
+        audio: kasama_po_ba_ang_mainit_na_tuwalya
+        audio_text: Kasama po ba ang mainit na tuwalya?
+      - type: listen
+        audio: mabango_po_ang_langis_na_ito
+        answer_tl: Mabango po ang langis na ito
+        extra_words: [losyon, mahal]
+      - type: translate
+        prompt_en: Please do not put oil on my hair.
+        answer_tl: Huwag po ninyong lagyan ng langis ang buhok ko.
+        extra_words: [losyon, mamaya, mukha]
+  - id: massage-and-spa-5
+    title: The foot spa
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: foot spa, en: foot spa }
+          - { tl: kuko, en: nail }
+          - { tl: malamig na tubig, en: cold water }
+          - { tl: paa, en: foot }
+      - type: choice
+        prompt: "'Mainit po ba ang tubig?' asks..."
+        answer: Is the water hot?
+        distractors: [Is the water clean?, Is the water cold?, Is the towel wet?]
+        audio: mainit_po_ba_ang_tubig
+        audio_text: Mainit po ba ang tubig?
+      - type: translate
+        prompt_tl: Masyadong mainit po ang tubig.
+        answer_en: The water is too hot.
+        extra_words: [cold, dirty, deep]
+      - type: fill_blank
+        sentence: "Pwede po bang ___ ng malamig na tubig?"
+        translation: "Can you add some cold water?"
+        answer: dagdagan
+        options: [dagdagan, bawasan, painitin]
+      - type: translate
+        prompt_en: How long is the foot spa?
+        answer_tl: Gaano po katagal ang foot spa?
+        extra_words: [magkano, masahe, bukas]
+      - type: choice
+        prompt: "'Ilalagay ko po ang paa ninyo sa tubig' means..."
+        answer: I will put your feet in the water
+        distractors: [I will wash your feet with soap, I will dry your feet with a towel, I will rub your feet with oil]
+        audio: ilalagay_ko_po_ang_paa_ninyo_sa_tubig
+        audio_text: Ilalagay ko po ang paa ninyo sa tubig.
+      - type: listen
+        audio: masyadong_mainit_po_ang_tubig
+        answer_tl: Masyadong mainit po ang tubig
+        extra_words: [malamig, marumi]
+      - type: translate
+        prompt_en: My feet feel light now.
+        answer_tl: Magaan na po ang pakiramdam ng paa ko.
+        extra_words: [mabigat, bukas, masakit]
+  - id: massage-and-spa-6
+    title: Paying and tipping
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: tip, en: tip }
+          - { tl: kabuuan, en: the total }
+          - { tl: bayad, en: payment }
+          - { tl: sa susunod, en: next time }
+      - type: choice
+        prompt: "'Magkano po ang lahat?' asks..."
+        answer: How much is everything?
+        distractors: [How much is the tip?, How long was the massage?, Where do I pay for this?]
+        audio: magkano_po_ang_lahat
+        audio_text: Magkano po ang lahat?
+      - type: translate
+        prompt_tl: Kasama na po ba ang tip?
+        answer_en: Is the tip included?
+        extra_words: [receipt, service, tomorrow]
+      - type: fill_blank
+        sentence: "Cash po ba o ___ ang bayad?"
+        translation: "Is the payment cash or card?"
+        answer: card
+        options: [card, tip, tubig]
+      - type: translate
+        prompt_en: Here is your tip, thank you.
+        answer_tl: Eto po ang tip ninyo, salamat.
+        extra_words: [bayad, bukas, resibo]
+      - type: choice
+        prompt: "'Balik po kayo sa susunod' means..."
+        answer: Come back next time
+        distractors: [Pay us again next time, Call us before coming, Bring a friend next time]
+        audio: balik_po_kayo_sa_susunod
+        audio_text: Balik po kayo sa susunod.
+      - type: listen
+        audio: kasama_na_po_ba_ang_tip
+        answer_tl: Kasama na po ba ang tip
+        extra_words: [bayad, resibo]
+      - type: translate
+        prompt_en: I will book again next week.
+        answer_tl: Magbo-book po ako ulit sa susunod na linggo.
+        extra_words: [bukas, masahe, ngayon]

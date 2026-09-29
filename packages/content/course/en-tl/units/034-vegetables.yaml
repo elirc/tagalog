@@ -1,0 +1,269 @@
+id: vegetables
+title: Vegetables
+section: foundations
+description: Name common vegetables, describe how they taste, and buy them fresh.
+tip: >-
+  "Gulay" means vegetables, and it also names a vegetable dish, so "Ano ang
+  gulay natin?" asks what vegetable dish you are having. Almost every home
+  kitchen starts with "ginisa" — garlic, onion and tomato fried together — so
+  "bawang", "sibuyas" and "kamatis" are the three you will hear most. "Mapait"
+  (bitter) is a compliment for ampalaya, not a complaint.
+lessons:
+  - id: vegetables-1
+    title: Common vegetables
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: gulay, en: vegetable }
+          - { tl: kamatis, en: tomato }
+          - { tl: sibuyas, en: onion }
+          - { tl: bawang, en: garlic }
+      - type: choice
+        prompt: "'Bawang' means..."
+        answer: Garlic
+        distractors: [Onion, Ginger, Pepper]
+        audio: bawang
+        audio_text: Bawang.
+      - type: translate
+        prompt_tl: Kailangan ko ng bawang at sibuyas.
+        answer_en: I need garlic and onions.
+        extra_words: [tomato, ginger, buy]
+      - type: fill_blank
+        sentence: "Maglagay ka ng ___ sa sabaw."
+        translation: "Put tomatoes in the soup."
+        answer: kamatis
+        options: [kamatis, bawang, luya]
+      - type: listen
+        audio: bawang_at_sibuyas
+        answer_tl: Bawang at sibuyas
+        extra_words: [kamatis, luya]
+      - type: choice
+        prompt: "Which three make 'ginisa'?"
+        answer: "bawang, sibuyas at kamatis"
+        distractors: ["asin, asukal at toyo", "patatas, karot at repolyo", "luya, kangkong at okra"]
+        audio: bawang_sibuyas_at_kamatis
+        audio_text: Bawang, sibuyas at kamatis.
+      - type: translate
+        prompt_en: I do not like onions.
+        answer_tl: Ayaw ko ng sibuyas.
+        extra_words: [bawang, gusto, kamatis]
+      - type: translate
+        prompt_tl: Sariwa ang gulay sa palengke.
+        answer_en: The vegetables at the market are fresh.
+        extra_words: [wilted, store, cheap]
+  - id: vegetables-2
+    title: In the garden
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: talong, en: eggplant }
+          - { tl: kalabasa, en: squash }
+          - { tl: sitaw, en: string beans }
+          - { tl: okra, en: okra }
+      - type: choice
+        prompt: "'Talong' means..."
+        answer: Eggplant
+        distractors: [Squash, Okra, Cabbage]
+        audio: talong
+        audio_text: Talong.
+      - type: translate
+        prompt_tl: Matamis ang kalabasa.
+        answer_en: Squash is sweet.
+        extra_words: [bitter, eggplant, soft]
+      - type: fill_blank
+        sentence: "Maghihiwa ako ng ___ para sa pinakbet."
+        translation: "I will slice eggplant for the pinakbet."
+        answer: talong
+        options: [talong, repolyo, patatas]
+      - type: listen
+        audio: matamis_ang_kalabasa
+        answer_tl: Matamis ang kalabasa
+        extra_words: [talong, sitaw]
+      - type: choice
+        prompt: "Which vegetable is long and thin?"
+        answer: sitaw
+        distractors: [kalabasa, repolyo, patatas]
+        audio: sitaw
+        audio_text: Sitaw.
+      - type: translate
+        prompt_en: We planted squash in the yard.
+        answer_tl: Nagtanim kami ng kalabasa sa bakuran.
+        extra_words: [talong, bahay, bumili]
+      - type: translate
+        prompt_tl: Malambot na ang okra, luto na.
+        answer_en: The okra is soft, it is cooked.
+        extra_words: [hard, raw, sweet]
+  - id: vegetables-3
+    title: Leaves and roots
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: kangkong, en: water spinach }
+          - { tl: malunggay, en: moringa leaves }
+          - { tl: repolyo, en: cabbage }
+          - { tl: patatas, en: potato }
+      - type: choice
+        prompt: "'Malunggay' is usually added to..."
+        answer: Soup like tinola
+        distractors: [Fried rice, Sweet desserts, Cold drinks]
+        audio: malunggay
+        audio_text: Malunggay.
+      - type: translate
+        prompt_tl: Maglagay ka ng malunggay sa tinola.
+        answer_en: Put moringa leaves in the tinola.
+        extra_words: [cabbage, later, soup]
+      - type: fill_blank
+        sentence: "Bumili ka ng isang kilo ng ___."
+        translation: "Buy one kilo of potatoes."
+        answer: patatas
+        options: [patatas, kangkong, malunggay]
+      - type: listen
+        audio: adobong_kangkong
+        answer_tl: Adobong kangkong
+        extra_words: [malunggay, gulay]
+      - type: choice
+        prompt: "Which is a root vegetable?"
+        answer: karot
+        distractors: [kangkong, malunggay, repolyo]
+        audio: karot
+        audio_text: Karot.
+      - type: translate
+        prompt_en: I cooked cabbage last night.
+        answer_tl: Nagluto ako ng repolyo kagabi.
+        extra_words: [patatas, bukas, bumili]
+      - type: translate
+        prompt_tl: Mura ang kangkong at masustansya pa.
+        answer_en: Water spinach is cheap and nutritious too.
+        extra_words: [expensive, small, sweet]
+  - id: vegetables-4
+    title: Tastes
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: mapait, en: bitter }
+          - { tl: maalat, en: salty }
+          - { tl: maanghang, en: spicy }
+          - { tl: matabang, en: bland }
+      - type: choice
+        prompt: "'Mapait ang ampalaya' means..."
+        answer: Bitter gourd is bitter
+        distractors: [Bitter gourd is sweet, Bitter gourd is spicy, Bitter gourd is salty]
+        audio: mapait_ang_ampalaya
+        audio_text: Mapait ang ampalaya.
+      - type: translate
+        prompt_tl: Matabang ang sabaw, kulang sa asin.
+        answer_en: The soup is bland, it needs salt.
+        extra_words: [salty, sweet, hot]
+      - type: fill_blank
+        sentence: "___ ang sili, mag-ingat ka."
+        translation: "The chili is spicy, be careful."
+        answer: Maanghang
+        options: [Maanghang, Mapait, Matabang]
+      - type: listen
+        audio: mapait_ang_ampalaya
+        answer_tl: Mapait ang ampalaya
+        extra_words: [matamis, gulay]
+      - type: choice
+        prompt: "Which do many Filipinos like about ampalaya?"
+        answer: Its bitterness
+        distractors: [Its sweetness, Its spiciness, Its saltiness]
+        audio: ampalaya
+        audio_text: Ampalaya.
+      - type: translate
+        prompt_en: The vegetables are a little salty.
+        answer_tl: Medyo maalat ang gulay.
+        extra_words: [matabang, kanin, hindi]
+      - type: translate
+        prompt_tl: Gusto ko ng maanghang na gulay.
+        answer_en: I like spicy vegetables.
+        extra_words: [bitter, meat, don't]
+  - id: vegetables-5
+    title: At the vegetable stall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: tindera, en: woman vendor }
+          - { tl: sariwa, en: fresh }
+          - { tl: lanta, en: wilted }
+          - { tl: bungkos, en: bundle }
+      - type: choice
+        prompt: "'Lanta na ang kangkong' means..."
+        answer: The water spinach is wilted
+        distractors: [The water spinach is fresh, The water spinach is sold out, The water spinach is cheap]
+        audio: lanta_na_ang_kangkong
+        audio_text: Lanta na ang kangkong.
+      - type: translate
+        prompt_tl: Isang bungkos po ng sitaw.
+        answer_en: One bundle of string beans, please.
+        extra_words: [kilo, two, cabbage]
+      - type: fill_blank
+        sentence: "___ pa po ba itong gulay?"
+        translation: "Are these vegetables still fresh?"
+        answer: Sariwa
+        options: [Sariwa, Lanta, Mahal]
+      - type: listen
+        audio: isang_bungkos_po_ng_sitaw
+        answer_tl: Isang bungkos po ng sitaw
+        extra_words: [kilo, kangkong]
+      - type: choice
+        prompt: "You want the vendor to pick good ones. You say..."
+        answer: Pakipili po ng maganda
+        distractors: [Pakidagdag po ng isa, Pakibawasan po, Pakibalot po ng lahat]
+        audio: pakipili_po_ng_maganda
+        audio_text: Pakipili po ng maganda.
+      - type: translate
+        prompt_en: How much is a bundle of moringa?
+        answer_tl: Magkano po ang isang bungkos ng malunggay?
+        extra_words: [kilo, sitaw, sariwa]
+      - type: translate
+        prompt_tl: Kunin ko na po itong tatlong bungkos.
+        answer_en: I will take these three bundles.
+        extra_words: [two, kilos, later]
+  - id: vegetables-6
+    title: Cooking vegetables
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Ginisang gulay' is..."
+        answer: Vegetables sauteed in garlic and onion
+        distractors: [Boiled vegetables in soup, Raw vegetables with salt, Grilled vegetables]
+        audio: ginisang_gulay
+        audio_text: Ginisang gulay.
+      - type: match
+        pairs:
+          - { tl: ginisa, en: sauteed }
+          - { tl: nilaga, en: boiled }
+          - { tl: sabaw, en: broth }
+          - { tl: ulam, en: main dish }
+      - type: translate
+        prompt_tl: Ginisang gulay ang ulam namin.
+        answer_en: Our main dish is sauteed vegetables.
+        extra_words: [fish, boiled, tomorrow]
+      - type: fill_blank
+        sentence: "Mainit pa ang ___, mag-ingat ka."
+        translation: "The broth is still hot, be careful."
+        answer: sabaw
+        options: [sabaw, gulay, kanin]
+      - type: listen
+        audio: ginisang_gulay_ang_ulam_namin
+        answer_tl: Ginisang gulay ang ulam namin
+        extra_words: [isda, nilaga]
+      - type: translate
+        prompt_en: I eat vegetables every day.
+        answer_tl: Kumakain ako ng gulay araw-araw.
+        extra_words: [isda, hindi, minsan]
+      - type: choice
+        prompt: "Which sentence encourages a child to eat vegetables?"
+        answer: Kain ka ng gulay para lumakas ka
+        distractors: [Huwag kang kumain ng gulay, Mahal ang gulay ngayon, Wala tayong gulay]
+        audio: kain_ka_ng_gulay
+        audio_text: Kain ka ng gulay para lumakas ka.
+      - type: translate
+        prompt_tl: Masarap ang nilagang gulay kapag malamig.
+        answer_en: Boiled vegetables are good when it is cold.
+        extra_words: [hot, fried, sweet]

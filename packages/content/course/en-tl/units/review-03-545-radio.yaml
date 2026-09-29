@@ -1,0 +1,363 @@
+# Generated from 545-radio.yaml. Review pass 3 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: radio-review-03
+title: Radio - Review 3
+section: culture-and-media
+description: "Review radio. Recommended interval: three days later."
+tip: Answer from memory before using choices or hints. This active recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: radio-3-review-03
+    title: News on AM - Active recall
+    xp: 10
+    exercises:
+      - audio: nakinig_kami_sa_ulat
+        type: listen
+        answer_tl: Nakinig kami sa ulat
+        extra_words:
+          - panayam, hindi
+      - type: translate
+        prompt_en: The broadcaster asked a hard question.
+        answer_tl: Nagtanong ng mahirap na tanong ang brodkaster.
+        extra_words:
+          - madali, hindi, bukas
+      - type: choice
+        prompt: Which phrase invites a guest to answer?
+        answer: Ano po ang masasabi ninyo rito?
+        distractors:
+          - Tapos na po tayo
+          - Huwag na po kayong sumagot
+          - Wala po akong tanong
+      - type: match
+        pairs:
+          - tl: brodkaster
+            en: broadcaster
+          - tl: ulat sa trapiko
+            en: traffic report
+          - tl: panayam
+            en: interview
+          - tl: tugon
+            en: response
+      - audio: panayam
+        audio_text: Panayam.
+        type: choice
+        prompt: A "panayam" on radio is...
+        answer: An interview
+        distractors:
+          - A commercial
+          - A song
+          - A prayer
+      - type: choice
+        prompt: Radio traffic reports are useful mainly because...
+        answer: They are updated while you are already on the road
+        distractors:
+          - They are printed weekly
+          - They come by mail
+          - They are only for drivers abroad
+      - type: translate
+        prompt_tl: Nakinig kami sa ulat sa trapiko.
+        answer_en: We listened to the traffic report.
+        extra_words:
+          - weather, watched, tomorrow
+      - type: fill_blank
+        sentence: May ___ sa mayor mamayang tanghali.
+        translation: There is an interview with the mayor at noon.
+        answer: panayam
+        options:
+          - panayam
+          - patalastas
+          - kanta
+  - id: radio-4-review-03
+    title: Radio in a storm - Active recall
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_en: Keep listening for updates.
+        answer_tl: Patuloy na makinig para sa mga update.
+        extra_words:
+          - tumigil, hindi, bukas
+      - type: translate
+        prompt_tl: Nasa radyo ang unang babala kagabi.
+        answer_en: The first warning was on the radio last night.
+        extra_words:
+          - last, morning, television
+      - type: match
+        pairs:
+          - tl: baterya
+            en: battery
+          - tl: brownout
+            en: power outage
+          - tl: babala
+            en: warning
+          - tl: paglikas
+            en: evacuation
+      - audio: baterya_para_sa_radyo
+        audio_text: Baterya para sa radyo.
+        type: choice
+        prompt: Why do families keep a battery radio during typhoons?
+        answer: It still works when power and mobile data are down
+        distractors:
+          - It is cheaper than a phone
+          - It plays only music
+          - It needs no listener
+      - type: translate
+        prompt_tl: Walang kuryente pero may radyo kami.
+        answer_en: There was no electricity but we had a radio.
+        extra_words:
+          - water, television, none
+      - type: fill_blank
+        sentence: Sinunod namin ang ___ ng PAGASA.
+        translation: We followed PAGASA's warning.
+        answer: babala
+        options:
+          - babala
+          - kanta
+          - presyo
+      - type: choice
+        prompt: Which instruction fits an evacuation announcement?
+        answer: Lumikas na po sa evacuation center
+        distractors:
+          - Manatili po sa baha
+          - Magluto po muna kayo
+          - Huwag pong makinig sa radyo
+      - audio: walang_kuryente_pero_may_radyo
+        type: listen
+        answer_tl: Walang kuryente pero may radyo
+        extra_words:
+          - tubig, hindi
+  - id: radio-5-review-03
+    title: Radio drama - Active recall
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_tl: Sa isip mo mismo nabubuo ang eksena.
+        answer_en: The scene forms in your own mind.
+        extra_words:
+          - screen, hands, never
+      - type: match
+        pairs:
+          - tl: dulang panradyo
+            en: radio drama
+          - tl: tinig
+            en: voice
+          - tl: tunog
+            en: sound effect
+          - tl: kabanata sa radyo
+            en: radio episode
+      - audio: dulang_panradyo
+        audio_text: Dulang panradyo.
+        type: choice
+        prompt: Radio drama depends most on...
+        answer: Voices and sound effects
+        distractors:
+          - Costumes
+          - Lighting
+          - Camera angles
+      - type: translate
+        prompt_tl: Natakot ako sa tunog sa dulang panradyo.
+        answer_en: The sound in the radio drama scared me.
+        extra_words:
+          - bored, song, cheap
+      - type: fill_blank
+        sentence: Malalim ang ___ ng artistang iyon.
+        translation: That performer has a deep voice.
+        answer: tinig
+        options:
+          - tinig
+          - sapatos
+          - bahay
+      - type: choice
+        prompt: Older listeners often remember radio drama as...
+        answer: A nightly habit before television spread
+        distractors:
+          - A school subject
+          - A church rite
+          - A kind of newspaper
+      - audio: natakot_ako_sa_tunog
+        type: listen
+        answer_tl: Natakot ako sa tunog
+        extra_words:
+          - tinig, hindi
+      - type: translate
+        prompt_en: My grandmother listened to it every night.
+        answer_tl: Nakikinig doon ang lola ko gabi-gabi.
+        extra_words:
+          - nanonood, hindi, bukas
+  - id: radio-6-review-03
+    title: Calling in - Active recall
+    xp: 15
+    exercises:
+      - audio: magandang_hapon_po
+        audio_text: Magandang hapon po.
+        type: choice
+        prompt: You are put on air. Open with...
+        answer: Magandang hapon po, sa wakas nakatawag din ako
+        distractors:
+          - Bakit ang tagal ninyo
+          - Wala akong sasabihin
+          - Ayoko na, paalam
+      - type: translate
+        prompt_en: Can you hear me clearly?
+        answer_tl: Naririnig ninyo po ba ako nang malinaw?
+        extra_words:
+          - nakikita, hindi, bukas
+      - type: match
+        pairs:
+          - tl: malinaw
+            en: clear
+          - tl: putol-putol
+            en: breaking up
+          - tl: linya
+            en: line
+          - tl: sagot
+            en: answer
+      - type: fill_blank
+        sentence: ___ po ang linya, paki-ulit.
+        translation: The line is breaking up, please repeat.
+        answer: Putol-putol
+        options:
+          - Putol-putol
+          - Malinaw
+          - Mainit
+      - audio: naririnig_ninyo_po_ba_ako
+        type: listen
+        answer_tl: Naririnig ninyo po ba ako
+        extra_words:
+          - malinaw, hindi
+      - type: choice
+        prompt: How do you close a call politely?
+        answer: Maraming salamat po, hanggang sa muli
+        distractors:
+          - Bahala na kayo
+          - Ibaba ko na ito
+          - Wala akong pakialam
+      - type: translate
+        prompt_tl: Salamat po sa pagpapatugtog ng hiling ko.
+        answer_en: Thank you for playing my request.
+        extra_words:
+          - selling, question, tomorrow
+      - type: translate
+        prompt_en: I have been listening since I was a child.
+        answer_tl: Nakikinig na ako mula noong bata pa ako.
+        extra_words:
+          - tumitingin, hindi, bukas
+  - id: radio-1-review-03
+    title: On the air - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Nakikinig ako sa radyo tuwing umaga.
+        answer_en: I listen to the radio every morning.
+        extra_words:
+          - watch, evening, never
+      - type: fill_blank
+        sentence: Maraming ___ sa pagitan ng kanta.
+        translation: There are many advertisements between the songs.
+        answer: patalastas
+        options:
+          - patalastas
+          - gulay
+          - upuan
+      - audio: nakikinig_ako_sa_radyo
+        type: listen
+        answer_tl: Nakikinig ako sa radyo
+        extra_words:
+          - nanonood, umaga
+      - type: choice
+        prompt: AM stations mostly carry...
+        answer: News and talk
+        distractors:
+          - Only music
+          - Only sports
+          - Only sermons
+      - type: translate
+        prompt_en: Turn on the radio, please.
+        answer_tl: Pakibukas po ang radyo.
+        extra_words:
+          - isara, hindi, bukas
+      - type: match
+        pairs:
+          - tl: radyo
+            en: radio
+          - tl: himpilan
+            en: station
+          - tl: programa
+            en: program
+          - tl: patalastas
+            en: advertisement
+      - audio: himpilan
+        audio_text: Himpilan.
+        type: choice
+        prompt: "'Himpilan' means..."
+        answer: A broadcasting station
+        distractors:
+          - A microphone
+          - A song
+          - A listener
+      - type: choice
+        prompt: Philippine station callsigns all start with which letter?
+        answer: D
+        distractors:
+          - K
+          - W
+          - P
+  - id: radio-2-review-03
+    title: DJs and requests - Active recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ po ako para humiling.
+        translation: I am calling in to make a request.
+        answer: Tumatawag
+        options:
+          - Tumatawag
+          - Kumakain
+          - Natutulog
+      - audio: pwede_po_bang_humiling_ng_kanta
+        type: listen
+        answer_tl: Pwede po bang humiling ng kanta
+        extra_words:
+          - bumili, hindi
+      - type: translate
+        prompt_en: This song is for my classmates.
+        answer_tl: Para sa mga kaklase ko ang kantang ito.
+        extra_words:
+          - guro, hindi, bukas
+      - type: choice
+        prompt: A caller greeting the whole audience says...
+        answer: Magandang umaga po sa lahat ng nakikinig
+        distractors:
+          - Paalam na po sa inyo
+          - Wala akong sasabihin
+          - Bakit ninyo ako tinawagan
+      - type: match
+        pairs:
+          - tl: tagapaghatid ng musika
+            en: disc jockey
+          - tl: hiling
+            en: request
+          - tl: pag-aalay
+            en: dedication
+          - tl: tumawag
+            en: to call in
+      - audio: hiling
+        audio_text: Hiling.
+        type: choice
+        prompt: To ask for a song on air you make a...
+        answer: Hiling
+        distractors:
+          - Patalastas
+          - Balita
+          - Aksidente
+      - type: choice
+        prompt: Which sentence dedicates a song to someone?
+        answer: Para po ito sa nanay ko
+        distractors:
+          - Magkano po ang kanta
+          - Hindi ko alam ang titik
+          - Sarado na po kami
+      - type: translate
+        prompt_tl: Pwede po bang humiling ng kanta?
+        answer_en: May I request a song?
+        extra_words:
+          - buy, book, tomorrow

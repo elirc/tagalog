@@ -1,0 +1,411 @@
+# Generated from 033-fruits.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: fruits-review-01
+title: Fruits - Review 1
+section: foundations
+description: "Review fruits. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: fruits-1-review-01
+    title: Everyday fruits - Recognition
+    xp: 10
+    exercises:
+      - audio: saging
+        audio_text: Saging.
+        type: choice
+        prompt: "'Saging' means..."
+        answer: Banana
+        distractors:
+          - Mango
+          - Papaya
+          - Guava
+      - type: translate
+        prompt_tl: Masarap ang mangga dito.
+        answer_en: The mangoes here are delicious.
+        extra_words:
+          - cheap
+          - banana
+          - sour
+      - type: fill_blank
+        sentence: Kumakain ako ng ___ tuwing umaga.
+        translation: I eat a banana every morning.
+        answer: saging
+        options:
+          - saging
+          - pinya
+          - ubas
+      - audio: masarap_ang_mangga
+        type: listen
+        answer_tl: Masarap ang mangga
+        extra_words:
+          - saging
+          - mura
+      - audio: papaya
+        audio_text: Papaya.
+        type: choice
+        prompt: Which fruit is 'papaya'?
+        answer: Papaya
+        distractors:
+          - Pineapple
+          - Guava
+          - Grapes
+      - type: translate
+        prompt_en: I like pineapple.
+        answer_tl: Gusto ko ng pinya.
+        extra_words:
+          - saging
+          - ayaw
+          - mangga
+      - type: translate
+        prompt_tl: Maraming prutas sa palengke.
+        answer_en: There is a lot of fruit at the market.
+        extra_words:
+          - few
+          - vegetables
+          - store
+      - type: match
+        pairs:
+          - tl: prutas
+            en: fruit
+          - tl: mangga
+            en: mango
+          - tl: saging
+            en: banana
+          - tl: pinya
+            en: pineapple
+  - id: fruits-2-review-01
+    title: More fruits - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Maasim ang kalamansi.
+        answer_en: Calamansi is sour.
+        extra_words:
+          - sweet
+          - bitter
+          - apple
+      - type: fill_blank
+        sentence: Bumili ako ng isang kilo ng ___.
+        translation: I bought a kilo of grapes.
+        answer: ubas
+        options:
+          - ubas
+          - bayabas
+          - saging
+      - audio: maasim_ang_kalamansi
+        type: listen
+        answer_tl: Maasim ang kalamansi
+        extra_words:
+          - matamis
+          - mangga
+      - audio: bayabas
+        audio_text: Bayabas.
+        type: choice
+        prompt: Which fruit grows on trees in many Philippine yards?
+        answer: bayabas
+        distractors:
+          - ubas
+          - mansanas
+          - strawberry
+      - type: translate
+        prompt_en: Apples are expensive here.
+        answer_tl: Mahal ang mansanas dito.
+        extra_words:
+          - mura
+          - saging
+          - doon
+      - type: translate
+        prompt_tl: Matamis ang lansones ngayong buwan.
+        answer_en: The lanzones are sweet this month.
+        extra_words:
+          - sour
+          - year
+          - small
+      - type: match
+        pairs:
+          - tl: bayabas
+            en: guava
+          - tl: kalamansi
+            en: calamansi
+          - tl: dalandan
+            en: local orange
+          - tl: mansanas
+            en: apple
+      - audio: kalamansi
+        audio_text: Kalamansi.
+        type: choice
+        prompt: "'Kalamansi' is used to..."
+        answer: Add sour juice to food and drinks
+        distractors:
+          - Sweeten desserts
+          - Color rice
+          - Thicken soup
+  - id: fruits-3-review-01
+    title: Ripe or unripe - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ na ang papaya, kainin na natin.
+        translation: The papaya is ripe, let's eat it.
+        answer: Hinog
+        options:
+          - Hinog
+          - Hilaw
+          - Maasim
+      - audio: hilaw_pa_ang_saging
+        type: listen
+        answer_tl: Hilaw pa ang saging
+        extra_words:
+          - hinog
+          - mangga
+      - audio: asin_o_bagoong
+        audio_text: Asin o bagoong.
+        type: choice
+        prompt: Green mango is often eaten with...
+        answer: asin o bagoong
+        distractors:
+          - gatas o asukal
+          - kanin o toyo
+          - tubig o kape
+      - type: translate
+        prompt_en: This mango is very sweet.
+        answer_tl: Napakatamis ng manggang ito.
+        extra_words:
+          - maasim
+          - saging
+          - hindi
+      - type: translate
+        prompt_tl: Maasim pa, huwag mo munang kainin.
+        answer_en: It is still sour, don't eat it yet.
+        extra_words:
+          - sweet
+          - ripe
+          - buy
+      - type: match
+        pairs:
+          - tl: hinog
+            en: ripe
+          - tl: hilaw
+            en: unripe
+          - tl: matamis
+            en: sweet
+          - tl: maasim
+            en: sour
+      - audio: hinog_na_ba_ang_mangga
+        audio_text: Hinog na ba ang mangga?
+        type: choice
+        prompt: "'Hinog na ba ang mangga?' asks..."
+        answer: Is the mango ripe?
+        distractors:
+          - Is the mango sweet?
+          - Is the mango cheap?
+          - Is the mango big?
+      - type: translate
+        prompt_tl: Hilaw pa ang saging.
+        answer_en: The banana is still unripe.
+        extra_words:
+          - ripe
+          - sweet
+          - small
+  - id: fruits-4-review-01
+    title: Buying fruit - Recognition
+    xp: 10
+    exercises:
+      - audio: isang_kilo_po_ng_mangga
+        type: listen
+        answer_tl: Isang kilo po ng mangga
+        extra_words:
+          - tumpok
+          - saging
+      - audio: otsenta_kada_kilo
+        audio_text: Otsenta kada kilo.
+        type: choice
+        prompt: The vendor says 'Otsenta kada kilo.' That is...
+        answer: Eighty pesos per kilo
+        distractors:
+          - Eighteen pesos per kilo
+          - Eighty pesos for all
+          - Eight pesos each
+      - type: translate
+        prompt_en: Two kilos of bananas, please.
+        answer_tl: Dalawang kilo po ng saging.
+        extra_words:
+          - mangga
+          - isa
+          - salamat
+      - type: translate
+        prompt_tl: Sariwa po ba ito?
+        answer_en: Is this fresh?
+        extra_words:
+          - ripe
+          - cheap
+          - sweet
+      - type: match
+        pairs:
+          - tl: kilo
+            en: kilo
+          - tl: tumpok
+            en: pile
+          - tl: presyo
+            en: price
+          - tl: tawad
+            en: discount
+      - audio: magkano_ang_isang_kilo_ng_mangga
+        audio_text: Magkano ang isang kilo ng mangga?
+        type: choice
+        prompt: "'Magkano ang isang kilo ng mangga?' asks..."
+        answer: How much is a kilo of mangoes?
+        distractors:
+          - How many mangoes are in a kilo?
+          - Where are the mangoes from?
+          - Are the mangoes ripe?
+      - type: translate
+        prompt_tl: Isang tumpok po ng kalamansi.
+        answer_en: One pile of calamansi, please.
+        extra_words:
+          - kilo
+          - two
+          - mango
+      - type: fill_blank
+        sentence: Pwede po bang ___ nang konti?
+        translation: Could you give a small discount?
+        answer: tawad
+        options:
+          - tawad
+          - kilo
+          - presyo
+  - id: fruits-5-review-01
+    title: Eating fruit - Recognition
+    xp: 10
+    exercises:
+      - audio: ubas
+        audio_text: Ubas.
+        type: choice
+        prompt: Which fruit do you eat with the skin on?
+        answer: ubas
+        distractors:
+          - saging
+          - pinya
+          - buko
+      - type: translate
+        prompt_en: Wash the fruit first.
+        answer_tl: Hugasan mo muna ang prutas.
+        extra_words:
+          - balatan
+          - mamaya
+          - hindi
+      - type: translate
+        prompt_tl: Nakakabusog ang saging na luto.
+        answer_en: Cooked banana is filling.
+        extra_words:
+          - raw
+          - sweet
+          - cheap
+      - type: match
+        pairs:
+          - tl: balatan
+            en: to peel
+          - tl: hiwain
+            en: to slice
+          - tl: buto
+            en: seed
+          - tl: balat
+            en: skin
+      - audio: balatan_mo_ang_saging
+        audio_text: Balatan mo ang saging.
+        type: choice
+        prompt: "'Balatan mo ang saging' means..."
+        answer: Peel the banana
+        distractors:
+          - Slice the banana
+          - Wash the banana
+          - Share the banana
+      - type: translate
+        prompt_tl: Maraming buto ang bayabas.
+        answer_en: Guava has many seeds.
+        extra_words:
+          - few
+          - skin
+          - sweet
+      - type: fill_blank
+        sentence: ___ mo ang pinya sa maliliit na piraso.
+        translation: Slice the pineapple into small pieces.
+        answer: Hiwain
+        options:
+          - Hiwain
+          - Balatan
+          - Hugasan
+      - audio: balatan_mo_ang_saging
+        type: listen
+        answer_tl: Balatan mo ang saging
+        extra_words:
+          - hiwain
+          - mangga
+  - id: fruits-6-review-01
+    title: Fruit in season - Recognition
+    xp: 10
+    exercises:
+      - audio: subukan_mo_ang_atis
+        audio_text: Subukan mo ang atis, matamis.
+        type: choice
+        prompt: Which sentence recommends a fruit to a friend?
+        answer: Subukan mo ang atis, matamis
+        distractors:
+          - Mahal ang atis dito
+          - Ubos na ang atis
+          - Hindi ko gusto ang atis
+      - type: translate
+        prompt_tl: Sariwa at mura ang prutas sa probinsya.
+        answer_en: Fruit is fresh and cheap in the province.
+        extra_words:
+          - expensive
+          - city
+          - small
+      - audio: panahon_na_ng_mangga
+        audio_text: Panahon na ng mangga.
+        type: choice
+        prompt: "'Panahon na ng mangga' means..."
+        answer: It is mango season
+        distractors:
+          - The mangoes are gone
+          - Mangoes are expensive
+          - Mango season is over
+      - type: match
+        pairs:
+          - tl: sariwa
+            en: fresh
+          - tl: panahon
+            en: season
+          - tl: ani
+            en: harvest
+          - tl: paborito
+            en: favorite
+      - type: translate
+        prompt_tl: Ano ang paborito mong prutas?
+        answer_en: What is your favorite fruit?
+        extra_words:
+          - vegetable
+          - cheapest
+          - season
+      - type: fill_blank
+        sentence: ___ ang ani ng lansones ngayong taon.
+        translation: The lanzones harvest is plentiful this year.
+        answer: Marami
+        options:
+          - Marami
+          - Konti
+          - Mahal
+      - audio: ano_ang_paborito_mong_prutas
+        type: listen
+        answer_tl: Ano ang paborito mong prutas
+        extra_words:
+          - gulay
+          - saan
+      - type: translate
+        prompt_en: My favorite fruit is mango.
+        answer_tl: Mangga ang paborito kong prutas.
+        extra_words:
+          - saging
+          - ayaw
+          - gulay

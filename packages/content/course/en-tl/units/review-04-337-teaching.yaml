@@ -1,0 +1,415 @@
+# Generated from 337-teaching.yaml. Review pass 4 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: teaching-review-04
+title: Teaching - Review 4
+section: people-and-work
+description: "Review teaching. Recommended interval: one week later."
+tip: Answer from memory before using choices or hints. This mixed retrieval pass changes the exercise order
+  between reviews.
+lessons:
+  - id: teaching-4-review-04
+    title: Praise and discipline - Mixed retrieval
+    xp: 15
+    exercises:
+      - audio: subukan_mo_ulit_malapit_ka_na
+        audio_text: Subukan mo ulit, malapit ka na.
+        type: choice
+        prompt: Which corrects a student gently?
+        answer: Subukan mo ulit, malapit ka na
+        distractors:
+          - Wala kang alam
+          - Umupo ka na lang
+          - Huwag ka nang sumagot
+      - audio: ang_galing_mo
+        type: listen
+        answer_tl: Ang galing mo
+        extra_words:
+          - mali
+          - bukas
+      - type: translate
+        prompt_tl: Pasaway ang batang iyan pero matalino.
+        answer_en: That child is unruly but smart.
+        extra_words:
+          - quiet
+          - lazy
+          - teacher
+      - type: fill_blank
+        sentence: "Isang ___ lang: huwag kayong maingay sa pasilyo."
+        translation: "Just one reminder: don't be noisy in the hallway."
+        answer: paalala
+        options:
+          - paalala
+          - sagot
+          - aralin
+      - type: translate
+        prompt_en: Keep it up, you're doing well.
+        answer_tl: Ituloy mo lang, magaling ka.
+        extra_words:
+          - tumigil
+          - mali
+          - bukas
+      - audio: ang_galing_mo
+        audio_text: Ang galing mo!
+        type: choice
+        prompt: "'Ang galing mo!' means..."
+        answer: You're great!
+        distractors:
+          - You're late!
+          - You're wrong!
+          - You're quiet!
+      - type: match
+        pairs:
+          - tl: magaling
+            en: excellent
+          - tl: sipag
+            en: diligence
+          - tl: pasaway
+            en: unruly
+          - tl: paalala
+            en: reminder
+      - type: translate
+        prompt_en: Come see me after class.
+        answer_tl: Puntahan mo ako pagkatapos ng klase.
+        extra_words:
+          - bago
+          - ayoko
+          - sagot
+  - id: teaching-5-review-04
+    title: Homework and grades - Mixed retrieval
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_en: Study your notes tonight.
+        answer_tl: Pag-aralan ninyo ang mga nota ninyo mamayang gabi.
+        extra_words:
+          - kahapon
+          - ayoko
+          - marka
+      - audio: ipasa_ninyo_bukas
+        audio_text: Ipasa ninyo bukas.
+        type: choice
+        prompt: "'Ipasa ninyo bukas' means..."
+        answer: Submit it tomorrow
+        distractors:
+          - Study it tomorrow
+          - Read it tomorrow
+          - Buy it tomorrow
+      - audio: sa_biyernes_ang_pagsusulit
+        type: listen
+        answer_tl: Sa Biyernes ang pagsusulit
+        extra_words:
+          - kahapon
+          - wala
+      - type: translate
+        prompt_tl: Pumasa ang lahat ng mag-aaral ko.
+        answer_en: All my students passed.
+        extra_words:
+          - failed
+          - teacher
+          - tomorrow
+      - type: fill_blank
+        sentence: Mataas ang ___ mo sa Matematika.
+        translation: Your grade in Math is high.
+        answer: marka
+        options:
+          - marka
+          - aklat
+          - guro
+      - type: translate
+        prompt_en: The exam is on Friday.
+        answer_tl: Sa Biyernes ang pagsusulit.
+        extra_words:
+          - kahapon
+          - wala
+          - marka
+      - audio: takdang_aralin
+        audio_text: Takdang-aralin.
+        type: choice
+        prompt: "'Takdang-aralin' means..."
+        answer: Homework
+        distractors:
+          - Report card
+          - Class schedule
+          - Field trip
+      - type: match
+        pairs:
+          - tl: takdang-aralin
+            en: homework
+          - tl: pagsusulit
+            en: exam
+          - tl: marka
+            en: grade
+          - tl: pumasa
+            en: to pass
+  - id: teaching-6-review-04
+    title: Talking to parents - Mixed retrieval
+    xp: 15
+    exercises:
+      - audio: magandang_hapon_po_salamat_sa_pagpunta
+        audio_text: Magandang hapon po, salamat sa pagpunta.
+        type: choice
+        prompt: Which opens a parent meeting politely?
+        answer: Magandang hapon po, salamat sa pagpunta.
+        distractors:
+          - Bakit po kayo nandito?
+          - Huli na po kayo.
+          - Wala po akong oras.
+      - type: translate
+        prompt_en: Thank you for your time.
+        answer_tl: Salamat po sa oras ninyo.
+        extra_words:
+          - ayoko
+          - bukas
+          - marka
+      - audio: sana_suportahan_ninyo_siya_sa_bahay
+        audio_text: Sana suportahan ninyo siya sa bahay.
+        type: choice
+        prompt: "'Sana suportahan ninyo siya sa bahay' means..."
+        answer: I hope you support him at home
+        distractors:
+          - I hope you punish him at home
+          - I hope you teach him at school
+          - I hope you call me at home
+      - audio: maganda_ang_ginagawa_ng_anak_ninyo
+        type: listen
+        answer_tl: Maganda ang ginagawa ng anak ninyo
+        extra_words:
+          - pangit
+          - bukas
+      - type: fill_blank
+        sentence: Malaki ang ___ niya ngayong quarter.
+        translation: His progress this quarter is big.
+        answer: pag-unlad
+        options:
+          - pag-unlad
+          - pagsusulit
+          - silid-aralan
+      - type: translate
+        prompt_tl: Kailangan niya ng tulong sa pagbabasa.
+        answer_en: He needs help with reading.
+        accept:
+          - She needs help with reading
+        extra_words:
+          - writing
+          - none
+          - grade
+      - type: translate
+        prompt_en: Your child is doing well.
+        answer_tl: Maganda ang ginagawa ng anak ninyo.
+        extra_words:
+          - pangit
+          - bukas
+          - marka
+      - type: match
+        pairs:
+          - tl: magulang
+            en: parent
+          - tl: pag-unlad
+            en: progress
+          - tl: suporta
+            en: support
+          - tl: alalahanin
+            en: concern
+  - id: teaching-1-review-04
+    title: School words - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Guro ako sa elementarya.
+        answer_en: I'm an elementary school teacher.
+        extra_words:
+          - student
+          - high school
+          - nurse
+      - audio: silid_aralan
+        audio_text: Silid-aralan.
+        type: choice
+        prompt: "'Silid-aralan' means..."
+        answer: Classroom
+        distractors:
+          - Library
+          - Office
+          - Playground
+      - audio: guro
+        audio_text: Guro.
+        type: choice
+        prompt: "'Guro' means..."
+        answer: Teacher
+        distractors:
+          - Student
+          - Principal
+          - Parent
+      - type: match
+        pairs:
+          - tl: guro
+            en: teacher
+          - tl: mag-aaral
+            en: student
+          - tl: silid-aralan
+            en: classroom
+          - tl: aralin
+            en: lesson
+      - type: translate
+        prompt_en: The lesson today is about numbers.
+        answer_tl: Tungkol sa mga numero ang aralin ngayon.
+        extra_words:
+          - bukas
+          - wala
+          - guro
+      - audio: titser
+        audio_text: Titser.
+        type: choice
+        prompt: "'Titser' is..."
+        answer: The everyday word for teacher
+        distractors:
+          - The formal word for principal
+          - A word for student
+          - A word for classroom
+      - audio: guro_ako_sa_elementarya
+        type: listen
+        answer_tl: Guro ako sa elementarya
+        extra_words:
+          - nars
+          - wala
+      - type: fill_blank
+        sentence: Tatlumpu ang mga ___ ko sa klase.
+        translation: I have thirty students in the class.
+        answer: mag-aaral
+        options:
+          - mag-aaral
+          - guro
+          - aklat
+  - id: teaching-2-review-04
+    title: Classroom instructions - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Basahin ninyo ang unang pahina.
+        answer_en: Read the first page.
+        extra_words:
+          - write
+          - last
+          - book
+      - type: fill_blank
+        sentence: ___ kayong mabuti sa akin.
+        translation: Listen to me carefully.
+        answer: Makinig
+        options:
+          - Makinig
+          - Tumakbo
+          - Kumain
+      - type: translate
+        prompt_en: Write your name here.
+        answer_tl: Isulat ninyo ang pangalan ninyo dito.
+        extra_words:
+          - basahin
+          - doon
+          - bukas
+      - audio: buksan_ninyo_ang_aklat
+        audio_text: Buksan ninyo ang aklat.
+        type: choice
+        prompt: "'Buksan ninyo ang aklat' means..."
+        answer: Open your books
+        distractors:
+          - Close your books
+          - Bring your books
+          - Buy your books
+      - type: match
+        pairs:
+          - tl: buksan
+            en: to open
+          - tl: isulat
+            en: to write
+          - tl: basahin
+            en: to read
+          - tl: makinig
+            en: to listen
+      - type: translate
+        prompt_en: Please stand up.
+        answer_tl: Tumayo kayo.
+        extra_words:
+          - umupo
+          - bukas
+          - aklat
+      - audio: tumahimik_kayo
+        audio_text: Tumahimik kayo.
+        type: choice
+        prompt: Which asks the class to be quiet?
+        answer: Tumahimik kayo
+        distractors:
+          - Tumayo kayo
+          - Umupo kayo
+          - Sumagot kayo
+      - audio: buksan_ninyo_ang_aklat
+        type: listen
+        answer_tl: Buksan ninyo ang aklat
+        extra_words:
+          - isara
+          - bukas
+  - id: teaching-3-review-04
+    title: Questions and answers - Mixed retrieval
+    xp: 10
+    exercises:
+      - audio: may_tanong_ba_kayo
+        type: listen
+        answer_tl: May tanong ba kayo
+        extra_words:
+          - wala
+          - bukas
+      - type: translate
+        prompt_tl: Sino ang makakasagot nito?
+        answer_en: Who can answer this?
+        extra_words:
+          - where
+          - ask
+          - book
+      - type: fill_blank
+        sentence: ___ ang sagot mo, subukan mo ulit.
+        translation: Your answer is wrong, try again.
+        answer: Mali
+        options:
+          - Mali
+          - Tama
+          - Bago
+      - type: translate
+        prompt_en: That answer is correct.
+        answer_tl: Tama ang sagot na iyan.
+        extra_words:
+          - mali
+          - bukas
+          - tanong
+      - audio: may_tanong_ba_kayo
+        audio_text: May tanong ba kayo?
+        type: choice
+        prompt: "'May tanong ba kayo?' means..."
+        answer: Do you have any questions?
+        distractors:
+          - Do you have the answer?
+          - Do you have your book?
+          - Do you have homework?
+      - type: match
+        pairs:
+          - tl: tanong
+            en: question
+          - tl: sagot
+            en: answer
+          - tl: tama
+            en: correct
+          - tl: mali
+            en: wrong
+      - type: translate
+        prompt_en: Raise your hand if you know.
+        answer_tl: Itaas ninyo ang kamay kung alam ninyo.
+        extra_words:
+          - ibaba
+          - ayoko
+          - aklat
+      - audio: ulitin_mo_ang_sagot_mo
+        audio_text: Ulitin mo ang sagot mo.
+        type: choice
+        prompt: "'Ulitin mo ang sagot mo' means..."
+        answer: Repeat your answer
+        distractors:
+          - Change your answer
+          - Write your answer
+          - Erase your answer

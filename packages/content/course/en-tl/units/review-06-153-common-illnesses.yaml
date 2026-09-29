@@ -1,0 +1,411 @@
+# Generated from 153-common-illnesses.yaml. Review pass 6 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: common-illnesses-review-06
+title: Common illnesses - Review 6
+section: everyday
+description: "Review common illnesses. Recommended interval: one month later."
+tip: Answer from memory before using choices or hints. This durable recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: common-illnesses-6-review-06
+    title: Checking in on someone - Durable recall
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_en: Have you taken your medicine?
+        answer_tl: Nakainom ka na ba ng gamot?
+        extra_words:
+          - tubig
+          - bukas
+          - wala
+      - audio: medyo_maayos_na
+        audio_text: Medyo maayos na.
+        type: choice
+        prompt: A friend replies "Medyo maayos na." She means...
+        answer: She's somewhat better already
+        distractors:
+          - She's much worse
+          - She never got sick
+          - She's at the hospital
+      - type: translate
+        prompt_tl: Kumusta na ang pakiramdam mo?
+        answer_en: How are you feeling now?
+        extra_words:
+          - where
+          - work
+          - medicine
+      - type: translate
+        prompt_tl: Salamat sa pag-aalala, gumagaling na ako.
+        answer_en: Thanks for worrying, I'm getting better.
+        extra_words:
+          - worse
+          - doctor
+          - never
+      - type: choice
+        prompt: How do you offer to buy medicine for someone?
+        answer: Ibibili kita ng gamot mamaya
+        distractors:
+          - Bilhin mo ang sarili mong gamot
+          - Wala akong maitutulong
+          - Huwag kang uminom ng gamot
+      - audio: kumusta_ka_na
+        type: listen
+        answer_tl: Kumusta ka na
+        extra_words:
+          - salamat
+          - ingat
+      - type: match
+        pairs:
+          - tl: pakiramdam
+            en: feeling
+          - tl: medyo
+            en: somewhat
+          - tl: maayos
+            en: alright
+          - tl: tulong
+            en: help
+      - type: fill_blank
+        sentence: Sabihin mo lang kung may kailangan ___.
+        translation: Just tell me if you need anything.
+        answer: ka
+        options:
+          - ka
+          - siya
+          - sila
+  - id: common-illnesses-1-review-06
+    title: Symptoms - Durable recall
+    xp: 10
+    exercises:
+      - audio: may_lagnat_siya
+        type: listen
+        answer_tl: May lagnat siya
+        extra_words:
+          - ubo
+          - sipon
+      - type: fill_blank
+        sentence: May ___ ako mula kagabi.
+        translation: I've had a cough since last night.
+        answer: ubo
+        options:
+          - ubo
+          - lagnat
+          - sipon
+      - type: translate
+        prompt_tl: Masakit ang ulo ko.
+        answer_en: My head hurts.
+        extra_words:
+          - stomach
+          - fine
+          - cough
+      - audio: sipon
+        audio_text: Sipon.
+        type: choice
+        prompt: "'Sipon' means..."
+        answer: A runny nose or colds
+        distractors:
+          - A sore throat
+          - A rash
+          - A toothache
+      - audio: may_lagnat_ako
+        audio_text: May lagnat ako.
+        type: choice
+        prompt: "'May lagnat ako' means..."
+        answer: I have a fever
+        distractors:
+          - I have a cough
+          - I feel fine
+          - I'm hungry
+      - type: match
+        pairs:
+          - tl: lagnat
+            en: fever
+          - tl: ubo
+            en: cough
+          - tl: sipon
+            en: colds
+          - tl: sakit ng ulo
+            en: headache
+      - type: translate
+        prompt_en: My stomach hurts.
+        answer_tl: Masakit ang tiyan ko.
+        extra_words:
+          - ulo
+          - mabuti
+          - lalamunan
+      - audio: nahihilo_ako
+        audio_text: Nahihilo ako.
+        type: choice
+        prompt: "'Nahihilo ako' means..."
+        answer: I feel dizzy
+        distractors:
+          - I feel hungry
+          - I feel cold
+          - I feel sleepy
+  - id: common-illnesses-2-review-06
+    title: How long and how bad - Durable recall
+    xp: 10
+    exercises:
+      - audio: tatlong_araw_na_ako_may_sakit
+        type: listen
+        answer_tl: Tatlong araw na akong may sakit
+        extra_words:
+          - isang
+          - linggo
+      - audio: bumaba_na_ang_lagnat
+        audio_text: Bumaba na ang lagnat.
+        type: choice
+        prompt: How do you say the fever went down?
+        answer: Bumaba na ang lagnat
+        distractors:
+          - Tumaas pa ang lagnat
+          - Wala akong lagnat kahit kailan
+          - Dumami ang ubo
+      - type: fill_blank
+        sentence: ___ na ang sakit ng tiyan ko.
+        translation: My stomach ache is worse now.
+        answer: Lumalala
+        options:
+          - Lumalala
+          - Gumagaling
+          - Nawawala
+      - type: translate
+        prompt_en: The pain comes and goes.
+        answer_tl: Paminsan-minsan lang ang sakit.
+        extra_words:
+          - palagi
+          - ulo
+          - bukas
+      - type: translate
+        prompt_tl: Mula noong Lunes pa ang lagnat ko.
+        answer_en: My fever has been there since Monday.
+        extra_words:
+          - Tuesday
+          - cough
+          - tomorrow
+      - audio: dalawang_araw_na_akong_may_ubo
+        audio_text: Dalawang araw na akong may ubo.
+        type: choice
+        prompt: "'Dalawang araw na akong may ubo' means..."
+        answer: I've had a cough for two days
+        distractors:
+          - I coughed twice today
+          - I'll be sick in two days
+          - I was sick two weeks ago
+      - type: match
+        pairs:
+          - tl: mula noong
+            en: since
+          - tl: dalawang araw
+            en: two days
+          - tl: kahapon pa
+            en: since yesterday
+          - tl: paminsan-minsan
+            en: now and then
+      - type: translate
+        prompt_tl: Hindi naman malala, kaya ko pa.
+        answer_en: It's not serious, I can still manage.
+        extra_words:
+          - very
+          - doctor
+          - week
+  - id: common-illnesses-3-review-06
+    title: Body parts that hurt - Durable recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Kapag ganito ang sakit, dapat magpatingin ka na.
+        answer_en: When the pain is like this, you should see a doctor.
+        extra_words:
+          - never
+          - medicine
+          - week
+      - audio: masakit_ang_tiyan_ko
+        type: listen
+        answer_tl: Masakit ang tiyan ko
+        extra_words:
+          - ulo
+          - likod
+      - type: choice
+        prompt: How do you say the pain is sharp?
+        answer: Matalim ang sakit
+        distractors:
+          - Mahina ang sakit
+          - Wala akong sakit
+          - Malamig ang sakit
+      - type: fill_blank
+        sentence: Mahapdi ang ___ ko kapag lumulunok ako.
+        translation: My throat stings when I swallow.
+        answer: lalamunan
+        options:
+          - lalamunan
+          - likod
+          - paa
+      - type: translate
+        prompt_en: My ear has been hurting since yesterday.
+        answer_tl: Masakit ang tainga ko mula kahapon.
+        extra_words:
+          - ulo
+          - bukas
+          - mabuti
+      - type: translate
+        prompt_tl: Masakit ang likod ko sa kakaupo.
+        answer_en: My back hurts from sitting so long.
+        extra_words:
+          - standing
+          - head
+          - walking
+      - audio: masakit_ang_lalamunan_ko
+        audio_text: Masakit ang lalamunan ko.
+        type: choice
+        prompt: "'Masakit ang lalamunan ko' means..."
+        answer: My throat hurts
+        distractors:
+          - My back hurts
+          - My ear hurts
+          - My tooth hurts
+      - type: match
+        pairs:
+          - tl: lalamunan
+            en: throat
+          - tl: likod
+            en: back
+          - tl: tiyan
+            en: stomach
+          - tl: tainga
+            en: ear
+  - id: common-illnesses-4-review-06
+    title: Getting sick and getting better - Durable recall
+    xp: 15
+    exercises:
+      - type: match
+        pairs:
+          - tl: magkasakit
+            en: to get sick
+          - tl: gumaling
+            en: to recover
+          - tl: makahawa
+            en: to be contagious
+          - tl: magpahinga
+            en: to rest
+      - type: translate
+        prompt_tl: Magpahinga ka muna, huwag kang magtrabaho.
+        answer_en: Rest for now, don't work.
+        extra_words:
+          - always
+          - doctor
+          - medicine
+      - audio: gumaling_ka_agad
+        type: listen
+        answer_tl: Gumaling ka agad
+        extra_words:
+          - salamat
+          - ingat
+      - audio: gumaling_ka_agad
+        audio_text: Gumaling ka agad.
+        type: choice
+        prompt: How do you wish someone a fast recovery?
+        answer: Gumaling ka agad
+        distractors:
+          - Magkasakit ka pa
+          - Huwag kang magpahinga
+          - Lumabas ka na
+      - type: fill_blank
+        sentence: Nagkasakit ako dahil sa ___.
+        translation: I got sick because I stayed up late.
+        answer: pagpupuyat
+        options:
+          - pagpupuyat
+          - pagkain
+          - paglalakad
+      - type: translate
+        prompt_en: Stay home so you don't infect others.
+        answer_tl: Manatili ka sa bahay para hindi ka makahawa.
+        extra_words:
+          - lumabas
+          - gamot
+          - bukas
+      - type: translate
+        prompt_tl: Gumaling na ako pagkatapos ng tatlong araw.
+        answer_en: I got better after three days.
+        extra_words:
+          - worse
+          - week
+          - doctor
+      - audio: nakakahawa_ang_sipon
+        audio_text: Nakakahawa ang sipon.
+        type: choice
+        prompt: "'Nakakahawa ang sipon' means..."
+        answer: Colds are contagious
+        distractors:
+          - Colds are harmless
+          - Colds last a year
+          - Colds need surgery
+  - id: common-illnesses-5-review-06
+    title: Telling someone you're sick - Durable recall
+    xp: 15
+    exercises:
+      - type: match
+        pairs:
+          - tl: makakapasok
+            en: able to come in
+          - tl: sick leave
+            en: sick leave
+          - tl: magpaalam
+            en: to notify
+          - tl: medical certificate
+            en: medical certificate
+      - audio: hindi_ako_makakapasok_may_sakit_ako
+        audio_text: Hindi ako makakapasok, may sakit ako.
+        type: choice
+        prompt: "'Hindi ako makakapasok, may sakit ako' means..."
+        answer: I can't come in, I'm sick
+        distractors:
+          - I'll be late
+          - I'm on my way
+          - I'm feeling much better
+      - type: translate
+        prompt_tl: Balitaan mo ako kung ano ang nangyari sa iyo.
+        answer_en: Let me know how you're doing.
+        accept:
+          - Update me on how you are
+        extra_words:
+          - never
+          - work
+          - medicine
+      - audio: may_sakit_ako_ngayon
+        type: listen
+        answer_tl: May sakit ako ngayon
+        extra_words:
+          - mabuti
+          - bukas
+      - audio: ingat_ka_magpahinga_ka_muna
+        audio_text: Ingat ka, magpahinga ka muna.
+        type: choice
+        prompt: How does a friend answer sympathetically?
+        answer: Ingat ka, magpahinga ka muna
+        distractors:
+          - Pumasok ka pa rin
+          - Wala akong pakialam
+          - Trabaho muna bago kalusugan
+      - type: fill_blank
+        sentence: Kailangan po ba ng ___ para sa leave?
+        translation: Is a medical certificate needed for the leave?
+        answer: medical certificate
+        options:
+          - medical certificate
+          - resibo
+          - pasaporte
+      - type: translate
+        prompt_en: I'll file a sick leave for today.
+        answer_tl: Mag-file ako ng sick leave para ngayon.
+        extra_words:
+          - bukas
+          - trabaho
+          - wala
+      - type: translate
+        prompt_tl: Magpapaalam ako sa boss ko.
+        answer_en: I'll let my boss know.
+        extra_words:
+          - doctor
+          - tomorrow
+          - work

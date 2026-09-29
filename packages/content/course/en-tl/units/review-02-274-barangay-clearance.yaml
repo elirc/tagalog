@@ -1,0 +1,413 @@
+# Generated from 274-barangay-clearance.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: barangay-clearance-review-02
+title: Barangay clearance - Review 2
+section: out-and-about
+description: "Review barangay clearance. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: barangay-clearance-2-review-02
+    title: Asking for a clearance - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Para saan po ang clearance ninyo?
+        answer_en: What is your clearance for?
+        extra_words:
+          - when
+          - where
+          - who
+      - audio: kukuha_po_sana_ako_ng_barangay_clearance
+        audio_text: Kukuha po sana ako ng barangay clearance.
+        type: choice
+        prompt: How do you say you need a barangay clearance?
+        answer: Kukuha po sana ako ng barangay clearance
+        distractors:
+          - Magbabayad po sana ako ng buwis
+          - Magrereklamo po sana ako
+          - Magpapatulong po sana ako sa kapitan
+      - type: match
+        pairs:
+          - tl: clearance
+            en: clearance
+          - tl: sertipiko
+            en: certificate
+          - tl: paninirahan
+            en: residency
+          - tl: layunin
+            en: purpose
+      - type: translate
+        prompt_en: I need it for my scholarship.
+        answer_tl: Kailangan ko po ito para sa scholarship ko.
+        extra_words:
+          - trabaho
+          - bangko
+          - mamaya
+      - audio: kukuha_po_ako_ng_clearance
+        type: listen
+        answer_tl: Kukuha po ako ng clearance
+        extra_words:
+          - sertipiko
+          - layunin
+      - audio: anong_layunin_po
+        audio_text: Anong layunin po?
+        type: choice
+        prompt: "'Anong layunin po?' asks..."
+        answer: What is the purpose?
+        distractors:
+          - What is your name?
+          - Where do you live?
+          - How long have you lived here?
+      - type: fill_blank
+        sentence: Kailangan ko po ng sertipiko ng ___.
+        translation: I need a certificate of residency.
+        answer: paninirahan
+        options:
+          - paninirahan
+          - trabaho
+          - kapanganakan
+      - type: translate
+        prompt_en: It is for a job application.
+        answer_tl: Para po sa aplikasyon sa trabaho.
+        extra_words:
+          - eskwela
+          - bangko
+          - mamaya
+  - id: barangay-clearance-3-review-02
+    title: Proving where you live - Guided recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: May dala po akong ___ bilang patunay.
+        translation: I brought an electricity bill as proof.
+        answer: bayarin sa kuryente
+        options:
+          - bayarin sa kuryente
+          - resibo sa palengke
+          - tiket sa bus
+      - type: translate
+        prompt_en: I have been living here for two years.
+        answer_tl: Dalawang taon na po akong nakatira dito.
+        extra_words:
+          - buwan
+          - bukas
+          - lumipat
+      - audio: taga_rito_po_ba_kayo
+        audio_text: Taga-rito po ba kayo?
+        type: choice
+        prompt: "'Taga-rito po ba kayo?' asks..."
+        answer: Are you a resident here?
+        distractors:
+          - Are you new here?
+          - Are you leaving today?
+          - Are you working here?
+      - type: match
+        pairs:
+          - tl: taga-rito
+            en: from here
+          - tl: nakatira
+            en: living
+          - tl: bayarin sa kuryente
+            en: electricity bill
+          - tl: patunay
+            en: proof
+      - type: translate
+        prompt_en: My address is on this ID.
+        answer_tl: Nasa ID ko po ang address ko.
+        extra_words:
+          - pangalan
+          - bill
+          - mamaya
+      - audio: dalawang_taon_na_po_ako_dito
+        type: listen
+        answer_tl: Dalawang taon na po ako dito
+        extra_words:
+          - nakatira
+          - patunay
+      - audio: sa_pangalan_po_ng_asawa_ko
+        audio_text: Sa pangalan po ng asawa ko.
+        type: choice
+        prompt: "'Sa pangalan po ng asawa ko' means..."
+        answer: It is in my spouse's name
+        distractors:
+          - It is in my own name
+          - It is not yet paid
+          - It is a new account
+      - type: translate
+        prompt_tl: Nasa pangalan po ba ninyo ang bill?
+        answer_en: Is the bill in your name?
+        extra_words:
+          - address
+          - tomorrow
+          - receipt
+  - id: barangay-clearance-4-review-02
+    title: Filling the form - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Mali po ang baybay ng pangalan ko.
+        answer_en: My name is spelled wrong.
+        extra_words:
+          - address
+          - age
+          - missing
+      - type: fill_blank
+        sentence: Pakilagay po ng ___ sa ibaba.
+        translation: Please put your signature at the bottom.
+        answer: pirma
+        options:
+          - pirma
+          - edad
+          - layunin
+      - type: translate
+        prompt_en: How old are you?
+        answer_tl: Ilang taon na po kayo?
+        extra_words:
+          - magkano
+          - saan
+          - kailan
+      - audio: isulat_po_ang_buong_pangalan
+        audio_text: Isulat po ang buong pangalan.
+        type: choice
+        prompt: "'Isulat po ang buong pangalan' means..."
+        answer: Write your full name
+        distractors:
+          - Write your address
+          - Write today's date
+          - Write your purpose
+      - type: match
+        pairs:
+          - tl: punan
+            en: to fill out
+          - tl: buong pangalan
+            en: full name
+          - tl: edad
+            en: age
+          - tl: pirma
+            en: signature
+      - type: translate
+        prompt_en: I do not have a middle name.
+        answer_tl: Wala po akong middle name.
+        extra_words:
+          - apelyido
+          - pangalan
+          - mamaya
+      - audio: isulat_po_ang_buong_pangalan
+        type: listen
+        answer_tl: Isulat po ang buong pangalan
+        extra_words:
+          - pirma
+          - edad
+      - audio: pwede_po_bang_itama_ang_mali
+        audio_text: Pwede po bang itama ang mali?
+        type: choice
+        prompt: How do you ask them to correct a mistake on the form?
+        answer: Pwede po bang itama ang mali?
+        distractors:
+          - Pwede po bang ibalik ang bayad?
+          - Pwede po bang kanselahin?
+          - Pwede po bang bukas na lang?
+  - id: barangay-clearance-5-review-02
+    title: Fee and signature - Guided recall
+    xp: 10
+    exercises:
+      - audio: pwede_po_bang_kagawad_na_lang_ang_pumirma
+        audio_text: Pwede po bang kagawad na lang ang pumirma?
+        type: choice
+        prompt: How do you ask if a councillor can sign instead?
+        answer: Pwede po bang kagawad na lang ang pumirma?
+        distractors:
+          - Pwede po bang bukas na lang ang bayad?
+          - Pwede po bang ibang barangay?
+          - Pwede po bang walang pirma?
+      - type: translate
+        prompt_tl: Wala po ang kapitan, bukas siya babalik.
+        answer_en: The captain is out, he comes back tomorrow.
+        extra_words:
+          - today
+          - never
+          - signed
+      - type: fill_blank
+        sentence: Kulang po ito ng ___ ng barangay.
+        translation: This is missing the barangay seal.
+        answer: sagisag
+        options:
+          - sagisag
+          - pirma
+          - bayad
+      - type: translate
+        prompt_en: How much is the clearance fee?
+        answer_tl: Magkano po ang bayad sa clearance?
+        extra_words:
+          - kailan
+          - saan
+          - sino
+      - audio: pipirmahan_pa_po_ng_kapitan
+        audio_text: Pipirmahan pa po ng kapitan.
+        type: choice
+        prompt: "'Pipirmahan pa po ng kapitan' means..."
+        answer: The captain still has to sign it
+        distractors:
+          - The captain already signed it
+          - The captain is not here today
+          - The captain wants to see you
+      - type: match
+        pairs:
+          - tl: bayad
+            en: fee
+          - tl: selyo
+            en: stamp
+          - tl: pipirmahan
+            en: will be signed
+          - tl: sagisag
+            en: seal
+      - type: translate
+        prompt_en: Here is the fee and the form.
+        answer_tl: Heto po ang bayad at ang form.
+        extra_words:
+          - pirma
+          - resibo
+          - mamaya
+      - audio: pipirmahan_pa_po_ng_kapitan
+        type: listen
+        answer_tl: Pipirmahan pa po ng kapitan
+        extra_words:
+          - sagisag
+          - bayad
+  - id: barangay-clearance-6-review-02
+    title: Getting the paper - Guided recall
+    xp: 10
+    exercises:
+      - audio: handa_na_po_ang_clearance
+        type: listen
+        answer_tl: Handa na po ang clearance
+        extra_words:
+          - kopya
+          - bayad
+      - audio: ingatan_po_ninyo_isang_kopya_lang
+        audio_text: Ingatan po ninyo, isang kopya lang po iyan.
+        type: choice
+        prompt: "'Ingatan po ninyo, isang kopya lang po iyan' means..."
+        answer: Take care of it, that is the only copy
+        distractors:
+          - Keep it dry, it is new paper
+          - Sign it now, it is your copy
+          - Return it later, it is ours
+      - type: fill_blank
+        sentence: Pahingi po ng dagdag na ___.
+        translation: May I have an extra copy.
+        answer: kopya
+        options:
+          - kopya
+          - pirma
+          - selyo
+      - type: translate
+        prompt_tl: Balido po ito hanggang sa isang taon.
+        answer_en: This is valid for one year.
+        extra_words:
+          - month
+          - week
+          - forever
+      - type: match
+        pairs:
+          - tl: handa na
+            en: ready
+          - tl: balido hanggang
+            en: valid until
+          - tl: isang taon
+            en: one year
+          - tl: kopya
+            en: copy
+      - type: translate
+        prompt_en: Is the clearance ready?
+        answer_tl: Handa na po ba ang clearance?
+        extra_words:
+          - bayad
+          - mamaya
+          - saan
+      - audio: sige_po_babalik_ako_pagkatapos_ng_isang_oras
+        audio_text: Sige po, babalik ako pagkatapos ng isang oras.
+        type: choice
+        prompt: "You are told to come back in an hour. Confirm politely:"
+        answer: Sige po, babalik ako pagkatapos ng isang oras
+        distractors:
+          - Bakit po ang tagal ninyo?
+          - Hindi po ako babalik
+          - Ngayon ko po kailangan
+      - type: translate
+        prompt_en: Thank you very much for the help.
+        answer_tl: Maraming salamat po sa tulong.
+        extra_words:
+          - pasensya
+          - bukas
+          - bayad
+  - id: barangay-clearance-1-review-02
+    title: The barangay hall - Guided recall
+    xp: 10
+    exercises:
+      - audio: barangay
+        audio_text: Barangay.
+        type: choice
+        prompt: "'Barangay' is..."
+        answer: The smallest local government unit
+        distractors:
+          - A city district office
+          - A police station
+          - A public market
+      - type: match
+        pairs:
+          - tl: barangay
+            en: barangay
+          - tl: barangay hall
+            en: barangay hall
+          - tl: kapitan
+            en: barangay captain
+          - tl: kagawad
+            en: councillor
+      - type: translate
+        prompt_en: Where is the barangay hall?
+        answer_tl: Saan po ang barangay hall?
+        extra_words:
+          - kapitan
+          - magkano
+          - mamaya
+      - audio: kagawad
+        audio_text: Kagawad.
+        type: choice
+        prompt: "'Kagawad' means..."
+        answer: A barangay councillor
+        distractors:
+          - A barangay driver
+          - A barangay nurse
+          - A barangay teacher
+      - audio: pupunta_po_ako_sa_barangay_hall
+        type: listen
+        answer_tl: Pupunta po ako sa barangay hall
+        extra_words:
+          - kapitan
+          - kagawad
+      - type: fill_blank
+        sentence: Nasa loob po ng hall ang ___.
+        translation: The captain is inside the hall.
+        answer: kapitan
+        options:
+          - kapitan
+          - kartero
+          - guwardiya
+      - type: translate
+        prompt_tl: Pupunta po ako sa barangay hall.
+        answer_en: I am going to the barangay hall.
+        extra_words:
+          - market
+          - tomorrow
+          - mayor
+      - audio: kapitan
+        audio_text: Kapitan.
+        type: choice
+        prompt: "'Kapitan' means..."
+        answer: The barangay captain
+        distractors:
+          - The mayor
+          - The clerk
+          - The guard

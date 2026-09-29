@@ -1,0 +1,409 @@
+# Generated from 155-doctor-visit.yaml. Review pass 4 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: doctor-visit-review-04
+title: Visiting the doctor - Review 4
+section: everyday
+description: "Review visiting the doctor. Recommended interval: one week later."
+tip: Answer from memory before using choices or hints. This mixed retrieval pass changes the exercise order
+  between reviews.
+lessons:
+  - id: doctor-visit-4-review-04
+    title: Tests and checks - Mixed retrieval
+    xp: 15
+    exercises:
+      - audio: kailan_po_ang_resulta
+        type: listen
+        answer_tl: Kailan po ang resulta
+        extra_words:
+          - magkano
+          - doktor
+      - type: choice
+        prompt: How do you ask how much the test costs?
+        answer: Magkano po ang test
+        distractors:
+          - Sino po ang doktor
+          - Saan po ang pila
+          - Kailan po kayo sarado
+      - type: fill_blank
+        sentence: Kukunan po namin kayo ng ___.
+        translation: We'll take a blood sample from you.
+        answer: dugo
+        options:
+          - dugo
+          - gamot
+          - resulta
+      - type: translate
+        prompt_en: Do I have to fast before the test?
+        answer_tl: Kailangan po bang mag-fasting bago ang test?
+        extra_words:
+          - kumain
+          - bukas
+          - wala
+      - type: translate
+        prompt_tl: Kailan po lalabas ang resulta?
+        answer_en: When will the result come out?
+        extra_words:
+          - price
+          - where
+          - doctor
+      - audio: magpapa_blood_test_po_kayo
+        audio_text: Magpapa-blood test po kayo.
+        type: choice
+        prompt: "'Magpapa-blood test po kayo' means..."
+        answer: You'll need to have a blood test
+        distractors:
+          - You need an x-ray
+          - You should rest at home
+          - You need surgery
+      - type: match
+        pairs:
+          - tl: laboratoryo
+            en: laboratory
+          - tl: dugo
+            en: blood
+          - tl: x-ray
+            en: x-ray
+          - tl: resulta
+            en: result
+      - type: translate
+        prompt_tl: Normal naman po ang presyon ninyo.
+        answer_en: Your blood pressure is normal.
+        extra_words:
+          - high
+          - weight
+          - blood
+  - id: doctor-visit-5-review-04
+    title: Instructions - Mixed retrieval
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_tl: Kung lumala, pumunta agad kayo sa ospital.
+        answer_en: If it gets worse, go to the hospital right away.
+        extra_words:
+          - better
+          - clinic
+          - tomorrow
+      - audio: bumalik_po_kayo_sa_susunod_na_linggo
+        type: listen
+        answer_tl: Bumalik po kayo sa susunod na linggo
+        extra_words:
+          - bukas
+          - gamot
+      - audio: ano_po_ang_dapat_kong_iwasan
+        audio_text: Ano po ang dapat kong iwasan?
+        type: choice
+        prompt: How do you ask what to avoid?
+        answer: Ano po ang dapat kong iwasan
+        distractors:
+          - Ano po ang pangalan ninyo
+          - Saan po kayo nakatira
+          - Kailan po kayo bakante
+      - type: fill_blank
+        sentence: ___ po ninyo ang gamot hanggang maubos.
+        translation: Continue the medicine until it's finished.
+        answer: Ituloy
+        options:
+          - Ituloy
+          - Itigil
+          - Itapon
+      - type: translate
+        prompt_en: Drink plenty of water and rest.
+        answer_tl: Uminom po kayo ng maraming tubig at magpahinga.
+        extra_words:
+          - kape
+          - trabaho
+          - gabi
+      - type: translate
+        prompt_tl: Bumalik po kayo sa susunod na linggo.
+        answer_en: Please come back next week.
+        extra_words:
+          - tomorrow
+          - never
+          - month
+      - type: match
+        pairs:
+          - tl: sundin
+            en: to follow
+          - tl: bumalik
+            en: to come back
+          - tl: itigil
+            en: to stop
+          - tl: ituloy
+            en: to continue
+      - audio: magpahinga_po_kayo_ng_tatlong_araw
+        audio_text: Magpahinga po kayo ng tatlong araw.
+        type: choice
+        prompt: "'Magpahinga po kayo ng tatlong araw' means..."
+        answer: Rest for three days
+        distractors:
+          - Return in three days
+          - Take three tablets
+          - Fast for three days
+  - id: doctor-visit-6-review-04
+    title: After the visit - Mixed retrieval
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_tl: Ano ang sabi ng doktor sa iyo?
+        answer_en: What did the doctor tell you?
+        extra_words:
+          - where
+          - medicine
+          - price
+      - type: translate
+        prompt_tl: Salamat sa pagsama mo sa akin sa klinika.
+        answer_en: Thank you for coming with me to the clinic.
+        extra_words:
+          - alone
+          - doctor
+          - medicine
+      - type: choice
+        prompt: How do you say you'll go back for a follow-up?
+        answer: Babalik ako para sa follow-up
+        distractors:
+          - Hindi na ako babalik sa doktor
+          - Nagpatingin na ako noong isang taon
+          - Wala akong sakit kahit kailan
+      - audio: wala_namang_malala
+        type: listen
+        answer_tl: Wala namang malala
+        extra_words:
+          - gamot
+          - doktor
+      - type: match
+        pairs:
+          - tl: malala
+            en: serious
+          - tl: check-up
+            en: check-up
+          - tl: pahinga
+            en: rest
+          - tl: follow-up
+            en: follow-up
+      - type: fill_blank
+        sentence: Binigyan ako ng ___ para sa isang linggo.
+        translation: I was given medicine for a week.
+        answer: gamot
+        options:
+          - gamot
+          - pera
+          - papel
+      - type: translate
+        prompt_en: Nothing serious, I just need rest.
+        answer_tl: Wala namang malala, kailangan ko lang magpahinga.
+        extra_words:
+          - gamot
+          - ospital
+          - bukas
+      - audio: ano_ang_lumabas_sa_check_up_mo
+        audio_text: Ano ang lumabas sa check-up mo?
+        type: choice
+        prompt: A friend asks "Ano ang lumabas sa check-up mo?" She wants to know...
+        answer: What the check-up found
+        distractors:
+          - How much it cost
+          - Which clinic you went to
+          - Who came with you
+  - id: doctor-visit-1-review-04
+    title: Clinic words - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Malapit lang ang klinika sa bahay namin.
+        answer_en: The clinic is near our house.
+        extra_words:
+          - far
+          - hospital
+          - market
+      - audio: nars
+        audio_text: Nars.
+        type: choice
+        prompt: "'Nars' means..."
+        answer: Nurse
+        distractors:
+          - Doctor
+          - Patient
+          - Pharmacist
+      - audio: magpapatingin_ako
+        audio_text: Magpapatingin ako.
+        type: choice
+        prompt: "'Magpapatingin ako' means..."
+        answer: I'm going to see a doctor
+        distractors:
+          - I'm going to buy medicine
+          - I'm going to work
+          - I'm going to rest
+      - type: match
+        pairs:
+          - tl: doktor
+            en: doctor
+          - tl: nars
+            en: nurse
+          - tl: klinika
+            en: clinic
+          - tl: ospital
+            en: hospital
+      - type: translate
+        prompt_en: Which doctor should I see?
+        answer_tl: Sinong doktor po ang dapat kong puntahan?
+        extra_words:
+          - nars
+          - kailan
+          - wala
+      - audio: pasyente
+        audio_text: Pasyente.
+        type: choice
+        prompt: "'Pasyente' means..."
+        answer: Patient
+        distractors:
+          - Visitor
+          - Doctor
+          - Receptionist
+      - audio: magpapatingin_ako_bukas
+        type: listen
+        answer_tl: Magpapatingin ako bukas
+        extra_words:
+          - kahapon
+          - doktor
+      - type: fill_blank
+        sentence: Pupunta ako sa ___ mamayang hapon.
+        translation: I'll go to the clinic this afternoon.
+        answer: klinika
+        options:
+          - klinika
+          - palengke
+          - parlor
+  - id: doctor-visit-2-review-04
+    title: Making an appointment - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Anong ___ po ang bakante?
+        translation: What time is available?
+        answer: oras
+        options:
+          - oras
+          - presyo
+          - gamot
+      - type: translate
+        prompt_en: I'd like to see the doctor this afternoon.
+        answer_tl: Gusto ko pong magpatingin mamayang hapon.
+        extra_words:
+          - bukas
+          - gabi
+          - wala
+      - type: translate
+        prompt_tl: May bakante po ba bukas ng umaga?
+        answer_en: Is there an open slot tomorrow morning?
+        extra_words:
+          - afternoon
+          - price
+          - doctor
+      - audio: puwede_po_bang_magpa_schedule
+        audio_text: Puwede po bang magpa-schedule?
+        type: choice
+        prompt: How do you ask for an appointment?
+        answer: Puwede po bang magpa-schedule
+        distractors:
+          - Magkano po ang gamot
+          - Nasaan po ang banyo
+          - Sarado na po ba kayo
+      - type: match
+        pairs:
+          - tl: schedule
+            en: schedule
+          - tl: bakante
+            en: open slot
+          - tl: pumila
+            en: to queue
+          - tl: numero
+            en: number
+      - type: translate
+        prompt_tl: Dumating po kayo tatlumpung minuto bago ang oras ninyo.
+        answer_en: Please arrive thirty minutes before your time.
+        extra_words:
+          - after
+          - doctor
+          - price
+      - audio: may_bakante_po_ba_bukas
+        type: listen
+        answer_tl: May bakante po ba bukas
+        extra_words:
+          - doktor
+          - oras
+      - audio: pila_po_muna_kayo_sa_labas
+        audio_text: Pila po muna kayo sa labas.
+        type: choice
+        prompt: The receptionist says "Pila po muna kayo sa labas." She means...
+        answer: Please queue outside first
+        distractors:
+          - Please pay first
+          - Please come back tomorrow
+          - The doctor is not in
+  - id: doctor-visit-3-review-04
+    title: Describing symptoms - Mixed retrieval
+    xp: 10
+    exercises:
+      - audio: wala_po_akong_ganang_kumain
+        audio_text: Wala po akong ganang kumain.
+        type: choice
+        prompt: How do you say you have no appetite?
+        answer: Wala po akong ganang kumain
+        distractors:
+          - Gutom na gutom po ako
+          - Marami po akong kinakain
+          - Ayaw ko pong uminom ng tubig
+      - type: fill_blank
+        sentence: ___ po ang sakit kapag gabi.
+        translation: The pain gets worse at night.
+        answer: Lumalala
+        options:
+          - Lumalala
+          - Gumagaling
+          - Nawawala
+      - type: translate
+        prompt_en: It started three days ago.
+        answer_tl: Nagsimula po tatlong araw na ang nakalipas.
+        extra_words:
+          - bukas
+          - isang
+          - wala
+      - type: translate
+        prompt_tl: Masakit po ang tiyan ko mula kahapon.
+        answer_en: My stomach has hurt since yesterday.
+        extra_words:
+          - head
+          - tomorrow
+          - fine
+      - audio: ano_ang_nararamdaman_ninyo
+        audio_text: Ano ang nararamdaman ninyo?
+        type: choice
+        prompt: "'Ano ang nararamdaman ninyo?' asks..."
+        answer: What are you feeling
+        distractors:
+          - Where do you live
+          - How old are you
+          - Who is with you
+      - type: match
+        pairs:
+          - tl: nararamdaman
+            en: what one feels
+          - tl: kailan nagsimula
+            en: when it started
+          - tl: lumalala
+            en: getting worse
+          - tl: gumagaling
+            en: getting better
+      - type: translate
+        prompt_tl: Nag-inom po ako ng gamot pero hindi gumana.
+        answer_en: I took medicine but it didn't work.
+        extra_words:
+          - never
+          - doctor
+          - better
+      - audio: masakit_po_ang_ulo_ko
+        type: listen
+        answer_tl: Masakit po ang ulo ko
+        extra_words:
+          - tiyan
+          - likod

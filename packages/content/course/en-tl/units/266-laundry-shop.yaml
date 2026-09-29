@@ -1,0 +1,270 @@
+id: laundry-shop
+title: At the laundry shop
+section: out-and-about
+description: Drop off laundry by weight, ask when it will be ready, and sort out stains and missing items.
+tip: >-
+  Neighbourhood laundries charge by weight — "Magkano po ang kada kilo?" —
+  and quote turnaround in days: "Bukas po ng hapon" means tomorrow afternoon.
+  "Labhan" is to wash, "plantsahin" is to iron. Say "Huwag pong plantsahin ang
+  mga ito" for anything you do not want pressed.
+lessons:
+  - id: laundry-shop-1
+    title: Laundry words
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: labada, en: laundry }
+          - { tl: labhan, en: to wash }
+          - { tl: plantsahin, en: to iron }
+          - { tl: tuyo, en: dry }
+      - type: choice
+        prompt: "'Labada' means..."
+        answer: Laundry
+        distractors: [Soap, Iron, Dryer]
+        audio: labada
+        audio_text: Labada.
+      - type: choice
+        prompt: "'Plantsahin' means..."
+        answer: To iron
+        distractors: [To fold, To wash, To dry]
+        audio: plantsahin
+        audio_text: Plantsahin.
+      - type: translate
+        prompt_tl: Maglalaba po ako ngayon.
+        answer_en: I am doing laundry today.
+        extra_words: [tomorrow, ironing, buying]
+      - type: fill_blank
+        sentence: "Tuyo na po ba ang mga ___?"
+        translation: "Are the clothes dry already?"
+        answer: damit
+        options: [damit, sabon, plantsa]
+      - type: listen
+        audio: maglalaba_po_ako
+        answer_tl: Maglalaba po ako
+        extra_words: [labada, damit]
+      - type: choice
+        prompt: "'Sabon' means..."
+        answer: Soap
+        distractors: [Bleach, Softener, Basket]
+        audio: sabon
+        audio_text: Sabon.
+      - type: translate
+        prompt_en: Please wash and iron these.
+        answer_tl: Pakilabhan at pakiplantsa po ang mga ito.
+        extra_words: [tuyo, bukas, sabon]
+  - id: laundry-shop-2
+    title: By the kilo
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: kilo, en: kilo }
+          - { tl: timbangin, en: to weigh }
+          - { tl: minimum, en: minimum }
+          - { tl: presyo, en: price }
+      - type: choice
+        prompt: "How do you ask the price per kilo?"
+        answer: Magkano po ang kada kilo?
+        distractors: [Ilan po ang kada kilo?, Kailan po ang kada kilo?, Saan po ang kada kilo?]
+        audio: magkano_po_ang_kada_kilo
+        audio_text: Magkano po ang kada kilo?
+      - type: translate
+        prompt_tl: Timbangin po natin ang labada ninyo.
+        answer_en: Let's weigh your laundry.
+        extra_words: [wash, fold, count]
+      - type: translate
+        prompt_en: Five kilos in total.
+        answer_tl: Limang kilo po lahat.
+        extra_words: [tatlong, presyo, timbang]
+      - type: fill_blank
+        sentence: "Tatlong kilo po ang ___."
+        translation: "The minimum is three kilos."
+        answer: minimum
+        options: [minimum, presyo, kabuuan]
+      - type: choice
+        prompt: "'Otsenta pesos po kada kilo' means..."
+        answer: Eighty pesos per kilo
+        distractors: [Eighty pesos in total, Eight kilos in total, Eighty kilos maximum]
+        audio: otsenta_pesos_po_kada_kilo
+        audio_text: Otsenta pesos po kada kilo.
+      - type: listen
+        audio: pito_at_kalahating_kilo_po
+        answer_tl: Pito at kalahating kilo po
+        extra_words: [limang, timbang]
+      - type: translate
+        prompt_tl: May dagdag bayad po ang mga kumot.
+        answer_en: There is an extra charge for blankets.
+        extra_words: [towels, free, discount]
+  - id: laundry-shop-3
+    title: When will it be ready
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: kunin, en: to pick up }
+          - { tl: handa na, en: ready }
+          - { tl: bukas ng hapon, en: tomorrow afternoon }
+          - { tl: rush, en: express service }
+      - type: choice
+        prompt: "'Kailan ko po pwedeng kunin?' asks..."
+        answer: When can I pick it up?
+        distractors: [How much will it be?, Where should I leave it?, Who will wash it?]
+        audio: kailan_ko_po_pwedeng_kunin
+        audio_text: Kailan ko po pwedeng kunin?
+      - type: translate
+        prompt_en: Is there express service?
+        answer_tl: Meron po bang rush?
+        extra_words: [mura, bukas, kilo]
+      - type: fill_blank
+        sentence: "Handa na po ___."
+        translation: "It will be ready tomorrow afternoon."
+        answer: bukas ng hapon
+        options: [bukas ng hapon, kahapon ng umaga, noong Lunes]
+      - type: translate
+        prompt_tl: Dalawang araw po ang normal na proseso.
+        answer_en: The normal process takes two days.
+        extra_words: [hours, express, weeks]
+      - type: choice
+        prompt: "How do you ask them to rush it for tonight?"
+        answer: Pwede po bang marush para mamayang gabi?
+        distractors: [Pwede po bang bawasan ang bayad?, Pwede po bang bukas na lang?, Pwede po bang huwag plantsahin?]
+        audio: pwede_po_bang_marush_para_mamayang_gabi
+        audio_text: Pwede po bang marush para mamayang gabi?
+      - type: listen
+        audio: handa_na_po_bukas_ng_hapon
+        answer_tl: Handa na po bukas ng hapon
+        extra_words: [rush, kunin]
+      - type: translate
+        prompt_en: I will pick it up on Friday.
+        answer_tl: Kukunin ko po sa Biyernes.
+        extra_words: [Lunes, mamaya, bayad]
+  - id: laundry-shop-4
+    title: Special instructions
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: mantsa, en: stain }
+          - { tl: kumukupas, en: fading }
+          - { tl: malambot, en: soft }
+          - { tl: hiwalay, en: separately }
+      - type: choice
+        prompt: "'May mantsa po dito' means..."
+        answer: There is a stain here
+        distractors: [There is a hole here, There is a button missing, There is a label here]
+        audio: may_mantsa_po_dito
+        audio_text: May mantsa po dito.
+      - type: translate
+        prompt_en: Please wash the whites separately.
+        answer_tl: Pakilabhan po nang hiwalay ang mga puti.
+        extra_words: [itim, plantsa, mamaya]
+      - type: fill_blank
+        sentence: "Huwag po ninyong ___ ang mga ito."
+        translation: "Please do not iron these."
+        answer: plantsahin
+        options: [plantsahin, labhan, tiklupin]
+      - type: translate
+        prompt_tl: Kumukupas po ang kulay ng damit na ito.
+        answer_en: The color of this shirt fades.
+        extra_words: [stain, soft, dry]
+      - type: choice
+        prompt: "How do you ask them to use fabric softener?"
+        answer: Lagyan po ninyo ng fabric conditioner
+        distractors: [Huwag po ninyong lagyan ng sabon, Lagyan po ninyo ng tubig, Huwag po ninyong patuyuin]
+        audio: lagyan_po_ninyo_ng_fabric_conditioner
+        audio_text: Lagyan po ninyo ng fabric conditioner.
+      - type: listen
+        audio: may_mantsa_po_ang_damit_na_ito
+        answer_tl: May mantsa po ang damit na ito
+        extra_words: [kupas, hiwalay]
+      - type: translate
+        prompt_en: Please use cold water.
+        answer_tl: Malamig na tubig po sana.
+        extra_words: [mainit, sabon, plantsa]
+  - id: laundry-shop-5
+    title: Picking it up
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: resibo, en: claim slip }
+          - { tl: bilang, en: count }
+          - { tl: nawawala, en: missing }
+          - { tl: tiklop, en: fold }
+      - type: choice
+        prompt: "'Nasaan po ang resibo ninyo?' asks..."
+        answer: Where is your claim slip?
+        distractors: [Where is your bag?, Where is your payment?, Where do you live?]
+        audio: nasaan_po_ang_resibo_ninyo
+        audio_text: Nasaan po ang resibo ninyo?
+      - type: translate
+        prompt_en: One shirt is missing.
+        answer_tl: Nawawala po ang isang damit.
+        extra_words: [bilang, tiklop, mantsa]
+      - type: fill_blank
+        sentence: "Pakibilang po ulit ang ___ ng damit."
+        translation: "Please count the clothes again."
+        answer: bilang
+        options: [bilang, presyo, tiklop]
+      - type: translate
+        prompt_tl: Nakatiklop na po lahat sa bag.
+        answer_en: Everything is already folded in the bag.
+        extra_words: [ironed, missing, wet]
+      - type: choice
+        prompt: "How do you say something is still damp?"
+        answer: Basa pa po ito
+        distractors: [Tuyo na po ito, Mainit pa po ito, Malinis na po ito]
+        audio: basa_pa_po_ito
+        audio_text: Basa pa po ito.
+      - type: listen
+        audio: nawawala_po_ang_isang_damit
+        answer_tl: Nawawala po ang isang damit
+        extra_words: [bilang, resibo]
+      - type: translate
+        prompt_en: Everything is complete, thank you.
+        answer_tl: Kumpleto po lahat, salamat.
+        extra_words: [kulang, mamaya, bayad]
+  - id: laundry-shop-6
+    title: A week of laundry
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "You are dropping off six kilos and want it by Saturday. Say:"
+        answer: Anim na kilo po, kailangan ko sa Sabado
+        distractors: [Anim na piraso po lang, Wala po akong labada, Bayad na po ako kahapon]
+        audio: anim_na_kilo_po_kailangan_ko_sa_sabado
+        audio_text: Anim na kilo po, kailangan ko sa Sabado.
+      - type: translate
+        prompt_en: I bring my laundry here every week.
+        answer_tl: Dinadala ko po ang labada ko dito kada linggo.
+        extra_words: [buwan, minsan, bumili]
+      - type: match
+        pairs:
+          - { tl: kada linggo, en: every week }
+          - { tl: suki, en: regular customer }
+          - { tl: bayad muna, en: pay first }
+          - { tl: pagkatapos, en: afterwards }
+      - type: translate
+        prompt_tl: Bayad muna po bago kunin.
+        answer_en: Payment first before pick-up.
+        extra_words: [after, free, later]
+      - type: fill_blank
+        sentence: "___ po ako dito kaya may diskwento."
+        translation: "I am a regular here so I get a discount."
+        answer: Suki
+        options: [Suki, Bago, Malayo]
+      - type: choice
+        prompt: "'Text ko na lang po kayo kapag tapos na' means..."
+        answer: I will just text you when it is done
+        distractors: [I will call you tomorrow morning, You can pick it up any time, Please pay when you drop off]
+        audio: text_ko_na_lang_po_kayo_kapag_tapos_na
+        audio_text: Text ko na lang po kayo kapag tapos na.
+      - type: listen
+        audio: bayad_muna_po_bago_kunin
+        answer_tl: Bayad muna po bago kunin
+        extra_words: [suki, resibo]
+      - type: translate
+        prompt_en: See you on Saturday.
+        answer_tl: Kita po tayo sa Sabado.
+        extra_words: [Biyernes, mamaya, bayad]

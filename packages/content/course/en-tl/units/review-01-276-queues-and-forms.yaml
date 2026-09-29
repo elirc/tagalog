@@ -1,0 +1,413 @@
+# Generated from 276-queues-and-forms.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: queues-and-forms-review-01
+title: Queues and forms - Review 1
+section: out-and-about
+description: "Review queues and forms. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: queues-and-forms-1-review-01
+    title: Queue words - Recognition
+    xp: 10
+    exercises:
+      - audio: pumila_po_kayo_doon
+        audio_text: Pumila po kayo doon.
+        type: choice
+        prompt: "'Pumila po kayo doon' means..."
+        answer: Please line up over there
+        distractors:
+          - Please wait outside
+          - Please pay over there
+          - Please come back later
+      - audio: dulo_ng_pila
+        audio_text: Dulo ng pila.
+        type: choice
+        prompt: "'Dulo ng pila' means..."
+        answer: The end of the line
+        distractors:
+          - The front of the line
+          - The middle counter
+          - The exit door
+      - type: translate
+        prompt_tl: Mahaba po ang pila ngayon.
+        answer_en: The line is long today.
+        extra_words:
+          - short
+          - fast
+          - empty
+      - type: fill_blank
+        sentence: Nasa ___ po ako ng pila.
+        translation: I am at the front of the line.
+        answer: unahan
+        options:
+          - unahan
+          - dulo
+          - labas
+      - audio: mahaba_po_ang_pila
+        type: listen
+        answer_tl: Mahaba po ang pila
+        extra_words:
+          - maikli
+          - dulo
+      - audio: ilang_tao_pa_po_sa_unahan
+        audio_text: Ilang tao pa po sa unahan?
+        type: choice
+        prompt: "'Ilang tao pa po sa unahan?' asks..."
+        answer: How many people are still ahead?
+        distractors:
+          - How long is the wait?
+          - How many counters are open?
+          - How much is the fee?
+      - type: translate
+        prompt_en: Where does the line start?
+        answer_tl: Saan po nagsisimula ang pila?
+        extra_words:
+          - natatapos
+          - magkano
+          - mamaya
+      - type: match
+        pairs:
+          - tl: pila
+            en: queue
+          - tl: pumila
+            en: to line up
+          - tl: unahan
+            en: front of the line
+          - tl: dulo
+            en: end of the line
+  - id: queues-and-forms-2-review-01
+    title: Numbers and turns - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: My number is forty-two.
+        answer_tl: Kuwarenta y dos po ang numero ko.
+        extra_words:
+          - trenta
+          - pila
+          - turno
+      - type: fill_blank
+        sentence: Nalaktawan po yata ang ___ ko.
+        translation: I think my turn was skipped.
+        answer: turno
+        options:
+          - turno
+          - bayad
+          - papel
+      - type: translate
+        prompt_tl: Susunod na po kayo pagkatapos nito.
+        answer_en: You are next after this one.
+        extra_words:
+          - last
+          - tomorrow
+          - first
+      - audio: natawag_na_po_ang_numero_ko_kanina
+        audio_text: Natawag na po ang numero ko kanina.
+        type: choice
+        prompt: How do you politely say your number was already called?
+        answer: Natawag na po ang numero ko kanina
+        distractors:
+          - Wala pa po akong numero
+          - Bukas na lang po ako babalik
+          - Mali po ang numero ninyo
+      - audio: kumuha_po_kayo_ng_number
+        type: listen
+        answer_tl: Kumuha po kayo ng number
+        extra_words:
+          - turno
+          - pila
+      - type: translate
+        prompt_en: How long is the wait for my number?
+        answer_tl: Gaano po katagal bago tawagin ang numero ko?
+        extra_words:
+          - magkano
+          - saan
+          - sino
+      - type: match
+        pairs:
+          - tl: priority number
+            en: queue number
+          - tl: tawag
+            en: call
+          - tl: turno
+            en: turn
+          - tl: laktawan
+            en: to skip
+      - audio: kumuha_po_kayo_ng_number
+        audio_text: Kumuha po kayo ng number.
+        type: choice
+        prompt: "'Kumuha po kayo ng number' means..."
+        answer: Take a queue number
+        distractors:
+          - Give me your number
+          - Call this number
+          - Write your number here
+  - id: queues-and-forms-3-review-01
+    title: Priority lanes - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: May prayoridad po ang mga ___.
+        translation: Pregnant women have priority.
+        answer: buntis
+        options:
+          - buntis
+          - bata
+          - guwardiya
+      - type: translate
+        prompt_tl: Sa kanang pila po ang may kapansanan.
+        answer_en: The lane on the right is for people with disabilities.
+        extra_words:
+          - left
+          - closed
+          - first
+      - audio: pwede_po_ba_akong_sa_priority_lane
+        audio_text: Pwede po ba akong sa priority lane?
+        type: choice
+        prompt: How do you ask if you can use the priority lane?
+        answer: Pwede po ba akong sa priority lane?
+        distractors:
+          - Magkano po ang priority lane?
+          - Sarado po ba ang priority lane?
+          - Sino po ang priority lane?
+      - audio: priority_lane_po_ito
+        type: listen
+        answer_tl: Priority lane po ito
+        extra_words:
+          - buntis
+          - senior
+      - type: translate
+        prompt_en: I am accompanying a senior citizen.
+        answer_tl: Kasama ko po ang isang senior citizen.
+        extra_words:
+          - buntis
+          - bata
+          - mamaya
+      - type: match
+        pairs:
+          - tl: senior citizen
+            en: senior citizen
+          - tl: buntis
+            en: pregnant woman
+          - tl: may kapansanan
+            en: person with a disability
+          - tl: prayoridad
+            en: priority
+      - audio: priority_lane_po_ito
+        audio_text: Priority lane po ito.
+        type: choice
+        prompt: "'Priority lane po ito' means..."
+        answer: This is the priority lane
+        distractors:
+          - This lane is closed
+          - This lane is for payments
+          - This lane is faster today
+      - type: translate
+        prompt_en: My mother is a senior citizen.
+        answer_tl: Senior citizen po ang nanay ko.
+        extra_words:
+          - buntis
+          - bata
+          - mamaya
+  - id: queues-and-forms-4-review-01
+    title: Filling forms - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Bolpen lang po, bawal ang lapis.
+        answer_en: Ballpen only, pencils are not allowed.
+        extra_words:
+          - blue
+          - paper
+          - signature
+      - audio: pahingi_po_ng_bagong_form
+        audio_text: Pahingi po ng bagong form, namali po ako.
+        type: choice
+        prompt: How do you ask for another form because you made a mistake?
+        answer: Pahingi po ng bagong form, namali po ako
+        distractors:
+          - Pahingi po ng bagong numero
+          - Pahingi po ng bagong resibo
+          - Pahingi po ng bagong bolpen
+      - audio: isulat_po_sa_malaking_letra
+        type: listen
+        answer_tl: Isulat po sa malaking letra
+        extra_words:
+          - blangko
+          - punan
+      - type: translate
+        prompt_en: Which part do I sign?
+        answer_tl: Saang bahagi po ako pipirma?
+        extra_words:
+          - magkano
+          - kailan
+          - sino
+      - type: match
+        pairs:
+          - tl: form
+            en: form
+          - tl: punan
+            en: to fill in
+          - tl: blangko
+            en: blank
+          - tl: malaking letra
+            en: capital letters
+      - audio: isulat_po_sa_malaking_letra
+        audio_text: Isulat po sa malaking letra.
+        type: choice
+        prompt: "'Isulat po sa malaking letra' means..."
+        answer: Write in capital letters
+        distractors:
+          - Write in blue ink
+          - Write on the back
+          - Write your name only
+      - type: translate
+        prompt_en: Leave this part blank.
+        answer_tl: Iwan pong blangko ang bahaging ito.
+        extra_words:
+          - punan
+          - pirmahan
+          - mamaya
+      - type: fill_blank
+        sentence: ___ po ninyo ang lahat ng kahon.
+        translation: Please fill in all the boxes.
+        answer: Punan
+        options:
+          - Punan
+          - Iwan
+          - Gupitin
+  - id: queues-and-forms-5-review-01
+    title: Keeping your place - Recognition
+    xp: 10
+    exercises:
+      - audio: nauna_po_siya_sa_akin
+        audio_text: Nauna po siya sa akin.
+        type: choice
+        prompt: "'Nauna po siya sa akin' means..."
+        answer: She was here before me
+        distractors:
+          - She came after me
+          - She is with me
+          - She left the line
+      - audio: may_pila_po_kami_dito
+        type: listen
+        answer_tl: May pila po kami dito
+        extra_words:
+          - singit
+          - bantayan
+      - type: translate
+        prompt_en: I have been waiting for an hour.
+        answer_tl: Isang oras na po akong naghihintay.
+        extra_words:
+          - minuto
+          - bukas
+          - pila
+      - type: match
+        pairs:
+          - tl: singit
+            en: to cut in line
+          - tl: bantayan
+            en: to watch over
+          - tl: sandali lang
+            en: just a moment
+          - tl: babalik agad
+            en: back right away
+      - audio: may_pila_po_kami_dito
+        audio_text: May pila po kami dito.
+        type: choice
+        prompt: "Someone cuts in front of you. Say:"
+        answer: May pila po kami dito
+        distractors:
+          - Wala pong pila dito
+          - Sarado na po ang pila
+          - Ako po ang huli
+      - type: translate
+        prompt_en: Can you hold my place?
+        answer_tl: Pwede po bang bantayan ang pwesto ko?
+        extra_words:
+          - numero
+          - mamaya
+          - bayad
+      - type: fill_blank
+        sentence: ___ lang po ako, babalik agad.
+        translation: Just a moment, I will be right back.
+        answer: Sandali
+        options:
+          - Sandali
+          - Tapos
+          - Bukas
+      - type: translate
+        prompt_tl: Huwag po kayong sisingit sa pila.
+        answer_en: Please do not cut in line.
+        extra_words:
+          - leave
+          - wait
+          - return
+  - id: queues-and-forms-6-review-01
+    title: A morning of queueing - Recognition
+    xp: 10
+    exercises:
+      - audio: mali_po_ang_pinilahan_ko
+        type: listen
+        answer_tl: Mali po ang pinilahan ko
+        extra_words:
+          - tama
+          - ulit
+      - type: translate
+        prompt_en: Thank you for waiting with me.
+        answer_tl: Salamat po sa pagsama sa akin sa pila.
+        extra_words:
+          - bayad
+          - bukas
+          - mamaya
+      - audio: saan_po_ako_dapat_pumila
+        audio_text: Saan po ako dapat pumila?
+        type: choice
+        prompt: "You reach the counter and are told you are in the wrong line. Ask:"
+        answer: Saan po ako dapat pumila?
+        distractors:
+          - Magkano po ang bayad dito?
+          - Sino po ang kasunod ko?
+          - Bakit po sarado kayo?
+      - type: translate
+        prompt_en: I lined up in the wrong line.
+        answer_tl: Mali po ang pinilahan ko.
+        extra_words:
+          - tama
+          - bukas
+          - bayad
+      - type: match
+        pairs:
+          - tl: mali
+            en: wrong
+          - tl: tama
+            en: correct
+          - tl: ulit
+            en: again
+          - tl: tapos na
+            en: finished
+      - type: translate
+        prompt_tl: Kailangan ko pong pumila ulit.
+        answer_en: I have to line up again.
+        extra_words:
+          - tomorrow
+          - never
+          - pay
+      - type: fill_blank
+        sentence: ___ na po ako, salamat sa pasensya.
+        translation: I am finished, thank you for your patience.
+        answer: Tapos
+        options:
+          - Tapos
+          - Mali
+          - Bago
+      - audio: isang_counter_na_lang_po_ang_bukas
+        audio_text: Isang counter na lang po ang bukas.
+        type: choice
+        prompt: "'Isang counter na lang po ang bukas' means..."
+        answer: Only one counter is open
+        distractors:
+          - Only one form is needed
+          - Only one person may enter
+          - Only one hour is left

@@ -1,0 +1,419 @@
+# Generated from 434-adjectives-with-ma.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: adjectives-with-ma-review-01
+title: Adjectives with ma- - Review 1
+section: grammar-core
+description: "Review adjectives with ma-. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: adjectives-with-ma-1-review-01
+    title: Root plus ma- - Recognition
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: What does the prefix ma- add to a root?
+        answer: The sense of having that quality
+        distractors:
+          - Past tense
+          - Plural
+          - A question
+      - audio: mabait_ang_guro_namin
+        type: translate
+        prompt_tl: Mabait ang guro namin.
+        answer_en: Our teacher is kind.
+        extra_words:
+          - strict
+          - student
+          - tired
+      - type: fill_blank
+        sentence: ___ ang bahay nila.
+        translation: Their house is beautiful.
+        answer: Maganda
+        options:
+          - Maganda
+          - Ganda
+          - Pinakaganda
+      - type: translate
+        prompt_en: The room is clean.
+        answer_tl: Malinis ang kuwarto.
+        extra_words:
+          - madumi
+          - bahay
+          - siya
+      - audio: mabait_ang_guro_namin
+        type: listen
+        answer_tl: Mabait ang guro namin
+        extra_words:
+          - mahigpit
+          - bata
+      - hint: '"Pagod" is a bare root used as an adjective on its own.'
+        type: choice
+        prompt: Which of these is NOT a ma- adjective?
+        answer: pagod
+        distractors:
+          - mabilis
+          - malinis
+          - matamis
+      - type: fill_blank
+        sentence: ___ ang tubig sa balon.
+        translation: The water in the well is cold.
+        answer: Malamig
+        options:
+          - Malamig
+          - Lamig
+          - Napakalamig
+      - type: match
+        pairs:
+          - tl: ganda
+            en: beauty
+          - tl: maganda
+            en: beautiful
+          - tl: bait
+            en: kindness
+          - tl: mabait
+            en: kind
+  - id: adjectives-with-ma-2-review-01
+    title: Common ma- words - Recognition
+    xp: 10
+    exercises:
+      - audio: masipag_na_estudyante_si_ana
+        type: translate
+        prompt_tl: Masipag na estudyante si Ana.
+        answer_en: Ana is a hardworking student.
+        extra_words:
+          - lazy
+          - teacher
+          - tired
+      - type: fill_blank
+        sentence: ___ ang kalye tuwing gabi.
+        translation: The street is noisy at night.
+        answer: Maingay
+        options:
+          - Maingay
+          - Matahimik
+          - Malinis
+      - type: translate
+        prompt_en: The mango is very sweet.
+        answer_tl: Napakatamis ng mangga.
+        accept:
+          - Sobrang tamis ng mangga
+        extra_words:
+          - maasim
+          - bahay
+          - ang
+        grading:
+          ng_nang: true
+      - audio: masipag_na_estudyante_si_ana
+        type: listen
+        answer_tl: Masipag na estudyante si Ana
+        extra_words:
+          - tamad
+          - guro
+      - type: choice
+        prompt: The opposite of 'masipag' is...
+        answer: tamad
+        distractors:
+          - matalino
+          - malinis
+          - mabilis
+      - type: fill_blank
+        sentence: ___ ang bata kaya mabilis siyang natuto.
+        translation: The child is smart so he learned quickly.
+        answer: Matalino
+        options:
+          - Matalino
+          - Matamis
+          - Malamig
+      - type: match
+        pairs:
+          - tl: masipag
+            en: hardworking
+          - tl: matamis
+            en: sweet
+          - tl: maingay
+            en: noisy
+          - tl: matalino
+            en: smart
+      - audio: matao_ang_palengke_tuwing_sabado
+        audio_text: Matao ang palengke tuwing Sabado.
+        type: choice
+        prompt: "'Matao ang palengke tuwing Sabado' means the market is..."
+        answer: Crowded
+        distractors:
+          - Empty
+          - Cheap
+          - Closed
+  - id: adjectives-with-ma-3-review-01
+    title: The linker -ng and na - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Bumili ako ng bago___ sapatos.
+        translation: I bought new shoes.
+        answer: ng
+        options:
+          - ng
+          - na
+          - ay
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: She is a hardworking nurse.
+        answer_tl: Masipag na nars siya.
+        accept:
+          - Siya ay masipag na nars
+        extra_words:
+          - guro
+          - bahay
+          - tamad
+      - audio: may_malinis_na_tubig_dito
+        type: listen
+        answer_tl: May malinis na tubig dito
+        extra_words:
+          - madumi
+          - pagkain
+      - hint: Either order works as long as the linker sits between the two words.
+        type: choice
+        prompt: Which order is also correct for 'magandang bahay'?
+        answer: bahay na maganda
+        distractors:
+          - bahay maganda
+          - maganda bahay
+          - bahay ang maganda
+      - type: fill_blank
+        sentence: Gusto ko ng mainit ___ kape.
+        translation: I want hot coffee.
+        answer: na
+        options:
+          - na
+          - ng
+          - ay
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: Why is it 'magandang bahay' but 'mabait na guro'?
+        answer: -ng follows a vowel, na follows a consonant
+        distractors:
+          - -ng is plural
+          - na is past tense
+          - It is random
+      - type: match
+        pairs:
+          - tl: magandang umaga
+            en: beautiful morning
+          - tl: mabait na tao
+            en: kind person
+          - tl: malinis na tubig
+            en: clean water
+          - tl: mabilis na sagot
+            en: quick answer
+      - audio: may_malinis_na_tubig_dito
+        type: translate
+        prompt_tl: May malinis na tubig dito.
+        answer_en: There is clean water here.
+        extra_words:
+          - dirty
+          - food
+          - there
+  - id: adjectives-with-ma-4-review-01
+    title: Describing people and places - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: The old man is very kind.
+        answer_tl: Napakabait ng matandang lalaki.
+        extra_words:
+          - ang
+          - bata
+          - mahigpit
+        grading:
+          ng_nang: true
+      - audio: matangkad_at_mapayat_ang_kapatid_ko
+        type: listen
+        answer_tl: Matangkad at mapayat ang kapatid ko
+        extra_words:
+          - maliit
+          - mabait
+      - type: choice
+        prompt: How do you say 'a friendly neighbour'?
+        answer: mabait na kapitbahay
+        distractors:
+          - kapitbahay mabait
+          - mabaitng kapitbahay
+          - ang mabait kapitbahay
+      - type: fill_blank
+        sentence: Mahangin sa ___ kaya malamig doon.
+        translation: It is windy at the beach so it is cold there.
+        answer: dagat
+        options:
+          - dagat
+          - kusina
+          - opisina
+      - type: match
+        pairs:
+          - tl: matangkad
+            en: tall
+          - tl: mataba
+            en: heavy-set
+          - tl: mapayat
+            en: slim
+          - tl: maputi
+            en: fair-skinned
+      - type: choice
+        prompt: Which describes a place, not a person?
+        answer: matao
+        distractors:
+          - matangkad
+          - mapayat
+          - mabait
+      - audio: matangkad_at_mapayat_ang_kapatid_ko
+        type: translate
+        prompt_tl: Matangkad at mapayat ang kapatid ko.
+        answer_en: My sibling is tall and slim.
+        extra_words:
+          - short
+          - kind
+          - teacher
+      - type: fill_blank
+        sentence: ___ ang probinsya kaya masarap matulog doon.
+        translation: The countryside is quiet so it is nice to sleep there.
+        answer: Matahimik
+        options:
+          - Matahimik
+          - Maingay
+          - Matao
+  - id: adjectives-with-ma-5-review-01
+    title: Mixed practice - Recognition
+    xp: 10
+    exercises:
+      - audio: mabigat_ang_bag_ko_kaya_masakit_ang_balikat_ko
+        type: listen
+        answer_tl: Mabigat ang bag ko kaya masakit ang balikat ko
+        extra_words:
+          - magaan
+          - ulo
+      - type: choice
+        prompt: "'Masakit ang ulo ko' means..."
+        answer: I have a headache
+        distractors:
+          - My head is heavy
+          - I am sleepy
+          - My head is clean
+      - type: fill_blank
+        sentence: Malinis at ___ ang bagong kuwarto.
+        translation: The new room is clean and bright.
+        answer: maliwanag
+        options:
+          - maliwanag
+          - madilim
+          - madumi
+      - type: match
+        pairs:
+          - tl: mahaba
+            en: long
+          - tl: maikli
+            en: short
+          - tl: mabigat
+            en: heavy
+          - tl: magaan
+            en: light
+      - type: choice
+        prompt: Pick the well-formed phrase.
+        answer: mahabang pila
+        distractors:
+          - mahaba pila
+          - mahabana pila
+          - pila mahaba
+      - audio: mabigat_ang_bag_ko_kaya_masakit_ang_balikat_ko
+        type: translate
+        prompt_tl: Mabigat ang bag ko kaya masakit ang balikat ko.
+        answer_en: My bag is heavy so my shoulder hurts.
+        extra_words:
+          - light
+          - head
+          - tomorrow
+      - type: fill_blank
+        sentence: Maikli lang ang ___ kaya mabilis kaming nakarating.
+        translation: The trip was short so we got there quickly.
+        answer: biyahe
+        options:
+          - biyahe
+          - bahay
+          - tubig
+      - type: translate
+        prompt_en: The light bag is easier to carry.
+        answer_tl: Mas madaling dalhin ang magaan na bag.
+        extra_words:
+          - mabigat
+          - bahay
+          - siya
+  - id: adjectives-with-ma-6-review-01
+    title: Describing in conversation - Recognition
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: How would you describe a restaurant you liked?
+        answer: Masarap ang pagkain at mabilis ang serbisyo.
+        distractors:
+          - Masarap ang pagkain at mabagal ang gutom.
+          - Mahal ang pagkain kaya wala ako.
+          - Pagkain masarap serbisyo mabilis ang.
+      - type: fill_blank
+        sentence: Napaka___ ng mga tao dito sa probinsya.
+        translation: The people here in the province are so kind.
+        answer: bait
+        options:
+          - bait
+          - mabait
+          - pinakabait
+      - audio: malinis_at_maluwag_pero_medyo_malayo
+        audio_text: Malinis at maluwag, pero medyo malayo.
+        type: choice
+        prompt: Someone asks 'Kumusta ang bagong opisina?' Which answer describes it?
+        answer: Malinis at maluwag, pero medyo malayo.
+        distractors:
+          - Oo, opisina.
+          - Wala akong opisina.
+          - Mamaya na lang.
+      - type: translate
+        prompt_en: My new neighbour is kind and quiet.
+        answer_tl: Mabait at tahimik ang bago kong kapitbahay.
+        extra_words:
+          - maingay
+          - bahay
+          - bukas
+      - type: match
+        pairs:
+          - tl: Ano'ng itsura niya?
+            en: What does she look like?
+          - tl: Matangkad siya.
+            en: She is tall.
+          - tl: Kumusta ang lugar?
+            en: How is the place?
+          - tl: Maluwag at malinis.
+            en: Spacious and clean.
+      - audio: maluwag_ang_bahay_pero_medyo_madilim
+        type: translate
+        prompt_tl: Maluwag ang bahay pero medyo madilim.
+        answer_en: The house is spacious but a bit dark.
+        extra_words:
+          - bright
+          - small
+          - expensive
+      - type: fill_blank
+        sentence: Mabait ___ tao ang bagong boss namin.
+        translation: Our new boss is a kind person.
+        answer: na
+        options:
+          - na
+          - ng
+          - ay
+        grading:
+          ng_nang: true
+      - audio: maluwag_ang_bahay_pero_medyo_madilim
+        type: listen
+        answer_tl: Maluwag ang bahay pero medyo madilim
+        extra_words:
+          - maliwanag
+          - maliit

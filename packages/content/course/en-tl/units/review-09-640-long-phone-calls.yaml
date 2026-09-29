@@ -1,0 +1,429 @@
+# Generated from 640-long-phone-calls.yaml. Review pass 9 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: long-phone-calls-review-09
+title: Long phone calls - Review 9
+section: fluency
+description: "Review long phone calls. Recommended interval: at the mastery checkpoint."
+tip: Answer from memory before using choices or hints. This mastery check pass changes the exercise order
+  between reviews.
+lessons:
+  - id: long-phone-calls-2-review-09
+    title: Problema sa signal - Mastery check
+    xp: 10
+    exercises:
+      - audio: sandali_lalabas_ako_para_gumanda_ang_signal
+        type: translate
+        prompt_tl: Sandali, lalabas ako para gumanda ang signal.
+        answer_en: Hold on, I'll step outside so the signal improves.
+        accept:
+          - Wait, let me go outside for better signal
+        extra_words:
+          - inside, cheaper, tomorrow
+      - type: fill_blank
+        sentence: ___ tayo kanina, pasensiya na.
+        translation: We got disconnected earlier, sorry about that.
+        answer: Nadiskonek
+        options:
+          - Nadiskonek
+          - Nakatulog
+          - Nagutom
+      - type: translate
+        prompt_en: I'll call you back in five minutes.
+        answer_tl: Tatawagan kita ulit pagkatapos ng limang minuto.
+        extra_words:
+          - kahapon, ayoko, mahal
+      - audio: putol_putol_ka_pakiulit_nga
+        type: listen
+        answer_tl: Putol-putol ka, pakiulit nga
+        accept:
+          - Putol putol ka pakiulit nga
+        extra_words:
+          - signal, nadiskonek
+        grading:
+          hyphens: true
+      - audio: nagla_lag_ka
+        audio_text: Nagla-lag ka.
+        type: choice
+        prompt: "'Nagla-lag ka' complains that..."
+        answer: The audio or video is lagging
+        distractors:
+          - They're speaking too fast
+          - They're too quiet
+          - They hung up
+      - audio: mahina_ang_signal_dito_sa_loob_ng_bahay
+        type: fill_blank
+        sentence: Mahina ang ___ dito sa loob ng bahay.
+        translation: The signal is weak here inside the house.
+        answer: signal
+        options:
+          - signal
+          - sabaw
+          - sapatos
+      - audio: putol_putol_ka_pakiulit_nga
+        audio_text: Putol-putol ka, pakiulit nga.
+        type: choice
+        prompt: The other person is breaking up. What do you actually say?
+        answer: Putol-putol ka, pakiulit nga.
+        distractors:
+          - Ang lakas ng boses mo.
+          - Naiintindihan kita nang malinaw.
+          - Tapusin na natin.
+      - type: match
+        pairs:
+          - tl: putol-putol
+            en: breaking up
+          - tl: mahina ang signal
+            en: weak signal
+          - tl: nadiskonek
+            en: got disconnected
+          - tl: tawagan kita ulit
+            en: I'll call you back
+  - id: long-phone-calls-1-review-09
+    title: Pagbubukas ng tawag - Mastery check
+    xp: 10
+    exercises:
+      - audio: uy_kumusta_may_oras_ka_ba_o_tawagan
+        audio_text: Uy, kumusta! May oras ka ba o tawagan na lang kita mamaya?
+        type: choice
+        prompt: Which opener respects that the other person might be busy?
+        answer: Uy, kumusta! May oras ka ba o tawagan na lang kita mamaya?
+        distractors:
+          - Uy, makinig ka nga.
+          - Bakit ang tagal mong sumagot?
+          - Wala akong pakialam kung abala ka.
+      - audio: matagal_na_tayong_hindi_nag_uusap
+        type: translate
+        prompt_tl: Matagal na tayong hindi nag-uusap, kaya tinawagan na kita.
+        answer_en: We haven't talked in a long time, so I gave you a call.
+        accept:
+          - It's been ages since we talked, so I rang you
+        extra_words:
+          - yesterday, cheaper, refused
+      - type: fill_blank
+        sentence: ___ ka ba ngayon, o pwede tayong mag-usap?
+        translation: Are you busy right now, or can we talk?
+        answer: Abala
+        options:
+          - Abala
+          - Gutom
+          - Malungkot
+      - type: translate
+        prompt_en: I've been meaning to call you for weeks.
+        answer_tl: Matagal ko na sanang balak tawagan ka.
+        extra_words:
+          - bukas, ayoko, mahal
+      - audio: uy_kumusta_may_oras_ka_ba
+        type: listen
+        answer_tl: Uy, kumusta! May oras ka ba
+        accept:
+          - Uy kumusta May oras ka ba
+        extra_words:
+          - abala, mamaya
+      - audio: kumusta_ang_katawan_mo
+        audio_text: Kumusta ang katawan mo?
+        type: choice
+        prompt: "'Kumusta ang katawan mo?' is asking about..."
+        answer: Their health
+        distractors:
+          - Their weight
+          - Their clothes
+          - Their exercise plan
+      - audio: naririnig_mo_ba_ako_nang_maayos
+        type: fill_blank
+        sentence: ___ mo ba ako nang maayos? Medyo mahina ang signal.
+        translation: Can you hear me properly? The signal is a bit weak.
+        answer: Naririnig
+        options:
+          - Naririnig
+          - Nakikita
+          - Nakakain
+      - type: match
+        pairs:
+          - tl: kumusta ka na
+            en: how have you been
+          - tl: matagal na tayong hindi nag-usap
+            en: it's been a while
+          - tl: abala ka ba
+            en: are you busy
+          - tl: nakakatanggap ka ba
+            en: can you hear me
+  - id: long-phone-calls-6-review-09
+    title: Mahabang paalam - Mastery check
+    xp: 10
+    exercises:
+      - audio: mahaba_ang_paalam_sa_telepono
+        audio_text: Mahaba ang paalam sa telepono.
+        type: choice
+        prompt: Why do Filipino goodbyes on the phone take several turns?
+        answer: Ending abruptly can feel cold
+        distractors:
+          - The line is always bad
+          - It's a grammar rule
+          - Calls are billed by the turn
+      - audio: sige_sige_ibababa_ko_na_ingat_ka
+        type: fill_blank
+        sentence: ___, sige, ibababa ko na — ingat ka.
+        translation: Alright then, I'll hang up now — take care.
+        answer: Sige
+        options:
+          - Sige
+          - Teka
+          - Bakit
+      - audio: sige_baka_abala_ka_pa
+        audio_text: Sige, baka abala ka pa — pero salamat sa mahabang kuwentuhan.
+        type: choice
+        prompt: Which line starts winding down the call without cutting it short?
+        answer: Sige, baka abala ka pa — pero salamat sa mahabang kuwentuhan.
+        distractors:
+          - Bye.
+          - Tapos na, ibababa ko na.
+          - Nakakapagod ka nang kausap.
+      - type: match
+        pairs:
+          - tl: sige, sige
+            en: alright then
+          - tl: mag-ingat ka
+            en: take care
+          - tl: tawag ka ulit ha
+            en: call again, okay
+          - tl: mahal ka namin
+            en: we love you
+      - audio: mag_ingat_ka_lagi_diyan_at_huwag_mong
+        type: translate
+        prompt_tl: Mag-ingat ka lagi diyan, at huwag mong kakalimutang kumain.
+        answer_en: Always take care there, and don't forget to eat.
+        accept:
+          - Look after yourself there, and remember to eat
+        extra_words:
+          - never, cheaper, angry
+      - type: fill_blank
+        sentence: ___ ka ulit ha, kahit sandali lang.
+        translation: Call again, okay, even just briefly.
+        answer: Tawag
+        options:
+          - Tawag
+          - Tulog
+          - Takbo
+      - type: translate
+        prompt_en: We love you, say hello to everyone there.
+        answer_tl: Mahal ka namin, pakikumusta na lang sa lahat diyan.
+        extra_words:
+          - galit, bukas, mura
+      - audio: mag_ingat_ka_lagi_diyan
+        type: listen
+        answer_tl: Mag-ingat ka lagi diyan
+        accept:
+          - Mag ingat ka lagi diyan
+        extra_words:
+          - tawag, kumain
+        grading:
+          hyphens: true
+  - id: long-phone-calls-5-review-09
+    title: Mabibigat na usapan - Mastery check
+    xp: 10
+    exercises:
+      - audio: nakikiramay_ako_nandito_lang_ako
+        type: listen
+        answer_tl: Nakikiramay ako. Nandito lang ako
+        accept:
+          - Nakikiramay ako Nandito lang ako
+        extra_words:
+          - bahala, kausap
+      - audio: ilabas_mo_lang
+        audio_text: Ilabas mo lang.
+        type: choice
+        prompt: "'Ilabas mo lang' said gently means..."
+        answer: Let it out, talk about it
+        distractors:
+          - Go outside
+          - Take it away
+          - Spend it
+      - audio: huwag_kang_mag_alala_kakayanin_natin_ito
+        type: fill_blank
+        sentence: Huwag kang ___, kakayanin natin ito nang magkasama.
+        translation: Don't worry, we'll get through this together.
+        answer: mag-alala
+        options:
+          - mag-alala
+          - matulog
+          - magluto
+        grading:
+          hyphens: true
+      - type: match
+        pairs:
+          - tl: may sasabihin sana ako
+            en: there's something I want to say
+          - tl: huwag kang mag-alala
+            en: don't worry
+          - tl: nakakabahala
+            en: worrying
+          - tl: nandito lang ako
+            en: I'm here for you
+      - audio: may_sasabihin_sana_ako_pero_huwag_kang_mag_alala
+        type: translate
+        prompt_tl: May sasabihin sana ako, pero huwag kang mag-alala, ayos naman kami.
+        answer_en: There's something I want to tell you, but don't worry, we're okay.
+        accept:
+          - I have something to say, but don't be alarmed, we're fine
+        extra_words:
+          - terrible, cheaper, refused
+      - audio: nakikiramay_ako_nandito_lang_ako_kung_kailangan_mo
+        audio_text: Nakikiramay ako. Nandito lang ako kung kailangan mo ng kausap.
+        type: choice
+        prompt: Someone shares bad news on the call. Which reply is right?
+        answer: Nakikiramay ako. Nandito lang ako kung kailangan mo ng kausap.
+        distractors:
+          - Ganoon talaga ang buhay, move on ka na.
+          - Sabi ko na nga ba.
+          - Pag-usapan na lang natin ang iba.
+      - type: fill_blank
+        sentence: Medyo ___ ang balita, kaya gusto kong marinig ang boses mo.
+        translation: The news is a bit worrying, so I wanted to hear your voice.
+        answer: nakakabahala
+        options:
+          - nakakabahala
+          - nakakatuwa
+          - nakakabusog
+      - type: translate
+        prompt_en: Take your time, I'm not in a hurry.
+        answer_tl: Dahan-dahan lang, hindi naman ako nagmamadali.
+        extra_words:
+          - bilis, bukas, mahal
+        grading:
+          hyphens: true
+  - id: long-phone-calls-4-review-09
+    title: Paglipat ng usapan - Mastery check
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: By the way, did you get the money I sent?
+        answer_tl: Nga pala, natanggap mo ba ang perang ipinadala ko?
+        extra_words:
+          - ayoko, bukas, malaki
+      - audio: bago_ko_makalimutan_kailangan_mo_palang_pumirma
+        type: listen
+        answer_tl: Bago ko makalimutan, kailangan mo palang pumirma
+        accept:
+          - Bago ko makalimutan kailangan mo palang pumirma
+        extra_words:
+          - teka, balik
+      - audio: balik_tayo_doon_mamaya
+        audio_text: Balik tayo doon mamaya.
+        type: choice
+        prompt: "'Balik tayo doon mamaya' promises to..."
+        answer: Return to that topic later
+        distractors:
+          - Go back home later
+          - Hang up now
+          - Change the plan
+      - audio: nga_pala_kumusta_na_ang_trabaho_mo
+        type: fill_blank
+        sentence: ___ pala, kumusta na ang trabaho mo?
+        translation: By the way, how's your job going?
+        answer: Nga
+        options:
+          - Nga
+          - Kaya
+          - Dahil
+      - audio: nga_pala_may_itatanong_sana_ako
+        audio_text: Nga pala, may itatanong sana ako tungkol sa bahay.
+        type: choice
+        prompt: Which line changes the subject without being abrupt?
+        answer: Nga pala, may itatanong sana ako tungkol sa bahay.
+        distractors:
+          - Tama na iyan.
+          - Ayoko na sa usapang iyan.
+          - Bakit ka pa nagkukuwento?
+      - type: match
+        pairs:
+          - tl: nga pala
+            en: by the way
+          - tl: bago ko makalimutan
+            en: before I forget
+          - tl: balik tayo doon
+            en: let's go back to that
+          - tl: teka nga
+            en: hold on a second
+      - audio: bago_ko_makalimutan_kailangan_mo_palang_pumirma_ng
+        type: translate
+        prompt_tl: Bago ko makalimutan, kailangan mo palang pumirma ng papel.
+        answer_en: Before I forget, you need to sign a document.
+        accept:
+          - While I remember, you have to sign a paper
+        extra_words:
+          - never, cheaper, tomorrow
+      - type: fill_blank
+        sentence: ___ nga, ano ulit ang sinabi mo kanina?
+        translation: Hold on, what did you say earlier again?
+        answer: Teka
+        options:
+          - Teka
+          - Tapos
+          - Tama
+  - id: long-phone-calls-3-review-09
+    title: Pagbabalitaan - Mastery check
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Kumusta na ang mga ___ diyan, malalaki na siguro?
+        translation: How are the kids there, they must be big now?
+        answer: bata
+        options:
+          - bata
+          - bahay
+          - bayan
+      - type: translate
+        prompt_en: Tell them I said hello and that I miss them.
+        answer_tl: Pakisabi na kumusta ako at namimiss ko sila.
+        extra_words:
+          - galit, bukas, mahal
+      - audio: pinapakumusta_ka_pala_ni_tita_nene
+        type: listen
+        answer_tl: Pinapakumusta ka pala ni Tita Nene
+        extra_words:
+          - balita, namimiss
+      - audio: ano_na_ang_balita_sa_iyo
+        audio_text: Ano na ang balita sa iyo?
+        type: choice
+        prompt: "'Ano na ang balita sa iyo?' invites..."
+        answer: An update on their life
+        distractors:
+          - The news headlines
+          - Directions
+          - A price
+      - audio: namimiss_ko_na_kayo
+        type: fill_blank
+        sentence: ___ ko na kayo, kailan kaya tayo magkikita?
+        translation: I miss you all, when do you think we'll see each other?
+        answer: Namimiss
+        options:
+          - Namimiss
+          - Nakalimutan
+          - Nakita
+      - type: match
+        pairs:
+          - tl: anong balita
+            en: what's the news
+          - tl: kumusta ang mga bata
+            en: how are the kids
+          - tl: pinapakumusta ka nila
+            en: they send their regards
+          - tl: wala namang bago
+            en: nothing new
+      - audio: pinapakumusta_ka_pala_ni_tita_nene_palagi_kang
+        audio_text: Pinapakumusta ka pala ni Tita Nene, palagi kang natatanong.
+        type: choice
+        prompt: Which is the warmest way to pass on a greeting?
+        answer: Pinapakumusta ka pala ni Tita Nene, palagi kang natatanong.
+        distractors:
+          - Sabi ni Tita Nene, hi.
+          - May nagtanong sa iyo.
+          - Wala akong sinabi sa kanila.
+      - audio: wala_namang_bago_rito
+        type: translate
+        prompt_tl: Wala namang bago rito, pareho pa rin ang lahat, ayos naman kami.
+        answer_en: Nothing new here, everything's the same, we're doing okay.
+        accept:
+          - No news here, things are the same and we're fine
+        extra_words:
+          - terrible, cheaper, tomorrow

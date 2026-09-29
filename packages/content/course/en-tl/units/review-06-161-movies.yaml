@@ -1,0 +1,367 @@
+# Generated from 161-movies.yaml. Review pass 6 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: movies-review-06
+title: Movies - Review 6
+section: everyday
+description: "Review movies. Recommended interval: one month later."
+tip: Answer from memory before using choices or hints. This durable recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: movies-6-review-06
+    title: Talking after the film - Durable recall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: sa totoo lang
+            en: honestly
+          - tl: para sa akin
+            en: for me
+          - tl: mas maganda
+            en: better
+          - tl: pangit
+            en: bad
+      - type: translate
+        prompt_en: Honestly, it was just okay.
+        answer_tl: Sa totoo lang, okay lang.
+        extra_words:
+          - maganda, sobra, hindi
+      - audio: kumusta_ang_pelikula
+        audio_text: Kumusta ang pelikula?
+        type: choice
+        prompt: Someone asks 'Kumusta ang pelikula?' What do they want?
+        answer: Your opinion of the movie
+        distractors:
+          - The ticket price
+          - The show time
+          - The cinema address
+      - type: translate
+        prompt_tl: Panoorin natin ang part two pagkalabas.
+        answer_en: Let's watch part two when it comes out.
+        extra_words:
+          - yesterday, home, ticket
+      - type: choice
+        prompt: Which politely disagrees about a movie?
+        answer: Iba ang tingin ko, pero ayos lang
+        distractors:
+          - Mali ka talaga
+          - Ayaw kong makipag-usap
+          - Wala akong pakialam
+      - audio: sa_totoo_lang_nakakaantok
+        type: listen
+        answer_tl: Sa totoo lang nakakaantok
+        extra_words:
+          - maganda, pelikula
+      - type: fill_blank
+        sentence: ___ maganda ang ending kaysa sa simula.
+        translation: The ending is better than the beginning.
+        answer: Mas
+        options:
+          - Mas
+          - Sobra
+          - Medyo
+      - type: translate
+        prompt_tl: Para sa akin, mas maganda ang una.
+        answer_en: For me, the first one was better.
+        extra_words:
+          - worse, ticket, later
+  - id: movies-1-review-06
+    title: At the movies - Durable recall
+    xp: 10
+    exercises:
+      - audio: saan_ang_upuan_natin
+        type: listen
+        answer_tl: Saan ang upuan natin
+        extra_words:
+          - tiket, sinehan
+      - type: fill_blank
+        sentence: Dalawang ___ po, pakiusap.
+        translation: Two tickets, please.
+        answer: tiket
+        options:
+          - tiket
+          - upuan
+          - pelikula
+      - type: translate
+        prompt_tl: Pupunta kami sa sinehan mamaya.
+        answer_en: We're going to the cinema later.
+        extra_words:
+          - yesterday, market, alone
+      - audio: upuan
+        audio_text: Upuan.
+        type: choice
+        prompt: "'Upuan' means..."
+        answer: Seat
+        distractors:
+          - Ticket
+          - Snack
+          - Line
+      - audio: sinehan
+        audio_text: Sinehan.
+        type: choice
+        prompt: "'Sinehan' means..."
+        answer: Cinema
+        distractors:
+          - Ticket
+          - Screen
+          - Actor
+      - type: match
+        pairs:
+          - tl: pelikula
+            en: movie
+          - tl: sinehan
+            en: cinema
+          - tl: tiket
+            en: ticket
+          - tl: upuan
+            en: seat
+      - type: translate
+        prompt_en: The movie is long.
+        answer_tl: Mahaba ang pelikula.
+        extra_words:
+          - maikli, sinehan, tiket
+      - audio: anong_oras_magsisimula_ang_pelikula
+        audio_text: Anong oras magsisimula ang pelikula?
+        type: choice
+        prompt: How do you ask what time the movie starts?
+        answer: Anong oras magsisimula ang pelikula?
+        distractors:
+          - Saan magsisimula ang pelikula?
+          - Sino ang magsisimula ng pelikula?
+          - Bakit magsisimula ang pelikula?
+  - id: movies-2-review-06
+    title: Have you seen it? - Durable recall
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: Which answers 'Napanood mo na ba?' with a no?
+        answer: Hindi pa
+        distractors:
+          - Oo, napanood ko na
+          - Mamaya na lang
+          - Sa sinehan
+      - audio: hindi_pa_ako_nakakapanood
+        type: listen
+        answer_tl: Hindi pa ako nakakapanood
+        extra_words:
+          - napanood, ulit
+      - type: fill_blank
+        sentence: Napanood ko ___ 'yan noong isang linggo.
+        translation: I saw that last week.
+        answer: na
+        options:
+          - na
+          - pa
+          - ba
+      - type: translate
+        prompt_en: I've seen it twice.
+        answer_tl: Dalawang beses ko na napanood.
+        extra_words:
+          - tatlong, hindi, bukas
+      - type: translate
+        prompt_tl: Hindi ko pa napapanood ang bagong pelikula.
+        answer_en: I haven't seen the new movie yet.
+        extra_words:
+          - already, show, twice
+      - audio: napanood_mo_na_ba
+        audio_text: Napanood mo na ba?
+        type: choice
+        prompt: "'Napanood mo na ba?' means..."
+        answer: Have you seen it already?
+        distractors:
+          - Will you watch it?
+          - Did you like it?
+          - Are you watching it?
+      - type: match
+        pairs:
+          - tl: napanood
+            en: watched already
+          - tl: hindi pa
+            en: not yet
+          - tl: ulit
+            en: again
+          - tl: bago
+            en: new
+      - type: translate
+        prompt_tl: Gusto ko sanang panoorin ulit.
+        answer_en: I'd like to watch it again.
+        extra_words:
+          - first, cinema, ticket
+  - id: movies-3-review-06
+    title: Kinds of movies - Durable recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: My favorite is a comedy.
+        answer_tl: Comedy ang paborito ko.
+        extra_words:
+          - horror, ayaw, pelikula
+      - audio: umiyak_ako_sa_pelikula
+        audio_text: Umiyak ako sa pelikula.
+        type: choice
+        prompt: Which says a movie made you cry?
+        answer: Umiyak ako sa pelikula
+        distractors:
+          - Tumawa ako sa pelikula
+          - Natulog ako sa pelikula
+          - Umalis ako sa pelikula
+      - audio: nakakatakot_ang_pelikulang_iyon
+        type: listen
+        answer_tl: Nakakatakot ang pelikulang iyon
+        extra_words:
+          - nakakatuwa, maikli
+      - type: fill_blank
+        sentence: ___ ang action na pelikula.
+        translation: The action movie is exciting.
+        answer: Nakakaexcite
+        options:
+          - Nakakaexcite
+          - Nakakaantok
+          - Nakakatakot
+      - type: translate
+        prompt_tl: Sobrang nakakakilig ng ending.
+        answer_en: The ending was so swoony.
+        accept:
+          - The ending gave me butterflies
+        extra_words:
+          - scary, boring, short
+      - type: translate
+        prompt_en: I don't like horror movies.
+        answer_tl: Ayaw ko ng horror na pelikula.
+        extra_words:
+          - gusto, sinehan, mahaba
+      - audio: nakakaantok_ang_pelikula
+        audio_text: Nakakaantok ang pelikula.
+        type: choice
+        prompt: "'Nakakaantok ang pelikula' means..."
+        answer: The movie is boring
+        distractors:
+          - The movie is scary
+          - The movie is funny
+          - The movie is short
+      - type: match
+        pairs:
+          - tl: nakakatakot
+            en: scary
+          - tl: nakakaantok
+            en: boring
+          - tl: nakakatuwa
+            en: delightful
+          - tl: kilig
+            en: giddy in love
+  - id: movies-4-review-06
+    title: Suggesting a movie - Durable recall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: subukan
+            en: to try
+          - tl: irekomenda
+            en: to recommend
+          - tl: sulit
+            en: worth it
+          - tl: sayang
+            en: what a waste
+      - type: translate
+        prompt_tl: Ano'ng pelikulang maganda ngayon?
+        answer_en: What movie is good right now?
+        extra_words:
+          - yesterday, cinema, seat
+      - type: choice
+        prompt: How do you ask for a recommendation?
+        answer: May maimumungkahi ka ba?
+        distractors:
+          - May tiket ka ba?
+          - Nasaan ang sinehan?
+          - Ilan kayo?
+      - audio: sulit_na_sulit_ang_tiket
+        type: listen
+        answer_tl: Sulit na sulit ang tiket
+        extra_words:
+          - sayang, pelikula
+      - type: fill_blank
+        sentence: ___ mo ang pelikulang ito, maganda.
+        translation: Try this movie, it's good.
+        answer: Subukan
+        options:
+          - Subukan
+          - Bilhin
+          - Iwasan
+      - type: translate
+        prompt_tl: Sayang ang pera ko sa pelikulang 'yon.
+        answer_en: That movie was a waste of my money.
+        extra_words:
+          - time, worth, ticket
+      - type: translate
+        prompt_en: I recommend this movie.
+        answer_tl: Nirerekomenda ko ang pelikulang ito.
+        extra_words:
+          - ayaw, sinehan, bukas
+      - audio: sulit_ang_pelikula
+        audio_text: Sulit ang pelikula.
+        type: choice
+        prompt: "'Sulit ang pelikula' means..."
+        answer: The movie is worth it
+        distractors:
+          - The movie is free
+          - The movie is sold out
+          - The movie is short
+  - id: movies-5-review-06
+    title: Movie night mix - Durable recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: What is the title of the movie?
+        answer_tl: Ano ang pamagat ng pelikula?
+        extra_words:
+          - kuwento, artista, saan
+      - type: match
+        pairs:
+          - tl: artista
+            en: actor
+          - tl: direktor
+            en: director
+          - tl: kuwento
+            en: story
+          - tl: pamagat
+            en: title
+      - type: translate
+        prompt_en: Let's watch it at home instead.
+        answer_tl: Sa bahay na lang natin panoorin.
+        extra_words:
+          - sinehan, bukas, tiket
+      - type: choice
+        prompt: Which asks who directed it?
+        answer: Sino ang direktor nito?
+        distractors:
+          - Ano ang pamagat nito?
+          - Magkano ang tiket nito?
+          - Saan ito ginawa?
+      - audio: paborito_kong_artista_siya
+        type: listen
+        answer_tl: Paborito kong artista siya
+        extra_words:
+          - direktor, kuwento
+      - type: translate
+        prompt_tl: Napakaganda ng kuwento pero mahaba.
+        answer_en: The story is beautiful but long.
+        extra_words:
+          - short, ticket, boring
+      - type: fill_blank
+        sentence: Sino ang ___ sa pelikulang ito?
+        translation: Who is the actor in this movie?
+        answer: artista
+        options:
+          - artista
+          - upuan
+          - tiket
+      - audio: maganda_ang_kuwento
+        audio_text: Maganda ang kuwento.
+        type: choice
+        prompt: "'Maganda ang kuwento' means..."
+        answer: The story is good
+        distractors:
+          - The actor is good
+          - The title is good
+          - The seat is good

@@ -1,0 +1,405 @@
+# Generated from 222-getting-lost.yaml. Review pass 5 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: getting-lost-review-05
+title: Getting lost - Review 5
+section: out-and-about
+description: "Review getting lost. Recommended interval: two weeks later."
+tip: Answer from memory before using choices or hints. This production pass changes the exercise order between
+  reviews.
+lessons:
+  - id: getting-lost-5-review-05
+    title: Using a map and phone - Production
+    xp: 10
+    exercises:
+      - audio: walang_signal_dito
+        audio_text: Walang signal dito.
+        type: choice
+        prompt: "'Walang signal dito' means..."
+        answer: There is no signal here
+        distractors:
+          - There is no map here
+          - There is no shop here
+          - There is no road here
+      - type: translate
+        prompt_en: My battery is almost empty.
+        answer_tl: Malapit nang maubos ang baterya ko.
+        extra_words:
+          - signal
+          - mapa
+          - puno
+      - type: fill_blank
+        sentence: Nasa ___ ko po ang address.
+        translation: The address is on my phone.
+        answer: telepono
+        options:
+          - telepono
+          - mapa
+          - bag
+      - type: translate
+        prompt_tl: Ipakita mo sa akin ang mapa.
+        answer_en: Show me the map.
+        extra_words:
+          - phone
+          - battery
+          - signal
+      - audio: walang_signal_dito
+        type: listen
+        answer_tl: Walang signal dito
+        extra_words:
+          - mapa
+          - baterya
+      - type: choice
+        prompt: You want to borrow a charger. You ask...
+        answer: Pwede po bang makicharge sandali?
+        distractors:
+          - Pwede po bang makitawag ng taksi?
+          - Pwede po bang makiraan?
+          - Pwede po bang makibili?
+      - type: translate
+        prompt_en: The map says it is five minutes away.
+        answer_tl: Sabi sa mapa, limang minuto na lang.
+        extra_words:
+          - signal
+          - baterya
+          - malayo
+      - type: match
+        pairs:
+          - tl: mapa
+            en: map
+          - tl: signal
+            en: phone signal
+          - tl: baterya
+            en: battery
+          - tl: pin sa mapa
+            en: map pin
+  - id: getting-lost-6-review-05
+    title: Finding the way - Production
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I am looking for the train station.
+        answer_tl: Hinahanap ko po ang istasyon ng tren.
+        extra_words:
+          - naligaw
+          - kanto
+          - mapa
+      - type: fill_blank
+        sentence: ___ lang po, dalawang kanto.
+        translation: It is nearby, two blocks.
+        answer: Malapit
+        options:
+          - Malapit
+          - Malayo
+          - Sarado
+      - type: translate
+        prompt_tl: Ihahatid na lang kita, kasabay ko naman.
+        answer_en: I will walk you there, it is on my way.
+        extra_words:
+          - alone
+          - later
+          - far
+      - audio: hinahanap_ko_po_ang_istasyon
+        type: listen
+        answer_tl: Hinahanap ko po ang istasyon
+        extra_words:
+          - naligaw
+          - malapit
+      - type: choice
+        prompt: Someone offers to walk you there. You reply...
+        answer: Salamat po, ang bait niyo.
+        distractors:
+          - Naligaw po kayo?
+          - Walang signal po ba?
+          - Malayo pa po ako.
+      - type: translate
+        prompt_en: Thank you so much for helping me.
+        answer_tl: Maraming salamat po sa tulong ninyo.
+        extra_words:
+          - naligaw
+          - kanto
+          - mapa
+      - type: match
+        pairs:
+          - tl: Naligaw po ako.
+            en: I got lost.
+          - tl: Saan po kayo pupunta?
+            en: Where are you going?
+          - tl: Sa istasyon po.
+            en: To the station.
+          - tl: Malapit lang po.
+            en: It is nearby.
+      - audio: excuse_po_naligaw_po_ako
+        audio_text: Excuse po, naligaw po ako.
+        type: choice
+        prompt: You stop someone in the street. Your first line is...
+        answer: Excuse po, naligaw po ako.
+        distractors:
+          - Walang signal po dito.
+          - Pakiulit po nang mabagal.
+          - Dalawang kanto pa po.
+  - id: getting-lost-1-review-05
+    title: I am lost - Production
+    xp: 10
+    exercises:
+      - audio: naligaw_po_ako
+        type: listen
+        answer_tl: Naligaw po ako
+        extra_words:
+          - nawawala
+          - tulong
+      - audio: nasaan_ba_ako
+        audio_text: Nasaan ba ako?
+        type: choice
+        prompt: "'Nasaan ba ako?' means..."
+        answer: Where am I?
+        distractors:
+          - Where are you?
+          - What is this?
+          - Who is that?
+      - type: translate
+        prompt_en: I think we passed it already.
+        answer_tl: Parang nalampasan na natin.
+        extra_words:
+          - naligaw
+          - malayo
+          - kanto
+      - type: match
+        pairs:
+          - tl: naligaw
+            en: got lost
+          - tl: nawawala
+            en: lost
+          - tl: hindi kilala
+            en: unfamiliar
+          - tl: bago dito
+            en: new here
+      - audio: naligaw_po_ako
+        audio_text: Naligaw po ako.
+        type: choice
+        prompt: "'Naligaw po ako' means..."
+        answer: I got lost
+        distractors:
+          - I am late
+          - I am new at work
+          - I am waiting for someone
+      - audio: bago_lang_po_ako_dito
+        audio_text: Bago lang po ako dito.
+        type: choice
+        prompt: "'Bago lang po ako dito' means..."
+        answer: I am new here
+        distractors:
+          - I live near here
+          - I work here
+          - I was born here
+      - type: translate
+        prompt_tl: Hindi ko kilala ang lugar na ito.
+        answer_en: I do not know this place.
+        extra_words:
+          - street
+          - friend
+          - house
+      - type: fill_blank
+        sentence: ___ po ako, tulungan niyo naman ako.
+        translation: I am lost, please help me.
+        answer: Naligaw
+        options:
+          - Naligaw
+          - Nagmamadali
+          - Nagugutom
+  - id: getting-lost-2-review-05
+    title: Asking for help - Production
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: You show an address on your phone. You say...
+        answer: Dito po sana ako pupunta.
+        distractors:
+          - Naligaw po kayo.
+          - Malayo pa po ba kayo?
+          - Bago po ba kayo dito?
+      - type: translate
+        prompt_en: Is it far from here?
+        answer_tl: Malayo pa po ba mula dito?
+        extra_words:
+          - malapit
+          - kanto
+          - pakituro
+      - type: match
+        pairs:
+          - tl: patulong
+            en: a bit of help
+          - tl: pakituro
+            en: please point out
+          - tl: paano pumunta
+            en: how to get to
+          - tl: makikiraan
+            en: excuse me, coming through
+      - audio: paano_po_pumunta_sa_palengke
+        audio_text: Paano po pumunta sa palengke?
+        type: choice
+        prompt: "'Paano po pumunta sa palengke?' means..."
+        answer: How do I get to the market?
+        distractors:
+          - Where is the market from here?
+          - Is the market open?
+          - Who works at the market?
+      - type: translate
+        prompt_en: Excuse me, can you help me a little?
+        answer_tl: Excuse po, pwede po bang patulong?
+        extra_words:
+          - naligaw
+          - kanto
+          - malayo
+      - type: fill_blank
+        sentence: ___ po ninyo kung saan ang istasyon.
+        translation: Please point out where the station is.
+        answer: Pakituro
+        options:
+          - Pakituro
+          - Pakiabot
+          - Pakiulit
+      - type: translate
+        prompt_tl: Kilala niyo po ba ang kalyeng ito?
+        answer_en: Do you know this street?
+        extra_words:
+          - market
+          - church
+          - near
+      - audio: paano_po_pumunta_dito
+        type: listen
+        answer_tl: Paano po pumunta dito
+        extra_words:
+          - pakituro
+          - naligaw
+  - id: getting-lost-3-review-05
+    title: Following directions - Production
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Diretso lang, hindi na kayo maliligaw.
+        answer_en: Just go straight, you will not get lost.
+        extra_words:
+          - turn
+          - stop
+          - market
+      - type: match
+        pairs:
+          - tl: banda roon
+            en: over that way
+          - tl: pagkatapos ng
+            en: after the
+          - tl: katapat ng
+            en: across from
+          - tl: sa likod ng
+            en: behind the
+      - audio: katapat_po_ng_simbahan
+        audio_text: Katapat po ng simbahan.
+        type: choice
+        prompt: "'Katapat po ng simbahan' means..."
+        answer: Across from the church
+        distractors:
+          - Behind the church
+          - Next to the church
+          - Inside the church
+      - type: translate
+        prompt_tl: Sa likod po ng ospital.
+        answer_en: Behind the hospital.
+        extra_words:
+          - beside
+          - front
+          - market
+      - type: fill_blank
+        sentence: Kumanan ka ___ ng tulay.
+        translation: Turn right after the bridge.
+        answer: pagkatapos
+        options:
+          - pagkatapos
+          - bago
+          - katapat
+      - type: translate
+        prompt_en: It is over that way, past the school.
+        answer_tl: Banda roon po, lagpas ng paaralan.
+        extra_words:
+          - katapat
+          - likod
+          - kanto
+      - audio: katapat_po_ng_simbahan
+        type: listen
+        answer_tl: Katapat po ng simbahan
+        extra_words:
+          - likod
+          - tabi
+      - audio: dalawang_kanto_pa
+        audio_text: Dalawang kanto pa.
+        type: choice
+        prompt: Someone says 'Dalawang kanto pa.' You should...
+        answer: Go two more blocks
+        distractors:
+          - Turn twice at once
+          - Wait two minutes
+          - Take the second bus
+  - id: getting-lost-4-review-05
+    title: Repeating and checking - Production
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: pakiulit
+            en: please repeat
+          - tl: tama ba
+            en: is that right
+          - tl: naintindihan ko
+            en: I understood
+          - tl: hindi ko gets
+            en: I do not get it
+      - audio: pakiulit_po_nang_mabagal
+        audio_text: Pakiulit po nang mabagal.
+        type: choice
+        prompt: "'Pakiulit po nang mabagal' means..."
+        answer: Please repeat it slowly
+        distractors:
+          - Please say it louder
+          - Please write it down
+          - Please show me the way
+      - type: translate
+        prompt_en: So I turn left at the corner, is that right?
+        answer_tl: Kaya kumaliwa ako sa kanto, tama po ba?
+        extra_words:
+          - kumanan
+          - ulit
+          - malayo
+      - type: fill_blank
+        sentence: ___ ko na po, salamat.
+        translation: I understand now, thank you.
+        answer: Naintindihan
+        options:
+          - Naintindihan
+          - Nalimutan
+          - Naligaw
+      - type: translate
+        prompt_tl: Hindi ko masyadong naintindihan.
+        answer_en: I did not quite understand.
+        extra_words:
+          - clearly
+          - again
+          - lost
+      - audio: pakiulit_po
+        type: listen
+        answer_tl: Pakiulit po
+        extra_words:
+          - naintindihan
+          - mabagal
+      - type: choice
+        prompt: You want it written down. You ask...
+        answer: Pakisulat po sa papel.
+        distractors:
+          - Pakiulit po nang mabilis.
+          - Pakituro po ng ibang daan.
+          - Pakihintay po ako.
+      - type: translate
+        prompt_en: Could you say that again, please?
+        answer_tl: Pakiulit po ulit ninyo.
+        extra_words:
+          - mabagal
+          - kanto
+          - naligaw

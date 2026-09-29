@@ -1,0 +1,280 @@
+id: working-students
+title: Working students
+section: people-and-work
+description: Study and hold a job at the same time — the schedule, the money, the exhaustion and the finish line.
+tip: >-
+  "Working student" is the everyday term in Philippine schools and offices; in
+  full Tagalog it is "nag-aaral habang nagtatrabaho". Use "habang" for two
+  things at once: "Nagtatrabaho ako habang nag-aaral." Tuition is "matrikula",
+  and paying it in installments is "hulugan": "Hinuhulugan ko ang matrikula
+  ko."
+lessons:
+  - id: working-students-1
+    title: Working and studying
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: nag-aaral, en: studying }
+          - { tl: nagtatrabaho, en: working }
+          - { tl: habang, en: while }
+          - { tl: klase, en: class }
+      - type: choice
+        prompt: "'Nagtatrabaho ako habang nag-aaral' means..."
+        answer: I work while studying
+        distractors: [I work after studying, I studied before working, I stopped studying to work]
+        audio: nagtatrabaho_ako_habang_nag_aaral
+        audio_text: Nagtatrabaho ako habang nag-aaral.
+      - type: translate
+        prompt_tl: Working student ako sa isang coffee shop.
+        answer_en: I'm a working student at a coffee shop.
+        extra_words: [teacher, school, tomorrow]
+      - type: fill_blank
+        sentence: "Umaga ang trabaho ko, gabi naman ang ___ ko."
+        translation: "My work is in the morning, my class is at night."
+        answer: klase
+        options: [klase, sahod, tulog]
+      - type: listen
+        audio: gabi_ang_klase_ko
+        answer_tl: Gabi ang klase ko
+        extra_words: [umaga, bukas]
+      - type: choice
+        prompt: "Which explains your situation plainly to a classmate?"
+        answer: "Working student po ako, kaya gabi lang ako nakakapasok"
+        distractors: ["Hindi po ako nag-aaral dito kahit kailan", "Wala po akong trabaho ngayong buong taon", "Bakasyon po ako ngayong buong semestre"]
+        audio: working_student_po_ako_kaya_gabi_lang_ako_nakakapasok
+        audio_text: Working student po ako, kaya gabi lang ako nakakapasok.
+      - type: translate
+        prompt_en: I pay for my own tuition.
+        answer_tl: Ako ang nagbabayad ng matrikula ko.
+        extra_words: [nanay, bukas, sila]
+      - type: choice
+        prompt: "'Pangalawang taon na ako' means..."
+        answer: I'm in my second year now
+        distractors: [I'm in my first year now, I've been here two months, I'm taking two subjects]
+        audio: pangalawang_taon_na_ako
+        audio_text: Pangalawang taon na ako.
+  - id: working-students-2
+    title: The schedule
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: iskedyul, en: schedule }
+          - { tl: shift, en: work shift }
+          - { tl: pahinga, en: rest }
+          - { tl: libreng oras, en: free time }
+      - type: choice
+        prompt: "'Alas-sais ng umaga hanggang alas-dos ang shift ko' means..."
+        answer: My shift is six in the morning until two
+        distractors: [My shift is two in the morning until six, My class is six in the morning until two, My break is six in the morning until two]
+        audio: alas_sais_ng_umaga_hanggang_alas_dos_ang_shift_ko
+        audio_text: Alas-sais ng umaga hanggang alas-dos ang shift ko.
+      - type: translate
+        prompt_tl: Dumidiretso ako sa eskuwela pagkatapos ng shift ko.
+        answer_en: I go straight to school after my shift.
+        extra_words: [home, before, tomorrow]
+      - type: fill_blank
+        sentence: "Tuwing Sabado, ___ ako nang buong araw."
+        translation: "Every Saturday, I rest the whole day."
+        answer: nagpapahinga
+        options: [nagpapahinga, nagpahinga, magpapahinga]
+        hint: After "tuwing" the verb stays in the ongoing form.
+      - type: listen
+        audio: wala_akong_libreng_oras_ngayong_linggo
+        answer_tl: Wala akong libreng oras ngayong linggo
+        extra_words: [marami, bukas]
+      - type: choice
+        prompt: "Which describes a packed week honestly?"
+        answer: "Trabaho sa umaga, klase sa gabi, aral kapag Linggo"
+        distractors: ["Wala akong ginagawa sa buong linggo", "Puro tulog lang ako araw-araw dito", "Isang oras lang ang trabaho ko kada linggo"]
+        audio: trabaho_sa_umaga_klase_sa_gabi_aral_kapag_linggo
+        audio_text: Trabaho sa umaga, klase sa gabi, aral kapag Linggo.
+      - type: translate
+        prompt_en: My schedule is full this semester.
+        answer_tl: Puno ang iskedyul ko ngayong semestre.
+        extra_words: [maluwag, bukas, sila]
+      - type: choice
+        prompt: "'Sabay ang klase ko at ang duty ko' means..."
+        answer: My class and my duty are at the same time
+        distractors: [My class and my duty are both finished, My class is right before my duty, My duty is longer than my class]
+        audio: sabay_ang_klase_ko_at_ang_duty_ko
+        audio_text: Sabay ang klase ko at ang duty ko.
+  - id: working-students-3
+    title: Paying for school
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: matrikula, en: tuition }
+          - { tl: baon, en: money for the day }
+          - { tl: gastos, en: expenses }
+          - { tl: ipon, en: savings }
+      - type: choice
+        prompt: "'Sahod ko ang pambayad sa matrikula' means..."
+        answer: My pay is what covers the tuition
+        distractors: [My savings are what cover the tuition, My parents are the ones paying the tuition, My scholarship is what covers the tuition]
+        audio: sahod_ko_ang_pambayad_sa_matrikula
+        audio_text: Sahod ko ang pambayad sa matrikula.
+      - type: translate
+        prompt_tl: Kalahati ng sahod ko ay napupunta sa eskuwela.
+        answer_en: Half of my pay goes to school.
+        extra_words: [all, house, tomorrow]
+      - type: fill_blank
+        sentence: "Kulang ang ___ ko kaya naglalakad na lang ako."
+        translation: "My money for the day is short, so I just walk."
+        answer: baon
+        options: [baon, matrikula, ipon]
+      - type: listen
+        audio: sapat_lang_ang_sahod_ko_sa_gastos
+        answer_tl: Sapat lang ang sahod ko sa gastos
+        extra_words: [kulang, bukas]
+      - type: choice
+        prompt: "Which asks about paying the tuition in installments?"
+        answer: Puwede po bang hulugan ang matrikula ko?
+        distractors: ["Puwede po bang palitan ang iskedyul ko?", "Puwede po bang umuwi ako nang maaga?", "Puwede po bang dagdagan ang oras ko?"]
+        audio: puwede_po_bang_hulugan_ang_matrikula_ko
+        audio_text: Puwede po bang hulugan ang matrikula ko?
+      - type: translate
+        prompt_en: I have a little savings now.
+        answer_tl: May kaunti na akong ipon.
+        extra_words: [wala, bukas, sila]
+      - type: choice
+        prompt: "'Hulugan' means..."
+        answer: To pay in installments
+        distractors: [To pay in full, To borrow money, To ask for a discount]
+        audio: hulugan
+        audio_text: Hulugan.
+  - id: working-students-4
+    title: Tired and behind
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: puyat, en: short on sleep }
+          - { tl: antok, en: sleepiness }
+          - { tl: nahuhuli, en: falling behind }
+          - { tl: pagod, en: tired }
+      - type: choice
+        prompt: "'Puyat ako, dalawang oras lang ang tulog ko' means..."
+        answer: "I'm short on sleep, I only slept two hours"
+        distractors: ["I'm sleepy, I woke up two hours ago", "I'm tired, I worked two hours today", "I'm late, the class started two hours ago"]
+        audio: puyat_ako_dalawang_oras_lang_ang_tulog_ko
+        audio_text: Puyat ako, dalawang oras lang ang tulog ko.
+      - type: translate
+        prompt_tl: Nakakatulog ako minsan sa klase kapag galing ako sa trabaho.
+        answer_en: I sometimes fall asleep in class when I come from work.
+        extra_words: [never, school, tomorrow]
+      - type: fill_blank
+        sentence: "___ na ako sa mga babasahin namin."
+        translation: "I'm falling behind on our readings."
+        answer: Nahuhuli
+        options: [Nahuhuli, Nauuna, Natutulog]
+      - type: listen
+        audio: antok_na_antok_ako_ngayon
+        answer_tl: Antok na antok ako ngayon
+        extra_words: [gutom, bukas]
+      - type: choice
+        prompt: "A classmate looks exhausted. Which is a kind thing to say?"
+        answer: "Magpahinga ka muna, ipapaabot ko sa iyo ang notes"
+        distractors: ["Problema mo iyan, hindi ko naman kasalanan", "Pagod din ako, kaya huwag kang magreklamo", "Wala akong magagawa sa problema mo diyan"]
+        audio: magpahinga_ka_muna_ipapaabot_ko_sa_iyo_ang_notes
+        audio_text: Magpahinga ka muna, ipapaabot ko sa iyo ang notes.
+      - type: translate
+        prompt_en: I'm tired but I'll finish this.
+        answer_tl: Pagod ako pero tatapusin ko ito.
+        extra_words: [ititigil, bukas, sila]
+      - type: choice
+        prompt: "'Nagpuyat ako para sa exam' means..."
+        answer: I stayed up late for the exam
+        distractors: [I was late for the exam, I slept through the exam, I studied early for the exam]
+        audio: nagpuyat_ako_para_sa_exam
+        audio_text: Nagpuyat ako para sa exam.
+  - id: working-students-5
+    title: Asking for room to move
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: palit ng shift, en: shift swap }
+          - { tl: pahintulot, en: permission }
+          - { tl: palugit, en: extension }
+          - { tl: eksamen, en: exam }
+      - type: choice
+        prompt: "'Puwede po bang makipagpalit ako ng shift sa Huwebes?' asks..."
+        answer: Can I swap shifts on Thursday?
+        distractors: [Can I leave early on Thursday?, Can I add a shift on Thursday?, Can I be absent on Thursday?]
+        audio: puwede_po_bang_makipagpalit_ako_ng_shift_sa_huwebes
+        audio_text: Puwede po bang makipagpalit ako ng shift sa Huwebes?
+      - type: translate
+        prompt_tl: May eksamen po ako sa Miyerkules ng gabi.
+        answer_en: I have an exam on Wednesday night.
+        extra_words: [class, Monday, tomorrow]
+      - type: fill_blank
+        sentence: "Humihingi po ako ng ___ para sa papel namin."
+        translation: "I'm asking for an extension for our paper."
+        answer: palugit
+        options: [palugit, pahintulot, eksamen]
+      - type: listen
+        audio: may_eksamen_ako_bukas_ng_gabi
+        answer_tl: May eksamen ako bukas ng gabi
+        extra_words: [klase, umaga]
+      - type: choice
+        prompt: "Which asks your supervisor properly, with a reason?"
+        answer: "Puwede po bang umalis ako nang alas-singko, may eksamen kasi ako"
+        distractors: ["Aalis po ako ngayon, wala akong pakialam sa shift ko", "Hindi na po ako papasok bukas, ayaw ko na talaga", "Palitan ninyo po ang shift ko kahit kailan ninyo gusto"]
+        audio: puwede_po_bang_umalis_ako_nang_alas_singko_may_eksamen_kasi_ako
+        audio_text: Puwede po bang umalis ako nang alas-singko, may eksamen kasi ako.
+      - type: translate
+        prompt_en: Thank you for understanding my schedule.
+        answer_tl: Salamat po sa pag-unawa sa iskedyul ko.
+        extra_words: [trabaho, bukas, sila]
+      - type: choice
+        prompt: "'Kapalit nito, ako na ang papasok sa Linggo' means..."
+        answer: "In exchange, I'll be the one working on Sunday"
+        distractors: ["In exchange, I'll be the one paying on Sunday", "After this, I'll be absent on Sunday", "Because of this, I'll be resting on Sunday"]
+        audio: kapalit_nito_ako_na_ang_papasok_sa_linggo
+        audio_text: Kapalit nito, ako na ang papasok sa Linggo.
+  - id: working-students-6
+    title: Keeping going
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "Which sums up why you keep going?"
+        answer: "Mahirap, pero para sa pamilya ko at sa sarili ko ito"
+        distractors: ["Wala akong dahilan kung bakit ako nagpapatuloy", "Titigil na ako sa pag-aaral sa susunod na taon", "Hindi ko naman talaga kailangan ng trabaho ko"]
+        audio: mahirap_pero_para_sa_pamilya_ko_at_sa_sarili_ko_ito
+        audio_text: Mahirap, pero para sa pamilya ko at sa sarili ko ito.
+      - type: translate
+        prompt_tl: Dalawang taon na lang, magtatapos na ako.
+        answer_en: Just two more years and I'll graduate.
+        extra_words: [three, started, tomorrow]
+      - type: match
+        pairs:
+          - { tl: magtapos, en: to graduate }
+          - { tl: diploma, en: diploma }
+          - { tl: pangarap, en: dream }
+          - { tl: sulit, en: worth it }
+      - type: fill_blank
+        sentence: "Sulit ang lahat kapag hawak ko na ang ___ ko."
+        translation: "It's all worth it once I'm holding my diploma."
+        answer: diploma
+        options: [diploma, pangarap, iskedyul]
+      - type: listen
+        audio: kaya_ko_pa_naman_ito
+        answer_tl: Kaya ko pa naman ito
+        extra_words: [hindi, bukas]
+      - type: translate
+        prompt_en: My parents are proud of me.
+        answer_tl: Ipinagmamalaki ako ng mga magulang ko.
+        extra_words: [kapatid, bukas, sila]
+      - type: choice
+        prompt: "'Sulit ang pagod' means..."
+        answer: The exhaustion is worth it
+        distractors: [The exhaustion is over, The exhaustion is normal, The exhaustion is wasted]
+        audio: sulit_ang_pagod
+        audio_text: Sulit ang pagod.
+      - type: translate
+        prompt_tl: Hindi ko sinuko ang pangarap ko kahit mahirap.
+        answer_en: I didn't give up my dream even though it was hard.
+        extra_words: [easy, money, tomorrow]

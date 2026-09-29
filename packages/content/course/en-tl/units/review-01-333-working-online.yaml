@@ -1,0 +1,416 @@
+# Generated from 333-working-online.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: working-online-review-01
+title: Working online - Review 1
+section: people-and-work
+description: "Review working online. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: working-online-1-review-01
+    title: Remote work basics - Recognition
+    xp: 10
+    exercises:
+      - audio: work_from_home_ako
+        audio_text: Work from home ako.
+        type: choice
+        prompt: "'Work from home ako' means..."
+        answer: I work from home
+        distractors:
+          - I am looking for work
+          - I go to the office
+          - I am off work
+      - audio: tanggapan
+        audio_text: Tanggapan.
+        type: choice
+        prompt: "'Tanggapan' means..."
+        answer: Office
+        distractors:
+          - Kitchen
+          - Meeting
+          - Client
+      - type: translate
+        prompt_tl: Wala akong pasok sa opisina.
+        answer_en: I don't go into the office.
+        accept:
+          - I have no office day
+        extra_words:
+          - school
+          - market
+          - tomorrow
+      - type: fill_blank
+        sentence: Kailangan ko ng mabilis na ___ para sa trabaho.
+        translation: I need fast internet for work.
+        answer: internet
+        options:
+          - internet
+          - kotse
+          - pagkain
+      - audio: work_from_home_ako
+        type: listen
+        answer_tl: Work from home ako
+        extra_words:
+          - opisina
+          - bukas
+      - audio: may_maliit_akong_mesa_sa_kwarto
+        audio_text: May maliit akong mesa sa kwarto.
+        type: choice
+        prompt: Which describes a home workspace?
+        answer: May maliit akong mesa sa kwarto
+        distractors:
+          - May malaking kotse ako sa garahe
+          - May bagong amo ako sa opisina
+          - May kliyente ako sa Maynila
+      - type: translate
+        prompt_en: My computer is slow.
+        answer_tl: Mabagal ang kompyuter ko.
+        extra_words:
+          - mabilis
+          - bago
+          - internet
+      - type: match
+        pairs:
+          - tl: bahay
+            en: home
+          - tl: kompyuter
+            en: computer
+          - tl: internet
+            en: internet
+          - tl: tanggapan
+            en: office
+  - id: working-online-2-review-01
+    title: Meetings and calls - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: We have a meeting at ten.
+        answer_tl: May pulong kami nang alas-diyes.
+        extra_words:
+          - wala
+          - gabi
+          - tawag
+      - type: fill_blank
+        sentence: Naka-mute po ang ___ ninyo.
+        translation: Your microphone is muted.
+        answer: mikropono
+        options:
+          - mikropono
+          - kamera
+          - kompyuter
+      - type: translate
+        prompt_tl: Bubuksan ko ang kamera ko.
+        answer_en: I'll turn on my camera.
+        extra_words:
+          - close
+          - phone
+          - later
+      - audio: may_pulong_kami_mamaya
+        type: listen
+        answer_tl: May pulong kami mamaya
+        extra_words:
+          - wala
+          - kahapon
+      - audio: pwede_po_bang_ulitin
+        audio_text: Pwede po bang ulitin?
+        type: choice
+        prompt: Which asks someone to repeat themselves on a call?
+        answer: Pwede po bang ulitin?
+        distractors:
+          - Pwede po bang matapos na?
+          - Pwede po bang umalis?
+          - Pwede po bang bayaran?
+      - type: translate
+        prompt_en: I can hear you now.
+        answer_tl: Naririnig na kita.
+        extra_words:
+          - hindi
+          - bukas
+          - pulong
+      - type: match
+        pairs:
+          - tl: tawag
+            en: call
+          - tl: pulong
+            en: meeting
+          - tl: kamera
+            en: camera
+          - tl: mikropono
+            en: microphone
+      - audio: pulong
+        audio_text: Pulong.
+        type: choice
+        prompt: "'Pulong' means..."
+        answer: Meeting
+        distractors:
+          - Break
+          - Report
+          - Salary
+  - id: working-online-3-review-01
+    title: Connection trouble - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: May ___ sa amin kaya wala akong internet.
+        translation: There is a power outage here so I have no internet.
+        answer: brownout
+        options:
+          - brownout
+          - pulong
+          - kliyente
+      - type: translate
+        prompt_en: Sorry, my internet is slow.
+        answer_tl: Pasensya na po, mabagal ang internet ko.
+        extra_words:
+          - mabilis
+          - salamat
+          - pulong
+      - audio: mahina_ang_signal_dito
+        type: listen
+        answer_tl: Mahina ang signal dito
+        extra_words:
+          - malakas
+          - bukas
+      - audio: babalik_ako_agad
+        audio_text: Babalik ako agad.
+        type: choice
+        prompt: "'Babalik ako agad' on a call means..."
+        answer: I'll be right back
+        distractors:
+          - I'm leaving for good
+          - I'll call tomorrow
+          - I can't hear you
+      - type: translate
+        prompt_tl: Nagla-lag ang video ko.
+        answer_en: My video is lagging.
+        extra_words:
+          - clear
+          - sound
+          - office
+      - type: match
+        pairs:
+          - tl: signal
+            en: signal
+          - tl: mahina
+            en: weak
+          - tl: naputol
+            en: got cut off
+          - tl: brownout
+            en: power outage
+      - audio: mahina_ang_signal
+        audio_text: Mahina ang signal.
+        type: choice
+        prompt: "'Mahina ang signal' means..."
+        answer: The signal is weak
+        distractors:
+          - The signal is strong
+          - The signal is back
+          - There is no phone
+      - type: translate
+        prompt_tl: Naputol ang tawag natin kanina.
+        answer_en: Our call got cut off earlier.
+        extra_words:
+          - started
+          - tomorrow
+          - meeting
+  - id: working-online-4-review-01
+    title: Time zones and shifts - Recognition
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_tl: Nasa ibang time zone ang kliyente ko.
+        answer_en: My client is in a different time zone.
+        extra_words:
+          - same
+          - city
+          - office
+      - audio: pasok_ako_sa_gabi
+        type: listen
+        answer_tl: Pasok ako sa gabi
+        extra_words:
+          - umaga
+          - wala
+      - audio: natutulog_ako_sa_umaga
+        audio_text: Natutulog ako sa umaga.
+        type: choice
+        prompt: Which says you sleep in the daytime?
+        answer: Natutulog ako sa umaga
+        distractors:
+          - Nagtatrabaho ako sa umaga
+          - Kumakain ako sa umaga
+          - Naglalakad ako sa umaga
+      - type: translate
+        prompt_en: Can we move the meeting earlier?
+        answer_tl: Pwede po bang iaga ang pulong?
+        extra_words:
+          - ayoko
+          - gabi
+          - tawag
+      - type: match
+        pairs:
+          - tl: oras
+            en: time
+          - tl: gabi
+            en: night
+          - tl: umaga
+            en: morning
+          - tl: shift
+            en: shift
+      - audio: pasok_ako_sa_gabi
+        audio_text: Pasok ako sa gabi.
+        type: choice
+        prompt: "'Pasok ako sa gabi' means..."
+        answer: I work the night shift
+        distractors:
+          - I sleep at night
+          - I finish at night
+          - I go out at night
+      - type: translate
+        prompt_en: My shift starts at nine in the evening.
+        answer_tl: Nagsisimula ang shift ko nang alas-nuwebe ng gabi.
+        extra_words:
+          - umaga
+          - tapos
+          - wala
+      - hint: '"Agwat" means gap or difference.'
+        type: fill_blank
+        sentence: Labindalawang ___ ang agwat namin.
+        translation: We are twelve hours apart.
+        answer: oras
+        options:
+          - oras
+          - araw
+          - buwan
+  - id: working-online-5-review-01
+    title: Staying productive - Recognition
+    xp: 15
+    exercises:
+      - audio: nagpapahinga_ako_kada_dalawang_oras
+        type: listen
+        answer_tl: Nagpapahinga ako kada dalawang oras
+        extra_words:
+          - wala
+          - gabi
+      - audio: nakakalimutan_kong_kumain
+        audio_text: Nakakalimutan kong kumain.
+        type: choice
+        prompt: "'Nakakalimutan kong kumain' means..."
+        answer: I forget to eat
+        distractors:
+          - I forget to work
+          - I forget to sleep
+          - I forget to call
+      - type: translate
+        prompt_en: I close my laptop at six.
+        answer_tl: Sinasara ko ang laptop ko nang alas-sais.
+        extra_words:
+          - binubuksan
+          - gabi
+          - ulat
+      - type: match
+        pairs:
+          - tl: pahinga
+            en: break
+          - tl: abala
+            en: distraction
+          - tl: tapos
+            en: done
+          - tl: ulat
+            en: report
+      - audio: marami_akong_abala_sa_bahay
+        audio_text: Marami akong abala sa bahay.
+        type: choice
+        prompt: "'Marami akong abala sa bahay' means..."
+        answer: There are many distractions at home
+        distractors:
+          - There is much work at home
+          - There is no one at home
+          - I am comfortable at home
+      - type: translate
+        prompt_en: I take a break every two hours.
+        answer_tl: Nagpapahinga ako kada dalawang oras.
+        extra_words:
+          - wala
+          - gabi
+          - ulat
+      - type: fill_blank
+        sentence: Ipapasa ko ang ___ bago mag-alas-singko.
+        translation: I'll submit the report before five.
+        answer: ulat
+        options:
+          - ulat
+          - pahinga
+          - kamera
+      - type: translate
+        prompt_tl: Tapos na ang lahat ng gawain ko.
+        answer_en: All my tasks are done.
+        extra_words:
+          - started
+          - none
+          - meeting
+  - id: working-online-6-review-01
+    title: A day online - Recognition
+    xp: 15
+    exercises:
+      - audio: sundan_mo_na_lang_ako_sa_email
+        audio_text: Sundan mo na lang ako sa email.
+        type: choice
+        prompt: "'Sundan mo na lang ako sa email' means..."
+        answer: Just follow up with me by email
+        distractors:
+          - Just call me tomorrow
+          - Just wait for my report
+          - Just ask my boss
+      - type: translate
+        prompt_en: Thank you all, see you tomorrow.
+        answer_tl: Salamat sa inyong lahat, kita tayo bukas.
+        extra_words:
+          - kahapon
+          - ayoko
+          - pulong
+      - audio: hi_team_online_na_po_ako
+        audio_text: Hi team, online na po ako.
+        type: choice
+        prompt: Which greets a team at the start of a shift?
+        answer: Hi team, online na po ako.
+        distractors:
+          - Hi team, uwi na po ako.
+          - Hi team, wala akong trabaho.
+          - Hi team, tulog pa po ako.
+      - type: match
+        pairs:
+          - tl: mag-log in
+            en: to log in
+          - tl: mag-log out
+            en: to log out
+          - tl: update
+            en: update
+          - tl: sundan
+            en: to follow up
+      - type: translate
+        prompt_en: I'm logging out now.
+        answer_tl: Magla-log out na ako.
+        extra_words:
+          - ayoko
+          - bukas
+          - pulong
+      - type: translate
+        prompt_tl: Magbibigay ako ng update mamaya.
+        answer_en: I'll give an update later.
+        extra_words:
+          - yesterday
+          - report
+          - never
+      - type: fill_blank
+        sentence: ___ ko na lang sa chat ang detalye.
+        translation: I'll just send the details in the chat.
+        answer: Ipapadala
+        options:
+          - Ipapadala
+          - Kakainin
+          - Bibilhin
+      - audio: magbibigay_ako_ng_update_mamaya
+        type: listen
+        answer_tl: Magbibigay ako ng update mamaya
+        extra_words:
+          - kahapon
+          - wala

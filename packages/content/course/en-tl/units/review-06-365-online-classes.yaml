@@ -1,0 +1,373 @@
+# Generated from 365-online-classes.yaml. Review pass 6 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: online-classes-review-06
+title: Online classes - Review 6
+section: people-and-work
+description: "Review online classes. Recommended interval: one month later."
+tip: Answer from memory before using choices or hints. This durable recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: online-classes-6-review-06
+    title: Messaging the teacher - Durable recall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: mensahe
+            en: message
+          - tl: sumagot
+            en: to reply
+          - tl: paumanhin
+            en: apology
+          - tl: kahilingan
+            en: request
+      - type: translate
+        prompt_tl: Nais ko po sanang magtanong tungkol sa takdang-aralin.
+        answer_en: I would like to ask about the homework.
+        extra_words:
+          - complain, grade, tomorrow
+      - audio: magandang_gabi_po_ako_po_si_ana
+        audio_text: Magandang gabi po, ako po si Ana.
+        type: choice
+        prompt: How do you open a message to a professor?
+        answer: Magandang gabi po, ako po si Ana mula sa klase ninyo sa umaga
+        distractors:
+          - Uy, kumusta ka
+          - Pindutin mo ang link
+          - Wala akong pakialam
+      - type: translate
+        prompt_tl: Maraming salamat po sa pang-unawa ninyo.
+        answer_en: Thank you very much for your understanding.
+        extra_words:
+          - sorry, none, homework
+      - audio: pasa_na_lang_ako_next_week
+        audio_text: Pasa na lang ako next week.
+        type: choice
+        prompt: Which is too casual for a professor?
+        answer: Sir, pasa na lang ako next week ha
+        distractors:
+          - Magandang araw po sir
+          - Salamat po sa pang-unawa
+          - Nais ko po sanang humingi ng palugit
+      - type: translate
+        prompt_en: I'll wait for your reply.
+        answer_tl: Hihintayin ko po ang sagot ninyo.
+        extra_words:
+          - mensahe, bukas, sila
+      - audio: salamat_po_sa_pagsagot
+        type: listen
+        answer_tl: Salamat po sa pagsagot
+        extra_words:
+          - mensahe, bukas
+      - type: fill_blank
+        sentence: ___ po sa abala, salamat po.
+        translation: Sorry for the trouble, thank you.
+        answer: Paumanhin
+        options:
+          - Paumanhin
+          - Kahilingan
+          - Mensahe
+  - id: online-classes-1-review-06
+    title: Getting online - Durable recall
+    xp: 10
+    exercises:
+      - audio: mag_log_in_ka_na
+        type: listen
+        answer_tl: Mag-log in ka na
+        extra_words:
+          - pindutin, bukas
+      - type: fill_blank
+        sentence: ___ mo ang link para sumali.
+        translation: Click the link to join.
+        answer: Pindutin
+        options:
+          - Pindutin
+          - Isara
+          - Isulat
+      - type: translate
+        prompt_tl: Nasa kompyuter ko ang lahat ng aralin.
+        answer_en: All the lessons are on my computer.
+        extra_words:
+          - phone, none, tomorrow
+      - audio: pindutin
+        audio_text: Pindutin.
+        type: choice
+        prompt: "'Pindutin' means..."
+        answer: To press or click
+        distractors:
+          - To type
+          - To close
+          - To scroll
+      - audio: mag_log_in
+        audio_text: Mag-log in.
+        type: choice
+        prompt: "'Mag-log in' means..."
+        answer: To log in
+        distractors:
+          - To log out
+          - To restart
+          - To download
+      - type: match
+        pairs:
+          - tl: kompyuter
+            en: computer
+          - tl: internet
+            en: internet
+          - tl: mag-log in
+            en: to log in
+          - tl: pindutin
+            en: to click
+      - type: translate
+        prompt_en: The class is online today.
+        answer_tl: Online ang klase ngayon.
+        extra_words:
+          - bukas, kompyuter, sila
+      - audio: mahina_ang_internet_ko
+        audio_text: Mahina ang internet ko.
+        type: choice
+        prompt: "'Mahina ang internet ko' means..."
+        answer: My internet is weak
+        distractors:
+          - My internet is fast
+          - I have no computer
+          - My screen is small
+  - id: online-classes-2-review-06
+    title: Connection problems - Durable recall
+    xp: 10
+    exercises:
+      - audio: nawalan_po_kami_ng_internet
+        audio_text: Nawalan po kami ng internet.
+        type: choice
+        prompt: Which explains a late submission because of internet trouble?
+        answer: Pasensiya po, nawalan po kami ng internet kagabi
+        distractors:
+          - Pasensiya po, tapos na po ako
+          - Salamat po sa internet
+          - Wala po akong klase
+      - audio: walang_signal_dito
+        type: listen
+        answer_tl: Walang signal dito
+        extra_words:
+          - malakas, bahay
+      - type: translate
+        prompt_en: Sorry, I got disconnected.
+        answer_tl: Pasensiya na, na-disconnect ako.
+        extra_words:
+          - salamat, bukas, sila
+      - type: fill_blank
+        sentence: May ___ kanina kaya hindi ako nakapasok.
+        translation: There was a power outage earlier, so I couldn't attend.
+        answer: brownout
+        options:
+          - brownout
+          - signal
+          - kompyuter
+      - type: translate
+        prompt_tl: Walang signal dito sa bahay namin.
+        answer_en: There's no signal here at our house.
+        extra_words:
+          - strong, school, tomorrow
+      - audio: naputol_ang_tawag
+        audio_text: Naputol ang tawag.
+        type: choice
+        prompt: "'Naputol ang tawag' means..."
+        answer: The call got cut off
+        distractors:
+          - The call was long
+          - The call started
+          - The call was recorded
+      - type: match
+        pairs:
+          - tl: naputol
+            en: got cut off
+          - tl: nag-lag
+            en: lagged
+          - tl: brownout
+            en: power outage
+          - tl: signal
+            en: signal
+      - type: translate
+        prompt_tl: Nag-lag ang video kaya hindi ko narinig ang tanong.
+        answer_en: The video lagged, so I didn't hear the question.
+        extra_words:
+          - saw, answer, tomorrow
+  - id: online-classes-3-review-06
+    title: In the meeting - Durable recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Isara mo muna ang mikropono kapag hindi ka nagsasalita.
+        answer_en: Mute your microphone when you're not speaking.
+        extra_words:
+          - open, camera, tomorrow
+      - audio: pakiulit_po_putol_putol_ang_tunog
+        audio_text: Pakiulit po, putol-putol ang tunog.
+        type: choice
+        prompt: Which asks the teacher to repeat because of bad audio?
+        answer: Pakiulit po, putol-putol ang tunog
+        distractors:
+          - Pakibilisan po ang klase
+          - Wala po akong kamera
+          - Tapos na po ba tayo
+      - audio: buksan_mo_ang_kamera_mo
+        type: listen
+        answer_tl: Buksan mo ang kamera mo
+        extra_words:
+          - isara, mikropono
+      - type: translate
+        prompt_en: Can you share your screen?
+        answer_tl: Puwede mo bang i-share ang screen mo?
+        extra_words:
+          - kamera, isara, bukas
+      - type: fill_blank
+        sentence: Hindi gumagana ang ___ ko.
+        translation: My microphone isn't working.
+        answer: mikropono
+        options:
+          - mikropono
+          - kamera
+          - kompyuter
+      - type: translate
+        prompt_tl: Buksan mo ang kamera mo.
+        answer_en: Turn on your camera.
+        extra_words:
+          - close, microphone, tomorrow
+      - audio: naka_mute_ka_pa
+        audio_text: Naka-mute ka pa.
+        type: choice
+        prompt: "'Naka-mute ka pa' means..."
+        answer: You're still on mute
+        distractors:
+          - You're too loud
+          - Your camera is off
+          - You left the meeting
+      - type: match
+        pairs:
+          - tl: mikropono
+            en: microphone
+          - tl: kamera
+            en: camera
+          - tl: i-mute
+            en: to mute
+          - tl: i-share
+            en: to share
+  - id: online-classes-4-review-06
+    title: Joining the discussion - Durable recall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: sagutin
+            en: to answer
+          - tl: magtaas ng kamay
+            en: to raise a hand
+          - tl: talakayan
+            en: discussion
+          - tl: komento
+            en: comment
+      - type: translate
+        prompt_tl: Tahimik ang klase kaya walang sumasagot.
+        answer_en: The class is quiet, so nobody is answering.
+        extra_words:
+          - noisy, everyone, teacher
+      - audio: sa_tingin_ko_po_may_ibang_paraan_din
+        audio_text: Sa tingin ko po, may ibang paraan din.
+        type: choice
+        prompt: Which politely disagrees in an online class?
+        answer: Sa tingin ko po, may ibang paraan din
+        distractors:
+          - Mali po kayo lahat
+          - Ayaw ko na po makinig
+          - Bawal po ang komento
+      - audio: may_komento_po_ako
+        type: listen
+        answer_tl: May komento po ako
+        extra_words:
+          - tanong, wala
+      - type: translate
+        prompt_en: Please answer in the chat.
+        answer_tl: Pakisagot na lang sa chat.
+        extra_words:
+          - tanong, huwag, bukas
+      - type: fill_blank
+        sentence: Mahaba ang ___ namin kanina.
+        translation: Our discussion earlier was long.
+        answer: talakayan
+        options:
+          - talakayan
+          - komento
+          - kamera
+      - type: translate
+        prompt_tl: May komento po ako tungkol sa aralin.
+        answer_en: I have a comment about the lesson.
+        extra_words:
+          - question, none, tomorrow
+      - audio: magtaas_ka_ng_kamay
+        audio_text: Magtaas ka ng kamay.
+        type: choice
+        prompt: "'Magtaas ka ng kamay bago magsalita' means..."
+        answer: Raise your hand before speaking
+        distractors:
+          - Wave to the camera
+          - Write your comment
+          - Turn on your camera
+  - id: online-classes-5-review-06
+    title: Mixed practice - Durable recall
+    xp: 10
+    exercises:
+      - audio: panoorin_mo_ang_recording
+        audio_text: Panoorin mo ang recording.
+        type: choice
+        prompt: "'Panoorin mo ang recording' means..."
+        answer: Watch the recording
+        distractors:
+          - Delete the recording
+          - Record the class
+          - Share the recording
+      - type: match
+        pairs:
+          - tl: recording
+            en: recording
+          - tl: panoorin
+            en: to watch
+          - tl: i-download
+            en: to download
+          - tl: nakalimutang mag-log in
+            en: forgot to log in
+      - type: translate
+        prompt_tl: Mas gusto ko ang harapang klase kaysa online.
+        answer_en: I prefer face-to-face class over online.
+        extra_words:
+          - dislike, recording, tomorrow
+      - audio: mas_tipid_pero_mas_mahirap
+        audio_text: Mas tipid pero mas mahirap.
+        type: choice
+        prompt: Which describes online classes fairly?
+        answer: Mas tipid pero mas mahirap makinig nang matagal
+        distractors:
+          - Walang pagkakaiba sa klase sa loob
+          - Wala akong natutunan kailanman
+          - Bawal ang online na klase
+      - audio: na_download_ko_na_ang_modyul
+        type: listen
+        answer_tl: Na-download ko na ang modyul
+        extra_words:
+          - recording, bukas
+      - type: translate
+        prompt_en: I watched the recording last night.
+        answer_tl: Pinanood ko ang recording kagabi.
+        extra_words:
+          - bukas, download, sila
+      - type: fill_blank
+        sentence: ___ akong mag-log in kaya na-absent ako.
+        translation: I forgot to log in, so I was marked absent.
+        answer: Nakalimutan
+        options:
+          - Nakalimutan
+          - Natandaan
+          - Naunahan
+      - type: translate
+        prompt_tl: Na-download ko na ang lahat ng modyul.
+        answer_en: I've already downloaded all the modules.
+        extra_words:
+          - uploaded, none, tomorrow

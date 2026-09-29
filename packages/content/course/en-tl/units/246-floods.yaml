@@ -1,0 +1,271 @@
+id: floods
+title: Floods
+section: out-and-about
+description: Report flood depth, decide whether a road is passable, and manage a flooded house.
+tip: >-
+  Filipinos measure flood depth against the body: "hanggang tuhod" (knee-deep),
+  "hanggang baywang" (waist-deep), "hanggang dibdib" (chest-deep). Passability
+  is asked with "Madaanan ba?" = Can vehicles get through? A road that is
+  flooded is "baha", one that is impassable is "hindi madaanan", and the water
+  going down is "humuhupa na".
+lessons:
+  - id: floods-1
+    title: Flood words
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: baha, en: flood }
+          - { tl: tubig, en: water }
+          - { tl: putik, en: mud }
+          - { tl: kanal, en: drain }
+      - type: choice
+        prompt: "'Bumabaha na' means..."
+        answer: It's starting to flood
+        distractors: [The flood is going down, The rain has stopped, The drain is clogged]
+        audio: bumabaha_na
+        audio_text: Bumabaha na.
+      - type: choice
+        prompt: "'Kanal' means..."
+        answer: Drain or ditch
+        distractors: [River, Puddle, Well]
+        audio: kanal
+        audio_text: Kanal.
+      - type: translate
+        prompt_tl: Baha sa kalye namin.
+        answer_en: Our street is flooded.
+        extra_words: [dry, house, tomorrow]
+      - type: fill_blank
+        sentence: "Barado ang ___ kaya mabilis bumaha."
+        translation: "The drain is clogged so it floods quickly."
+        answer: kanal
+        options: [kanal, putik, bubong]
+      - type: listen
+        audio: malalim_ang_baha_sa_kanto
+        answer_tl: Malalim ang baha sa kanto
+        extra_words: [mababaw, kalye]
+      - type: choice
+        prompt: "'Maputik ang daan' means..."
+        answer: The road is muddy
+        distractors: [The road is flooded, The road is closed, The road is narrow]
+        audio: maputik_ang_daan
+        audio_text: Maputik ang daan.
+      - type: translate
+        prompt_en: The water is rising.
+        answer_tl: Tumataas ang tubig.
+        extra_words: [bumababa, bukas, putik]
+  - id: floods-2
+    title: How deep
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: hanggang tuhod, en: knee-deep }
+          - { tl: hanggang baywang, en: waist-deep }
+          - { tl: hanggang dibdib, en: chest-deep }
+          - { tl: hanggang bukung-bukong, en: ankle-deep }
+      - type: choice
+        prompt: "'Hanggang baywang ang baha' means..."
+        answer: The flood is waist-deep
+        distractors: [The flood is ankle-deep, The flood is chest-deep, The flood is knee-deep]
+        audio: hanggang_baywang_ang_baha
+        audio_text: Hanggang baywang ang baha.
+      - type: translate
+        prompt_en: The flood is knee-deep here.
+        answer_tl: Hanggang tuhod ang baha dito.
+        extra_words: [dibdib, bukas, kalye]
+      - type: fill_blank
+        sentence: "Hanggang ___ na ang tubig sa loob ng bahay."
+        translation: "The water is chest-deep inside the house."
+        answer: dibdib
+        options: [dibdib, tuhod, ulo]
+      - type: translate
+        prompt_tl: Mababaw pa naman dito.
+        answer_en: It's still shallow here.
+        extra_words: [deep, later, house]
+      - type: listen
+        audio: gaano_kalalim_ang_baha_diyan
+        answer_tl: Gaano kalalim ang baha diyan
+        extra_words: [saan, kailan]
+      - type: choice
+        prompt: "Which sentence says the water is going down?"
+        answer: Humuhupa na ang tubig
+        distractors: [Tumataas pa ang tubig, Malinaw ang tubig, Wala nang tubig sa gripo]
+        audio: humuhupa_na_ang_tubig
+        audio_text: Humuhupa na ang tubig.
+      - type: translate
+        prompt_en: It was ankle-deep this morning.
+        answer_tl: Hanggang bukung-bukong lang kaninang umaga.
+        extra_words: [gabi, malalim, bukas]
+  - id: floods-3
+    title: Roads and travel
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: madaanan, en: passable }
+          - { tl: sarado, en: closed }
+          - { tl: iwas, en: to avoid }
+          - { tl: ibang ruta, en: another route }
+      - type: choice
+        prompt: "'Hindi madaanan' means..."
+        answer: It's not passable
+        distractors: [It's a one-way road, It's a toll road, It's under repair]
+        audio: hindi_madaanan
+        audio_text: Hindi madaanan.
+      - type: translate
+        prompt_tl: Madaanan pa ba ang EDSA?
+        answer_en: Is EDSA still passable?
+        extra_words: [closed, tomorrow, deep]
+      - type: fill_blank
+        sentence: "Dumaan tayo sa ___ ruta, baha sa harap."
+        translation: "Let's take another route, it's flooded ahead."
+        answer: ibang
+        options: [ibang, parehong, unang]
+      - type: translate
+        prompt_en: The bus can't get through.
+        answer_tl: Hindi makakadaan ang bus.
+        extra_words: [jeep, bukas, baha]
+      - type: listen
+        audio: sarado_po_ang_daan_papuntang_bayan
+        answer_tl: Sarado po ang daan papuntang bayan
+        extra_words: [bukas, ruta]
+      - type: choice
+        prompt: "Which sentence warns a driver not to cross?"
+        answer: Huwag mong dadaanan, malalim iyan
+        distractors: ["Bilisan mo, mababaw lang", "Dumaan ka doon, sarado", "Iwan mo ang kotse dito"]
+        audio: huwag_mong_dadaanan_malalim_iyan
+        audio_text: Huwag mong dadaanan, malalim iyan.
+      - type: translate
+        prompt_tl: Namatay ang makina sa gitna ng baha.
+        answer_en: The engine died in the middle of the flood.
+        extra_words: [started, road, tomorrow]
+  - id: floods-4
+    title: In the house
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: itaas, en: to move up }
+          - { tl: gamit, en: belongings }
+          - { tl: kuryente, en: electricity }
+          - { tl: saksakan, en: power outlet }
+      - type: choice
+        prompt: "'Itaas natin ang mga gamit' means..."
+        answer: Let's move our things up higher
+        distractors: [Let's sell our things, Let's pack our things, Let's dry our things]
+        audio: itaas_natin_ang_mga_gamit
+        audio_text: Itaas natin ang mga gamit.
+      - type: translate
+        prompt_en: Turn off the electricity.
+        answer_tl: Patayin ang kuryente.
+        extra_words: [buksan, bukas, tubig]
+      - type: fill_blank
+        sentence: "Huwag hawakan ang ___ kapag basa ang sahig."
+        translation: "Don't touch the outlet when the floor is wet."
+        answer: saksakan
+        options: [saksakan, bintana, pinto]
+      - type: translate
+        prompt_tl: Basa na ang lahat sa ibaba.
+        answer_en: Everything downstairs is wet.
+        extra_words: [dry, upstairs, tomorrow]
+      - type: listen
+        audio: ilipat_natin_sa_taas_ang_mga_bata
+        answer_tl: Ilipat natin sa taas ang mga bata
+        extra_words: [ibaba, gamit]
+      - type: choice
+        prompt: "'Pumasok na ang tubig sa bahay' means..."
+        answer: The water got into the house
+        distractors: [The water is at the gate, The tap water is back, The water is clean]
+        audio: pumasok_na_ang_tubig_sa_bahay
+        audio_text: Pumasok na ang tubig sa bahay.
+      - type: translate
+        prompt_en: We'll sleep upstairs tonight.
+        answer_tl: Sa itaas kami matutulog ngayong gabi.
+        extra_words: [ibaba, bukas, baha]
+  - id: floods-5
+    title: Health and cleanup
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: maruming tubig, en: dirty water }
+          - { tl: sakit, en: illness }
+          - { tl: pakuluan, en: to boil }
+          - { tl: linisin, en: to clean }
+      - type: choice
+        prompt: "'Pakuluan ang inuming tubig' means..."
+        answer: Boil the drinking water
+        distractors: [Buy drinking water, Store the drinking water, Filter the drinking water]
+        audio: pakuluan_ang_inuming_tubig
+        audio_text: Pakuluan ang inuming tubig.
+      - type: translate
+        prompt_tl: Huwag lumusong sa maruming tubig.
+        answer_en: Don't wade into the dirty water.
+        extra_words: [drink, later, clean]
+      - type: fill_blank
+        sentence: "___ natin ang bahay pagkatapos humupa ang baha."
+        translation: "Let's clean the house after the flood goes down."
+        answer: Linisin
+        options: [Linisin, Ibenta, Isara]
+      - type: translate
+        prompt_en: Wash your feet with soap.
+        answer_tl: Hugasan mo ang paa mo ng sabon.
+        extra_words: [tubig, bukas, kamay]
+      - type: listen
+        audio: mag_ingat_sa_leptospirosis
+        answer_tl: Mag-ingat sa leptospirosis
+        extra_words: [tubig, sakit]
+      - type: choice
+        prompt: "Which sentence says to see a doctor if you get a fever?"
+        answer: Magpatingin ka sa doktor kapag nilagnat
+        distractors: [Uminom ka ng tubig kapag nilagnat, Matulog ka lang kapag nilagnat, Maligo ka kapag nilagnat]
+        audio: magpatingin_ka_sa_doktor_kapag_nilagnat
+        audio_text: Magpatingin ka sa doktor kapag nilagnat.
+      - type: translate
+        prompt_tl: Itapon natin ang mga basang gamit.
+        answer_en: Let's throw out the soaked things.
+        extra_words: [keep, dry, tomorrow]
+  - id: floods-6
+    title: A flooded morning
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "You call work to say you can't come in. Which is right?"
+        answer: Hindi po ako makakapasok, baha sa amin
+        distractors: [Papasok po ako nang maaga, Bukas po ba kayo?, Magkano po ang pamasahe?]
+        audio: hindi_po_ako_makakapasok_baha_sa_amin
+        audio_text: Hindi po ako makakapasok, baha sa amin.
+      - type: translate
+        prompt_en: The flood is waist-deep on our street.
+        answer_tl: Hanggang baywang ang baha sa kalye namin.
+        extra_words: [tuhod, bukas, kanal]
+      - type: match
+        pairs:
+          - { tl: makapasok, en: to be able to come in }
+          - { tl: work from home, en: work from home }
+          - { tl: mamaya, en: later }
+          - { tl: kapag humupa, en: once it goes down }
+      - type: translate
+        prompt_tl: Magwo-work from home na lang po ako ngayon.
+        answer_en: I'll just work from home today.
+        extra_words: [tomorrow, office, flood]
+      - type: fill_blank
+        sentence: "Papasok po ako ___ humupa ang tubig."
+        translation: "I'll come in once the water goes down."
+        answer: kapag
+        options: [kapag, bago, kahit]
+      - type: listen
+        answer_tl: Ingat po kayo diyan
+        audio: ingat_po_kayo_diyan
+        extra_words: [baha, bukas]
+      - type: choice
+        prompt: "Your colleague replies 'Huwag ka nang pumilit.' She means..."
+        answer: Don't force it, stay put
+        distractors: [Try to come anyway, Come in the afternoon, Call the office later]
+        audio: huwag_ka_nang_pumilit
+        audio_text: Huwag ka nang pumilit.
+      - type: translate
+        prompt_en: Thank you, I'll message you when it clears.
+        answer_tl: Salamat po, magme-message ako kapag humupa na.
+        extra_words: [hindi, kahapon, kanal]

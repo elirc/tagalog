@@ -1,0 +1,419 @@
+# Generated from 256-supermarket.yaml. Review pass 5 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: supermarket-review-05
+title: Supermarket - Review 5
+section: out-and-about
+description: "Review supermarket. Recommended interval: two weeks later."
+tip: Answer from memory before using choices or hints. This production pass changes the exercise order between
+  reviews.
+lessons:
+  - id: supermarket-5-review-05
+    title: Cart and checkout - Production
+    xp: 10
+    exercises:
+      - audio: plastic_o_paper_po
+        audio_text: Plastic o paper po?
+        type: choice
+        prompt: The cashier asks 'Plastic o paper po?' What is she asking?
+        answer: Which kind of bag you want
+        distractors:
+          - How you will pay
+          - If you have a receipt
+          - If you want a discount
+      - type: translate
+        prompt_en: I will line up at the express lane.
+        answer_tl: Pipila po ako sa express lane.
+        extra_words:
+          - kariton
+          - mamaya
+          - bayad
+      - type: fill_blank
+        sentence: Saan po ako kukuha ng ___?
+        translation: Where do I get a cart?
+        answer: kariton
+        options:
+          - kariton
+          - resibo
+          - sukli
+      - type: translate
+        prompt_tl: Mahaba po ang pila sa counter.
+        answer_en: The line at the counter is long.
+        extra_words:
+          - short
+          - empty
+          - fast
+      - audio: may_suki_card_po_kayo
+        audio_text: May suki card po kayo?
+        type: choice
+        prompt: "'May suki card po kayo?' asks..."
+        answer: Do you have a loyalty card?
+        distractors:
+          - Do you have a receipt?
+          - Do you have change?
+          - Do you have a bag?
+      - audio: dalawang_plastic_po_sana
+        type: listen
+        answer_tl: Dalawang plastic po sana
+        extra_words:
+          - isang
+          - bag
+      - type: translate
+        prompt_tl: May sarili po akong bag.
+        answer_en: I have my own bag.
+        accept:
+          - I brought my own bag
+        extra_words:
+          - cart
+          - receipt
+          - none
+      - type: match
+        pairs:
+          - tl: kariton
+            en: cart
+          - tl: basket
+            en: basket
+          - tl: pila
+            en: line
+          - tl: bagger
+            en: bagger
+  - id: supermarket-6-review-05
+    title: A full shopping trip - Production
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: listahan
+            en: shopping list
+          - tl: nakalimutan
+            en: forgot
+          - tl: kulang
+            en: not enough
+          - tl: sobra
+            en: too much
+      - type: translate
+        prompt_tl: Kulang po ang bayad ninyo.
+        answer_en: Your payment is short.
+        accept:
+          - Your payment is not enough
+        extra_words:
+          - change
+          - receipt
+          - correct
+      - type: fill_blank
+        sentence: Nasa ___ ko ang lahat ng bibilhin.
+        translation: Everything I will buy is on my list.
+        answer: listahan
+        options:
+          - listahan
+          - kariton
+          - bulsa
+      - audio: sobra_po_ang_sukli_ninyo
+        audio_text: Sobra po ang sukli ninyo.
+        type: choice
+        prompt: "'Sobra po ang sukli ninyo' means..."
+        answer: You gave me too much change
+        distractors:
+          - You gave me no change
+          - Your payment is short
+          - Your receipt is missing
+      - audio: tapos_na_po_ako_sa_grocery
+        type: listen
+        answer_tl: Tapos na po ako sa grocery
+        extra_words:
+          - pila
+          - bukas
+      - type: translate
+        prompt_en: Let's go home, we have everything.
+        answer_tl: Umuwi na tayo, kumpleto na tayo.
+        extra_words:
+          - mamaya
+          - kulang
+          - pumila
+      - audio: kuya_saan_po_banda_ang_suka
+        audio_text: Kuya, saan po banda ang suka?
+        type: choice
+        prompt: "You cannot find the vinegar. Ask a staff member:"
+        answer: Kuya, saan po banda ang suka?
+        distractors:
+          - Kuya, magkano po ang suka?
+          - Kuya, sarado na po ba?
+          - Kuya, may sukli po ba kayo?
+      - type: translate
+        prompt_en: I forgot the sugar.
+        answer_tl: Nakalimutan ko po ang asukal.
+        extra_words:
+          - bigas
+          - bumili
+          - mamaya
+  - id: supermarket-1-review-05
+    title: Aisles and sections - Production
+    xp: 10
+    exercises:
+      - audio: isda_at_karne
+        type: listen
+        answer_tl: Isda at karne
+        extra_words:
+          - gulay
+          - prutas
+      - audio: gatas
+        audio_text: Gatas.
+        type: choice
+        prompt: "'Gatas' means..."
+        answer: Milk
+        distractors:
+          - Juice
+          - Oil
+          - Salt
+      - type: translate
+        prompt_en: Where is the rice?
+        answer_tl: Saan po ang bigas?
+        extra_words:
+          - gulay
+          - magkano
+          - mahal
+      - type: match
+        pairs:
+          - tl: gulay
+            en: vegetables
+          - tl: prutas
+            en: fruit
+          - tl: karne
+            en: meat
+          - tl: bigas
+            en: rice
+      - audio: bigas
+        audio_text: Bigas.
+        type: choice
+        prompt: "'Bigas' means..."
+        answer: Uncooked rice
+        distractors:
+          - Cooked rice
+          - Flour
+          - Sugar
+      - audio: karne
+        audio_text: Karne.
+        type: choice
+        prompt: "'Karne' means..."
+        answer: Meat
+        distractors:
+          - Fish
+          - Cheese
+          - Bread
+      - type: translate
+        prompt_tl: Bumibili ako ng gulay at prutas.
+        answer_en: I am buying vegetables and fruit.
+        extra_words:
+          - meat
+          - rice
+          - selling
+      - type: fill_blank
+        sentence: Nasa likod po ang ___.
+        translation: The meat is at the back.
+        answer: karne
+        options:
+          - karne
+          - bigas
+          - gatas
+  - id: supermarket-2-review-05
+    title: Finding things - Production
+    xp: 10
+    exercises:
+      - audio: nasa_unang_pasilyo_po
+        type: listen
+        answer_tl: Nasa unang pasilyo po
+        extra_words:
+          - ikalawang
+          - istante
+      - type: translate
+        prompt_tl: Hinahanap ko po ang toyo.
+        answer_en: I am looking for the soy sauce.
+        extra_words:
+          - vinegar
+          - buying
+          - aisle
+      - type: match
+        pairs:
+          - tl: banda
+            en: around where
+          - tl: pasilyo
+            en: aisle
+          - tl: ubos
+            en: sold out
+          - tl: istante
+            en: shelf
+      - audio: saan_po_banda_ang_gatas
+        audio_text: Saan po banda ang gatas?
+        type: choice
+        prompt: How do you ask roughly where the milk is?
+        answer: Saan po banda ang gatas?
+        distractors:
+          - Magkano po banda ang gatas?
+          - Kailan po banda ang gatas?
+          - Sino po banda ang gatas?
+      - type: translate
+        prompt_tl: Nasa ikatlong pasilyo po ang asukal.
+        answer_en: The sugar is in the third aisle.
+        extra_words:
+          - second
+          - salt
+          - shelf
+      - type: translate
+        prompt_en: The eggs are sold out.
+        answer_tl: Ubos na po ang itlog.
+        extra_words:
+          - gatas
+          - marami
+          - bukas
+      - type: fill_blank
+        sentence: Nasa taas po ng ___ ang mantika.
+        translation: The cooking oil is on top of the shelf.
+        answer: istante
+        options:
+          - istante
+          - pasilyo
+          - pinto
+      - audio: wala_na_po_sa_stock
+        audio_text: Wala na po sa stock.
+        type: choice
+        prompt: "'Wala na po sa stock' means..."
+        answer: It is out of stock
+        distractors:
+          - It is in the back
+          - It is on sale
+          - It is very cheap
+  - id: supermarket-3-review-05
+    title: How much and how many - Production
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Mura po ngayon ang kamatis.
+        answer_en: Tomatoes are cheap today.
+        extra_words:
+          - expensive
+          - onions
+          - tomorrow
+      - type: match
+        pairs:
+          - tl: kilo
+            en: kilo
+          - tl: pakete
+            en: packet
+          - tl: dosena
+            en: dozen
+          - tl: bote
+            en: bottle
+      - audio: isang_kilo_ng_bigas
+        audio_text: Isang kilo ng bigas.
+        type: choice
+        prompt: "'Isang kilo ng bigas' means..."
+        answer: One kilo of rice
+        distractors:
+          - One sack of rice
+          - One cup of rice
+          - One packet of rice
+      - type: translate
+        prompt_en: Two bottles of water, please.
+        answer_tl: Dalawang bote ng tubig po.
+        extra_words:
+          - tatlong
+          - gatas
+          - kilo
+      - type: fill_blank
+        sentence: Isang ___ po ng itlog.
+        translation: One dozen eggs, please.
+        answer: dosena
+        options:
+          - dosena
+          - kilo
+          - bote
+      - type: translate
+        prompt_tl: Magkano po ang kilo ng manok?
+        answer_en: How much is a kilo of chicken?
+        extra_words:
+          - pork
+          - bottle
+          - where
+      - audio: kalahating_kilo_po
+        audio_text: Kalahating kilo po.
+        type: choice
+        prompt: How do you ask for half a kilo?
+        answer: Kalahating kilo po
+        distractors:
+          - Dalawang kilo po
+          - Isang dosena po
+          - Tatlong bote po
+      - audio: tatlong_pakete_po
+        type: listen
+        answer_tl: Tatlong pakete po
+        extra_words:
+          - dalawang
+          - bote
+  - id: supermarket-4-review-05
+    title: Fresh or not - Production
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: sariwa
+            en: fresh
+          - tl: panis
+            en: spoiled
+          - tl: hinog
+            en: ripe
+          - tl: expiry
+            en: expiry date
+      - audio: sariwa_po_ba_ito
+        audio_text: Sariwa po ba ito?
+        type: choice
+        prompt: "'Sariwa po ba ito?' asks..."
+        answer: Is this fresh?
+        distractors:
+          - Is this cheap?
+          - Is this cooked?
+          - Is this imported?
+      - type: translate
+        prompt_en: This banana is not ripe yet.
+        answer_tl: Hindi pa hinog ang saging na ito.
+        extra_words:
+          - panis
+          - sariwa
+          - mahal
+      - type: fill_blank
+        sentence: Tingnan po natin ang ___ ng gatas.
+        translation: Let's check the expiry date of the milk.
+        answer: expiry
+        options:
+          - expiry
+          - presyo
+          - kulay
+      - type: translate
+        prompt_tl: Panis na po ang tinapay.
+        answer_en: The bread has gone bad.
+        accept:
+          - The bread is spoiled
+        extra_words:
+          - fresh
+          - ripe
+          - cheap
+      - audio: kanina_lang_po_dumating_ang_isda
+        audio_text: Kanina lang po dumating ang isda.
+        type: choice
+        prompt: "'Kanina lang po dumating ang isda' means..."
+        answer: The fish arrived just a while ago
+        distractors:
+          - The fish is expensive today
+          - The fish is already sold out
+          - The fish is not fresh
+      - audio: sariwa_po_ang_gulay_dito
+        type: listen
+        answer_tl: Sariwa po ang gulay dito
+        extra_words:
+          - panis
+          - prutas
+      - type: translate
+        prompt_tl: Pakipili po ng hinog na mangga.
+        answer_en: Please pick a ripe mango.
+        extra_words:
+          - green
+          - cheap
+          - buy

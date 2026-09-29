@@ -1,0 +1,401 @@
+# Generated from 182-running-late.yaml. Review pass 5 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: running-late-review-05
+title: Running late - Review 5
+section: everyday
+description: "Review running late. Recommended interval: two weeks later."
+tip: Answer from memory before using choices or hints. This production pass changes the exercise order between
+  reviews.
+lessons:
+  - id: running-late-5-review-05
+    title: Late mix - Production
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I'm in a hurry.
+        answer_tl: Nagmamadali ako.
+        extra_words:
+          - dahan
+          - bukas
+          - huli
+      - audio: dumating_siya_on_time
+        audio_text: Dumating siya on time.
+        type: choice
+        prompt: "'Dumating siya on time' means..."
+        answer: He arrived on time
+        distractors:
+          - He arrived late
+          - He didn't arrive
+          - He left early
+      - type: fill_blank
+        sentence: Umalis tayo nang ___ para hindi tayo mahuli.
+        translation: Let's leave early so we're not late.
+        answer: maaga
+        options:
+          - maaga
+          - gabi
+          - huli
+      - type: translate
+        prompt_tl: Lagi siyang maaga, hindi siya nahuhuli.
+        answer_en: She's always early, she's never late.
+        extra_words:
+          - sometimes
+          - tomorrow
+          - traffic
+      - audio: umalis_tayo_nang_maaga
+        type: listen
+        answer_tl: Umalis tayo nang maaga
+        extra_words:
+          - huli
+          - nagmamadali
+      - type: choice
+        prompt: Which asks how much longer someone will be?
+        answer: Gaano ka pa katagal?
+        distractors:
+          - Nasaan ka galing?
+          - Sino ang kasama mo?
+          - Bakit ka pupunta?
+      - type: translate
+        prompt_en: Take your time, no rush.
+        answer_tl: Dahan-dahan lang, walang habol.
+        extra_words:
+          - bilisan
+          - bukas
+          - huli
+      - type: match
+        pairs:
+          - tl: on time
+            en: on time
+          - tl: maaga
+            en: early
+          - tl: huli
+            en: late
+          - tl: nagmamadali
+            en: in a hurry
+  - id: running-late-6-review-05
+    title: The late message - Production
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: huwag niyo akong hintayin
+            en: don't wait for me
+          - tl: susunod ako
+            en: I'll follow
+          - tl: nandito na ako
+            en: I'm here
+          - tl: pasensya ulit
+            en: sorry again
+      - type: translate
+        prompt_tl: Nandito na ako sa labas, papasok na.
+        answer_en: I'm here outside, coming in now.
+        extra_words:
+          - tomorrow
+          - left
+          - waiting
+      - type: fill_blank
+        sentence: ___ ako, mag-una na kayo.
+        translation: I'll follow, you go ahead.
+        answer: Susunod
+        options:
+          - Susunod
+          - Uuwi
+          - Kakain
+      - audio: nandito_na_ako_sa_labas
+        type: listen
+        answer_tl: Nandito na ako sa labas
+        extra_words:
+          - susunod
+          - pasensya
+      - type: choice
+        prompt: Which apologizes once and moves on?
+        answer: Sorry ulit sa paghihintay, tara kain na
+        distractors:
+          - Sorry sorry sorry talaga
+          - Kasalanan ng trapik lahat
+          - Huwag na tayong kumain
+      - type: translate
+        prompt_tl: Pasensya ulit, tara kain na tayo.
+        answer_en: Sorry again, come on let's eat.
+        extra_words:
+          - tomorrow
+          - leave
+          - wait
+      - audio: male_late_ako_ng_mga_tatlumpung_minuto
+        audio_text: Male-late ako ng mga tatlumpung minuto.
+        type: choice
+        prompt: You'll be 30 minutes late. Which message is clearest?
+        answer: Male-late ako ng mga tatlumpung minuto, sorry
+        distractors:
+          - Male-late ako
+          - Baka hindi ako makarating
+          - Nandito na ako
+      - type: translate
+        prompt_en: Go ahead and eat, don't wait for me.
+        answer_tl: Kain na kayo, huwag niyo akong hintayin.
+        extra_words:
+          - bukas
+          - tapos
+          - trapik
+  - id: running-late-1-review-05
+    title: I'm running late - Production
+    xp: 10
+    exercises:
+      - audio: male_late_ako_nang_konti
+        type: listen
+        answer_tl: Male-late ako nang konti
+        extra_words:
+          - papunta
+          - minuto
+      - type: choice
+        prompt: Which warns someone as early as possible?
+        answer: Heads up, male-late ako ng bente minutos
+        distractors:
+          - Nandito na ako
+          - Hindi na ako pupunta
+          - Maaga ako ngayon
+      - type: translate
+        prompt_en: Start without me.
+        answer_tl: Magsimula na kayo, huwag niyo akong hintayin.
+        extra_words:
+          - tapos
+          - bukas
+          - minuto
+      - type: match
+        pairs:
+          - tl: male-late
+            en: will be late
+          - tl: mahuhuli
+            en: will be delayed
+          - tl: papunta na
+            en: on the way
+          - tl: minuto
+            en: minute
+      - audio: male_late_ako_nang_konti
+        audio_text: Male-late ako nang konti.
+        type: choice
+        prompt: "'Male-late ako nang konti' means..."
+        answer: I'll be a little late
+        distractors:
+          - I'm already there
+          - I'm not coming
+          - I'll be early
+      - audio: papunta_na_ako
+        audio_text: Papunta na ako.
+        type: choice
+        prompt: "'Papunta na ako' means..."
+        answer: I'm on my way
+        distractors:
+          - I'm still at home
+          - I just arrived
+          - I'm going home
+      - type: translate
+        prompt_tl: Mahuhuli ako ng mga sampung minuto.
+        answer_en: I'll be about ten minutes late.
+        extra_words:
+          - early
+          - hours
+          - tomorrow
+      - type: fill_blank
+        sentence: Male-late ako, mga labinlimang ___.
+        translation: I'll be late, about fifteen minutes.
+        answer: minuto
+        options:
+          - minuto
+          - oras
+          - araw
+  - id: running-late-2-review-05
+    title: Why you're late - Production
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: Which explains without making excuses?
+        answer: Trapik kasi, dapat mas maaga akong umalis
+        distractors:
+          - Kasalanan ng lahat
+          - Wala akong kasalanan
+          - Palagi namang ganito
+      - type: translate
+        prompt_en: I overslept, sorry.
+        answer_tl: Nakatulog ako nang matagal, pasensya na.
+        extra_words:
+          - gising
+          - bukas
+          - trapik
+      - type: match
+        pairs:
+          - tl: trapik
+            en: traffic
+          - tl: naiwan
+            en: got left behind
+          - tl: sira ang sasakyan
+            en: the car broke down
+          - tl: nasiraan
+            en: broke down on me
+      - audio: nasiraan_ako_ng_sasakyan
+        audio_text: Nasiraan ako ng sasakyan.
+        type: choice
+        prompt: "'Nasiraan ako ng sasakyan' means..."
+        answer: My car broke down
+        distractors:
+          - I sold my car
+          - I parked my car
+          - I bought a car
+      - type: translate
+        prompt_en: The traffic is terrible.
+        answer_tl: Grabe ang trapik.
+        extra_words:
+          - maganda
+          - bukas
+          - minuto
+      - type: translate
+        prompt_tl: Naiwan ako ng bus, maghihintay pa ako.
+        answer_en: I missed the bus, I still have to wait.
+        extra_words:
+          - caught
+          - tomorrow
+          - early
+      - type: fill_blank
+        sentence: Hindi ako umalis agad, ___ pa ang ulan.
+        translation: I didn't leave right away, the rain was still heavy.
+        answer: malakas
+        options:
+          - malakas
+          - mahina
+          - tapos
+      - audio: grabe_ang_trapik_ngayon
+        type: listen
+        answer_tl: Grabe ang trapik ngayon
+        extra_words:
+          - naiwan
+          - sasakyan
+  - id: running-late-3-review-05
+    title: How far along you are - Production
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Order first, I'll catch up.
+        answer_tl: Mag-order na kayo, susunod ako.
+        extra_words:
+          - hintay
+          - bukas
+          - malapit
+      - type: match
+        pairs:
+          - tl: malapit na
+            en: almost there
+          - tl: nasa daan
+            en: on the road
+          - tl: paparating
+            en: arriving
+          - tl: limang minuto na lang
+            en: five more minutes
+      - audio: malapit_na_ako
+        audio_text: Malapit na ako.
+        type: choice
+        prompt: "'Malapit na ako' means..."
+        answer: I'm almost there
+        distractors:
+          - I just left
+          - I'm far away
+          - I'm waiting
+      - type: translate
+        prompt_tl: Nasa daan pa ako, limang minuto na lang.
+        answer_en: I'm still on the road, just five more minutes.
+        extra_words:
+          - home
+          - hour
+          - tomorrow
+      - type: translate
+        prompt_en: I'm at the corner already.
+        answer_tl: Nasa kanto na ako.
+        extra_words:
+          - malayo
+          - bukas
+          - daan
+      - type: fill_blank
+        sentence: ___ na ako, nakikita ko na kayo.
+        translation: I'm arriving, I can see you already.
+        answer: Paparating
+        options:
+          - Paparating
+          - Aalis
+          - Uuwi
+      - audio: malapit_na_ako_limang_minuto
+        type: listen
+        answer_tl: Malapit na ako limang minuto
+        extra_words:
+          - paparating
+          - kanto
+      - type: choice
+        prompt: Which gives a realistic estimate?
+        answer: Mga bente minutos pa, sorry
+        distractors:
+          - Nandiyan na ako agad
+          - Hindi ko alam
+          - Baka bukas na
+  - id: running-late-4-review-05
+    title: Arriving and apologizing - Production
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: pasensya sa paghihintay
+            en: sorry for the wait
+          - tl: nakarating
+            en: arrived
+          - tl: matagal
+            en: long
+          - tl: hinintay
+            en: waited for
+      - audio: pasensya_na_sa_paghihintay
+        audio_text: Pasensya na sa paghihintay.
+        type: choice
+        prompt: "'Pasensya na sa paghihintay' means..."
+        answer: Sorry for making you wait
+        distractors:
+          - Thanks for coming
+          - I'll wait for you
+          - Let's go now
+      - type: translate
+        prompt_tl: Matagal ba kayong naghintay?
+        answer_en: Did you wait long?
+        extra_words:
+          - early
+          - tomorrow
+          - alone
+      - type: translate
+        prompt_en: Sorry, the traffic was awful.
+        answer_tl: Pasensya na, grabe ang trapik.
+        extra_words:
+          - maganda
+          - bukas
+          - minuto
+      - type: fill_blank
+        sentence: Salamat sa ___ sa akin.
+        translation: Thanks for waiting for me.
+        answer: paghihintay
+        options:
+          - paghihintay
+          - pag-alis
+          - pagkain
+      - audio: pasensya_na_sa_paghihintay
+        type: listen
+        answer_tl: Pasensya na sa paghihintay
+        extra_words:
+          - salamat
+          - trapik
+      - type: choice
+        prompt: Which is a gracious reply to a late friend?
+        answer: Ayos lang, katatapos ko lang mag-order
+        distractors:
+          - Ang tagal mo talaga
+          - Palagi ka na lang late
+          - Umalis na sana ako
+      - type: translate
+        prompt_en: Next time I'll leave earlier.
+        answer_tl: Sa susunod, mas maaga akong aalis.
+        extra_words:
+          - huli
+          - kahapon
+          - trapik

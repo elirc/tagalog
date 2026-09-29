@@ -1,0 +1,279 @@
+id: workplace-problems
+title: Workplace problems
+section: people-and-work
+description: Talk about overwork, unfair treatment, delayed pay and conflicts with coworkers.
+tip: >-
+  Complaints usually start with "sobra" (too much) or "hindi patas" (not fair):
+  "Sobra ang trabaho ko." = My workload is too much. To say something has been
+  happening to you, use the "na-" or "pinag-" forms: "Pinagalitan ako ng amo ko."
+  = My boss scolded me. Keep "po" in when you raise a problem with a superior,
+  even if you drop it with coworkers.
+lessons:
+  - id: workplace-problems-1
+    title: Naming the problem
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: problema, en: problem }
+          - { tl: trabaho, en: work }
+          - { tl: amo, en: boss }
+          - { tl: kasamahan, en: coworker }
+      - type: choice
+        prompt: "'Amo' means..."
+        answer: Boss
+        distractors: [Coworker, Client, Employee]
+        audio: amo
+        audio_text: Amo.
+      - type: choice
+        prompt: "'Kasamahan sa trabaho' means..."
+        answer: Coworker
+        distractors: [Manager, Customer, Applicant]
+        audio: kasamahan_sa_trabaho
+        audio_text: Kasamahan sa trabaho.
+      - type: translate
+        prompt_tl: May problema ako sa trabaho.
+        answer_en: I have a problem at work.
+        extra_words: [school, home, money]
+      - type: fill_blank
+        sentence: "Sobra ang ___ ko ngayong linggo."
+        translation: "My workload is too much this week."
+        answer: trabaho
+        options: [trabaho, tulog, pera]
+      - type: listen
+        audio: may_problema_ako_sa_trabaho
+        answer_tl: May problema ako sa trabaho
+        extra_words: [wala, bahay]
+      - type: choice
+        prompt: "'Sobra' means..."
+        answer: Too much
+        distractors: [Enough, A little, Almost]
+        audio: sobra
+        audio_text: Sobra.
+      - type: translate
+        prompt_en: My boss is strict.
+        answer_tl: Mahigpit ang amo ko.
+        extra_words: [mabait, kasamahan, sobra]
+  - id: workplace-problems-2
+    title: Too much work
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: pagod, en: tired }
+          - { tl: overtime, en: overtime }
+          - { tl: gawain, en: task }
+          - { tl: takdang oras, en: deadline }
+      - type: choice
+        prompt: "'Takdang oras' means..."
+        answer: Deadline
+        distractors: [Break time, Overtime pay, Work schedule]
+        audio: takdang_oras
+        audio_text: Takdang oras.
+      - type: translate
+        prompt_tl: Pagod na pagod ako.
+        answer_en: I am very tired.
+        accept: ["I'm so tired"]
+        extra_words: [hungry, busy, angry]
+      - type: translate
+        prompt_en: I have too many tasks.
+        answer_tl: Sobra ang dami ng gawain ko.
+        extra_words: [konti, oras, pagod]
+      - type: fill_blank
+        sentence: "Nag-___ ako kagabi hanggang alas-diyes."
+        translation: "I worked overtime last night until ten."
+        answer: overtime
+        options: [overtime, almusal, bakasyon]
+        hint: "Filipinos say the English word 'overtime' with a Tagalog prefix."
+      - type: choice
+        prompt: "How do you say the deadline is tomorrow?"
+        answer: Bukas ang takdang oras
+        distractors: [Kahapon ang takdang oras, Wala akong takdang oras, Bukas ang bakasyon]
+        audio: bukas_ang_takdang_oras
+        audio_text: Bukas ang takdang oras.
+      - type: listen
+        audio: pagod_na_ako_sa_trabaho
+        answer_tl: Pagod na ako sa trabaho
+        extra_words: [masaya, bahay]
+      - type: translate
+        prompt_tl: Hindi ko kaya ang lahat ng ito.
+        answer_en: I can't handle all of this.
+        accept: ["I cannot handle all of this"]
+        extra_words: [want, finish, later]
+  - id: workplace-problems-3
+    title: Pay and hours
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: sahod, en: salary }
+          - { tl: naantala, en: delayed }
+          - { tl: kulang, en: short }
+          - { tl: bayad, en: payment }
+      - type: choice
+        prompt: "'Naantala ang sahod' means..."
+        answer: The salary is delayed
+        distractors: [The salary went up, The salary is enough, The salary is on time]
+        audio: naantala_ang_sahod
+        audio_text: Naantala ang sahod.
+      - type: translate
+        prompt_en: My salary is short again.
+        answer_tl: Kulang na naman ang sahod ko.
+        extra_words: [sobra, bayad, bukas]
+      - type: fill_blank
+        sentence: "Kailan po ___ ang sahod namin?"
+        translation: "When will our salary be released?"
+        answer: ilalabas
+        options: [ilalabas, kakainin, bibilhin]
+      - type: choice
+        prompt: "'Hindi ako binayaran sa overtime' means..."
+        answer: I wasn't paid for the overtime
+        distractors: [I didn't do the overtime, I was paid extra, I refused the overtime]
+        audio: hindi_ako_binayaran_sa_overtime
+        audio_text: Hindi ako binayaran sa overtime.
+      - type: listen
+        audio: kulang_ang_sahod_ko
+        answer_tl: Kulang ang sahod ko
+        extra_words: [sobra, bayad]
+      - type: translate
+        prompt_tl: Dalawang linggo nang naantala ang bayad.
+        answer_en: The payment has been delayed for two weeks.
+        extra_words: [month, early, salary]
+      - type: choice
+        prompt: "'Sahod' means..."
+        answer: Salary
+        distractors: [Bonus, Loan, Receipt]
+        audio: sahod
+        audio_text: Sahod.
+  - id: workplace-problems-4
+    title: Conflict with people
+    xp: 15
+    exercises:
+      - type: match
+        pairs:
+          - { tl: away, en: quarrel }
+          - { tl: pinagalitan, en: was scolded }
+          - { tl: hindi patas, en: unfair }
+          - { tl: sisihin, en: to blame }
+      - type: choice
+        prompt: "'Pinagalitan ako ng amo ko' means..."
+        answer: My boss scolded me
+        distractors: [My boss praised me, I scolded my boss, My boss fired me]
+        audio: pinagalitan_ako_ng_amo_ko
+        audio_text: Pinagalitan ako ng amo ko.
+      - type: translate
+        prompt_en: That isn't fair.
+        answer_tl: Hindi iyon patas.
+        accept: ["Hindi 'yon patas."]
+        extra_words: [tama, akin, bukas]
+      - type: translate
+        prompt_tl: Ayoko ng away sa opisina.
+        answer_en: I don't want a quarrel in the office.
+        accept: ["I don't want conflict in the office"]
+        extra_words: [love, meeting, kitchen]
+      - type: fill_blank
+        sentence: "Huwag mo akong ___ sa nangyari."
+        translation: "Don't blame me for what happened."
+        answer: sisihin
+        options: [sisihin, tulungan, hintayin]
+      - type: listen
+        audio: hindi_patas_ang_ginawa_nila
+        answer_tl: Hindi patas ang ginawa nila
+        extra_words: [mabait, akin]
+      - type: choice
+        prompt: "Which sentence reports being shouted at?"
+        answer: Sinigawan ako ng supervisor
+        distractors: [Tinawag ako ng supervisor, Tinulungan ako ng supervisor, Sinamahan ako ng supervisor]
+        audio: sinigawan_ako_ng_supervisor
+        audio_text: Sinigawan ako ng supervisor.
+      - type: translate
+        prompt_tl: Lagi akong sinisisi sa mga pagkakamali.
+        answer_en: I always get blamed for the mistakes.
+        extra_words: [never, praised, salary]
+  - id: workplace-problems-5
+    title: Putting it together
+    xp: 15
+    exercises:
+      - type: match
+        pairs:
+          - { tl: reklamo, en: complaint }
+          - { tl: sumbong, en: report on someone }
+          - { tl: pahinga, en: rest }
+          - { tl: stress, en: stress }
+      - type: choice
+        prompt: "'Magreklamo' means..."
+        answer: To complain
+        distractors: [To resign, To apologize, To be promoted]
+        audio: magreklamo
+        audio_text: Magreklamo.
+      - type: translate
+        prompt_en: I want to complain to HR.
+        answer_tl: Gusto kong magreklamo sa HR.
+        extra_words: [ayoko, amo, bukas]
+      - type: fill_blank
+        sentence: "Kailangan ko ng ___ dahil sobrang stress ako."
+        translation: "I need rest because I am very stressed."
+        answer: pahinga
+        options: [pahinga, gawain, sumbong]
+      - type: translate
+        prompt_tl: Hindi ko na kaya ang stress dito.
+        answer_en: I can't take the stress here anymore.
+        extra_words: [enjoy, money, coworker]
+      - type: listen
+        audio: gusto_kong_magreklamo
+        answer_tl: Gusto kong magreklamo
+        extra_words: [ayoko, bukas]
+      - type: choice
+        prompt: "'Sumbong' most often means..."
+        answer: To report someone to a higher-up
+        distractors: [To ask for a raise, To take a day off, To apply for a job]
+        audio: sumbong
+        audio_text: Sumbong.
+      - type: translate
+        prompt_en: My workload is too much and my pay is short.
+        answer_tl: Sobra ang trabaho ko at kulang ang sahod ko.
+        extra_words: [konti, masaya, pahinga]
+  - id: workplace-problems-6
+    title: Raising it with the boss
+    xp: 15
+    exercises:
+      - type: choice
+        prompt: "Which is the polite way to open a difficult conversation?"
+        answer: "Sir, may sasabihin po sana ako."
+        distractors: ["Sir, makinig ka.", "Sir, mali ka.", "Sir, wala akong pakialam."]
+        audio: sir_may_sasabihin_po_sana_ako
+        audio_text: "Sir, may sasabihin po sana ako."
+      - type: match
+        pairs:
+          - { tl: usapan, en: talk }
+          - { tl: solusyon, en: solution }
+          - { tl: pasensya na, en: sorry }
+          - { tl: pag-uusap, en: discussion }
+      - type: translate
+        prompt_en: Can we talk about my workload?
+        answer_tl: Pwede po ba tayong mag-usap tungkol sa trabaho ko?
+        extra_words: [ayaw, bukas, sahod]
+      - type: translate
+        prompt_tl: Hanap tayo ng solusyon.
+        answer_en: Let's look for a solution.
+        accept: ["Let us look for a solution"]
+        extra_words: [problem, money, forget]
+      - type: fill_blank
+        sentence: "Salamat po sa ___ natin kanina."
+        translation: "Thank you for our talk earlier."
+        answer: usapan
+        options: [usapan, sahod, gawain]
+      - type: listen
+        audio: pwede_po_ba_tayong_mag_usap
+        answer_tl: Pwede po ba tayong mag-usap
+        extra_words: [bukas, ayoko]
+      - type: choice
+        prompt: "'Naiintindihan ko po ang sitwasyon' means..."
+        answer: I understand the situation
+        distractors: [I don't like the situation, I caused the situation, I will report the situation]
+        audio: naiintindihan_ko_po_ang_sitwasyon
+        audio_text: Naiintindihan ko po ang sitwasyon.
+      - type: translate
+        prompt_en: I hope this gets fixed soon.
+        answer_tl: Sana maayos ito agad.
+        extra_words: [ayoko, bukas, problema]

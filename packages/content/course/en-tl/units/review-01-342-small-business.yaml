@@ -1,0 +1,373 @@
+# Generated from 342-small-business.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: small-business-review-01
+title: Running a small business - Review 1
+section: people-and-work
+description: "Review running a small business. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: small-business-1-review-01
+    title: Business words - Recognition
+    xp: 10
+    exercises:
+      - audio: puhunan
+        audio_text: Puhunan.
+        type: choice
+        prompt: "'Puhunan' means..."
+        answer: Capital
+        distractors:
+          - Profit
+          - Debt
+          - Salary
+      - audio: lugi_kami_ngayong_buwan
+        audio_text: Lugi kami ngayong buwan.
+        type: choice
+        prompt: "'Lugi kami ngayong buwan' means..."
+        answer: We lost money this month
+        distractors:
+          - We profited this month
+          - We closed this month
+          - We expanded this month
+      - type: translate
+        prompt_tl: May maliit akong negosyo.
+        answer_en: I have a small business.
+        extra_words:
+          - big, job, none
+      - type: fill_blank
+        sentence: Malaki ang ___ namin ngayong Pasko.
+        translation: Our profit is big this Christmas.
+        answer: tubo
+        options:
+          - tubo
+          - lugi
+          - puhunan
+      - audio: may_maliit_akong_negosyo
+        type: listen
+        answer_tl: May maliit akong negosyo
+        extra_words:
+          - malaki, wala
+      - audio: karinderya
+        audio_text: Karinderya.
+        type: choice
+        prompt: "'Karinderya' is..."
+        answer: A small eatery
+        distractors:
+          - A hardware store
+          - A repair shop
+          - A pawnshop
+      - type: translate
+        prompt_en: I started with twenty thousand.
+        answer_tl: Nagsimula ako sa dalawampung libo.
+        extra_words:
+          - ayoko, bukas, tubo
+      - type: match
+        pairs:
+          - tl: negosyo
+            en: business
+          - tl: puhunan
+            en: capital
+          - tl: tubo
+            en: profit
+          - tl: lugi
+            en: loss
+  - id: small-business-2-review-01
+    title: Starting up - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I'm looking for a good location.
+        answer_tl: Naghahanap ako ng magandang lokasyon.
+        extra_words:
+          - ayoko, bukas, upa
+      - type: fill_blank
+        sentence: May ___ na ako para sa negosyo.
+        translation: I already have a plan for the business.
+        answer: plano
+        options:
+          - plano
+          - lugi
+          - upa
+      - type: translate
+        prompt_tl: Nagsimula kami sa bahay lang.
+        answer_en: We started from home only.
+        extra_words:
+          - store, ended, rent
+      - audio: naghahanap_ako_ng_magandang_lokasyon
+        type: listen
+        answer_tl: Naghahanap ako ng magandang lokasyon
+        extra_words:
+          - ayoko, bukas
+      - audio: magkano_ang_upa_kada_buwan
+        audio_text: Magkano ang upa kada buwan?
+        type: choice
+        prompt: Which asks about monthly rent?
+        answer: Magkano ang upa kada buwan?
+        distractors:
+          - Magkano ang tubo kada buwan?
+          - Ilan ang tao kada buwan?
+          - Kailan ang bayad kada buwan?
+      - type: translate
+        prompt_en: We opened last year.
+        answer_tl: Nagbukas kami noong isang taon.
+        extra_words:
+          - bukas, sarado, plano
+      - type: match
+        pairs:
+          - tl: simula
+            en: beginning
+          - tl: plano
+            en: plan
+          - tl: lokasyon
+            en: location
+          - tl: upa
+            en: rent
+      - audio: mahal_ang_upa_dito
+        audio_text: Mahal ang upa dito.
+        type: choice
+        prompt: "'Mahal ang upa dito' means..."
+        answer: The rent here is expensive
+        distractors:
+          - The location here is far
+          - The customers here are few
+          - The permit here is hard
+  - id: small-business-3-review-01
+    title: Staff - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Isang linggong ___ bago magsimula.
+        translation: One week of training before starting.
+        answer: pagsasanay
+        options:
+          - pagsasanay
+          - pahinga
+          - sweldo
+      - type: translate
+        prompt_tl: Masipag ang mga tauhan ko.
+        answer_en: My staff are hardworking.
+        extra_words:
+          - lazy, customer, few
+      - audio: masipag_ang_mga_tauhan_ko
+        type: listen
+        answer_tl: Masipag ang mga tauhan ko
+        extra_words:
+          - tamad, wala
+      - audio: kulang_kami_ng_tao_ngayon
+        audio_text: Kulang kami ng tao ngayon.
+        type: choice
+        prompt: "'Kulang kami ng tao ngayon' means..."
+        answer: We're short of people right now
+        distractors:
+          - We have too many people
+          - We're closed right now
+          - We pay well right now
+      - type: translate
+        prompt_en: Please come in early tomorrow.
+        answer_tl: Pumasok ka nang maaga bukas.
+        extra_words:
+          - gabi, ayoko, sweldo
+      - type: match
+        pairs:
+          - tl: empleyado
+            en: employee
+          - tl: sweldo
+            en: wage
+          - tl: kumuha
+            en: to hire
+          - tl: pagsasanay
+            en: training
+      - audio: kukuha_ako_ng_dalawang_empleyado
+        audio_text: Kukuha ako ng dalawang empleyado.
+        type: choice
+        prompt: "'Kukuha ako ng dalawang empleyado' means..."
+        answer: I'll hire two employees
+        distractors:
+          - I'll fire two employees
+          - I'll pay two employees
+          - I'll train two employees
+      - type: translate
+        prompt_en: I pay them every fifteenth.
+        answer_tl: Binabayaran ko sila tuwing kinsenas.
+        extra_words:
+          - ayoko, bukas, tubo
+  - id: small-business-4-review-01
+    title: Costs and pricing - Recognition
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_tl: Konti lang ang tubo sa bawat benta.
+        answer_en: The profit on each sale is small.
+        extra_words:
+          - large, cost, monthly
+      - audio: tumaas_ang_gastos_sa_kuryente
+        type: listen
+        answer_tl: Tumaas ang gastos sa kuryente
+        extra_words:
+          - bumaba, wala
+      - audio: mas_mataas_ang_presyo_kaysa_sa_gastos
+        audio_text: Mas mataas ang presyo kaysa sa gastos.
+        type: choice
+        prompt: Which compares cost and price correctly?
+        answer: Mas mataas ang presyo kaysa sa gastos
+        distractors:
+          - Mas mataas ang gastos kaysa sa presyo
+          - Pareho ang presyo at ang tao
+          - Wala akong presyo at gastos
+      - type: translate
+        prompt_en: I record all the expenses.
+        answer_tl: Isinusulat ko ang lahat ng gastos.
+        extra_words:
+          - ayoko, bukas, tubo
+      - type: match
+        pairs:
+          - tl: gastos
+            en: expenses
+          - tl: kuryente
+            en: electricity
+          - tl: sangkap
+            en: ingredients
+          - tl: presyuhan
+            en: to price
+      - audio: tumaas_ang_gastos_sa_kuryente
+        audio_text: Tumaas ang gastos sa kuryente.
+        type: choice
+        prompt: "'Tumaas ang gastos sa kuryente' means..."
+        answer: The electricity cost went up
+        distractors:
+          - The electricity was cut
+          - The rent went up
+          - The profit went up
+      - type: translate
+        prompt_en: I need to raise the prices a little.
+        answer_tl: Kailangan kong itaas nang konti ang presyo.
+        extra_words:
+          - ibaba, ayoko, tubo
+      - type: fill_blank
+        sentence: Mahal na ang mga ___ sa palengke.
+        translation: The ingredients at the market are expensive now.
+        answer: sangkap
+        options:
+          - sangkap
+          - empleyado
+          - upa
+  - id: small-business-5-review-01
+    title: Good months and bad - Recognition
+    xp: 15
+    exercises:
+      - audio: mabagal_ang_benta_ngayon
+        type: listen
+        answer_tl: Mabagal ang benta ngayon
+        extra_words:
+          - mabilis, bukas
+      - audio: nag_iipon_kami_para_sa_tahimik_na_buwan
+        audio_text: Nag-iipon kami para sa tahimik na buwan.
+        type: choice
+        prompt: "'Nag-iipon kami para sa tahimik na buwan' means..."
+        answer: We save for the slow months
+        distractors:
+          - We borrow in slow months
+          - We close in slow months
+          - We hire in slow months
+      - type: translate
+        prompt_en: Sales doubled last month.
+        answer_tl: Doble ang benta noong isang buwan.
+        extra_words:
+          - kalahati, bukas, gastos
+      - type: match
+        pairs:
+          - tl: benta
+            en: sales
+          - tl: tahimik
+            en: slow
+          - tl: abala
+            en: busy
+          - tl: kompetisyon
+            en: competition
+      - audio: mabagal_ang_benta_ngayon
+        audio_text: Mabagal ang benta ngayon.
+        type: choice
+        prompt: "'Mabagal ang benta ngayon' means..."
+        answer: Sales are slow now
+        distractors:
+          - Sales are strong now
+          - The shop is closed now
+          - The staff are new now
+      - type: translate
+        prompt_en: There's a new competitor nearby.
+        answer_tl: May bagong kakumpitensya sa malapit.
+        extra_words:
+          - wala, malayo, tubo
+      - type: fill_blank
+        sentence: Sobrang ___ kami tuwing Disyembre.
+        translation: We are extremely busy every December.
+        answer: abala
+        options:
+          - abala
+          - tahimik
+          - sarado
+      - type: translate
+        prompt_tl: Nakaligtas kami sa mahirap na taon.
+        answer_en: We survived a hard year.
+        extra_words:
+          - easy, month, closed
+  - id: small-business-6-review-01
+    title: Growing - Recognition
+    xp: 15
+    exercises:
+      - audio: unti_unti_lang_huwag_magmadali
+        audio_text: Unti-unti lang, huwag magmadali.
+        type: choice
+        prompt: "'Unti-unti lang, huwag magmadali' means..."
+        answer: Little by little, don't rush
+        distractors:
+          - All at once, hurry up
+          - Stop now and rest
+          - Borrow more and expand
+      - type: translate
+        prompt_en: Thank you for supporting our shop.
+        answer_tl: Salamat sa pagsuporta sa tindahan namin.
+        extra_words:
+          - ayoko, bukas, lugi
+      - audio: magbubukas_kami_ng_pangalawang_sangay_sa_marso
+        audio_text: Magbubukas kami ng pangalawang sangay sa Marso.
+        type: choice
+        prompt: Which announces an expansion?
+        answer: Magbubukas kami ng pangalawang sangay sa Marso.
+        distractors:
+          - Isasara namin ang tindahan sa Marso.
+          - Wala kaming plano sa Marso.
+          - Uutang kami sa Marso.
+      - type: match
+        pairs:
+          - tl: sangay
+            en: branch
+          - tl: lumago
+            en: to grow
+          - tl: pangarap
+            en: dream
+          - tl: panganib
+            en: risk
+      - type: translate
+        prompt_en: The business is growing slowly.
+        answer_tl: Dahan-dahang lumalago ang negosyo.
+        extra_words:
+          - mabilis, ayoko, lugi
+      - type: translate
+        prompt_tl: May panganib pero sulit subukan.
+        answer_en: There's a risk but it's worth trying.
+        extra_words:
+          - safe, never, profit
+      - type: fill_blank
+        sentence: ___ ko na magkaroon ng sariling gusali.
+        translation: It's my dream to have my own building.
+        answer: Pangarap
+        options:
+          - Pangarap
+          - Panganib
+          - Puhunan
+      - audio: dahan_dahang_lumalago_ang_negosyo
+        type: listen
+        answer_tl: Dahan-dahang lumalago ang negosyo
+        extra_words:
+          - mabilis, wala

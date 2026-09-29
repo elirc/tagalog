@@ -1,0 +1,259 @@
+id: asking-permission
+title: Asking permission
+section: foundations
+description: Ask if you may do something, answer someone who asks you, and read signs that say what is not allowed.
+tip: >-
+  "Pwede ba akong umalis?" asks for permission. The linker on the pronoun joins
+  it to the verb, so it is "akong umalis", "kaming sumama", "tayong umupo".
+  When the thing is the focus, the actor takes "ko": "Pwede ko bang hiramin ang
+  payong mo?" The opposite of "pwede" is "bawal": "Bawal pumasok."
+lessons:
+  - id: asking-permission-1
+    title: Pwede ba
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: pwede, en: allowed }
+          - { tl: bawal, en: not allowed }
+          - { tl: sige, en: go ahead }
+          - { tl: sandali, en: a moment }
+      - type: choice
+        prompt: "'Pwede ba akong umupo dito?' means..."
+        answer: May I sit here?
+        distractors: [May I wait here?, May I eat here?, May I park here?]
+        audio: pwede_ba_akong_umupo_dito
+        audio_text: Pwede ba akong umupo dito?
+      - type: translate
+        prompt_tl: Pwede ba akong pumasok?
+        answer_en: May I come in?
+        extra_words: [leave, we]
+      - type: translate
+        prompt_en: May I ask?
+        answer_tl: Pwede ba akong magtanong?
+        extra_words: [umalis, siya]
+      - type: fill_blank
+        sentence: "___ ba akong tumawag?"
+        translation: "May I make a call?"
+        answer: Pwede
+        options: [Pwede, Bakit, Saan]
+      - type: listen
+        audio: pwede_ba_akong_umalis_na
+        answer_tl: Pwede ba akong umalis na
+        extra_words: [pumasok, bukas]
+      - type: choice
+        prompt: "'Bawal' means..."
+        answer: Not allowed
+        distractors: [Allowed, Free, Closed]
+      - type: choice
+        prompt: "Which sentence asks for permission?"
+        answer: "Pwede ba akong tumawag?"
+        distractors: ["Tumawag ako kahapon.", "Hindi siya tumawag.", "Tumatawag siya ngayon."]
+  - id: asking-permission-2
+    title: Asking to do something
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Pwede ba akong umalis?", en: "May I leave?" }
+          - { tl: "Pwede ba akong sumama?", en: "May I come along?" }
+          - { tl: "Pwede ba akong tumawag?", en: "May I make a call?" }
+          - { tl: "Pwede ba akong magtanong?", en: "May I ask a question?" }
+      - type: choice
+        prompt: "'Pwede ba akong umalis nang maaga?' means..."
+        answer: May I leave early?
+        distractors: [May I come in early?, May I arrive late?, May I rest for now?]
+        audio: pwede_ba_akong_umalis_nang_maaga
+        audio_text: Pwede ba akong umalis nang maaga?
+      - type: translate
+        prompt_tl: Pwede ba kaming sumama sa inyo?
+        answer_en: May we come along with you?
+        extra_words: [they, stay]
+      - type: translate
+        prompt_en: May I sit beside you?
+        answer_tl: Pwede ba akong umupo sa tabi mo?
+        extra_words: [tumayo, niya]
+      - type: fill_blank
+        sentence: "Pwede ba ___ magtanong sa guro?"
+        translation: "May I ask the teacher a question?"
+        answer: akong
+        options: [akong, kaming, siyang]
+      - type: listen
+        audio: pwede_ba_akong_sumama_sa_iyo
+        answer_tl: Pwede ba akong sumama sa iyo
+        extra_words: [umalis, kami]
+      - type: choice
+        prompt: "Why is it 'akong' and not 'ako' in 'Pwede ba akong umalis'?"
+        answer: The linker joins it to the verb
+        distractors: [It marks the past tense, It makes the question polite, It makes the subject plural]
+      - type: choice
+        prompt: "'Pwede ba tayong magkita bukas?' means..."
+        answer: Can we meet tomorrow?
+        distractors: [Can we eat here tomorrow?, Can we leave early tomorrow?, Can we call them tomorrow?]
+  - id: asking-permission-3
+    title: Using and borrowing things
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: hiramin, en: to borrow it }
+          - { tl: gamitin, en: to use it }
+          - { tl: pahiram, en: lend me }
+          - { tl: pahingi, en: may I have }
+      - type: choice
+        prompt: "'Pwede ko bang hiramin ang payong mo?' means..."
+        answer: May I borrow your umbrella?
+        distractors: [May I buy your umbrella?, May I keep your umbrella?, May I use your phone?]
+        audio: pwede_ko_bang_hiramin_ang_payong_mo
+        audio_text: Pwede ko bang hiramin ang payong mo?
+      - type: translate
+        prompt_tl: Pwede ko bang gamitin ang telepono mo?
+        answer_en: May I use your phone?
+        extra_words: [borrow, chair]
+      - type: translate
+        prompt_en: May I borrow your pen?
+        answer_tl: Pwede ko bang hiramin ang bolpen mo?
+        extra_words: [gamitin, libro]
+      - type: fill_blank
+        sentence: "___ po ng lapis."
+        translation: "May I borrow a pencil."
+        answer: Pahiram
+        options: [Pahiram, Pabili, Paalam]
+      - type: listen
+        audio: pwede_ko_bang_gamitin_ang_kotse_mo
+        answer_tl: Pwede ko bang gamitin ang kotse mo
+        extra_words: [hiramin, bahay]
+      - type: choice
+        prompt: "'Pahingi po ng tubig' means..."
+        answer: May I have some water
+        distractors: [May I borrow some water, May I buy some water, May I pour the water]
+      - type: choice
+        prompt: "You want to borrow a chair. You say..."
+        answer: "Pwede ko bang hiramin ang upuan?"
+        distractors:
+          - "Pwede ko bang bilhin ang upuan?"
+          - "Pwede ko bang itapon ang upuan?"
+          - "Pwede ko bang ibenta ang upuan?"
+  - id: asking-permission-4
+    title: Yes or no
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Sige, pwede.", en: "Sure, go ahead." }
+          - { tl: "Oo naman.", en: "Of course." }
+          - { tl: "Pasensya na, hindi pwede.", en: "Sorry, that is not possible." }
+          - { tl: "Mamaya na lang.", en: "Later instead." }
+      - type: choice
+        prompt: "'Sige, pwede naman' means..."
+        answer: Sure, that is fine
+        distractors: ["Sorry, that is not allowed", "Wait for me a moment", "Maybe some other day"]
+        audio: sige_pwede_naman
+        audio_text: Sige, pwede naman.
+      - type: translate
+        prompt_tl: Pasensya na, hindi pwede ngayon.
+        answer_en: Sorry, that is not possible now.
+        extra_words: [tomorrow, allowed]
+      - type: translate
+        prompt_en: Yes, you may come along.
+        answer_tl: Oo, pwede kang sumama.
+        extra_words: [hindi, umalis]
+      - type: fill_blank
+        sentence: "Pasensya na, ___ pwede ngayon."
+        translation: "Sorry, it is not possible now."
+        answer: hindi
+        options: [hindi, oo, sige]
+      - type: listen
+        audio: sige_pwede_ka_nang_umuwi
+        answer_tl: Sige pwede ka nang umuwi
+        extra_words: [hindi, bukas]
+      - type: choice
+        prompt: "A friend asks to borrow your bike and you agree. You say..."
+        answer: "Oo, pwede mo itong gamitin"
+        distractors: ["Hindi, ayaw ko nito", "Wala akong bisikleta", "Bawal dito ang bisikleta"]
+      - type: choice
+        prompt: "'Mamaya na lang' means..."
+        answer: Later instead
+        distractors: [Right now, Yesterday only, Never again]
+  - id: asking-permission-5
+    title: What is not allowed
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Bawal pumasok.", en: "No entry." }
+          - { tl: "Bawal manigarilyo.", en: "No smoking." }
+          - { tl: "Bawal pumarada dito.", en: "No parking here." }
+          - { tl: "Bawal kumain dito.", en: "No eating here." }
+      - type: choice
+        prompt: "'Bawal manigarilyo dito' means..."
+        answer: Smoking is not allowed here
+        distractors: [Parking is not allowed here, Eating is not allowed here, Running is not allowed here]
+        audio: bawal_manigarilyo_dito
+        audio_text: Bawal manigarilyo dito.
+      - type: translate
+        prompt_tl: Bawal pumasok ang mga bata.
+        answer_en: Children are not allowed to enter.
+        extra_words: [dogs, leave]
+      - type: translate
+        prompt_en: Parking is not allowed here.
+        answer_tl: Bawal pumarada dito.
+        extra_words: [kumain, doon]
+      - type: fill_blank
+        sentence: "___ kumain sa loob ng silid."
+        translation: "Eating inside the room is not allowed."
+        answer: Bawal
+        options: [Bawal, Pwede, Gusto]
+      - type: listen
+        audio: bawal_dito_ang_mga_aso
+        answer_tl: Bawal dito ang mga aso
+        extra_words: [pwede, pusa]
+      - type: choice
+        prompt: "A sign says 'Bawal pumasok'. You should..."
+        answer: Not go in
+        distractors: [Go in quietly, Knock and enter, Wait then enter]
+      - type: choice
+        prompt: "Which word is the opposite of 'bawal'?"
+        answer: pwede
+        distractors: [sarado, mahal, bago]
+  - id: asking-permission-6
+    title: Asking politely
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Makikiraan po.", en: "Excuse me, let me pass." }
+          - { tl: "Pwede po bang magtanong?", en: "May I ask, please?" }
+          - { tl: "Maaari po ba?", en: "Would that be all right?" }
+          - { tl: "Salamat po.", en: "Thank you." }
+      - type: choice
+        prompt: "'Pwede po bang magtanong?' means..."
+        answer: May I ask a question, please?
+        distractors: ["May I come in, please?", "May I sit down, please?", "May I use this, please?"]
+        audio: pwede_po_bang_magtanong
+        audio_text: Pwede po bang magtanong?
+      - type: translate
+        prompt_tl: Pwede po ba kaming pumasok?
+        answer_en: May we come in, please?
+        extra_words: [they, leave]
+      - type: translate
+        prompt_en: May I ask you something, please?
+        answer_tl: Pwede po ba akong magtanong sa inyo?
+        extra_words: [sumama, kayo]
+      - type: fill_blank
+        sentence: "Pwede ___ ba akong umupo dito?"
+        translation: "May I sit here, please?"
+        answer: po
+        options: [po, ka, mo]
+      - type: listen
+        audio: makikiraan_po_ako
+        answer_tl: Makikiraan po ako
+        extra_words: [salamat, pwede]
+      - type: choice
+        prompt: "Adding 'po' to 'Pwede ba akong umupo?' makes it..."
+        answer: More polite
+        distractors: [A past-tense sentence, A plural sentence, A negative sentence]
+      - type: choice
+        prompt: "An older neighbor asks if she may sit beside you. You answer..."
+        answer: "Opo, maupo po kayo"
+        distractors: ["Hindi po pwede dito", "Bawal po umupo dito", "Mamaya na lang po"]

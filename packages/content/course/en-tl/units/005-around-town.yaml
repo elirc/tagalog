@@ -1,0 +1,280 @@
+id: around-town
+title: Around town
+section: foundations
+description: Places, going, and asking where.
+tip: >-
+  Nasaan asks where something IS ("Nasaan ang banyo?"); saan asks where an
+  action happens ("Saan ka pupunta?"). Answers start with nasa or sa.
+lessons:
+  - id: town-1
+    title: Places
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: bahay, en: house }
+          - { tl: paaralan, en: school }
+          - { tl: palengke, en: market }
+          - { tl: simbahan, en: church }
+      - type: choice
+        prompt: "'Ospital' means..."
+        answer: Hospital
+        distractors: [Hotel, School, Office]
+        audio: ospital
+      - type: listen
+        audio: bahay
+        answer_tl: Bahay
+        extra_words: [palengke, paaralan]
+      - type: fill_blank
+        sentence: "Malaki ang ___ nila."
+        translation: "Their house is big."
+        answer: bahay
+        options: [bahay, simbahan, itlog]
+      - type: translate
+        prompt_tl: Maliit ang paaralan.
+        answer_en: The school is small.
+        extra_words: [big, market, house]
+      - type: match
+        pairs:
+          - { tl: malaki, en: big }
+          - { tl: maliit, en: small }
+          - { tl: maganda, en: beautiful }
+      - type: choice
+        prompt: "Where do you buy fish and vegetables?"
+        answer: Sa palengke
+        distractors: [Sa simbahan, Sa paaralan, Sa ospital]
+        audio: palengke
+        hint: '"sa" = at/to (a place)'
+      - type: translate
+        prompt_en: The church is beautiful.
+        answer_tl: Maganda ang simbahan.
+        extra_words: [malaki, bahay, siya]
+  - id: town-2
+    title: Where is...?
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Nasaan ang palengke?
+        answer_en: Where is the market?
+        extra_words: [school, house, who]
+        audio: nasaan_ang_palengke
+      - type: choice
+        prompt: "To ask where something is, start with..."
+        answer: Nasaan
+        distractors: [Kumusta, Salamat, Magandang]
+        audio: nasaan
+      - type: fill_blank
+        sentence: "___ ang ospital?"
+        translation: "Where is the hospital?"
+        answer: Nasaan
+        options: [Nasaan, Ano, Sino]
+      - type: translate
+        prompt_en: Where is the school?
+        answer_tl: Nasaan ang paaralan?
+        extra_words: [bahay, sa, ako]
+      - type: listen
+        audio: nasaan_ang_palengke
+        answer_tl: Nasaan ang palengke
+        accept: ["Nasaan ang palengke?"]
+        extra_words: [bahay, ospital]
+      - type: choice
+        prompt: "'Nasa bahay ako' means..."
+        answer: I am at home
+        distractors: [I am going home, Where is my house?, This is my house]
+        hint: '"nasa" = located at'
+      - type: fill_blank
+        sentence: "Nasa ___ si Nanay."
+        translation: "Mom is at the market."
+        answer: palengke
+        options: [palengke, kape, bukas]
+      - type: translate
+        prompt_tl: Nasa paaralan ang mga bata.
+        answer_en: The children are at school.
+        extra_words: [market, mom, house]
+        hint: '"mga" makes a noun plural.'
+      - type: match
+        pairs:
+          - { tl: nasaan, en: where is }
+          - { tl: nasa, en: located at }
+          - { tl: ospital, en: hospital }
+          - { tl: bahay, en: house }
+  - id: town-3
+    title: Going places
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Pumunta' means..."
+        answer: Went
+        distractors: [Ate, Slept, Bought]
+        audio: pumunta
+      - type: translate
+        prompt_tl: Pumunta ako sa palengke.
+        answer_en: I went to the market.
+        extra_words: [school, church, she]
+        audio: pumunta_ako_sa_palengke
+      - type: translate
+        prompt_en: She went to church.
+        answer_tl: Pumunta siya sa simbahan.
+        extra_words: [ako, palengke, bahay]
+      - type: fill_blank
+        sentence: "Pumunta kami ___ ospital."
+        translation: "We went to the hospital."
+        answer: sa
+        options: [sa, ng, si]
+      - type: listen
+        audio: pumunta_ako_sa_palengke
+        answer_tl: Pumunta ako sa palengke
+        extra_words: [simbahan, siya]
+      - type: translate
+        prompt_tl: Araw-araw pumupunta ako sa paaralan.
+        answer_en: I go to school every day.
+        accept: ["Every day I go to school"]
+        grading: { hyphens: true }
+        extra_words: [went, market, yesterday]
+      - type: fill_blank
+        sentence: "Pumunta siya sa bahay ___ mabilis."
+        translation: "She went home quickly."
+        answer: nang
+        options: [nang, ng, at]
+        grading: { ng_nang: true }
+      - type: match
+        pairs:
+          - { tl: pumunta, en: went }
+          - { tl: nasaan, en: where is }
+          - { tl: sa, en: to/at }
+          - { tl: mabilis, en: fast }
+  - id: town-4
+    title: More places
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: parke, en: park }
+          - { tl: bangko, en: bank }
+          - { tl: tindahan, en: store }
+          - { tl: kalye, en: street }
+      - type: choice
+        prompt: "'Bangko' means..."
+        answer: Bank
+        distractors: [Park, Store, Street]
+        audio: bangko
+        audio_text: Bangko
+        hint: '"bangko" is also the word for a bench; the sentence tells them apart.'
+      - type: translate
+        prompt_tl: Pumunta kami sa parke.
+        answer_en: We went to the park.
+        extra_words: [market, school, they]
+        audio: pumunta_kami_sa_parke
+      - type: translate
+        prompt_en: The store is small.
+        answer_tl: Maliit ang tindahan.
+        extra_words: [malaki, parke, bangko]
+      - type: fill_blank
+        sentence: "Nasa ___ ang pera ko."
+        translation: "My money is at the bank."
+        answer: bangko
+        options: [bangko, parke, kalye]
+      - type: listen
+        audio: parke
+        answer_tl: Parke
+        extra_words: [bangko, kalye]
+      - type: choice
+        prompt: "Where do children play outside?"
+        answer: Sa parke
+        distractors: [Sa bangko, Sa ospital, Sa tindahan]
+      - type: translate
+        prompt_tl: Maraming tao sa palengke.
+        answer_en: There are many people at the market.
+        accept: ["The market has many people"]
+        extra_words: [store, few, park]
+        hint: '"marami" = many; "tao" = person or people.'
+  - id: town-5
+    title: Coming and going
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: umuwi, en: went home }
+          - { tl: dumating, en: arrived }
+          - { tl: pupunta, en: will go }
+          - { tl: mamaya, en: later }
+      - type: choice
+        prompt: "'Umuwi' means..."
+        answer: Went home
+        distractors: [Arrived, Left home, Woke up]
+        audio: umuwi
+        audio_text: Umuwi
+      - type: translate
+        prompt_tl: Umuwi ako kahapon.
+        answer_en: I went home yesterday.
+        extra_words: [arrived, tomorrow, school]
+        audio: umuwi_ako_kahapon
+      - type: translate
+        prompt_en: She arrived at the market.
+        answer_tl: Dumating siya sa palengke.
+        extra_words: [umuwi, bahay, ako]
+      - type: fill_blank
+        sentence: "___ na ang nanay ko."
+        translation: "My mom has arrived."
+        answer: Dumating
+        options: [Dumating, Umuwi, Pumunta]
+        hint: '"na" here means the thing has already happened.'
+      - type: listen
+        audio: umuwi_ako_kahapon
+        answer_tl: Umuwi ako kahapon
+        extra_words: [dumating, bahay]
+      - type: choice
+        prompt: "'Uuwi ako mamaya' means..."
+        answer: I will go home later
+        distractors: [I went home earlier, I am at home now, I arrived here first]
+        audio: uuwi_ako_mamaya
+        audio_text: Uuwi ako mamaya.
+        hint: '"uuwi" is the will-do form of "umuwi"; "mamaya" = later.'
+      - type: translate
+        prompt_tl: Pupunta ako sa simbahan bukas.
+        answer_en: I will go to church tomorrow.
+        extra_words: [went, market, yesterday]
+  - id: town-6
+    title: My town
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: bayan, en: town }
+          - { tl: lugar, en: place }
+          - { tl: tao, en: person }
+          - { tl: malinis, en: clean }
+      - type: choice
+        prompt: "'Malinis' means..."
+        answer: Clean
+        distractors: [Dirty, Big, Beautiful]
+        audio: malinis
+        audio_text: Malinis
+      - type: translate
+        prompt_tl: Maganda ang bayan ko.
+        answer_en: My town is beautiful.
+        extra_words: [place, small, market]
+        audio: maganda_ang_bayan_ko
+      - type: translate
+        prompt_en: The town is small.
+        answer_tl: Maliit ang bayan.
+        extra_words: [malaki, lugar, malinis]
+      - type: fill_blank
+        sentence: "Maraming ___ sa simbahan."
+        translation: "There are many people at the church."
+        answer: tao
+        options: [tao, lugar, bahay]
+      - type: listen
+        audio: maganda_ang_bayan_ko
+        answer_tl: Maganda ang bayan ko
+        extra_words: [malinis, lugar]
+      - type: choice
+        prompt: "'Anong lugar ito?' asks..."
+        answer: What place is this?
+        distractors: ["Whose place is this?", "How big is this place?", "Who lives here?"]
+        audio: anong_lugar_ito
+        audio_text: Anong lugar ito?
+      - type: translate
+        prompt_tl: Pumunta kami sa bayan kahapon.
+        answer_en: We went to town yesterday.
+        extra_words: [market, tomorrow, they]

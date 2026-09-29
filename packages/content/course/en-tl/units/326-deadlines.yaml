@@ -1,0 +1,268 @@
+id: deadlines
+title: Deadlines
+section: people-and-work
+description: Talk about due dates — committing to one, flagging a slip early, asking for an extension and delivering.
+tip: >-
+  "Hanggang" marks a cutoff: "Hanggang Biyernes lang ito." = This is only until
+  Friday. Two words carry most of the pressure talk: "urgent" and "rush" are
+  used as-is, and "pahabol" is something squeezed in after the cutoff. To ask
+  for more time, "Pwede po bang humingi ng extension hanggang Lunes?" is the
+  standard phrasing.
+lessons:
+  - id: deadlines-1
+    title: Due dates
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: takdang oras, en: deadline }
+          - { tl: hanggang, en: until }
+          - { tl: petsa, en: date }
+          - { tl: ipasa, en: to submit }
+      - type: choice
+        prompt: "'Kailan ang deadline?' asks..."
+        answer: When is the deadline?
+        distractors: [Where do I send it?, Who reviews it?, How long is it?]
+        audio: kailan_ang_deadline
+        audio_text: Kailan ang deadline?
+      - type: translate
+        prompt_tl: Hanggang Biyernes lang ito.
+        answer_en: This is only until Friday.
+        extra_words: [Monday, expensive, tomorrow]
+      - type: fill_blank
+        sentence: "___ ko ito bago mag-alas-singko."
+        translation: "I'll submit this before five."
+        answer: Ipapasa
+        options: [Ipapasa, Kakainin, Bibilhin]
+      - type: translate
+        prompt_en: The deadline is next Monday.
+        answer_tl: Sa susunod na Lunes ang deadline.
+        extra_words: [kahapon, Biyernes, hindi]
+      - type: listen
+        audio: bukas_na_ang_huling_araw
+        answer_tl: Bukas na ang huling araw
+        extra_words: [kahapon, hindi]
+      - type: choice
+        prompt: "'Huling araw' means..."
+        answer: Last day
+        distractors: [First day, Every day, Rest day]
+        audio: huling_araw
+        audio_text: Huling araw.
+      - type: translate
+        prompt_tl: May dalawang araw pa tayo.
+        answer_en: We still have two days.
+        extra_words: [hours, none, yesterday]
+  - id: deadlines-2
+    title: Committing
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: pangako, en: commitment }
+          - { tl: kaya, en: doable }
+          - { tl: sapat, en: enough }
+          - { tl: realistiko, en: realistic }
+      - type: choice
+        prompt: "'Kaya ko po iyan sa Miyerkules' means..."
+        answer: I can do that by Wednesday
+        distractors: [I did that on Wednesday, I can't do that Wednesday, I'll ask on Wednesday]
+        audio: kaya_ko_po_iyan_sa_miyerkules
+        audio_text: Kaya ko po iyan sa Miyerkules.
+      - type: translate
+        prompt_en: Two days is enough.
+        answer_tl: Sapat na ang dalawang araw.
+        extra_words: [kulang, oras, hindi]
+      - type: fill_blank
+        sentence: "Hindi po ___ ang oras para sa lahat ng ito."
+        translation: "The time isn't enough for all of this."
+        answer: sapat
+        options: [sapat, mahal, malayo]
+      - type: translate
+        prompt_tl: Realistiko po ba ang timeline na ito?
+        answer_en: Is this timeline realistic?
+        extra_words: [expensive, tomorrow, finished]
+      - type: listen
+        audio: kaya_pa_po_natin_ito
+        answer_tl: Kaya pa po natin ito
+        extra_words: [hindi, bukas]
+      - type: choice
+        prompt: "Which sets an honest expectation?"
+        answer: Kaya ko po ang kalahati sa Martes, ang natitira sa Huwebes
+        distractors: [Kaya ko po lahat kahit kailan, Hindi ko po alam, Bahala na po]
+        audio: kaya_ko_po_ang_kalahati_sa_martes
+        audio_text: Kaya ko po ang kalahati sa Martes, ang natitira sa Huwebes.
+      - type: translate
+        prompt_en: I'll start on it today.
+        answer_tl: Sisimulan ko na po ito ngayon.
+        extra_words: [bukas, hindi, sila]
+  - id: deadlines-3
+    title: Falling behind
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: naantala, en: delayed }
+          - { tl: kulang, en: short }
+          - { tl: problema, en: problem }
+          - { tl: dahilan, en: reason }
+      - type: choice
+        prompt: "'Baka hindi ko po maabot ang deadline' means..."
+        answer: I might not make the deadline
+        distractors: [I already made the deadline, I moved the deadline, I forgot the deadline]
+        audio: baka_hindi_ko_po_maabot_ang_deadline
+        audio_text: Baka hindi ko po maabot ang deadline.
+      - type: translate
+        prompt_en: There's a problem with the data.
+        answer_tl: May problema po sa datos.
+        extra_words: [wala, bukas, sila]
+      - type: fill_blank
+        sentence: "___ po ako ng isang araw."
+        translation: "I'm a day behind."
+        answer: Huli
+        options: [Huli, Maaga, Tapos]
+      - type: translate
+        prompt_tl: Naghihintay pa po ako sa ibang team.
+        answer_en: I'm still waiting on another team.
+        extra_words: [finished, tomorrow, bought]
+      - type: listen
+        audio: sasabihin_ko_po_agad_kung_may_pagbabago
+        answer_tl: Sasabihin ko po agad kung may pagbabago
+        extra_words: [bukas, hindi]
+      - type: choice
+        prompt: "Why flag a slip early?"
+        answer: Para may oras pang mag-ayos ang team
+        distractors: [Para hindi na tayo magtrabaho, Para may masisi tayo, Para tumagal ang meeting]
+        hint: "Early warning is easier to absorb than a missed date."
+      - type: translate
+        prompt_en: Sorry, I underestimated the work.
+        answer_tl: Pasensya po, naliitan ko ang trabaho.
+        extra_words: [salamat, bukas, sila]
+  - id: deadlines-4
+    title: Asking for time
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "Which asks for an extension properly?"
+        answer: Pwede po bang humingi ng extension hanggang Lunes?
+        distractors: [Hindi ko na po gagawin, Bakit po ganito kaikli?, Kayo na lang po ang gumawa]
+        audio: pwede_po_bang_humingi_ng_extension_hanggang_lunes
+        audio_text: Pwede po bang humingi ng extension hanggang Lunes?
+      - type: match
+        pairs:
+          - { tl: dagdag na oras, en: extra time }
+          - { tl: palugit, en: grace period }
+          - { tl: humingi, en: to request }
+          - { tl: sagot, en: answer }
+      - type: translate
+        prompt_tl: Kailangan ko po ng dalawang araw pa.
+        answer_en: I need two more days.
+        extra_words: [hours, less, tomorrow]
+      - type: fill_blank
+        sentence: "Pwede po bang bigyan ninyo ako ng ___?"
+        translation: "Could you give me a grace period?"
+        answer: palugit
+        options: [palugit, pagkain, sasakyan]
+      - type: translate
+        prompt_en: I'll send a partial version first.
+        answer_tl: Ipapadala ko po muna ang bahagyang bersyon.
+        extra_words: [huling, bukas, sila]
+      - type: listen
+        audio: hanggang_kailan_po_pwede
+        answer_tl: Hanggang kailan po pwede
+        extra_words: [saan, hindi]
+      - type: choice
+        prompt: "A manager replies 'Hanggang Martes na lang.' That means..."
+        answer: Tuesday is the new limit
+        distractors: [The deadline is cancelled, Tuesday is too late, You have a week more]
+        audio: hanggang_martes_na_lang
+        audio_text: Hanggang Martes na lang.
+      - type: translate
+        prompt_tl: Salamat po sa dagdag na oras.
+        answer_en: Thank you for the extra time.
+        extra_words: [money, never, buy]
+  - id: deadlines-5
+    title: Urgent work
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: madalian, en: urgent }
+          - { tl: rush, en: rushed }
+          - { tl: pahabol, en: last-minute addition }
+          - { tl: prayoridad, en: priority }
+      - type: choice
+        prompt: "'Pahabol' refers to..."
+        answer: Something squeezed in after the cutoff
+        distractors: [The main task, A cancelled task, An early submission]
+        audio: pahabol
+        audio_text: Pahabol.
+      - type: translate
+        prompt_tl: Madalian po ito, kailangan ngayong hapon.
+        answer_en: This is urgent, it's needed this afternoon.
+        extra_words: [tomorrow, cheap, never]
+      - type: fill_blank
+        sentence: "Ano po ang ating ___ ngayon?"
+        translation: "What's our priority today?"
+        answer: prayoridad
+        options: [prayoridad, sahod, meeting]
+      - type: translate
+        prompt_en: Which one should I do first?
+        answer_tl: Alin po ang uunahin ko?
+        extra_words: [kailan, sino, bukas]
+      - type: listen
+        audio: rush_po_ito_pasensya_na
+        answer_tl: Rush po ito pasensya na
+        extra_words: [bukas, hindi]
+      - type: choice
+        prompt: "How do you push back on a rush request?"
+        answer: Kaya po, pero maaantala ang ibang gawain
+        distractors: [Hindi ko po gagawin iyan, Bakit po ako palagi?, Wala po akong sasabihin]
+        audio: kaya_po_pero_maaantala_ang_ibang_gawain
+        audio_text: Kaya po, pero maaantala ang ibang gawain.
+      - type: translate
+        prompt_tl: Ilalagay ko po ito sa unahan.
+        answer_en: I'll put this at the top of the list.
+        extra_words: [bottom, forget, tomorrow]
+  - id: deadlines-6
+    title: Delivering
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: "Naipasa ko na po ang report kanina."
+        answer_en: I already submitted the report earlier.
+        extra_words: [tomorrow, buy, house]
+      - type: choice
+        prompt: "You finish on time. You message your manager..."
+        answer: Tapos na po, nakalakip ang final version
+        distractors: [Hindi ko po natapos, Bukas ko na lang po ipapasa, Nawala po ang file]
+        audio: tapos_na_po_nakalakip_ang_final_version
+        audio_text: Tapos na po, nakalakip ang final version.
+      - type: fill_blank
+        sentence: "Naabot natin ang ___ nang maaga."
+        translation: "We hit the deadline early."
+        answer: deadline
+        options: [deadline, sahod, meeting]
+      - type: translate
+        prompt_en: Let me know if anything needs changing.
+        answer_tl: Sabihin po ninyo kung may kailangang baguhin.
+        extra_words: [huwag, kahapon, sila]
+      - type: match
+        pairs:
+          - { tl: naabot, en: reached }
+          - { tl: baguhin, en: to change }
+          - { tl: rebisyon, en: revision }
+          - { tl: pinal, en: final }
+      - type: listen
+        audio: may_rebisyon_pa_po_ba
+        answer_tl: May rebisyon pa po ba
+        extra_words: [wala, bukas]
+      - type: choice
+        prompt: "'Wala nang pagbabago, pinal na ito' means..."
+        answer: No more changes, this is final
+        distractors: [One more change is needed, We start over tomorrow, The file is missing]
+        audio: wala_nang_pagbabago_pinal_na_ito
+        audio_text: Wala nang pagbabago, pinal na ito.
+      - type: translate
+        prompt_tl: Salamat po sa pasensya habang tinatapos ko ito.
+        answer_en: Thank you for your patience while I finished this.
+        extra_words: [never, money, buy]

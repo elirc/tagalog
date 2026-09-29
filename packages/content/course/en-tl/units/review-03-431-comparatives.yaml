@@ -1,0 +1,416 @@
+# Generated from 431-comparatives.yaml. Review pass 3 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: comparatives-review-03
+title: Comparatives - Review 3
+section: grammar-core
+description: "Review comparatives. Recommended interval: three days later."
+tip: Answer from memory before using choices or hints. This active recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: comparatives-3-review-03
+    title: Less and fewer - Active recall
+    xp: 10
+    exercises:
+      - audio: mas_kaunti_ang_tao_ngayon
+        type: listen
+        answer_tl: Mas kaunti ang tao ngayon
+        extra_words:
+          - marami
+          - kahapon
+      - type: choice
+        prompt: "'Mas konti' and 'mas kaunti' differ how?"
+        answer: Konti is the casual spoken form of kaunti
+        distractors:
+          - Konti is plural
+          - Konti is formal
+          - They mean opposite things
+      - type: fill_blank
+        sentence: Mas ___ ang trapiko sa Linggo.
+        translation: The traffic is lighter on Sunday.
+        answer: magaan
+        options:
+          - magaan
+          - mabigat
+          - mahal
+      - type: match
+        pairs:
+          - tl: mas kaunti
+            en: fewer
+          - tl: mas mura
+            en: cheaper
+          - tl: hindi kasingganda
+            en: not as pretty
+          - tl: mas konti ang tao
+            en: fewer people
+      - hint: Tagalog prefers the opposite adjective over a "less + adjective" phrase.
+        type: choice
+        prompt: How do you usually say 'less expensive'?
+        answer: mas mura
+        distractors:
+          - kulang mahal
+          - mas hindi mahal
+          - maliit mahal
+      - audio: mas_kaunti_ang_tao_ngayon
+        type: translate
+        prompt_tl: Mas kaunti ang tao ngayon.
+        answer_en: There are fewer people today.
+        extra_words:
+          - more
+          - yesterday
+          - expensive
+      - type: fill_blank
+        sentence: Mas ___ ang gulay kaysa sa karne.
+        translation: Vegetables are cheaper than meat.
+        answer: mura
+        options:
+          - mura
+          - mahal
+          - mainit
+      - type: translate
+        prompt_en: This bag is not as heavy.
+        answer_tl: Hindi kasingbigat ang bag na ito.
+        accept:
+          - Mas magaan ang bag na ito
+        extra_words:
+          - mabigat
+          - bahay
+          - siya
+  - id: comparatives-4-review-03
+    title: As ... as - Active recall
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: The thing you match against in a kasing- sentence is marked with...
+        answer: ng (or ni before a name)
+        distractors:
+          - ang
+          - kaysa
+          - sa lamang
+      - type: fill_blank
+        sentence: Hindi ___ ang bagong tindahan sa luma.
+        translation: The new store is not as good as the old one.
+        answer: kasingganda
+        options:
+          - kasingganda
+          - mas ganda
+          - pinakaganda
+      - type: choice
+        prompt: "'Kasingtaas ko siya' means..."
+        answer: He is as tall as me
+        distractors:
+          - He is taller than me
+          - He is shorter than me
+          - He is my height goal
+      - type: match
+        pairs:
+          - tl: kasingtaas
+            en: as tall as
+          - tl: kasinglaki
+            en: as big as
+          - tl: kasingbait
+            en: as kind as
+          - tl: kasingbilis
+            en: as fast as
+      - audio: kasinglaki_ng_bahay_nila_ang_bahay_namin
+        type: translate
+        prompt_tl: Kasinglaki ng bahay nila ang bahay namin.
+        answer_en: Our house is as big as theirs.
+        extra_words:
+          - smaller
+          - garden
+          - older
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: ___ bait ni Ana ang kapatid niya.
+        translation: Her sibling is as kind as Ana.
+        answer: Kasing
+        options:
+          - Kasing
+          - Mas
+          - Pinaka
+      - type: translate
+        prompt_en: This coffee is as hot as that one.
+        answer_tl: Kasinginit ng kape na iyon ang kape na ito.
+        extra_words:
+          - malamig
+          - bahay
+          - mas
+        grading:
+          ng_nang: true
+      - audio: kasinglaki_ng_bahay_nila_ang_bahay_namin
+        type: listen
+        answer_tl: Kasinglaki ng bahay nila ang bahay namin
+        extra_words:
+          - maliit
+          - hardin
+        grading:
+          ng_nang: true
+  - id: comparatives-5-review-03
+    title: Mixed practice - Active recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Mas gusto ko ang kape ___ sa tsaa.
+        translation: I like coffee more than tea.
+        answer: kaysa
+        options:
+          - kaysa
+          - kasing
+          - wala
+      - type: match
+        pairs:
+          - tl: mas mahal kaysa sa dati
+            en: more expensive than before
+          - tl: kasingmura ng dati
+            en: as cheap as before
+          - tl: mas malamig kaysa kahapon
+            en: colder than yesterday
+          - tl: kasinginit ng kahapon
+            en: as hot as yesterday
+      - type: choice
+        prompt: Which sentence compares two things correctly?
+        answer: Mas masipag si Ben kaysa kay Ana.
+        distractors:
+          - Mas masipag si Ben kaysa si Ana.
+          - Kaysa masipag si Ben mas kay Ana.
+          - Mas si Ben masipag kaysa Ana.
+      - audio: mas_malamig_ngayon_kaysa_kahapon
+        type: translate
+        prompt_tl: Mas malamig ngayon kaysa kahapon.
+        answer_en: It is colder today than yesterday.
+        extra_words:
+          - hotter
+          - tomorrow
+          - rainy
+      - type: fill_blank
+        sentence: Mas maganda ang tanawin ___ sa larawan.
+        translation: The view is nicer than in the photo.
+        answer: kaysa
+        options:
+          - kaysa
+          - kasing
+          - napaka
+      - type: translate
+        prompt_en: The jeepney is cheaper than the taxi.
+        answer_tl: Mas mura ang dyip kaysa sa taxi.
+        extra_words:
+          - mahal
+          - bahay
+          - tren
+      - audio: mas_malamig_ngayon_kaysa_kahapon
+        type: listen
+        answer_tl: Mas malamig ngayon kaysa kahapon
+        extra_words:
+          - mainit
+          - bukas
+      - hint: '"Napaka-" is an intensifier, not a comparison.'
+        type: choice
+        prompt: Which one does NOT mean a comparison?
+        answer: Napakainit ngayon.
+        distractors:
+          - Mas mainit ngayon.
+          - Kasinginit ng kahapon.
+          - Hindi kasinginit ng kahapon.
+  - id: comparatives-6-review-03
+    title: Comparing in conversation - Active recall
+    xp: 10
+    exercises:
+      - audio: mas_mabilis_ang_edsa_pero_mas_mahal_ang_toll
+        audio_text: Mas mabilis ang EDSA pero mas mahal ang toll.
+        type: choice
+        prompt: A friend asks which route to take. Which reply compares them?
+        answer: Mas mabilis ang EDSA pero mas mahal ang toll.
+        distractors:
+          - Napakabilis ng EDSA.
+          - Pinakamabilis ang EDSA.
+          - Mabilis ang EDSA.
+      - type: translate
+        prompt_en: I prefer to eat at home because it is cheaper.
+        answer_tl: Mas gusto kong kumain sa bahay kasi mas mura.
+        extra_words:
+          - mahal
+          - bukas
+          - siya
+      - type: match
+        pairs:
+          - tl: Alin ang mas maganda?
+            en: Which one is nicer?
+          - tl: Mas gusto ko ito.
+            en: I prefer this one.
+          - tl: Pareho lang.
+            en: They are the same.
+          - tl: Halos pareho.
+            en: Almost the same.
+      - audio: alin_ang_mas_mura_ang_dyip_o_ang_tricycle
+        type: translate
+        prompt_tl: Alin ang mas mura, ang dyip o ang tricycle?
+        answer_en: Which is cheaper, the jeepney or the tricycle?
+        extra_words:
+          - faster
+          - house
+          - tomorrow
+      - type: fill_blank
+        sentence: Pareho ___ sila ng taas.
+        translation: They are the same height.
+        answer: lang
+        options:
+          - lang
+          - mas
+          - kaysa
+      - audio: alin_ang_mas_mura_ang_dyip_o_ang_tricycle
+        type: listen
+        answer_tl: Alin ang mas mura ang dyip o ang tricycle
+        extra_words:
+          - mabilis
+          - bahay
+      - type: choice
+        prompt: Someone says 'Halos pareho lang.' They mean...
+        answer: There is barely a difference
+        distractors:
+          - One is much better
+          - They are unrelated
+          - It is too expensive
+      - type: fill_blank
+        sentence: Mas maingay dito ___ sa bahay namin.
+        translation: It is noisier here than at our house.
+        answer: kaysa
+        options:
+          - kaysa
+          - kasing
+          - wala
+  - id: comparatives-1-review-03
+    title: Mas — more - Active recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ mahal ang isda ngayon.
+        translation: Fish is more expensive now.
+        answer: Mas
+        options:
+          - Mas
+          - Pinaka
+          - Napaka
+      - type: translate
+        prompt_en: The bus is slower.
+        answer_tl: Mas mabagal ang bus.
+        extra_words:
+          - mabilis
+          - tren
+          - bahay
+      - audio: mas_malaki_ang_bahay_nila
+        type: listen
+        answer_tl: Mas malaki ang bahay nila
+        extra_words:
+          - maliit
+          - kotse
+      - audio: mas_mainit_ang_kape
+        audio_text: Mas mainit ang kape.
+        type: choice
+        prompt: Which is correct for 'the coffee is hotter'?
+        answer: Mas mainit ang kape.
+        distractors:
+          - Mainit mas ang kape.
+          - Ang kape mainit mas.
+          - Mas ang mainit kape.
+      - type: fill_blank
+        sentence: Mas ___ ang pasyalan sa probinsya.
+        translation: The countryside is quieter.
+        answer: tahimik
+        options:
+          - tahimik
+          - maingay
+          - mahal
+      - type: match
+        pairs:
+          - tl: mas mabilis
+            en: faster
+          - tl: mas mabagal
+            en: slower
+          - tl: mas malaki
+            en: bigger
+          - tl: mas maliit
+            en: smaller
+      - type: choice
+        prompt: Where does 'mas' go?
+        answer: Directly before the adjective
+        distractors:
+          - After the adjective
+          - At the end of the sentence
+          - Before the subject
+      - audio: mas_malaki_ang_bahay_nila
+        type: translate
+        prompt_tl: Mas malaki ang bahay nila.
+        answer_en: Their house is bigger.
+        extra_words:
+          - smaller
+          - car
+          - expensive
+  - id: comparatives-2-review-03
+    title: Kaysa — than - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: My sister is taller than me.
+        answer_tl: Mas matangkad ang ate ko kaysa sa akin.
+        extra_words:
+          - maliit
+          - bahay
+          - siya
+      - audio: mas_mabilis_ang_tren_kaysa_sa_bus
+        type: listen
+        answer_tl: Mas mabilis ang tren kaysa sa bus
+        extra_words:
+          - eroplano
+          - mabagal
+      - hint: The "sa" slot becomes "kay" before a name, as always.
+        type: choice
+        prompt: Before a person's name you say...
+        answer: kaysa kay
+        distractors:
+          - kaysa si
+          - kaysa ni
+          - kaysa ang
+      - type: fill_blank
+        sentence: Mas masarap ang luto ni Nanay kaysa ___ sa restawran.
+        translation: Mom's cooking is better than the restaurant's.
+        answer: sa
+        options:
+          - sa
+          - kay
+          - ng
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: In 'Mas mataas siya kaysa sa akin', 'kaysa sa' introduces...
+        answer: The thing being compared against
+        distractors:
+          - The speaker's opinion
+          - A location
+          - A reason
+      - type: match
+        pairs:
+          - tl: kaysa sa akin
+            en: than me
+          - tl: kaysa sa iyo
+            en: than you
+          - tl: kaysa kay Ana
+            en: than Ana
+          - tl: kaysa sa dati
+            en: than before
+      - audio: mas_mabilis_ang_tren_kaysa_sa_bus
+        type: translate
+        prompt_tl: Mas mabilis ang tren kaysa sa bus.
+        answer_en: The train is faster than the bus.
+        extra_words:
+          - slower
+          - plane
+          - cheaper
+      - type: fill_blank
+        sentence: Mas matanda siya ___ sa akin.
+        translation: He is older than me.
+        answer: kaysa
+        options:
+          - kaysa
+          - kasing
+          - mas

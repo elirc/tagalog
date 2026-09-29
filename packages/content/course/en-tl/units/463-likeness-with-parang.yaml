@@ -1,0 +1,271 @@
+id: likeness-with-parang
+title: Likeness with parang and mukhang
+section: grammar-core
+description: Say that one thing is like another, or that something only seems to be the case, with parang, mukhang, tulad ng and gaya ng.
+tip: >-
+  Before a noun, "parang" means like: "Parang palasyo ang bahay nila." Before a
+  verb or a whole clause it means it seems: "Parang uulan." With a pronoun the
+  usual shape is "para" plus the linker — "Para kang bata", not "parang bata
+  ka", though both are heard. "Mukhang", from mukha (face), says something
+  looks a certain way: "Mukhang pagod ka." "Tulad ng" and "gaya ng" mean like
+  or just as, and switch to "ni" before a person's name: "tulad ni Ana".
+lessons:
+  - id: likeness-with-parang-1
+    title: Parang plus a noun
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: parang bata, en: like a child }
+          - { tl: parang palasyo, en: like a palace }
+          - { tl: parang pelikula, en: like a movie }
+          - { tl: parang panaginip, en: like a dream }
+      - type: choice
+        prompt: "'Parang palasyo ang bahay nila' means..."
+        answer: Their house is like a palace
+        distractors: ["Their house is near the palace", "Their house is next to a palace", "They are building a palace"]
+        audio: parang_palasyo_ang_bahay_nila
+        audio_text: Parang palasyo ang bahay nila.
+      - type: translate
+        prompt_tl: Parang panaginip ang nangyari kahapon.
+        answer_en: What happened yesterday was like a dream.
+        extra_words: ["movie", "tomorrow", "morning"]
+        audio: parang_panaginip_ang_nangyari_kahapon
+      - type: fill_blank
+        sentence: "___ pelikula ang kwento ng buhay niya."
+        translation: "The story of his life is like a movie."
+        answer: Parang
+        options: ["Parang", "Gaya", "Tulad"]
+        hint: '"Gaya" and "tulad" need "ng" before the noun.'
+      - type: translate
+        prompt_en: This soup is like my mother's cooking.
+        answer_tl: Parang luto ng nanay ko ang sabaw na ito.
+        extra_words: ["tatay", "bago", "mainit"]
+      - type: listen
+        audio: parang_panaginip_ang_nangyari_kahapon
+        answer_tl: Parang panaginip ang nangyari kahapon
+        extra_words: ["pelikula", "bukas"]
+      - type: choice
+        prompt: "Before a plain noun, 'parang' means..."
+        answer: like
+        distractors: ["with", "for", "from"]
+      - type: fill_blank
+        sentence: "Ang lamig dito, ___ Baguio."
+        translation: "It is so cold here, like Baguio."
+        answer: parang
+        options: ["parang", "gaya", "tulad"]
+  - id: likeness-with-parang-2
+    title: Parang for it seems
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Parang uulan.", en: "It looks like it will rain." }
+          - { tl: "Parang wala siya.", en: "It seems he is not here." }
+          - { tl: "Parang tapos na.", en: "It seems it is finished." }
+          - { tl: "Parang nakalimutan mo.", en: "It seems you forgot." }
+      - type: choice
+        prompt: "'Parang uulan mamaya' means..."
+        answer: It seems it will rain later
+        distractors: ["It rained earlier today", "It is raining hard now", "It will surely rain later"]
+        audio: parang_uulan_mamaya
+        audio_text: Parang uulan mamaya.
+      - type: translate
+        prompt_tl: Parang may nakalimutan tayo sa bahay.
+        answer_en: It seems we forgot something at home.
+        extra_words: ["nothing", "office", "yesterday"]
+        audio: parang_may_nakalimutan_tayo_sa_bahay
+      - type: fill_blank
+        sentence: "___ sarado na ang tindahan, walang ilaw."
+        translation: "It seems the store is closed already, there is no light."
+        answer: Parang
+        options: ["Parang", "Tulad", "Gaya"]
+      - type: translate
+        prompt_en: It seems she is busy today.
+        answer_tl: Parang abala siya ngayon.
+        extra_words: ["bukas", "tahimik", "bata"]
+      - type: listen
+        audio: parang_may_nakalimutan_tayo_sa_bahay
+        answer_tl: Parang may nakalimutan tayo sa bahay
+        extra_words: ["opisina", "kahapon"]
+      - type: choice
+        prompt: "Before a verb or a whole clause, 'parang' means..."
+        answer: it seems
+        distractors: ["it must", "it cannot", "it always"]
+      - type: fill_blank
+        sentence: "___ hindi siya natutuwa sa regalo."
+        translation: "It seems she is not pleased with the gift."
+        answer: Parang
+        options: ["Parang", "Kasi", "Pero"]
+  - id: likeness-with-parang-3
+    title: Para kang with pronouns
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Para kang bata.", en: "You are like a child." }
+          - { tl: "Para siyang artista.", en: "She is like an actress." }
+          - { tl: "Para akong may lagnat.", en: "I feel like I have a fever." }
+          - { tl: "Para kaming magkapatid.", en: "We are like siblings." }
+      - type: choice
+        prompt: "'Para kang bata kung magsalita' means..."
+        answer: You talk like a child
+        distractors: ["You look like a child", "You walk like a child", "You sing like a child"]
+        audio: para_kang_bata_kung_magsalita
+        audio_text: Para kang bata kung magsalita.
+      - type: translate
+        prompt_tl: Para akong may trangkaso ngayon.
+        answer_en: I feel like I have the flu today.
+        extra_words: ["yesterday", "cold", "better"]
+        audio: para_akong_may_trangkaso_ngayon
+      - type: fill_blank
+        sentence: "Para ___ magkapatid, magkamukha kayo."
+        translation: "You are like siblings, you look alike."
+        answer: kayong
+        options: ["kayong", "kayo", "ninyo"]
+        hint: '"Para" takes the linker before a pronoun.'
+      - type: translate
+        prompt_en: She is like an actress in that dress.
+        answer_tl: Para siyang artista sa damit na iyan.
+        extra_words: ["bata", "ako", "bago"]
+      - type: listen
+        audio: para_akong_may_trangkaso_ngayon
+        answer_tl: Para akong may trangkaso ngayon
+        extra_words: ["kahapon", "sipon"]
+      - type: choice
+        prompt: "With a pronoun, 'parang' is usually reshaped as para plus the linker, as in..."
+        answer: Para kang bata
+        distractors: ["Para bata ka", "Parang ka bata", "Para ka bata"]
+      - type: fill_blank
+        sentence: "Para ___ bagong gising, magulo ang buhok mo."
+        translation: "You look like you just woke up, your hair is messy."
+        answer: kang
+        options: ["kang", "ka", "mo"]
+  - id: likeness-with-parang-4
+    title: Mukhang for how it looks
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Mukhang pagod ka.", en: "You look tired." }
+          - { tl: "Mukhang masarap.", en: "It looks delicious." }
+          - { tl: "Mukhang uulan.", en: "It looks like rain." }
+          - { tl: "Mukhang bago.", en: "It looks new." }
+      - type: choice
+        prompt: "'Mukhang pagod ka ngayon' means..."
+        answer: You look tired today
+        distractors: ["You look busy today", "You look better today", "You are surely tired today"]
+        audio: mukhang_pagod_ka_ngayon
+        audio_text: Mukhang pagod ka ngayon.
+      - type: translate
+        prompt_tl: Mukhang masarap ang niluto mong adobo.
+        answer_en: The adobo you cooked looks delicious.
+        extra_words: ["smells", "bought", "soup"]
+        audio: mukhang_masarap_ang_niluto_mong_adobo
+      - type: fill_blank
+        sentence: "___ bago ang sapatos mo, saan mo binili?"
+        translation: "Your shoes look new, where did you buy them?"
+        answer: Mukhang
+        options: ["Mukhang", "Mukha", "Tulad"]
+      - type: translate
+        prompt_en: The sky looks dark, bring an umbrella.
+        answer_tl: Mukhang madilim ang langit, magdala ka ng payong.
+        extra_words: ["maliwanag", "bag", "bukas"]
+      - type: listen
+        audio: mukhang_masarap_ang_niluto_mong_adobo
+        answer_tl: Mukhang masarap ang niluto mong adobo
+        extra_words: ["sabaw", "binili"]
+      - type: choice
+        prompt: "'Mukhang' comes from the word for..."
+        answer: face
+        distractors: ["hand", "eye", "voice"]
+      - type: fill_blank
+        sentence: "___ hindi siya pupunta, wala pa siya hanggang ngayon."
+        translation: "It looks like she is not coming, she is still not here."
+        answer: Mukhang
+        options: ["Mukhang", "Mukha", "Kasi"]
+  - id: likeness-with-parang-5
+    title: Tulad ng and gaya ng
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: tulad ng dati, en: like before }
+          - { tl: gaya ng sinabi mo, en: like you said }
+          - { tl: tulad ni Ana, en: like Ana }
+          - { tl: gaya namin, en: like us }
+      - type: choice
+        prompt: "'Tulad ng dati, maaga siyang umalis' means..."
+        answer: Like before, she left early
+        distractors: ["Unlike before, she left early", "Like before, she arrived early", "Later than before, she left"]
+        audio: tulad_ng_dati_maaga_siyang_umalis
+        audio_text: Tulad ng dati, maaga siyang umalis.
+      - type: translate
+        prompt_tl: Gaya ng sinabi ko, sarado ang opisina tuwing Linggo.
+        answer_en: Like I said, the office is closed every Sunday.
+        extra_words: ["Saturday", "open", "thought"]
+        audio: gaya_ng_sinabi_ko_sarado_ang_opisina_tuwing_linggo
+      - type: fill_blank
+        sentence: "Mahilig siya sa basketbol, tulad ___ tatay niya."
+        translation: "He likes basketball, like his father."
+        answer: ng
+        options: ["ng", "sa", "kay"]
+      - type: translate
+        prompt_en: I want to sing like my older sister.
+        answer_tl: Gusto kong kumanta tulad ng ate ko.
+        extra_words: ["kuya", "sumayaw", "bukas"]
+      - type: listen
+        audio: gaya_ng_sinabi_ko_sarado_ang_opisina_tuwing_linggo
+        answer_tl: Gaya ng sinabi ko sarado ang opisina tuwing Linggo
+        extra_words: ["bukas", "Sabado"]
+      - type: choice
+        prompt: "Before a person's name, 'tulad' is followed by..."
+        answer: ni
+        distractors: ["ng", "si", "ang"]
+      - type: fill_blank
+        sentence: "Umiyak siyang ___ bata kahit matanda na siya."
+        translation: "He cried like a child even though he is old already."
+        answer: parang
+        options: ["parang", "tulad", "gaya"]
+        hint: '"Tulad" and "gaya" would need "ng" after them.'
+  - id: likeness-with-parang-6
+    title: Mixed practice
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: parang, en: like or seems }
+          - { tl: mukhang, en: looks }
+          - { tl: tulad ng, en: like }
+          - { tl: gaya ng, en: just as }
+      - type: choice
+        prompt: "Which one would you use before a person's name?"
+        answer: tulad ni
+        distractors: ["tulad ng", "tulad sa", "tulad ang"]
+      - type: translate
+        prompt_tl: Mukhang pagod siya pero parang masaya pa rin.
+        answer_en: He looks tired but he still seems happy.
+        extra_words: ["sad", "hungry", "tomorrow"]
+        audio: mukhang_pagod_siya_pero_parang_masaya_pa_rin
+      - type: fill_blank
+        sentence: "___ sanay ka na sa trabaho mo."
+        translation: "It looks like you are used to your work already."
+        answer: Mukhang
+        options: ["Mukhang", "Tulad", "Gaya"]
+      - type: translate
+        prompt_en: This place is like our house in the province.
+        answer_tl: Parang bahay namin sa probinsya ang lugar na ito.
+        extra_words: ["opisina", "bago", "sila"]
+      - type: listen
+        audio: mukhang_pagod_siya_pero_parang_masaya_pa_rin
+        answer_tl: Mukhang pagod siya pero parang masaya pa rin
+        extra_words: ["gutom", "bukas"]
+      - type: choice
+        prompt: "Which sentence says something only seems to be true?"
+        answer: Parang wala siya sa bahay.
+        distractors: ["Wala siya sa bahay.", "Nasa bahay siya.", "Umuwi siya sa bahay."]
+      - type: fill_blank
+        sentence: "Umaga pa lang pero ___ gabi na sa dilim ng langit."
+        translation: "It is only morning but it seems like night because the sky is dark."
+        answer: parang
+        options: ["parang", "tulad", "gaya"]

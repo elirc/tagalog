@@ -1,0 +1,266 @@
+id: immigration-customs
+title: Immigration and customs
+section: out-and-about
+description: Answer immigration questions, fill in arrival forms, and clear customs.
+tip: >-
+  Immigration questions are short and direct, and you answer them in the same
+  key: "Ano ang pakay niyo?" = What is your purpose? — "Bakasyon po." Note that
+  "dalaw" means a visit to someone, while "bakasyon" is a holiday. Officers use
+  "po" and expect it back; keep answers to a phrase rather than a full sentence.
+lessons:
+  - id: immigration-customs-1
+    title: Documents
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: bisa, en: visa }
+          - { tl: pakay, en: purpose }
+          - { tl: dayuhan, en: foreigner }
+          - { tl: selyo, en: stamp }
+      - type: choice
+        prompt: "'Pakay' means..."
+        answer: Purpose
+        distractors: [Passport, Baggage, Address]
+        audio: pakay
+        audio_text: Pakay.
+      - type: choice
+        prompt: "'Dayuhan' means..."
+        answer: Foreigner
+        distractors: [Citizen, Officer, Traveller]
+        audio: dayuhan
+        audio_text: Dayuhan.
+      - type: translate
+        prompt_tl: Nasa pasaporte ang selyo.
+        answer_en: The stamp is in the passport.
+        extra_words: [visa, form, officer]
+      - type: fill_blank
+        sentence: "May ___ po ako hanggang Mayo."
+        translation: "I have a visa until May."
+        answer: bisa
+        options: [bisa, selyo, pakay]
+      - type: listen
+        audio: nasa_pasaporte_ang_selyo
+        answer_tl: Nasa pasaporte ang selyo
+        extra_words: [bisa, pakay]
+      - type: choice
+        prompt: "'Ilang araw kayo dito?' asks about..."
+        answer: How long you are staying
+        distractors: [How many bags you have, How many trips you took, How many people are with you]
+        audio: ilang_araw_kayo_dito
+        audio_text: Ilang araw kayo dito?
+      - type: translate
+        prompt_en: My passport is still valid.
+        answer_tl: Balido pa po ang pasaporte ko.
+        extra_words: [bisa, expired, selyo]
+  - id: immigration-customs-2
+    title: Why are you here
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: bakasyon, en: holiday }
+          - { tl: negosyo, en: business }
+          - { tl: dalaw, en: a visit }
+          - { tl: pag-aaral, en: study }
+      - type: choice
+        prompt: "The officer asks your purpose. A holiday answer is..."
+        answer: Bakasyon po.
+        distractors: [Bagahe po., Selyo po., Dayuhan po.]
+        audio: bakasyon_po
+        audio_text: Bakasyon po.
+      - type: translate
+        prompt_en: I am here on business.
+        answer_tl: Negosyo po ang pakay ko.
+        extra_words: [bakasyon, dalaw, pasaporte]
+      - type: fill_blank
+        sentence: "___ po sa pamilya ng asawa ko."
+        translation: "A visit to my spouse's family."
+        answer: Dalaw
+        options: [Dalaw, Negosyo, Selyo]
+      - type: translate
+        prompt_tl: Dalawang linggo lang po ako dito.
+        answer_en: I am only here for two weeks.
+        extra_words: [three, months, visa]
+      - type: listen
+        audio: bakasyon_lang_po
+        answer_tl: Bakasyon lang po
+        extra_words: [negosyo, dalaw]
+      - type: choice
+        prompt: "'Saan po kayo titira?' asks..."
+        answer: Where you will stay
+        distractors: [Where you came from, Where you work, Where your bag is]
+        audio: saan_po_kayo_titira
+        audio_text: Saan po kayo titira?
+      - type: translate
+        prompt_en: I am staying at a hotel in Manila.
+        answer_tl: Sa hotel po ako sa Maynila.
+        extra_words: [bahay, bakasyon, dalaw]
+  - id: immigration-customs-3
+    title: The arrival form
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: pormularyo, en: form }
+          - { tl: punan, en: to fill in }
+          - { tl: tirahan, en: address }
+          - { tl: pirma, en: signature }
+      - type: choice
+        prompt: "'Punan po ninyo ang pormularyo' means..."
+        answer: Please fill in the form
+        distractors: [Please sign the form, Please hand back the form, Please read the form]
+        audio: punan_po_ninyo_ang_pormularyo
+        audio_text: Punan po ninyo ang pormularyo.
+      - type: translate
+        prompt_tl: Ano po ang tirahan niyo dito?
+        answer_en: What is your address here?
+        extra_words: [name, work, passport]
+      - type: fill_blank
+        sentence: "Nakalimutan ko po ang ___ ko."
+        translation: "I forgot my signature."
+        answer: pirma
+        options: [pirma, tirahan, bisa]
+      - type: translate
+        prompt_en: I do not understand this question.
+        answer_tl: Hindi ko po naiintindihan ang tanong na ito.
+        extra_words: [pormularyo, pirma, sagot]
+      - type: listen
+        audio: punan_po_ang_pormularyo
+        answer_tl: Punan po ang pormularyo
+        extra_words: [pirma, tirahan]
+      - type: choice
+        prompt: "You need another form. You say..."
+        answer: Pahingi po ng isa pang pormularyo.
+        distractors: [Bakasyon lang po ako., Wala po akong bagahe., Balido pa po ito.]
+      - type: translate
+        prompt_tl: Pirmahan niyo po sa ibaba.
+        answer_en: Please sign at the bottom.
+        extra_words: [top, form, name]
+  - id: immigration-customs-4
+    title: Customs
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: aduana, en: customs }
+          - { tl: ideklara, en: to declare }
+          - { tl: pasalubong, en: gifts brought home }
+          - { tl: buwis, en: tax }
+      - type: choice
+        prompt: "'May ideklara po ba kayo?' means..."
+        answer: Do you have anything to declare?
+        distractors: [Do you have your passport?, Do you have local currency?, Do you have a return ticket?]
+        audio: may_ideklara_po_ba_kayo
+        audio_text: May ideklara po ba kayo?
+      - type: translate
+        prompt_en: I have nothing to declare.
+        answer_tl: Wala po akong ideklara.
+        extra_words: [may, buwis, aduana]
+      - type: fill_blank
+        sentence: "___ lang po ito para sa pamilya ko."
+        translation: "These are just gifts for my family."
+        answer: Pasalubong
+        options: [Pasalubong, Buwis, Bagahe]
+      - type: translate
+        prompt_tl: May buwis po ba ito?
+        answer_en: Is there a tax on this?
+        extra_words: [free, bag, gift]
+      - type: listen
+        audio: wala_po_akong_ideklara
+        answer_tl: Wala po akong ideklara
+        extra_words: [meron, buwis]
+      - type: choice
+        prompt: "The officer says 'Buksan po ninyo ang maleta.' You should..."
+        answer: Open your suitcase
+        distractors: [Close your suitcase, Weigh your suitcase, Leave your suitcase]
+        audio: buksan_po_ninyo_ang_maleta
+        audio_text: Buksan po ninyo ang maleta.
+      - type: translate
+        prompt_en: These are only clothes and food.
+        answer_tl: Damit at pagkain lang po ito.
+        extra_words: [buwis, aduana, maleta]
+  - id: immigration-customs-5
+    title: Longer answers
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: unang punta, en: first visit }
+          - { tl: kasama, en: companion }
+          - { tl: nag-iisa, en: alone }
+          - { tl: babalik, en: will return }
+      - type: choice
+        prompt: "'Nag-iisa po ako' means..."
+        answer: I am travelling alone
+        distractors: [I am with family, I am in a group, I am the first in line]
+        audio: nag_iisa_po_ako
+        audio_text: Nag-iisa po ako.
+      - type: translate
+        prompt_tl: Unang punta ko po ito sa Pilipinas.
+        answer_en: This is my first visit to the Philippines.
+        extra_words: [second, last, passport]
+      - type: fill_blank
+        sentence: "Ang ___ ko po ay asawa ko."
+        translation: "My companion is my spouse."
+        answer: kasama
+        options: [kasama, bisa, pakay]
+      - type: translate
+        prompt_en: I will return home on the twentieth.
+        answer_tl: Uuwi po ako sa beinte.
+        extra_words: [darating, bisa, kasama]
+      - type: listen
+        audio: unang_punta_ko_po_ito
+        answer_tl: Unang punta ko po ito
+        extra_words: [pangalawa, bakasyon]
+      - type: choice
+        prompt: "The officer asks 'May return ticket po ba kayo?' You show..."
+        answer: Your ticket home
+        distractors: [Your hotel booking, Your bank card, Your baggage tag]
+        audio: may_return_ticket_po_ba_kayo
+        audio_text: May return ticket po ba kayo?
+      - type: translate
+        prompt_tl: Kasama ko po ang mga anak ko.
+        answer_en: My children are with me.
+        extra_words: [alone, friends, parents]
+  - id: immigration-customs-6
+    title: At the counter
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Ano po ang pakay niyo?" , en: "What is your purpose?" }
+          - { tl: "Bakasyon po." , en: "Holiday." }
+          - { tl: "Ilang araw po?" , en: "How many days?" }
+          - { tl: "Sampung araw po." , en: "Ten days." }
+      - type: choice
+        prompt: "Asked 'Ilang araw po kayo dito?' you answer..."
+        answer: Sampung araw po.
+        distractors: [Sampung piso po., Sa hotel po., Wala po akong ideklara.]
+        audio: sampung_araw_po
+        audio_text: Sampung araw po.
+      - type: translate
+        prompt_en: Holiday, ten days, then I go home.
+        answer_tl: Bakasyon po, sampung araw, tapos uuwi na ako.
+        extra_words: [negosyo, buwan, dalaw]
+      - type: fill_blank
+        sentence: "Sa ___ po ako titira, sa Makati."
+        translation: "I will stay at a hotel, in Makati."
+        answer: hotel
+        options: [hotel, aduana, pantalan]
+      - type: translate
+        prompt_tl: Salamat po, tuloy po kayo.
+        answer_en: Thank you, you may go through.
+        extra_words: [wait, back, again]
+      - type: listen
+        audio: ano_po_ang_pakay_niyo
+        answer_tl: Ano po ang pakay niyo
+        extra_words: [ilang, araw]
+      - type: choice
+        prompt: "You did not catch the question. You say..."
+        answer: Pakiulit po.
+        distractors: [Wala po akong ideklara., Sampung araw po., Bakasyon po ako.]
+      - type: translate
+        prompt_en: Sorry, could you repeat that, please.
+        answer_tl: Pasensya po, pakiulit po.
+        extra_words: [salamat, tanong, hindi]

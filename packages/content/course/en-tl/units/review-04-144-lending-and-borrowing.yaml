@@ -1,0 +1,371 @@
+# Generated from 144-lending-and-borrowing.yaml. Review pass 4 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: lending-and-borrowing-review-04
+title: Lending and borrowing - Review 4
+section: everyday
+description: "Review lending and borrowing. Recommended interval: one week later."
+tip: Answer from memory before using choices or hints. This mixed retrieval pass changes the exercise order
+  between reviews.
+lessons:
+  - id: lending-and-borrowing-4-review-04
+    title: Setting the terms - Mixed retrieval
+    xp: 15
+    exercises:
+      - audio: babayaran_ko_sa_susunod_na_linggo
+        type: listen
+        answer_tl: Babayaran ko sa susunod na linggo
+        extra_words:
+          - bukas, buwan
+      - audio: sige_usapan_na_natin_iyon
+        audio_text: Sige, usapan na natin iyon.
+        type: choice
+        prompt: How do you confirm the agreement?
+        answer: Sige, usapan na natin iyon
+        distractors:
+          - Kalimutan na natin iyon
+          - Hindi ako pumapayag
+          - Wala akong utang sa iyo
+      - type: fill_blank
+        sentence: ___ ko babayaran sa katapusan.
+        translation: I'll pay it in full at the end of the month.
+        answer: Buo
+        options:
+          - Buo
+          - Hati
+          - Kulang
+      - type: translate
+        prompt_en: I'll pay it in two installments.
+        answer_tl: Hulugan ko sa dalawang beses.
+        extra_words:
+          - buo, bukas, wala
+      - type: translate
+        prompt_tl: Kailan mo ito maibabalik?
+        answer_en: When can you return this?
+        extra_words:
+          - where, borrow, money
+      - audio: babayaran_ko_sa_sahod
+        audio_text: Babayaran ko sa sahod.
+        type: choice
+        prompt: "'Babayaran ko sa sahod' means..."
+        answer: I'll pay you on payday
+        distractors:
+          - I paid you last month
+          - I can't pay at all
+          - I paid in full already
+      - type: match
+        pairs:
+          - tl: kailan
+            en: when
+          - tl: sa sahod
+            en: on payday
+          - tl: hulugan
+            en: to pay in installments
+          - tl: buo
+            en: in full
+      - type: translate
+        prompt_tl: Mas mabuti kung may nakasulat kayong dalawa.
+        answer_en: It's better if the two of you have it in writing.
+        extra_words:
+          - nobody, payday, cheap
+  - id: lending-and-borrowing-5-review-04
+    title: Following up - Mixed retrieval
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_tl: Hindi maganda kapag utang ang sumira sa pagkakaibigan.
+        answer_en: It's not good when a debt ruins a friendship.
+        extra_words:
+          - money, payday, never
+      - audio: bayad_na_po_ako
+        type: listen
+        answer_tl: Bayad na po ako
+        extra_words:
+          - utang, bukas
+      - audio: kumusta_na_po_ang_usapan_natin
+        audio_text: Kumusta na po ang usapan natin?
+        type: choice
+        prompt: How do you ask for a debt back politely?
+        answer: Kumusta na po ang usapan natin
+        distractors:
+          - Bayaran mo ako ngayon din
+          - Magnanakaw ka pala
+          - Wala ka nang silbi
+      - type: fill_blank
+        sentence: ___ na po ako, nakalimutan ko talaga.
+        translation: I'm sorry, I really forgot.
+        answer: Pasensiya
+        options:
+          - Pasensiya
+          - Salamat
+          - Sige
+      - type: translate
+        prompt_en: Sorry, I'll pay you next week.
+        answer_tl: Pasensiya na, sa susunod na linggo ko babayaran.
+        extra_words:
+          - ngayon, hiniram, wala
+      - type: translate
+        prompt_tl: Paalala lang po sa utang noong isang linggo.
+        answer_en: Just a reminder about the loan from last week.
+        extra_words:
+          - payment, month, sorry
+      - type: match
+        pairs:
+          - tl: paalala
+            en: reminder
+          - tl: singilin
+            en: to collect a debt
+          - tl: bayad na
+            en: already paid
+          - tl: naantala
+            en: delayed
+      - audio: nakalimutan_mo_yata_ang_utang_mo
+        audio_text: Nakalimutan mo yata ang utang mo.
+        type: choice
+        prompt: "'Nakalimutan mo yata ang utang mo' means..."
+        answer: I think you forgot your debt
+        distractors:
+          - You already paid me
+          - I forgot to pay you
+          - You lent me money
+  - id: lending-and-borrowing-6-review-04
+    title: Talking it through - Mixed retrieval
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_tl: Nakautang ka na ba sa kaibigan mo?
+        answer_en: Have you ever borrowed from a friend?
+        extra_words:
+          - lend, money, always
+      - type: translate
+        prompt_tl: Kapag kaya mo naman, huwag kang mangutang.
+        answer_en: If you can manage, don't borrow.
+        extra_words:
+          - always, friend, expensive
+      - type: choice
+        prompt: How do you say you'd rather not borrow at all?
+        answer: Mas gusto kong huwag nang mangutang
+        distractors:
+          - Mas gusto kong mangutang palagi
+          - Ayaw kong magbayad ng utang
+          - Hindi ko kailangan ng pera kahit kailan
+      - audio: salamat_sa_tulong_mo
+        type: listen
+        answer_tl: Salamat sa tulong mo
+        extra_words:
+          - utang, bukas
+      - type: match
+        pairs:
+          - tl: utang na loob
+            en: debt of gratitude
+          - tl: tulong
+            en: help
+          - tl: tiwala
+            en: trust
+          - tl: kaibigan
+            en: friend
+      - type: fill_blank
+        sentence: Malaki ang utang na ___ ko sa iyo.
+        translation: I owe you a great debt of gratitude.
+        answer: loob
+        options:
+          - loob
+          - pera
+          - oras
+      - type: translate
+        prompt_en: Thank you, I'll never forget this.
+        answer_tl: Salamat, hindi ko ito makakalimutan.
+        extra_words:
+          - utang, bukas, wala
+      - audio: huwag_mo_nang_isipin_libre_ko_na
+        audio_text: Huwag mo nang isipin, libre ko na.
+        type: choice
+        prompt: A friend says "Huwag mo nang isipin, libre ko na." He means...
+        answer: He's letting you off, it's his treat
+        distractors:
+          - He wants it back today
+          - He never lent you anything
+          - He'll charge interest
+  - id: lending-and-borrowing-1-review-04
+    title: Borrow and lend - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Nanghiram ako ng libro sa kaibigan ko.
+        answer_en: I borrowed a book from my friend.
+        extra_words:
+          - lent, money, teacher
+      - audio: mangutang
+        audio_text: Mangutang.
+        type: choice
+        prompt: Which verb is used for borrowing money?
+        answer: Mangutang
+        distractors:
+          - Manghiram
+          - Magbenta
+          - Magbayad
+      - audio: pahiram_naman_ng_payong
+        audio_text: Pahiram naman ng payong.
+        type: choice
+        prompt: "'Pahiram naman ng payong' means..."
+        answer: Can I borrow your umbrella
+        distractors:
+          - I'll buy an umbrella
+          - Here's your umbrella
+          - I lost the umbrella
+      - type: match
+        pairs:
+          - tl: manghiram
+            en: to borrow a thing
+          - tl: magpahiram
+            en: to lend
+          - tl: mangutang
+            en: to borrow money
+          - tl: magbayad
+            en: to pay back
+      - type: translate
+        prompt_en: I'll return it tomorrow.
+        answer_tl: Isasauli ko bukas.
+        extra_words:
+          - ngayon, bibilhin, wala
+      - audio: utang
+        audio_text: Utang.
+        type: choice
+        prompt: "'Utang' means..."
+        answer: A debt
+        distractors:
+          - A gift
+          - A savings account
+          - A receipt
+      - audio: pahiram_naman
+        type: listen
+        answer_tl: Pahiram naman
+        extra_words:
+          - salamat, bukas
+      - type: fill_blank
+        sentence: ___ mo ako ng lapis.
+        translation: Lend me a pencil.
+        answer: Pahiramin
+        options:
+          - Pahiramin
+          - Bilhin
+          - Ibigay
+  - id: lending-and-borrowing-2-review-04
+    title: Asking politely - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Pasensiya na, ___ lang naman.
+        translation: Sorry, it's just for a short while.
+        answer: sandali
+        options:
+          - sandali
+          - taon
+          - buwan
+      - type: translate
+        prompt_tl: Kung okay lang sa iyo, mangungutang sana ako.
+        answer_en: If it's okay with you, I'd like to borrow some money.
+        extra_words:
+          - lend, tomorrow, thing
+      - type: translate
+        prompt_en: Can I borrow your phone for a moment?
+        answer_tl: Pahiram naman ng telepono mo sandali.
+        extra_words:
+          - bahay, bilhin, bukas
+      - audio: puwede_po_bang_makautang
+        audio_text: Puwede po bang makautang ng limang daan?
+        type: choice
+        prompt: Which is the politest way to ask to borrow money?
+        answer: Puwede po bang makautang ng limang daan
+        distractors:
+          - Bigyan mo ako ng limang daan
+          - Kailangan ko ng pera mo
+          - Wala kang pakialam sa pera ko
+      - type: match
+        pairs:
+          - tl: puwede po ba
+            en: would it be alright
+          - tl: kung okay lang
+            en: if that's okay
+          - tl: sandali lang
+            en: just for a moment
+          - tl: pasensiya na
+            en: sorry to bother
+      - type: translate
+        prompt_tl: Huwag kang mahiya, tanungin mo lang ako.
+        answer_en: Don't be shy, just ask me.
+        extra_words:
+          - never, money, sorry
+      - audio: puwede_po_bang_manghiram
+        type: listen
+        answer_tl: Puwede po bang manghiram
+        extra_words:
+          - magbayad, salamat
+      - audio: nahihiya_akong_humingi
+        audio_text: Nahihiya akong humingi.
+        type: choice
+        prompt: "'Nahihiya akong humingi' means..."
+        answer: I feel embarrassed asking
+        distractors:
+          - I'm happy to ask
+          - I refuse to ask
+          - I already asked twice
+  - id: lending-and-borrowing-3-review-04
+    title: Saying yes or no - Mixed retrieval
+    xp: 10
+    exercises:
+      - audio: pasensiya_na_hindi_ko_kaya_ngayon
+        audio_text: Pasensiya na, hindi ko kaya ngayon.
+        type: choice
+        prompt: How do you decline gently?
+        answer: Pasensiya na, hindi ko kaya ngayon
+        distractors:
+          - Ayaw ko sa iyo
+          - Huwag ka nang magtanong
+          - Wala kang kuwenta
+      - type: fill_blank
+        sentence: ___ na lang, kapos din ako ngayon.
+        translation: Next time instead, I'm short too right now.
+        answer: Sa susunod
+        options:
+          - Sa susunod
+          - Ngayon din
+          - Kahapon
+      - type: translate
+        prompt_en: I can only lend you two hundred.
+        answer_tl: Dalawang daan lang ang kaya kong ipahiram.
+        extra_words:
+          - libo, bilhin, wala
+      - type: translate
+        prompt_tl: Sige, heto, basta isauli mo.
+        answer_en: Sure, here it is, just return it.
+        extra_words:
+          - sorry, buy, never
+      - audio: pasensiya_ka_na_wala_rin_ako
+        audio_text: Pasensiya ka na, wala rin ako.
+        type: choice
+        prompt: "'Pasensiya ka na, wala rin ako' means..."
+        answer: Sorry, I don't have any either
+        distractors:
+          - Sure, here you go
+          - Ask me tomorrow
+          - I already paid you
+      - type: match
+        pairs:
+          - tl: sige
+            en: sure
+          - tl: pasensiya ka na
+            en: sorry, I can't
+          - tl: wala rin ako
+            en: I don't have any either
+          - tl: sa susunod
+            en: next time
+      - type: translate
+        prompt_tl: Mas mabuting sabihin agad kung hindi kaya.
+        answer_en: It's better to say right away if you can't.
+        extra_words:
+          - later, lend, money
+      - audio: sige_pahihiramin_kita
+        type: listen
+        answer_tl: Sige pahihiramin kita
+        extra_words:
+          - ayaw, bukas

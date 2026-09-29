@@ -1,0 +1,284 @@
+id: evening-routine
+title: Evening routine
+section: everyday
+description: Talk about how you spend your evening and get ready for bed.
+tip: >-
+  "Matulog" is to go to sleep and "natutulog" is to be sleeping or to sleep
+  habitually: "Natutulog ako nang alas-onse." = I sleep at eleven. Add "na" for
+  a change of state — "Antok na ako." means I'm sleepy now, not just sleepy in
+  general. "Bago" plus a verb marks what comes first: "Bago matulog, nagbabasa
+  ako."
+lessons:
+  - id: evening-routine-1
+    title: Coming home
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: umuwi, en: to go home }
+          - { tl: dumating, en: to arrive }
+          - { tl: magpahinga, en: to rest }
+          - { tl: pagod, en: tired }
+      - type: choice
+        prompt: "'Umuuwi ako nang alas-sais' means..."
+        answer: I go home at six
+        distractors: [I leave at six, I sleep at six, I eat at six]
+        audio: umuuwi_ako_nang_alas_sais
+        audio_text: Umuuwi ako nang alas-sais.
+      - type: choice
+        prompt: "'Magpahinga' means..."
+        answer: To rest
+        distractors: [To arrive, To cook, To wash]
+        audio: magpahinga
+        audio_text: Magpahinga.
+      - type: translate
+        prompt_tl: Pagod ako ngayong gabi.
+        answer_en: I'm tired tonight.
+        extra_words: [happy, morning, hungry]
+      - type: fill_blank
+        sentence: "___ na ako sa bahay."
+        translation: "I'm home already."
+        answer: Nandito
+        options: [Nandito, Aalis, Gigising]
+      - type: listen
+        audio: umuwi_na_ako
+        answer_tl: Umuwi na ako
+        extra_words: [aalis, bukas]
+      - type: translate
+        prompt_en: I want to rest first.
+        answer_tl: Gusto ko munang magpahinga.
+        extra_words: [kumain, mamaya, siya]
+        hint: '"Muna" means first, before anything else.'
+      - type: choice
+        prompt: "Someone comes home. What do you say?"
+        answer: Kumusta ang araw mo?
+        distractors: [Anong oras ka gigising?, Magkano po ito?, Saan ang banyo?]
+        audio: kumusta_ang_araw_mo
+        audio_text: Kumusta ang araw mo?
+  - id: evening-routine-2
+    title: Dinner at home
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: hapunan, en: dinner }
+          - { tl: maghapunan, en: to eat dinner }
+          - { tl: handa na, en: ready }
+          - { tl: mesa, en: table }
+      - type: choice
+        prompt: "'Handa na ang hapunan' means..."
+        answer: Dinner is ready
+        distractors: [Dinner is cold, Dinner is finished, Dinner is late]
+        audio: handa_na_ang_hapunan
+        audio_text: Handa na ang hapunan.
+      - type: translate
+        prompt_tl: Naghahapunan kami nang alas-otso.
+        answer_en: We eat dinner at eight.
+        extra_words: [breakfast, nine, cook]
+      - type: translate
+        prompt_en: Let's eat, dinner is ready.
+        answer_tl: Kain na tayo, handa na ang hapunan.
+        extra_words: [almusal, mamaya, siya]
+      - type: fill_blank
+        sentence: "Nasa ___ na ang pagkain."
+        translation: "The food is on the table already."
+        answer: mesa
+        options: [mesa, banyo, hardin]
+      - type: listen
+        audio: kain_na_tayo
+        answer_tl: Kain na tayo
+        extra_words: [mamaya, tulog]
+      - type: choice
+        prompt: "How do you say you already ate?"
+        answer: Kumain na ako
+        distractors: [Kakain pa ako, Gutom pa ako, Nagluluto pa ako]
+        audio: kumain_na_ako
+        audio_text: Kumain na ako.
+      - type: translate
+        prompt_tl: Sabay-sabay kaming kumakain.
+        answer_en: We eat together.
+        accept: ["We all eat together"]
+        extra_words: [alone, slowly, later]
+  - id: evening-routine-3
+    title: After dinner
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: manood, en: to watch }
+          - { tl: magkuwentuhan, en: to chat }
+          - { tl: tumawag, en: to call }
+          - { tl: bago, en: before }
+      - type: choice
+        prompt: "'Nanonood kami ng balita' means..."
+        answer: We watch the news
+        distractors: [We read the news, We wait for the news, We talk about the news]
+        audio: nanonood_kami_ng_balita
+        audio_text: Nanonood kami ng balita.
+      - type: translate
+        prompt_en: We chat after dinner.
+        answer_tl: Nagkukuwentuhan kami pagkatapos ng hapunan.
+        extra_words: [almusal, bago, natutulog]
+      - type: fill_blank
+        sentence: "___ matulog, nagbabasa ako."
+        translation: "Before sleeping, I read."
+        answer: Bago
+        options: [Bago, Pagkatapos, Tuwing]
+      - type: choice
+        prompt: "'Tumawag ka sa akin mamaya' means..."
+        answer: Call me later
+        distractors: [Come here later, Wait for me later, Text me now]
+        audio: tumawag_ka_sa_akin_mamaya
+        audio_text: Tumawag ka sa akin mamaya.
+      - type: listen
+        audio: nagkukuwentuhan_kami
+        answer_tl: Nagkukuwentuhan kami
+        extra_words: [nanonood, gabi]
+      - type: translate
+        prompt_tl: Naglalaba muna ako bago matulog.
+        answer_en: I do the laundry first before sleeping.
+        extra_words: [cook, after, wake]
+      - type: translate
+        prompt_en: What do you do at night?
+        answer_tl: Ano ang ginagawa mo sa gabi?
+        extra_words: [umaga, saan, kanina]
+  - id: evening-routine-4
+    title: Getting ready for bed
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: matulog, en: to go to sleep }
+          - { tl: antok, en: sleepy }
+          - { tl: unan, en: pillow }
+          - { tl: kumot, en: blanket }
+      - type: choice
+        prompt: "'Antok na ako' means..."
+        answer: I'm sleepy now
+        distractors: [I'm awake now, I'm hungry now, I'm ready now]
+        audio: antok_na_ako
+        audio_text: Antok na ako.
+      - type: translate
+        prompt_tl: Natutulog ako nang alas-onse.
+        answer_en: I go to sleep at eleven.
+        extra_words: [ten, wake, morning]
+      - type: fill_blank
+        sentence: "Malamig, kailangan ko ng ___."
+        translation: "It's cold, I need a blanket."
+        answer: kumot
+        options: [kumot, unan, sabon]
+      - type: choice
+        prompt: "How do you say good night to someone?"
+        answer: Magandang gabi, matulog ka na
+        distractors:
+          - "Magandang umaga, gumising ka na"
+          - "Salamat, kain na tayo"
+          - Ingat ka sa daan
+        audio: magandang_gabi_matulog_ka_na
+        audio_text: Magandang gabi, matulog ka na.
+      - type: listen
+        audio: matutulog_na_ako
+        answer_tl: Matutulog na ako
+        extra_words: [gigising, kanina]
+      - type: translate
+        prompt_en: Please turn off the light.
+        answer_tl: Pakipatay ang ilaw.
+        extra_words: [buksan, pinto, bintana]
+        hint: '"Paki-" turns a verb into a polite request.'
+      - type: translate
+        prompt_tl: Malambot ang unan ko.
+        answer_en: My pillow is soft.
+        extra_words: [hard, blanket, bed]
+  - id: evening-routine-5
+    title: Putting it together
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: gabi-gabi, en: every night }
+          - { tl: madaling-araw, en: the early hours }
+          - { tl: puyat, en: sleep-deprived }
+          - { tl: maaga matulog, en: to sleep early }
+      - type: choice
+        prompt: "'Puyat ako kahapon' means..."
+        answer: I stayed up late yesterday
+        distractors: [I slept early yesterday, I rested all day yesterday, I woke up early yesterday]
+        audio: puyat_ako_kahapon
+        audio_text: Puyat ako kahapon.
+      - type: translate
+        prompt_tl: Gabi-gabi kaming nanonood ng pelikula.
+        answer_en: We watch a movie every night.
+        extra_words: [morning, read, sometimes]
+      - type: fill_blank
+        sentence: "Huwag kang ___, may pasok ka bukas."
+        translation: "Don't stay up late, you have work tomorrow."
+        answer: mapuyat
+        options: [mapuyat, matulog, kumain]
+      - type: choice
+        prompt: "Which sentence orders the evening correctly?"
+        answer: Naghapunan ako, tapos natulog
+        distractors:
+          - "Natulog ako, tapos naghapunan"
+          - "Gumising ako, tapos naghapunan"
+          - "Umalis ako, tapos gumising"
+        audio: naghapunan_ako_tapos_natulog
+        audio_text: Naghapunan ako, tapos natulog.
+      - type: listen
+        audio: gabi_gabi_akong_nagbabasa
+        answer_tl: Gabi-gabi akong nagbabasa
+        extra_words: [umaga, natutulog]
+      - type: translate
+        prompt_en: I sleep late every night.
+        answer_tl: Gabi na ako natutulog gabi-gabi.
+        extra_words: [maaga, umaga, gumigising]
+      - type: translate
+        prompt_tl: Kulang ang tulog ko.
+        answer_en: I didn't get enough sleep.
+        accept: ["My sleep is not enough"]
+        extra_words: [food, long, early]
+  - id: evening-routine-6
+    title: Talking about your night
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "A friend asks 'Anong oras ka natutulog?' Answer naturally."
+        answer: Mga alas-onse ng gabi
+        distractors: [Sa kwarto ko, Masarap naman, Wala akong pasok]
+        audio: mga_alas_onse_ng_gabi
+        audio_text: Mga alas-onse ng gabi.
+      - type: match
+        pairs:
+          - { tl: kagabi, en: last night }
+          - { tl: mamayang gabi, en: tonight }
+          - { tl: tulog, en: asleep }
+          - { tl: gising, en: awake }
+      - type: translate
+        prompt_en: How was your night?
+        answer_tl: Kumusta ang gabi mo?
+        extra_words: [umaga, saan, ginawa]
+      - type: translate
+        prompt_tl: Kagabi, maaga akong natulog.
+        answer_en: Last night, I slept early.
+        extra_words: [tonight, late, woke]
+      - type: fill_blank
+        sentence: "Tulog na ang mga bata, ___ na ang bahay."
+        translation: "The children are asleep, the house is quiet now."
+        answer: tahimik
+        options: [tahimik, maingay, marumi]
+      - type: listen
+        audio: kumusta_ang_gabi_mo
+        answer_tl: Kumusta ang gabi mo
+        extra_words: [umaga, kanina]
+      - type: choice
+        prompt: "Someone says 'Antok na ako.' What fits?"
+        answer: Sige, matulog ka na
+        distractors:
+          - "Sige, kain ka pa"
+          - "Sige, maligo ka muna"
+          - "Sige, tumawag ka bukas"
+        audio: sige_matulog_ka_na
+        audio_text: Sige, matulog ka na.
+      - type: translate
+        prompt_en: I still have to wash the dishes before I sleep.
+        answer_tl: Kailangan ko pang maghugas ng pinggan bago matulog.
+        extra_words: [magluto, umaga, siya]

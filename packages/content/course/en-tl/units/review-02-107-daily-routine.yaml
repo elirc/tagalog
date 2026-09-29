@@ -1,0 +1,586 @@
+# Generated from 107-daily-routine.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: daily-routine-review-02
+title: Daily routine - Review 2
+section: everyday
+description: "Review daily routine. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: daily-routine-2-review-02
+    title: Washing up - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I brush my teeth every morning.
+        answer_tl: Nagsisipilyo ako tuwing umaga.
+        extra_words:
+          - naliligo
+          - gabi
+          - siya
+      - audio: naliligo_ako
+        audio_text: Naliligo ako.
+        type: choice
+        prompt: "'Naliligo ako' means..."
+        answer: I'm taking a bath
+        distractors:
+          - I'm brushing my teeth
+          - I'm getting dressed
+          - I'm swimming
+      - type: match
+        pairs:
+          - tl: maligo
+            en: to bathe
+          - tl: magsipilyo
+            en: to brush your teeth
+          - tl: magbihis
+            en: to get dressed
+      - hint: '"pagkatapos" = after.'
+        type: fill_blank
+        sentence: Nagsisipilyo ako ___ kumain.
+        translation: I brush my teeth after eating.
+        answer: pagkatapos
+        options:
+          - pagkatapos
+          - bago
+          - tuwing
+      - hint: '"sabon" = soap.'
+        type: choice
+        prompt: Which one do you need 'sabon' for?
+        answer: Maligo
+        distractors:
+          - Matulog
+          - Magbasa
+          - Umuwi
+      - audio: naliligo_ako
+        type: listen
+        answer_tl: Naliligo ako
+        extra_words:
+          - nagsisipilyo
+          - gabi
+      - type: translate
+        prompt_tl: Nagbibihis siya sa kwarto.
+        answer_en: He is getting dressed in the bedroom.
+        accept:
+          - She is getting dressed in the bedroom
+        extra_words:
+          - bathing
+          - kitchen
+          - sleeping
+      - hint: '"bago" = before.'
+        type: fill_blank
+        sentence: ___ ako bago mag-almusal.
+        translation: I take a bath before breakfast.
+        answer: Naliligo
+        options:
+          - Naliligo
+          - Nagsisipilyo
+          - Natutulog
+  - id: daily-routine-3-review-02
+    title: Breakfast - Guided recall
+    xp: 10
+    exercises:
+      - audio: umiinom_ako_ng_kape_tuwing_umaga
+        type: fill_blank
+        sentence: Umiinom ako ng ___ tuwing umaga.
+        translation: I drink coffee every morning.
+        answer: kape
+        options:
+          - kape
+          - kanin
+          - sabon
+      - type: match
+        pairs:
+          - tl: almusal
+            en: breakfast
+          - tl: tanghalian
+            en: lunch
+          - tl: hapunan
+            en: dinner
+      - type: translate
+        prompt_tl: Nag-aalmusal kami nang alas-siyete.
+        answer_en: We eat breakfast at seven.
+        accept:
+          - We have breakfast at seven
+        extra_words:
+          - dinner
+          - nine
+          - they
+        grading:
+          hyphens: true
+      - audio: almusal
+        audio_text: almusal
+        type: choice
+        prompt: "'Almusal' is which meal?"
+        answer: Breakfast
+        distractors:
+          - Lunch
+          - Dinner
+          - A snack
+      - hint: '"muna" = first / for now.'
+        type: fill_blank
+        sentence: ___ muna ako bago umalis.
+        translation: I eat breakfast first before leaving.
+        answer: Mag-aalmusal
+        options:
+          - Mag-aalmusal
+          - Matutulog
+          - Uuwi
+        grading:
+          hyphens: true
+      - audio: nag_aalmusal_ako
+        type: listen
+        answer_tl: Nag-aalmusal ako
+        extra_words:
+          - naliligo
+          - kape
+        grading:
+          hyphens: true
+      - audio: kain_tayo
+        audio_text: Kain tayo!
+        type: choice
+        prompt: A friend says 'Kain tayo!' at breakfast. They are...
+        answer: Inviting you to eat
+        distractors:
+          - Saying goodbye
+          - Asking the time
+          - Apologizing
+      - type: translate
+        prompt_en: I cook rice and eggs.
+        answer_tl: Nagluluto ako ng kanin at itlog.
+        extra_words:
+          - kape
+          - gatas
+          - siya
+  - id: daily-routine-4-review-02
+    title: Leaving the house - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I arrive at the office at nine.
+        answer_tl: Dumarating ako sa opisina nang alas-nuwebe.
+        extra_words:
+          - umaalis
+          - bahay
+          - siya
+      - type: match
+        pairs:
+          - tl: umalis
+            en: to leave
+          - tl: sumakay
+            en: to ride
+          - tl: dumating
+            en: to arrive
+      - hint: '"papuntang" = heading to.'
+        type: fill_blank
+        sentence: ___ ako ng jeep papuntang trabaho.
+        translation: I ride a jeep to work.
+        answer: Sumasakay
+        options:
+          - Sumasakay
+          - Umuuwi
+          - Naliligo
+      - audio: umalis
+        audio_text: umalis
+        type: choice
+        prompt: "'Umalis' means..."
+        answer: To leave / go out
+        distractors:
+          - To arrive
+          - To sleep
+          - To wait
+      - audio: umaalis_ako_nang_alas_otso
+        type: translate
+        prompt_tl: Umaalis ako nang alas-otso.
+        answer_en: I leave at eight.
+        accept:
+          - I go out at eight
+        extra_words:
+          - arrive
+          - nine
+          - home
+      - hint: '"Mabigat ang trapik" literally describes the traffic as heavy.'
+        type: fill_blank
+        sentence: Nahuhuli ako kasi ___ ang trapiko.
+        translation: I'm late because the traffic is heavy.
+        answer: mabigat
+        options:
+          - mabigat
+          - magaan
+          - malamig
+      - hint: '"susi" = key.'
+        type: choice
+        prompt: You forgot your keys. Which do you need?
+        answer: Susi
+        distractors:
+          - Sabon
+          - Kutsara
+          - Unan
+      - audio: umaalis_ako_nang_alas_otso
+        type: listen
+        answer_tl: Umaalis ako nang alas-otso
+        extra_words:
+          - dumarating
+          - bahay
+        grading:
+          ng_nang: true
+  - id: daily-routine-5-review-02
+    title: The middle of the day - Guided recall
+    xp: 10
+    exercises:
+      - audio: pahinga_muna
+        audio_text: Pahinga muna.
+        type: choice
+        prompt: Someone says 'Pahinga muna.' They mean...
+        answer: Take a break first
+        distractors:
+          - Hurry up
+          - Go home now
+          - Eat more
+      - type: translate
+        prompt_en: I take a short nap after eating.
+        answer_tl: Umiidlip ako pagkatapos kumain.
+        extra_words:
+          - bago
+          - gabi
+          - siya
+      - type: fill_blank
+        sentence: ___ muna tayo, pagod na ako.
+        translation: Let's rest first, I'm tired already.
+        answer: Magpahinga
+        options:
+          - Magpahinga
+          - Magtrabaho
+          - Maligo
+      - type: match
+        pairs:
+          - tl: magpahinga
+            en: to rest
+          - tl: idlip
+            en: a nap
+          - tl: tanghali
+            en: noon
+      - type: translate
+        prompt_tl: Nananghalian kami sa opisina.
+        answer_en: We ate lunch at the office.
+        accept:
+          - We had lunch at the office
+        extra_words:
+          - breakfast
+          - home
+          - sleep
+      - audio: nananghalian
+        audio_text: Nananghalian.
+        type: choice
+        prompt: "'Nananghalian' means..."
+        answer: Ate lunch
+        distractors:
+          - Eating breakfast
+          - Taking a nap
+          - Going home
+      - hint: '"ay" is the formal inversion marker — common in writing.'
+        type: fill_blank
+        sentence: Tuwing ___ ay kumakain kami.
+        translation: At noon we eat.
+        answer: tanghali
+        options:
+          - tanghali
+          - hatinggabi
+          - madaling-araw
+      - audio: nananghalian_ako
+        type: listen
+        answer_tl: Nananghalian ako
+        extra_words:
+          - umiidlip
+          - opisina
+  - id: daily-routine-6-review-02
+    title: Going home - Guided recall
+    xp: 10
+    exercises:
+      - hint: Repeating an adjective intensifies it.
+        type: choice
+        prompt: "'Pagod na pagod ako' means..."
+        answer: I'm very tired
+        distractors:
+          - I'm a little tired
+          - I'm hungry
+          - I'm sleepy
+      - audio: umuuwi_ako_ng_gabi
+        type: listen
+        answer_tl: Umuuwi ako ng gabi
+        extra_words:
+          - umaalis
+          - umaga
+        grading:
+          ng_nang: true
+      - hint: '"sabay" = at the same time, together.'
+        type: translate
+        prompt_en: We eat dinner together.
+        answer_tl: Naghahapunan kami nang sabay.
+        extra_words:
+          - umuuwi
+          - umaga
+          - sila
+        grading:
+          ng_nang: true
+      - type: match
+        pairs:
+          - tl: umuwi
+            en: to go home
+          - tl: pagod
+            en: tired
+          - tl: hapunan
+            en: dinner
+      - hint: '"Uwi na ako!" is an informal way to say you are heading home.'
+        type: fill_blank
+        sentence: ___ na ako, mahal!
+        translation: I'm heading home, love!
+        answer: Uwi
+        options:
+          - Uwi
+          - Alis
+          - Tulog
+      - hint: '"uwi" always points at home.'
+        type: choice
+        prompt: What is the difference between 'umalis' and 'umuwi'?
+        answer: Umuwi means to go home specifically
+        distractors:
+          - They are identical
+          - Umuwi means to arrive at work
+          - Umalis means to sleep
+      - audio: umuuwi_ako_nang_alas_sais_ng_gabi
+        type: translate
+        prompt_tl: Umuuwi ako nang alas-sais ng gabi.
+        answer_en: I go home at six in the evening.
+        extra_words:
+          - leave
+          - morning
+          - work
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Naghuhugas ako ng pinggan ___ maghapunan.
+        translation: I wash the dishes after dinner.
+        answer: pagkatapos
+        options:
+          - pagkatapos
+          - bago
+          - tuwing
+  - id: daily-routine-7-review-02
+    title: Winding down - Guided recall
+    xp: 10
+    exercises:
+      - hint: '"mahimbing" = deeply, soundly.'
+        type: fill_blank
+        sentence: Magandang gabi, ___ ka nang mahimbing.
+        translation: Good night, sleep well.
+        answer: matulog
+        options:
+          - matulog
+          - gumising
+          - umalis
+      - audio: inaantok_na_ako
+        type: listen
+        answer_tl: Inaantok na ako
+        extra_words:
+          - pagod
+          - gutom
+      - hint: The future has repetition but no na- change yet.
+        type: choice
+        prompt: Someone going to bed says 'Matutulog na ako.' That is...
+        answer: Future — I'm about to sleep
+        distractors:
+          - Past — I slept
+          - Present — I am sleeping
+          - A question
+      - type: translate
+        prompt_en: I read a book before sleeping.
+        answer_tl: Nagbabasa ako ng libro bago matulog.
+        extra_words:
+          - pagkatapos
+          - umaga
+          - siya
+      - hint: '"Inaantok ako" = sleepiness is happening to me.'
+        type: fill_blank
+        sentence: Inaantok na ___.
+        translation: I'm sleepy already.
+        answer: ako
+        options:
+          - ako
+          - siya
+          - kami
+      - type: match
+        pairs:
+          - tl: matulog
+            en: to sleep
+          - tl: antok
+            en: sleepiness
+          - tl: unan
+            en: pillow
+      - type: translate
+        prompt_tl: Nanonood kami ng teleserye tuwing gabi.
+        answer_en: We watch a soap opera every night.
+        accept:
+          - We watch teleserye every night
+        extra_words:
+          - read
+          - morning
+          - cook
+      - hint: Taglish verbs take real Tagalog aspect — "nag-relax", "nagre-relax".
+        type: choice
+        prompt: "'Nagre-relax ako sa sala' means..."
+        answer: I relax in the living room
+        distractors:
+          - I cook in the kitchen
+          - I sleep in the bedroom
+          - I clean the bathroom
+  - id: daily-routine-8-review-02
+    title: My whole day - Guided recall
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_tl: Araw-araw, gumigising ako nang alas-lima at naliligo agad.
+        answer_en: Every day, I wake up at five and bathe right away.
+        accept:
+          - Every day I wake up at five and take a bath right away
+        extra_words:
+          - sleep
+          - seven
+          - later
+      - hint: Reduplication makes "araw" (day) into "every day".
+        type: fill_blank
+        sentence: Pareho ang aking rutina ___.
+        translation: My routine is the same every day.
+        answer: araw-araw
+        options:
+          - araw-araw
+          - minsan
+          - bukas
+        grading:
+          hyphens: true
+      - hint: '"ganito" = like this.'
+        type: choice
+        prompt: "'Ganito ang araw-araw ko' means..."
+        answer: This is what my every day is like
+        distractors:
+          - This is my birthday
+          - This is my house
+          - This is my job
+      - audio: gumigising_ako_nang_alas_sais
+        type: listen
+        answer_tl: Gumigising ako nang alas-sais
+        extra_words:
+          - natutulog
+          - gabi
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: Every morning I drink coffee before leaving.
+        answer_tl: Tuwing umaga umiinom ako ng kape bago umalis.
+        accept:
+          - Umiinom ako ng kape tuwing umaga bago umalis
+        extra_words:
+          - gabi
+          - natutulog
+          - siya
+      - type: match
+        pairs:
+          - tl: gumigising
+            en: wakes up
+          - tl: naliligo
+            en: bathes
+          - tl: umuuwi
+            en: goes home
+          - tl: natutulog
+            en: sleeps
+      - type: fill_blank
+        sentence: Pagkatapos ___, natutulog na ako.
+        translation: After dinner, I go to sleep.
+        answer: maghapunan
+        options:
+          - maghapunan
+          - mag-almusal
+          - gumising
+      - type: choice
+        prompt: "Put the day in order: almusal, hapunan, tanghalian. Which comes last?"
+        answer: Hapunan
+        distractors:
+          - Almusal
+          - Tanghalian
+          - They are the same
+  - id: daily-routine-1-review-02
+    title: Waking up - Guided recall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: gumising
+            en: to wake up
+          - tl: bumangon
+            en: to get out of bed
+          - tl: maaga
+            en: early
+      - audio: gumigising_ako_nang_maaga
+        audio_text: Gumigising ako nang maaga.
+        type: choice
+        prompt: "'Gumigising ako nang maaga' means..."
+        answer: I wake up early
+        distractors:
+          - I sleep late
+          - I get dressed quickly
+          - I go home early
+      - audio: tuwing_umaga_gumigising_ako_nang_alas_lima
+        type: fill_blank
+        sentence: Tuwing umaga, ___ ako nang alas-lima.
+        translation: Every morning, I wake up at five.
+        answer: gumigising
+        options:
+          - gumigising
+          - natutulog
+          - umuuwi
+      - audio: gumigising_ako_nang_maaga
+        type: listen
+        answer_tl: Gumigising ako nang maaga
+        accept:
+          - Gumigising ako nang maaga.
+        extra_words:
+          - bumabangon
+          - gabi
+        grading:
+          ng_nang: true
+      - hint: '"nang" links a verb to how it is done.'
+        type: translate
+        prompt_en: I get out of bed slowly.
+        answer_tl: Bumabangon ako nang mabagal.
+        extra_words:
+          - gumigising
+          - maaga
+          - siya
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: "'Orasan' means..."
+        answer: Clock
+        distractors:
+          - Alarm
+          - Calendar
+          - Door
+      - hint: '"na" marks a change of state — you were asleep, now you are up.'
+        type: fill_blank
+        sentence: ___ na ako!
+        translation: I'm awake now!
+        answer: Gising
+        options:
+          - Gising
+          - Tulog
+          - Maaga
+      - audio: gumigising_ako_nang_alas_sais
+        type: translate
+        prompt_tl: Gumigising ako nang alas-sais.
+        answer_en: I wake up at six.
+        accept:
+          - I get up at six
+        extra_words:
+          - sleep
+          - eat
+          - seven

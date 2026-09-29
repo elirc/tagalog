@@ -1,0 +1,415 @@
+# Generated from 130-barangay-basics.yaml. Review pass 3 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: barangay-basics-review-03
+title: The barangay - Review 3
+section: everyday
+description: "Review the barangay. Recommended interval: three days later."
+tip: Answer from memory before using choices or hints. This active recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: barangay-basics-3-review-03
+    title: Requirements and lines - Active recall
+    xp: 10
+    exercises:
+      - audio: ano_po_ang_mga_kailangan
+        type: listen
+        answer_tl: Ano po ang mga kailangan
+        extra_words:
+          - magkano
+          - kailan
+      - type: translate
+        prompt_en: I'll come back tomorrow morning.
+        answer_tl: Babalik na lang po ako bukas ng umaga.
+        extra_words:
+          - gabi
+          - ngayon
+          - aalis
+      - type: translate
+        prompt_tl: Kulang po ang dala kong dokumento.
+        answer_en: I'm missing one of the documents I brought.
+        accept:
+          - The documents I brought are incomplete
+        extra_words:
+          - complete
+          - fee
+          - tomorrow
+      - type: match
+        pairs:
+          - tl: kailangan
+            en: requirement
+          - tl: pila
+            en: queue
+          - tl: bukas ang opisina
+            en: the office is open
+          - tl: sarado
+            en: closed
+      - audio: sarado_po_kami_tuwing_linggo
+        audio_text: Sarado po kami tuwing Linggo.
+        type: choice
+        prompt: "'Sarado po kami tuwing Linggo' means..."
+        answer: We're closed on Sundays
+        distractors:
+          - We're open on Sundays
+          - We're busy on Sundays
+          - We move offices on Sundays
+      - type: translate
+        prompt_tl: Ano po ang mga kailangan?
+        answer_en: What are the requirements?
+        extra_words:
+          - price
+          - when
+          - who
+      - type: fill_blank
+        sentence: Mahaba ang ___ kaninang umaga.
+        translation: The queue was long this morning.
+        answer: pila
+        options:
+          - pila
+          - bayad
+          - pirma
+      - audio: anong_oras_po_kayo_nagbubukas
+        audio_text: Anong oras po kayo nagbubukas?
+        type: choice
+        prompt: How do you ask what time they open?
+        answer: Anong oras po kayo nagbubukas?
+        distractors:
+          - Magkano po ang clearance?
+          - Nasaan po ang kapitan?
+          - Sino po ang kasunod?
+  - id: barangay-basics-4-review-03
+    title: Reporting and asking for help - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Tumawag kayo sa tanod kung may kailangan.
+        answer_en: Call the watchman if you need anything.
+        extra_words:
+          - captain
+          - tomorrow
+          - wait
+      - type: translate
+        prompt_en: Nobody was hurt, thankfully.
+        answer_tl: Salamat naman at walang nasaktan.
+        extra_words:
+          - marami
+          - bukas
+          - umalis
+      - type: match
+        pairs:
+          - tl: magreklamo
+            en: to complain
+          - tl: mag-report
+            en: to report
+          - tl: nawawala
+            en: missing
+          - tl: nakawan
+            en: theft
+      - audio: magrereport_po_ako_ng_nawawalang_alaga
+        audio_text: Magrereport po ako ng nawawalang alaga.
+        type: choice
+        prompt: "'Magrereport po ako ng nawawalang alaga' means..."
+        answer: I'd like to report a missing pet
+        distractors:
+          - I found a missing pet
+          - I'd like to buy a pet
+          - I'm looking for the captain
+      - type: translate
+        prompt_en: There's a problem with our neighbor.
+        answer_tl: May problema po kami sa kapitbahay.
+        extra_words:
+          - wala
+          - bukas
+          - salamat
+      - type: fill_blank
+        sentence: ___ po ako tungkol sa ingay sa gabi.
+        translation: I'd like to complain about the noise at night.
+        answer: Magrereklamo
+        options:
+          - Magrereklamo
+          - Magpapasalamat
+          - Magpapakuha
+      - audio: pwede_po_ba_tayong_mag_usap_tungkol_dito
+        audio_text: Pwede po ba tayong mag-usap tungkol dito?
+        type: choice
+        prompt: Which is a calm way to raise a complaint?
+        answer: Pwede po ba tayong mag-usap tungkol dito?
+        distractors:
+          - Kasalanan ninyong lahat ito
+          - Wala kayong silbi dito
+          - Hindi ko na kayo kakausapin
+      - audio: may_problema_po_kami_sa_kapitbahay
+        type: listen
+        answer_tl: May problema po kami sa kapitbahay
+        extra_words:
+          - wala
+          - bukas
+  - id: barangay-basics-5-review-03
+    title: Notices and meetings - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Hindi ako nakadalo sa nakaraang pulong.
+        answer_en: I didn't attend the last meeting.
+        extra_words:
+          - next
+          - tomorrow
+          - read
+      - type: match
+        pairs:
+          - tl: abiso
+            en: notice
+          - tl: pulong
+            en: meeting
+          - tl: patalastas
+            en: announcement
+          - tl: dumalo
+            en: to attend
+      - audio: may_pulong_bukas_sa_barangay_hall
+        audio_text: May pulong bukas sa barangay hall.
+        type: choice
+        prompt: "'May pulong bukas sa barangay hall' means..."
+        answer: There's a meeting tomorrow at the barangay hall
+        distractors:
+          - The barangay hall is closed tomorrow
+          - There was a meeting yesterday
+          - The hall is being repaired tomorrow
+      - type: translate
+        prompt_tl: Nakabasa ka na ba ng abiso?
+        answer_en: Have you read the notice?
+        extra_words:
+          - wrote
+          - meeting
+          - tomorrow
+      - type: fill_blank
+        sentence: Dapat ___ ang bawat pamilya sa pulong.
+        translation: Each family should attend the meeting.
+        answer: dumalo
+        options:
+          - dumalo
+          - umalis
+          - matulog
+      - audio: tungkol_saan_po_ang_abiso
+        audio_text: Tungkol saan po ang abiso?
+        type: choice
+        prompt: Which asks what a notice is about?
+        answer: Tungkol saan po ang abiso?
+        distractors:
+          - Magkano po ang abiso?
+          - Sino po ang abiso?
+          - Kanino po ang abiso?
+      - audio: may_pulong_bukas
+        type: listen
+        answer_tl: May pulong bukas
+        extra_words:
+          - kahapon
+          - wala
+      - type: translate
+        prompt_en: The announcement says water will be cut off.
+        answer_tl: Sabi sa patalastas, mawawalan ng tubig.
+        extra_words:
+          - kuryente
+          - bukas
+          - marami
+  - id: barangay-basics-6-review-03
+    title: A trip to the hall - Active recall
+    xp: 10
+    exercises:
+      - audio: magandang_umaga_po_magpapakuha_po_sana_ako_ng_clearance
+        audio_text: Magandang umaga po, magpapakuha po sana ako ng clearance.
+        type: choice
+        prompt: You reach the counter at the barangay hall. What do you say first?
+        answer: Magandang umaga po, magpapakuha po sana ako ng clearance
+        distractors:
+          - Bilisan ninyo po
+          - Nasaan po ang kapitan
+          - Ayaw ko pong pumila
+      - type: match
+        pairs:
+          - tl: kasunod
+            en: next in line
+          - tl: porma
+            en: form
+          - tl: punan
+            en: to fill out
+          - tl: hintayin
+            en: to wait for
+      - type: translate
+        prompt_en: Please fill out this form.
+        answer_tl: Pakipunan po ang pormang ito.
+        extra_words:
+          - pirma
+          - bukas
+          - huwag
+      - type: translate
+        prompt_tl: Hintayin ninyo pong tawagin ang pangalan ninyo.
+        answer_en: Please wait for your name to be called.
+        extra_words:
+          - sign
+          - leave
+          - pay
+      - type: fill_blank
+        sentence: Ako po ang ___ sa pila.
+        translation: I'm next in line.
+        answer: kasunod
+        options:
+          - kasunod
+          - huli
+          - una
+      - audio: pakipunan_po_ang_porma
+        type: listen
+        answer_tl: Pakipunan po ang porma
+        extra_words:
+          - pirma
+          - bukas
+      - audio: maraming_salamat_po_sa_tulong
+        audio_text: Maraming salamat po sa tulong.
+        type: choice
+        prompt: The clerk hands you the document. What do you say?
+        answer: Maraming salamat po sa tulong
+        distractors:
+          - Ang tagal naman po ninyo
+          - Mahal po ang bayad
+          - Bukas na lang po ako babalik
+      - type: translate
+        prompt_en: It took an hour but I got the clearance.
+        answer_tl: Isang oras ako sa pila pero nakuha ko ang clearance.
+        extra_words:
+          - minuto
+          - wala
+          - bukas
+  - id: barangay-basics-1-review-03
+    title: Who's who - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Nasa barangay hall ang kapitan.
+        answer_en: The captain is at the barangay hall.
+        extra_words:
+          - school
+          - market
+          - teacher
+      - type: fill_blank
+        sentence: Nagbabantay ang ___ sa gabi.
+        translation: The watchman keeps guard at night.
+        answer: tanod
+        options:
+          - tanod
+          - kagawad
+          - tindera
+      - audio: nasa_barangay_hall_ang_kapitan
+        type: listen
+        answer_tl: Nasa barangay hall ang kapitan
+        extra_words:
+          - paaralan
+          - tindahan
+      - audio: sa_barangay_hall
+        audio_text: Sa barangay hall.
+        type: choice
+        prompt: Where do you get a barangay clearance?
+        answer: Sa barangay hall
+        distractors:
+          - Sa palengke
+          - Sa ospital
+          - Sa paaralan
+      - type: translate
+        prompt_en: Our barangay is small but organized.
+        answer_tl: Maliit ang barangay namin pero maayos.
+        extra_words:
+          - malaki
+          - magulo
+          - malayo
+      - type: match
+        pairs:
+          - tl: barangay
+            en: the smallest local district
+          - tl: kapitan
+            en: barangay head
+          - tl: kagawad
+            en: council member
+          - tl: tanod
+            en: barangay watchman
+      - audio: kapitan
+        audio_text: Kapitan.
+        type: choice
+        prompt: "'Kapitan' is..."
+        answer: The head of the barangay
+        distractors:
+          - A police officer
+          - A school principal
+          - A store owner
+      - audio: tanod
+        audio_text: Tanod.
+        type: choice
+        prompt: "'Tanod' means..."
+        answer: A barangay watchman
+        distractors:
+          - A driver
+          - A teacher
+          - A nurse
+  - id: barangay-basics-2-review-03
+    title: Asking for a document - Active recall
+    xp: 10
+    exercises:
+      - audio: kailan_po_ito_makukuha
+        audio_text: Kailan po ito makukuha?
+        type: choice
+        prompt: How do you ask when it will be ready?
+        answer: Kailan po ito makukuha?
+        distractors:
+          - Magkano po ito?
+          - Sino po ang kapitan?
+          - Saan po ang banyo?
+      - audio: magkano_po_ang_bayad
+        type: listen
+        answer_tl: Magkano po ang bayad
+        extra_words:
+          - kailan
+          - saan
+      - type: translate
+        prompt_tl: Dalhin ninyo ang ID at resibo.
+        answer_en: Bring your ID and the receipt.
+        extra_words:
+          - signature
+          - tomorrow
+          - fee
+      - type: translate
+        prompt_en: I need it for a job application.
+        answer_tl: Kailangan ko po ito para sa trabaho.
+        extra_words:
+          - paaralan
+          - bukas
+          - wala
+      - type: match
+        pairs:
+          - tl: clearance
+            en: clearance
+          - tl: sertipiko
+            en: certificate
+          - tl: bayad
+            en: fee
+          - tl: pirma
+            en: signature
+      - audio: magpapakuha_po_sana_ako_ng_clearance
+        audio_text: Magpapakuha po sana ako ng clearance.
+        type: choice
+        prompt: "'Magpapakuha po sana ako ng clearance' means..."
+        answer: I'd like to get a clearance
+        distractors:
+          - I lost my clearance
+          - I'm returning a clearance
+          - I paid for a clearance
+      - type: translate
+        prompt_en: How much is the fee?
+        answer_tl: Magkano po ang bayad?
+        extra_words:
+          - saan
+          - kailan
+          - pirma
+      - type: fill_blank
+        sentence: Kailangan po ba ng ___ ng kapitan?
+        translation: Is the captain's signature required?
+        answer: pirma
+        options:
+          - pirma
+          - bayad
+          - resibo

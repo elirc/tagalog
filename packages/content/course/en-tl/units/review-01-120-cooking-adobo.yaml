@@ -1,0 +1,416 @@
+# Generated from 120-cooking-adobo.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: cooking-adobo-review-01
+title: Cooking adobo - Review 1
+section: everyday
+description: "Review cooking adobo. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: cooking-adobo-1-review-01
+    title: The ingredients - Recognition
+    xp: 10
+    exercises:
+      - audio: bawang
+        audio_text: Bawang.
+        type: choice
+        prompt: "'Bawang' means..."
+        answer: Garlic
+        distractors:
+          - Onion
+          - Ginger
+          - Pepper
+      - audio: toyo_suka_at_bawang
+        audio_text: Toyo, suka, at bawang.
+        type: choice
+        prompt: Which three make the base of adobo?
+        answer: Toyo, suka, at bawang
+        distractors:
+          - Gatas, asukal, at asin
+          - Tubig, mantika, at kanin
+          - Suka, gatas, at paminta
+      - type: translate
+        prompt_tl: Kailangan ng toyo at suka.
+        answer_en: You need soy sauce and vinegar.
+        extra_words:
+          - sugar
+          - milk
+          - rice
+      - type: fill_blank
+        sentence: Balatan mo ang ___ bago tadtarin.
+        translation: Peel the garlic before chopping it.
+        answer: bawang
+        options:
+          - bawang
+          - paminta
+          - toyo
+      - audio: kailangan_ng_toyo_at_suka
+        type: listen
+        answer_tl: Kailangan ng toyo at suka
+        extra_words:
+          - asukal
+          - gatas
+      - audio: sibuyas
+        audio_text: Sibuyas.
+        type: choice
+        prompt: "'Sibuyas' means..."
+        answer: Onion
+        distractors:
+          - Garlic
+          - Bay leaf
+          - Salt
+      - type: translate
+        prompt_en: Adobo with chicken or with pork?
+        answer_tl: Adobong manok o adobong baboy?
+        extra_words:
+          - isda
+          - gulay
+          - masarap
+      - type: match
+        pairs:
+          - tl: bawang
+            en: garlic
+          - tl: sibuyas
+            en: onion
+          - tl: dahon ng laurel
+            en: bay leaf
+          - tl: paminta
+            en: pepper
+  - id: cooking-adobo-2-review-01
+    title: Marinating - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Mix the soy sauce and vinegar.
+        answer_tl: Haluin mo ang toyo at suka.
+        extra_words:
+          - tubig
+          - hiwain
+          - mamaya
+      - type: fill_blank
+        sentence: ___ mo ang karne nang tatlumpung minuto.
+        translation: Marinate the meat for thirty minutes.
+        answer: Ibabad
+        options:
+          - Ibabad
+          - Igisa
+          - Hugasan
+      - audio: tadtarin_mo_nang_pino_ang_bawang
+        audio_text: Tadtarin mo nang pino ang bawang.
+        type: choice
+        prompt: How do you say to chop the garlic finely?
+        answer: Tadtarin mo nang pino ang bawang
+        distractors:
+          - Hiwain mo nang malaki ang bawang
+          - Ibabad mo sa tubig ang bawang
+          - Igisa mo agad ang bawang
+      - audio: haluin_mo_ang_toyo_at_suka
+        type: listen
+        answer_tl: Haluin mo ang toyo at suka
+        extra_words:
+          - tubig
+          - mamaya
+      - type: translate
+        prompt_tl: Hiwain mo ang manok sa maliliit na piraso.
+        answer_en: Cut the chicken into small pieces.
+        extra_words:
+          - large
+          - garlic
+          - boil
+      - type: translate
+        prompt_tl: Hayaan mong magbabad nang isang oras.
+        answer_en: Let it marinate for an hour.
+        extra_words:
+          - minute
+          - boil
+          - cook
+      - type: match
+        pairs:
+          - tl: ibabad
+            en: to marinate
+          - tl: haluin
+            en: to mix
+          - tl: hiwain
+            en: to slice
+          - tl: tadtarin
+            en: to chop
+      - audio: ibabad_mo_sa_toyo
+        audio_text: Ibabad mo sa toyo.
+        type: choice
+        prompt: "'Ibabad mo sa toyo' means..."
+        answer: Marinate it in soy sauce
+        distractors:
+          - Fry it in oil
+          - Boil it in water
+          - Wash it with vinegar
+  - id: cooking-adobo-3-review-01
+    title: On the stove - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ mo muna ang mantika sa kawali.
+        translation: Heat the oil in the pan first.
+        answer: Initin
+        options:
+          - Initin
+          - Hugasan
+          - Ibabad
+      - audio: hayaang_kumulo_nang_dalawampung_minuto
+        audio_text: Hayaang kumulo nang dalawampung minuto.
+        type: choice
+        prompt: How do you say to let it simmer for twenty minutes?
+        answer: Hayaang kumulo nang dalawampung minuto
+        distractors:
+          - Hayaang lumamig nang dalawampung minuto
+          - Haluin nang dalawampung minuto
+          - Ibabad nang dalawampung minuto
+      - audio: hinaan_mo_ang_apoy
+        type: listen
+        answer_tl: Hinaan mo ang apoy
+        extra_words:
+          - lakasan
+          - kalan
+      - hint: Many cooks let the vinegar boil off before stirring.
+        type: translate
+        prompt_tl: Huwag mong haluin agad ang suka.
+        answer_en: Don't stir the vinegar right away.
+        extra_words:
+          - soy sauce
+          - boil
+          - slowly
+      - type: translate
+        prompt_en: Cover the pan.
+        answer_tl: Takpan mo ang kawali.
+        extra_words:
+          - buksan
+          - kalan
+          - mamaya
+      - type: match
+        pairs:
+          - tl: igisa
+            en: to saute
+          - tl: pakuluan
+            en: to bring to a boil
+          - tl: kalan
+            en: stove
+          - tl: apoy
+            en: fire
+      - audio: igisa_mo_ang_bawang_at_sibuyas
+        audio_text: Igisa mo ang bawang at sibuyas.
+        type: choice
+        prompt: "'Igisa mo ang bawang at sibuyas' means..."
+        answer: Saute the garlic and onion
+        distractors:
+          - Boil the garlic and onion
+          - Chop the garlic and onion
+          - Marinate the garlic and onion
+      - type: translate
+        prompt_en: Turn the heat down low.
+        answer_tl: Hinaan mo ang apoy.
+        extra_words:
+          - lakasan
+          - kalan
+          - tubig
+  - id: cooking-adobo-4-review-01
+    title: Tasting and finishing - Recognition
+    xp: 10
+    exercises:
+      - audio: dagdagan_mo_ng_kaunting_asukal
+        audio_text: Dagdagan mo ng kaunting asukal.
+        type: choice
+        prompt: The adobo is too sour. What do you add?
+        answer: Dagdagan mo ng kaunting asukal
+        distractors:
+          - Dagdagan mo ng kaunting suka
+          - Dagdagan mo ng kaunting paminta
+          - Dagdagan mo ng kaunting bawang
+      - audio: tikman_mo_muna
+        type: listen
+        answer_tl: Tikman mo muna
+        extra_words:
+          - ihain
+          - mamaya
+      - type: translate
+        prompt_en: The sauce has thickened.
+        answer_tl: Lumapot na ang sarsa.
+        extra_words:
+          - tubig
+          - malamig
+          - kanin
+      - type: translate
+        prompt_tl: Luto na ang adobo.
+        answer_en: The adobo is cooked.
+        extra_words:
+          - raw
+          - cold
+          - burnt
+      - type: match
+        pairs:
+          - tl: tikman
+            en: to taste
+          - tl: maalat
+            en: salty
+          - tl: maasim
+            en: sour
+          - tl: matamis
+            en: sweet
+      - audio: maalat_masyado
+        audio_text: Maalat masyado.
+        type: choice
+        prompt: "'Maalat masyado' means..."
+        answer: It's too salty
+        distractors:
+          - It's too sour
+          - It's too sweet
+          - It's too bland
+      - type: translate
+        prompt_tl: Tikman mo muna bago ihain.
+        answer_en: Taste it first before serving.
+        extra_words:
+          - cook
+          - after
+          - wash
+      - type: fill_blank
+        sentence: Kulang sa ___, dagdagan mo ng toyo.
+        translation: It needs more salt, add some soy sauce.
+        answer: alat
+        options:
+          - alat
+          - tamis
+          - asim
+  - id: cooking-adobo-5-review-01
+    title: The whole recipe - Recognition
+    xp: 10
+    exercises:
+      - audio: luto_na_ang_adobo
+        type: listen
+        answer_tl: Luto na ang adobo
+        extra_words:
+          - hilaw
+          - mamaya
+      - type: translate
+        prompt_en: Serve it hot with rice.
+        answer_tl: Ihain mo nang mainit na may kanin.
+        extra_words:
+          - malamig
+          - gulay
+          - bukas
+      - type: translate
+        prompt_tl: Mas masarap ang adobo kapag matagal kumulo.
+        answer_en: Adobo tastes better when it simmers a long time.
+        extra_words:
+          - quickly
+          - cold
+          - raw
+      - type: match
+        pairs:
+          - tl: sarsa
+            en: sauce
+          - tl: piraso
+            en: piece
+          - tl: unang hakbang
+            en: first step
+          - tl: huling hakbang
+            en: last step
+      - audio: ibabad_igisa_pakuluan_tikman
+        audio_text: Ibabad, igisa, pakuluan, tikman.
+        type: choice
+        prompt: Which order is right for adobo?
+        answer: Ibabad, igisa, pakuluan, tikman
+        distractors:
+          - Tikman, ibabad, igisa, pakuluan
+          - Pakuluan, tikman, ibabad, igisa
+          - Igisa, tikman, ibabad, pakuluan
+      - type: translate
+        prompt_tl: Unang hakbang, ibabad ang karne sa toyo.
+        answer_en: First step, marinate the meat in soy sauce.
+        extra_words:
+          - last
+          - boil
+          - garlic
+      - type: fill_blank
+        sentence: Pagkatapos igisa, ___ mo ang karne.
+        translation: After sauteing, add the meat.
+        answer: ilagay
+        options:
+          - ilagay
+          - alisin
+          - hugasan
+      - audio: mga_tatlumpung_minuto
+        audio_text: Mga tatlumpung minuto.
+        type: choice
+        prompt: How long does adobo usually simmer?
+        answer: Mga tatlumpung minuto
+        distractors:
+          - Mga dalawang minuto
+          - Mga limang oras
+          - Mga isang araw
+  - id: cooking-adobo-6-review-01
+    title: Talking about adobo - Recognition
+    xp: 10
+    exercises:
+      - audio: salamat_natutunan_ko_lang_kay_lola
+        audio_text: Salamat, natutunan ko lang kay Lola.
+        type: choice
+        prompt: A guest praises your adobo. What's a modest reply?
+        answer: Salamat, natutunan ko lang kay Lola
+        distractors:
+          - Oo, ako ang pinakamagaling
+          - Hindi masarap ito talaga
+          - Bumili lang ako sa labas
+      - type: translate
+        prompt_en: Some people add sugar, some don't.
+        answer_tl: May naglalagay ng asukal, may hindi.
+        extra_words:
+          - suka
+          - lahat
+          - minsan
+      - audio: ibinababad_ko_muna_ang_manok_sa_toyo
+        audio_text: Ibinababad ko muna ang manok sa toyo.
+        type: choice
+        prompt: Someone asks 'Paano ka magluto ng adobo?' Start your answer.
+        answer: Ibinababad ko muna ang manok sa toyo
+        distractors:
+          - Bumibili ako sa palengke ng adobo
+          - Hindi ako kumakain ng adobo
+          - Malinis ang kusina namin
+      - type: match
+        pairs:
+          - tl: resipe
+            en: recipe
+          - tl: depende sa bahay
+            en: it depends on the household
+          - tl: paborito
+            en: favorite
+          - tl: turuan
+            en: to teach
+      - type: translate
+        prompt_en: My mother taught me this recipe.
+        answer_tl: Tinuruan ako ni Nanay ng resipeng ito.
+        extra_words:
+          - bumili
+          - bukas
+          - siya
+      - type: translate
+        prompt_tl: Iba-iba ang adobo, depende sa bahay.
+        answer_en: Adobo differs from household to household.
+        accept:
+          - Adobo varies depending on the home
+        extra_words:
+          - same
+          - market
+          - recipe
+      - type: fill_blank
+        sentence: Adobo ang ___ kong ulam.
+        translation: Adobo is my favorite dish.
+        answer: paborito
+        options:
+          - paborito
+          - huling
+          - unang
+      - audio: paborito_kong_ulam_ang_adobo
+        type: listen
+        answer_tl: Paborito kong ulam ang adobo
+        extra_words:
+          - sinigang
+          - ayaw

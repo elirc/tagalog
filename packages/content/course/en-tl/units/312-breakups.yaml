@@ -1,0 +1,271 @@
+id: breakups
+title: Breakups
+section: people-and-work
+description: Talk about a relationship ending, comfort a friend who is heartbroken, and describe moving on.
+tip: >-
+  "Hiwalay" is the root for separating: "Naghiwalay na sila." = They broke up.
+  "Break na kami" is the everyday Taglish version. For comfort, "Kaya mo iyan."
+  = You can handle that, and "Nandito lang ako." = I'm right here. Avoid the
+  blunt "Kalimutan mo na siya." with someone still hurting; "Unti-unti lang." =
+  Take it slowly, lands much better.
+lessons:
+  - id: breakups-1
+    title: It's over
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: naghiwalay, en: broke up }
+          - { tl: iniwan, en: left someone }
+          - { tl: tapos, en: over }
+          - { tl: dating, en: former }
+      - type: choice
+        prompt: "'Naghiwalay na sila' means..."
+        answer: They broke up
+        distractors: [They got married, They moved house, They made up]
+        audio: naghiwalay_na_sila
+        audio_text: Naghiwalay na sila.
+      - type: translate
+        prompt_tl: Tapos na kami.
+        answer_en: We're over.
+        accept: ["It's over between us"]
+        extra_words: [starting, happy, tomorrow]
+      - type: fill_blank
+        sentence: "___ na siya, dalawang buwan na."
+        translation: "He's my ex now, it's been two months."
+        answer: Dati
+        options: [Dati, Bago, Bukas]
+      - type: translate
+        prompt_en: She left me last year.
+        answer_tl: Iniwan niya ako noong isang taon.
+        extra_words: [tinawagan, bukas, kami]
+      - type: listen
+        audio: break_na_daw_sila
+        answer_tl: Break na daw sila
+        extra_words: [kasal, hindi]
+      - type: choice
+        prompt: "'Break na kami' is..."
+        answer: Casual Taglish for we broke up
+        distractors: [Formal Tagalog for we married, A way to say we're on a trip, A request for a break at work]
+        hint: "It is very common in Manila speech."
+      - type: translate
+        prompt_tl: Hindi ko alam kung ano ang nangyari.
+        answer_en: I don't know what happened.
+        extra_words: [where, tomorrow, money]
+  - id: breakups-2
+    title: Reasons
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: away, en: fight }
+          - { tl: selos, en: jealousy }
+          - { tl: layo, en: distance }
+          - { tl: pagod, en: worn out }
+      - type: choice
+        prompt: "'Lagi silang nag-aaway' means..."
+        answer: They always fight
+        distractors: [They always travel, They always work, They always eat out]
+        audio: lagi_silang_nag_aaway
+        audio_text: Lagi silang nag-aaway.
+      - type: translate
+        prompt_en: We were too far from each other.
+        answer_tl: Masyado kaming malayo sa isa't isa.
+        extra_words: [malapit, hindi, siya]
+      - type: fill_blank
+        sentence: "Nagselos siya kaya nag-___ kami."
+        translation: "He got jealous, so we fought."
+        answer: away
+        options: [away, luto, laro]
+      - type: translate
+        prompt_tl: Pagod na ako sa lahat.
+        answer_en: I'm tired of everything.
+        extra_words: [happy, hungry, tomorrow]
+      - type: listen
+        audio: nawala_na_ang_tiwala
+        answer_tl: Nawala na ang tiwala
+        extra_words: [pera, bumalik]
+      - type: choice
+        prompt: "'Nawala na ang tiwala' means..."
+        answer: The trust is gone
+        distractors: [The money is gone, The letter is gone, The chance is gone]
+        audio: nawala_na_ang_tiwala_2
+        audio_text: Nawala na ang tiwala.
+      - type: translate
+        prompt_en: It wasn't anyone's fault.
+        answer_tl: Walang may kasalanan.
+        extra_words: [may, siya, bukas]
+  - id: breakups-3
+    title: How it feels
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: malungkot, en: sad }
+          - { tl: sakit, en: pain }
+          - { tl: iyak, en: crying }
+          - { tl: mag-isa, en: alone }
+      - type: choice
+        prompt: "'Masakit pa rin' means..."
+        answer: It still hurts
+        distractors: [It's healed now, It's getting worse, It never hurt]
+        audio: masakit_pa_rin
+        audio_text: Masakit pa rin.
+      - type: translate
+        prompt_tl: Umiiyak siya kagabi.
+        answer_en: She was crying last night.
+        extra_words: [laughing, working, tomorrow]
+      - type: fill_blank
+        sentence: "Gusto ko munang ___."
+        translation: "I want to be alone for a while."
+        answer: mag-isa
+        options: [mag-isa, kumain, magtrabaho]
+      - type: translate
+        prompt_en: I can't sleep.
+        answer_tl: Hindi ako makatulog.
+        extra_words: [kumain, siya, bukas]
+      - type: listen
+        audio: okay_lang_ako_wag_kang_mag_alala
+        answer_tl: Okay lang ako wag kang mag-alala
+        extra_words: [masama, siya]
+      - type: choice
+        prompt: "'Wala akong ganang kumain' means..."
+        answer: I have no appetite
+        distractors: [I have no money, I have no time, I have no plan]
+        audio: wala_akong_ganang_kumain
+        audio_text: Wala akong ganang kumain.
+      - type: translate
+        prompt_tl: Nakakamiss pa rin siya minsan.
+        answer_en: I still miss her sometimes.
+        accept: ["I still miss him sometimes"]
+        extra_words: [hate, never, tomorrow]
+  - id: breakups-4
+    title: Comforting a friend
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "Which comforts a heartbroken friend?"
+        answer: Nandito lang ako, kaya mo iyan
+        distractors: [Kasalanan mo iyan, Huwag ka nang umiyak diyan, Ayoko makinig]
+        audio: nandito_lang_ako_kaya_mo_iyan
+        audio_text: Nandito lang ako, kaya mo iyan.
+      - type: match
+        pairs:
+          - { tl: kaya mo, en: you can do it }
+          - { tl: unti-unti, en: little by little }
+          - { tl: tumawag, en: to call }
+          - { tl: makinig, en: to listen }
+      - type: translate
+        prompt_tl: Unti-unti lang, walang madalian.
+        answer_en: Take it slowly, there's no rush.
+        extra_words: [fast, forget, money]
+      - type: fill_blank
+        sentence: "___ ka lang kung gusto mong magkwento."
+        translation: "Just call me if you want to talk."
+        answer: Tumawag
+        options: [Tumawag, Umalis, Matulog]
+      - type: translate
+        prompt_en: You'll be okay.
+        answer_tl: Magiging okay ka rin.
+        extra_words: [hindi, siya, bukas]
+      - type: listen
+        audio: kausapin_mo_ako_kahit_kailan
+        answer_tl: Kausapin mo ako kahit kailan
+        extra_words: [huwag, bukas]
+      - type: choice
+        prompt: "'Ilabas mo lang' says..."
+        answer: Just let it out
+        distractors: [Just go outside, Just take it back, Just throw it away]
+        hint: "Said to someone holding in tears."
+      - type: translate
+        prompt_tl: Hindi mo kailangang magpanggap na okay ka.
+        answer_en: You don't have to pretend you're fine.
+        accept: ["You don't need to pretend to be okay"]
+        extra_words: [work, always, money]
+  - id: breakups-5
+    title: Moving on
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: makabangon, en: to get back up }
+          - { tl: kalimutan, en: to forget }
+          - { tl: bagong simula, en: fresh start }
+          - { tl: sarili, en: oneself }
+      - type: choice
+        prompt: "'Move on na ako' means..."
+        answer: I've moved on
+        distractors: [I've moved house, I'm leaving now, I'm going back]
+        audio: move_on_na_ako
+        audio_text: Move on na ako.
+      - type: translate
+        prompt_en: I'm focusing on myself now.
+        answer_tl: Sarili ko muna ang inaasikaso ko ngayon.
+        extra_words: [trabaho, siya, bukas]
+      - type: fill_blank
+        sentence: "Bagong ___ para sa akin ito."
+        translation: "This is a fresh start for me."
+        answer: simula
+        options: [simula, tapos, bahay]
+      - type: translate
+        prompt_tl: Marami akong natutunan.
+        answer_en: I learned a lot.
+        extra_words: [forgot, bought, tomorrow]
+      - type: listen
+        audio: mas_masaya_na_ako_ngayon
+        answer_tl: Mas masaya na ako ngayon
+        extra_words: [malungkot, noon]
+      - type: choice
+        prompt: "'Nakabangon na siya' means..."
+        answer: She has bounced back
+        distractors: [She woke up early, She stood up quickly, She fell again]
+        audio: nakabangon_na_siya
+        audio_text: Nakabangon na siya.
+      - type: translate
+        prompt_en: We're still friends.
+        answer_tl: Magkaibigan pa rin kami.
+        extra_words: [magkaaway, hindi, sila]
+  - id: breakups-6
+    title: Talking it through
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: "Kumusta ka na? Matagal na tayong hindi nag-uusap."
+        answer_en: How are you? We haven't talked in a long time.
+        extra_words: [yesterday, work, food]
+      - type: choice
+        prompt: "A friend says 'Hiwalay na kami.' A good first reply is..."
+        answer: Naku, kumusta ka? Gusto mo bang magkwento?
+        distractors: [Sabi ko na nga ba, Sino ang bago mo?, Wala akong pakialam]
+        audio: naku_kumusta_ka_gusto_mo_bang_magkwento
+        audio_text: Naku, kumusta ka? Gusto mo bang magkwento?
+      - type: fill_blank
+        sentence: "Kung kailangan mo ng ___, nandito lang ako."
+        translation: "If you need a friend, I'm right here."
+        answer: kaibigan
+        options: [kaibigan, pera, trabaho]
+      - type: translate
+        prompt_en: Let's go out this weekend.
+        answer_tl: Lumabas tayo ngayong weekend.
+        extra_words: [manatili, kahapon, sila]
+      - type: match
+        pairs:
+          - { tl: magkwento, en: to tell one's story }
+          - { tl: samahan, en: to keep company }
+          - { tl: libangin, en: to cheer up }
+          - { tl: panahon, en: time }
+      - type: listen
+        audio: sasamahan_kita_mamaya
+        answer_tl: Sasamahan kita mamaya
+        extra_words: [iiwan, bukas]
+      - type: choice
+        prompt: "'Panahon lang ang kailangan' means..."
+        answer: All it takes is time
+        distractors: [The weather is bad, We need money, We are out of time]
+        audio: panahon_lang_ang_kailangan
+        audio_text: Panahon lang ang kailangan.
+      - type: translate
+        prompt_tl: Salamat sa pakikinig, gumaan ang loob ko.
+        answer_en: Thanks for listening, I feel lighter now.
+        accept: ["Thank you for listening, I feel better"]
+        extra_words: [food, money, again]

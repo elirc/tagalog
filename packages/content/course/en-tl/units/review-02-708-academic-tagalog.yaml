@@ -1,0 +1,408 @@
+# Generated from 708-academic-tagalog.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: academic-tagalog-review-02
+title: Academic Tagalog - Review 2
+section: mastery
+description: "Review academic tagalog. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: academic-tagalog-2-review-02
+    title: Structuring an essay - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: The introduction states the problem and the objectives.
+        answer_tl: Inilalahad ng panimula ang suliranin at ang mga layunin.
+        extra_words:
+          - itinatago, huli, wala
+      - audio: buod
+        audio_text: buod
+        type: choice
+        prompt: "'Buod' at the top of a thesis is..."
+        answer: The abstract or summary
+        distractors:
+          - The bibliography
+          - The dedication
+          - The appendix
+      - type: match
+        pairs:
+          - tl: panimula
+            en: introduction
+          - tl: katawan
+            en: body
+          - tl: buod
+            en: summary
+          - tl: kongklusyon
+            en: conclusion
+      - type: choice
+        prompt: A paragraph has four unrelated ideas. What is the fix?
+        answer: Hatiin ito sa apat na talata, isang kaisipan bawat isa
+        distractors:
+          - Gawing mas mahaba pa
+          - Alisin ang lahat ng pandiwa
+          - Isulat sa Ingles
+      - type: fill_blank
+        sentence: Ang ___ ng sanaysay ay tatlong pahina ang haba.
+        translation: The body of the essay is three pages long.
+        answer: katawan
+        options:
+          - katawan
+          - kaklase
+          - kalsada
+      - audio: bawat_talata_ay_dapat_may_isang_kaisipan
+        type: listen
+        answer_tl: Bawat talata ay dapat may isang pangunahing kaisipan
+        extra_words:
+          - panimula, buod, kongklusyon
+      - audio: bawat_talata_ay_dapat_may_isang_kaisipan
+        type: translate
+        prompt_tl: Bawat talata ay dapat may isang pangunahing kaisipan.
+        answer_en: Each paragraph should have one main idea.
+        accept:
+          - Every paragraph must carry a single main idea
+        extra_words:
+          - none, expensive, sang, tomorrow
+      - type: fill_blank
+        sentence: Sa ___, ibinubuod ang mga natuklasan ng mananaliksik.
+        translation: In the conclusion, the researcher's findings are summarised.
+        answer: kongklusyon
+        options:
+          - kongklusyon
+          - panimula
+          - talababa
+  - id: academic-tagalog-3-review-02
+    title: Impersonal and cautious claims - Guided recall
+    xp: 10
+    exercises:
+      - hint: Hedging is not weakness; it is accuracy.
+        type: fill_blank
+        sentence: ___ ipalagay na may kaugnayan ang dalawang salik.
+        translation: It may be assumed that the two factors are related.
+        answer: Maaaring
+        options:
+          - Maaaring
+          - Talagang
+          - Hinding-hindi
+      - type: translate
+        prompt_en: Based on the data, the trend is increasing.
+        answer_tl: Batay sa datos, tumataas ang takbo ng bilang.
+        extra_words:
+          - bumababa, wala, bukas
+      - type: match
+        pairs:
+          - tl: ipinapakita ng datos
+            en: the data show
+          - tl: maaaring ipalagay
+            en: it may be assumed
+          - tl: batay sa
+            en: based on
+          - tl: sa halip
+            en: instead
+      - audio: napag_alaman_na
+        audio_text: Napag-alaman na...
+        type: choice
+        prompt: Why does academic Filipino prefer 'Napag-alaman na...' to 'Nalaman ko na...'?
+        answer: It puts the finding, not the writer, in focus
+        distractors:
+          - It is shorter
+          - It is past tense
+          - It avoids the linker
+      - type: choice
+        prompt: Which claim is over-stated for a small sample?
+        answer: Pinatutunayan nito na ganito ang lahat ng Pilipino.
+        distractors:
+          - Ipinapahiwatig ito ng maliit na sampol.
+          - Kailangan pa ng karagdagang pag-aaral.
+          - Nagmumungkahi ang datos ng posibleng ugnayan.
+      - type: fill_blank
+        sentence: Ipinapakita ng ___ na bumaba ang bilang nitong taon.
+        translation: The data show that the number fell this year.
+        answer: datos
+        options:
+          - datos
+          - damit
+          - daan
+      - audio: batay_sa_datos
+        type: listen
+        answer_tl: Batay sa datos
+        extra_words:
+          - maaaring, ipalagay, resulta
+      - audio: hindi_tiyak_ang_resulta
+        type: translate
+        prompt_tl: Hindi tiyak ang resulta dahil maliit ang bilang ng kalahok.
+        answer_en: The result is not certain because the number of participants was small.
+        accept:
+          - The findings are uncertain because there were few participants
+        extra_words:
+          - huge, cheap, sang, tomorrow
+  - id: academic-tagalog-4-review-02
+    title: Citing and referencing - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Copying without citing is plagiarism.
+        answer_tl: Ang panggagaya nang walang pagbanggit sa pinagmulan ay plahiyo.
+        extra_words:
+          - tamang, bahay, hindi
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Nakalista ang lahat ng aklat sa ___ sa dulo.
+        translation: All the books are listed in the bibliography at the end.
+        answer: talasanggunian
+        options:
+          - talasanggunian
+          - talahanayan
+          - talumpati
+      - audio: ayon_sa_mga_naunang_pag_aaral
+        type: translate
+        prompt_tl: Ayon sa mga naunang pag-aaral, mabagal ang pagbabago.
+        answer_en: According to earlier studies, the change is slow.
+        accept:
+          - Previous studies say the change is slow
+        extra_words:
+          - fast, expensive, sang, tomorrow
+      - audio: ayon_kay_constantino_ang_wika_ay_kapangyarihan
+        audio_text: Ayon kay Constantino, ang wika ay kapangyarihan.
+        type: choice
+        prompt: "'Ayon kay Constantino (1970)...' is..."
+        answer: An in-text citation
+        distractors:
+          - A footnote
+          - A dedication
+          - A chapter title
+      - type: match
+        pairs:
+          - tl: sanggunian
+            en: reference
+          - tl: sipi
+            en: quotation
+          - tl: talababa
+            en: footnote
+          - tl: talasanggunian
+            en: bibliography
+      - type: choice
+        prompt: You paraphrase an idea in your own words. Do you still cite?
+        answer: Oo, ang ideya ay hiram pa rin
+        distractors:
+          - Hindi na, sa iyo na iyon
+          - Depende sa haba
+          - Kung Ingles lang ang orihinal
+      - type: fill_blank
+        sentence: Inilagay ang mahabang ___ sa hiwalay na talata.
+        translation: The long quotation was placed in a separate paragraph.
+        answer: sipi
+        options:
+          - sipi
+          - silya
+          - sabaw
+      - audio: ayon_kay_constantino
+        type: listen
+        answer_tl: Ayon kay Constantino
+        extra_words:
+          - sanggunian, sipi, talababa
+  - id: academic-tagalog-5-review-02
+    title: Classroom discussion - Guided recall
+    xp: 10
+    exercises:
+      - audio: nais_ko_pong_magdagdag
+        type: listen
+        answer_tl: Nais ko pong magdagdag
+        extra_words:
+          - talakayan, pananaw, paglilinaw
+      - audio: mahusay_ang_talakayan
+        type: translate
+        prompt_tl: Mahusay ang talakayan dahil nakinig ang lahat sa isa't isa.
+        answer_en: The discussion went well because everyone listened to one another.
+        accept:
+          - The discussion was good because everybody listened to each other
+        extra_words:
+          - shouted, cheap, sang, tomorrow
+      - type: fill_blank
+        sentence: Iba po ang aking ___ ngunit iginagalang ko ang inyo.
+        translation: My viewpoint is different but I respect yours.
+        answer: pananaw
+        options:
+          - pananaw
+          - pananghalian
+          - panaginip
+      - type: translate
+        prompt_en: May I ask for a clarification about the second point?
+        answer_tl: Maaari po bang humingi ng paglilinaw tungkol sa ikalawang punto?
+        extra_words:
+          - una, umalis, hindi
+        grading:
+          ng_nang: true
+      - type: match
+        pairs:
+          - tl: talakayan
+            en: discussion
+          - tl: pananaw
+            en: viewpoint
+          - tl: pagtutol
+            en: objection
+          - tl: paglilinaw
+            en: clarification
+      - audio: nais_ko_pong_magdagdag_sa_sinabi_ni_ana
+        audio_text: Nais ko pong magdagdag sa sinabi ni Ana.
+        type: choice
+        prompt: "'Nais ko pong magdagdag sa sinabi ni Ana' is used to..."
+        answer: Build on a classmate's point
+        distractors:
+          - Disagree sharply
+          - Change the topic
+          - End the discussion
+      - hint: Filipino academic argument attacks the claim, never the "pagkatao".
+        type: choice
+        prompt: Which phrase disagrees without attacking the speaker?
+        answer: Sa palagay ko po ay may ibang paraan ng pagtingin dito.
+        distractors:
+          - Mali ka.
+          - Hindi mo naiintindihan.
+          - Wala kang alam diyan.
+      - type: fill_blank
+        sentence: May ___ po ako sa ikatlong bahagi ng panukala.
+        translation: I have an objection to the third part of the proposal.
+        answer: pagtutol
+        options:
+          - pagtutol
+          - pagtulog
+          - pagtitinda
+  - id: academic-tagalog-6-review-02
+    title: Defending your work - Guided recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Kailangan pang ___ ang ikatlong kabanata bago maipasa.
+        translation: The third chapter still needs revision before it can be submitted.
+        answer: rebisahin
+        options:
+          - rebisahin
+          - itapon
+          - kainin
+      - audio: palawakin_pa_ninyo_ang_saklaw
+        type: listen
+        answer_tl: Palawakin pa ninyo ang saklaw
+        extra_words:
+          - panel, tagapayo, sampol
+      - type: translate
+        prompt_en: The panel recommended a larger sample.
+        answer_tl: Inirekomenda ng panel ang mas malaking sampol.
+        extra_words:
+          - maliit, kahapon, wala
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Ang aking ___ ang nagbasa ng bawat borador.
+        translation: My adviser read every draft.
+        answer: tagapayo
+        options:
+          - tagapayo
+          - tagaluto
+          - tagalinis
+      - audio: salamat_po_sa_mungkahi
+        type: translate
+        prompt_tl: Salamat po sa mungkahi, isasama ko ito sa rebisyon.
+        answer_en: Thank you for the suggestion, I will include it in the revision.
+        accept:
+          - Thanks for the suggestion, I will add it in the revision
+        extra_words:
+          - refuse, cheap, sang, tomorrow
+      - audio: palawakin_pa_ninyo_ang_saklaw
+        audio_text: Palawakin pa ninyo ang saklaw.
+        type: choice
+        prompt: A panelist says 'Palawakin pa ninyo ang saklaw.' You should...
+        answer: Widen the scope of the study
+        distractors:
+          - Shorten the abstract
+          - Change the title font
+          - Remove the references
+      - type: match
+        pairs:
+          - tl: pagtatanggol
+            en: thesis defence
+          - tl: tagapayo
+            en: adviser
+          - tl: panel
+            en: panel
+          - tl: rekomendasyon
+            en: recommendation
+      - hint: Admitting a limit is a stronger defence than inventing an answer.
+        type: choice
+        prompt: A panelist asks something you do not know. Best answer?
+        answer: Wala po akong sapat na datos diyan, ngunit maaari ko pong alamin.
+        distractors:
+          - Nasa libro po iyon.
+          - Hindi po importante iyon.
+          - Tanungin ninyo ang adviser ko.
+  - id: academic-tagalog-1-review-02
+    title: Words of the university - Guided recall
+    xp: 10
+    exercises:
+      - audio: pananaliksik
+        audio_text: pananaliksik
+        hint: From "saliksik" — to dig into, to search out.
+        type: choice
+        prompt: "'Pananaliksik' means..."
+        answer: Research
+        distractors:
+          - Recitation
+          - Registration
+          - Reference book
+      - type: match
+        pairs:
+          - tl: pananaliksik
+            en: research
+          - tl: sanaysay
+            en: essay
+          - tl: pag-aaral
+            en: study
+          - tl: pamantasan
+            en: university
+      - audio: layunin_ng_pag_aaral_na_ito
+        audio_text: Layunin ng pag-aaral na ito na suriin ang epekto.
+        type: choice
+        prompt: Which is the academic register?
+        answer: Layunin ng pag-aaral na ito na suriin ang epekto ng...
+        distractors:
+          - Gusto ko lang malaman kung...
+          - Tinry ko lang kung ano...
+          - Basta ang topic ko ay...
+      - type: fill_blank
+        sentence: Nagtapos siya ng ___ sa Filipino sa UP Diliman.
+        translation: She graduated with a degree in Filipino at UP Diliman.
+        answer: kurso
+        options:
+          - kurso
+          - kanta
+          - kwento
+      - audio: pananaliksik
+        type: listen
+        answer_tl: pananaliksik
+        extra_words:
+          - sanaysay, pamantasan, pag-aaral
+      - hint: '"Inilathala" = published; "lathalain" = a published piece.'
+        type: translate
+        prompt_en: The university published the study last year.
+        answer_tl: Inilathala ng pamantasan ang pag-aaral noong nakaraang taon.
+        extra_words:
+          - itinago, bukas, hindi
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Isinulat ko ang aking ___ tungkol sa wika ng kabataan.
+        translation: I wrote my essay about the language of the youth.
+        answer: sanaysay
+        options:
+          - sanaysay
+          - sasakyan
+          - sapatos
+      - audio: nagsagawa_ng_pananaliksik
+        type: translate
+        prompt_tl: Tatlong buwan kaming nagsagawa ng pananaliksik sa lalawigan.
+        answer_en: We conducted research in the province for three months.
+        accept:
+          - We carried out research in the province for three months
+        extra_words:
+          - city, cheap, sold, sang

@@ -1,0 +1,604 @@
+# Generated from 302-school-studying.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: school-studying-review-02
+title: School & studying - Review 2
+section: people-and-work
+description: "Review school & studying. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: school-studying-2-review-02
+    title: School supplies - Guided recall
+    xp: 10
+    exercises:
+      - audio: wala_akong_lapis
+        type: translate
+        prompt_tl: Wala akong lapis. Pahiram nga.
+        answer_en: I don't have a pencil. Lend me one, please.
+        accept:
+          - I have no pencil. Please lend me one
+        extra_words:
+          - notebook
+          - buy
+          - tomorrow
+      - audio: bolpen
+        audio_text: bolpen
+        type: choice
+        prompt: You need something to write with in ink. You ask for a...
+        answer: bolpen
+        distractors:
+          - lapis
+          - papel
+          - bag
+      - type: match
+        pairs:
+          - tl: kwaderno
+            en: notebook
+          - tl: lapis
+            en: pencil
+          - tl: papel
+            en: paper
+      - audio: isulat_mo_ang_sagot_sa_kwaderno
+        type: fill_blank
+        sentence: Isulat mo ang sagot sa ___.
+        translation: Write the answer in the notebook.
+        answer: kwaderno
+        options:
+          - kwaderno
+          - upuan
+          - bag
+      - audio: pahiram_ng_bolpen
+        audio_text: Pahiram ng bolpen.
+        hint: '"Pahiram" is the everyday way to ask to borrow something.'
+        type: choice
+        prompt: "'Pahiram ng bolpen' means..."
+        answer: Lend me a pen
+        distractors:
+          - Buy me a pen
+          - Here is a pen
+          - I lost my pen
+      - audio: bumili_ako_ng_bagong_kwaderno
+        type: listen
+        answer_tl: Bumili ako ng bagong kwaderno
+        extra_words:
+          - lapis
+          - mahal
+        grading:
+          ng_nang: true
+      - audio: bumili_ako_ng_bagong_kwaderno
+        type: translate
+        prompt_en: I bought a new notebook.
+        answer_tl: Bumili ako ng bagong kwaderno.
+        extra_words:
+          - lapis
+          - papel
+          - kahapon
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Nasa ___ ko ang mga libro.
+        translation: My books are in my bag.
+        answer: bag
+        options:
+          - bag
+          - papel
+          - pisara
+  - id: school-studying-3-review-02
+    title: Homework - Guided recall
+    xp: 10
+    exercises:
+      - hint: Contemplated aspect — the action has not happened yet.
+        type: fill_blank
+        sentence: ___ ko ang assignment bukas.
+        translation: I will submit the assignment tomorrow.
+        answer: Ipapasa
+        options:
+          - Ipapasa
+          - Ipinasa
+          - Ipinapasa
+      - type: match
+        pairs:
+          - tl: gawin
+            en: to do
+          - tl: ipasa
+            en: to submit
+          - tl: tapusin
+            en: to finish
+      - audio: may_takdang_aralin_ka_ba_sa_math
+        type: translate
+        prompt_tl: May takdang-aralin ka ba sa math?
+        answer_en: Do you have homework in math?
+        accept:
+          - Do you have math homework?
+        extra_words:
+          - exam
+          - teacher
+          - yesterday
+      - audio: takdang_aralin
+        audio_text: takdang-aralin
+        hint: takda (assigned) + linker -ng + aralin (lesson).
+        type: choice
+        prompt: "'Takdang-aralin' means..."
+        answer: Homework
+        distractors:
+          - Field trip
+          - Report card
+          - Recess
+      - hint: '"tuwing" = every / whenever, used for habits.'
+        type: fill_blank
+        sentence: Ginagawa ko ang assignment ___ gabi.
+        translation: I do the assignment every night.
+        answer: tuwing
+        options:
+          - tuwing
+          - bukas
+          - kahapon
+      - hint: '"pasado" from Spanish; "na" marks that it already happened.'
+        type: choice
+        prompt: "'Pasado na ang deadline' means..."
+        answer: The deadline has already passed
+        distractors:
+          - The deadline is tomorrow
+          - I passed the test
+          - There is no deadline
+      - audio: may_takdang_aralin_ka_ba_sa_math
+        type: listen
+        answer_tl: May takdang-aralin ka ba sa math
+        accept:
+          - May takdang-aralin ka ba sa math?
+        extra_words:
+          - wala
+          - bukas
+        grading:
+          hyphens: true
+      - type: translate
+        prompt_en: I haven't finished my homework yet.
+        answer_tl: Hindi ko pa tapos ang takdang-aralin ko.
+        accept:
+          - Hindi pa tapos ang takdang-aralin ko
+        extra_words:
+          - bukas
+          - guro
+          - klase
+        grading:
+          hyphens: true
+  - id: school-studying-4-review-02
+    title: Exams and quizzes - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I am reviewing for tomorrow's quiz.
+        answer_tl: Nagrereview ako para sa quiz bukas.
+        accept:
+          - Nag-rereview ako para sa quiz bukas
+        extra_words:
+          - kahapon
+          - mahirap
+          - sagot
+      - hint: Taglish verbs take Tagalog affixes — nag-review, mag-review.
+        type: fill_blank
+        sentence: Nag-___ ako buong gabi para sa exam.
+        translation: I reviewed all night for the exam.
+        answer: review
+        options:
+          - review
+          - laro
+          - luto
+      - audio: mahirap_ang_pagsusulit_kanina
+        type: translate
+        prompt_tl: Mahirap ang pagsusulit kanina.
+        answer_en: The exam earlier was hard.
+        accept:
+          - The test earlier was difficult
+        extra_words:
+          - easy
+          - tomorrow
+          - teacher
+      - type: match
+        pairs:
+          - tl: pagsusulit
+            en: exam
+          - tl: tanong
+            en: question
+          - tl: sagot
+            en: answer
+      - audio: pagsusulit
+        audio_text: pagsusulit
+        type: choice
+        prompt: "'Pagsusulit' means..."
+        answer: Exam / test
+        distractors:
+          - Homework
+          - Notebook
+          - Recess
+      - audio: ano_ang_sagot_sa_numero_tatlo
+        type: fill_blank
+        sentence: Ano ang ___ sa numero tatlo?
+        translation: What is the answer to number three?
+        answer: sagot
+        options:
+          - sagot
+          - tanong
+          - marka
+      - audio: isara_ninyo_ang_mga_libro
+        audio_text: Isara ninyo ang mga libro.
+        type: choice
+        prompt: The teacher says 'Isara ninyo ang mga libro.' You should...
+        answer: Close your books
+        distractors:
+          - Open your books
+          - Hand in your books
+          - Read aloud
+      - audio: mahirap_ang_pagsusulit_kanina
+        type: listen
+        answer_tl: Mahirap ang pagsusulit kanina
+        extra_words:
+          - madali
+          - bukas
+  - id: school-studying-5-review-02
+    title: Grades and results - Guided recall
+    xp: 10
+    exercises:
+      - audio: mataas_ang_marka_niya_sa_agham
+        type: listen
+        answer_tl: Mataas ang marka niya sa agham
+        extra_words:
+          - mababa
+          - marka
+      - type: translate
+        prompt_en: Congratulations, you passed!
+        answer_tl: Congrats, pumasa ka!
+        accept:
+          - Congratulations, pumasa ka!
+          - Binabati kita, pumasa ka!
+        extra_words:
+          - bumagsak
+          - marka
+          - guro
+      - type: fill_blank
+        sentence: ___ ako sa quiz kaya malungkot ako.
+        translation: I failed the quiz so I am sad.
+        answer: Bumagsak
+        options:
+          - Bumagsak
+          - Pumasa
+          - Nagluto
+      - audio: mataas_ang_marka_niya_sa_agham
+        type: translate
+        prompt_tl: Mataas ang marka niya sa agham.
+        answer_en: His grade in science is high.
+        accept:
+          - Her grade in science is high
+        extra_words:
+          - low
+          - math
+          - teacher
+      - type: match
+        pairs:
+          - tl: pumasa
+            en: to pass
+          - tl: bumagsak
+            en: to fail
+          - tl: marka
+            en: grade / mark
+      - audio: pumasa_ako_sa_exam
+        audio_text: Pumasa ako sa exam.
+        type: choice
+        prompt: "'Pumasa ako sa exam' means..."
+        answer: I passed the exam
+        distractors:
+          - I failed the exam
+          - I skipped the exam
+          - I took the exam
+      - hint: '"sa" marks the recipient of the showing.'
+        type: fill_blank
+        sentence: Ipinakita ko ang card ko ___ nanay ko.
+        translation: I showed my report card to my mom.
+        answer: sa
+        options:
+          - sa
+          - ng
+          - ang
+      - hint: '"Sayang" = what a pity / what a waste, a very common reaction.'
+        type: choice
+        prompt: A parent says 'Sayang, konti na lang.' They mean...
+        answer: What a shame — you were so close
+        distractors:
+          - Great job
+          - You did not study
+          - Try again next year
+  - id: school-studying-6-review-02
+    title: Subjects and schedule - Guided recall
+    xp: 10
+    exercises:
+      - audio: walang_pasok_bukas
+        audio_text: Walang pasok bukas.
+        hint: '"Pasok" can refer to attending school or work; "walang pasok" means there are no classes or no work.'
+        type: choice
+        prompt: "'Walang pasok bukas' means..."
+        answer: No classes tomorrow
+        distractors:
+          - Class is early tomorrow
+          - There is an exam tomorrow
+          - School starts tomorrow
+      - audio: may_klase_kami_ng_filipino_tuwing_martes
+        type: listen
+        answer_tl: May klase kami ng Filipino tuwing Martes
+        extra_words:
+          - wala
+          - Miyerkules
+        grading:
+          ng_nang: true
+      - hint: '"gusto ko ang X" but "ayaw ko ng X" — the markers differ.'
+        type: translate
+        prompt_en: I like history but I hate math.
+        answer_tl: Gusto ko ang kasaysayan pero ayaw ko ng matematika.
+        extra_words:
+          - agham
+          - klase
+          - guro
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Alas-nuwebe ang ___ ko sa agham.
+        translation: My science class is at nine.
+        answer: klase
+        options:
+          - klase
+          - marka
+          - bag
+      - audio: may_klase_kami_ng_filipino_tuwing_martes
+        type: translate
+        prompt_tl: May klase kami ng Filipino tuwing Martes.
+        answer_en: We have Filipino class every Tuesday.
+        extra_words:
+          - Monday
+          - science
+          - teacher
+      - audio: ano_ang_paborito_mong_subject
+        audio_text: Ano ang paborito mong subject?
+        type: choice
+        prompt: "'Ano ang paborito mong subject?' asks..."
+        answer: What is your favorite subject?
+        distractors:
+          - What time is your class?
+          - Who is your teacher?
+          - Do you like school?
+      - type: match
+        pairs:
+          - tl: matematika
+            en: math
+          - tl: agham
+            en: science
+          - tl: kasaysayan
+            en: history
+      - type: fill_blank
+        sentence: ___ ang klase nang alas-tres.
+        translation: The class ends at three.
+        answer: Natatapos
+        options:
+          - Natatapos
+          - Nagsisimula
+          - Nagrereview
+  - id: school-studying-7-review-02
+    title: Teachers and classmates - Guided recall
+    xp: 10
+    exercises:
+      - hint: '"Huli" means both "late" and "last".'
+        type: fill_blank
+        sentence: ___ ako kanina kasi na-traffic.
+        translation: I was late earlier because of traffic.
+        answer: Huli
+        options:
+          - Huli
+          - Absent
+          - Maaga
+      - audio: absent_siya_kanina
+        audio_text: Absent siya kanina.
+        type: choice
+        prompt: "'Absent siya kanina' means..."
+        answer: He was absent earlier
+        distractors:
+          - He was late earlier
+          - He left early
+          - He is sick
+      - audio: tinulungan_ako_ng_kaklase_ko
+        type: listen
+        answer_tl: Tinulungan ako ng kaklase ko
+        extra_words:
+          - guro
+          - bukas
+        grading:
+          ng_nang: true
+      - hint: Object focus — the callers get "ng", the called get "ang".
+        type: translate
+        prompt_en: The principal called my parents.
+        answer_tl: Tinawagan ng prinsipal ang mga magulang ko.
+        extra_words:
+          - guro
+          - kaklase
+          - bukas
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Mabait ang ___ namin sa Filipino.
+        translation: Our Filipino teacher is kind.
+        answer: guro
+        options:
+          - guro
+          - kaklase
+          - marka
+      - audio: tinulungan_ako_ng_kaklase_ko_sa_assignment
+        type: translate
+        prompt_tl: Tinulungan ako ng kaklase ko sa assignment.
+        answer_en: My classmate helped me with the assignment.
+        extra_words:
+          - teacher
+          - exam
+          - tomorrow
+      - type: match
+        pairs:
+          - tl: kaklase
+            en: classmate
+          - tl: guro
+            en: teacher
+          - tl: prinsipal
+            en: principal
+      - hint: Ma'am and Sir are common forms of address for teachers in Philippine schools.
+        type: choice
+        prompt: You address your teacher politely. You say...
+        answer: Ma'am / Sir
+        distractors:
+          - Pare
+          - Tol
+          - Bes
+  - id: school-studying-8-review-02
+    title: A school day - Guided recall
+    xp: 15
+    exercises:
+      - audio: gising_ako_nang_alas_singko
+        type: translate
+        prompt_tl: Gising ako nang alas-singko para pumasok sa eskwela.
+        answer_en: I wake up at five to go to school.
+        accept:
+          - I am awake at five to go to school
+        extra_words:
+          - sleep
+          - teacher
+          - exam
+      - hint: ngayon + linker -ng before "araw".
+        type: fill_blank
+        sentence: Pagod ako pero masaya ___ araw.
+        translation: I am tired but happy today.
+        answer: ngayong
+        options:
+          - ngayong
+          - bukas
+          - kahapon
+      - audio: uwian_na
+        audio_text: Uwian na!
+        type: choice
+        prompt: A classmate says 'Uwian na!' — what is happening?
+        answer: It's time to go home
+        distractors:
+          - Class is starting
+          - There's an exam
+          - It's lunch time
+      - audio: pumasok_ako_sa_eskwela
+        type: listen
+        answer_tl: Pumasok ako sa eskwela
+        extra_words:
+          - umuwi
+          - bukas
+      - type: translate
+        prompt_en: After class I go home and do my homework.
+        answer_tl: Pagkatapos ng klase, umuuwi ako at ginagawa ko ang takdang-aralin ko.
+        extra_words:
+          - bukas
+          - guro
+          - marka
+        grading:
+          ng_nang: true
+          hyphens: true
+      - type: fill_blank
+        sentence: Kumakain kami sa canteen tuwing ___.
+        translation: We eat at the canteen every recess.
+        answer: recess
+        options:
+          - recess
+          - klase
+          - pagsusulit
+      - type: match
+        pairs:
+          - tl: pumasok
+            en: to attend / go in
+          - tl: umuwi
+            en: to go home
+          - tl: recess
+            en: break
+      - audio: pumasok_ako_sa_eskwela
+        audio_text: Pumasok ako sa eskwela.
+        type: choice
+        prompt: "'Pumasok ako sa eskwela' means..."
+        answer: I went to school
+        distractors:
+          - I left school
+          - I am absent from school
+          - I finished school
+  - id: school-studying-1-review-02
+    title: In the classroom - Guided recall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: silid-aralan
+            en: classroom
+          - tl: pisara
+            en: blackboard
+          - tl: upuan
+            en: seat
+      - audio: silid_aralan
+        audio_text: silid-aralan
+        hint: '"Silid" is room, "aralan" is a place of learning.'
+        type: choice
+        prompt: "'Silid-aralan' means..."
+        answer: Classroom
+        distractors:
+          - Library
+          - Playground
+          - Cafeteria
+      - hint: Progressive aspect also covers habitual events like a schedule.
+        type: fill_blank
+        sentence: ___ ang klase nang alas-otso.
+        translation: The class starts at eight.
+        answer: Nagsisimula
+        options:
+          - Nagsisimula
+          - Natatapos
+          - Nagsusulat
+      - audio: tumahimik_kayo
+        audio_text: Tumahimik kayo.
+        type: choice
+        prompt: Your teacher says 'Tumahimik kayo.' What do they want?
+        answer: Be quiet
+        distractors:
+          - Stand up
+          - Open your books
+          - Go home
+      - audio: nasa_silid_aralan_ang_mga_estudyante
+        type: listen
+        answer_tl: Nasa silid-aralan ang mga estudyante
+        extra_words:
+          - guro
+          - palengke
+        grading:
+          hyphens: true
+      - hint: '"Maupo" is the polite command form of "upo" (to sit).'
+        type: translate
+        prompt_en: Please sit down on your seat.
+        answer_tl: Maupo ka sa upuan mo.
+        accept:
+          - Maupo po kayo sa upuan ninyo
+        extra_words:
+          - pisara
+          - guro
+          - klase
+      - audio: nagsusulat_ang_guro_sa_pisara
+        type: fill_blank
+        sentence: Nagsusulat ang guro sa ___.
+        translation: The teacher is writing on the blackboard.
+        answer: pisara
+        options:
+          - pisara
+          - upuan
+          - bag
+      - audio: nasa_silid_aralan_ang_mga_estudyante
+        type: translate
+        prompt_tl: Nasa silid-aralan ang mga estudyante.
+        answer_en: The students are in the classroom.
+        accept:
+          - The students are in the class room
+        extra_words:
+          - teacher
+          - market
+          - sleeping

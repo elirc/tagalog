@@ -1,0 +1,270 @@
+id: coming-home
+title: Coming home
+section: people-and-work
+description: Come home for a visit — booking the trip, the welcome, gifts and reunions.
+tip: >-
+  "Uwi" is the word for going home; "pauwi" means on the way home: "Pauwi na
+  ako." An arriving relative is met with "Welcome home" or the fuller "Salamat
+  at ligtas kang nakauwi." The gifts you bring are "pasalubong", and the meal
+  prepared for you is a "salu-salo".
+lessons:
+  - id: coming-home-1
+    title: Booking the trip
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: uwi, en: going home }
+          - { tl: bakasyon, en: vacation }
+          - { tl: tiket, en: ticket }
+          - { tl: petsa, en: date }
+      - type: choice
+        prompt: "'Pauwi na ako' means..."
+        answer: I'm on my way home
+        distractors: [I'm leaving home, I'm at home, I'm going to work]
+        audio: pauwi_na_ako
+        audio_text: Pauwi na ako.
+      - type: choice
+        prompt: "'Bakasyon' means..."
+        answer: Vacation
+        distractors: [Vacancy, Vaccination, Vocation]
+        audio: bakasyon
+        audio_text: Bakasyon.
+      - type: translate
+        prompt_tl: Bumili na ako ng tiket pauwi.
+        answer_en: I already bought a ticket home.
+        extra_words: [sold, away, tomorrow]
+      - type: fill_blank
+        sentence: "Sa ikadalawampu ang ___ ng dating ko."
+        translation: "The date of my arrival is the twentieth."
+        answer: petsa
+        options: [petsa, tiket, uwi]
+      - type: listen
+        audio: bumili_na_ako_ng_tiket
+        answer_tl: Bumili na ako ng tiket
+        extra_words: [wala, bukas]
+      - type: choice
+        prompt: "Which asks how long the visit will be?"
+        answer: Gaano katagal ka dito sa bakasyon mo?
+        distractors: [Saan ka pupunta?, Sino ang kasama mo?, Magkano ang tiket?]
+        audio: gaano_katagal_ka_dito
+        audio_text: Gaano katagal ka dito?
+      - type: translate
+        prompt_en: I'll stay for one month.
+        answer_tl: Isang buwan akong mananatili.
+        extra_words: [linggo, aalis, sila]
+  - id: coming-home-2
+    title: Preparing at home
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: sunduin, en: to fetch }
+          - { tl: linisin, en: to clean }
+          - { tl: handaan, en: welcome feast }
+          - { tl: paborito, en: favorite }
+      - type: choice
+        prompt: "'Susunduin ka namin sa airport' means..."
+        answer: We'll fetch you at the airport
+        distractors: [We'll send you to the airport, We'll wait at home, We'll call you at the airport]
+        audio: susunduin_ka_namin_sa_airport
+        audio_text: Susunduin ka namin sa airport.
+      - type: translate
+        prompt_tl: Niluto ni Nanay ang paborito mong ulam.
+        answer_en: Mom cooked your favorite dish.
+        extra_words: [bought, least, tomorrow]
+      - type: fill_blank
+        sentence: "___ namin ang bahay bago ka dumating."
+        translation: "We cleaned the house before you arrived."
+        answer: Nilinis
+        options: [Nilinis, Ibinenta, Isinara]
+      - type: translate
+        prompt_en: There will be a welcome feast.
+        answer_tl: Magkakaroon ng handaan.
+        extra_words: [wala, bahay, sila]
+      - type: listen
+        audio: susunduin_ka_namin
+        answer_tl: Susunduin ka namin
+        extra_words: [hihintayin, bukas]
+      - type: choice
+        prompt: "Which text fits the day before arrival?"
+        answer: Bukas na ang dating mo, hindi kami makatulog sa excitement
+        distractors: [Kararating mo lang kahapon, Wala kaming alam sa dating mo, Huwag ka nang umuwi]
+        audio: bukas_na_ang_dating_mo
+        audio_text: Bukas na ang dating mo.
+      - type: translate
+        prompt_tl: Inayos namin ang kuwarto mo para sa pag-uwi mo.
+        answer_en: We fixed up your room for your homecoming.
+        extra_words: [sold, kitchen, tomorrow]
+  - id: coming-home-3
+    title: The arrival
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: salubong, en: welcome }
+          - { tl: yakap, en: hug }
+          - { tl: ligtas, en: safe }
+          - { tl: pagod sa biyahe, en: tired from the trip }
+      - type: choice
+        prompt: "Which greets someone at arrivals?"
+        answer: Salamat at ligtas kang nakauwi
+        distractors: [Bakit ka umuwi, Aalis ka na ba agad, Wala kaming inihanda]
+        audio: salamat_at_ligtas_kang_nakauwi
+        audio_text: Salamat at ligtas kang nakauwi.
+      - type: translate
+        prompt_tl: Pagod ako sa biyahe pero masaya ako.
+        answer_en: I'm tired from the trip but I'm happy.
+        extra_words: [sad, rested, tomorrow]
+      - type: fill_blank
+        sentence: "Mahigpit ang ___ ni Nanay sa akin."
+        translation: "Mom's hug for me was tight."
+        answer: yakap
+        options: [yakap, salubong, tiket]
+      - type: translate
+        prompt_en: We waited for hours at the airport.
+        answer_tl: Ilang oras kaming naghintay sa paliparan.
+        extra_words: [minuto, umalis, sila]
+      - type: listen
+        audio: pagod_ako_sa_biyahe
+        answer_tl: Pagod ako sa biyahe
+        extra_words: [masaya, bukas]
+      - type: choice
+        prompt: "'Ang laki ng ipinagbago mo' means..."
+        answer: You've changed so much
+        distractors: [You've stayed the same, You've been gone briefly, You look tired]
+        audio: ang_laki_ng_ipinagbago_mo
+        audio_text: Ang laki ng ipinagbago mo.
+      - type: translate
+        prompt_tl: Umiyak ang lahat nang magkita-kita kami.
+        answer_en: Everyone cried when we saw each other.
+        extra_words: [laughed, nobody, tomorrow]
+  - id: coming-home-4
+    title: Gifts and the feast
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: pasalubong, en: homecoming gift }
+          - { tl: salu-salo, en: shared meal }
+          - { tl: lechon, en: roast pig }
+          - { tl: kuwentuhan, en: chatting session }
+      - type: choice
+        prompt: "'Salu-salo' means..."
+        answer: A shared meal with family and friends
+        distractors: [A gift box, A church service, A short trip]
+        audio: salu_salo
+        audio_text: Salu-salo.
+      - type: translate
+        prompt_tl: May pasalubong ako para sa lahat.
+        answer_en: I have gifts for everyone.
+        extra_words: [nobody, food, tomorrow]
+      - type: fill_blank
+        sentence: "Nag-order kami ng ___ para sa handaan."
+        translation: "We ordered roast pig for the feast."
+        answer: lechon
+        options: [lechon, pasalubong, tiket]
+      - type: translate
+        prompt_en: The chatting lasted until midnight.
+        answer_tl: Umabot ng hatinggabi ang kuwentuhan.
+        extra_words: [umaga, natapos, sila]
+      - type: listen
+        audio: may_pasalubong_ako_para_sa_lahat
+        answer_tl: May pasalubong ako para sa lahat
+        extra_words: [wala, bukas]
+      - type: choice
+        prompt: "Which invites relatives to the homecoming meal?"
+        answer: Punta kayo sa Sabado, may salu-salo kami para kay Kuya
+        distractors: [Bawal kayo sa bahay namin, Wala kaming pagkain, Umalis na kayo agad]
+        audio: punta_kayo_sa_sabado
+        audio_text: Punta kayo sa Sabado.
+      - type: translate
+        prompt_tl: Dumating ang mga pinsan namin mula sa probinsiya.
+        answer_en: Our cousins came from the province.
+        extra_words: [left, city, tomorrow]
+  - id: coming-home-5
+    title: Mixed practice
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: nagbago, en: changed }
+          - { tl: pareho pa rin, en: still the same }
+          - { tl: nakakamiss, en: something to miss }
+          - { tl: sandali lang, en: only briefly }
+      - type: choice
+        prompt: "'Pareho pa rin ang bayan namin' means..."
+        answer: Our town is still the same
+        distractors: [Our town changed a lot, Our town is far, Our town is new]
+        audio: pareho_pa_rin_ang_bayan_namin
+        audio_text: Pareho pa rin ang bayan namin.
+      - type: translate
+        prompt_tl: Marami nang nagbago sa lugar namin.
+        answer_en: A lot has changed in our area.
+        extra_words: [nothing, house, tomorrow]
+      - type: fill_blank
+        sentence: "___ lang ang bakasyon ko, dalawang linggo lang."
+        translation: "My vacation is short, only two weeks."
+        answer: Maikli
+        options: [Maikli, Mahaba, Malayo]
+      - type: translate
+        prompt_en: I want to visit my old school.
+        answer_tl: Gusto kong dalawin ang dati kong paaralan.
+        extra_words: [bago, umalis, sila]
+      - type: listen
+        audio: marami_nang_nagbago_dito
+        answer_tl: Marami nang nagbago dito
+        extra_words: [pareho, bukas]
+      - type: choice
+        prompt: "Which sums up a short visit honestly?"
+        answer: Ang bilis ng dalawang linggo, parang kahapon lang ako dumating
+        distractors: [Ang tagal ko na dito, Hindi ako umuwi kailanman, Wala akong nakita]
+        audio: ang_bilis_ng_dalawang_linggo
+        audio_text: Ang bilis ng dalawang linggo.
+      - type: translate
+        prompt_tl: Sinamantala ko ang bawat araw kasama sila.
+        answer_en: I made the most of every day with them.
+        extra_words: [wasted, night, ticket]
+  - id: coming-home-6
+    title: Leaving again
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "Niece: 'Kailan ka na naman aalis?' Best reply..."
+        answer: Sa Linggo pa, marami pa tayong oras
+        distractors: [Kararating ko lang kahapon, Hindi na ako aalis kailanman, Wala akong tiket]
+        audio: sa_linggo_pa_marami_pa_tayong_oras
+        audio_text: Sa Linggo pa, marami pa tayong oras.
+      - type: translate
+        prompt_tl: Mas mahirap ang pangalawang paalam.
+        answer_en: The second goodbye is harder.
+        extra_words: [easier, first, tomorrow]
+      - type: match
+        pairs:
+          - { tl: balik, en: to return }
+          - { tl: samantalahin, en: to make the most of }
+          - { tl: sandali, en: a moment }
+          - { tl: hanggang sa muli, en: until next time }
+      - type: fill_blank
+        sentence: "___ ako ulit sa susunod na taon."
+        translation: "I'll come back again next year."
+        answer: Babalik
+        options: [Babalik, Aalis, Titira]
+      - type: listen
+        audio: babalik_ako_sa_susunod_na_taon
+        answer_tl: Babalik ako sa susunod na taon
+        extra_words: [aalis, bukas]
+      - type: translate
+        prompt_en: Thank you for everything.
+        answer_tl: Salamat sa lahat.
+        extra_words: [pasensiya, uwi, sila]
+      - type: choice
+        prompt: "Which is the gentlest way to leave again?"
+        answer: Huwag kayong malungkot, malapit lang ako sa tawag
+        distractors: [Kalimutan ninyo na ako, Huwag na kayong maghintay, Wala akong pakialam]
+        audio: malapit_lang_ako_sa_tawag
+        audio_text: Malapit lang ako sa tawag.
+      - type: translate
+        prompt_tl: Dala ko ang bawat alaala pabalik doon.
+        answer_en: I'm taking every memory back there with me.
+        extra_words: [leaving, none, ticket]

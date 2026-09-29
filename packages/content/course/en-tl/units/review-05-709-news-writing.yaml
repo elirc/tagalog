@@ -1,0 +1,439 @@
+# Generated from 709-news-writing.yaml. Review pass 5 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: news-writing-review-05
+title: News writing - Review 5
+section: mastery
+description: "Review news writing. Recommended interval: two weeks later."
+tip: Answer from memory before using choices or hints. This production pass changes the exercise order between
+  reviews.
+lessons:
+  - id: news-writing-5-review-05
+    title: Broadsheet and tabloid - Production
+    xp: 10
+    exercises:
+      - audio: kalampag_ng_grupo
+        audio_text: Kalampag ng grupo sa DPWH
+        type: choice
+        prompt: "'Kalampag ng grupo sa DPWH' most likely appears in..."
+        answer: A tabloid
+        distractors:
+          - An academic journal
+          - A court decision
+          - A wedding invitation
+      - audio: naglabas_ng_panawagan_ang_samahan_para_sa_mas
+        type: translate
+        prompt_tl: Naglabas ng panawagan ang samahan para sa mas mababang pamasahe.
+        answer_en: The group issued an appeal for lower fares.
+        accept:
+          - The organisation called for lower fares
+        extra_words:
+          - higher
+          - cheap
+          - sang
+          - tomorrow
+      - type: fill_blank
+        sentence: Malakas ang ___ ng oposisyon sa bagong buwis.
+        translation: The opposition's criticism of the new tax is strong.
+        answer: pagbatikos
+        options:
+          - pagbatikos
+          - pagbati
+          - pagbabayad
+      - type: translate
+        prompt_en: The senator criticised the delay in the project.
+        answer_tl: Binatikos ng senador ang pagkaantala ng proyekto.
+        extra_words:
+          - pinuri
+          - bukas
+          - wala
+        grading:
+          ng_nang: true
+      - audio: naglabas_ng_panawagan_ang_samahan
+        type: listen
+        answer_tl: Naglabas ng panawagan ang samahan
+        extra_words:
+          - pagbatikos
+          - hirit
+          - kalampag
+      - type: fill_blank
+        sentence: Ang ___ ng aktor sa isyu ay naging viral kagabi.
+        translation: The actor's quip about the issue went viral last night.
+        answer: hirit
+        options:
+          - hirit
+          - hapunan
+          - halaman
+      - type: choice
+        prompt: You are writing for a broadsheet. Replace 'hirit ni' with...
+        answer: pahayag ni
+        distractors:
+          - chika ni
+          - banat ni
+          - tsismis ni
+      - type: match
+        pairs:
+          - tl: hirit
+            en: quip, jab (tabloid)
+          - tl: panawagan
+            en: appeal (broadsheet)
+          - tl: kalampag
+            en: loud demand (tabloid)
+          - tl: pagbatikos
+            en: criticism (broadsheet)
+  - id: news-writing-6-review-05
+    title: Writing your own story - Production
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I interviewed three residents before writing the story.
+        answer_tl: Kinapanayam ko ang tatlong residente bago isulat ang balita.
+        extra_words:
+          - pagkatapos
+          - isa
+          - hindi
+      - type: fill_blank
+        sentence: Hindi ko naabot ang ___ kaya hindi lumabas ang balita.
+        translation: I missed the deadline so the story did not run.
+        answer: takdang oras
+        options:
+          - takdang oras
+          - tamang daan
+          - tanong
+      - audio: pinaikli_ng_patnugot_ang_balita
+        type: translate
+        prompt_tl: Pinaikli ng patnugot ang aking balita nang wala akong paalam.
+        answer_en: The editor shortened my story without telling me.
+        accept:
+          - My editor cut my story without letting me know
+        extra_words:
+          - lengthened
+          - cheap
+          - sang
+          - tomorrow
+      - audio: kinapanayam_ko_ang_tatlong_residente
+        type: listen
+        answer_tl: Kinapanayam ko ang tatlong residente
+        extra_words:
+          - patnugot
+          - balita
+          - panayam
+      - type: fill_blank
+        sentence: Kailangan ng hindi bababa sa dalawang ___ bago ilathala.
+        translation: At least two sources are needed before publishing.
+        answer: pinagmulan
+        options:
+          - pinagmulan
+          - panaginip
+          - pananghalian
+      - type: choice
+        prompt: One source, an angry claim, and a deadline. What do you do?
+        answer: Hanapin ang kabilang panig bago ilathala
+        distractors:
+          - Ilathala agad
+          - Gamitin ang salitang diumano at ilathala
+          - Isulat bilang opinyon
+      - type: choice
+        prompt: You have a fire, a barangay, and one quote. What goes in the lead?
+        answer: Ang pangyayari, ang lugar, at ang bilang ng apektado
+        distractors:
+          - Ang buong panayam
+          - Ang opinyon mo
+          - Ang kasaysayan ng barangay
+      - type: match
+        pairs:
+          - tl: panayam
+            en: interview
+          - tl: sipi ng pahayag
+            en: direct quote
+          - tl: patnugot
+            en: editor
+          - tl: takdang oras
+            en: deadline
+  - id: news-writing-1-review-05
+    title: Headline grammar - Production
+    xp: 10
+    exercises:
+      - audio: sunog_sa_tondo
+        type: listen
+        answer_tl: Sunog sa Tondo
+        extra_words:
+          - balita
+          - pamilya
+          - apektado
+      - type: fill_blank
+        sentence: Nabasa ko ang ___ sa unang pahina ng pahayagan.
+        translation: I read the news on the front page of the newspaper.
+        answer: balita
+        options:
+          - balita
+          - biro
+          - bulaklak
+      - type: choice
+        prompt: Which is a headline, not a sentence?
+        answer: Presyo ng bigas, tumaas
+        distractors:
+          - Ang presyo ng bigas ay tumaas kahapon.
+          - Tumaas ang presyo ng bigas.
+          - Sabi nila tumaas ang bigas.
+      - type: match
+        pairs:
+          - tl: balita
+            en: news
+          - tl: ulo ng balita
+            en: headline
+          - tl: pamatnugutan
+            en: editorial
+          - tl: mamamahayag
+            en: journalist
+      - audio: sunog_sa_tondo_dalawampung_pamilya_apektado
+        audio_text: Sunog sa Tondo, dalawampung pamilya apektado.
+        type: choice
+        prompt: Why does the headline 'Sunog sa Tondo, 20 pamilya apektado' drop 'ang'?
+        answer: Headlines compress; markers are cut to save space
+        distractors:
+          - It is ungrammatical
+          - \"Sunog\" is a verb
+          - Tondo needs no marker
+      - audio: dalawampung_pamilya_ang_naapektuhan
+        type: translate
+        prompt_tl: Dalawampung pamilya ang naapektuhan ng sunog kagabi.
+        answer_en: Twenty families were affected by the fire last night.
+        accept:
+          - The fire last night affected twenty families
+        extra_words:
+          - flood
+          - cheap
+          - sang
+          - tomorrow
+      - type: fill_blank
+        sentence: Ang ___ ng balita ay dapat maikli at malinaw.
+        translation: The headline of a news story must be short and clear.
+        answer: ulo
+        options:
+          - ulo
+          - paa
+          - kamay
+      - type: translate
+        prompt_en: The journalist wrote the story in one hour.
+        answer_tl: Isinulat ng mamamahayag ang balita sa loob ng isang oras.
+        extra_words:
+          - binura
+          - taon
+          - hindi
+        grading:
+          ng_nang: true
+  - id: news-writing-2-review-05
+    title: The lead - Production
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Hindi pinangalanan ng reporter ang kanyang ___.
+        translation: The reporter did not name his source.
+        answer: pinagmulan
+        options:
+          - pinagmulan
+          - pinaglutuan
+          - pinagkainan
+      - type: choice
+        prompt: Which lead is weakest?
+        answer: May nangyari kahapon sa isang lugar sa Maynila.
+        distractors:
+          - Tatlong bahay ang natupok sa sunog sa Sampaloc kaninang umaga.
+          - Umabot sa isang milyong piso ang pinsala ng bagyo sa Albay.
+          - Inaresto ng pulisya ang tatlong suspek sa Quezon City kagabi.
+      - audio: sino_ano_saan_kailan_bakit
+        audio_text: Sino, ano, saan, kailan, bakit
+        type: choice
+        prompt: A news lead answers...
+        answer: Sino, ano, saan, kailan, bakit
+        distractors:
+          - Ang opinyon ng manunulat
+          - Ang presyo ng diyaryo
+          - Ang pangalan ng editor
+      - type: match
+        pairs:
+          - tl: pangunahing talata
+            en: lead paragraph
+          - tl: pinagmulan
+            en: source
+          - tl: detalye
+            en: detail
+          - tl: pangyayari
+            en: event
+      - type: translate
+        prompt_en: A magnitude six earthquake struck Batangas on Monday morning.
+        answer_tl: Isang lindol na may lakas na anim ang yumanig sa Batangas noong Lunes ng umaga.
+        extra_words:
+          - baha
+          - gabi
+          - hindi
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Nasa unang ___ ang pinakamahalagang impormasyon.
+        translation: The most important information is in the first paragraph.
+        answer: talata
+        options:
+          - talata
+          - tindahan
+          - tanong
+      - audio: walang_naiulat_na_nasawi_sa_pangyayari_ayon_sa
+        type: translate
+        prompt_tl: Walang naiulat na nasawi sa pangyayari, ayon sa pulisya.
+        answer_en: No deaths were reported in the incident, according to the police.
+        accept:
+          - Police said no one died in the incident
+        extra_words:
+          - many
+          - expensive
+          - sang
+          - tomorrow
+      - audio: walang_naiulat_na_nasawi
+        type: listen
+        answer_tl: Walang naiulat na nasawi
+        extra_words:
+          - lindol
+          - pulisya
+          - balita
+  - id: news-writing-3-review-05
+    title: Attribution - Production
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: When must a reporter use 'diumano'?
+        answer: Kapag hindi pa napapatunayan ang alegasyon
+        distractors:
+          - Kapag mahaba ang balita
+          - Kapag Ingles ang pinagmulan
+          - Kapag sikat ang tao
+      - type: match
+        pairs:
+          - tl: ayon kay
+            en: according to (a person)
+          - tl: ayon sa
+            en: according to (a body)
+          - tl: diumano
+            en: allegedly
+          - tl: batay sa ulat
+            en: based on the report
+      - audio: diumano
+        audio_text: diumano
+        type: choice
+        prompt: "'Diumano' protects the paper by signalling..."
+        answer: The claim is alleged, not proven
+        distractors:
+          - The claim is certain
+          - The story is old
+          - The source is anonymous
+      - audio: diumano_ay_tumakas_ang_suspek
+        type: translate
+        prompt_tl: Diumano ay tumakas ang suspek sa bintana ng ikalawang palapag.
+        answer_en: The suspect allegedly escaped through a second-floor window.
+        accept:
+          - The suspect reportedly fled through a window on the second floor
+        extra_words:
+          - door
+          - cheap
+          - sang
+          - tomorrow
+      - type: fill_blank
+        sentence: ___ kay Mayor Cruz, aayusin ang kalsada sa susunod na buwan.
+        translation: According to Mayor Cruz, the road will be fixed next month.
+        answer: Ayon
+        options:
+          - Ayon
+          - Bago
+          - Kahit
+      - type: translate
+        prompt_en: According to the agency, the warning is still in effect.
+        answer_tl: Ayon sa ahensiya, may bisa pa rin ang babala.
+        extra_words:
+          - wala
+          - kahapon
+          - hindi
+      - audio: ayon_kay_mayor_cruz
+        type: listen
+        answer_tl: Ayon kay Mayor Cruz
+        extra_words:
+          - diumano
+          - ahensiya
+          - ulat
+      - type: fill_blank
+        sentence: Tumanggi pong magbigay ng ___ ang kompanya.
+        translation: The company refused to give a statement.
+        answer: pahayag
+        options:
+          - pahayag
+          - pagkain
+          - pahinga
+  - id: news-writing-4-review-05
+    title: Reporting numbers and damage - Production
+    xp: 10
+    exercises:
+      - audio: umabot_sa_isang_milyong_piso_ang_pinsala
+        audio_text: Umabot sa isang milyong piso ang pinsala.
+        type: choice
+        prompt: "'Umabot sa isang milyong piso ang pinsala' means..."
+        answer: Damage reached one million pesos
+        distractors:
+          - One million pesos was donated
+          - The fine is one million
+          - One million people were affected
+      - type: match
+        pairs:
+          - tl: pinsala
+            en: damage
+          - tl: nasawi
+            en: fatalities
+          - tl: sugatan
+            en: injured
+          - tl: nawawala
+            en: missing
+      - type: translate
+        prompt_en: Three were injured and one is still missing.
+        answer_tl: Tatlo ang sugatan at isa ang nawawala pa rin.
+        extra_words:
+          - lima
+          - bukas
+          - hindi
+      - type: fill_blank
+        sentence: Umakyat sa pitong ang bilang ng ___ sa bagyo.
+        translation: The number of fatalities in the storm rose to seven.
+        answer: nasawi
+        options:
+          - nasawi
+          - nanalo
+          - nagtrabaho
+      - audio: tinatayang_limang_libong_pamilya
+        type: translate
+        prompt_tl: Tinatayang limang libong pamilya ang lumikas sa mga evacuation center.
+        answer_en: An estimated five thousand families evacuated to evacuation centres.
+        accept:
+          - About five thousand families fled to evacuation centres
+        extra_words:
+          - returned
+          - cheap
+          - sang
+          - tomorrow
+      - audio: umabot_sa_isang_milyong_piso_ang_pinsala
+        type: listen
+        answer_tl: Umabot sa isang milyong piso ang pinsala
+        extra_words:
+          - nasawi
+          - sugatan
+          - bagyo
+      - type: fill_blank
+        sentence: ___ na labinlimang barangay ang binaha kahapon.
+        translation: An estimated fifteen barangays were flooded yesterday.
+        answer: Tinatayang
+        options:
+          - Tinatayang
+          - Tiyak na
+          - Walang
+      - type: choice
+        prompt: Why write 'tinatayang' before a casualty figure?
+        answer: Ang bilang ay pauna at maaaring magbago
+        distractors:
+          - Para mas mahaba ang balita
+          - Kailangan ng batas
+          - Para mas dramatiko

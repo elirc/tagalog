@@ -1,0 +1,452 @@
+# Generated from 417-ability-with-maka.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: ability-with-maka-review-01
+title: Ability with maka- - Review 1
+section: grammar-core
+description: "Review ability with maka-. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: ability-with-maka-1-review-01
+    title: Being able to - Recognition
+    xp: 10
+    exercises:
+      - audio: hindi_ako_nakatulog_kagabi
+        audio_text: Hindi ako nakatulog kagabi.
+        type: choice
+        prompt: "'Hindi ako nakatulog kagabi' means..."
+        answer: I could not sleep last night.
+        distractors:
+          - I did not want to sleep.
+          - I slept early.
+          - I will not sleep.
+      - audio: nakapunta_ako_sa_cebu
+        type: translate
+        prompt_tl: Nakapunta ako sa Cebu noong isang taon.
+        answer_en: I was able to go to Cebu last year.
+        extra_words:
+          - cooked
+          - market
+          - tomorrow
+      - hint: A future inability uses makaka-.
+        type: fill_blank
+        sentence: Hindi ako ___ bukas, may trabaho ako.
+        translation: I will not be able to go tomorrow, I have work.
+        answer: makakapunta
+        options:
+          - makakapunta
+          - nakapunta
+          - pumunta
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: I could not eat this morning.
+        answer_tl: Hindi ako nakakain kaninang umaga.
+        extra_words:
+          - ang
+          - ng
+          - gabi
+        grading:
+          ng_nang: true
+      - audio: hindi_ako_nakatulog_kagabi
+        type: listen
+        answer_tl: Hindi ako nakatulog kagabi
+        extra_words:
+          - nakakain
+          - umaga
+      - type: choice
+        prompt: Which prefix marks ability in actor focus?
+        answer: maka-
+        distractors:
+          - mag-
+          - i-
+          - pa-
+      - type: fill_blank
+        sentence: ___ ka bang sumama sa amin mamaya?
+        translation: Can you come with us later?
+        answer: Makakasama
+        options:
+          - Makakasama
+          - Nakasama
+          - Nakakasama
+        grading:
+          ng_nang: true
+      - type: match
+        pairs:
+          - tl: makakain
+            en: will be able to eat
+          - tl: nakakain
+            en: was able to eat
+          - tl: makapunta
+            en: be able to go
+          - tl: makatulog
+            en: be able to sleep
+  - id: ability-with-maka-2-review-01
+    title: The three aspects of maka- - Recognition
+    xp: 10
+    exercises:
+      - audio: nakakapagtrabaho_na_siya
+        type: translate
+        prompt_tl: Nakakapagtrabaho na siya pagkatapos ng operasyon.
+        answer_en: He is able to work again after the operation.
+        extra_words:
+          - cooked
+          - before
+          - tomorrow
+      - type: fill_blank
+        sentence: ___ na kami sa bahay bago umulan.
+        translation: We managed to get home before it rained.
+        answer: Nakauwi
+        options:
+          - Nakauwi
+          - Makakauwi
+          - Nakakauwi
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: We will be able to finish tomorrow.
+        answer_tl: Makakatapos kami bukas.
+        extra_words:
+          - ang
+          - sa
+          - kahapon
+        grading:
+          ng_nang: true
+      - audio: nakauwi_na_kami_bago_umulan
+        type: listen
+        answer_tl: Nakauwi na kami bago umulan
+        extra_words:
+          - nakakain
+          - bukas
+        grading:
+          ng_nang: true
+      - hint: Both forms are heard and both are fine in conversation.
+        type: choice
+        prompt: In casual Manila speech 'nakakakain' is often shortened to...
+        answer: nakakain
+        distractors:
+          - makakain
+          - nakain
+          - kumakain
+      - type: fill_blank
+        sentence: Hindi pa siya ___ dahil masakit pa ang paa niya.
+        translation: He is not able to walk yet because his foot still hurts.
+        answer: nakakalakad
+        options:
+          - nakakalakad
+          - nakalakad
+          - makakalakad
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: The completed ability form uses...
+        answer: naka-
+        distractors:
+          - maka-
+          - makaka-
+          - nakaka-
+      - type: match
+        pairs:
+          - tl: nakakain
+            en: managed to eat
+          - tl: nakakakain
+            en: is able to eat
+          - tl: makakakain
+            en: will be able to eat
+          - tl: hindi makakain
+            en: cannot eat
+  - id: ability-with-maka-3-review-01
+    title: ma- for the thing seen or found - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ ko na ang susi sa ilalim ng mesa.
+        translation: I already found the key under the table.
+        answer: Nahanap
+        options:
+          - Nahanap
+          - Hahanapin
+          - Hinahanap
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: I saw your sibling at the market.
+        answer_tl: Nakita ko ang kapatid mo sa palengke.
+        extra_words:
+          - ako
+          - ng
+          - bukas
+        grading:
+          ng_nang: true
+      - audio: narinig_ko_ang_boses_mo_sa_labas
+        type: listen
+        answer_tl: Narinig ko ang boses mo sa labas
+        extra_words:
+          - nakita
+          - loob
+      - type: choice
+        prompt: "'Tiningnan ko' and 'Nakita ko' differ how?"
+        answer: the first is looking on purpose, the second is seeing
+        distractors:
+          - one is future
+          - no difference
+          - one is plural
+      - type: fill_blank
+        sentence: Hindi ko ___ ang mensahe mo kagabi.
+        translation: I did not see your message last night.
+        answer: nakita
+        options:
+          - nakita
+          - makikita
+          - nakikita
+        grading:
+          ng_nang: true
+      - type: match
+        pairs:
+          - tl: nakita
+            en: was seen
+          - tl: narinig
+            en: was heard
+          - tl: nahanap
+            en: was found
+          - tl: nakuha
+            en: was obtained
+      - type: choice
+        prompt: "'Nakita ko ang pusa' is which focus?"
+        answer: object focus with the ma- ability prefix
+        distractors:
+          - actor focus
+          - locative focus
+          - benefactive focus
+      - audio: narinig_ko_ang_boses_mo_sa_labas
+        type: translate
+        prompt_tl: Narinig ko ang boses mo sa labas.
+        answer_en: I heard your voice outside.
+        extra_words:
+          - saw
+          - inside
+          - tomorrow
+  - id: ability-with-maka-4-review-01
+    title: Permission and possibility - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Can I ask a question?
+        answer_tl: Pwede ba akong magtanong?
+        extra_words:
+          - siya
+          - ng
+          - bukas
+        grading:
+          ng_nang: true
+      - audio: pwede_ba_akong_umupo_dito
+        type: listen
+        answer_tl: Pwede ba akong umupo dito
+        extra_words:
+          - tumayo
+          - doon
+      - hint: In practice they overlap, but that is the core sense of each.
+        type: choice
+        prompt: "'Kaya' and 'pwede' differ how?"
+        answer: kaya is about capability, pwede is about permission
+        distractors:
+          - kaya is future
+          - pwede is past
+          - they never overlap
+      - type: fill_blank
+        sentence: Hindi ___ dito ang mga aso.
+        translation: Dogs are not allowed here.
+        answer: pwede
+        options:
+          - pwede
+          - kaya
+          - baka
+        grading:
+          ng_nang: true
+      - audio: pwede_ba_akong_umupo_dito
+        audio_text: Pwede ba akong umupo dito?
+        type: choice
+        prompt: "'Pwede ba akong umupo dito?' asks for..."
+        answer: permission to sit here
+        distractors:
+          - directions to a seat
+          - the price of a seat
+          - someone to sit down
+      - type: match
+        pairs:
+          - tl: pwede
+            en: may / can
+          - tl: hindi pwede
+            en: not allowed
+          - tl: kaya ko
+            en: I am capable of it
+          - tl: baka
+            en: maybe
+      - audio: pwede_ka_bang_tumulong_sa_amin
+        type: translate
+        prompt_tl: Pwede ka bang tumulong sa amin mamaya?
+        answer_en: Can you help us later?
+        extra_words:
+          - cooked
+          - yesterday
+          - market
+      - type: fill_blank
+        sentence: ___ ko naman itong buhatin, hindi naman mabigat.
+        translation: I can carry this, it is not heavy.
+        answer: Kaya
+        options:
+          - Kaya
+          - Pwede
+          - Baka
+        grading:
+          ng_nang: true
+  - id: ability-with-maka-5-review-01
+    title: Mixed practice - Recognition
+    xp: 10
+    exercises:
+      - audio: nakabili_ako_ng_tiket
+        type: listen
+        answer_tl: Nakabili ako ng tiket
+        extra_words:
+          - nakasakay
+          - bus
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: "'Natapos ko' versus 'Tinapos ko' — the first adds..."
+        answer: the sense of managing to finish
+        distractors:
+          - a future meaning
+          - politeness
+          - a plural meaning
+      - type: fill_blank
+        sentence: Hindi kami ___ ng maayos dahil sa ingay.
+        translation: We were not able to sleep well because of the noise.
+        answer: nakatulog
+        options:
+          - nakatulog
+          - natutulog
+          - matutulog
+        grading:
+          ng_nang: true
+      - type: match
+        pairs:
+          - tl: nakabili
+            en: managed to buy
+          - tl: nakasakay
+            en: managed to board
+          - tl: nakarating
+            en: managed to arrive
+          - tl: nakabalik
+            en: managed to return
+      - type: choice
+        prompt: Which sentence says you failed to catch the bus?
+        answer: Hindi ako nakasakay sa bus.
+        distractors:
+          - Sumakay ako sa bus.
+          - Sasakay ako sa bus.
+          - Nasa bus ako.
+      - audio: nakabili_ako_ng_tiket_bago_maubos
+        type: translate
+        prompt_tl: Nakabili ako ng tiket bago maubos.
+        answer_en: I managed to buy a ticket before they ran out.
+        extra_words:
+          - sold
+          - after
+          - tomorrow
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: ___ kami sa opisina nang alas-nuwebe.
+        translation: We managed to arrive at the office at nine.
+        answer: Nakarating
+        options:
+          - Nakarating
+          - Darating
+          - Dumarating
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: I was not able to finish the work.
+        answer_tl: Hindi ko natapos ang trabaho.
+        extra_words:
+          - ako
+          - ng
+          - bukas
+        grading:
+          ng_nang: true
+  - id: ability-with-maka-6-review-01
+    title: Explaining what got in the way - Recognition
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Makakabawi ako' means..."
+        answer: I will make up for it.
+        distractors:
+          - I will refuse.
+          - I will pay.
+          - I will forget.
+      - type: fill_blank
+        sentence: Sana ___ ka sa susunod.
+        translation: I hope you can attend next time.
+        answer: makakadalo
+        options:
+          - makakadalo
+          - nakadalo
+          - nakakadalo
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: You missed a meeting. A natural apology is...
+        answer: Pasensya na, hindi ako nakadalo, na-traffic ako.
+        distractors:
+          - Pasensya na, dumalo ako kahapon.
+          - Hindi ako dadalo kahapon.
+          - Traffic ako dumalo.
+      - type: translate
+        prompt_en: I could not come because I was sick.
+        answer_tl: Hindi ako nakapunta dahil may sakit ako.
+        extra_words:
+          - ang
+          - ng
+          - bukas
+        grading:
+          ng_nang: true
+      - type: match
+        pairs:
+          - tl: dahil sa traffic
+            en: because of the traffic
+          - tl: dahil may sakit ako
+            en: because I was sick
+          - tl: dahil abala ako
+            en: because I was busy
+          - tl: dahil umulan
+            en: because it rained
+      - type: fill_blank
+        sentence: Hindi kami ___ sa beach dahil umulan buong araw.
+        translation: We were not able to go to the beach because it rained all day.
+        answer: nakapunta
+        options:
+          - nakapunta
+          - pumunta
+          - pupunta
+        grading:
+          ng_nang: true
+      - audio: salamat_sa_pang_unawa
+        type: translate
+        prompt_tl: Salamat sa pang-unawa, makakabawi ako sa susunod.
+        answer_en: Thanks for understanding, I will make it up next time.
+        extra_words:
+          - sorry
+          - yesterday
+          - market
+        grading:
+          ng_nang: true
+      - audio: hindi_ako_nakapunta_dahil_may_sakit_ako
+        type: listen
+        answer_tl: Hindi ako nakapunta dahil may sakit ako
+        extra_words:
+          - nakadalo
+          - traffic
+        grading:
+          ng_nang: true

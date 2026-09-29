@@ -1,0 +1,421 @@
+# Generated from 255-department-store.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: department-store-review-01
+title: Department store - Review 1
+section: out-and-about
+description: "Review department store. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: department-store-1-review-01
+    title: Clothes and shoes - Recognition
+    xp: 10
+    exercises:
+      - audio: sapatos
+        audio_text: Sapatos.
+        type: choice
+        prompt: "'Sapatos' means..."
+        answer: Shoes
+        distractors:
+          - Socks
+          - Shirt
+          - Bag
+      - audio: pantalon
+        audio_text: Pantalon.
+        type: choice
+        prompt: "'Pantalon' means..."
+        answer: Pants
+        distractors:
+          - Skirt
+          - Jacket
+          - Belt
+      - type: translate
+        prompt_tl: Bumibili ako ng damit.
+        answer_en: I am buying clothes.
+        extra_words:
+          - selling
+          - shoes
+          - later
+      - type: fill_blank
+        sentence: Maganda ang ___ mo.
+        translation: Your dress is beautiful.
+        answer: bestida
+        options:
+          - bestida
+          - sapatos
+          - bag
+      - audio: bagong_sapatos
+        type: listen
+        answer_tl: Bagong sapatos
+        extra_words:
+          - damit
+          - luma
+      - audio: damit
+        audio_text: Damit.
+        type: choice
+        prompt: "'Damit' means..."
+        answer: Clothes
+        distractors:
+          - Cloth counter
+          - Laundry
+          - Hanger
+      - type: translate
+        prompt_en: I need new pants.
+        answer_tl: Kailangan ko ng bagong pantalon.
+        extra_words:
+          - sapatos
+          - luma
+          - bumili
+      - type: match
+        pairs:
+          - tl: damit
+            en: clothes
+          - tl: sapatos
+            en: shoes
+          - tl: pantalon
+            en: pants
+          - tl: bestida
+            en: dress
+  - id: department-store-2-review-01
+    title: Sizes - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Masikip po sa akin ito.
+        answer_en: This is tight on me.
+        extra_words:
+          - loose
+          - cheap
+          - heavy
+      - type: translate
+        prompt_en: What is your size?
+        answer_tl: Anong sukat mo?
+        extra_words:
+          - kulay
+          - magkano
+          - sapatos
+      - type: fill_blank
+        sentence: ___ po ba ito sa akin?
+        translation: Does this fit me?
+        answer: Kasya
+        options:
+          - Kasya
+          - Masikip
+          - Mahal
+      - audio: maluwag_po_ito
+        audio_text: Maluwag po ito.
+        type: choice
+        prompt: "'Maluwag po ito' means..."
+        answer: This is loose
+        distractors:
+          - This is tight
+          - This is expensive
+          - This is dirty
+      - audio: wala_po_kaming_small
+        type: listen
+        answer_tl: Wala po kaming small
+        extra_words:
+          - meron
+          - medium
+      - type: translate
+        prompt_tl: Meron po ba kayong mas malaki?
+        answer_en: Do you have a bigger one?
+        accept:
+          - Do you have a larger size?
+        extra_words:
+          - smaller
+          - cheaper
+          - color
+      - type: match
+        pairs:
+          - tl: sukat
+            en: size
+          - tl: masikip
+            en: tight
+          - tl: maluwag
+            en: loose
+          - tl: kasya
+            en: fits
+      - audio: meron_po_ba_kayong_medium
+        audio_text: Meron po ba kayong medium?
+        type: choice
+        prompt: How do you ask if they have a medium?
+        answer: Meron po ba kayong medium?
+        distractors:
+          - Magkano po ang medium?
+          - Saan po ang medium?
+          - Bakit po medium?
+  - id: department-store-3-review-01
+    title: Colors and choices - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Ang ganda ng ___ nito.
+        translation: The color of this is beautiful.
+        answer: kulay
+        options:
+          - kulay
+          - sukat
+          - presyo
+      - type: translate
+        prompt_tl: Mas gusto ko po ang puti.
+        answer_en: I prefer the white one.
+        accept:
+          - I like the white one better
+        extra_words:
+          - black
+          - blue
+          - cheap
+      - audio: yung_asul_po_sana
+        audio_text: Yung asul po sana.
+        type: choice
+        prompt: "'Yung asul po sana' means..."
+        answer: The blue one, please
+        distractors:
+          - The blue one is gone
+          - Blue is expensive
+          - I do not like blue
+      - audio: itim_o_puti_po
+        type: listen
+        answer_tl: Itim o puti po
+        extra_words:
+          - asul
+          - kulay
+      - type: translate
+        prompt_en: Do you have this in white?
+        answer_tl: Meron po ba nito sa puti?
+        extra_words:
+          - itim
+          - malaki
+          - sukat
+      - type: match
+        pairs:
+          - tl: kulay
+            en: color
+          - tl: itim
+            en: black
+          - tl: puti
+            en: white
+          - tl: asul
+            en: blue
+      - audio: meron_po_ba_kayong_ibang_kulay
+        audio_text: Meron po ba kayong ibang kulay?
+        type: choice
+        prompt: How do you ask for another color?
+        answer: Meron po ba kayong ibang kulay?
+        distractors:
+          - Meron po ba kayong ibang sukat?
+          - Magkano po ang kulay?
+          - Saan po ang kulay?
+      - type: translate
+        prompt_en: I want the black one.
+        answer_tl: Gusto ko po yung itim.
+        extra_words:
+          - puti
+          - malaki
+          - bumili
+  - id: department-store-4-review-01
+    title: Trying it on - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I will take this one.
+        answer_tl: Kukunin ko po ito.
+        extra_words:
+          - ibabalik
+          - mamaya
+          - kulay
+      - audio: hindi_po_kasya
+        audio_text: Hindi po kasya.
+        type: choice
+        prompt: "'Hindi po kasya' means..."
+        answer: It does not fit
+        distractors:
+          - It is not mine
+          - It is not for sale
+          - It is not clean
+      - audio: pwede_po_bang_isukat_ito
+        type: listen
+        answer_tl: Pwede po bang isukat ito
+        extra_words:
+          - bilhin
+          - ibalik
+      - type: translate
+        prompt_tl: Isang tao lang po sa loob.
+        answer_en: Only one person inside.
+        extra_words:
+          - two
+          - outside
+          - wait
+      - type: match
+        pairs:
+          - tl: isukat
+            en: to try on
+          - tl: fitting room
+            en: fitting room
+          - tl: pwede
+            en: may I
+          - tl: bayaran
+            en: to pay for
+      - audio: pwede_ko_po_bang_isukat
+        audio_text: Pwede ko po bang isukat?
+        type: choice
+        prompt: How do you ask to try something on?
+        answer: Pwede ko po bang isukat?
+        distractors:
+          - Pwede ko po bang bilhin?
+          - Pwede ko po bang kainin?
+          - Pwede ko po bang ibalik?
+      - type: translate
+        prompt_tl: Nasa dulo po ang fitting room.
+        answer_en: The fitting room is at the end.
+        extra_words:
+          - beside
+          - upstairs
+          - closed
+      - type: fill_blank
+        sentence: ___ ko po muna ito.
+        translation: Let me try this on first.
+        answer: Isusukat
+        options:
+          - Isusukat
+          - Bibilhin
+          - Ibabalik
+  - id: department-store-5-review-01
+    title: Sale and price - Recognition
+    xp: 10
+    exercises:
+      - audio: pwede_po_bang_tawaran
+        audio_text: Pwede po bang tawaran?
+        type: choice
+        prompt: How do you ask for a lower price politely?
+        answer: Pwede po bang tawaran?
+        distractors:
+          - Pwede po bang isukat?
+          - Pwede po bang ibalik?
+          - Pwede po bang hiramin?
+      - audio: limampung_porsyento_ang_diskwento
+        type: listen
+        answer_tl: Limampung porsyento ang diskwento
+        extra_words:
+          - presyo
+          - mura
+      - type: translate
+        prompt_tl: Fixed price po ang mga damit dito.
+        answer_en: The clothes here have fixed prices.
+        accept:
+          - Prices here are fixed
+        extra_words:
+          - shoes
+          - discount
+          - cheap
+      - type: match
+        pairs:
+          - tl: presyo
+            en: price
+          - tl: mura
+            en: cheap
+          - tl: mahal
+            en: expensive
+          - tl: diskwento
+            en: discount
+      - audio: nasa_sale_po_ito
+        audio_text: Nasa sale po ito.
+        type: choice
+        prompt: "'Nasa sale po ito' means..."
+        answer: This is on sale
+        distractors:
+          - This is sold out
+          - This is brand new
+          - This is the last one
+      - type: translate
+        prompt_en: How much is this dress?
+        answer_tl: Magkano po ang bestidang ito?
+        extra_words:
+          - sapatos
+          - mura
+          - saan
+      - type: fill_blank
+        sentence: Meron po bang ___ ang sapatos?
+        translation: Is there a discount on the shoes?
+        answer: diskwento
+        options:
+          - diskwento
+          - resibo
+          - sukat
+      - type: translate
+        prompt_tl: Mahal po yata para sa akin.
+        answer_en: It seems expensive for me.
+        accept:
+          - I think it is too expensive for me
+        extra_words:
+          - cheap
+          - small
+          - later
+  - id: department-store-6-review-01
+    title: At the counter - Recognition
+    xp: 10
+    exercises:
+      - audio: salamat_po_sa_pagbili
+        type: listen
+        answer_tl: Salamat po sa pagbili
+        extra_words:
+          - resibo
+          - bukas
+      - type: translate
+        prompt_en: Keep the receipt for the exchange.
+        answer_tl: Itago po ninyo ang resibo para sa palitan.
+        extra_words:
+          - sukli
+          - bag
+          - bukas
+      - audio: cash_po
+        audio_text: Cash po.
+        type: choice
+        prompt: "The cashier asks 'Cash o card po?' You are paying in cash. Say:"
+        answer: Cash po
+        distractors:
+          - Card po
+          - Wala po
+          - Bukas po
+      - type: translate
+        prompt_en: Please put it in a bag.
+        answer_tl: Pakilagay po sa bag.
+        extra_words:
+          - resibo
+          - kahon
+          - mamaya
+      - type: match
+        pairs:
+          - tl: kahera
+            en: cashier
+          - tl: sukli
+            en: change
+          - tl: resibo
+            en: receipt
+          - tl: pila
+            en: line
+      - type: translate
+        prompt_tl: Heto po ang sukli ninyo.
+        answer_en: Here is your change.
+        extra_words:
+          - receipt
+          - bag
+          - tomorrow
+      - type: fill_blank
+        sentence: Pahingi po ng ___.
+        translation: May I have the receipt.
+        answer: resibo
+        options:
+          - resibo
+          - sukli
+          - kahon
+      - audio: pwede_po_bang_palitan
+        audio_text: Pwede po bang palitan?
+        type: choice
+        prompt: "'Pwede po bang palitan kung hindi kasya?' asks..."
+        answer: Can I exchange it if it does not fit?
+        distractors:
+          - Can I pay tomorrow?
+          - Can I try two sizes?
+          - Can I get a discount?

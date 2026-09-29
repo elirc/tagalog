@@ -1,0 +1,285 @@
+id: shopping
+title: Shopping
+section: foundations
+description: Ask prices, haggle, and buy at the store and market.
+tip: >-
+  "Magkano?" is how much. In markets, tawad (haggling) is normal — try
+  "Pwedeng tumawad?" (Can I haggle?) with a smile.
+lessons:
+  - id: shopping-1
+    title: How much?
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Magkano' means..."
+        answer: How much
+        distractors: [How many, Where, When]
+        audio: magkano
+      - type: translate
+        prompt_tl: Magkano ito?
+        answer_en: How much is this?
+        extra_words: [where, that, how many]
+        audio: magkano_ito
+      - type: translate
+        prompt_en: How much is the fish?
+        answer_tl: Magkano ang isda?
+        extra_words: [ito, presyo, mura]
+      - type: fill_blank
+        sentence: "___ ang kape?"
+        translation: "How much is the coffee?"
+        answer: Magkano
+        options: [Magkano, Nasaan, Ano]
+      - type: match
+        pairs:
+          - { tl: magkano, en: how much }
+          - { tl: piso, en: peso }
+          - { tl: ito, en: this }
+          - { tl: presyo, en: price }
+      - type: listen
+        audio: magkano_ito
+        answer_tl: Magkano ito
+        accept: ["Magkano ito?"]
+        extra_words: [ano, presyo]
+      - type: choice
+        prompt: "The vendor says 'Sampung piso.' That means..."
+        answer: Ten pesos
+        distractors: [One peso, Ten items, How much?]
+        hint: Reuse the numbers you already know!
+      - type: fill_blank
+        sentence: "Sampung ___."
+        translation: "Ten pesos."
+        answer: piso
+        options: [piso, presyo, ito]
+  - id: shopping-2
+    title: Expensive or cheap
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: mahal, en: expensive }
+          - { tl: mura, en: cheap }
+          - { tl: pera, en: money }
+          - { tl: magkano, en: how much }
+      - type: choice
+        prompt: "'Mahal' means..."
+        answer: Expensive
+        distractors: [Cheap, Money, Free]
+        audio: mahal
+      - type: translate
+        prompt_tl: Ang mahal naman!
+        answer_en: That's so expensive!
+        accept: ["How expensive!", "So expensive!"]
+        extra_words: [cheap, money, this]
+        audio: ang_mahal_naman
+        hint: '"naman" adds an emotional tone here.'
+      - type: translate
+        prompt_en: This is cheap.
+        answer_tl: Mura ito.
+        extra_words: [mahal, pera, ang]
+      - type: fill_blank
+        sentence: "___ ang isda, mura ang manok."
+        translation: "The fish is expensive, the chicken is cheap."
+        answer: Mahal
+        options: [Mahal, Mura, Pera]
+      - type: listen
+        audio: mura
+        answer_tl: Mura
+        extra_words: [mahal, pera]
+      - type: choice
+        prompt: "You think the price is too high. Say:"
+        answer: Ang mahal naman!
+        distractors: [Ang mura naman!, Salamat po!, Magkano ito?]
+        audio: ang_mahal_naman
+      - type: translate
+        prompt_tl: Wala akong pera.
+        answer_en: I don't have money.
+        accept: ["I have no money"]
+        extra_words: [you, expensive, cheap]
+  - id: shopping-3
+    title: At the store
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: tindahan, en: store }
+          - { tl: palengke, en: market }
+          - { tl: bumili, en: bought }
+          - { tl: sukli, en: change }
+      - type: choice
+        prompt: "'Tindahan' means..."
+        answer: Store
+        distractors: [Market, Church, School]
+        audio: tindahan
+        hint: A "tindahan" is a small shop; a "palengke" is a wet market.
+      - type: translate
+        prompt_tl: Bumili ako ng tinapay.
+        answer_en: I bought bread.
+        extra_words: [drank, water, store]
+        audio: bumili_ako_ng_tinapay
+      - type: translate
+        prompt_en: She buys at the market.
+        answer_tl: Bumibili siya sa palengke.
+        extra_words: [tindahan, bumili, ako]
+      - type: fill_blank
+        sentence: "___ ako ng gatas sa tindahan."
+        translation: "I bought milk at the store."
+        answer: Bumili
+        options: [Bumili, Bumibili, Uminom]
+      - type: listen
+        audio: bumili_ako_ng_tinapay
+        answer_tl: Bumili ako ng tinapay
+        extra_words: [bumibili, gatas]
+      - type: fill_blank
+        sentence: "Nasaan ang ___ ko?"
+        translation: "Where is my change?"
+        answer: sukli
+        options: [sukli, pera, presyo]
+      - type: choice
+        prompt: "The cashier hands you 'sukli'. That's your..."
+        answer: Change
+        distractors: [Receipt, Bag, Bill]
+        audio: sukli
+  - id: shopping-4
+    title: At the market
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_tl: Magkano ang tatlong tinapay?
+        answer_en: How much for three pieces of bread?
+        accept: ["How much are three breads?", "How much for three breads?"]
+        extra_words: [this, cheap, price]
+      - type: translate
+        prompt_en: How much are two eggs?
+        answer_tl: Magkano ang dalawang itlog?
+        extra_words: [ito, isa, presyo]
+      - type: choice
+        prompt: "'Ang mura naman!' means..."
+        answer: That's so cheap!
+        distractors: [That's so expensive!, How much?, No money.]
+        audio: ang_mura_naman
+        audio_text: Ang mura naman!
+      - type: fill_blank
+        sentence: "___ po ang isda?"
+        translation: "How much is the fish? (polite)"
+        answer: Magkano
+        options: [Magkano, Nasaan, Sino]
+      - type: translate
+        prompt_tl: Bumibili ako ng isda sa palengke araw-araw.
+        answer_en: I buy fish at the market every day.
+        accept: ["Every day I buy fish at the market"]
+        extra_words: [bought, store, yesterday]
+        grading: { hyphens: true }
+      - type: match
+        pairs:
+          - { tl: bumili, en: bought }
+          - { tl: bumibili, en: buys }
+          - { tl: mahal, en: expensive }
+          - { tl: mura, en: cheap }
+      - type: fill_blank
+        sentence: "Bumili siya ___ mabilis."
+        translation: "She bought quickly."
+        answer: nang
+        options: [nang, ng, sa]
+        grading: { ng_nang: true }
+      - type: listen
+        audio: ang_mahal_naman
+        answer_tl: Ang mahal naman
+        accept: ["Ang mahal naman!"]
+        extra_words: [mura, pera]
+      - type: translate
+        prompt_tl: Salamat po, ito po ang sukli ninyo.
+        answer_en: Thank you, this is your change.
+        hint: '"po" and "ninyo" keep the whole sentence polite.'
+        extra_words: [money, expensive, cheap]
+  - id: shopping-5
+    title: Asking for a discount
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: tawad, en: discount }
+          - { tl: barya, en: coins }
+          - { tl: masyado, en: "too, excessively" }
+          - { tl: presyo, en: price }
+      - type: choice
+        prompt: "'Pwedeng tumawad?' asks..."
+        answer: Can I haggle?
+        distractors: ["Can I pay later?", "Can I see it?", "Can I have one?"]
+        audio: pwedeng_tumawad
+        audio_text: Pwedeng tumawad?
+        hint: Haggling is common in markets and much less so in malls.
+      - type: translate
+        prompt_tl: Walang tawad dito.
+        answer_en: There is no discount here.
+        accept: ["There's no discount here"]
+        extra_words: [money, cheap, price]
+      - type: translate
+        prompt_en: The price is too expensive.
+        answer_tl: Masyadong mahal ang presyo.
+        extra_words: [mura, pera, ito]
+        hint: '"masyado" gains a "-ng" linker before the next word.'
+      - type: fill_blank
+        sentence: "Pwede po bang ___?"
+        translation: "May I haggle?"
+        answer: tumawad
+        options: [tumawad, bumili, uminom]
+      - type: listen
+        audio: pwedeng_tumawad
+        answer_tl: Pwedeng tumawad
+        accept: ["Pwedeng tumawad?"]
+        extra_words: [mahal, presyo]
+      - type: choice
+        prompt: "'Barya' means..."
+        answer: Coins
+        distractors: [Bills, Price, Receipt]
+        audio: barya
+        audio_text: Barya
+      - type: translate
+        prompt_tl: Wala akong barya.
+        answer_en: I have no coins.
+        accept: ["I don't have coins"]
+        extra_words: [money, price, cheap]
+  - id: shopping-6
+    title: Pabili po
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: pabili, en: may I buy }
+          - { tl: kilo, en: kilo }
+          - { tl: bigas, en: uncooked rice }
+          - { tl: itlog, en: egg }
+      - type: choice
+        prompt: "'Pabili po ng tinapay' means..."
+        answer: I'd like to buy bread
+        distractors: [I already bought bread, Where is the bread?, How much is bread?]
+        audio: pabili_po_ng_tinapay
+        audio_text: Pabili po ng tinapay.
+        hint: '"Pabili" is how you ask a vendor to sell you something.'
+      - type: translate
+        prompt_en: One kilo of rice, please.
+        answer_tl: Pabili po ng isang kilo ng bigas.
+        extra_words: [dalawa, tinapay, mura]
+      - type: translate
+        prompt_tl: Magkano ang isang kilo ng isda?
+        answer_en: How much is one kilo of fish?
+        extra_words: [two, bread, cheap]
+        audio: magkano_ang_isang_kilo_ng_isda
+      - type: fill_blank
+        sentence: "Pabili po ng dalawang ___."
+        translation: "Two eggs, please."
+        answer: itlog
+        options: [itlog, bigas, pera]
+      - type: listen
+        audio: pabili_po_ng_tinapay
+        answer_tl: Pabili po ng tinapay
+        extra_words: [bigas, kilo]
+      - type: choice
+        prompt: "'Bigas' is rice that is..."
+        answer: Still uncooked
+        distractors: [Already cooked, Fried with egg, Served with fish]
+        hint: '"kanin" is cooked rice; "bigas" is the uncooked grain.'
+      - type: translate
+        prompt_tl: Bumili ako ng tatlong kilo ng bigas.
+        answer_en: I bought three kilos of rice.
+        extra_words: [bread, two, market]

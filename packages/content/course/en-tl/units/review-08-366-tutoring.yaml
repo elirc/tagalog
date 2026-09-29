@@ -1,0 +1,374 @@
+# Generated from 366-tutoring.yaml. Review pass 8 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: tutoring-review-08
+title: Tutoring - Review 8
+section: people-and-work
+description: "Review tutoring. Recommended interval: three months later."
+tip: Answer from memory before using choices or hints. This long-term retention pass changes the exercise
+  order between reviews.
+lessons:
+  - id: tutoring-2-review-08
+    title: Rates and schedule - Long-term retention
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: bayad kada oras
+            en: hourly rate
+          - tl: iskedyul
+            en: schedule
+          - tl: sesyon
+            en: session
+          - tl: magkano
+            en: how much
+      - type: translate
+        prompt_tl: Puwede tayong magsimula sa susunod na linggo.
+        answer_en: We can start next week.
+        extra_words:
+          - month, finish, yesterday
+      - audio: dalawang_beses_sa_isang_linggo
+        audio_text: Dalawang beses sa isang linggo.
+        type: choice
+        prompt: Which proposes twice-weekly sessions?
+        answer: Dalawang beses sa isang linggo, puwede ba?
+        distractors:
+          - Isang beses sa isang taon
+          - Wala tayong sesyon
+          - Bayad ka muna ng isang taon
+      - audio: magkano_ang_bayad_kada_oras
+        type: listen
+        answer_tl: Magkano ang bayad kada oras
+        extra_words:
+          - kailan, sesyon
+      - type: translate
+        prompt_en: Are you free on Saturday?
+        answer_tl: Libre ka ba sa Sabado?
+        extra_words:
+          - Linggo, bayad, sila
+      - type: fill_blank
+        sentence: Isang oras ang bawat ___.
+        translation: Each session is one hour.
+        answer: sesyon
+        options:
+          - sesyon
+          - iskedyul
+          - bayad
+      - type: translate
+        prompt_tl: Tatlong daan kada oras ang bayad ko.
+        answer_en: My rate is three hundred per hour.
+        extra_words:
+          - two, day, free
+      - audio: magkano_kada_oras
+        audio_text: Magkano kada oras?
+        type: choice
+        prompt: "'Magkano kada oras?' asks..."
+        answer: How much per hour?
+        distractors:
+          - How many hours?
+          - When is the hour?
+          - Where is the class?
+  - id: tutoring-3-review-08
+    title: In a session - Long-term retention
+    xp: 10
+    exercises:
+      - audio: pakipaliwanag_po_ulit
+        audio_text: Pakipaliwanag po ulit.
+        type: choice
+        prompt: "'Pakipaliwanag po ulit' means..."
+        answer: Please explain again
+        distractors:
+          - Please write it down
+          - Please give me the answer
+          - Please wait a moment
+      - type: match
+        pairs:
+          - tl: ipaliwanag
+            en: to explain
+          - tl: halimbawa
+            en: example
+          - tl: hakbang
+            en: step
+          - tl: subukan
+            en: to try
+      - type: translate
+        prompt_tl: Ganito kasi, hatiin mo muna ang numero.
+        answer_en: It's like this, divide the number first.
+        extra_words:
+          - add, later, answer
+      - audio: hindi_pa_po_pakiulit_po
+        audio_text: Hindi pa po, pakiulit po.
+        type: choice
+        prompt: "Tutor: 'Naiintindihan mo ba?' Honest reply when you don't..."
+        answer: Hindi pa po, pakiulit po ang huling hakbang
+        distractors:
+          - Opo, tapos na po tayo
+          - Alam ko na po lahat
+          - Wala po akong tanong kailanman
+      - audio: bibigyan_kita_ng_halimbawa
+        type: listen
+        answer_tl: Bibigyan kita ng halimbawa
+        extra_words:
+          - sagot, bukas
+      - type: translate
+        prompt_en: Try this one by yourself.
+        answer_tl: Subukan mo ito nang mag-isa.
+        extra_words:
+          - sabay, sagot, bukas
+      - type: fill_blank
+        sentence: Tatlo lang ang ___ nito.
+        translation: This only has three steps.
+        answer: hakbang
+        options:
+          - hakbang
+          - halimbawa
+          - sagot
+      - type: translate
+        prompt_tl: Bibigyan kita ng halimbawa.
+        answer_en: I'll give you an example.
+        extra_words:
+          - answer, question, tomorrow
+  - id: tutoring-4-review-08
+    title: Encouraging a learner - Long-term retention
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Magaling ka na sa dibisyon.
+        answer_en: You're good at division now.
+        extra_words:
+          - bad, addition, tomorrow
+      - audio: unti_unti_lang
+        audio_text: Unti-unti lang.
+        type: choice
+        prompt: "'Unti-unti lang' means..."
+        answer: Just take it little by little
+        distractors:
+          - Hurry up
+          - You're wrong
+          - That's the last one
+      - type: match
+        pairs:
+          - tl: magaling
+            en: good at it
+          - tl: unti-unti
+            en: little by little
+          - tl: pasensiya
+            en: patience
+          - tl: huwag sumuko
+            en: don't give up
+      - type: translate
+        prompt_tl: Kailangan lang ng pasensiya at praktis.
+        answer_en: It just needs patience and practice.
+        extra_words:
+          - money, luck, teacher
+      - audio: malapit_na_tingnan_natin_ulit
+        audio_text: Malapit na, tingnan natin ulit.
+        type: choice
+        prompt: Which is kind feedback on a wrong answer?
+        answer: Malapit na, tingnan natin ulit ang pangalawang hakbang
+        distractors:
+          - Ang bobo mo naman
+          - Mali ka na naman palagi
+          - Tumigil ka na kasi
+      - audio: huwag_kang_susuko
+        type: listen
+        answer_tl: Huwag kang susuko
+        extra_words:
+          - magaling, bukas
+      - type: translate
+        prompt_en: You improved a lot.
+        answer_tl: Malaki ang ipinagbago mo.
+        extra_words:
+          - maliit, sumuko, bukas
+      - type: fill_blank
+        sentence: ___ ka, malapit ka nang matuto.
+        translation: Don't give up, you're close to learning it.
+        answer: Huwag sumuko
+        options:
+          - Huwag sumuko
+          - Huwag umalis
+          - Huwag magsalita
+  - id: tutoring-5-review-08
+    title: Mixed practice - Long-term retention
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Ang ___ ko naman ay ang pagbabasa.
+        translation: My strength is reading.
+        answer: lakas
+        options:
+          - lakas
+          - kahinaan
+          - hakbang
+      - type: translate
+        prompt_tl: Bibigyan kita ng sampung pagsasanay bawat linggo.
+        answer_en: I'll give you ten exercises each week.
+        extra_words:
+          - five, month, quiz
+      - audio: ano_ang_kahinaan_mo_sa_math
+        audio_text: Ano ang kahinaan mo sa Math?
+        type: choice
+        prompt: "'Ano ang kahinaan mo sa Math?' asks..."
+        answer: What is your weakness in Math?
+        distractors:
+          - What is your strength in Math?
+          - Who teaches you Math?
+          - When is your Math class?
+      - type: match
+        pairs:
+          - tl: pagsulit
+            en: quiz
+          - tl: pagsasanay
+            en: exercise
+          - tl: kahinaan
+            en: weakness
+          - tl: lakas
+            en: strength
+      - type: translate
+        prompt_tl: Nakatulong nang malaki ang tutor ko.
+        answer_en: My tutor helped a lot.
+        extra_words:
+          - little, teacher, tomorrow
+      - audio: dati_bagsak_ako_ngayon_otsenta_na
+        audio_text: Dati bagsak ako, ngayon otsenta na.
+        type: choice
+        prompt: Which shows real progress?
+        answer: Dati bagsak ako, ngayon otsenta na ang grado ko
+        distractors:
+          - Wala akong pagbabago
+          - Hindi ako nag-aral kailanman
+          - Ayaw ko na ng tutor
+      - audio: may_pagsulit_tayo_mamaya
+        type: listen
+        answer_tl: May pagsulit tayo mamaya
+        extra_words:
+          - wala, bukas
+      - type: translate
+        prompt_en: We'll have a short quiz next session.
+        answer_tl: May maikling pagsulit tayo sa susunod na sesyon.
+        extra_words:
+          - mahaba, bayad, sila
+  - id: tutoring-6-review-08
+    title: Talking to a parent - Long-term retention
+    xp: 10
+    exercises:
+      - audio: sumusulong_po_ang_anak_ninyo
+        type: listen
+        answer_tl: Sumusulong po ang anak ninyo
+        extra_words:
+          - tumitigil, bukas
+      - type: fill_blank
+        sentence: Bibigyan ko po kayo ng buwanang ___.
+        translation: I'll give you a monthly report.
+        answer: ulat
+        options:
+          - ulat
+          - bayad
+          - kasunduan
+      - type: match
+        pairs:
+          - tl: pag-unlad
+            en: progress
+          - tl: ulat
+            en: report
+          - tl: magbayad
+            en: to pay
+          - tl: kasunduan
+            en: agreement
+      - type: translate
+        prompt_tl: Sumusulong po ang anak ninyo kada linggo.
+        answer_en: Your child is progressing every week.
+        extra_words:
+          - stopped, month, teacher
+      - audio: umaayos_na_po_pero_kailangan_pa_ng_praktis
+        audio_text: Umaayos na po, pero kailangan pa ng praktis.
+        type: choice
+        prompt: "Parent: 'Kumusta po ang anak ko sa Math?' Best reply..."
+        answer: Umaayos na po, pero kailangan pa ng praktis sa fractions
+        distractors:
+          - Wala po akong alam
+          - Bayad po muna kayo
+          - Bawal po ang tanong
+      - type: translate
+        prompt_tl: Magkita po tayo ulit sa Sabado ng hapon.
+        answer_en: Let's meet again on Saturday afternoon.
+        extra_words:
+          - morning
+          - Sunday, report
+      - audio: salamat_po_sa_tiwala_ninyo
+        audio_text: Salamat po sa tiwala ninyo.
+        type: choice
+        prompt: Which closes the meeting politely?
+        answer: Salamat po sa tiwala ninyo sa akin
+        distractors:
+          - Bilisan po ninyo ang bayad
+          - Wala po akong panahon
+          - Huwag na po kayong magtanong
+      - type: translate
+        prompt_en: We agreed on eight sessions.
+        answer_tl: Walong sesyon ang napagkasunduan namin.
+        extra_words:
+          - lima, bayad, siya
+  - id: tutoring-1-review-08
+    title: Finding a tutor - Long-term retention
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: My child needs a tutor.
+        answer_tl: Kailangan ng tutor ng anak ko.
+        extra_words:
+          - guro, wala, bukas
+      - audio: puwede_mo_ba_akong_turuan_ng_math
+        audio_text: Puwede mo ba akong turuan ng Math?
+        type: choice
+        prompt: Which asks if someone can tutor you?
+        answer: Puwede mo ba akong turuan ng Math?
+        distractors:
+          - Puwede kitang turuan ng Math?
+          - Bawal ba ang Math?
+          - Sino ang guro sa Math?
+      - audio: naghahanap_ako_ng_tutor
+        type: listen
+        answer_tl: Naghahanap ako ng tutor
+        extra_words:
+          - guro, bukas
+      - type: fill_blank
+        sentence: Gusto kong ___ ng Ingles.
+        translation: I want to learn English.
+        answer: matuto
+        options:
+          - matuto
+          - magturo
+          - magbayad
+      - type: translate
+        prompt_tl: Naghahanap ako ng tutor sa Math.
+        answer_en: I'm looking for a Math tutor.
+        extra_words:
+          - English, teaching, tomorrow
+      - audio: mahina_ako_sa_math
+        audio_text: Mahina ako sa Math.
+        type: choice
+        prompt: "'Mahina ako sa Math' means..."
+        answer: I'm weak at Math
+        distractors:
+          - I'm good at Math
+          - I dislike Math
+          - I teach Math
+      - audio: tagapagturo
+        audio_text: Tagapagturo.
+        type: choice
+        prompt: "'Tagapagturo' means..."
+        answer: Tutor
+        distractors:
+          - Student
+          - Principal
+          - Classmate
+      - type: match
+        pairs:
+          - tl: tagapagturo
+            en: tutor
+          - tl: magturo
+            en: to teach
+          - tl: matuto
+            en: to learn
+          - tl: mahina
+            en: weak at

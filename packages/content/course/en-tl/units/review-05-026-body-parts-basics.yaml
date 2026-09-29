@@ -1,0 +1,417 @@
+# Generated from 026-body-parts-basics.yaml. Review pass 5 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: body-parts-basics-review-05
+title: Parts of the body - Review 5
+section: foundations
+description: "Review parts of the body. Recommended interval: two weeks later."
+tip: Answer from memory before using choices or hints. This production pass changes the exercise order between
+  reviews.
+lessons:
+  - id: body-parts-basics-5-review-05
+    title: Saying what hurts - Production
+    xp: 10
+    exercises:
+      - audio: dito_po_sa_likod
+        audio_text: Dito po, sa likod.
+        type: choice
+        prompt: A doctor asks 'Saan masakit?'. You point and say...
+        answer: Dito po, sa likod
+        distractors:
+          - Salamat po
+          - Wala po akong pera
+          - Alas-dos po
+      - type: translate
+        prompt_tl: May sugat sa tuhod ko.
+        answer_en: I have a wound on my knee.
+        extra_words:
+          - bruise
+          - arm
+          - small
+      - type: fill_blank
+        sentence: Uminom ka ng ___ para sa sakit ng ulo.
+        translation: Take medicine for the headache.
+        answer: gamot
+        options:
+          - gamot
+          - tubig
+          - kape
+      - audio: saan_masakit
+        type: listen
+        answer_tl: Saan masakit
+        extra_words:
+          - gamot
+          - sugat
+      - audio: kahapon_pa_masakit
+        audio_text: Kahapon pa masakit.
+        type: choice
+        prompt: Which sentence says the pain started yesterday?
+        answer: Kahapon pa masakit
+        distractors:
+          - Bukas masakit
+          - Ngayon lang masakit
+          - Hindi masakit
+      - type: translate
+        prompt_en: My whole body hurts.
+        answer_tl: Masakit ang buong katawan ko.
+        extra_words:
+          - ulo
+          - hindi
+          - kaunti
+      - type: translate
+        prompt_tl: Konti na lang po ang sakit.
+        answer_en: The pain is almost gone.
+        accept:
+          - It only hurts a little now
+        extra_words:
+          - worse
+          - medicine
+          - back
+      - type: match
+        pairs:
+          - tl: masakit
+            en: painful
+          - tl: sugat
+            en: wound
+          - tl: pasa
+            en: bruise
+          - tl: gamot
+            en: medicine
+  - id: body-parts-basics-6-review-05
+    title: At the clinic - Production
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: May lagnat po ako kagabi.
+        answer_en: I had a fever last night.
+        extra_words:
+          - cough
+          - today
+          - better
+      - type: fill_blank
+        sentence: Kailangan mo ng ___ ng dalawang araw.
+        translation: You need two days of rest.
+        answer: pahinga
+        options:
+          - pahinga
+          - gamot
+          - tubig
+      - audio: may_lagnat_po_ako
+        type: listen
+        answer_tl: May lagnat po ako
+        extra_words:
+          - ubo
+          - kahapon
+      - type: translate
+        prompt_en: My eyes hurt from the screen.
+        answer_tl: Masakit ang mata ko sa screen.
+        extra_words:
+          - ulo
+          - hindi
+          - gamot
+      - audio: uminom_ka_ng_maraming_tubig
+        audio_text: Uminom ka ng maraming tubig.
+        type: choice
+        prompt: The doctor says 'Uminom ka ng maraming tubig.' You should...
+        answer: Drink plenty of water
+        distractors:
+          - Take three tablets
+          - Come back tomorrow
+          - Rest for a week
+      - type: translate
+        prompt_tl: Salamat po, doktor, magpapahinga po ako.
+        answer_en: Thank you, doctor, I will rest.
+        extra_words:
+          - nurse
+          - work
+          - tomorrow
+      - audio: tatlong_araw_na_po
+        audio_text: Tatlong araw na po.
+        type: choice
+        prompt: The nurse asks how long you have felt sick. Which answer fits?
+        answer: Tatlong araw na po
+        distractors:
+          - Sa likod po
+          - Masakit po
+          - Salamat po
+      - type: match
+        pairs:
+          - tl: doktor
+            en: doctor
+          - tl: nars
+            en: nurse
+          - tl: lagnat
+            en: fever
+          - tl: pahinga
+            en: rest
+  - id: body-parts-basics-1-review-05
+    title: The head - Production
+    xp: 10
+    exercises:
+      - audio: ilong_at_bibig
+        audio_text: Ilong at bibig.
+        type: choice
+        prompt: Which two are on your face?
+        answer: ilong at bibig
+        distractors:
+          - tuhod at paa
+          - kamay at daliri
+          - balikat at likod
+      - type: translate
+        prompt_en: My head hurts.
+        answer_tl: Masakit ang ulo ko.
+        extra_words:
+          - tiyan
+          - mata
+          - hindi
+      - type: translate
+        prompt_tl: Malinis ang mukha ng bata.
+        answer_en: The child's face is clean.
+        extra_words:
+          - dirty
+          - hands
+          - hair
+      - type: match
+        pairs:
+          - tl: ulo
+            en: head
+          - tl: buhok
+            en: hair
+          - tl: mukha
+            en: face
+          - tl: mata
+            en: eye
+      - audio: ilong
+        audio_text: Ilong.
+        type: choice
+        prompt: "'Ilong' means..."
+        answer: Nose
+        distractors:
+          - Ear
+          - Mouth
+          - Eye
+      - type: translate
+        prompt_tl: Maganda ang mata niya.
+        answer_en: Her eyes are beautiful.
+        accept:
+          - His eyes are beautiful
+        extra_words:
+          - hair
+          - nose
+          - big
+      - type: fill_blank
+        sentence: Mahaba ang ___ ng kapatid ko.
+        translation: My sister's hair is long.
+        answer: buhok
+        options:
+          - buhok
+          - ilong
+          - ngipin
+      - audio: masakit_ang_ulo_ko
+        type: listen
+        answer_tl: Masakit ang ulo ko
+        extra_words:
+          - tiyan
+          - mata
+  - id: body-parts-basics-2-review-05
+    title: Arms and hands - Production
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Raise your hand.
+        answer_tl: Itaas mo ang kamay mo.
+        extra_words:
+          - braso
+          - daliri
+          - ibaba
+      - type: translate
+        prompt_tl: Nasugatan ang daliri ko.
+        answer_en: I cut my finger.
+        accept:
+          - My finger got hurt
+        extra_words:
+          - hand
+          - healed
+          - arm
+      - type: match
+        pairs:
+          - tl: kamay
+            en: hand
+          - tl: braso
+            en: arm
+          - tl: daliri
+            en: finger
+          - tl: balikat
+            en: shoulder
+      - audio: maghugas_ka_ng_kamay
+        audio_text: Maghugas ka ng kamay.
+        type: choice
+        prompt: "'Maghugas ka ng kamay' means..."
+        answer: Wash your hands
+        distractors:
+          - Raise your hand
+          - Hold my hand
+          - Shake hands with him
+      - type: translate
+        prompt_tl: Masakit ang balikat ko.
+        answer_en: My shoulder hurts.
+        extra_words:
+          - arm
+          - back
+          - knee
+      - type: fill_blank
+        sentence: Lima ang ___ sa isang kamay.
+        translation: There are five fingers on one hand.
+        answer: daliri
+        options:
+          - daliri
+          - braso
+          - paa
+      - audio: maghugas_ka_ng_kamay
+        type: listen
+        answer_tl: Maghugas ka ng kamay
+        extra_words:
+          - mukha
+          - tubig
+      - audio: balikat
+        audio_text: Balikat.
+        type: choice
+        prompt: Which part joins the arm to the body?
+        answer: balikat
+        distractors:
+          - daliri
+          - tuhod
+          - tainga
+  - id: body-parts-basics-3-review-05
+    title: Legs and feet - Production
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Huwag kang tumakbo, masakit pa ang paa mo.
+        answer_en: Don't run, your foot still hurts.
+        extra_words:
+          - walk
+          - arm
+          - better
+      - type: match
+        pairs:
+          - tl: paa
+            en: foot
+          - tl: binti
+            en: leg
+          - tl: tuhod
+            en: knee
+          - tl: sakong
+            en: heel
+      - audio: masakit_ang_mga_paa_ko
+        audio_text: Masakit ang mga paa ko.
+        type: choice
+        prompt: "'Masakit ang mga paa ko' means..."
+        answer: My feet hurt
+        distractors:
+          - My foot is asleep
+          - My legs are tired
+          - My knees are sore
+      - type: translate
+        prompt_tl: Pagod ang binti ko sa paglalakad.
+        answer_en: My legs are tired from walking.
+        extra_words:
+          - running
+          - arms
+          - sore
+      - type: fill_blank
+        sentence: Nauntog ang ___ ko sa mesa.
+        translation: I banged my knee on the table.
+        answer: tuhod
+        options:
+          - tuhod
+          - ulo
+          - siko
+      - audio: pagod_ang_binti_ko
+        type: listen
+        answer_tl: Pagod ang binti ko
+        extra_words:
+          - paa
+          - tuhod
+      - audio: paa
+        audio_text: Paa.
+        type: choice
+        prompt: Which do you wear shoes on?
+        answer: paa
+        distractors:
+          - kamay
+          - ulo
+          - balikat
+      - type: translate
+        prompt_en: My knee hurts when I walk.
+        answer_tl: Masakit ang tuhod ko kapag naglalakad ako.
+        extra_words:
+          - binti
+          - tumatakbo
+          - hindi
+  - id: body-parts-basics-4-review-05
+    title: Inside and middle - Production
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: tiyan
+            en: stomach
+          - tl: likod
+            en: back
+          - tl: dibdib
+            en: chest
+          - tl: puso
+            en: heart
+      - audio: masakit_ang_tiyan_ko
+        audio_text: Masakit ang tiyan ko.
+        type: choice
+        prompt: "'Masakit ang tiyan ko' most often means..."
+        answer: I have a stomach ache
+        distractors:
+          - I am hungry
+          - I am full
+          - My back hurts
+      - type: translate
+        prompt_tl: Masakit ang likod ko sa trabaho.
+        answer_en: My back hurts from work.
+        extra_words:
+          - chest
+          - sitting
+          - better
+      - type: fill_blank
+        sentence: Mabilis ang tibok ng ___ ko.
+        translation: My heart is beating fast.
+        answer: puso
+        options:
+          - puso
+          - tiyan
+          - likod
+      - audio: masakit_ang_likod_ko
+        type: listen
+        answer_tl: Masakit ang likod ko
+        extra_words:
+          - tiyan
+          - dibdib
+      - audio: leeg
+        audio_text: Leeg.
+        type: choice
+        prompt: Which part is 'leeg'?
+        answer: Neck
+        distractors:
+          - Chest
+          - Waist
+          - Elbow
+      - type: translate
+        prompt_en: My chest feels heavy.
+        answer_tl: Mabigat ang dibdib ko.
+        extra_words:
+          - tiyan
+          - magaan
+          - hindi
+      - type: translate
+        prompt_tl: Kumain ka muna, masakit ang tiyan mo dahil gutom ka.
+        answer_en: Eat first, your stomach hurts because you are hungry.
+        extra_words:
+          - drink
+          - back
+          - full

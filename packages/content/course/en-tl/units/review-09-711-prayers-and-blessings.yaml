@@ -1,0 +1,401 @@
+# Generated from 711-prayers-and-blessings.yaml. Review pass 9 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: prayers-and-blessings-review-09
+title: Prayers and blessings - Review 9
+section: mastery
+description: "Review prayers and blessings. Recommended interval: at the mastery checkpoint."
+tip: Answer from memory before using choices or hints. This mastery check pass changes the exercise order
+  between reviews.
+lessons:
+  - id: prayers-and-blessings-2-review-09
+    title: The optative nawa - Mastery check
+    xp: 10
+    exercises:
+      - audio: naway_pagpalain_ang_paglalakbay
+        type: translate
+        prompt_tl: Nawa'y pagpalain ng Diyos ang inyong paglalakbay.
+        answer_en: May God bless your journey.
+        accept:
+          - May God bless your travels
+        extra_words:
+          - curse, cheap, sang, tomorrow
+      - type: fill_blank
+        sentence: ___ maging maayos ang lahat sa inyong bagong tahanan.
+        translation: May everything go well in your new home.
+        answer: Nawa'y
+        options:
+          - Nawa'y
+          - Hindi
+          - Bakit
+      - type: translate
+        prompt_en: I hope your mother recovers soon.
+        answer_tl: Sana po ay gumaling agad ang inyong ina.
+        extra_words:
+          - lumala, tatay, hindi
+      - audio: naway_pagpalain_ka
+        type: listen
+        answer_tl: Nawa'y pagpalain ka ng Diyos
+        extra_words:
+          - sana, kaawaan, biyaya
+      - type: fill_blank
+        sentence: ___ ka ng Diyos, apo, sagot ng lola pagkatapos ng mano.
+        translation: God have mercy on you, grandchild, the grandmother replied after the mano.
+        answer: Kaawaan
+        options:
+          - Kaawaan
+          - Kalimutan
+          - Kagalitan
+      - type: choice
+        prompt: Which sounds more formal, 'Sana gumaling ka' or 'Nawa'y gumaling ka'?
+        answer: "\"Nawa'y gumaling ka\""
+        distractors:
+          - \"Sana gumaling ka\"
+          - They are identical in register
+          - Neither is formal
+      - audio: naway_pagpalain_ka
+        audio_text: Nawa'y pagpalain ka ng Diyos.
+        type: choice
+        prompt: "'Nawa'y' is used to express..."
+        answer: A wish or a hope, as in "may it be"
+        distractors:
+          - A command
+          - A refusal
+          - A past event
+      - type: match
+        pairs:
+          - tl: nawa'y
+            en: may it be that
+          - tl: sana
+            en: hopefully
+          - tl: pagpalain
+            en: to be blessed
+          - tl: kaawaan
+            en: to be shown mercy
+  - id: prayers-and-blessings-1-review-09
+    title: Words of faith - Mastery check
+    xp: 10
+    exercises:
+      - audio: dasal_at_panalangin
+        audio_text: dasal at panalangin
+        type: choice
+        prompt: What is the difference between 'dasal' and 'panalangin'?
+        answer: '"Panalangin" is the more formal, written word'
+        distractors:
+          - They are opposites
+          - \"Dasal\" is only for the dead
+          - \"Panalangin\" means church
+      - audio: idinadalangin_ko_po_ang_kaligtasan_ng_aming_pamilya
+        type: translate
+        prompt_tl: Idinadalangin ko po ang kaligtasan ng aming pamilya.
+        answer_en: I pray for the safety of our family.
+        accept:
+          - I am praying for our family's safety
+        extra_words:
+          - wealth, cheap, sang, tomorrow
+      - type: fill_blank
+        sentence: Malaking ___ ang matapos ang taon nang buo ang pamilya.
+        translation: It is a great blessing to end the year with the family whole.
+        answer: biyaya
+        options:
+          - biyaya
+          - bigat
+          - basura
+      - type: translate
+        prompt_en: Faith kept them going through the storm.
+        answer_tl: Ang pananampalataya ang nagpatuloy sa kanila sa gitna ng bagyo.
+        extra_words:
+          - pera, umaga, hindi
+      - audio: idinadalangin_ko_po_ang_kaligtasan
+        type: listen
+        answer_tl: Idinadalangin ko po ang kaligtasan
+        extra_words:
+          - biyaya, dasal, pananampalataya
+      - type: fill_blank
+        sentence: Nagsisimba kami tuwing Linggo sa ___ sa may plaza.
+        translation: We attend mass every Sunday at the church near the plaza.
+        answer: simbahan
+        options:
+          - simbahan
+          - sinehan
+          - silid-aralan
+      - type: choice
+        prompt: "'Bahala na ang Diyos' expresses..."
+        answer: Trust after doing what one can
+        distractors:
+          - Refusal to work
+          - Anger at God
+          - A formal blessing
+      - type: match
+        pairs:
+          - tl: dasal
+            en: prayer
+          - tl: panalangin
+            en: prayer (formal)
+          - tl: biyaya
+            en: grace, blessing
+          - tl: pananampalataya
+            en: faith
+  - id: prayers-and-blessings-6-review-09
+    title: Prayer in daily speech - Mastery check
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ ko, ang laki ng ulan kanina.
+        translation: My God, the rain was heavy earlier.
+        answer: Diyos
+        options:
+          - Diyos
+          - Dahon
+          - Daan
+      - type: choice
+        prompt: How should a non-religious learner handle 'Salamat sa Diyos'?
+        answer: Understand it as a common expression of relief and answer warmly
+        distractors:
+          - Correct the speaker
+          - Refuse to reply
+          - Translate it literally aloud
+      - audio: salamat_sa_diyos
+        audio_text: Salamat sa Diyos.
+        type: choice
+        prompt: "'Salamat sa Diyos' after bad news that turned out fine means..."
+        answer: Thank God
+        distractors:
+          - Goodbye for now
+          - It is your fault
+          - Let us pray formally
+      - type: match
+        pairs:
+          - tl: Salamat sa Diyos
+            en: thank God
+          - tl: Diyos ko
+            en: my God (surprise)
+          - tl: Ipagdasal mo ako
+            en: pray for me
+          - tl: Sa awa ng Diyos
+            en: by God's mercy
+      - audio: sa_awa_ng_diyos_nakauwi_silang_lahat_nang
+        type: translate
+        prompt_tl: Sa awa ng Diyos, nakauwi silang lahat nang ligtas.
+        answer_en: By God's mercy, they all got home safely.
+        accept:
+          - Thank God, everyone got home safe
+        extra_words:
+          - injured, cheap, sang, tomorrow
+      - type: fill_blank
+        sentence: ___ mo ako, may pagsusulit ako bukas.
+        translation: Pray for me, I have an exam tomorrow.
+        answer: Ipagdasal
+        options:
+          - Ipagdasal
+          - Ipagluto
+          - Ipagbili
+      - type: translate
+        prompt_en: Thank God the storm passed without damage.
+        answer_tl: Salamat sa Diyos at lumipas ang bagyo nang walang pinsala.
+        extra_words:
+          - malaking, kahapon, hindi
+        grading:
+          ng_nang: true
+      - audio: sa_awa_ng_diyos_nakauwi_silang_lahat
+        type: listen
+        answer_tl: Sa awa ng Diyos, nakauwi silang lahat
+        accept:
+          - Sa awa ng Diyos nakauwi silang lahat
+        extra_words:
+          - salamat, bagyo, ligtas
+  - id: prayers-and-blessings-5-review-09
+    title: Blessing everyday things - Mastery check
+    xp: 10
+    exercises:
+      - audio: pagbabasbas_ng_bahay
+        type: listen
+        answer_tl: pagbabasbas ng bahay
+        extra_words:
+          - pari, banal, tubig
+      - type: fill_blank
+        sentence: Inanyayahan namin ang ___ para basbasan ang tindahan.
+        translation: We invited the priest to bless the store.
+        answer: pari
+        options:
+          - pari
+          - pulis
+          - piloto
+      - type: choice
+        prompt: What usually follows a Filipino house blessing?
+        answer: Pagkain at pagtitipon ng pamilya at kapitbahay
+        distractors:
+          - Isang pagsusulit
+          - Isang libing
+          - Isang pulong ng barangay
+      - type: match
+        pairs:
+          - tl: pagbabasbas ng bahay
+            en: house blessing
+          - tl: pari
+            en: priest
+          - tl: banal na tubig
+            en: holy water
+          - tl: pagdiriwang
+            en: celebration
+      - audio: pagbabasbas_ng_bahay
+        audio_text: pagbabasbas ng bahay
+        type: choice
+        prompt: New Filipino homes are often opened with...
+        answer: Isang pagbabasbas ng bahay at isang salu-salo
+        distractors:
+          - Isang pagsusulit
+          - Isang paglilinis lamang
+          - Isang pagbebenta
+      - type: translate
+        prompt_en: The priest blessed our new car this morning.
+        answer_tl: Binasbasan ng pari ang aming bagong sasakyan kaninang umaga.
+        extra_words:
+          - gabi, luma, hindi
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Winisikan ng ___ na tubig ang bawat silid ng bahay.
+        translation: Every room of the house was sprinkled with holy water.
+        answer: banal
+        options:
+          - banal
+          - maligamgam
+          - maalat
+      - audio: pagkatapos_ng_basbas_nagsalu_salo
+        type: translate
+        prompt_tl: Pagkatapos ng basbas, nagsalu-salo ang mga kapitbahay.
+        answer_en: After the blessing, the neighbours shared a meal.
+        accept:
+          - After the blessing the neighbours ate together
+        extra_words:
+          - left, cheap, sang, tomorrow
+  - id: prayers-and-blessings-4-review-09
+    title: Common prayers - Mastery check
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: We pray before eating and before sleeping.
+        answer_tl: Nagdarasal kami bago kumain at bago matulog.
+        extra_words:
+          - pagkatapos, tumakbo, hindi
+      - audio: ama_namin
+        type: listen
+        answer_tl: Ama namin, sumasalangit Ka
+        accept:
+          - Ama namin sumasalangit Ka
+        extra_words:
+          - rosaryo, panalangin, biyaya
+      - type: fill_blank
+        sentence: Bago kumain, sinasabi namin ang panalangin ng ___.
+        translation: Before eating, we say the prayer of thanksgiving.
+        answer: pasasalamat
+        options:
+          - pasasalamat
+          - pagtulog
+          - paglalaba
+      - type: choice
+        prompt: Why is 'Ka' capitalised in 'sumasalangit Ka'?
+        answer: The pronoun refers to God
+        distractors:
+          - It starts a sentence
+          - It is a proper noun
+          - It is a printing convention
+      - audio: ama_namin
+        audio_text: Ama namin, sumasalangit Ka.
+        type: choice
+        prompt: "'Ama Namin' is the Filipino..."
+        answer: Lord's Prayer
+        distractors:
+          - Hail Mary
+          - Apostles' Creed
+          - National anthem
+      - type: match
+        pairs:
+          - tl: Ama Namin
+            en: Our Father
+          - tl: Aba Ginoong Maria
+            en: Hail Mary
+          - tl: Sumasampalataya ako
+            en: I believe (Creed)
+          - tl: rosaryo
+            en: rosary
+      - audio: nagdarasal_kami_ng_rosaryo
+        type: translate
+        prompt_tl: Nagdarasal kami ng rosaryo tuwing gabi ng Mayo.
+        answer_en: We pray the rosary every evening in May.
+        accept:
+          - We say the rosary each night in May
+        extra_words:
+          - morning, cheap, sang, tomorrow
+      - type: fill_blank
+        sentence: Ama namin, ___ Ka, sambahin ang ngalan Mo.
+        translation: Our Father, who art in heaven, hallowed be Thy name.
+        answer: sumasalangit
+        options:
+          - sumasalangit
+          - sumasayaw
+          - sumusulat
+  - id: prayers-and-blessings-3-review-09
+    title: Mano po and elders - Mastery check
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Hiningi ng bagong kasal ang ___ ng kanilang mga magulang.
+        translation: The newlyweds asked for their parents' blessing.
+        answer: basbas
+        options:
+          - basbas
+          - bahay
+          - baraha
+      - type: translate
+        prompt_en: Children are taught to greet elders with mano.
+        answer_tl: Tinuturuan ang mga bata na magmano sa mga nakatatanda.
+        extra_words:
+          - kabataan, bukas, hindi
+      - audio: magmano_ka_muna_sa_lolo_mo
+        type: listen
+        answer_tl: Magmano ka muna sa lolo mo
+        extra_words:
+          - basbas, nakatatanda, pagmamano
+      - type: fill_blank
+        sentence: Sa amin po, kahit ___ na ang anak ay nagmamano pa rin.
+        translation: In our family, even a grown child still does mano.
+        answer: matanda
+        options:
+          - matanda
+          - bata
+          - maliit
+      - type: choice
+        prompt: A visitor forgets to mano at a family gathering. What is lost?
+        answer: A small signal of respect the elders notice
+        distractors:
+          - A legal obligation
+          - A religious sacrament
+          - The right to eat
+      - type: match
+        pairs:
+          - tl: mano po
+            en: request for an elder's blessing
+          - tl: pagmamano
+            en: the act of taking the hand
+          - tl: basbas
+            en: blessing
+          - tl: nakatatanda
+            en: elder
+      - audio: mano_po
+        audio_text: Mano po.
+        type: choice
+        prompt: In 'mano po', what does the younger person do?
+        answer: Takes the elder's hand to their forehead
+        distractors:
+          - Bows to the floor
+          - Shakes hands firmly
+          - Kisses both cheeks
+      - audio: magmano_ka_muna_sa_lolo_mo_bago_tayo
+        type: translate
+        prompt_tl: Magmano ka muna sa lolo mo bago tayo umalis.
+        answer_en: Take your grandfather's blessing before we leave.
+        accept:
+          - Do mano to your grandfather before we go
+        extra_words:
+          - after, cheap, sang, tomorrow

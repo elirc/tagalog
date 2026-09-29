@@ -1,0 +1,406 @@
+# Generated from 069-left-right.yaml. Review pass 6 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: left-right-review-06
+title: Left, right, straight ahead - Review 6
+section: foundations
+description: "Review left, right, straight ahead. Recommended interval: one month later."
+tip: Answer from memory before using choices or hints. This durable recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: left-right-6-review-06
+    title: Giving directions - Durable recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: You are almost there, it is on the left.
+        answer_tl: Malapit na po kayo, nasa kaliwa iyon.
+        extra_words:
+          - kanan
+          - malayo
+          - kanto
+      - type: match
+        pairs:
+          - tl: Malapit na po kayo.
+            en: You are almost there.
+          - tl: Nalampasan ninyo na.
+            en: You have passed it.
+          - tl: Balikan ninyo po.
+            en: Go back to it.
+          - tl: Itanong ninyo ulit.
+            en: Ask again there.
+      - audio: diretso_lang_po_nasa_kanan
+        audio_text: Diretso lang po, nasa kanan pagkatapos ng kanto.
+        type: choice
+        prompt: A stranger asks for the market. A clear reply is...
+        answer: Diretso lang po, nasa kanan pagkatapos ng kanto
+        distractors:
+          - Malayo po iyon, hindi ko alam
+          - Sa kaliwa po ako nakatira
+          - Bukas po ang palengke
+      - type: translate
+        prompt_en: If you get lost, ask again.
+        answer_tl: Kung maligaw po kayo, magtanong ulit.
+        extra_words:
+          - diretso
+          - kanan
+          - bahay
+      - audio: malapit_na_po_kayo_doon
+        type: listen
+        answer_tl: Malapit na po kayo doon
+        extra_words:
+          - malayo
+          - kanto
+      - type: choice
+        prompt: Which is the kindest thing to add after directions?
+        answer: Ingat po kayo
+        distractors:
+          - Bahala po kayo
+          - Wala akong pakialam
+          - Sarado na po
+      - type: fill_blank
+        sentence: ___ na po kayo, dalawang kanto na lang.
+        translation: You are almost there, just two more corners.
+        answer: Malapit
+        options:
+          - Malapit
+          - Malayo
+          - Diretso
+          - Tapos
+      - type: translate
+        prompt_tl: Nalampasan ninyo na po, bumalik kayo.
+        answer_en: You have already passed it, go back.
+        extra_words:
+          - turn
+          - right
+          - ahead
+  - id: left-right-1-review-06
+    title: Left and right - Durable recall
+    xp: 10
+    exercises:
+      - audio: sa_kanan_po_kayo
+        type: listen
+        answer_tl: Sa kanan po kayo
+        extra_words:
+          - kaliwa
+          - diretso
+      - type: fill_blank
+        sentence: Nasa ___ po ang banyo.
+        translation: The restroom is on the left.
+        answer: kaliwa
+        options:
+          - kaliwa
+          - kanan
+          - diretso
+      - type: translate
+        prompt_tl: Nasa kanan ang tindahan.
+        answer_en: The store is on the right.
+        extra_words:
+          - left
+          - corner
+          - near
+      - audio: diretso_lang_po
+        audio_text: Diretso lang po.
+        type: choice
+        prompt: "'Diretso lang po' means..."
+        answer: Just go straight
+        distractors:
+          - Turn left
+          - Turn right
+          - Go back
+      - audio: kaliwa
+        audio_text: Kaliwa.
+        type: choice
+        prompt: "'Kaliwa' means..."
+        answer: Left
+        distractors:
+          - Right
+          - Straight
+          - Back
+      - type: match
+        pairs:
+          - tl: kaliwa
+            en: left
+          - tl: kanan
+            en: right
+          - tl: diretso
+            en: straight ahead
+          - tl: likuan
+            en: turn
+      - type: translate
+        prompt_en: Go straight, please.
+        answer_tl: Diretso lang po.
+        extra_words:
+          - kaliwa
+          - kanan
+          - lumiko
+      - type: choice
+        prompt: Which is the opposite of 'kanan'?
+        answer: kaliwa
+        distractors:
+          - diretso
+          - likod
+          - harap
+  - id: left-right-2-review-06
+    title: Turning - Durable recall
+    xp: 10
+    exercises:
+      - audio: kumanan_po_kayo_sa_kanto
+        type: listen
+        answer_tl: Kumanan po kayo sa kanto
+        extra_words:
+          - kumaliwa
+          - tulay
+      - type: choice
+        prompt: Which verb means 'to turn right'?
+        answer: kumanan
+        distractors:
+          - kumaliwa
+          - bumalik
+          - tumawid
+      - type: fill_blank
+        sentence: ___ ka sa kaliwa pagkatapos ng tulay.
+        translation: Turn left after the bridge.
+        answer: Lumiko
+        options:
+          - Lumiko
+          - Bumalik
+          - Tumawid
+          - Sumakay
+      - type: translate
+        prompt_tl: Bumalik po kayo sa kanto.
+        answer_en: Go back to the corner.
+        extra_words:
+          - turn
+          - left
+          - straight
+      - type: translate
+        prompt_en: Turn right at the church.
+        answer_tl: Lumiko po kayo sa kanan sa simbahan.
+        extra_words:
+          - kaliwa
+          - diretso
+          - bahay
+      - audio: kumaliwa_ka_sa_kanto
+        audio_text: Kumaliwa ka sa kanto.
+        type: choice
+        prompt: "'Kumaliwa ka sa kanto' means..."
+        answer: Turn left at the corner
+        distractors:
+          - Turn right at the corner
+          - Stop at the corner
+          - Cross at the corner
+      - type: match
+        pairs:
+          - tl: lumiko
+            en: to turn
+          - tl: kumaliwa
+            en: to turn left
+          - tl: kumanan
+            en: to turn right
+          - tl: bumalik
+            en: to go back
+      - type: choice
+        prompt: "'Lumiko' takes which marker before the direction?"
+        answer: sa
+        distractors:
+          - ng
+          - ang
+          - si
+  - id: left-right-3-review-06
+    title: Corners and crossings - Durable recall
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Sa dulo ng kalye' means..."
+        answer: At the end of the street
+        distractors:
+          - At the start of the street
+          - Across the street
+          - Along the street
+      - audio: tumawid_po_kayo_dito
+        type: listen
+        answer_tl: Tumawid po kayo dito
+        extra_words:
+          - lumiko
+          - kanto
+      - type: choice
+        prompt: How do you say 'the second street'?
+        answer: ikalawang kalye
+        distractors:
+          - unang kalye
+          - ikatlong kalye
+          - huling kalye
+      - type: fill_blank
+        sentence: Sa unang ___ po kayo kumanan.
+        translation: Turn right at the first corner.
+        answer: kanto
+        options:
+          - kanto
+          - kalye
+          - tulay
+          - tawiran
+      - type: translate
+        prompt_en: Stop at the traffic light.
+        answer_tl: Huminto po kayo sa ilaw trapiko.
+        extra_words:
+          - kanto
+          - lumiko
+          - tawid
+      - type: translate
+        prompt_tl: Tumawid po kayo sa tawiran.
+        answer_en: Cross at the pedestrian crossing.
+        extra_words:
+          - turn
+          - corner
+          - street
+      - audio: tawiran
+        audio_text: Tawiran.
+        type: choice
+        prompt: "'Tawiran' means..."
+        answer: A pedestrian crossing
+        distractors:
+          - A footbridge
+          - An intersection
+          - A sidewalk
+      - type: match
+        pairs:
+          - tl: kanto
+            en: corner
+          - tl: tawiran
+            en: pedestrian crossing
+          - tl: kalye
+            en: street
+          - tl: ilaw trapiko
+            en: traffic light
+  - id: left-right-4-review-06
+    title: Landmarks - Durable recall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: sa tabi ng
+            en: beside
+          - tl: sa tapat ng
+            en: across from
+          - tl: pagkatapos ng
+            en: after
+          - tl: bago ang
+            en: before
+      - type: choice
+        prompt: "'Makikita ninyo sa kaliwa' means..."
+        answer: You will see it on the left
+        distractors:
+          - You will find it on the right
+          - You will pass it later
+          - You will turn left there
+      - audio: nasa_tapat_ng_simbahan_po
+        type: listen
+        answer_tl: Nasa tapat ng simbahan po
+        extra_words:
+          - tabi
+          - dulo
+      - type: choice
+        prompt: Which landmark phrase means 'you will pass by'?
+        answer: dadaanan ninyo
+        distractors:
+          - makikita ninyo
+          - iiwan ninyo
+          - hahanapin ninyo
+      - type: fill_blank
+        sentence: Nasa ___ po ng botika ang panaderya.
+        translation: The bakery is beside the pharmacy.
+        answer: tabi
+        options:
+          - tabi
+          - tapat
+          - dulo
+          - likod
+      - type: translate
+        prompt_tl: Bago ang tulay, kumaliwa po kayo.
+        answer_en: Before the bridge, turn left.
+        extra_words:
+          - after
+          - right
+          - straight
+      - type: translate
+        prompt_en: It is across from the school.
+        answer_tl: Nasa tapat po iyon ng paaralan.
+        extra_words:
+          - tabi
+          - malayo
+          - kanto
+      - audio: pagkatapos_ng_bangko
+        audio_text: Pagkatapos ng bangko.
+        type: choice
+        prompt: "'Pagkatapos ng bangko' means..."
+        answer: After the bank
+        distractors:
+          - Before the bank
+          - Beside the bank
+          - Behind the bank
+  - id: left-right-5-review-06
+    title: Following directions - Durable recall
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Diretso muna, tapos kumanan' means..."
+        answer: Go straight first, then turn right
+        distractors:
+          - Turn right first, then go straight
+          - Go straight then turn left
+          - Turn around then go straight
+      - type: match
+        pairs:
+          - tl: una
+            en: first
+          - tl: tapos
+            en: then
+          - tl: sunod
+            en: next
+          - tl: huli
+            en: last
+      - type: choice
+        prompt: "'Nalampasan mo na' means..."
+        answer: You have already passed it
+        distractors:
+          - You are almost there
+          - You are lost
+          - You should turn back now
+      - audio: diretso_muna_tapos_kumaliwa
+        type: listen
+        answer_tl: Diretso muna tapos kumaliwa
+        extra_words:
+          - kumanan
+          - kanto
+      - audio: tapos
+        audio_text: Tapos.
+        type: choice
+        prompt: Which sequence word means 'then'?
+        answer: tapos
+        distractors:
+          - una
+          - huli
+          - sunod
+      - type: fill_blank
+        sentence: ___ kayo sa kanan, malapit na po.
+        translation: Turn right, it is close now.
+        answer: Kumanan
+        options:
+          - Kumanan
+          - Kumaliwa
+          - Bumalik
+          - Tumawid
+      - type: translate
+        prompt_en: First cross the street, then go straight.
+        answer_tl: Tumawid muna kayo sa kalye, tapos diretso.
+        extra_words:
+          - lumiko
+          - kanan
+          - bumalik
+      - type: translate
+        prompt_tl: Diretso po kayo, tapos kumaliwa sa ikalawang kanto.
+        answer_en: Go straight, then turn left at the second corner.
+        extra_words:
+          - right
+          - bridge
+          - first

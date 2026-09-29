@@ -1,0 +1,413 @@
+# Generated from 340-fishing-work.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: fishing-work-review-02
+title: Fishing - Review 2
+section: people-and-work
+description: "Review fishing. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: fishing-work-2-review-02
+    title: Gear and the boat - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I'll fix the net first.
+        answer_tl: Aayusin ko muna ang lambat.
+        extra_words:
+          - sisirain
+          - bukas
+          - isda
+      - audio: lambat
+        audio_text: Lambat.
+        type: choice
+        prompt: "'Lambat' means..."
+        answer: Net
+        distractors:
+          - Rope
+          - Sail
+          - Anchor
+      - type: match
+        pairs:
+          - tl: lambat
+            en: net
+          - tl: pain
+            en: bait
+          - tl: kawil
+            en: hook
+          - tl: sagwan
+            en: paddle
+      - type: translate
+        prompt_en: We use a paddle when the fuel runs out.
+        answer_tl: Gumagamit kami ng sagwan kapag naubos ang gasolina.
+        extra_words:
+          - lambat
+          - ayoko
+          - bukas
+      - audio: sira_ang_makina_ng_bangka
+        audio_text: Sira ang makina ng bangka.
+        type: choice
+        prompt: "'Sira ang makina ng bangka' means..."
+        answer: The boat's engine is broken
+        distractors:
+          - The boat's net is broken
+          - The boat is full
+          - The boat is new
+      - audio: aayusin_ko_muna_ang_lambat
+        type: listen
+        answer_tl: Aayusin ko muna ang lambat
+        extra_words:
+          - bukas
+          - isda
+      - type: translate
+        prompt_tl: Maliit lang ang bangka namin.
+        answer_en: Our boat is only small.
+        extra_words:
+          - big
+          - new
+          - net
+      - type: fill_blank
+        sentence: Naglagay ako ng ___ sa kawil.
+        translation: I put bait on the hook.
+        answer: pain
+        options:
+          - pain
+          - lambat
+          - sagwan
+  - id: fishing-work-3-review-02
+    title: The catch - Guided recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Walang ___ ngayong gabi.
+        translation: There's no catch tonight.
+        answer: huli
+        options:
+          - huli
+          - bangka
+          - pain
+      - type: translate
+        prompt_en: We caught many shrimp.
+        answer_tl: Marami kaming nahuling hipon.
+        extra_words:
+          - konti
+          - bukas
+          - lambat
+      - audio: malaki_ang_huli_namin_kagabi
+        audio_text: Malaki ang huli namin kagabi.
+        type: choice
+        prompt: "'Malaki ang huli namin kagabi' means..."
+        answer: Our catch last night was big
+        distractors:
+          - We were late last night
+          - We lost our net last night
+          - We sold fish last night
+      - type: match
+        pairs:
+          - tl: huli
+            en: catch
+          - tl: tilapia
+            en: tilapia
+          - tl: hipon
+            en: shrimp
+          - tl: alimango
+            en: crab
+      - type: translate
+        prompt_en: The catch is small these days.
+        answer_tl: Maliit ang huli ngayong mga araw na ito.
+        extra_words:
+          - malaki
+          - ayoko
+          - dagat
+      - audio: alimango
+        audio_text: Alimango.
+        type: choice
+        prompt: "'Alimango' means..."
+        answer: Crab
+        distractors:
+          - Squid
+          - Shrimp
+          - Clam
+      - audio: marami_kaming_nahuling_hipon
+        type: listen
+        answer_tl: Marami kaming nahuling hipon
+        extra_words:
+          - konti
+          - bukas
+      - type: translate
+        prompt_tl: Sariwa pa ang isda.
+        answer_en: The fish is still fresh.
+        extra_words:
+          - rotten
+          - sold
+          - boat
+  - id: fishing-work-4-review-02
+    title: Weather and the sea - Guided recall
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_tl: Malakas ang hangin sa labas.
+        answer_en: The wind is strong outside.
+        extra_words:
+          - inside
+          - weak
+          - boat
+      - type: fill_blank
+        sentence: Lalabas kami kapag ___ na.
+        translation: We'll go out when it's high tide.
+        answer: taog
+        options:
+          - taog
+          - kati
+          - alon
+      - type: translate
+        prompt_en: We can't go out today.
+        answer_tl: Hindi kami makakalabas ngayon.
+        extra_words:
+          - bukas
+          - ayoko
+          - isda
+      - audio: malakas_ang_alon
+        audio_text: Malakas ang alon.
+        type: choice
+        prompt: "'Malakas ang alon' means..."
+        answer: The waves are strong
+        distractors:
+          - The wind is calm
+          - The tide is low
+          - The sea is warm
+      - type: match
+        pairs:
+          - tl: alon
+            en: waves
+          - tl: hangin
+            en: wind
+          - tl: taog
+            en: high tide
+          - tl: kati
+            en: low tide
+      - type: translate
+        prompt_en: There's a storm coming.
+        answer_tl: May paparating na bagyo.
+        extra_words:
+          - wala
+          - kahapon
+          - alon
+      - audio: delikado_sa_dagat_ngayon
+        audio_text: Delikado sa dagat ngayon.
+        type: choice
+        prompt: Which explains staying ashore?
+        answer: Delikado sa dagat ngayon
+        distractors:
+          - Mabait ang dagat ngayon
+          - Marami ang isda ngayon
+          - Bago ang bangka ngayon
+      - audio: malakas_ang_alon
+        type: listen
+        answer_tl: Malakas ang alon
+        extra_words:
+          - mahina
+          - bukas
+  - id: fishing-work-5-review-02
+    title: Selling the catch - Guided recall
+    xp: 15
+    exercises:
+      - audio: dalawang_daan_kada_kilo
+        type: listen
+        answer_tl: Dalawang daan kada kilo
+        extra_words:
+          - libo
+          - wala
+      - type: translate
+        prompt_tl: Ibinenta namin lahat kaninang umaga.
+        answer_en: We sold everything this morning.
+        extra_words:
+          - tonight
+          - bought
+          - none
+      - type: fill_blank
+        sentence: Kailangan ng ___ para sariwa ang isda.
+        translation: Ice is needed so the fish stays fresh.
+        answer: yelo
+        options:
+          - yelo
+          - lambat
+          - pain
+      - type: translate
+        prompt_en: Two hundred a kilo.
+        answer_tl: Dalawang daan kada kilo.
+        extra_words:
+          - libo
+          - wala
+          - isda
+      - audio: magkano_ang_kilo_ng_bangus
+        audio_text: Magkano ang kilo ng bangus?
+        type: choice
+        prompt: "'Magkano ang kilo ng bangus?' means..."
+        answer: How much is a kilo of milkfish?
+        distractors:
+          - Where is the milkfish?
+          - Is the milkfish fresh?
+          - How many milkfish?
+      - type: match
+        pairs:
+          - tl: palengke
+            en: market
+          - tl: kilo
+            en: kilo
+          - tl: timbang
+            en: weight
+          - tl: yelo
+            en: ice
+      - type: translate
+        prompt_en: Fresh fish, just caught.
+        answer_tl: Sariwang isda, kahuhuli lang.
+        extra_words:
+          - luma
+          - ayoko
+          - presyo
+      - audio: pwede_pong_tumawad
+        audio_text: Pwede pong tumawad?
+        type: choice
+        prompt: "'Pwede pong tumawad?' means..."
+        answer: Can I haggle?
+        distractors:
+          - Can I pay later?
+          - Can I weigh it?
+          - Can I take more?
+  - id: fishing-work-6-review-02
+    title: A night at sea - Guided recall
+    xp: 15
+    exercises:
+      - audio: pagod_pero_sulit
+        audio_text: Pagod pero sulit.
+        type: choice
+        prompt: "'Pagod pero sulit' means..."
+        answer: Tired but worth it
+        distractors:
+          - Tired and useless
+          - Rested and happy
+          - Late but safe
+      - audio: buong_gabi_kaming_nasa_dagat
+        type: listen
+        answer_tl: Buong gabi kaming nasa dagat
+        extra_words:
+          - umaga
+          - bukas
+      - type: fill_blank
+        sentence: Uuwi kami bago ___ ang araw.
+        translation: We'll go home before the sun rises.
+        answer: sumikat
+        options:
+          - sumikat
+          - lumubog
+          - umulan
+      - type: translate
+        prompt_tl: Buong gabi kaming nasa dagat.
+        answer_en: We were at sea all night.
+        extra_words:
+          - morning
+          - market
+          - boat
+      - type: translate
+        prompt_en: We use a light to attract the fish.
+        answer_tl: Gumagamit kami ng ilaw para lumapit ang isda.
+        extra_words:
+          - ayoko
+          - bukas
+          - lambat
+      - type: match
+        pairs:
+          - tl: gabi
+            en: night
+          - tl: ilaw
+            en: light
+          - tl: pagod
+            en: tired
+          - tl: uwi
+            en: going home
+      - audio: tara_na_mababa_pa_ang_alon
+        audio_text: Tara na, mababa pa ang alon.
+        type: choice
+        prompt: Which is a natural call before leaving the shore?
+        answer: Tara na, mababa pa ang alon.
+        distractors:
+          - Tara na, sira ang bangka.
+          - Tara na, walang lambat.
+          - Tara na, tapos na tayo.
+      - type: translate
+        prompt_en: Let's rest and go out again tonight.
+        answer_tl: Magpahinga tayo at lalabas ulit mamayang gabi.
+        extra_words:
+          - ayoko
+          - kahapon
+          - lambat
+  - id: fishing-work-1-review-02
+    title: Sea words - Guided recall
+    xp: 10
+    exercises:
+      - audio: mangingisda
+        audio_text: Mangingisda.
+        type: choice
+        prompt: "'Mangingisda' means..."
+        answer: Fisherman
+        distractors:
+          - Fish vendor
+          - Boat builder
+          - Sailor
+      - type: match
+        pairs:
+          - tl: dagat
+            en: sea
+          - tl: isda
+            en: fish
+          - tl: bangka
+            en: boat
+          - tl: mangingisda
+            en: fisherman
+      - type: translate
+        prompt_en: We go out at dawn.
+        answer_tl: Lumalabas kami tuwing madaling-araw.
+        extra_words:
+          - gabi
+          - ayoko
+          - isda
+      - audio: baybayin
+        audio_text: Baybayin.
+        type: choice
+        prompt: "'Baybayin' here means..."
+        answer: Shore
+        distractors:
+          - Boat
+          - Storm
+          - Net
+      - audio: mangingisda_ako
+        type: listen
+        answer_tl: Mangingisda ako
+        extra_words:
+          - magsasaka
+          - wala
+      - type: fill_blank
+        sentence: Malapit ang bahay namin sa ___.
+        translation: Our house is near the sea.
+        answer: dagat
+        options:
+          - dagat
+          - bundok
+          - palengke
+      - type: translate
+        prompt_tl: Mangingisda ako mula pagkabata.
+        answer_en: I've been a fisherman since childhood.
+        extra_words:
+          - farmer
+          - yesterday
+          - city
+      - audio: bangka
+        audio_text: Bangka.
+        type: choice
+        prompt: "'Bangka' means..."
+        answer: Small boat
+        distractors:
+          - Net
+          - Harbor
+          - Ship captain

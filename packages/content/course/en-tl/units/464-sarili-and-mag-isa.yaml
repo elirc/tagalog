@@ -1,0 +1,270 @@
+id: sarili-and-mag-isa
+title: Sarili, mag-isa and mismo
+section: grammar-core
+description: Refer back to the doer with sarili, say that someone acted alone with mag-isa, and emphasise the very person or place with mismo.
+tip: >-
+  Tagalog has no one-word reflexive. It uses "sarili" plus a possessive
+  pronoun: "Nasaktan niya ang sarili niya" (he hurt himself), "para sa sarili
+  ko" (for myself). Before a noun, sarili means one's own and takes the
+  linker: "sarili kong kwarto" or "sariling kwarto". "Mag-isa" means alone or
+  by oneself — "Mag-isa siyang umuwi" — and "nag-iisa" describes someone who
+  is on their own at the moment. "Mismo" is the emphasiser and follows the
+  word it points at: "siya mismo" (he himself), "dito mismo" (right here).
+lessons:
+  - id: sarili-and-mag-isa-1
+    title: Sarili as himself and herself
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: sarili ko, en: myself }
+          - { tl: sarili mo, en: yourself }
+          - { tl: sarili niya, en: himself }
+          - { tl: sarili namin, en: ourselves }
+      - type: choice
+        prompt: "'Nasaktan niya ang sarili niya' means..."
+        answer: He hurt himself
+        distractors: ["He hurt someone else", "Someone hurt him", "He got sick again"]
+        audio: nasaktan_niya_ang_sarili_niya
+        audio_text: Nasaktan niya ang sarili niya.
+      - type: translate
+        prompt_tl: Tinitingnan niya ang sarili niya sa salamin.
+        answer_en: She is looking at herself in the mirror.
+        extra_words: ["window", "him", "yesterday"]
+        audio: tinitingnan_niya_ang_sarili_niya_sa_salamin
+      - type: fill_blank
+        sentence: "Mag-ingat ka, alagaan mo ang ___ mo."
+        translation: "Be careful, take care of yourself."
+        answer: sarili
+        options: ["sarili", "mismo", "isa"]
+      - type: translate
+        prompt_en: Do not blame yourself.
+        answer_tl: Huwag mong sisihin ang sarili mo.
+        extra_words: ["siya", "tulungan", "bukas"]
+      - type: listen
+        audio: tinitingnan_niya_ang_sarili_niya_sa_salamin
+        answer_tl: Tinitingnan niya ang sarili niya sa salamin
+        extra_words: ["bintana", "kahapon"]
+      - type: choice
+        prompt: "To say 'myself', Tagalog puts after 'sarili' the word..."
+        answer: ko
+        distractors: ["ako", "akin", "mismo"]
+      - type: fill_blank
+        sentence: "Naniniwala siya sa ___ niya kaya matapang siya."
+        translation: "She believes in herself so she is brave."
+        answer: sarili
+        options: ["sarili", "mismo", "kanya"]
+  - id: sarili-and-mag-isa-2
+    title: One's own
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: sariling bahay, en: one's own house }
+          - { tl: sarili kong kotse, en: my own car }
+          - { tl: sariling negosyo, en: one's own business }
+          - { tl: sarili mong desisyon, en: your own decision }
+      - type: choice
+        prompt: "'May sarili na silang bahay' means..."
+        answer: They have their own house now
+        distractors: ["They are building a house now", "They rent their house now", "They sold their house now"]
+        audio: may_sarili_na_silang_bahay
+        audio_text: May sarili na silang bahay.
+      - type: translate
+        prompt_tl: Gusto kong magkaroon ng sariling negosyo balang-araw.
+        answer_en: I want to have my own business someday.
+        extra_words: ["house", "yesterday", "sell"]
+        audio: gusto_kong_magkaroon_ng_sariling_negosyo_balang_araw
+      - type: fill_blank
+        sentence: "___ mong desisyon iyan, hindi ako makikialam."
+        translation: "That is your own decision, I will not interfere."
+        answer: Sarili
+        options: ["Sarili", "Sariling", "Mismong"]
+      - type: translate
+        prompt_en: I want my own room.
+        answer_tl: Gusto ko ng sarili kong kwarto.
+        extra_words: ["bahay", "iyo", "malaki"]
+      - type: listen
+        audio: gusto_kong_magkaroon_ng_sariling_negosyo_balang_araw
+        answer_tl: Gusto kong magkaroon ng sariling negosyo balang-araw
+        extra_words: ["bahay", "kahapon"]
+      - type: choice
+        prompt: "'Sariling kotse' means..."
+        answer: one's own car
+        distractors: ["a borrowed car", "a rented car", "a shared car"]
+      - type: fill_blank
+        sentence: "Dala niya ang ___ baon araw-araw."
+        translation: "He brings his own packed lunch every day."
+        answer: sariling
+        options: ["sariling", "sarili", "mismong"]
+  - id: sarili-and-mag-isa-3
+    title: For myself, to myself
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: para sa sarili ko, en: for myself }
+          - { tl: para sa sarili mo, en: for yourself }
+          - { tl: sa sarili ko, en: to myself }
+          - { tl: tungkol sa sarili mo, en: about yourself }
+      - type: choice
+        prompt: "'Bumili ako ng regalo para sa sarili ko' means..."
+        answer: I bought a gift for myself
+        distractors: ["I bought a gift for my mother", "I made a gift for myself", "I sold a gift to a friend"]
+        audio: bumili_ako_ng_regalo_para_sa_sarili_ko
+        audio_text: Bumili ako ng regalo para sa sarili ko.
+      - type: translate
+        prompt_tl: Sinabi ko sa sarili ko na huwag sumuko.
+        answer_en: I told myself not to give up.
+        extra_words: ["him", "tomorrow", "start"]
+        audio: sinabi_ko_sa_sarili_ko_na_huwag_sumuko
+      - type: fill_blank
+        sentence: "Magkwento ka naman tungkol sa ___ mo."
+        translation: "Tell me something about yourself."
+        answer: sarili
+        options: ["sarili", "mismo", "kanya"]
+      - type: translate
+        prompt_en: Keep some food for yourself.
+        answer_tl: Magtira ka ng pagkain para sa sarili mo.
+        extra_words: ["akin", "bukas", "tubig"]
+      - type: listen
+        audio: sinabi_ko_sa_sarili_ko_na_huwag_sumuko
+        answer_tl: Sinabi ko sa sarili ko na huwag sumuko
+        extra_words: ["kanya", "bukas"]
+      - type: choice
+        prompt: "'Para sa sarili ko' means..."
+        answer: for myself
+        distractors: ["by myself", "about myself", "with myself"]
+      - type: fill_blank
+        sentence: "Nag-ipon siya ___ sa sarili niyang pangarap."
+        translation: "She saved money for her own dream."
+        answer: para
+        options: ["para", "tungkol", "galing"]
+  - id: sarili-and-mag-isa-4
+    title: Alone with mag-isa
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Mag-isa siyang umuwi.", en: "She went home alone." }
+          - { tl: "Nag-iisa siya sa bahay.", en: "He is alone in the house." }
+          - { tl: "Kaya ko mag-isa.", en: "I can do it by myself." }
+          - { tl: "Mag-isa akong kumain.", en: "I ate by myself." }
+      - type: choice
+        prompt: "'Mag-isa siyang naglakad pauwi' means..."
+        answer: She walked home alone
+        distractors: ["She walked home with a friend", "She rode home alone", "She ran home alone"]
+        audio: mag_isa_siyang_naglakad_pauwi
+        audio_text: Mag-isa siyang naglakad pauwi.
+      - type: translate
+        prompt_tl: Nag-iisa lang siya sa bahay kaya tumawag ako.
+        answer_en: He is alone at home so I called.
+        extra_words: ["they", "office", "later"]
+        audio: nag_iisa_lang_siya_sa_bahay_kaya_tumawag_ako
+      - type: fill_blank
+        sentence: "Kaya ko na itong buhatin ___."
+        translation: "I can carry this by myself now."
+        answer: mag-isa
+        options: ["mag-isa", "sarili", "mismo"]
+      - type: translate
+        prompt_en: Do not go there alone at night.
+        answer_tl: Huwag kang pumunta doon nang mag-isa sa gabi.
+        extra_words: ["umaga", "sila", "kasama"]
+        grading: { ng_nang: true }
+      - type: listen
+        audio: nag_iisa_lang_siya_sa_bahay_kaya_tumawag_ako
+        answer_tl: Nag-iisa lang siya sa bahay kaya tumawag ako
+        extra_words: ["opisina", "mamaya"]
+      - type: choice
+        prompt: "Which sentence says nobody helped her?"
+        answer: Mag-isa niyang nilinis ang bahay.
+        distractors: ["Tinulungan siyang maglinis.", "Magkasama silang naglinis.", "Nilinis nila ang bahay."]
+      - type: fill_blank
+        sentence: "___ lang ang anak nila, walang kapatid."
+        translation: "Their child is an only child, with no siblings."
+        answer: Nag-iisa
+        options: ["Nag-iisa", "Mag-isa", "Sarili"]
+  - id: sarili-and-mag-isa-5
+    title: Mismo for emphasis
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: siya mismo, en: he himself }
+          - { tl: ako mismo, en: I myself }
+          - { tl: ngayon mismo, en: right now }
+          - { tl: dito mismo, en: right here }
+      - type: choice
+        prompt: "'Siya mismo ang nagluto ng handa' means..."
+        answer: He himself cooked the food
+        distractors: ["Someone else cooked the food", "He paid for the food himself", "He served the food himself"]
+        audio: siya_mismo_ang_nagluto_ng_handa
+        audio_text: Siya mismo ang nagluto ng handa.
+      - type: translate
+        prompt_tl: Ako mismo ang magdadala ng papeles bukas.
+        answer_en: I myself will bring the papers tomorrow.
+        extra_words: ["she", "yesterday", "send"]
+        audio: ako_mismo_ang_magdadala_ng_papeles_bukas
+      - type: fill_blank
+        sentence: "Pumunta ka dito ngayon ___, kailangan ka namin."
+        translation: "Come here right now, we need you."
+        answer: mismo
+        options: ["mismo", "sarili", "mag-isa"]
+      - type: translate
+        prompt_en: The owner himself answered the phone.
+        answer_tl: Ang may-ari mismo ang sumagot sa telepono.
+        extra_words: ["siya", "tumawag", "kahapon"]
+      - type: listen
+        audio: ako_mismo_ang_magdadala_ng_papeles_bukas
+        answer_tl: Ako mismo ang magdadala ng papeles bukas
+        extra_words: ["siya", "kahapon"]
+      - type: choice
+        prompt: "Where does 'mismo' go?"
+        answer: after the word it emphasises
+        distractors: ["before the word it emphasises", "at the start of the sentence", "only after a verb"]
+      - type: fill_blank
+        sentence: "Dito ___ nangyari ang aksidente."
+        translation: "The accident happened right here."
+        answer: mismo
+        options: ["mismo", "sarili", "tulad"]
+  - id: sarili-and-mag-isa-6
+    title: Mixed practice
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: ang sarili ko, en: myself }
+          - { tl: mag-isa ako, en: I am by myself }
+          - { tl: ako mismo, en: I myself }
+          - { tl: sarili kong bahay, en: my own house }
+      - type: choice
+        prompt: "Which one stresses that it was that exact person?"
+        answer: siya mismo
+        distractors: ["sarili niya", "mag-isa siya", "siya rin"]
+      - type: translate
+        prompt_tl: Mag-isa siyang nagluto para sa sarili niya.
+        answer_en: He cooked alone for himself.
+        extra_words: ["them", "tomorrow", "bought"]
+        audio: mag_isa_siyang_nagluto_para_sa_sarili_niya
+      - type: fill_blank
+        sentence: "Nais niyang magkaroon ng ___ niyang tindahan."
+        translation: "She wants to have her own store."
+        answer: sarili
+        options: ["sarili", "mismo", "isa"]
+      - type: translate
+        prompt_en: I fixed the sink myself.
+        answer_tl: Ako mismo ang nag-ayos ng lababo.
+        extra_words: ["siya", "bukas", "mesa"]
+      - type: listen
+        audio: mag_isa_siyang_nagluto_para_sa_sarili_niya
+        answer_tl: Mag-isa siyang nagluto para sa sarili niya
+        extra_words: ["kanila", "bukas"]
+      - type: choice
+        prompt: "'Nag-iisa siya' describes someone who is..."
+        answer: on their own right now
+        distractors: ["with many friends now", "the first one to arrive", "the oldest one at home"]
+      - type: fill_blank
+        sentence: "Huwag kang umuwi nang ___ kung gabi na."
+        translation: "Do not go home alone when it is late."
+        answer: mag-isa
+        options: ["mag-isa", "sarili", "mismo"]

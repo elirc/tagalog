@@ -1,0 +1,403 @@
+# Generated from 172-school-run.yaml. Review pass 5 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: school-run-review-05
+title: The school run - Review 5
+section: everyday
+description: "Review the school run. Recommended interval: two weeks later."
+tip: Answer from memory before using choices or hints. This production pass changes the exercise order between
+  reviews.
+lessons:
+  - id: school-run-5-review-05
+    title: School week mix - Production
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: The project is due on Friday.
+        answer_tl: Sa Biyernes ang pasa ng proyekto.
+        extra_words:
+          - Lunes
+          - bakasyon
+          - guro
+      - audio: kaklase
+        audio_text: Kaklase.
+        type: choice
+        prompt: "'Kaklase' means..."
+        answer: Classmate
+        distractors:
+          - Teacher
+          - Principal
+          - Neighbor
+      - type: fill_blank
+        sentence: Malapit na ang ___, wala nang pasok sa Abril.
+        translation: Vacation is near, there's no school in April.
+        answer: bakasyon
+        options:
+          - bakasyon
+          - pagsusulit
+          - proyekto
+      - type: translate
+        prompt_tl: Tumulong ang kaklase niya sa proyekto.
+        answer_en: His classmate helped with the project.
+        extra_words:
+          - teacher
+          - refused
+          - tomorrow
+      - audio: sa_biyernes_ang_pasa
+        type: listen
+        answer_tl: Sa Biyernes ang pasa
+        extra_words:
+          - proyekto
+          - bakasyon
+      - type: choice
+        prompt: Which asks about the school fee?
+        answer: Magkano po ang bayad sa school?
+        distractors:
+          - Nasaan po ang school?
+          - Sino po ang guro?
+          - Kailan po ang uwian?
+      - type: translate
+        prompt_en: I'll pay next week.
+        answer_tl: Magbabayad po ako sa susunod na linggo.
+        extra_words:
+          - kahapon
+          - bayad
+          - bakasyon
+      - type: match
+        pairs:
+          - tl: bayad sa school
+            en: school fee
+          - tl: proyekto
+            en: project
+          - tl: kaklase
+            en: classmate
+          - tl: bakasyon
+            en: vacation
+  - id: school-run-6-review-05
+    title: A morning at the gate - Production
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: paalam muna
+            en: goodbye for now
+          - tl: mag-ingat ka
+            en: take care
+          - tl: kita tayo mamaya
+            en: see you later
+          - tl: nakalimutan
+            en: forgot
+      - type: translate
+        prompt_tl: Nakalimutan mo ang baon mo, anak.
+        answer_en: You forgot your lunch, sweetie.
+        extra_words:
+          - bag
+          - tomorrow
+          - teacher
+      - type: fill_blank
+        sentence: Kita tayo ___ sa uwian.
+        translation: See you later at dismissal.
+        answer: mamaya
+        options:
+          - mamaya
+          - kahapon
+          - kanina
+      - audio: mag_ingat_ka_anak_kita_tayo_mamaya
+        type: listen
+        answer_tl: Mag-ingat ka anak kita tayo mamaya
+        extra_words:
+          - paalam
+          - uwian
+      - type: choice
+        prompt: Which reassures a nervous child at the gate?
+        answer: Nandito lang ako, susunduin kita
+        distractors:
+          - Wala akong pakialam
+          - Umuwi ka mag-isa
+          - Bahala ka sa buhay mo
+      - type: translate
+        prompt_tl: Nandito lang ako sa labas, huwag kang mag-alala.
+        answer_en: I'm right here outside, don't worry.
+        extra_words:
+          - inside
+          - tomorrow
+          - forgot
+      - audio: sa_labas_lang_po_ang_magulang
+        audio_text: Sa labas lang po ang magulang.
+        type: choice
+        prompt: A guard says 'Sa labas lang po ang magulang.' What does that mean?
+        answer: Parents wait outside
+        distractors:
+          - Parents come in first
+          - Classes are cancelled
+          - Pickup is at noon
+      - type: translate
+        prompt_en: Understood, I'll wait here.
+        answer_tl: Sige po, dito na lang ako maghihintay.
+        extra_words:
+          - loob
+          - bukas
+          - sundo
+  - id: school-run-1-review-05
+    title: Getting ready - Production
+    xp: 10
+    exercises:
+      - audio: bilisan_mo_male_late_ka_na
+        type: listen
+        answer_tl: Bilisan mo male-late ka na
+        extra_words:
+          - baon
+          - pasok
+      - type: choice
+        prompt: How do you tell a child to hurry?
+        answer: Bilisan mo, ma-le-late ka na
+        distractors:
+          - Dahan-dahan lang, may oras pa
+          - Matulog ka muna
+          - Maglaro ka muna
+      - type: translate
+        prompt_en: Did you eat breakfast?
+        answer_tl: Kumain ka na ba ng almusal?
+        extra_words:
+          - hapunan
+          - bukas
+          - baon
+      - type: match
+        pairs:
+          - tl: pasok
+            en: class or work day
+          - tl: uniporme
+            en: uniform
+          - tl: bag
+            en: bag
+          - tl: baon
+            en: packed lunch
+      - audio: may_pasok_ba_bukas
+        audio_text: May pasok ba bukas?
+        type: choice
+        prompt: "'May pasok ba bukas?' means..."
+        answer: Is there school tomorrow?
+        distractors:
+          - Is it a holiday today?
+          - Do you have homework?
+          - Did you go to school?
+      - audio: baon
+        audio_text: Baon.
+        type: choice
+        prompt: "'Baon' for a schoolchild means..."
+        answer: Packed food or pocket money
+        distractors:
+          - Homework
+          - Uniform
+          - School bus
+      - type: translate
+        prompt_tl: Isuot mo na ang uniporme mo.
+        answer_en: Put on your uniform now.
+        extra_words:
+          - bag
+          - later
+          - wash
+      - type: fill_blank
+        sentence: Nasa bag mo na ba ang ___ mo?
+        translation: Is your packed lunch already in your bag?
+        answer: baon
+        options:
+          - baon
+          - uniporme
+          - libro
+  - id: school-run-2-review-05
+    title: Dropping off - Production
+    xp: 10
+    exercises:
+      - audio: magpakabait_ka_sa_klase
+        audio_text: Magpakabait ka sa klase.
+        type: choice
+        prompt: Which tells a child to behave in class?
+        answer: Magpakabait ka sa klase
+        distractors:
+          - Maglaro ka sa klase
+          - Matulog ka sa klase
+          - Umuwi ka agad
+      - type: translate
+        prompt_en: Kiss Grandma goodbye.
+        answer_tl: Halik ka muna kay Lola.
+        extra_words:
+          - Lolo
+          - bukas
+          - gate
+      - type: match
+        pairs:
+          - tl: ihatid
+            en: to drop off
+          - tl: sundo
+            en: pickup
+          - tl: gate
+            en: gate
+          - tl: guro
+            en: teacher
+      - audio: ihahatid_kita_sa_school
+        audio_text: Ihahatid kita sa school.
+        type: choice
+        prompt: "'Ihahatid kita sa school' means..."
+        answer: I'll take you to school
+        distractors:
+          - I'll pick you up from school
+          - I'll call your school
+          - I'll wait at school
+      - type: translate
+        prompt_en: I'll pick you up at three.
+        answer_tl: Susunduin kita ng alas tres.
+        extra_words:
+          - ihahatid
+          - bukas
+          - gate
+      - type: translate
+        prompt_tl: Maghintay ka sa gate, huwag kang aalis.
+        answer_en: Wait at the gate, don't go anywhere.
+        extra_words:
+          - inside
+          - later
+          - run
+      - type: fill_blank
+        sentence: Sino ang ___ sa kanya mamaya?
+        translation: Who will pick her up later?
+        answer: susundo
+        options:
+          - susundo
+          - maghahatid
+          - magluluto
+      - audio: susunduin_kita_mamaya
+        type: listen
+        answer_tl: Susunduin kita mamaya
+        extra_words:
+          - ihahatid
+          - gate
+  - id: school-run-3-review-05
+    title: Talking to the teacher - Production
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I'll send a letter tomorrow.
+        answer_tl: Magpapadala po ako ng liham bukas.
+        extra_words:
+          - kahapon
+          - guro
+          - absent
+      - type: match
+        pairs:
+          - tl: takdang-aralin
+            en: homework
+          - tl: pagsusulit
+            en: test
+          - tl: absent
+            en: absent
+          - tl: liham
+            en: letter
+      - audio: may_takdang_aralin_po_ba_siya
+        audio_text: May takdang-aralin po ba siya?
+        type: choice
+        prompt: "'May takdang-aralin po ba siya?' means..."
+        answer: Does he have homework?
+        distractors:
+          - Was he absent?
+          - Did he pass?
+          - Is he sick?
+      - type: translate
+        prompt_en: She was absent yesterday because she was sick.
+        answer_tl: Absent po siya kahapon kasi may sakit.
+        extra_words:
+          - bukas
+          - malusog
+          - pasok
+      - type: translate
+        prompt_tl: Kumusta po ang anak ko sa klase?
+        answer_en: How is my child doing in class?
+        extra_words:
+          - home
+          - tomorrow
+          - teacher
+      - type: fill_blank
+        sentence: Kailan po ang susunod na ___?
+        translation: When is the next test?
+        answer: pagsusulit
+        options:
+          - pagsusulit
+          - bakasyon
+          - handaan
+      - audio: salamat_po_guro
+        type: listen
+        answer_tl: Salamat po guro
+        extra_words:
+          - pagsusulit
+          - absent
+      - type: choice
+        prompt: Which is the polite way to ask for a moment with the teacher?
+        answer: Pwede po bang makausap kayo sandali?
+        distractors:
+          - Kausapin mo ako ngayon
+          - Wala po akong oras
+          - Bukas na lang po kayo
+  - id: school-run-4-review-05
+    title: After school - Production
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: uwian
+            en: dismissal
+          - tl: naglalaro
+            en: playing
+          - tl: pagod
+            en: tired
+          - tl: meryenda
+            en: snack
+      - audio: anong_oras_ang_uwian
+        audio_text: Anong oras ang uwian?
+        type: choice
+        prompt: "'Anong oras ang uwian?' means..."
+        answer: What time is dismissal?
+        distractors:
+          - What time is lunch?
+          - What time does class start?
+          - What time is the test?
+      - type: translate
+        prompt_tl: Pagod na pagod siya pag-uwi.
+        answer_en: He's completely worn out when he gets home.
+        extra_words:
+          - morning
+          - happy
+          - hungry
+      - type: translate
+        prompt_en: Have your snack first, then do your homework.
+        answer_tl: Meryenda ka muna, tapos gawin mo ang takdang-aralin.
+        extra_words:
+          - maglaro
+          - bukas
+          - matulog
+      - type: fill_blank
+        sentence: Magbihis ka muna bago ka ___.
+        translation: Change clothes first before you play.
+        answer: maglaro
+        options:
+          - maglaro
+          - matulog
+          - kumain
+      - audio: meryenda_ka_muna_anak
+        type: listen
+        answer_tl: Meryenda ka muna anak
+        extra_words:
+          - uwian
+          - pagod
+      - type: choice
+        prompt: Which asks how the day went?
+        answer: Kumusta ang araw mo sa school?
+        distractors:
+          - Nasaan ang bag mo?
+          - Anong oras ka gigising?
+          - Sino ang guro mo?
+      - type: translate
+        prompt_tl: Tapos na ba ang takdang-aralin mo?
+        answer_en: Is your homework done?
+        extra_words:
+          - started
+          - snack
+          - tomorrow

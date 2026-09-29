@@ -1,0 +1,407 @@
+# Generated from 169-basketball.yaml. Review pass 8 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: basketball-review-08
+title: Basketball - Review 8
+section: everyday
+description: "Review basketball. Recommended interval: three months later."
+tip: Answer from memory before using choices or hints. This long-term retention pass changes the exercise
+  order between reviews.
+lessons:
+  - id: basketball-2-review-08
+    title: Playing the game - Long-term retention
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: ipasa
+            en: to pass
+          - tl: mag-shoot
+            en: to shoot
+          - tl: bantayan
+            en: to guard
+          - tl: tumakbo
+            en: to run
+      - type: translate
+        prompt_en: Run back on defense.
+        answer_tl: Bumalik kayo sa depensa.
+        extra_words:
+          - umatras
+          - bola
+          - mamaya
+      - audio: dito_bola
+        audio_text: Dito, bola!
+        type: choice
+        prompt: Which calls for the ball?
+        answer: Dito, bola!
+        distractors:
+          - Uwi na tayo!
+          - Tapos na!
+          - Wala akong pakialam!
+      - audio: ipasa_mo_sa_akin_ang_bola
+        type: listen
+        answer_tl: Ipasa mo sa akin ang bola
+        extra_words:
+          - shoot
+          - bantay
+      - type: fill_blank
+        sentence: ___ ka, bukas ka sa kanan.
+        translation: Shoot, you're open on the right.
+        answer: Shoot
+        options:
+          - Shoot
+          - Pasa
+          - Takbo
+      - type: translate
+        prompt_tl: Nag-shoot siya ng three, pumasok.
+        answer_en: He shot a three and it went in.
+        extra_words:
+          - missed
+          - passed
+          - later
+      - type: translate
+        prompt_en: Guard that tall guy.
+        answer_tl: Bantayan mo 'yung matangkad.
+        extra_words:
+          - maliit
+          - bola
+          - bukas
+      - audio: ipasa_mo
+        audio_text: Ipasa mo!
+        type: choice
+        prompt: "'Ipasa mo!' means..."
+        answer: Pass it!
+        distractors:
+          - Shoot it!
+          - Hold it!
+          - Drop it!
+  - id: basketball-3-review-08
+    title: The score - Long-term retention
+    xp: 10
+    exercises:
+      - audio: ano_na_ang_iskor
+        audio_text: Ano na ang iskor?
+        type: choice
+        prompt: "'Ano na ang iskor?' means..."
+        answer: What's the score now?
+        distractors:
+          - Who is playing?
+          - Where is the game?
+          - When does it end?
+      - type: match
+        pairs:
+          - tl: iskor
+            en: score
+          - tl: puntos
+            en: points
+          - tl: nangunguna
+            en: leading
+          - tl: patas
+            en: even
+      - type: translate
+        prompt_tl: Malapit nang matapos ang laro.
+        answer_en: The game is almost over.
+        extra_words:
+          - starting
+          - points
+          - yesterday
+      - type: choice
+        prompt: Which says your team is behind?
+        answer: Talo kami ng tatlo
+        distractors:
+          - Panalo kami ng tatlo
+          - Patas ang laro
+          - Wala pang laro
+      - audio: patas_pa_ang_laban
+        type: listen
+        answer_tl: Patas pa ang laban
+        extra_words:
+          - iskor
+          - puntos
+      - type: fill_blank
+        sentence: Dalawang ___ na lang, panalo na tayo.
+        translation: Two more points and we win.
+        answer: puntos
+        options:
+          - puntos
+          - bola
+          - koponan
+      - type: translate
+        prompt_en: The score is tied.
+        answer_tl: Patas ang iskor.
+        extra_words:
+          - panalo
+          - talo
+          - bukas
+      - type: translate
+        prompt_tl: Nangunguna kami ng limang puntos.
+        answer_en: We're leading by five points.
+        extra_words:
+          - behind
+          - ten
+          - tomorrow
+  - id: basketball-4-review-08
+    title: Cheering - Long-term retention
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Let's go, team!
+        answer_tl: Laban, koponan!
+        extra_words:
+          - talo
+          - bukas
+          - bola
+      - audio: kaya_mo_yan
+        audio_text: Kaya mo 'yan!
+        type: choice
+        prompt: "'Kaya mo 'yan!' means..."
+        answer: You can do it!
+        distractors:
+          - You lost!
+          - Watch out!
+          - Sit down!
+      - type: match
+        pairs:
+          - tl: laban
+            en: fight or game
+          - tl: kaya mo yan
+            en: you can do it
+          - tl: sayang
+            en: so close
+          - tl: ang galing
+            en: amazing
+      - type: translate
+        prompt_en: One more shot, we still have time.
+        answer_tl: Isang shoot pa, may oras pa tayo.
+        extra_words:
+          - wala
+          - tapos
+          - bukas
+      - type: choice
+        prompt: Which encourages a teammate who missed?
+        answer: Ayos lang, next time
+        distractors:
+          - Ang panget mo maglaro
+          - Umalis ka na
+          - Ayaw ka na naming kasama
+      - audio: laban_lang_kaya_natin_yan
+        type: listen
+        answer_tl: Laban lang kaya natin yan
+        extra_words:
+          - sayang
+          - iskor
+      - type: fill_blank
+        sentence: Ang ___ ng laro kanina.
+        translation: The game earlier was amazing.
+        answer: galing
+        options:
+          - galing
+          - pangit
+          - bagal
+      - type: translate
+        prompt_tl: Sayang, muntik na.
+        answer_en: So close, it almost went in.
+        accept:
+          - What a shame, that was close
+        extra_words:
+          - again
+          - points
+          - tomorrow
+  - id: basketball-5-review-08
+    title: Game day mix - Long-term retention
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Pawis na pawis ako, ___ muna ako ng tubig.
+        translation: I'm drenched in sweat, let me drink water first.
+        answer: iinom
+        options:
+          - iinom
+          - kakain
+          - matutulog
+      - audio: napilay_ako_sa_laro
+        audio_text: Napilay ako sa laro.
+        type: choice
+        prompt: "'Napilay ako sa laro' means..."
+        answer: I sprained something in the game
+        distractors:
+          - I scored in the game
+          - I was late to the game
+          - I watched the game
+      - type: translate
+        prompt_en: Let's rest for a minute.
+        answer_tl: Magpahinga muna tayo sandali.
+        extra_words:
+          - laro
+          - bukas
+          - bola
+      - type: match
+        pairs:
+          - tl: pawis
+            en: sweat
+          - tl: pahinga
+            en: rest
+          - tl: napilay
+            en: sprained
+          - tl: hinga
+            en: breath
+      - type: translate
+        prompt_en: Let's play again next Sunday.
+        answer_tl: Maglaro ulit tayo sa Linggo.
+        extra_words:
+          - Sabado
+          - kahapon
+          - bola
+      - type: choice
+        prompt: Which asks if someone is hurt?
+        answer: Ayos ka lang ba?
+        distractors:
+          - Panalo ka ba?
+          - Uuwi ka na ba?
+          - May bola ka ba?
+      - audio: magpahinga_muna_tayo_ng_lima
+        type: listen
+        answer_tl: Magpahinga muna tayo ng lima
+        extra_words:
+          - pawis
+          - laro
+      - type: translate
+        prompt_tl: Hingal na hingal ako, matanda na ako.
+        answer_en: I'm out of breath, I'm getting old.
+        extra_words:
+          - young
+          - fast
+          - tomorrow
+  - id: basketball-6-review-08
+    title: After the game - Long-term retention
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Sa ___ panalo na tayo, sigurado.
+        translation: Next time we'll win, for sure.
+        answer: susunod
+        options:
+          - susunod
+          - kahapon
+          - kanina
+      - type: translate
+        prompt_tl: Pagod pero masaya, sulit ang hapon.
+        answer_en: Tired but happy, the afternoon was worth it.
+        extra_words:
+          - morning
+          - sad
+          - wasted
+      - type: match
+        pairs:
+          - tl: sa susunod
+            en: next time
+          - tl: pagod pero masaya
+            en: tired but happy
+          - tl: uminom
+            en: to drink
+          - tl: uuwi na
+            en: heading home
+      - type: translate
+        prompt_en: We lost, but it was close.
+        answer_tl: Talo kami, pero malapit lang.
+        extra_words:
+          - panalo
+          - malayo
+          - bukas
+      - audio: kumusta_ang_laro_niyo
+        audio_text: Kumusta ang laro niyo?
+        type: choice
+        prompt: Someone asks 'Kumusta ang laro niyo?' What do they want?
+        answer: How your game went
+        distractors:
+          - Where you played
+          - Who has the ball
+          - When you're playing
+      - type: translate
+        prompt_tl: Salamat sa laban, ulitin natin sa susunod.
+        answer_en: Thanks for the game, let's do it again next time.
+        extra_words:
+          - never
+          - yesterday
+          - score
+      - type: choice
+        prompt: Which invites the other team for a drink after?
+        answer: Tara, inom muna tayo pagkatapos
+        distractors:
+          - Umalis na kayo
+          - Mandaraya kayo
+          - Ayaw ko sa inyo
+      - audio: talo_kami_pero_ang_saya
+        type: listen
+        answer_tl: Talo kami pero ang saya
+        extra_words:
+          - panalo
+          - bukas
+  - id: basketball-1-review-08
+    title: On the court - Long-term retention
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: We need one more player.
+        answer_tl: Kulang kami ng isang manlalaro.
+        extra_words:
+          - sobra
+          - bola
+          - bukas
+      - audio: sasali_ako_sa_laro
+        audio_text: Sasali ako sa laro.
+        type: choice
+        prompt: How do you say you're joining the game?
+        answer: Sasali ako sa laro
+        distractors:
+          - Uuwi ako sa laro
+          - Manonood ako sa bahay
+          - Wala akong bola
+      - audio: laro_tayo_mamaya_sa_court
+        type: listen
+        answer_tl: Laro tayo mamaya sa court
+        extra_words:
+          - bola
+          - koponan
+      - type: fill_blank
+        sentence: Nasaan ang ___? Magsisimula na tayo.
+        translation: Where's the ball? We're about to start.
+        answer: bola
+        options:
+          - bola
+          - ring
+          - iskor
+      - type: translate
+        prompt_tl: Naglalaro sila ng basketbol tuwing hapon.
+        answer_en: They play basketball every afternoon.
+        extra_words:
+          - morning
+          - cards
+          - tomorrow
+      - audio: laro_tayo_sa_court
+        audio_text: Laro tayo sa court.
+        type: choice
+        prompt: "'Laro tayo sa court' means..."
+        answer: Let's play at the court
+        distractors:
+          - Let's watch at the court
+          - Let's eat at the court
+          - Let's meet tomorrow
+      - audio: bola
+        audio_text: Bola.
+        type: choice
+        prompt: "'Bola' means..."
+        answer: Ball
+        distractors:
+          - Hoop
+          - Team
+          - Score
+      - type: match
+        pairs:
+          - tl: bola
+            en: ball
+          - tl: court
+            en: court
+          - tl: ring
+            en: hoop
+          - tl: koponan
+            en: team

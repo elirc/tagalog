@@ -1,0 +1,399 @@
+# Generated from 744-sana-and-siguro.yaml. Review pass 7 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: sana-and-siguro-review-07
+title: Sana and siguro - Review 7
+section: mastery
+description: "Review sana and siguro. Recommended interval: six weeks later."
+tip: Answer from memory before using choices or hints. This interleaved practice pass changes the exercise
+  order between reviews.
+lessons:
+  - id: sana-and-siguro-6-review-07
+    title: Wishes out loud - Interleaved practice
+    xp: 10
+    exercises:
+      - audio: sana_balang_araw_ay_makabalik_ako
+        type: translate
+        prompt_tl: Sana balang araw ay makabalik ako sa bayan namin sa probinsiya.
+        answer_en: I hope that one day I can return to our town in the province.
+        accept:
+          - Someday I hope to go back to our hometown in the province
+        extra_words:
+          - never, city, refused, cooked
+      - type: choice
+        prompt: "'Sana all' in casual Taglish means..."
+        answer: I wish I had that too
+        distractors:
+          - Everyone hopes so
+          - Hope is everything
+          - All of you should go
+      - audio: sana_lagi_kang_masaya
+        type: listen
+        answer_tl: Sana lagi kang masaya
+        extra_words:
+          - malusog, ingat, ka
+      - type: fill_blank
+        sentence: Sana ___ mo ako kapag kailangan mo ng tulong.
+        translation: I hope you call me when you need help.
+        answer: tawagan
+        options:
+          - tawagan
+          - tinawagan
+          - tumawag
+      - audio: sana_lagi_kang_masaya_at_malusog
+        audio_text: Sana lagi kang masaya at malusog.
+        type: choice
+        prompt: "At a birthday, a warm wish is:"
+        answer: Sana lagi kang masaya at malusog.
+        distractors:
+          - Sana tumanda ka na.
+          - Baka masaya ka.
+          - Parang masaya ka.
+      - type: match
+        pairs:
+          - tl: Sana ay magtagumpay ka.
+            en: May you succeed.
+          - tl: Sana maging maayos ang lahat.
+            en: I hope everything turns out fine.
+          - tl: Ingat lagi.
+            en: Always take care.
+          - tl: Maraming salamat.
+            en: Thank you very much.
+      - type: translate
+        prompt_en: I hope everything goes well for your family.
+        answer_tl: Sana maging maayos ang lahat para sa pamilya mo.
+        extra_words:
+          - masama, hindi, bukas
+      - type: fill_blank
+        sentence: ___ ay magtagumpay kayo sa bagong negosyo.
+        translation: May you succeed in the new business.
+        answer: Sana
+        options:
+          - Sana
+          - Baka
+          - Siguro
+  - id: sana-and-siguro-5-review-07
+    title: Softening bad news - Interleaved practice
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I hope you understand, I really cannot today.
+        answer_tl: Sana maintindihan mo, talagang hindi ko kaya ngayon.
+        extra_words:
+          - bukas, pupunta, ayaw
+      - type: choice
+        prompt: Why do speakers add 'siguro' or 'baka' to a refusal?
+        answer: To leave room and avoid sounding harsh
+        distractors:
+          - To make it a question
+          - To make it formal
+          - To show anger
+      - audio: parang_hindi_ko_yata_kaya
+        type: translate
+        prompt_tl: Parang hindi ko yata kayang tapusin ito bukas, baka Lunes pa.
+        answer_en: I do not think I can finish this by tomorrow, it might be Monday.
+        accept:
+          - I doubt I can get this done tomorrow, possibly not until Monday
+        extra_words:
+          - easily, refused, yesterday, cooked
+      - audio: baka_hindi_ako_makarating
+        type: listen
+        answer_tl: Baka hindi ako makarating
+        extra_words:
+          - siguro, pupunta, ako
+      - type: fill_blank
+        sentence: ___ ko pang tingnan ang iskedyul bago ako sumagot.
+        translation: I still have to check the schedule before I answer.
+        answer: Kailangan
+        options:
+          - Kailangan
+          - Ayaw
+          - Sana
+      - type: match
+        pairs:
+          - tl: Baka hindi ako makarating.
+            en: I might not be able to come.
+          - tl: Parang hindi kaya ngayon.
+            en: It does not seem doable today.
+          - tl: Sa susunod na lang siguro.
+            en: Maybe next time instead.
+          - tl: Pasensiya na po.
+            en: I am sorry.
+      - audio: baka_hindi_ako_makarating_pasensiya_na
+        audio_text: Baka hindi ako makarating, pasensiya na.
+        type: choice
+        prompt: "Turning down an invitation gently, you say:"
+        answer: Baka hindi ako makarating, pasensiya na.
+        distractors:
+          - Hindi ako pupunta.
+          - Ayoko ng handaan mo.
+          - Wala akong panahon sa inyo.
+      - type: fill_blank
+        sentence: Sa susunod na linggo ___ lang siguro tayo magkita.
+        translation: Maybe let us just meet next week instead.
+        answer: na
+        options:
+          - na
+          - pa
+          - ba
+  - id: sana-and-siguro-4-review-07
+    title: Yata and parang - Interleaved practice
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ may nakalimutan ako sa bahay.
+        translation: I feel like I forgot something at home.
+        answer: Parang
+        options:
+          - Parang
+          - Sana
+          - Sigurado
+      - type: translate
+        prompt_en: You look tired, get some rest.
+        answer_tl: Mukhang pagod ka, magpahinga ka muna.
+        extra_words:
+          - masaya, bukas, hindi
+      - type: choice
+        prompt: Which hedge is the gentlest way to disagree?
+        answer: Hindi yata.
+        distractors:
+          - Hindi talaga.
+          - Mali ka.
+          - Hinding-hindi.
+      - audio: parang_hindi_tama_ang_numero
+        type: translate
+        prompt_tl: Parang hindi tama ang numero, subukan nating tawagan ulit.
+        answer_en: The number does not seem right, let us try calling again.
+        accept:
+          - That number seems wrong, let us call once more
+        extra_words:
+          - correct, refused, yesterday, cooked
+      - audio: sarado_yata
+        type: listen
+        answer_tl: Sarado yata
+        extra_words:
+          - bukas, parang, siya
+      - type: fill_blank
+        sentence: ___ huli na tayo, mabilis pa tayo kanina.
+        translation: It seems we are late, and we were quick earlier.
+        answer: Mukhang
+        options:
+          - Mukhang
+          - Sana
+          - Baka
+      - audio: sarado_yata
+        audio_text: Sarado yata.
+        type: choice
+        prompt: "'Sarado yata' means..."
+        answer: I think it is closed
+        distractors:
+          - It is definitely closed
+          - I hope it is closed
+          - Close it
+      - type: match
+        pairs:
+          - tl: Parang uulan
+            en: It looks like rain
+          - tl: Sarado yata
+            en: I think it is closed
+          - tl: Mukhang pagod ka
+            en: You look tired
+          - tl: Tila malapit na
+            en: It seems near
+  - id: sana-and-siguro-3-review-07
+    title: Siguro and probability - Interleaved practice
+    xp: 10
+    exercises:
+      - audio: sigurado_akong_darating_siya
+        audio_text: Sigurado akong darating siya.
+        type: choice
+        prompt: Which one is the most confident?
+        answer: Sigurado akong darating siya.
+        distractors:
+          - Siguro darating siya.
+          - Baka darating siya.
+          - Parang darating siya.
+      - type: fill_blank
+        sentence: ___ nasa trapik pa sila, kanina pa dapat sila dito.
+        translation: They are probably still in traffic, they should have been here by now.
+        answer: Siguro
+        options:
+          - Siguro
+          - Sana
+          - Sigurado
+      - type: translate
+        prompt_en: It will most likely rain this afternoon.
+        answer_tl: Malamang umulan mamayang hapon.
+        extra_words:
+          - sigurado, umaga, hindi
+      - type: choice
+        prompt: "'Siguro' placed after the verb, as in 'Darating siguro siya', is..."
+        answer: Equally natural, only a slight shift in emphasis
+        distractors:
+          - Ungrammatical
+          - A question
+          - More formal
+      - audio: siguro_nakalimutan_niya_ang_pulong
+        type: translate
+        prompt_tl: Siguro nakalimutan niya ang pulong dahil wala pa rin siya.
+        answer_en: He probably forgot the meeting since he is still not here.
+        accept:
+          - She likely forgot about the meeting, since she has not shown up
+        extra_words:
+          - remembered, arrived, refused, cooked
+      - audio: sigurado_akong_darating_siya
+        type: listen
+        answer_tl: Sigurado akong darating siya
+        extra_words:
+          - siguro, baka, hindi
+      - type: fill_blank
+        sentence: ___ mahal ito, tingnan muna natin ang presyo.
+        translation: This might be expensive, let us check the price first.
+        answer: Baka
+        options:
+          - Baka
+          - Sana
+          - Sigurado
+      - type: match
+        pairs:
+          - tl: sigurado
+            en: certain
+          - tl: siguro
+            en: maybe, probably
+          - tl: baka
+            en: might, possibly
+          - tl: malamang
+            en: most likely
+  - id: sana-and-siguro-2-review-07
+    title: Sana for regrets - Interleaved practice
+    xp: 10
+    exercises:
+      - audio: sana_pumunta_ka_kagabi
+        audio_text: Sana pumunta ka kagabi.
+        type: choice
+        prompt: "'Sana pumunta ka kagabi' means..."
+        answer: I wish you had come last night
+        distractors:
+          - I hope you go tonight
+          - You went last night
+          - Do not go tonight
+      - type: match
+        pairs:
+          - tl: Sana nag-aral ako
+            en: I wish I had studied
+          - tl: Sana nagdala ako ng payong
+            en: I wish I had brought an umbrella
+          - tl: Sana hindi ko sinabi
+            en: I wish I had not said it
+          - tl: Sana nakinig ako
+            en: I wish I had listened
+      - type: fill_blank
+        sentence: Sana ___ ako ng payong, basang-basa tuloy ako.
+        translation: I wish I had brought an umbrella, now I am soaked.
+        answer: nagdala
+        options:
+          - nagdala
+          - magdadala
+          - dalhin
+        grading:
+          ng_nang: true
+          hyphens: true
+      - type: translate
+        prompt_en: I wish I had listened to your advice.
+        answer_tl: Sana nakinig ako sa payo mo.
+        extra_words:
+          - sumagot, bukas, hindi
+      - type: choice
+        prompt: How do you tell hope from regret with sana?
+        answer: By the aspect of the verb after it
+        distractors:
+          - By the position of sana
+          - By adding po
+          - By the length of the sentence
+      - audio: sana_hindi_ko_na_lang_sinabi
+        type: translate
+        prompt_tl: Sana hindi ko na lang sinabi ang totoo, nasaktan ko siya.
+        answer_en: I wish I had not told the truth, I hurt her.
+        accept:
+          - I wish I had kept the truth to myself, I hurt him
+        extra_words:
+          - helped, tomorrow, refused, cooked
+      - audio: sana_pumunta_ka_kagabi
+        type: listen
+        answer_tl: Sana pumunta ka kagabi
+        extra_words:
+          - bukas, hindi, siya
+      - type: fill_blank
+        sentence: Sana ___ pa tayo ng ilang minuto, naabutan sana natin sila.
+        translation: I wish we had waited a few more minutes, we would have caught them.
+        answer: naghintay
+        options:
+          - naghintay
+          - maghihintay
+          - hintayin
+  - id: sana-and-siguro-1-review-07
+    title: Sana for hopes - Interleaved practice
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Sana ___ ka bukas, mami-miss ka namin.
+        translation: I hope you can come tomorrow, we will miss you.
+        answer: makapunta
+        options:
+          - makapunta
+          - pumunta
+          - nakapunta
+        grading:
+          hyphens: true
+      - type: match
+        pairs:
+          - tl: Sana umulan
+            en: I hope it rains
+          - tl: Sana gumaling ka
+            en: I hope you get well
+          - tl: Sana makauwi ako
+            en: I hope I can go home
+          - tl: Sana totoo
+            en: I hope it is true
+      - audio: sana_gumaling_ka_agad
+        audio_text: Sana gumaling ka agad.
+        type: choice
+        prompt: "'Sana gumaling ka agad' means..."
+        answer: I hope you get better soon
+        distractors:
+          - You got better quickly
+          - Get well now
+          - Are you better?
+      - type: choice
+        prompt: Sana with a contemplated verb expresses...
+        answer: A hope about something that has not happened
+        distractors:
+          - A completed action
+          - A command
+          - A refusal
+      - type: fill_blank
+        sentence: ___ maganda ang panahon bukas para makapunta tayo.
+        translation: I hope the weather is good tomorrow so we can go.
+        answer: Sana
+        options:
+          - Sana
+          - Siguro
+          - Baka
+      - type: translate
+        prompt_en: I hope we see each other again soon.
+        answer_tl: Sana magkita tayo ulit agad.
+        extra_words:
+          - hindi, bukas, umalis
+      - audio: sana_matapos_ko_ang_ulat
+        type: translate
+        prompt_tl: Sana matapos ko ang ulat bago ang deadline sa Biyernes.
+        answer_en: I hope I finish the report before the deadline on Friday.
+        accept:
+          - I hope to get the report done before Friday's deadline
+        extra_words:
+          - started
+          - Monday, refused, cooked
+      - audio: sana_gumaling_ka_agad
+        type: listen
+        answer_tl: Sana gumaling ka agad
+        extra_words:
+          - siguro, bukas, ako

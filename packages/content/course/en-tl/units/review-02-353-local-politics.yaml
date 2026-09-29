@@ -1,0 +1,413 @@
+# Generated from 353-local-politics.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: local-politics-review-02
+title: Local politics - Review 2
+section: people-and-work
+description: "Review local politics. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: local-politics-2-review-02
+    title: Elections - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: The election is in May.
+        answer_tl: Sa Mayo ang halalan.
+        extra_words:
+          - Enero
+          - ayoko
+          - boto
+      - audio: sino_ang_iboboto_mo
+        audio_text: Sino ang iboboto mo?
+        type: choice
+        prompt: "'Sino ang iboboto mo?' means..."
+        answer: Who will you vote for?
+        distractors:
+          - Who will you campaign for?
+          - Who won the election?
+          - Who is running?
+      - type: match
+        pairs:
+          - tl: halalan
+            en: election
+          - tl: boto
+            en: vote
+          - tl: kandidato
+            en: candidate
+          - tl: nanalo
+            en: won
+      - type: translate
+        prompt_en: I always vote.
+        answer_tl: Lagi akong bumoboto.
+        extra_words:
+          - ayoko
+          - minsan
+          - kandidato
+      - audio: bumoto_ka_ba_kahapon
+        audio_text: Bumoto ka ba kahapon?
+        type: choice
+        prompt: "'Bumoto ka ba kahapon?' means..."
+        answer: Did you vote yesterday?
+        distractors:
+          - Will you vote tomorrow?
+          - Did you win yesterday?
+          - Are you a candidate?
+      - audio: sa_mayo_ang_halalan
+        type: listen
+        answer_tl: Sa Mayo ang halalan
+        extra_words:
+          - Enero
+          - wala
+      - type: translate
+        prompt_tl: Natalo siya nang kaunti lang.
+        answer_en: He lost by only a little.
+        extra_words:
+          - won
+          - hugely
+          - mayor
+      - type: fill_blank
+        sentence: Tatlong ___ ang tumatakbo sa puwesto.
+        translation: Three candidates are running for the post.
+        answer: kandidato
+        options:
+          - kandidato
+          - halalan
+          - kapitan
+  - id: local-politics-3-review-02
+    title: Campaigns and promises - Guided recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: May ___ sa plaza mamayang gabi.
+        translation: There's a rally at the plaza tonight.
+        answer: mitingan
+        options:
+          - mitingan
+          - halalan
+          - kagawad
+      - type: translate
+        prompt_en: What is his platform?
+        answer_tl: Ano ang plataporma niya?
+        extra_words:
+          - saan
+          - ayoko
+          - boto
+      - audio: maraming_pangako_sa_kampanya
+        audio_text: Maraming pangako sa kampanya.
+        type: choice
+        prompt: "'Maraming pangako sa kampanya' means..."
+        answer: There are many promises in the campaign
+        distractors:
+          - There are many voters in the campaign
+          - The campaign is expensive
+          - The campaign is over
+      - type: match
+        pairs:
+          - tl: kampanya
+            en: campaign
+          - tl: pangako
+            en: promise
+          - tl: plataporma
+            en: platform
+          - tl: mitingan
+            en: rally
+      - type: translate
+        prompt_en: He promised a new road.
+        answer_tl: Nangako siya ng bagong daan.
+        extra_words:
+          - luma
+          - ayoko
+          - boto
+      - audio: tingnan_natin_kung_matutupad
+        audio_text: Tingnan natin kung matutupad.
+        type: choice
+        prompt: Which is a measured skeptical remark?
+        answer: Tingnan natin kung matutupad
+        distractors:
+          - Sigurado akong sinungaling siya
+          - Perpekto siyang tao
+          - Wala akong pakialam kahit kailan
+      - audio: ano_ang_plataporma_niya
+        type: listen
+        answer_tl: Ano ang plataporma niya
+        extra_words:
+          - saan
+          - wala
+      - type: translate
+        prompt_tl: Tinupad niya ang pangako niya.
+        answer_en: He kept his promise.
+        extra_words:
+          - broke
+          - campaign
+          - tomorrow
+  - id: local-politics-4-review-02
+    title: Raising a concern - Guided recall
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_tl: Mahina ang tubig sa amin tuwing hapon.
+        answer_en: Our water pressure is weak every afternoon.
+        extra_words:
+          - strong
+          - morning
+          - garbage
+      - type: fill_blank
+        sentence: Magrereklamo po kami sa ___.
+        translation: We'll file a complaint at the barangay.
+        answer: barangay
+        options:
+          - barangay
+          - palengke
+          - paaralan
+      - type: translate
+        prompt_en: The street light has been broken for a month.
+        answer_tl: Isang buwan nang sira ang ilaw sa kalye.
+        extra_words:
+          - bago
+          - ayoko
+          - tubig
+      - audio: hindi_kinukuha_ang_basura_namin
+        audio_text: Hindi kinukuha ang basura namin.
+        type: choice
+        prompt: "'Hindi kinukuha ang basura namin' means..."
+        answer: Our garbage isn't being collected
+        distractors:
+          - Our water is dirty
+          - Our street light is broken
+          - Our road is flooded
+      - type: match
+        pairs:
+          - tl: reklamo
+            en: complaint
+          - tl: basura
+            en: garbage
+          - tl: ilaw sa kalye
+            en: street light
+          - tl: tubig
+            en: water
+      - type: translate
+        prompt_en: Many neighbors are complaining.
+        answer_tl: Marami sa mga kapitbahay ang nagrereklamo.
+        extra_words:
+          - konti
+          - ayoko
+          - basura
+      - audio: kapitan_pwede_po_bang_tingnan_ang_kalsada_namin
+        audio_text: Kapitan, pwede po bang tingnan ang kalsada namin?
+        type: choice
+        prompt: Which raises a complaint respectfully?
+        answer: Kapitan, pwede po bang tingnan ang kalsada namin?
+        distractors:
+          - Kapitan, wala kang silbi.
+          - Kapitan, ayaw ko sa iyo.
+          - Kapitan, huwag ka nang tumakbo.
+      - audio: hindi_kinukuha_ang_basura_namin
+        type: listen
+        answer_tl: Hindi kinukuha ang basura namin
+        extra_words:
+          - tubig
+          - bukas
+  - id: local-politics-5-review-02
+    title: Services and programs - Guided recall
+    xp: 15
+    exercises:
+      - audio: may_ayuda_para_sa_mga_senior
+        type: listen
+        answer_tl: May ayuda para sa mga senior
+        extra_words:
+          - wala
+          - bukas
+      - type: translate
+        prompt_tl: May libreng gamot tuwing Miyerkules.
+        answer_en: There's free medicine every Wednesday.
+        extra_words:
+          - expensive
+          - Monday
+          - school
+      - type: fill_blank
+        sentence: Libre ang ___ sa health center.
+        translation: The service at the health center is free.
+        answer: serbisyo
+        options:
+          - serbisyo
+          - ayuda
+          - halalan
+      - type: translate
+        prompt_en: How do I apply for the scholarship?
+        answer_tl: Paano po mag-apply sa iskolarsyip?
+        extra_words:
+          - saan
+          - ayoko
+          - ayuda
+      - audio: may_ayuda_para_sa_mga_senior
+        audio_text: May ayuda para sa mga senior.
+        type: choice
+        prompt: "'May ayuda para sa mga senior' means..."
+        answer: There's aid for senior citizens
+        distractors:
+          - There's a fee for senior citizens
+          - There's a meeting for seniors
+          - There's no aid this year
+      - type: match
+        pairs:
+          - tl: serbisyo
+            en: service
+          - tl: programa
+            en: program
+          - tl: ayuda
+            en: aid
+          - tl: iskolarsyip
+            en: scholarship
+      - type: translate
+        prompt_en: The program helped many families.
+        answer_tl: Nakatulong ang programa sa maraming pamilya.
+        extra_words:
+          - ayoko
+          - konti
+          - halalan
+      - audio: sino_po_ang_pwedeng_makakuha_nito
+        audio_text: Sino po ang pwedeng makakuha nito?
+        type: choice
+        prompt: Which asks about eligibility?
+        answer: Sino po ang pwedeng makakuha nito?
+        distractors:
+          - Magkano po ito?
+          - Kailan po kayo sarado?
+          - Sino po ang kapitan?
+  - id: local-politics-6-review-02
+    title: Talking politics with neighbors - Guided recall
+    xp: 15
+    exercises:
+      - audio: huwag_na_tayong_mag_away_dito
+        audio_text: Huwag na tayong mag-away dito.
+        type: choice
+        prompt: "'Huwag na tayong mag-away dito' means..."
+        answer: Let's not fight about this
+        distractors:
+          - Let's not talk again
+          - Let's vote right now
+          - Let's call the captain
+      - audio: karapatan_natin_ang_bumoto
+        type: listen
+        answer_tl: Karapatan natin ang bumoto
+        extra_words:
+          - wala
+          - bukas
+      - type: fill_blank
+        sentence: Bilang ___, may tungkulin din tayo.
+        translation: As citizens, we also have a duty.
+        answer: mamamayan
+        options:
+          - mamamayan
+          - kandidato
+          - kagawad
+      - type: translate
+        prompt_tl: Karapatan natin ang bumoto.
+        answer_en: Voting is our right.
+        extra_words:
+          - duty
+          - tomorrow
+          - aid
+      - type: translate
+        prompt_en: I disagree, but I understand you.
+        answer_tl: Hindi ako sang-ayon, pero naiintindihan kita.
+        extra_words:
+          - ayoko
+          - bukas
+          - boto
+      - type: match
+        pairs:
+          - tl: opinyon
+            en: opinion
+          - tl: sang-ayon
+            en: to agree
+          - tl: hindi sang-ayon
+            en: to disagree
+          - tl: mamamayan
+            en: citizen
+      - audio: sa_tingin_ko_kailangan_pa_nating_maghintay
+        audio_text: Sa tingin ko, kailangan pa nating maghintay.
+        type: choice
+        prompt: Which states an opinion without attacking anyone?
+        answer: Sa tingin ko, kailangan pa nating maghintay.
+        distractors:
+          - Tanga ang bumoto sa kanya.
+          - Lahat sila magnanakaw.
+          - Wala kayong alam.
+      - type: translate
+        prompt_en: Let's just watch what happens.
+        answer_tl: Tingnan na lang natin ang mangyayari.
+        extra_words:
+          - ayoko
+          - kahapon
+          - boto
+  - id: local-politics-1-review-02
+    title: Who's who - Guided recall
+    xp: 10
+    exercises:
+      - audio: kagawad
+        audio_text: Kagawad.
+        type: choice
+        prompt: "'Kagawad' means..."
+        answer: Barangay councilor
+        distractors:
+          - Barangay captain
+          - City mayor
+          - Police officer
+      - type: match
+        pairs:
+          - tl: kapitan
+            en: barangay captain
+          - tl: kagawad
+            en: barangay councilor
+          - tl: mayor
+            en: mayor
+          - tl: opisyal
+            en: official
+      - type: translate
+        prompt_en: Who is your mayor?
+        answer_tl: Sino ang mayor ninyo?
+        extra_words:
+          - saan
+          - ayoko
+          - kagawad
+      - audio: konsehal
+        audio_text: Konsehal.
+        type: choice
+        prompt: "'Konsehal' works at the level of..."
+        answer: The city or town council
+        distractors:
+          - The barangay only
+          - The national congress
+          - The school board
+      - audio: bagong_kapitan_ang_nanalo
+        type: listen
+        answer_tl: Bagong kapitan ang nanalo
+        extra_words:
+          - luma
+          - wala
+      - type: fill_blank
+        sentence: Limang ___ ang nasa barangay council.
+        translation: There are five councilors in the barangay council.
+        answer: kagawad
+        options:
+          - kagawad
+          - mayor
+          - guro
+      - type: translate
+        prompt_tl: Bagong kapitan ang nanalo.
+        answer_en: A new captain won.
+        extra_words:
+          - lost
+          - mayor
+          - tomorrow
+      - audio: kapitan
+        audio_text: Kapitan.
+        type: choice
+        prompt: "'Kapitan' in a barangay is..."
+        answer: The elected head of the barangay
+        distractors:
+          - A police rank
+          - A church leader
+          - A school principal

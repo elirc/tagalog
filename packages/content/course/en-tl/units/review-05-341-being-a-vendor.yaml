@@ -1,0 +1,413 @@
+# Generated from 341-being-a-vendor.yaml. Review pass 5 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: being-a-vendor-review-05
+title: Being a vendor - Review 5
+section: people-and-work
+description: "Review being a vendor. Recommended interval: two weeks later."
+tip: Answer from memory before using choices or hints. This production pass changes the exercise order between
+  reviews.
+lessons:
+  - id: being-a-vendor-5-review-05
+    title: Money and credit - Production
+    xp: 15
+    exercises:
+      - audio: pautang_po_bukas_ko_na_bayaran
+        audio_text: Pautang po, bukas ko na bayaran.
+        type: choice
+        prompt: "'Pautang po, bukas ko na bayaran' means..."
+        answer: Let me buy on credit, I'll pay tomorrow
+        distractors:
+          - Give me a discount today
+          - Keep this for me
+          - I'll take two of these
+      - type: translate
+        prompt_en: I don't have change for a thousand.
+        answer_tl: Wala akong sukli sa sanlibo.
+        extra_words:
+          - meron
+          - bukas
+          - utang
+      - type: fill_blank
+        sentence: Nakasulat sa ___ ang utang niya.
+        translation: Her credit is written in the notebook.
+        answer: kwaderno
+        options:
+          - kwaderno
+          - timbangan
+          - palengke
+      - type: translate
+        prompt_tl: Maliit lang ang kita ko sa isang araw.
+        answer_en: My earnings in a day are small.
+        extra_words:
+          - big
+          - month
+          - price
+      - audio: wala_akong_sukli_sa_sanlibo
+        type: listen
+        answer_tl: Wala akong sukli sa sanlibo
+        extra_words:
+          - meron
+          - bukas
+      - audio: bayaran_mo_muna_ang_luma
+        audio_text: Bayaran mo muna ang luma.
+        type: choice
+        prompt: "'Bayaran mo muna ang luma' means..."
+        answer: Pay the old balance first
+        distractors:
+          - Buy the old stock first
+          - Take the old one first
+          - Come back later
+      - type: translate
+        prompt_en: Cash only, please.
+        answer_tl: Cash lang po.
+        extra_words:
+          - utang
+          - bukas
+          - sukli
+      - type: match
+        pairs:
+          - tl: sukli
+            en: change
+          - tl: utang
+            en: credit
+          - tl: bayad
+            en: payment
+          - tl: kita
+            en: earnings
+  - id: being-a-vendor-6-review-05
+    title: Closing up - Production
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_en: I'll count the money first.
+        answer_tl: Bibilangin ko muna ang pera.
+        extra_words:
+          - ayoko
+          - bukas
+          - tumpok
+      - type: translate
+        prompt_tl: Kaunti na lang ang tira kong paninda.
+        answer_en: I only have a few goods left.
+        extra_words:
+          - many
+          - none
+          - price
+      - type: fill_blank
+        sentence: ___ na po kami sa alas-siyete.
+        translation: We close at seven.
+        answer: Sarado
+        options:
+          - Sarado
+          - Bukas
+          - Puno
+      - audio: bibilangin_ko_muna_ang_pera
+        type: listen
+        answer_tl: Bibilangin ko muna ang pera
+        extra_words:
+          - bukas
+          - tumpok
+      - audio: maliligpit_ko_na_ang_puwesto
+        audio_text: Maliligpit ko na ang puwesto.
+        type: choice
+        prompt: "'Maliligpit ko na ang puwesto' means..."
+        answer: I'll pack up the stall now
+        distractors:
+          - I'll open the stall now
+          - I'll move the stall now
+          - I'll sell the stall now
+      - type: translate
+        prompt_en: Thank you, come back tomorrow.
+        answer_tl: Salamat po, balik kayo bukas.
+        extra_words:
+          - ayoko
+          - kahapon
+          - tawad
+      - audio: huling_tumpok_na_po_mura_na
+        audio_text: Huling tumpok na po, mura na!
+        type: choice
+        prompt: Which is a clearance call near closing time?
+        answer: Huling tumpok na po, mura na!
+        distractors:
+          - Bagong dating po, mahal!
+          - Sarado na po kahapon.
+          - Wala pong tawad bukas.
+      - type: match
+        pairs:
+          - tl: sarado
+            en: closed
+          - tl: tira
+            en: leftover
+          - tl: ligpit
+            en: to pack up
+          - tl: bilang
+            en: to count
+  - id: being-a-vendor-1-review-05
+    title: The stall - Production
+    xp: 10
+    exercises:
+      - audio: tindera_ako_sa_palengke
+        type: listen
+        answer_tl: Tindera ako sa palengke
+        extra_words:
+          - guro
+          - wala
+      - audio: sari_sari_store
+        audio_text: Sari-sari store.
+        type: choice
+        prompt: "'Sari-sari store' sells..."
+        answer: A little of everything
+        distractors:
+          - Only rice
+          - Only clothes
+          - Only medicine
+      - type: translate
+        prompt_en: I open at five in the morning.
+        answer_tl: Nagbubukas ako nang alas-singko ng umaga.
+        extra_words:
+          - gabi
+          - ayoko
+          - paninda
+      - type: match
+        pairs:
+          - tl: tindera
+            en: woman vendor
+          - tl: tindahan
+            en: store
+          - tl: paninda
+            en: goods
+          - tl: puwesto
+            en: stall spot
+      - audio: puwesto
+        audio_text: Puwesto.
+        type: choice
+        prompt: "'Puwesto' in a market means..."
+        answer: Your stall space
+        distractors:
+          - Your customer
+          - Your price
+          - Your change
+      - audio: tindero
+        audio_text: Tindero.
+        type: choice
+        prompt: "'Tindero' means..."
+        answer: Male vendor
+        distractors:
+          - Customer
+          - Supplier
+          - Delivery man
+      - type: translate
+        prompt_tl: Tindera ako sa palengke.
+        answer_en: I'm a vendor at the market.
+        extra_words:
+          - buyer
+          - school
+          - nurse
+      - type: fill_blank
+        sentence: Sariwa ang mga ___ ko ngayon.
+        translation: My goods are fresh today.
+        answer: paninda
+        options:
+          - paninda
+          - kaibigan
+          - sukli
+  - id: being-a-vendor-2-review-05
+    title: Calling out and serving - Production
+    xp: 10
+    exercises:
+      - audio: ilan_po_ang_kailangan_ninyo
+        audio_text: Ilan po ang kailangan ninyo?
+        type: choice
+        prompt: "'Ilan po ang kailangan ninyo?' means..."
+        answer: How many do you need?
+        distractors:
+          - How much is it?
+          - When do you need it?
+          - Where do you live?
+      - type: translate
+        prompt_en: I still have plenty here.
+        answer_tl: Marami pa po ako dito.
+        extra_words:
+          - wala
+          - bukas
+          - sukli
+      - type: match
+        pairs:
+          - tl: bili
+            en: to buy
+          - tl: ano po
+            en: what would you like
+          - tl: kuha
+            en: to get
+          - tl: susunod
+            en: next
+      - audio: bili_na_po_kayo_mura_lang
+        audio_text: Bili na po kayo, mura lang!
+        type: choice
+        prompt: Which is a vendor's call to passersby?
+        answer: Bili na po kayo, mura lang!
+        distractors:
+          - Sarado na po kami.
+          - Wala na pong paninda.
+          - Bukas na lang po kayo.
+      - type: translate
+        prompt_en: What would you like, ma'am?
+        answer_tl: Ano po ang kukunin ninyo, ma'am?
+        extra_words:
+          - wala
+          - bukas
+          - presyo
+      - type: fill_blank
+        sentence: ___ po, sino ang sunod?
+        translation: Next please, who is next?
+        answer: Susunod
+        options:
+          - Susunod
+          - Sarado
+          - Salamat
+      - type: translate
+        prompt_tl: Ito po ang pinakasariwa.
+        answer_en: This is the freshest one.
+        extra_words:
+          - cheapest
+          - oldest
+          - biggest
+      - audio: bili_na_po_kayo
+        type: listen
+        answer_tl: Bili na po kayo
+        extra_words:
+          - sarado
+          - bukas
+  - id: being-a-vendor-3-review-05
+    title: Weighing and pricing - Production
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: The price went up this week.
+        answer_tl: Tumaas ang presyo ngayong linggo.
+        extra_words:
+          - bumaba
+          - kahapon
+          - kilo
+      - type: match
+        pairs:
+          - tl: timbangan
+            en: scale
+          - tl: kilo
+            en: kilo
+          - tl: tumpok
+            en: small pile
+          - tl: presyo
+            en: price
+      - audio: tumpok
+        audio_text: Tumpok.
+        type: choice
+        prompt: "'Tumpok' at a market is..."
+        answer: A small pile sold as one unit
+        distractors:
+          - A weighing scale
+          - A cash box
+          - A plastic bag
+      - type: translate
+        prompt_en: Fifty pesos per pile.
+        answer_tl: Limampung piso kada tumpok.
+        extra_words:
+          - libo
+          - wala
+          - kilo
+      - type: fill_blank
+        sentence: Ilalagay ko po sa ___ para tumpak.
+        translation: I'll put it on the scale to be exact.
+        answer: timbangan
+        options:
+          - timbangan
+          - tumpok
+          - tindahan
+      - type: translate
+        prompt_tl: Isang kilo po ito, sakto.
+        answer_en: This is one kilo, exact.
+        extra_words:
+          - half
+          - more
+          - price
+      - audio: limampung_piso_kada_tumpok
+        type: listen
+        answer_tl: Limampung piso kada tumpok
+        extra_words:
+          - libo
+          - wala
+      - audio: sobra_ng_konti
+        audio_text: Sobra ng konti.
+        type: choice
+        prompt: "'Sobra ng konti' means..."
+        answer: A little over
+        distractors:
+          - A little under
+          - Exactly right
+          - Twice as much
+  - id: being-a-vendor-4-review-05
+    title: Haggling - Production
+    xp: 15
+    exercises:
+      - type: match
+        pairs:
+          - tl: tawad
+            en: discount
+          - tl: mura
+            en: cheap
+          - tl: mahal
+            en: expensive
+          - tl: dagdag
+            en: extra
+      - audio: tawad_naman_po
+        audio_text: Tawad naman po.
+        type: choice
+        prompt: "'Tawad naman po' means..."
+        answer: Come on, give me a discount
+        distractors:
+          - Please wrap it up
+          - Please weigh it again
+          - Please keep the change
+      - type: translate
+        prompt_en: That's already my lowest price.
+        answer_tl: Iyan na po ang pinakamababa ko.
+        extra_words:
+          - mataas
+          - bukas
+          - tumpok
+      - type: fill_blank
+        sentence: Sige po, ___ ko na lang ng konti.
+        translation: All right, I'll just add a little extra.
+        answer: dagdagan
+        options:
+          - dagdagan
+          - bawasan
+          - itaas
+      - type: translate
+        prompt_tl: Mahal po talaga ang bilihan ngayon.
+        answer_en: Goods are really expensive these days.
+        extra_words:
+          - cheap
+          - market
+          - tomorrow
+      - audio: tawad_naman_po
+        type: listen
+        answer_tl: Tawad naman po
+        extra_words:
+          - dagdag
+          - bukas
+      - audio: pasensya_po_hindi_na_kaya_sa_presyong_iyan
+        audio_text: Pasensya po, hindi na kaya sa presyong iyan.
+        type: choice
+        prompt: Which is the vendor refusing kindly?
+        answer: Pasensya po, hindi na kaya sa presyong iyan.
+        distractors:
+          - Umalis na po kayo.
+          - Wala akong paninda.
+          - Bayad na po kayo.
+      - type: translate
+        prompt_en: Buy two and I'll lower the price.
+        answer_tl: Kumuha po kayo ng dalawa at babaan ko ang presyo.
+        extra_words:
+          - ayoko
+          - isa
+          - mahal

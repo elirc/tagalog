@@ -1,0 +1,293 @@
+id: looking-for-things
+title: Looking for things
+section: everyday
+description: Say that something is missing, ask where you left it, and describe where it turned up.
+tip: >-
+  "Nawawala" is still missing and "nawala" is that it went missing. To search is
+  "maghanap" ("Naghahanap ako ng susi"); "hanapin" puts the thing in focus
+  ("Hanapin mo ang susi"). "Nakalimutan" is that you forgot something, while
+  "naiwan" is that it was left behind somewhere: "Naiwan ko sa opisina ang
+  payong ko."
+lessons:
+  - id: looking-for-things-1
+    title: Something is missing
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: nawawala, en: missing }
+          - { tl: maghanap, en: to search }
+          - { tl: makita, en: to find }
+          - { tl: gamit, en: belongings }
+      - type: choice
+        prompt: "'Nawawala ang salamin ko' means..."
+        answer: My glasses are missing
+        distractors:
+          - "My glasses are broken"
+          - "My glasses are dirty"
+          - "My glasses are new"
+        audio: nawawala_ang_salamin_ko
+        audio_text: Nawawala ang salamin ko.
+      - type: translate
+        prompt_en: I am looking for my wallet.
+        answer_tl: Hinahanap ko ang pitaka ko.
+        extra_words: [susi, bag, bukas]
+      - type: fill_blank
+        sentence: "___ ang telepono ko mula kaninang umaga."
+        translation: "My phone has been missing since this morning."
+        answer: Nawawala
+        options: [Nawawala, Nakita, Binili]
+      - type: translate
+        prompt_tl: Saan mo huling nakita ang bag ko?
+        answer_en: Where did you last see my bag?
+        extra_words: [wallet, first, keys]
+      - type: listen
+        audio: hinahanap_ko_ang_pitaka_ko
+        answer_tl: Hinahanap ko ang pitaka ko
+        extra_words: [susi, bag]
+      - type: choice
+        prompt: "Which asks if someone has seen your keys?"
+        answer: Nakita mo ba ang susi ko?
+        distractors:
+          - "Hiniram mo ba ang susi ko?"
+          - "Itinago mo ba ang susi ko?"
+          - "Dinala mo ba ang susi ko?"
+      - type: translate
+        prompt_en: It was here this morning.
+        answer_tl: Nandito ito kaninang umaga.
+        extra_words: [gabi, bukas, bahay]
+  - id: looking-for-things-2
+    title: Where did you leave it
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: naiwan, en: left behind }
+          - { tl: nakalimutan, en: forgot }
+          - { tl: mesa, en: table }
+          - { tl: bulsa, en: pocket }
+      - type: choice
+        prompt: "'Naiwan ko sa opisina ang payong ko' means..."
+        answer: I left my umbrella at the office
+        distractors:
+          - "I found my umbrella at the office"
+          - "I broke my umbrella at the office"
+          - "I forgot to bring my umbrella"
+        audio: naiwan_ko_sa_opisina_ang_payong_ko
+        audio_text: Naiwan ko sa opisina ang payong ko.
+      - type: translate
+        prompt_en: I forgot my bag in the jeep.
+        answer_tl: Nakalimutan ko ang bag ko sa jeep.
+        extra_words: [payong, bahay, bukas]
+      - type: fill_blank
+        sentence: "Baka nasa ___ ng pantalon ang susi."
+        translation: "Maybe the key is in the trouser pocket."
+        answer: bulsa
+        options: [bulsa, mesa, bintana]
+      - type: translate
+        prompt_tl: Naiwan ko ang telepono ko sa bahay.
+        answer_en: I left my phone at home.
+        extra_words: [office, bag, yesterday]
+      - type: listen
+        audio: nakalimutan_ko_ang_bag_ko_sa_jeep
+        answer_tl: Nakalimutan ko ang bag ko sa jeep
+        extra_words: [payong, bahay]
+      - type: choice
+        prompt: "Which asks where you put it?"
+        answer: Saan mo ba nilagay iyon?
+        distractors:
+          - "Kailan mo ba nilagay iyon?"
+          - "Bakit mo ba nilagay iyon?"
+          - "Sino ba ang naglagay niyon?"
+      - type: translate
+        prompt_en: Check the table in the kitchen.
+        answer_tl: Tingnan mo ang mesa sa kusina.
+        extra_words: [bulsa, bukas, bag]
+  - id: looking-for-things-3
+    title: Helping to search
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: tulungan, en: to help someone }
+          - { tl: tumingin, en: to look }
+          - { tl: ilalim, en: underneath }
+          - { tl: likod, en: behind }
+      - type: choice
+        prompt: "'Tingnan mo sa ilalim ng kama' means..."
+        answer: Look under the bed
+        distractors:
+          - "Look behind the bed"
+          - "Look on top of the bed"
+          - "Look beside the bed"
+        audio: tingnan_mo_sa_ilalim_ng_kama
+        audio_text: Tingnan mo sa ilalim ng kama.
+      - type: translate
+        prompt_en: Help me look for it.
+        answer_tl: Tulungan mo akong hanapin iyon.
+        extra_words: [bukas, bahay, susi]
+      - type: fill_blank
+        sentence: "Nasa ___ ng aparador ang kahon."
+        translation: "The box is behind the cabinet."
+        answer: likod
+        options: [likod, ilalim, ibabaw]
+      - type: translate
+        prompt_tl: Hinanap ko na sa lahat ng kwarto.
+        answer_en: I already looked in all the rooms.
+        extra_words: [house, once, bed]
+      - type: listen
+        audio: tulungan_mo_akong_hanapin_iyon
+        answer_tl: Tulungan mo akong hanapin iyon
+        extra_words: [bukas, susi]
+      - type: choice
+        prompt: "Which says you have looked everywhere?"
+        answer: Hinanap ko na sa lahat ng lugar
+        distractors:
+          - "Hindi ko pa hinahanap kahit saan"
+          - "Hahanapin ko mamaya sa kwarto"
+          - "Nakita ko na sa loob ng bag"
+      - type: translate
+        prompt_en: It is not in the drawer.
+        answer_tl: Wala ito sa drawer.
+        extra_words: [mesa, bulsa, bukas]
+  - id: looking-for-things-4
+    title: Found it
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: nahanap, en: found }
+          - { tl: sa wakas, en: at last }
+          - { tl: buti na lang, en: good thing }
+          - { tl: kanina pa, en: for a while now }
+      - type: choice
+        prompt: "'Nakita ko na, nasa ilalim ng mesa' means..."
+        answer: I found it, it was under the table
+        distractors:
+          - "I found it, it was on the table"
+          - "I found it, it was behind the table"
+          - "I found it, it was beside the table"
+        audio: nakita_ko_na_nasa_ilalim_ng_mesa
+        audio_text: Nakita ko na, nasa ilalim ng mesa.
+      - type: translate
+        prompt_en: I found my wallet in the bag.
+        answer_tl: Nakita ko ang pitaka ko sa bag.
+        extra_words: [susi, mesa, bukas]
+      - type: fill_blank
+        sentence: "___ na lang at hindi ko naiwan sa jeep."
+        translation: "Good thing I did not leave it in the jeep."
+        answer: Buti
+        options: [Buti, Sayang, Bakit]
+      - type: translate
+        prompt_tl: Nasa bulsa lang ito ng jacket ko.
+        answer_en: It was just in my jacket pocket.
+        extra_words: [bag, table, always]
+      - type: listen
+        audio: nakita_ko_ang_pitaka_ko_sa_bag
+        answer_tl: Nakita ko ang pitaka ko sa bag
+        extra_words: [susi, mesa]
+      - type: choice
+        prompt: "Which says it finally turned up?"
+        answer: Sa wakas, nahanap din namin
+        distractors:
+          - "Hanggang ngayon, hindi pa namin nahanap"
+          - "Bukas na lang namin hahanapin"
+          - "Hindi na namin hahanapin iyon"
+      - type: translate
+        prompt_en: Thank you for helping me look.
+        answer_tl: Salamat sa pagtulong mo sa paghahanap.
+        extra_words: [pera, bukas, bag]
+  - id: looking-for-things-5
+    title: Things that always go missing
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: payong, en: umbrella }
+          - { tl: salamin, en: eyeglasses }
+          - { tl: charger, en: charger }
+          - { tl: panyo, en: handkerchief }
+      - type: choice
+        prompt: "'Palagi kong nawawala ang payong ko' means..."
+        answer: I always lose my umbrella
+        distractors:
+          - "I always bring my umbrella"
+          - "I always lend my umbrella"
+          - "I always dry my umbrella"
+        audio: palagi_kong_nawawala_ang_payong_ko
+        audio_text: Palagi kong nawawala ang payong ko.
+      - type: translate
+        prompt_en: My charger often goes missing.
+        answer_tl: Madalas nawawala ang charger ko.
+        extra_words: [payong, bukas, bag]
+      - type: fill_blank
+        sentence: "Hindi ko ___ kung saan ko nilagay ang salamin ko."
+        translation: "I do not remember where I put my glasses."
+        answer: matandaan
+        options: [matandaan, mabili, maiwan]
+      - type: translate
+        prompt_tl: Lagi kong nakakalimutan ang panyo ko.
+        answer_en: I always forget my handkerchief.
+        extra_words: [umbrella, sometimes, bring]
+      - type: listen
+        audio: madalas_nawawala_ang_charger_ko
+        answer_tl: Madalas nawawala ang charger ko
+        extra_words: [payong, bag]
+      - type: choice
+        prompt: "Which advises keeping your things in one place?"
+        answer: Ilagay mo sa iisang lugar ang gamit mo
+        distractors:
+          - "Itapon mo sa basurahan ang gamit mo"
+          - "Ipahiram mo sa kapitbahay ang gamit mo"
+          - "Iwan mo sa opisina ang gamit mo"
+      - type: translate
+        prompt_en: Bring your umbrella, it might rain.
+        answer_tl: Dalhin mo ang payong mo, baka umulan.
+        extra_words: [salamin, bukas, init]
+  - id: looking-for-things-6
+    title: Left at a shop
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "You left your bag at a store. Which do you say?"
+        answer: May naiwan po akong bag dito
+        distractors:
+          - "May binili po akong bag dito"
+          - "May nakita po akong bag dito"
+          - "May ibinigay po akong bag dito"
+        audio: may_naiwan_po_akong_bag_dito
+        audio_text: May naiwan po akong bag dito.
+      - type: match
+        pairs:
+          - { tl: kulay, en: color }
+          - { tl: laman, en: contents }
+          - { tl: itim, en: black }
+          - { tl: maliit, en: small }
+      - type: translate
+        prompt_en: It is a small black bag.
+        answer_tl: Maliit at itim na bag iyon.
+        extra_words: [malaki, puti, bukas]
+      - type: fill_blank
+        sentence: "Ano po ang ___ ng bag ninyo?"
+        translation: "What is the color of your bag?"
+        answer: kulay
+        options: [kulay, laman, presyo]
+      - type: translate
+        prompt_tl: May pitaka at susi sa loob ng bag.
+        answer_en: There is a wallet and a key inside the bag.
+        extra_words: [phone, outside, table]
+      - type: listen
+        audio: maliit_at_itim_na_bag_iyon
+        answer_tl: Maliit at itim na bag iyon
+        extra_words: [malaki, puti]
+      - type: choice
+        prompt: "Which thanks the staff for keeping your bag?"
+        answer: Salamat po sa pagtago ng bag ko
+        distractors:
+          - "Salamat po sa pagbili ng bag ko"
+          - "Salamat po sa paglinis ng bag ko"
+          - "Salamat po sa pagbukas ng bag ko"
+      - type: translate
+        prompt_en: I will come back for it tomorrow.
+        answer_tl: Babalikan ko iyon bukas.
+        extra_words: [ngayon, bag, mamaya]

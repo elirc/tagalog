@@ -1,0 +1,442 @@
+# Generated from 621-hesitating-and-thinking-aloud.yaml. Review pass 3 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: hesitating-and-thinking-aloud-review-03
+title: Hesitating and thinking aloud - Review 3
+section: fluency
+description: "Review hesitating and thinking aloud. Recommended interval: three days later."
+tip: Answer from memory before using choices or hints. This active recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: hesitating-and-thinking-aloud-3-review-03
+    title: Paano ko ba sasabihin - Active recall
+    xp: 10
+    exercises:
+      - audio: paano_ko_ba_ito_sasabihin
+        type: listen
+        answer_tl: Paano ko ba ito sasabihin
+        extra_words:
+          - saan
+          - bukas
+      - audio: paano_ko_ba_sasabihin
+        audio_text: Paano ko ba sasabihin?
+        type: choice
+        prompt: Saying 'paano ko ba sasabihin' out loud does what?
+        answer: keeps your turn while you look for the wording
+        distractors:
+          - ends your turn
+          - asks the other person to answer for you
+          - changes the topic
+      - audio: mahirap_ipaliwanag_ito_sa_tagalog
+        type: fill_blank
+        sentence: ___ ipaliwanag ito sa Tagalog, pero subukan natin.
+        translation: It's hard to explain this in Tagalog, but let's try.
+        answer: Mahirap
+        options:
+          - Mahirap
+          - Madali
+          - Mura
+      - type: match
+        pairs:
+          - tl: paano ko ba sasabihin
+            en: how do I put this
+          - tl: ang gusto kong sabihin
+            en: what I mean to say
+          - tl: mahirap ipaliwanag
+            en: it is hard to explain
+          - tl: hindi ko mahanap ang salita
+            en: I cannot find the word
+      - audio: paano_ko_ba_sasabihin_ito_nang_maayos
+        audio_text: Paano ko ba sasabihin ito nang maayos...
+        type: choice
+        prompt: Which shows you're looking for the wording instead of dodging the question?
+        answer: Paano ko ba sasabihin ito nang maayos...
+        distractors:
+          - Ayoko nang pag-usapan iyan.
+          - Wala akong masabi sa iyo.
+          - Tanungin mo na lang ang iba.
+      - audio: mahirap_ipaliwanag_pero_susubukan_kong_sabihin
+        type: translate
+        prompt_tl: Mahirap ipaliwanag, pero susubukan kong sabihin nang simple.
+        answer_en: It's hard to explain, but I'll try to say it simply.
+        accept:
+          - It is difficult to explain, but I will try to put it simply
+        extra_words:
+          - easy
+          - cheaper
+          - tomorrow
+      - type: fill_blank
+        sentence: Ang gusto ko lang ___, hindi ako galit sa iyo.
+        translation: All I mean to say is, I'm not angry with you.
+        answer: sabihin
+        options:
+          - sabihin
+          - kainin
+          - bilhin
+      - type: translate
+        prompt_en: I can't find the right word in Tagalog.
+        answer_tl: Hindi ko mahanap ang tamang salita sa Tagalog.
+        extra_words:
+          - mali
+          - bukas
+          - siya
+  - id: hesitating-and-thinking-aloud-4-review-03
+    title: Kung tutuusin - Active recall
+    xp: 10
+    exercises:
+      - audio: pag_iisipan_ko_pa
+        audio_text: Pag-iisipan ko pa.
+        type: choice
+        prompt: "'Pag-iisipan ko pa' tells the other person..."
+        answer: you haven't decided yet
+        distractors:
+          - you have already said no
+          - you have already agreed
+          - you did not hear them
+      - audio: sa_isang_banda_mas_maganda_kung_bukas_na_lang
+        type: fill_blank
+        sentence: Sa isang ___, mas maganda kung bukas na lang natin gawin.
+        translation: On the one hand, it's better if we just do it tomorrow.
+        answer: banda
+        options:
+          - banda
+          - oras
+          - tabi
+      - type: match
+        pairs:
+          - tl: kung tutuusin
+            en: come to think of it
+          - tl: sa isang banda
+            en: on the one hand
+          - tl: tingnan natin
+            en: let us see
+          - tl: pag-iisipan ko pa
+            en: I will think about it more
+      - audio: tingnan_natin_kung_tutuusin_may_punto_ka
+        audio_text: Tingnan natin, kung tutuusin, may punto ka naman.
+        type: choice
+        prompt: Which shows you're weighing the idea rather than refusing it?
+        answer: Tingnan natin, kung tutuusin, may punto ka naman.
+        distractors:
+          - Hindi pwede iyan, wala na tayong dapat pag-usapan.
+          - Ayoko nang pag-usapan iyan, tapos na ang usapin.
+          - Ikaw na ang bahala doon, wala akong pakialam.
+      - audio: sa_isang_banda_mas_matipid_kung_maglalakad_tayo
+        type: translate
+        prompt_tl: Sa isang banda, mas matipid kung maglalakad tayo.
+        answer_en: On the one hand, it's cheaper if we walk.
+        accept:
+          - In one sense, it is more economical if we walk
+        extra_words:
+          - expensive
+          - louder
+          - tomorrow
+      - type: fill_blank
+        sentence: ___ tutuusin, ako rin naman ang may kasalanan.
+        translation: Come to think of it, I'm partly at fault too.
+        answer: Kung
+        options:
+          - Kung
+          - Dahil
+          - Kaya
+      - type: translate
+        prompt_en: I'll think about it some more before I answer.
+        answer_tl: Pag-iisipan ko pa bago ako sumagot.
+        extra_words:
+          - kakalimutan
+          - bukas
+          - siya
+      - audio: tingnan_natin_kung_ano_ang_mangyayari
+        type: listen
+        answer_tl: Tingnan natin kung ano ang mangyayari
+        extra_words:
+          - bukas
+          - hindi
+  - id: hesitating-and-thinking-aloud-5-review-03
+    title: Hindi ako sigurado - Active recall
+    xp: 10
+    exercises:
+      - audio: baka_mali_ako_pero_parang_martes_ang_miting
+        type: fill_blank
+        sentence: Baka ___ ako, pero parang Martes ang miting.
+        translation: I might be wrong, but I think the meeting is on Tuesday.
+        answer: mali
+        options:
+          - mali
+          - tama
+          - pagod
+      - type: match
+        pairs:
+          - tl: ewan ko
+            en: I have no idea (casual)
+          - tl: hindi ko alam
+            en: I do not know
+          - tl: hindi ako sigurado
+            en: I am not sure
+          - tl: baka mali ako
+            en: I might be wrong
+      - audio: hindi_ko_po_alam_pasensya_na
+        audio_text: Hindi ko po alam, pasensya na.
+        type: choice
+        prompt: Talking to a stranger, which is the safer way to say you don't know?
+        answer: Hindi ko po alam, pasensya na.
+        distractors:
+          - Ewan ko.
+          - Bahala ka.
+          - Ang dami mong tanong.
+      - audio: hindi_ako_sigurado_baka_mali_ang_natatandaan_ko
+        type: translate
+        prompt_tl: Hindi ako sigurado, baka mali ang natatandaan ko.
+        answer_en: I'm not sure, what I remember might be wrong.
+        accept:
+          - I am not certain, maybe what I remember is wrong
+        extra_words:
+          - certain
+          - cheaper
+          - tomorrow
+      - type: fill_blank
+        sentence: ___ ko kung tuloy pa ang lakad, wala pa silang sabi.
+        translation: I have no idea whether the outing is still on, they haven't said anything yet.
+        answer: Ewan
+        options:
+          - Ewan
+          - Alam
+          - Sigurado
+      - type: translate
+        prompt_en: I might be wrong, so check it yourself too.
+        answer_tl: Baka mali ako, kaya tingnan mo rin.
+        extra_words:
+          - tama
+          - bukas
+          - siya
+      - audio: hindi_ako_sigurado_dito
+        type: listen
+        answer_tl: Hindi ako sigurado dito
+        extra_words:
+          - alam
+          - bukas
+      - audio: ewan_ko
+        audio_text: Ewan ko.
+        type: choice
+        prompt: Compared with 'Hindi ko alam', 'Ewan ko' can sound...
+        answer: curt, depending on your tone
+        distractors:
+          - more formal, fit for a letter
+          - more certain about the answer
+          - more polite to a stranger
+  - id: hesitating-and-thinking-aloud-6-review-03
+    title: Saan na nga ba ako - Active recall
+    xp: 10
+    exercises:
+      - audio: teka_ano_nga_ulit_ah_oo_sa_biyernes
+        audio_text: Teka... ano nga ulit... ah oo, sa Biyernes.
+        type: choice
+        prompt: You need a second before answering a date question. Which sounds natural?
+        answer: Teka... ano nga ulit... ah oo, sa Biyernes.
+        distractors:
+          - Sa Biyernes teka ano nga ulit.
+          - Ano nga ulit ah oo teka.
+          - Ah oo sa Biyernes teka.
+      - type: match
+        pairs:
+          - tl: ah oo nga pala
+            en: oh right
+          - tl: saan na nga ba ako
+            en: where was I
+          - tl: balikan natin
+            en: let us go back to it
+          - tl: iyon nga pala ang sinasabi ko
+            en: that is what I was saying
+      - audio: saan_na_nga_ba_ako_ah_oo
+        type: translate
+        prompt_tl: Saan na nga ba ako, ah oo, sa parte ng bayad.
+        answer_en: Where was I, oh right, the part about the payment.
+        accept:
+          - Where was I again, ah yes, the part about the payment
+        extra_words:
+          - nothing
+          - cheaper
+          - tomorrow
+      - audio: ah_oo_nga_pala_may_dala_akong_pagkain
+        type: fill_blank
+        sentence: Ah ___ nga pala, may dala akong pagkain para sa inyo.
+        translation: Oh right, I brought food for you.
+        answer: oo
+        options:
+          - oo
+          - hindi
+          - siya
+      - type: translate
+        prompt_en: Let's go back to what you said earlier.
+        answer_tl: Balikan natin ang sinabi mo kanina.
+        extra_words:
+          - bukas
+          - kalimutan
+          - siya
+      - audio: saan_na_nga_ba_tayo
+        type: listen
+        answer_tl: Saan na nga ba tayo
+        extra_words:
+          - sino
+          - bukas
+      - audio: saan_na_nga_ba_ako
+        audio_text: Saan na nga ba ako?
+        type: choice
+        prompt: Which line admits you lost your thread and picks it back up?
+        answer: Saan na nga ba ako?
+        distractors:
+          - Tapos na ako.
+          - Ikaw na ang magsalita.
+          - Wala na akong sasabihin.
+      - audio: iyon_nga_pala_ang_sinasabi_ko_kanina
+        type: fill_blank
+        sentence: ___ nga pala ang sinasabi ko kanina, tuloy ang biyahe.
+        translation: That's what I was saying earlier, the trip is on.
+        answer: Iyon
+        options:
+          - Iyon
+          - Sino
+          - Saan
+  - id: hesitating-and-thinking-aloud-1-review-03
+    title: Yung ano - Active recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ ko maalala ang pangalan ng kalye.
+        translation: I can't remember the name of the street.
+        answer: Hindi
+        options:
+          - Hindi
+          - Wala
+          - Ayaw
+      - type: translate
+        prompt_en: What's it called again?
+        answer_tl: Ano nga ulit ang tawag doon?
+        extra_words:
+          - saan
+          - bukas
+          - hindi
+      - audio: hindi_ko_maalala_ang_tawag_doon
+        type: listen
+        answer_tl: Hindi ko maalala ang tawag doon
+        extra_words:
+          - pangalan
+          - saglit
+      - audio: nasa_ano_nasa_lamesa
+        audio_text: Nasa ano... nasa lamesa.
+        type: choice
+        prompt: In 'Nasa ano... nasa lamesa', the word 'ano' is...
+        answer: a placeholder while the speaker finds the word
+        distractors:
+          - a real question the speaker is asking
+          - a polite particle like po or ho
+          - the actual name of the object on the table
+      - audio: basta_yung_malaking_bag_na_dala_niya
+        type: fill_blank
+        sentence: ___ yung malaking bag na dala niya kahapon.
+        translation: You know the one, that big bag she had with her yesterday.
+        answer: Basta
+        options:
+          - Basta
+          - Dahil
+          - Kaya
+      - type: match
+        pairs:
+          - tl: ano
+            en: um (placeholder word)
+          - tl: teka
+            en: hold on
+          - tl: basta
+            en: you know the one
+          - tl: hindi ko maalala ang tawag
+            en: I cannot remember what it is called
+      - audio: pahingi_nga_ng_ano_yung_pandikit
+        audio_text: Pahingi nga ng ano... yung pandikit.
+        type: choice
+        prompt: You can't retrieve the word for glue. Which is how a Tagalog speaker actually stalls?
+        answer: Pahingi nga ng ano... yung pandikit.
+        distractors:
+          - Pahingi nga ng pandikit na ano.
+          - Ano pahingi nga ng pandikit.
+          - Pahingi nga ano ng pandikit.
+      - audio: nakalimutan_ko_ang_tawag_doon
+        type: translate
+        prompt_tl: Nakalimutan ko ang tawag doon, basta yung ginagamit sa paggupit.
+        answer_en: I forgot what it's called, you know, the thing used for cutting.
+        accept:
+          - I forgot the word for it, anyway it is the thing used for cutting
+        extra_words:
+          - remembered
+          - cheaper
+          - tomorrow
+  - id: hesitating-and-thinking-aloud-2-review-03
+    title: Teka sandali lang - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Don't rush me, I'm still thinking.
+        answer_tl: Huwag mo akong madaliin, nag-iisip pa ako.
+        extra_words:
+          - tulungan
+          - bukas
+          - siya
+      - audio: saglit_lang_po_at_titingnan_ko
+        type: listen
+        answer_tl: Saglit lang po at titingnan ko
+        extra_words:
+          - bukas
+          - hindi
+      - audio: teka_lang_muna
+        audio_text: Teka lang muna.
+        type: choice
+        prompt: Compared with 'Sandali lang po', 'Teka' is...
+        answer: more casual, for friends and family
+        distractors:
+          - more formal
+          - only used on the phone
+          - a way to say goodbye
+      - audio: huwag_mo_muna_akong_madaliin
+        type: fill_blank
+        sentence: Huwag mo muna akong ___, hindi pa ako tapos mag-isip.
+        translation: Don't rush me yet, I'm not done thinking.
+        answer: madaliin
+        options:
+          - madaliin
+          - tawagan
+          - tulungan
+      - type: match
+        pairs:
+          - tl: teka
+            en: hold on (casual)
+          - tl: sandali lang
+            en: just a second
+          - tl: saglit lang po
+            en: just a moment (polite)
+          - tl: huwag mo akong madaliin
+            en: do not rush me
+      - audio: sandali_lang_po_iisipin_ko_lang
+        audio_text: Sandali lang po, iisipin ko lang.
+        type: choice
+        prompt: A customer asks you something you need a beat for. Which is best?
+        answer: Sandali lang po, iisipin ko lang.
+        distractors:
+          - Teka nga!
+          - Huwag kayong maingay.
+          - Ayoko pong sumagot.
+      - audio: teka_isipin_ko_muna
+        type: translate
+        prompt_tl: Teka, isipin ko muna kung kaya ko ba iyon.
+        answer_en: Hold on, let me think first about whether I can do that.
+        accept:
+          - Wait, let me first think about whether I can manage that
+        extra_words:
+          - answer
+          - cheaper
+          - tomorrow
+      - type: fill_blank
+        sentence: ___ lang po, kukunin ko lang ang listahan.
+        translation: Just a moment, I'll get the list.
+        answer: Sandali
+        options:
+          - Sandali
+          - Bukas
+          - Tapos

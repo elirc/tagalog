@@ -1,0 +1,603 @@
+# Generated from 203-bank-post.yaml. Review pass 7 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: bank-post-review-07
+title: Bank & post office - Review 7
+section: out-and-about
+description: "Review bank & post office. Recommended interval: six weeks later."
+tip: Answer from memory before using choices or hints. This interleaved practice pass changes the exercise
+  order between reviews.
+lessons:
+  - id: bank-post-6-review-07
+    title: Money talk - Interleaved practice
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I will pay you next week.
+        answer_tl: Babayaran kita sa isang linggo.
+        extra_words:
+          - ngayon
+          - utang
+          - hindi
+      - audio: kulang_ang_pera_ko
+        type: listen
+        answer_tl: Kulang ang pera ko
+        accept:
+          - Kulang ang pera ko.
+        extra_words:
+          - sobra
+          - bayad
+      - audio: sahod_na_bukas
+        audio_text: Sahod na bukas!
+        type: choice
+        prompt: "'Sahod na bukas!' means..."
+        answer: Payday is tomorrow!
+        distractors:
+          - I got fired tomorrow
+          - The bill is due tomorrow
+          - Work starts tomorrow
+      - type: fill_blank
+        sentence: Magkano ang ___ ko sa iyo?
+        translation: How much is my debt to you?
+        answer: utang
+        options:
+          - utang
+          - ipon
+          - sahod
+      - audio: naipon_ko_na_ang_pera
+        audio_text: Naipon ko na ang pera.
+        type: choice
+        prompt: "'Naipon ko na ang pera' means..."
+        answer: I have saved up the money
+        distractors:
+          - I spent the money
+          - I lost the money
+          - I borrowed the money
+      - type: match
+        pairs:
+          - tl: ipon
+            en: savings
+          - tl: utang
+            en: debt
+          - tl: bayad
+            en: payment
+      - audio: may_utang_pa_ako_sa_kapatid_ko
+        type: translate
+        prompt_tl: May utang pa ako sa kapatid ko.
+        answer_en: I still owe my sibling money.
+        accept:
+          - I still have a debt to my sibling
+        extra_words:
+          - paid
+          - none
+          - tomorrow
+      - type: fill_blank
+        sentence: Nag-___ ako para sa bagong telepono.
+        translation: I saved up for a new phone.
+        answer: ipon
+        options:
+          - ipon
+          - utang
+          - laro
+  - id: bank-post-5-review-07
+    title: Forms and IDs - Interleaved practice
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Pakipirma po dito sa ___ na linya.
+        translation: Please sign here on the last line.
+        answer: huling
+        options:
+          - huling
+          - unang
+          - malaking
+      - type: translate
+        prompt_en: I forgot my ID at home.
+        answer_tl: Nakalimutan ko ang ID ko sa bahay.
+        extra_words:
+          - nawala
+          - opisina
+          - bukas
+      - audio: pakipirma_po_dito
+        type: listen
+        answer_tl: Pakipirma po dito
+        accept:
+          - Pakipirma po dito.
+        extra_words:
+          - doon
+          - salamat
+      - audio: photocopy_po_ng_id_ninyo
+        audio_text: Photocopy po ng ID ninyo.
+        type: choice
+        prompt: "'Photocopy po ng ID ninyo' means the clerk wants..."
+        answer: A photocopy of your ID
+        distractors:
+          - Your original ID to keep
+          - A photo of you
+          - Your signature only
+      - type: fill_blank
+        sentence: Wala pa akong ___ sa pormularyo.
+        translation: I haven't signed the form yet.
+        answer: pirma
+        options:
+          - pirma
+          - pera
+          - sulat
+        grading:
+          ng_nang: true
+      - type: match
+        pairs:
+          - tl: pormularyo
+            en: form
+          - tl: pirma
+            en: signature
+          - tl: ID
+            en: ID
+      - audio: punan_po_ninyo_ang_pormularyo
+        audio_text: Punan po ninyo ang pormularyo.
+        type: choice
+        prompt: "'Punan po ninyo ang pormularyo' asks you to..."
+        answer: Fill out the form
+        distractors:
+          - Sign the form
+          - Return the form
+          - Photocopy the form
+      - audio: kailangan_po_ng_dalawang_valid_id
+        type: translate
+        prompt_tl: Kailangan po ng dalawang valid ID.
+        answer_en: Two valid IDs are required.
+        accept:
+          - You need two valid IDs
+        extra_words:
+          - one
+          - passport
+          - later
+        grading:
+          ng_nang: true
+  - id: bank-post-4-review-07
+    title: The post office - Interleaved practice
+    xp: 10
+    exercises:
+      - audio: magpapadala_po_ako_ng_pakete_sa_cebu
+        type: translate
+        prompt_tl: Magpapadala po ako ng pakete sa Cebu.
+        answer_en: I would like to send a parcel to Cebu.
+        accept:
+          - I'm sending a package to Cebu
+        extra_words:
+          - received
+          - letter
+          - tomorrow
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Magkano po ang ___ para sa Amerika?
+        translation: How much is the stamp for America?
+        answer: selyo
+        options:
+          - selyo
+          - sulat
+          - sobre
+      - type: translate
+        prompt_en: I wrote a letter to my grandmother.
+        answer_tl: Sumulat ako ng sulat sa lola ko.
+        extra_words:
+          - pakete
+          - bumili
+          - bukas
+        grading:
+          ng_nang: true
+      - audio: nasaan_ang_post_office
+        type: listen
+        answer_tl: Nasaan ang post office
+        accept:
+          - Nasaan ang post office?
+        extra_words:
+          - bangko
+          - kailan
+      - audio: ilang_araw_bago_dumating_sa_davao
+        audio_text: Ilang araw bago dumating sa Davao?
+        type: choice
+        prompt: "'Ilang araw bago dumating sa Davao?' asks about..."
+        answer: The delivery time
+        distractors:
+          - The price
+          - The address
+          - The size of the box
+      - type: fill_blank
+        sentence: Isulat mo ang ___ sa sobre.
+        translation: Write the address on the envelope.
+        answer: adres
+        options:
+          - adres
+          - presyo
+          - pangalan
+      - audio: tanggapan_ng_koreo
+        audio_text: Tanggapan ng koreo
+        type: choice
+        prompt: "'Post office' in formal Tagalog is..."
+        answer: Tanggapan ng koreo
+        distractors:
+          - Tanggapan ng pulis
+          - Tanggapan ng doktor
+          - Tanggapan ng guro
+      - type: match
+        pairs:
+          - tl: sulat
+            en: letter
+          - tl: selyo
+            en: stamp
+          - tl: pakete
+            en: parcel
+  - id: bank-post-3-review-07
+    title: Sending money - Interleaved practice
+    xp: 10
+    exercises:
+      - audio: magpapadala_ako_ng_pera_sa_nanay_ko
+        audio_text: Magpapadala ako ng pera sa nanay ko.
+        type: choice
+        prompt: "'Magpapadala ako ng pera sa nanay ko' means..."
+        answer: I'm going to send money to my mother
+        distractors:
+          - My mother sent me money
+          - I borrowed money from my mother
+          - I owe my mother money
+      - audio: dumating_na_ang_padala_mula_sa_dubai
+        type: translate
+        prompt_tl: Dumating na ang padala mula sa Dubai.
+        answer_en: The remittance from Dubai has arrived.
+        accept:
+          - The money sent from Dubai arrived
+        extra_words:
+          - leaves
+          - tomorrow
+          - Manila
+      - type: fill_blank
+        sentence: ___ ako ng limang libo kahapon.
+        translation: I sent five thousand yesterday.
+        answer: Nagpadala
+        options:
+          - Nagpadala
+          - Tumanggap
+          - Bumili
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: I received the money this morning.
+        answer_tl: Natanggap ko ang pera kaninang umaga.
+        extra_words:
+          - bukas
+          - nagpadala
+          - wala
+      - audio: nagpadala_ako_ng_pera
+        type: listen
+        answer_tl: Nagpadala ako ng pera
+        accept:
+          - Nagpadala ako ng pera.
+        extra_words:
+          - tumanggap
+          - bukas
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: "'Balikbayan box' is..."
+        answer: A big box of goods shipped home from abroad
+        distractors:
+          - A savings account
+          - A plane ticket
+          - A post office branch
+      - type: fill_blank
+        sentence: Ilang araw bago ___ ang padala?
+        translation: How many days before the remittance arrives?
+        answer: dumating
+        options:
+          - dumating
+          - umalis
+          - matulog
+      - type: match
+        pairs:
+          - tl: padala
+            en: remittance / something sent
+          - tl: magpadala
+            en: to send something
+          - tl: tumanggap
+            en: to receive
+  - id: bank-post-2-review-07
+    title: Using an ATM - Interleaved practice
+    xp: 10
+    exercises:
+      - audio: mag_wi_withdraw_ako_sa_atm
+        audio_text: Mag-wi-withdraw ako sa ATM.
+        type: choice
+        prompt: "'Mag-wi-withdraw ako sa ATM' means..."
+        answer: I'm going to withdraw at the ATM
+        distractors:
+          - I'm depositing at the ATM
+          - The ATM is broken
+          - I lost my card
+      - type: match
+        pairs:
+          - tl: kard
+            en: card
+          - tl: PIN
+            en: PIN
+          - tl: pera
+            en: money
+      - audio: sira_ang_atm_sa_kanto
+        type: translate
+        prompt_tl: Sira ang ATM sa kanto.
+        answer_en: The ATM at the corner is broken.
+        accept:
+          - The corner ATM is broken
+          - The ATM on the corner is out of order
+        extra_words:
+          - new
+          - bank
+          - open
+      - type: fill_blank
+        sentence: Nakalimutan ko ang ___ ko.
+        translation: I forgot my PIN.
+        answer: PIN
+        options:
+          - PIN
+          - pera
+          - pangalan
+      - type: translate
+        prompt_en: The ATM has no cash.
+        answer_tl: Walang pera ang ATM.
+        extra_words:
+          - marami
+          - bangko
+          - kard
+        grading:
+          ng_nang: true
+      - audio: walang_pera_ang_atm
+        type: listen
+        answer_tl: Walang pera ang ATM
+        accept:
+          - Walang pera ang ATM.
+        extra_words:
+          - marami
+          - bangko
+        grading:
+          ng_nang: true
+      - audio: nalunok_ng_makina_ang_kard_ko
+        audio_text: Nalunok ng makina ang kard ko.
+        type: choice
+        prompt: "'Nalunok ng makina ang kard ko' means..."
+        answer: The machine swallowed my card
+        distractors:
+          - I dropped my card
+          - The machine rejected my PIN
+          - I got my card back
+      - type: fill_blank
+        sentence: May ___ ang bawat withdraw sa ibang bangko.
+        translation: Every withdrawal at another bank has a fee.
+        answer: bayad
+        options:
+          - bayad
+          - tulong
+          - tubig
+  - id: bank-post-1-review-07
+    title: At the bank - Interleaved practice
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Kausapin mo ang ___ sa window tatlo.
+        translation: Talk to the teller at window three.
+        answer: teller
+        options:
+          - teller
+          - guard
+          - drayber
+      - type: match
+        pairs:
+          - tl: bangko
+            en: bank
+          - tl: teller
+            en: teller
+          - tl: account
+            en: account
+      - audio: magbubukas_po_ako_ng_account
+        audio_text: Magbubukas po ako ng account.
+        type: choice
+        prompt: "'Magbubukas po ako ng account' means..."
+        answer: I would like to open an account
+        distractors:
+          - I want to close my account
+          - I am opening the door
+          - I lost my account
+      - audio: nasa_bangko_ako_ngayon
+        type: translate
+        prompt_tl: Nasa bangko ako ngayon.
+        answer_en: I am at the bank right now.
+        accept:
+          - I'm at the bank now
+        extra_words:
+          - market
+          - tomorrow
+          - going
+      - type: fill_blank
+        sentence: Ilang ___ po ang deposito ninyo?
+        translation: How much is your deposit? (how many pesos)
+        answer: piso
+        options:
+          - piso
+          - taon
+          - oras
+      - type: translate
+        prompt_en: The bank opens at nine.
+        answer_tl: Bumubukas ang bangko nang alas-nuwebe.
+        extra_words:
+          - sarado
+          - hapon
+          - tindahan
+        grading:
+          ng_nang: true
+      - audio: nasa_bangko_po_ako
+        type: listen
+        answer_tl: Nasa bangko po ako
+        accept:
+          - Nasa bangko po ako.
+        extra_words:
+          - tindahan
+          - siya
+      - audio: sarado_ang_bangko_tuwing_linggo
+        audio_text: Sarado ang bangko tuwing Linggo.
+        type: choice
+        prompt: "'Sarado ang bangko tuwing Linggo' means..."
+        answer: The bank is closed on Sundays
+        distractors:
+          - The bank opens on Sundays
+          - The bank is busy on Sundays
+          - The bank moved
+  - id: bank-post-8-review-07
+    title: Getting it done - Interleaved practice
+    xp: 15
+    exercises:
+      - audio: balik_na_lang_po_kayo_bukas
+        audio_text: Balik na lang po kayo bukas.
+        type: choice
+        prompt: The teller says 'Balik na lang po kayo bukas.' You should...
+        answer: Come back tomorrow
+        distractors:
+          - Wait a little longer
+          - Try another window
+          - Pay online now
+      - type: translate
+        prompt_tl: Tapos na po ang transaksyon ninyo.
+        answer_en: Your transaction is finished.
+        accept:
+          - Your transaction is done
+        extra_words:
+          - starting
+          - tomorrow
+          - money
+        grading:
+          ng_nang: true
+      - audio: ang_haba_ng_pila_sa_bangko
+        audio_text: Ang haba ng pila sa bangko.
+        type: choice
+        prompt: "'Ang haba ng pila sa bangko' means..."
+        answer: The queue at the bank is long
+        distractors:
+          - The bank is closed
+          - The bank is far
+          - The queue is short
+      - type: match
+        pairs:
+          - tl: pila
+            en: queue
+          - tl: numero
+            en: number
+          - tl: bintanilya
+            en: teller window
+      - audio: kumuha_ka_muna_ng_numero_sa_guard
+        type: translate
+        prompt_tl: Kumuha ka muna ng numero sa guard.
+        answer_en: Get a number from the guard first.
+        accept:
+          - First get a number from the guard
+        extra_words:
+          - later
+          - teller
+          - money
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Dalawang oras akong nakapila sa ___.
+        translation: I queued for two hours at the bank.
+        answer: bangko
+        options:
+          - bangko
+          - bahay
+          - palengke
+      - type: translate
+        prompt_en: Is there an online option?
+        answer_tl: May online option po ba?
+        extra_words:
+          - wala
+          - bukas
+          - pila
+      - audio: kanina_pa_ako_nakapila
+        type: listen
+        answer_tl: Kanina pa ako nakapila
+        accept:
+          - Kanina pa ako nakapila.
+        extra_words:
+          - bukas
+          - umalis
+  - id: bank-post-7-review-07
+    title: Bills and payments - Interleaved practice
+    xp: 10
+    exercises:
+      - audio: pakibigay_po_ng_resibo
+        type: listen
+        answer_tl: Pakibigay po ng resibo
+        accept:
+          - Pakibigay po ng resibo.
+        extra_words:
+          - pera
+          - salamat
+        grading:
+          ng_nang: true
+      - audio: overdue_na_po_ang_bayarin_ninyo
+        audio_text: Overdue na po ang bayarin ninyo.
+        type: choice
+        prompt: "'Overdue na po ang bayarin ninyo' means..."
+        answer: Your bill is past due
+        distractors:
+          - Your bill is paid
+          - Your bill is small
+          - Your bill is coming
+      - type: fill_blank
+        sentence: Itago mo ang ___ bilang patunay.
+        translation: Keep the receipt as proof.
+        answer: resibo
+        options:
+          - resibo
+          - pera
+          - sulat
+      - type: match
+        pairs:
+          - tl: bayarin
+            en: bill
+          - tl: resibo
+            en: receipt
+          - tl: hulog
+            en: instalment
+      - audio: nagbayad_na_ako_ng_kuryente
+        audio_text: Nagbayad na ako ng kuryente.
+        type: choice
+        prompt: "'Nagbayad na ako ng kuryente' means..."
+        answer: I already paid the electricity bill
+        distractors:
+          - I turned on the electricity
+          - The power is out
+          - I owe for the electricity
+      - audio: nawala_ko_ang_resibo_ko
+        type: translate
+        prompt_tl: Nawala ko ang resibo ko.
+        answer_en: I lost my receipt.
+        accept:
+          - I've lost my receipt
+        extra_words:
+          - found
+          - wallet
+          - paid
+      - type: fill_blank
+        sentence: Deadline ng ___ sa Biyernes.
+        translation: The bill's deadline is on Friday.
+        answer: bayarin
+        options:
+          - bayarin
+          - resibo
+          - sahod
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: Can I pay in instalments?
+        answer_tl: Pwede po bang hulugan?
+        extra_words:
+          - bayaran
+          - hindi
+          - bukas

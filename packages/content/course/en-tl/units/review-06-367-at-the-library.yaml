@@ -1,0 +1,413 @@
+# Generated from 367-at-the-library.yaml. Review pass 6 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: at-the-library-review-06
+title: At the library - Review 6
+section: people-and-work
+description: "Review at the library. Recommended interval: one month later."
+tip: Answer from memory before using choices or hints. This durable recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: at-the-library-6-review-06
+    title: At the counter - Durable recall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: listahan
+            en: list
+          - tl: petsa
+            en: date
+          - tl: pirma
+            en: signature
+          - tl: resibo
+            en: receipt
+      - type: translate
+        prompt_tl: Pakisulat po ang pangalan ninyo sa listahan.
+        answer_en: Please write your name on the list.
+        extra_words:
+          - erase
+          - book
+          - tomorrow
+      - audio: manghihiram_po_sana_ako_ng_aklat
+        audio_text: Manghihiram po sana ako ng aklat.
+        type: choice
+        prompt: "Staff: 'Ano po ang maitutulong ko?' Best reply..."
+        answer: Manghihiram po sana ako ng aklat sa kasaysayan
+        distractors:
+          - Wala po akong sasabihin
+          - Bawal po ang aklat
+          - Tapos na po ang klase ko
+      - type: translate
+        prompt_tl: Salamat po, isasauli ko ito sa Biyernes.
+        answer_en: Thank you, I'll return this on Friday.
+        extra_words:
+          - borrow
+          - Monday
+          - fine
+      - audio: handa_po_akong_magbayad
+        audio_text: Handa po akong magbayad.
+        type: choice
+        prompt: Which apologizes for a lost book responsibly?
+        answer: Pasensiya po, nawala ko, handa po akong magbayad
+        distractors:
+          - Hindi ko po kasalanan
+          - Wala po akong hiniram
+          - Bukas na lang po ulit
+      - type: translate
+        prompt_en: I lost the book I borrowed.
+        answer_tl: Nawala ang aklat na hiniram ko.
+        extra_words:
+          - isauli
+          - multa
+          - bukas
+      - audio: pakisulat_po_ang_pangalan_ninyo
+        type: listen
+        answer_tl: Pakisulat po ang pangalan ninyo
+        extra_words:
+          - pirma
+          - bukas
+      - type: fill_blank
+        sentence: Isulat po ninyo ang ___ ng paghiram.
+        translation: Please write the date of borrowing.
+        answer: petsa
+        options:
+          - petsa
+          - pirma
+          - listahan
+  - id: at-the-library-1-review-06
+    title: Library words - Durable recall
+    xp: 10
+    exercises:
+      - audio: nasa_aklatan_ako_ngayon
+        type: listen
+        answer_tl: Nasa aklatan ako ngayon
+        extra_words:
+          - bahay
+          - bukas
+      - type: fill_blank
+        sentence: Nasa ikatlong ___ ang mga diksiyonaryo.
+        translation: The dictionaries are on the third shelf.
+        answer: istante
+        options:
+          - istante
+          - mesa
+          - aklat
+      - type: translate
+        prompt_tl: Nasa aklatan ako ngayon.
+        answer_en: I'm at the library now.
+        extra_words:
+          - was
+          - school
+          - tomorrow
+      - audio: istante
+        audio_text: Istante.
+        type: choice
+        prompt: "'Istante' means..."
+        answer: Shelf
+        distractors:
+          - Stand
+          - Desk
+          - Stairs
+      - audio: aklatan
+        audio_text: Aklatan.
+        type: choice
+        prompt: "'Aklatan' means..."
+        answer: Library
+        distractors:
+          - Bookstore
+          - Classroom
+          - Museum
+      - type: match
+        pairs:
+          - tl: aklatan
+            en: library
+          - tl: aklat
+            en: book
+          - tl: istante
+            en: shelf
+          - tl: mesa
+            en: table
+      - type: translate
+        prompt_en: The library is quiet.
+        answer_tl: Tahimik ang aklatan.
+        extra_words:
+          - maingay
+          - aklat
+          - bukas
+      - audio: aklat
+        audio_text: Aklat.
+        type: choice
+        prompt: "'Aklat' means..."
+        answer: Book
+        distractors:
+          - Notebook
+          - Newspaper
+          - Folder
+  - id: at-the-library-2-review-06
+    title: Borrowing - Durable recall
+    xp: 10
+    exercises:
+      - audio: puwede_po_bang_i_extend
+        audio_text: Puwede po bang i-extend?
+        type: choice
+        prompt: Which asks to extend a loan?
+        answer: Puwede po bang i-extend ang hiniram kong aklat?
+        distractors:
+          - Puwede po bang bilhin ang aklat?
+          - Bawal po ba ang aklatan?
+          - Sino po ang may-ari nito?
+      - audio: puwede_po_bang_manghiram
+        type: listen
+        answer_tl: Puwede po bang manghiram
+        extra_words:
+          - isauli
+          - bukas
+      - type: translate
+        prompt_en: When is the due date?
+        answer_tl: Kailan ang takdang araw?
+        extra_words:
+          - saan
+          - aklat
+          - sila
+      - type: fill_blank
+        sentence: Kailangan po ng ___ bago manghiram.
+        translation: An ID is needed before borrowing.
+        answer: ID
+        options:
+          - ID
+          - aklat
+          - mesa
+      - type: translate
+        prompt_tl: Puwede po bang manghiram ng dalawang aklat?
+        answer_en: May I borrow two books?
+        extra_words:
+          - three
+          - return
+          - teacher
+      - audio: isasauli_ko_bukas
+        audio_text: Isasauli ko bukas.
+        type: choice
+        prompt: "'Isasauli ko bukas' means..."
+        answer: I'll return it tomorrow
+        distractors:
+          - I'll borrow it tomorrow
+          - I lost it yesterday
+          - I'll buy it tomorrow
+      - type: match
+        pairs:
+          - tl: manghiram
+            en: to borrow
+          - tl: isauli
+            en: to return
+          - tl: ID
+            en: identification card
+          - tl: takdang araw
+            en: due date
+      - type: translate
+        prompt_tl: May multa kapag huli ang pagsasauli.
+        answer_en: There's a fine if you return it late.
+        extra_words:
+          - early
+          - book
+          - teacher
+  - id: at-the-library-3-review-06
+    title: Finding things - Durable recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Nasa ikalawang palapag ang mga lumang pahayagan.
+        answer_en: The old newspapers are on the second floor.
+        extra_words:
+          - first
+          - books
+          - shelf
+      - audio: tungkol_po_sa_kasaysayan_ng_pilipinas
+        audio_text: Tungkol po sa kasaysayan ng Pilipinas.
+        type: choice
+        prompt: "Librarian: 'Anong paksa po ang kailangan ninyo?' Best reply..."
+        answer: Tungkol po sa kasaysayan ng Pilipinas
+        distractors:
+          - Wala po akong ID
+          - Bukas po ako babalik
+          - Bawal po ang ingay
+      - audio: hinahanap_ko_ang_aklat_na_ito
+        type: listen
+        answer_tl: Hinahanap ko ang aklat na ito
+        extra_words:
+          - nakita
+          - bukas
+      - type: translate
+        prompt_en: It's not in the catalog.
+        answer_tl: Wala ito sa katalogo.
+        extra_words:
+          - nasa
+          - aklat
+          - bukas
+      - type: fill_blank
+        sentence: Ano po ang ___ ng aklat na hinahanap ninyo?
+        translation: What is the title of the book you're looking for?
+        answer: pamagat
+        options:
+          - pamagat
+          - may-akda
+          - istante
+      - type: translate
+        prompt_tl: Hinahanap ko ang aklat ni Rizal.
+        answer_en: I'm looking for Rizal's book.
+        extra_words:
+          - found
+          - shelf
+          - tomorrow
+      - audio: may_akda
+        audio_text: May-akda.
+        type: choice
+        prompt: "'May-akda' means..."
+        answer: Author
+        distractors:
+          - Title
+          - Publisher
+          - Reader
+      - type: match
+        pairs:
+          - tl: hanapin
+            en: to look for
+          - tl: katalogo
+            en: catalog
+          - tl: pamagat
+            en: title
+          - tl: may-akda
+            en: author
+  - id: at-the-library-4-review-06
+    title: Quiet rules - Durable recall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: manahimik
+            en: to be quiet
+          - tl: bulong
+            en: whisper
+          - tl: bawal kumain
+            en: no eating
+          - tl: silid-basahan
+            en: reading room
+      - type: translate
+        prompt_tl: Maingay sa labas pero tahimik dito sa loob.
+        answer_en: It's noisy outside but quiet here inside.
+        extra_words:
+          - dark
+          - library
+          - tomorrow
+      - audio: puwede_po_bang_magpareserba_ng_study_room
+        audio_text: Puwede po bang magpareserba ng study room?
+        type: choice
+        prompt: Which reserves a study room?
+        answer: Puwede po bang magpareserba ng study room mamayang hapon?
+        distractors:
+          - Puwede po bang kumain dito?
+          - Magkano po ang aklat?
+          - Sino po ang may-akda?
+      - audio: manahimik_po_kayo
+        type: listen
+        answer_tl: Manahimik po kayo
+        extra_words:
+          - bulong
+          - bukas
+      - type: translate
+        prompt_en: Please be quiet.
+        answer_tl: Manahimik po kayo.
+        extra_words:
+          - magsalita
+          - bawal
+          - bukas
+      - type: fill_blank
+        sentence: Pakisara po ang inyong ___ habang nasa aklatan.
+        translation: Please silence your phone while in the library.
+        answer: telepono
+        options:
+          - telepono
+          - aklat
+          - mesa
+      - type: translate
+        prompt_tl: Bulong lang kayo kapag nag-uusap.
+        answer_en: Only whisper when you talk.
+        extra_words:
+          - shout
+          - read
+          - tomorrow
+      - audio: bawal_kumain_sa_loob
+        audio_text: Bawal kumain sa loob.
+        type: choice
+        prompt: "'Bawal kumain sa loob' means..."
+        answer: Eating is not allowed inside
+        distractors:
+          - Food is sold inside
+          - Eat before entering
+          - Eating is allowed inside
+  - id: at-the-library-5-review-06
+    title: Mixed practice - Durable recall
+    xp: 10
+    exercises:
+      - audio: magsaliksik
+        audio_text: Magsaliksik.
+        type: choice
+        prompt: "'Magsaliksik' means..."
+        answer: To do research
+        distractors:
+          - To borrow
+          - To photocopy
+          - To whisper
+      - type: match
+        pairs:
+          - tl: mag-aral
+            en: to study
+          - tl: magsaliksik
+            en: to do research
+          - tl: kopyahin
+            en: to photocopy
+          - tl: multa
+            en: fine
+      - type: translate
+        prompt_tl: Sarado ang aklatan tuwing Linggo.
+        answer_en: The library is closed on Sundays.
+        extra_words:
+          - open
+          - Monday
+          - book
+      - audio: buong_hapon_akong_nag_aral
+        audio_text: Buong hapon akong nag-aral.
+        type: choice
+        prompt: Which describes a good library day?
+        answer: Buong hapon akong nag-aral at natapos ko ang unang kabanata
+        distractors:
+          - Wala akong ginawa buong araw
+          - Sarado ang aklatan kahapon
+          - Nawala ang ID ko
+      - audio: nagsasaliksik_ako_ngayon
+        type: listen
+        answer_tl: Nagsasaliksik ako ngayon
+        extra_words:
+          - natutulog
+          - bukas
+      - type: translate
+        prompt_en: Where can I photocopy this?
+        answer_tl: Saan ko ito puwedeng kopyahin?
+        extra_words:
+          - kailan
+          - aklat
+          - sila
+      - type: fill_blank
+        sentence: Limang piso ang ___ kada araw na huli.
+        translation: The fine is five pesos per day late.
+        answer: multa
+        options:
+          - multa
+          - bayad
+          - aklat
+      - type: translate
+        prompt_tl: Nagsasaliksik ako para sa papel ko.
+        answer_en: I'm doing research for my paper.
+        extra_words:
+          - reading
+          - exam
+          - tomorrow

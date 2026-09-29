@@ -1,0 +1,271 @@
+id: adjective-affixes
+title: Adjectives beyond ma-
+section: grammar-core
+description: Describe what someone is prone to with -in and ma- -in, habits with pala-, dispositions with mapag-, and leanings with maka-.
+tip: >-
+  Not every describing word uses ma-. A root plus "-in" often says the person
+  gets something easily: lagnat gives "lagnatin" (prone to fever), antok gives
+  "antukin" (gets sleepy easily). The related ma- -in shape works the same way:
+  "mahiyain" (shy), "malimutin" (forgetful). "Pala-" marks a habit — "palakain"
+  (fond of eating), "palabiro" (fond of joking) — and "mapag-" a disposition,
+  as in "mapagbigay" (generous). "Maka-" says someone leans toward something:
+  "makaluma" (old-fashioned), "makabago" (modern). These are fixed sets rather
+  than affixes you can put on any root, so learn the common words first.
+lessons:
+  - id: adjective-affixes-1
+    title: Prone to it with -in
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: lagnatin, en: prone to fever }
+          - { tl: sakitin, en: sickly }
+          - { tl: antukin, en: gets sleepy easily }
+          - { tl: iyakin, en: cries easily }
+      - type: choice
+        prompt: "'Lagnatin ang bunso namin' means..."
+        answer: Our youngest gets fevers easily
+        distractors: ["Our youngest has a fever now", "Our youngest cries easily", "Our youngest is asleep now"]
+        audio: lagnatin_ang_bunso_namin
+        audio_text: Lagnatin ang bunso namin.
+      - type: translate
+        prompt_tl: Antukin ang kapatid ko tuwing hapon.
+        answer_en: My sibling gets sleepy every afternoon.
+        extra_words: ["morning", "hungry", "cousin"]
+        audio: antukin_ang_kapatid_ko_tuwing_hapon
+      - type: fill_blank
+        sentence: "___ ang bata kaya madalas siyang absent sa klase."
+        translation: "The child is sickly so he is often absent from class."
+        answer: Sakitin
+        options: ["Sakitin", "Masakit", "Sumakit"]
+        hint: '"Masakit" describes a pain, not a person who falls ill often.'
+      - type: translate
+        prompt_en: My youngest sibling cries easily.
+        answer_tl: Iyakin ang bunsong kapatid ko.
+        extra_words: ["lagnatin", "kuya", "malakas"]
+      - type: listen
+        audio: antukin_ang_kapatid_ko_tuwing_hapon
+        answer_tl: Antukin ang kapatid ko tuwing hapon
+        extra_words: ["umaga", "pinsan"]
+      - type: choice
+        prompt: "The ending -in on a root like 'lagnat' says the person..."
+        answer: often gets it
+        distractors: ["has it right now", "never gets it", "is cured of it"]
+      - type: fill_blank
+        sentence: "___ siya kaya laging may dalang panyo."
+        translation: "He catches colds easily so he always carries a handkerchief."
+        answer: Sipunin
+        options: ["Sipunin", "Sipon", "Nasisipon"]
+  - id: adjective-affixes-2
+    title: Tendencies with ma- -in
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: mahiyain, en: shy }
+          - { tl: matakutin, en: easily scared }
+          - { tl: malimutin, en: forgetful }
+          - { tl: masakitin, en: often ill }
+      - type: choice
+        prompt: "'Mahiyain ang anak ko sa mga bisita' means..."
+        answer: My child is shy with visitors
+        distractors: ["My child is rude to visitors", "My child is noisy with visitors", "My child is kind to visitors"]
+        audio: mahiyain_ang_anak_ko_sa_mga_bisita
+        audio_text: Mahiyain ang anak ko sa mga bisita.
+      - type: translate
+        prompt_tl: Malimutin ako kaya nagsusulat ako ng listahan.
+        answer_en: I am forgetful so I write a list.
+        extra_words: ["remember", "book", "never"]
+        audio: malimutin_ako_kaya_nagsusulat_ako_ng_listahan
+      - type: fill_blank
+        sentence: "___ ang aso namin, tumatakbo siya kapag may kulog."
+        translation: "Our dog is easily scared, he runs when there is thunder."
+        answer: Matakutin
+        options: ["Matakutin", "Natakot", "Nakakatakot"]
+      - type: translate
+        prompt_en: My grandmother is often ill but she is still strong.
+        answer_tl: Masakitin ang lola ko pero malakas pa rin siya.
+        extra_words: ["mahiyain", "mahina", "bata"]
+      - type: listen
+        audio: malimutin_ako_kaya_nagsusulat_ako_ng_listahan
+        answer_tl: Malimutin ako kaya nagsusulat ako ng listahan
+        extra_words: ["mahiyain", "libro"]
+      - type: choice
+        prompt: "Which word describes someone who forgets often?"
+        answer: malimutin
+        distractors: ["nalimutan", "kalimutan", "makalimot"]
+      - type: fill_blank
+        sentence: "Mahirap magturo sa ___ na bata dahil hindi siya nagtatanong."
+        translation: "It is hard to teach a shy child because he does not ask."
+        answer: mahiyain
+        options: ["mahiyain", "matakutin", "malimutin"]
+  - id: adjective-affixes-3
+    title: Habits with pala-
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: palakain, en: fond of eating }
+          - { tl: palatanong, en: always asking questions }
+          - { tl: palabiro, en: fond of joking }
+          - { tl: palaaway, en: quarrelsome }
+      - type: choice
+        prompt: "'Palabiro ang tito ko' means..."
+        answer: My uncle loves to joke
+        distractors: ["My uncle loves to eat", "My uncle is always angry", "My uncle asks a lot"]
+        audio: palabiro_ang_tito_ko
+        audio_text: Palabiro ang tito ko.
+      - type: translate
+        prompt_tl: Palatanong ang mga bata sa klase namin.
+        answer_en: The children in our class ask a lot of questions.
+        extra_words: ["teacher", "quiet", "hungry"]
+        audio: palatanong_ang_mga_bata_sa_klase_namin
+      - type: fill_blank
+        sentence: "___ ang bunso kaya laging ubos ang ulam."
+        translation: "The youngest is fond of eating so the dish is always finished."
+        answer: Palakain
+        options: ["Palakain", "Kumakain", "Pakainin"]
+      - type: translate
+        prompt_en: My older brother is fond of joking so we always laugh.
+        answer_tl: Palabiro ang kuya ko kaya lagi kaming tumatawa.
+        extra_words: ["palakain", "umiiyak", "ate"]
+      - type: listen
+        audio: palatanong_ang_mga_bata_sa_klase_namin
+        answer_tl: Palatanong ang mga bata sa klase namin
+        extra_words: ["guro", "tahimik"]
+      - type: choice
+        prompt: "'Pala-' in front of a root says the person..."
+        answer: does it often
+        distractors: ["did it once", "will do it later", "cannot do it"]
+      - type: fill_blank
+        sentence: "___ ang bata kaya madalas siyang pinagsasabihan."
+        translation: "The child is quarrelsome so he is often told off."
+        answer: Palaaway
+        options: ["Palaaway", "Nag-away", "Awayin"]
+  - id: adjective-affixes-4
+    title: Dispositions with mapag-
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: mapagmahal, en: loving }
+          - { tl: mapagbigay, en: generous }
+          - { tl: mapagkumbaba, en: humble }
+          - { tl: mapagmataas, en: haughty }
+      - type: choice
+        prompt: "'Mapagbigay ang kapitbahay namin' means..."
+        answer: Our neighbour is generous
+        distractors: ["Our neighbour is humble", "Our neighbour is quiet", "Our neighbour is strict"]
+        audio: mapagbigay_ang_kapitbahay_namin
+        audio_text: Mapagbigay ang kapitbahay namin.
+      - type: translate
+        prompt_tl: Mapagmahal at mapagbigay ang lola ko.
+        answer_en: My grandmother is loving and generous.
+        extra_words: ["strict", "uncle", "angry"]
+        audio: mapagmahal_at_mapagbigay_ang_lola_ko
+      - type: fill_blank
+        sentence: "___ siya kahit marami na siyang narating."
+        translation: "He is humble even though he has achieved a lot."
+        answer: Mapagkumbaba
+        options: ["Mapagkumbaba", "Mapagmataas", "Mapagbigay"]
+      - type: translate
+        prompt_en: Our teacher is patient and loving.
+        answer_tl: Mapagpasensya at mapagmahal ang guro namin.
+        extra_words: ["mapagbigay", "masungit", "bata"]
+      - type: listen
+        audio: mapagmahal_at_mapagbigay_ang_lola_ko
+        answer_tl: Mapagmahal at mapagbigay ang lola ko
+        extra_words: ["mahigpit", "tito"]
+      - type: choice
+        prompt: "Which word describes someone who shares easily?"
+        answer: mapagbigay
+        distractors: ["mapagmataas", "mapagkumbaba", "mapagmahal"]
+      - type: fill_blank
+        sentence: "Hindi maganda ang ugaling ___ sa kapwa."
+        translation: "A haughty attitude toward others is not good."
+        answer: mapagmataas
+        options: ["mapagmataas", "mapagkumbaba", "mapagmahal"]
+  - id: adjective-affixes-5
+    title: Leanings with maka-
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: makaluma, en: old-fashioned }
+          - { tl: makabago, en: modern }
+          - { tl: makabayan, en: patriotic }
+          - { tl: makatao, en: humane }
+      - type: choice
+        prompt: "'Makaluma ang lolo ko pagdating sa musika' means..."
+        answer: My grandfather is old-fashioned about music
+        distractors: ["My grandfather is modern about music", "My grandfather is strict about music", "My grandfather is famous for music"]
+        audio: makaluma_ang_lolo_ko_pagdating_sa_musika
+        audio_text: Makaluma ang lolo ko pagdating sa musika.
+      - type: translate
+        prompt_tl: Makabago ang disenyo ng bagong gusali.
+        answer_en: The design of the new building is modern.
+        extra_words: ["old", "small", "school"]
+        audio: makabago_ang_disenyo_ng_bagong_gusali
+      - type: fill_blank
+        sentence: "___ ang mga awit na tinutugtog tuwing Araw ng Kalayaan."
+        translation: "The songs played on Independence Day are patriotic."
+        answer: Makabayan
+        options: ["Makabayan", "Makaluma", "Makabago"]
+      - type: translate
+        prompt_en: My parents are old-fashioned about clothes.
+        answer_tl: Makaluma ang mga magulang ko pagdating sa damit.
+        extra_words: ["makabago", "pagkain", "bata"]
+      - type: listen
+        audio: makabago_ang_disenyo_ng_bagong_gusali
+        answer_tl: Makabago ang disenyo ng bagong gusali
+        extra_words: ["luma", "paaralan"]
+      - type: choice
+        prompt: "'Maka-' before a root usually says someone..."
+        answer: leans toward it
+        distractors: ["is against it", "knows nothing of it", "is tired of it"]
+      - type: fill_blank
+        sentence: "Dapat ___ ang bawat desisyon ng pamahalaan."
+        translation: "Every decision of the government should be humane."
+        answer: makatao
+        options: ["makatao", "makaluma", "makabago"]
+  - id: adjective-affixes-6
+    title: Mixed practice
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: iyakin, en: cries easily }
+          - { tl: palakain, en: fond of eating }
+          - { tl: mapagbigay, en: generous }
+          - { tl: makabago, en: modern }
+      - type: choice
+        prompt: "Which word says the person gets sick often?"
+        answer: sakitin
+        distractors: ["masakit", "sumakit", "nasaktan"]
+      - type: translate
+        prompt_tl: Mahiyain ang bunso pero palabiro ang panganay.
+        answer_en: The youngest is shy but the eldest is fond of joking.
+        extra_words: ["generous", "sister", "sad"]
+        audio: mahiyain_ang_bunso_pero_palabiro_ang_panganay
+      - type: fill_blank
+        sentence: "___ ako kaya sinusulat ko ang lahat."
+        translation: "I am forgetful so I write everything down."
+        answer: Malimutin
+        options: ["Malimutin", "Nalimutan", "Makalimot"]
+      - type: translate
+        prompt_en: Our youngest gets fevers easily when the weather is cold.
+        answer_tl: Lagnatin ang bunso namin kapag malamig ang panahon.
+        extra_words: ["sipunin", "mainit", "bata"]
+      - type: listen
+        audio: mahiyain_ang_bunso_pero_palabiro_ang_panganay
+        answer_tl: Mahiyain ang bunso pero palabiro ang panganay
+        extra_words: ["mapagbigay", "ate"]
+      - type: choice
+        prompt: "Which prefix marks a habit like joking or asking?"
+        answer: "pala-"
+        distractors: ["maka-", "mapag-", "naka-"]
+      - type: fill_blank
+        sentence: "___ ang tita ko, lagi siyang may dalang pasalubong."
+        translation: "My aunt is generous, she always brings a gift."
+        answer: Mapagbigay
+        options: ["Mapagbigay", "Mapagmataas", "Makaluma"]

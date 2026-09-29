@@ -1,0 +1,265 @@
+id: inviting-someone
+title: Inviting someone out
+section: foundations
+description: Ask if someone is free, invite them out, agree on a time and place, and say when you cannot come.
+tip: >-
+  "Libre ka ba bukas?" asks if someone is free. "May lakad ako" says you
+  already have somewhere to go. Invitations often use "tayo": "Kumain tayo sa
+  labas.", "Magkita tayo sa mall." To turn one down, "Pasensya na, hindi ako
+  pwede" plus a reason, then "Sa susunod na lang."
+lessons:
+  - id: inviting-someone-1
+    title: Are you free?
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: libre, en: free }
+          - { tl: plano, en: plan }
+          - { tl: abala, en: busy }
+          - { tl: lakad, en: an errand }
+      - type: choice
+        prompt: "'Libre ka ba bukas?' asks..."
+        answer: Are you free tomorrow?
+        distractors: [Are you busy today?, Are you coming tomorrow?, Are you working tomorrow?]
+        audio: libre_ka_ba_bukas
+        audio_text: Libre ka ba bukas?
+      - type: translate
+        prompt_tl: Ano ang plano mo sa Sabado?
+        answer_en: What are your plans on Saturday?
+        extra_words: [Sunday, where]
+      - type: translate
+        prompt_en: I am busy today.
+        answer_tl: Abala ako ngayon.
+        extra_words: [libre, bukas]
+      - type: fill_blank
+        sentence: "___ ka ba sa Linggo?"
+        translation: "Are you free on Sunday?"
+        answer: Libre
+        options: [Libre, Saan, Ilan]
+      - type: listen
+        audio: may_lakad_ako_mamayang_hapon
+        answer_tl: May lakad ako mamayang hapon
+        extra_words: [libre, bukas]
+      - type: choice
+        prompt: "'May lakad ako' means..."
+        answer: I have somewhere to go
+        distractors: [I am going for a walk, I have nothing to do, I am on my way home]
+      - type: choice
+        prompt: "Which question asks about someone's plans?"
+        answer: "Ano ang plano mo?"
+        distractors: ["Sino ang kasama mo?", "Saan ang bahay mo?", "Ilan ang anak mo?"]
+  - id: inviting-someone-2
+    title: Inviting someone
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Tara, kain tayo.", en: "Come on, let us eat." }
+          - { tl: "Sumama ka sa amin.", en: "Come with us." }
+          - { tl: "Gusto mo bang sumama?", en: "Do you want to come along?" }
+          - { tl: "Pumunta tayo sa mall.", en: "Let us go to the mall." }
+      - type: choice
+        prompt: "'Gusto mo bang manood ng sine bukas?' means..."
+        answer: Do you want to watch a movie tomorrow?
+        distractors:
+          - Do you want to eat out tomorrow?
+          - Did you watch a movie yesterday?
+          - Do you want to go home early today?
+        audio: gusto_mo_bang_manood_ng_sine_bukas
+        audio_text: Gusto mo bang manood ng sine bukas?
+      - type: translate
+        prompt_tl: Tara, kain tayo sa labas.
+        answer_en: Come on, let us eat out.
+        extra_words: [home, cook]
+      - type: translate
+        prompt_en: "Let us go to the park on Sunday."
+        answer_tl: Pumunta tayo sa parke sa Linggo.
+        extra_words: [mall, Sabado]
+      - type: fill_blank
+        sentence: "___ tayo ng sine mamaya."
+        translation: "Let us watch a movie later."
+        answer: Manood
+        options: [Manood, Kumain, Umuwi]
+      - type: listen
+        audio: sumama_ka_sa_amin_bukas
+        answer_tl: Sumama ka sa amin bukas
+        extra_words: [tayo, mamaya]
+      - type: choice
+        prompt: "'Tara' is used to..."
+        answer: Invite someone to come along
+        distractors: [Say goodbye to someone, Thank someone for coming, Ask someone to wait]
+      - type: choice
+        prompt: "A friend says 'Tara, merienda tayo'. She is..."
+        answer: Inviting you for a snack
+        distractors: [Asking what you ate, Saying she is hungry, Telling you she is leaving]
+  - id: inviting-someone-3
+    title: Where and when
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: magkita, en: to meet }
+          - { tl: saan, en: where }
+          - { tl: anong oras, en: what time }
+          - { tl: susunduin, en: will pick up }
+      - type: choice
+        prompt: "'Saan tayo magkikita?' asks..."
+        answer: Where will we meet?
+        distractors: [When will we meet?, Who will we meet?, Why will we meet?]
+        audio: saan_tayo_magkikita
+        audio_text: Saan tayo magkikita?
+      - type: translate
+        prompt_tl: Anong oras tayo magkikita?
+        answer_en: What time will we meet?
+        extra_words: [where, eat]
+      - type: translate
+        prompt_en: Let us meet at the mall.
+        answer_tl: Magkita tayo sa mall.
+        extra_words: [parke, bukas]
+      - type: fill_blank
+        sentence: "___ tayo magkikita, sa mall o sa parke?"
+        translation: "Where will we meet, at the mall or at the park?"
+        answer: Saan
+        options: [Saan, Sino, Kailan]
+      - type: listen
+        audio: susunduin_kita_sa_bahay_ninyo
+        answer_tl: Susunduin kita sa bahay ninyo
+        extra_words: [magkita, mamaya]
+      - type: choice
+        prompt: "'Susunduin kita' means..."
+        answer: I will pick you up
+        distractors: [I will wait for you, I will call you later, I will follow you there]
+      - type: choice
+        prompt: "Which answer gives a time?"
+        answer: "Alas-singko ng hapon"
+        distractors: ["Sa harap ng mall", "Kasama ang pinsan ko", "Sa loob ng kotse"]
+  - id: inviting-someone-4
+    title: Saying yes
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Sige, pupunta ako.", en: "Sure, I will go." }
+          - { tl: "Oo, libre ako.", en: "Yes, I am free." }
+          - { tl: "Kita tayo bukas.", en: "See you tomorrow." }
+          - { tl: "Sasama ako.", en: "I will come along." }
+      - type: choice
+        prompt: "'Sige, sasama ako' means..."
+        answer: Sure, I will come along
+        distractors: ["Sorry, I cannot come", "Wait, I will ask first", "Yes, I came along too"]
+        audio: sige_sasama_ako
+        audio_text: Sige, sasama ako.
+      - type: translate
+        prompt_tl: Oo, libre ako sa Linggo.
+        answer_en: Yes, I am free on Sunday.
+        extra_words: [busy, Saturday]
+      - type: translate
+        prompt_en: Sure, see you tomorrow.
+        answer_tl: Sige, magkita tayo bukas.
+        extra_words: [mamaya, sila]
+      - type: fill_blank
+        sentence: "Sige, ___ ako sa inyo mamaya."
+        translation: "Sure, I will go to your place later."
+        answer: pupunta
+        options: [pupunta, pumunta, pumupunta]
+      - type: listen
+        audio: sige_kita_tayo_sa_sabado
+        answer_tl: Sige kita tayo sa Sabado
+        extra_words: [bukas, sila]
+      - type: choice
+        prompt: "Someone invites you out and you can go. You answer..."
+        answer: "Sige, pupunta ako"
+        distractors: ["Hindi ako pwede", "May lakad ako", "Sa susunod na lang"]
+      - type: choice
+        prompt: "'Sasama ako sa inyo' means..."
+        answer: I will go with you
+        distractors: [I will go without you, I will meet you there, I will wait for you here]
+  - id: inviting-someone-5
+    title: Saying no
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Pasensya na.", en: "Sorry." }
+          - { tl: "Hindi ako pwede.", en: "I cannot." }
+          - { tl: "May pasok ako.", en: "I have work." }
+          - { tl: "Sa susunod na lang.", en: "Some other time." }
+      - type: choice
+        prompt: "'Pasensya na, may lakad ako sa Sabado' means..."
+        answer: Sorry, I have plans on Saturday
+        distractors:
+          - Sorry, I am working on Saturday
+          - Sorry, I was sick last Saturday
+          - Sorry, I went out last Saturday
+        audio: pasensya_na_may_lakad_ako_sa_sabado
+        audio_text: Pasensya na, may lakad ako sa Sabado.
+      - type: translate
+        prompt_tl: Hindi ako pwede bukas.
+        answer_en: I cannot make it tomorrow.
+        extra_words: [today, free]
+      - type: translate
+        prompt_en: Sorry, I have work tomorrow.
+        answer_tl: Pasensya na, may pasok ako bukas.
+        extra_words: [libre, ngayon]
+      - type: fill_blank
+        sentence: "___ ako pwede sa Sabado, may pasok ako."
+        translation: "I cannot on Saturday, I have work."
+        answer: Hindi
+        options: [Hindi, Libre, Gusto]
+      - type: listen
+        audio: sa_susunod_na_lang_tayo_lumabas
+        answer_tl: Sa susunod na lang tayo lumabas
+        extra_words: [bukas, kumain]
+      - type: choice
+        prompt: "'Sa susunod na lang' means..."
+        answer: Some other time instead
+        distractors: [Right after this one, Every week from now, Only this one time]
+      - type: choice
+        prompt: "You cannot come. The most polite reply is..."
+        answer: "Pasensya na, hindi ako pwede"
+        distractors: ["Ayaw ko talaga niyan", "Huwag mo akong tawagan", "Bakit ako sasama?"]
+  - id: inviting-someone-6
+    title: On the day
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Papunta na ako.", en: "I am on my way." }
+          - { tl: "Nandito na ako.", en: "I am here already." }
+          - { tl: "Mahuhuli ako nang kaunti.", en: "I will be a little late." }
+          - { tl: "Hintayin mo ako.", en: "Wait for me." }
+      - type: choice
+        prompt: "'Papunta na ako, hintayin mo ako' means..."
+        answer: "I am on my way, wait for me"
+        distractors:
+          - "I am here now, come outside"
+          - "I am late, go on ahead"
+          - "I am going home, see you tomorrow"
+        audio: papunta_na_ako_hintayin_mo_ako
+        audio_text: Papunta na ako, hintayin mo ako.
+      - type: translate
+        prompt_tl: Nandito na ako sa labas.
+        answer_en: I am here outside already.
+        extra_words: [inside, later]
+      - type: translate
+        prompt_en: Can we meet later instead?
+        answer_tl: Pwede ba tayong magkita mamaya na lang?
+        extra_words: [bukas, siya]
+      - type: fill_blank
+        sentence: "___ na ako, malapit na ako sa mall."
+        translation: "I am on my way, I am near the mall already."
+        answer: Papunta
+        options: [Papunta, Pauwi, Pabalik]
+      - type: listen
+        audio: mahuhuli_ako_nang_kaunti
+        answer_tl: Mahuhuli ako nang kaunti
+        extra_words: [maaga, bukas]
+      - type: choice
+        prompt: "Your friend texts 'Nasaan ka na?'. She is asking..."
+        answer: Where are you now?
+        distractors: [When will you arrive?, Who are you with?, Why are you late?]
+      - type: choice
+        prompt: "You will arrive a little late. You message..."
+        answer: "Mahuhuli ako nang kaunti"
+        distractors: ["Maaga ako ngayon", "Nandito na ako", "Hindi na ako sasama"]

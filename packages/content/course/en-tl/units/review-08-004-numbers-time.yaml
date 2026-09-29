@@ -1,0 +1,214 @@
+# Generated from 004-numbers-time.yaml. Review pass 8 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: numbers-time-review-08
+title: Numbers & time - Review 8
+section: foundations
+description: "Review numbers & time. Recommended interval: three months later."
+tip: Answer from memory before using choices or hints. This long-term retention pass changes the exercise
+  order between reviews.
+lessons:
+  - id: numbers-2-review-08
+    title: Six to ten - Long-term retention
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: anim
+            en: six
+          - tl: pito
+            en: seven
+          - tl: walo
+            en: eight
+          - tl: siyam
+            en: nine
+          - tl: sampu
+            en: ten
+      - audio: pito
+        type: listen
+        answer_tl: Pito
+        extra_words:
+          - walo
+          - apat
+      - type: fill_blank
+        sentence: siyam, ___
+        translation: nine, ten
+        answer: sampu
+        options:
+          - sampu
+          - walo
+          - anim
+      - type: translate
+        prompt_tl: Sampung tao.
+        answer_en: Ten people.
+        extra_words:
+          - nine
+          - six
+          - houses
+      - audio: siyam
+        type: choice
+        prompt: How many is 'siyam'?
+        answer: "9"
+        distractors:
+          - "7"
+          - "8"
+          - "10"
+      - type: fill_blank
+        sentence: anim, pito, ___, siyam
+        translation: six, seven, eight, nine
+        answer: walo
+        options:
+          - walo
+          - sampu
+          - lima
+      - audio: sampu
+        type: listen
+        answer_tl: Sampu
+        extra_words:
+          - siyam
+          - pito
+      - audio: walo
+        type: choice
+        prompt: "'Walo' means..."
+        answer: Eight
+        distractors:
+          - Six
+          - Seven
+          - Nine
+  - id: time-1-review-08
+    title: Today and tomorrow - Long-term retention
+    xp: 10
+    exercises:
+      - audio: bukas
+        type: choice
+        prompt: "'Bukas' means..."
+        answer: Tomorrow
+        distractors:
+          - Yesterday
+          - Today
+          - Tonight
+      - type: match
+        pairs:
+          - tl: ngayon
+            en: today
+          - tl: bukas
+            en: tomorrow
+          - tl: kahapon
+            en: yesterday
+      - audio: araw_araw_umiinom_ako_ng_kape
+        type: translate
+        prompt_tl: Araw-araw umiinom ako ng kape.
+        answer_en: I drink coffee every day.
+        accept:
+          - Every day I drink coffee
+        extra_words:
+          - ate
+          - yesterday
+          - water
+        grading:
+          hyphens: true
+      - audio: araw
+        type: choice
+        prompt: "'Araw' can mean both..."
+        answer: Day and sun
+        distractors:
+          - Day and night
+          - Sun and moon
+          - Morning and evening
+      - type: translate
+        prompt_en: See you tomorrow!
+        answer_tl: Kita tayo bukas!
+        accept:
+          - Magkita tayo bukas
+        extra_words:
+          - ngayon
+          - paalam
+          - kahapon
+      - audio: bukas
+        type: listen
+        answer_tl: Bukas
+        extra_words:
+          - ngayon
+          - kahapon
+      - type: fill_blank
+        sentence: Magandang araw ___!
+        translation: It's a beautiful day today!
+        answer: ngayon
+        options:
+          - ngayon
+          - kahapon
+          - gabi
+      - type: translate
+        prompt_tl: Kumain ako kahapon.
+        answer_en: I ate yesterday.
+        extra_words:
+          - tomorrow
+          - today
+          - drank
+  - id: numbers-1-review-08
+    title: One to five - Long-term retention
+    xp: 10
+    exercises:
+      - audio: dalawa
+        type: listen
+        answer_tl: Dalawa
+        extra_words:
+          - tatlo
+          - walo
+      - type: translate
+        prompt_en: One coffee, please.
+        answer_tl: Isang kape po.
+        accept:
+          - Isang kape, po
+        extra_words:
+          - dalawa
+          - tubig
+          - salamat
+      - audio: apat
+        type: choice
+        prompt: How many is 'apat'?
+        answer: "4"
+        distractors:
+          - "2"
+          - "3"
+          - "5"
+      - type: translate
+        prompt_tl: Dalawang itlog.
+        answer_en: Two eggs.
+        extra_words:
+          - three
+          - rice
+          - water
+      - type: fill_blank
+        sentence: isa, dalawa, ___, apat
+        translation: one, two, three, four
+        answer: tatlo
+        options:
+          - tatlo
+          - lima
+          - isa
+      - audio: lima
+        type: listen
+        answer_tl: Lima
+        extra_words:
+          - apat
+          - dalawa
+      - audio: tatlo
+        type: choice
+        prompt: "'Tatlo' means..."
+        answer: Three
+        distractors:
+          - Two
+          - Four
+          - Five
+      - type: match
+        pairs:
+          - tl: isa
+            en: one
+          - tl: dalawa
+            en: two
+          - tl: tatlo
+            en: three
+          - tl: apat
+            en: four
+          - tl: lima
+            en: five

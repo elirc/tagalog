@@ -1,0 +1,405 @@
+# Generated from 218-driving.yaml. Review pass 7 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: driving-review-07
+title: Driving - Review 7
+section: out-and-about
+description: "Review driving. Recommended interval: six weeks later."
+tip: Answer from memory before using choices or hints. This interleaved practice pass changes the exercise
+  order between reviews.
+lessons:
+  - id: driving-6-review-07
+    title: A drive with a friend - Interleaved practice
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Ihahatid na lang kita pauwi.
+        answer_en: I will just drive you home.
+        extra_words:
+          - fetch
+          - wait
+          - tomorrow
+      - audio: nasa_labas_na_ako
+        type: listen
+        answer_tl: Nasa labas na ako
+        extra_words:
+          - loob
+          - kotse
+      - type: choice
+        prompt: You are running late. You text...
+        answer: Male-late ako ng sampung minuto.
+        distractors:
+          - Nasa labas na ako.
+          - Susunduin kita ngayon.
+          - Flat ang gulong ko kahapon.
+      - type: translate
+        prompt_en: Thanks for the ride, be careful on the way home.
+        answer_tl: Salamat sa hatid, ingat ka pauwi.
+        extra_words:
+          - kotse
+          - sunduin
+          - bukas
+      - type: match
+        pairs:
+          - tl: Susunduin kita.
+            en: I will pick you up.
+          - tl: Anong oras?
+            en: What time?
+          - tl: Alas-siyete.
+            en: Seven o'clock.
+          - tl: Nasa labas na ako.
+            en: I am outside already.
+      - audio: susunduin_kita_ng_alas_siyete
+        audio_text: Susunduin kita ng alas-siyete.
+        type: choice
+        prompt: A friend texts 'Susunduin kita ng alas-siyete.' They will...
+        answer: Pick you up at seven
+        distractors:
+          - Meet you at seven at the mall
+          - Call you at seven
+          - Leave at seven without you
+      - type: translate
+        prompt_en: I am outside your gate already.
+        answer_tl: Nasa labas na ako ng gate niyo.
+        extra_words:
+          - loob
+          - susunduin
+          - kotse
+      - type: fill_blank
+        sentence: ___ mo ako sa kanto na lang.
+        translation: Just pick me up at the corner.
+        answer: Sunduin
+        options:
+          - Sunduin
+          - Ihatid
+          - Hintayin
+  - id: driving-5-review-07
+    title: Trouble on the road - Interleaved practice
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Tumawag tayo ng ___ .
+        translation: Let us call a mechanic.
+        answer: mekaniko
+        options:
+          - mekaniko
+          - drayber
+          - pulis
+      - type: translate
+        prompt_tl: Kailangan hilahin ang kotse.
+        answer_en: The car needs to be towed.
+        extra_words:
+          - washed
+          - sold
+          - parked
+      - audio: nasiraan_kami_sa_daan
+        type: listen
+        answer_tl: Nasiraan kami sa daan
+        extra_words:
+          - mekaniko
+          - gulong
+      - type: choice
+        prompt: You warn traffic behind you. You put out...
+        answer: Early warning device sa likod.
+        distractors:
+          - Lisensya sa harap.
+          - Rehistro sa manibela.
+          - Preno sa gilid.
+      - type: translate
+        prompt_en: The engine will not start.
+        answer_tl: Ayaw umandar ng makina.
+        extra_words:
+          - gulong
+          - preno
+          - mabilis
+      - type: match
+        pairs:
+          - tl: nasiraan
+            en: broke down
+          - tl: flat na gulong
+            en: flat tire
+          - tl: hilahin
+            en: to tow
+          - tl: mekaniko
+            en: mechanic
+      - audio: nasiraan_kami_sa_daan
+        audio_text: Nasiraan kami sa daan.
+        type: choice
+        prompt: "'Nasiraan kami sa daan' means..."
+        answer: We broke down on the road
+        distractors:
+          - We turned around on the road
+          - We parked on the road
+          - We got lost on the road
+      - type: translate
+        prompt_en: We have a flat tire.
+        answer_tl: Flat ang gulong namin.
+        extra_words:
+          - preno
+          - bago
+          - kotse
+  - id: driving-4-review-07
+    title: Licences and checks - Interleaved practice
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: My licence is in my bag.
+        answer_tl: Nasa bag ko po ang lisensya ko.
+        extra_words:
+          - rehistro
+          - multa
+          - kotse
+      - type: fill_blank
+        sentence: May ___ po ba ako?
+        translation: Do I have a fine?
+        answer: multa
+        options:
+          - multa
+          - lisensya
+          - rehistro
+      - type: translate
+        prompt_tl: May checkpoint sa unahan.
+        answer_en: There is a checkpoint up ahead.
+        extra_words:
+          - behind
+          - fine
+          - licence
+      - audio: may_checkpoint_sa_unahan
+        type: listen
+        answer_tl: May checkpoint sa unahan
+        extra_words:
+          - multa
+          - lisensya
+      - audio: bukas_ang_rehistro_ng_kotse_ko
+        audio_text: Bukas ang rehistro ng kotse ko.
+        type: choice
+        prompt: "'Bukas ang rehistro ng kotse ko' means..."
+        answer: My car registration is current
+        distractors:
+          - My car door is open
+          - My car is for sale
+          - My car is in the shop
+      - type: translate
+        prompt_en: I did not know that was not allowed.
+        answer_tl: Hindi ko po alam na bawal iyon.
+        extra_words:
+          - multa
+          - lisensya
+          - kotse
+      - type: match
+        pairs:
+          - tl: lisensya
+            en: driving licence
+          - tl: rehistro
+            en: registration
+          - tl: checkpoint
+            en: checkpoint
+          - tl: multa
+            en: fine
+      - audio: lisensya_po
+        audio_text: Lisensya po.
+        type: choice
+        prompt: The officer says 'Lisensya po.' He wants...
+        answer: Your driving licence
+        distractors:
+          - Your registration
+          - Your phone
+          - Your seat belt
+  - id: driving-3-review-07
+    title: Giving way - Interleaved practice
+    xp: 10
+    exercises:
+      - audio: magbigay_daan_ka_sa_ambulansya
+        audio_text: Magbigay-daan ka sa ambulansya.
+        type: choice
+        prompt: "'Magbigay-daan ka sa ambulansya' means..."
+        answer: Give way to the ambulance
+        distractors:
+          - Follow the ambulance
+          - Honk at the ambulance
+          - Stop the ambulance
+      - type: translate
+        prompt_tl: Umatras ka nang konti.
+        answer_en: Back up a little.
+        extra_words:
+          - forward
+          - honk
+          - stop
+      - type: fill_blank
+        sentence: Huwag kang ___ , may bata sa harap.
+        translation: Do not move forward, there is a child in front.
+        answer: umabante
+        options:
+          - umabante
+          - umatras
+          - bumusina
+      - type: translate
+        prompt_en: Do not honk, it is a hospital.
+        answer_tl: Huwag kang bumusina, ospital ito.
+        extra_words:
+          - umatras
+          - kanto
+          - bilis
+      - audio: umatras_ka_nang_konti
+        type: listen
+        answer_tl: Umatras ka nang konti
+        extra_words:
+          - umabante
+          - bumusina
+      - type: choice
+        prompt: Another driver lets you pass. A short thanks is...
+        answer: Salamat, kuya.
+        distractors:
+          - Umatras ka.
+          - Bumusina ka.
+          - Bawal dito.
+      - type: translate
+        prompt_tl: Bigyan mo ng daan ang pedestrian.
+        answer_en: Let the pedestrian through.
+        extra_words:
+          - honk
+          - stop
+          - reverse
+      - type: match
+        pairs:
+          - tl: magbigay-daan
+            en: to give way
+          - tl: umabante
+            en: to move forward
+          - tl: umatras
+            en: to back up
+          - tl: bumusina
+            en: to honk
+  - id: driving-2-review-07
+    title: Directions to a driver - Interleaved practice
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: pakanan
+            en: go right
+          - tl: pakaliwa
+            en: go left
+          - tl: pahinto
+            en: pull over
+          - tl: pauna
+            en: go ahead
+      - audio: pakanan_ka_sa_kanto
+        audio_text: Pakanan ka sa kanto.
+        type: choice
+        prompt: "'Pakanan ka sa kanto' means..."
+        answer: Turn right at the corner
+        distractors:
+          - Turn left at the corner
+          - Stop at the corner
+          - Wait at the corner
+      - type: translate
+        prompt_en: Pull over after the bridge.
+        answer_tl: Pahinto ka pagkatapos ng tulay.
+        extra_words:
+          - pakanan
+          - kanto
+          - bilis
+      - type: fill_blank
+        sentence: ___ ka muna, may sasakyan sa likod.
+        translation: Go ahead first, there is a car behind.
+        answer: Pauna
+        options:
+          - Pauna
+          - Pahinto
+          - Pakaliwa
+      - type: translate
+        prompt_tl: Pakaliwa ka sa susunod na ilaw.
+        answer_en: Turn left at the next light.
+        extra_words:
+          - right
+          - corner
+          - stop
+      - audio: pakanan_ka_sa_kanto
+        type: listen
+        answer_tl: Pakanan ka sa kanto
+        extra_words:
+          - pakaliwa
+          - pahinto
+      - type: choice
+        prompt: You want the driver to keep going straight. You say...
+        answer: Diretso lang.
+        distractors:
+          - Pakanan ka na.
+          - Pahinto ka dito.
+          - Bumalik ka na.
+      - type: translate
+        prompt_en: Slow down, there is a school here.
+        answer_tl: Bagalan mo, may paaralan dito.
+        extra_words:
+          - bilisan
+          - kanto
+          - tulay
+  - id: driving-1-review-07
+    title: The car - Interleaved practice
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I do not know how to drive.
+        answer_tl: Hindi ako marunong magmaneho.
+        extra_words:
+          - kotse
+          - preno
+          - oo
+      - type: match
+        pairs:
+          - tl: kotse
+            en: car
+          - tl: manibela
+            en: steering wheel
+          - tl: preno
+            en: brake
+          - tl: gulong
+            en: tire
+      - audio: manibela
+        audio_text: Manibela.
+        type: choice
+        prompt: "'Manibela' means..."
+        answer: Steering wheel
+        distractors:
+          - Brake
+          - Tire
+          - Mirror
+      - audio: sira_ang_preno
+        audio_text: Sira ang preno.
+        type: choice
+        prompt: "'Sira ang preno' means..."
+        answer: The brake is broken
+        distractors:
+          - The tire is flat
+          - The engine is old
+          - The door is locked
+      - type: translate
+        prompt_tl: Bago ang kotse niya.
+        answer_en: His car is new.
+        extra_words:
+          - old
+          - tire
+          - brake
+      - type: fill_blank
+        sentence: Kupas na ang ___ , kailangan palitan.
+        translation: The tire is worn out, it needs replacing.
+        answer: gulong
+        options:
+          - gulong
+          - manibela
+          - preno
+      - audio: sira_ang_preno
+        type: listen
+        answer_tl: Sira ang preno
+        extra_words:
+          - bago
+          - gulong
+      - audio: marunong_ka_bang_magmaneho
+        audio_text: Marunong ka bang magmaneho?
+        type: choice
+        prompt: "'Marunong ka bang magmaneho?' asks..."
+        answer: Do you know how to drive?
+        distractors:
+          - Do you have a car?
+          - Where did you park?
+          - Is the car yours?

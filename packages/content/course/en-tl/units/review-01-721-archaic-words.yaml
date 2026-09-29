@@ -1,0 +1,440 @@
+# Generated from 721-archaic-words.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: archaic-words-review-01
+title: Archaic words - Review 1
+section: mastery
+description: "Review archaic words. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: archaic-words-1-review-01
+    title: Old connectors - Recognition
+    xp: 10
+    exercises:
+      - audio: datapwat
+        audio_text: datapwat
+        type: choice
+        prompt: "'Datapwat' in a pre-war novel means..."
+        answer: However
+        distractors:
+          - Therefore
+          - Because
+          - Meanwhile
+      - audio: datapwat_hindi_natuloy_ang_paglalakbay
+        type: translate
+        prompt_tl: Datapwat hindi natuloy ang paglalakbay dahil sa bagyo.
+        answer_en: However, the journey did not push through because of the storm.
+        accept:
+          - But the trip did not proceed because of the storm
+        extra_words:
+          - continued
+          - cheap
+          - sang
+          - tomorrow
+      - type: fill_blank
+        sentence: Hindi kami nakarating ___ malayo ang lugar.
+        translation: We did not arrive because the place was far.
+        answer: sapagkat
+        options:
+          - sapagkat
+          - kahit
+          - bago
+      - type: translate
+        prompt_en: And so the people gathered in the plaza.
+        answer_tl: Kaya't nagtipon ang mga tao sa liwasan.
+        extra_words:
+          - umalis
+          - bukas
+          - hindi
+      - audio: datapwat
+        type: listen
+        answer_tl: datapwat
+        extra_words:
+          - sapagkat
+          - subalit
+          - kaya
+      - type: fill_blank
+        sentence: ___ ay hindi na naririnig sa pang-araw-araw na usapan.
+        translation: '"Datapwat" is no longer heard in everyday conversation.'
+        answer: Datapwat
+        options:
+          - Datapwat
+          - Pero
+          - Tapos
+      - hint: '"Dahil" sits between them in formality.'
+        type: choice
+        prompt: Which is the everyday equivalent of 'sapagkat'?
+        answer: kasi
+        distractors:
+          - pero
+          - tapos
+          - siyanga
+      - type: match
+        pairs:
+          - tl: datapwat
+            en: but, however
+          - tl: sapagkat
+            en: because
+          - tl: subalit
+            en: however
+          - tl: kaya't
+            en: and so
+  - id: archaic-words-2-review-01
+    title: Words in the anthem - Recognition
+    xp: 10
+    exercises:
+      - audio: alab_ng_puso_sa_dibdib
+        type: translate
+        prompt_tl: Alab ng puso sa dibdib mo'y buhay.
+        answer_en: The blaze of the heart in your breast is alive.
+        accept:
+          - The fire of the heart is alive in your breast
+        extra_words:
+          - cold
+          - cheap
+          - sang
+          - tomorrow
+      - audio: bayang_magiliw_perlas_ng_silanganan
+        type: fill_blank
+        sentence: Bayang magiliw, ___ ng Silanganan.
+        translation: Beloved land, Pearl of the Orient.
+        answer: Perlas
+        options:
+          - Perlas
+          - Bulaklak
+          - Tubig
+      - type: translate
+        prompt_en: The word "silangan" means east.
+        answer_tl: Ang salitang silangan ay nangangahulugang east.
+        extra_words:
+          - kanluran
+          - wala
+          - bukas
+      - audio: perlas_ng_silanganan
+        type: listen
+        answer_tl: Perlas ng Silanganan
+        extra_words:
+          - alab
+          - dibdib
+          - magiliw
+      - type: fill_blank
+        sentence: Ang ___ ng kabataan ang lakas ng bayan.
+        translation: The ardour of the youth is the strength of the nation.
+        answer: alab
+        options:
+          - alab
+          - ulan
+          - asin
+      - type: choice
+        prompt: Why do anthem words feel unfamiliar to modern speakers?
+        answer: They were chosen as elevated literary Tagalog in 1898
+        distractors:
+          - They are Spanish
+          - They are misspelled
+          - They are regional dialect
+      - audio: perlas_ng_silanganan
+        audio_text: Perlas ng Silanganan
+        type: choice
+        prompt: "'Perlas ng Silanganan' in the anthem calls the Philippines..."
+        answer: Pearl of the Orient
+        distractors:
+          - Land of the free
+          - Star of the sea
+          - Gate of the east wind
+      - type: match
+        pairs:
+          - tl: silanganan
+            en: the east, the Orient
+          - tl: alab
+            en: blaze, ardour
+          - tl: dibdib
+            en: breast
+          - tl: bayang magiliw
+            en: beloved land
+  - id: archaic-words-3-review-01
+    title: Church Tagalog - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ ako sa Diyos Amang makapangyarihan.
+        translation: I believe in God the Father almighty.
+        answer: Sumasampalataya
+        options:
+          - Sumasampalataya
+          - Sumasayaw
+          - Sumusulat
+      - type: translate
+        prompt_en: Glory to God in the highest.
+        answer_tl: Kapurihan sa Diyos sa kaitaasan.
+        extra_words:
+          - kababaan
+          - bukas
+          - wala
+      - audio: sumasampalataya_ako
+        type: listen
+        answer_tl: Sumasampalataya ako
+        extra_words:
+          - panginoon
+          - kapurihan
+          - sumasalangit
+      - type: fill_blank
+        sentence: ___ ko at Diyos ko, tugon ng nagdarasal.
+        translation: My Lord and my God, replies the one praying.
+        answer: Panginoon
+        options:
+          - Panginoon
+          - Pangalan
+          - Panahon
+      - type: choice
+        prompt: Why does church Tagalog preserve old forms?
+        answer: Ritual language resists change so the words stay familiar
+        distractors:
+          - Priests forbid new words
+          - It is a different language
+          - It is Spanish
+      - type: match
+        pairs:
+          - tl: sumasampalataya
+            en: I believe
+          - tl: sumasalangit
+            en: who art in heaven
+          - tl: kapurihan
+            en: glory, praise
+          - tl: panginoon
+            en: lord
+      - audio: sumasampalataya_ako
+        audio_text: Sumasampalataya ako.
+        type: choice
+        prompt: "'Sumasampalataya ako' opens..."
+        answer: The Creed
+        distractors:
+          - The Our Father
+          - The Hail Mary
+          - A wedding vow
+      - audio: ama_namin_sumasalangit_ka
+        type: translate
+        prompt_tl: Ama namin, sumasalangit Ka, sambahin ang ngalan Mo.
+        answer_en: Our Father, who art in heaven, hallowed be Thy name.
+        accept:
+          - Our Father in heaven
+          - may Your name be honoured
+        extra_words:
+          - earth
+          - cheap
+          - sang
+          - tomorrow
+  - id: archaic-words-4-review-01
+    title: Balagtas and the awit - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: The stanza has four lines.
+        answer_tl: Apat na taludtod ang bawat saknong.
+        extra_words:
+          - lima
+          - wala
+          - bukas
+      - audio: sa_loob_at_labas_ng_bayan_kong_sawi
+        type: listen
+        answer_tl: Sa loob at labas ng bayan kong sawi
+        extra_words:
+          - taludtod
+          - saknong
+          - awit
+      - type: fill_blank
+        sentence: Ang salitang ___ ay nangangahulugang kapus-palad.
+        translation: The word "sawi" means unfortunate.
+        answer: sawi
+        options:
+          - sawi
+          - sabaw
+          - sapin
+      - type: choice
+        prompt: Balagtas wrote about Albania to...
+        answer: Criticise colonial rule without naming it
+        distractors:
+          - Teach European geography
+          - Please Spanish readers
+          - Practise a foreign language
+      - audio: florante_at_laura
+        audio_text: Florante at Laura
+        type: choice
+        prompt: "'Florante at Laura' was written by..."
+        answer: Francisco Balagtas
+        distractors:
+          - Jose Rizal
+          - Andres Bonifacio
+          - Lope K. Santos
+      - type: match
+        pairs:
+          - tl: awit
+            en: metrical romance in twelve syllables
+          - tl: korido
+            en: metrical romance in eight syllables
+          - tl: taludtod
+            en: line of verse
+          - tl: saknong
+            en: stanza
+      - audio: sa_loob_at_labas_ng_bayan_kong_sawi
+        type: translate
+        prompt_tl: Sa loob at labas ng bayan kong sawi.
+        answer_en: Inside and outside my ruined country.
+        accept:
+          - Within and outside my unfortunate land
+        extra_words:
+          - blessed
+          - cheap
+          - sang
+          - tomorrow
+      - type: fill_blank
+        sentence: Bawat ___ sa awit ay may labindalawang pantig.
+        translation: Each line in an awit has twelve syllables.
+        answer: taludtod
+        options:
+          - taludtod
+          - tanghalian
+          - tindahan
+  - id: archaic-words-5-review-01
+    title: Old titles and address - Recognition
+    xp: 10
+    exercises:
+      - audio: ginoo
+        type: listen
+        answer_tl: ginoo
+        extra_words:
+          - ginang
+          - binibini
+          - hari
+      - type: fill_blank
+        sentence: Sa lumang panahon, ang ___ ay tanda ng ranggo.
+        translation: In older times, "ginoo" was a mark of rank.
+        answer: ginoo
+        options:
+          - ginoo
+          - gulay
+          - gabi
+      - type: choice
+        prompt: How is 'ginoo' used today?
+        answer: As the written equivalent of Mr. on forms and letters
+        distractors:
+          - As a royal title
+          - As a slang greeting
+          - Not at all
+      - type: match
+        pairs:
+          - tl: ginoo
+            en: sir, gentleman
+          - tl: ginang
+            en: madam
+          - tl: binibini
+            en: young lady
+          - tl: mahal na hari
+            en: the honoured king
+      - audio: ginoo
+        audio_text: ginoo
+        type: choice
+        prompt: In old texts, 'ginoo' named...
+        answer: A man of rank, not simply "Mr."
+        distractors:
+          - A servant
+          - A priest
+          - A soldier
+      - audio: mahal_na_hari_humihingi_ng_katarungan
+        type: translate
+        prompt_tl: Mahal na hari, kami po ay humihingi ng katarungan.
+        answer_en: Honoured king, we are asking for justice.
+        accept:
+          - Beloved king
+          - we plead for justice
+        extra_words:
+          - money
+          - cheap
+          - sang
+          - tomorrow
+      - type: fill_blank
+        sentence: ___ Reyes, ito po ang inyong liham.
+        translation: Miss Reyes, here is your letter.
+        answer: Binibini
+        options:
+          - Binibini
+          - Bunso
+          - Bantay
+      - type: translate
+        prompt_en: The word "mahal" means both beloved and expensive.
+        answer_tl: Ang salitang mahal ay nangangahulugang minamahal at magastos.
+        extra_words:
+          - mura
+          - kahapon
+          - hindi
+  - id: archaic-words-6-review-01
+    title: Reading old text with confidence - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Ang ___ ang nagbabago ng kahulugan ng ugat na salita.
+        translation: The affix is what changes the meaning of the root word.
+        answer: panlapi
+        options:
+          - panlapi
+          - panyo
+          - pagkain
+      - hint: Most of this literature was made to be sung or chanted, not skimmed.
+        type: choice
+        prompt: Why read old Tagalog aloud?
+        answer: The metre and rhyme carry meaning the eye alone misses
+        distractors:
+          - It is required
+          - It is faster
+          - The spelling is phonetic anyway
+      - type: choice
+        prompt: You meet an unknown old word mid-sentence. First move?
+        answer: Hulaan mula sa konteksto bago hanapin sa diksyunaryo
+        distractors:
+          - Laktawan ang buong pahina
+          - Isalin sa Ingles ang lahat
+          - Isara ang aklat
+      - type: match
+        pairs:
+          - tl: konteksto
+            en: context
+          - tl: hulaan
+            en: to guess
+          - tl: diksyunaryo
+            en: dictionary
+          - tl: ugat na salita
+            en: root word
+      - type: translate
+        prompt_en: Find the root word and the affix will explain the rest.
+        answer_tl: Hanapin mo ang ugat na salita at ipapaliwanag na ng panlapi ang iba.
+        extra_words:
+          - itapon
+          - bukas
+          - hindi
+      - type: fill_blank
+        sentence: Mahuhulaan mo ang kahulugan mula sa ___ ng pangungusap.
+        translation: You can guess the meaning from the context of the sentence.
+        answer: konteksto
+        options:
+          - konteksto
+          - kusina
+          - kalsada
+      - audio: mas_mabilis_kang_matuto_kung_babasahin_mo_nang
+        type: translate
+        prompt_tl: Mas mabilis kang matuto kung babasahin mo nang malakas ang tula.
+        answer_en: You learn faster if you read the poem aloud.
+        accept:
+          - You will learn quicker by reading the poem out loud
+        extra_words:
+          - slower
+          - cheap
+          - sang
+          - tomorrow
+      - audio: babasahin_mo_nang_malakas_ang_tula
+        type: listen
+        answer_tl: Babasahin mo nang malakas ang tula
+        extra_words:
+          - konteksto
+          - ugat
+          - panlapi
+        grading:
+          ng_nang: true

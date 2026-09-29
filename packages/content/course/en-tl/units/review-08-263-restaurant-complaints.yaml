@@ -1,0 +1,417 @@
+# Generated from 263-restaurant-complaints.yaml. Review pass 8 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: restaurant-complaints-review-08
+title: Complaints at a restaurant - Review 8
+section: out-and-about
+description: "Review complaints at a restaurant. Recommended interval: three months later."
+tip: Answer from memory before using choices or hints. This long-term retention pass changes the exercise
+  order between reviews.
+lessons:
+  - id: restaurant-complaints-2-review-08
+    title: Saying it politely - Long-term retention
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: pasensya na po
+            en: sorry to bother you
+          - tl: yata
+            en: it seems
+          - tl: pakitingnan
+            en: please check
+          - tl: pwede po ba
+            en: would it be possible
+      - type: translate
+        prompt_en: Sorry to bother you, but this is cold.
+        answer_tl: Pasensya na po, pero malamig po ito.
+        extra_words:
+          - mainit
+          - mali
+          - bayad
+      - audio: pasensya_na_po_kuya
+        type: listen
+        answer_tl: Pasensya na po kuya
+        extra_words:
+          - salamat
+          - tanong
+      - audio: pwede_po_bang_pakiulit
+        audio_text: Pwede po bang pakiulit?
+        type: choice
+        prompt: "'Pwede po bang pakiulit?' means..."
+        answer: Could you do it again, please?
+        distractors:
+          - Could you hurry up?
+          - Could you cancel it?
+          - Could you write it down?
+      - type: translate
+        prompt_tl: Excuse me po, tanong lang.
+        answer_en: Excuse me, just a question.
+        extra_words:
+          - sorry
+          - later
+          - please
+      - type: fill_blank
+        sentence: Kulang po ___ ang sukli ko.
+        translation: I think my change is short.
+        answer: yata
+        options:
+          - yata
+          - naman
+          - lang
+      - type: translate
+        prompt_en: Please check our order.
+        answer_tl: Pakitingnan po ang order namin.
+        extra_words:
+          - bayad
+          - mamaya
+          - palitan
+      - audio: pasensya_na_po_may_problema_yata
+        audio_text: Pasensya na po, may problema yata.
+        type: choice
+        prompt: Which is the softest way to flag a problem?
+        answer: Pasensya na po, may problema yata
+        distractors:
+          - May problema kayo
+          - Mali kayo ng ginawa
+          - Hindi kayo marunong
+  - id: restaurant-complaints-3-review-08
+    title: Asking for a fix - Long-term retention
+    xp: 10
+    exercises:
+      - audio: pwede_po_bang_ipalit
+        audio_text: Pwede po bang ipalit?
+        type: choice
+        prompt: How do you ask for a replacement?
+        answer: Pwede po bang ipalit?
+        distractors:
+          - Pwede po bang bayaran?
+          - Pwede po bang balutin?
+          - Pwede po bang hiramin?
+      - type: match
+        pairs:
+          - tl: ipalit
+            en: to replace
+          - tl: initin
+            en: to reheat
+          - tl: kanselahin
+            en: to cancel
+          - tl: ibalik
+            en: to return
+      - type: translate
+        prompt_en: Please bring the correct order.
+        answer_tl: Pakidala po ang tamang order.
+        extra_words:
+          - mali
+          - bayad
+          - mamaya
+      - audio: pakiinit_po_ulit
+        type: listen
+        answer_tl: Pakiinit po ulit
+        extra_words:
+          - ipalit
+          - kanselahin
+      - audio: hindi_ko_na_po_kakainin
+        audio_text: Hindi ko na po kakainin.
+        type: choice
+        prompt: "'Hindi ko na po kakainin' means..."
+        answer: I will not eat it anymore
+        distractors:
+          - I will take it home
+          - I will pay for it anyway
+          - I will order another one
+      - type: translate
+        prompt_tl: Papalitan po namin agad.
+        answer_en: We will replace it right away.
+        extra_words:
+          - tomorrow
+          - refund
+          - later
+      - type: fill_blank
+        sentence: Pwede po bang ___ na lang ang order?
+        translation: Could we just cancel the order?
+        answer: kanselahin
+        options:
+          - kanselahin
+          - initin
+          - hatiin
+      - type: translate
+        prompt_en: Could you reheat this, please?
+        answer_tl: Pwede po bang initin ito?
+        extra_words:
+          - ipalit
+          - ibalik
+          - mamaya
+  - id: restaurant-complaints-4-review-08
+    title: The bill is wrong - Long-term retention
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: We did not order this drink.
+        answer_tl: Hindi po namin inorder ang inuming ito.
+        extra_words:
+          - bayad
+          - mamaya
+          - kanin
+      - audio: mali_po_yata_ang_singil
+        audio_text: Mali po yata ang singil.
+        type: choice
+        prompt: "'Mali po yata ang singil' means..."
+        answer: I think the charge is wrong
+        distractors:
+          - The bill is too slow
+          - The bill is not printed
+          - The bill is already paid
+      - type: match
+        pairs:
+          - tl: bill
+            en: bill
+          - tl: singil
+            en: charge
+          - tl: dagdag na bayad
+            en: extra charge
+          - tl: service charge
+            en: service charge
+      - type: translate
+        prompt_en: We only ordered two rice.
+        answer_tl: Dalawang kanin lang po ang inorder namin.
+        extra_words:
+          - tatlo
+          - ulam
+          - bayad
+      - audio: doble_po_ang_singil_dito
+        type: listen
+        answer_tl: Doble po ang singil dito
+        extra_words:
+          - mali
+          - bayad
+      - audio: pakitingnan_po_ulit_ang_bill
+        audio_text: Pakitingnan po ulit ang bill.
+        type: choice
+        prompt: How do you ask them to check the bill again?
+        answer: Pakitingnan po ulit ang bill
+        distractors:
+          - Pakibayaran po ulit ang bill
+          - Pakibalot po ulit ang bill
+          - Pakiluto po ulit ang bill
+      - type: translate
+        prompt_tl: Kasama na po ba ang service charge?
+        answer_en: Is the service charge already included?
+        extra_words:
+          - discount
+          - tax
+          - tip
+      - type: fill_blank
+        sentence: Ano po itong ___ na bayad?
+        translation: What is this extra charge?
+        answer: dagdag
+        options:
+          - dagdag
+          - mali
+          - tama
+  - id: restaurant-complaints-5-review-08
+    title: Slow service - Long-term retention
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ pa po ba ang order namin?
+        translation: Will our order still take long?
+        answer: Matagal
+        options:
+          - Matagal
+          - Mabilis
+          - Mainit
+      - type: translate
+        prompt_en: We are in a hurry.
+        answer_tl: Nagmamadali po kami.
+        extra_words:
+          - pagod
+          - gutom
+          - bayad
+      - audio: ang_tagal_na_po_namin_nag_aantay
+        audio_text: Ang tagal na po namin nag-aantay.
+        type: choice
+        prompt: "'Ang tagal na po namin nag-aantay' means..."
+        answer: We have been waiting a long time
+        distractors:
+          - We are ready to pay
+          - We will order later
+          - We want another table
+      - type: match
+        pairs:
+          - tl: matagal
+            en: taking long
+          - tl: nag-aantay
+            en: waiting
+          - tl: nagmamadali
+            en: in a hurry
+          - tl: susunod
+            en: next
+      - type: translate
+        prompt_en: Please cancel it if it takes long.
+        answer_tl: Kanselahin na lang po kung matagal pa.
+        extra_words:
+          - bayad
+          - mainit
+          - mamaya
+      - audio: kalahating_oras_na_po_kami_dito
+        type: listen
+        answer_tl: Kalahating oras na po kami dito
+        extra_words:
+          - matagal
+          - order
+      - audio: pwede_po_bang_pabilisan
+        audio_text: Pwede po bang pabilisan?
+        type: choice
+        prompt: How do you politely ask them to speed it up?
+        answer: Pwede po bang pabilisan?
+        distractors:
+          - Pwede po bang pabayaan?
+          - Pwede po bang pahabain?
+          - Pwede po bang paliitin?
+      - type: translate
+        prompt_tl: Susunod na po kayo, pasensya na.
+        answer_en: You are next, sorry for the wait.
+        accept:
+          - You are next, sorry about that
+        extra_words:
+          - tomorrow
+          - later
+          - cancel
+  - id: restaurant-complaints-6-review-08
+    title: Escalating and settling - Long-term retention
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Aayusin po namin ang ___ ninyo.
+        translation: We will take care of your complaint.
+        answer: reklamo
+        options:
+          - reklamo
+          - bayad
+          - mesa
+      - type: translate
+        prompt_tl: Naiintindihan ko po, salamat sa pag-unawa.
+        answer_en: I understand, thank you for your patience.
+        accept:
+          - I understand, thanks for understanding
+        extra_words:
+          - sorry
+          - again
+          - later
+      - type: match
+        pairs:
+          - tl: manager
+            en: manager
+          - tl: reklamo
+            en: complaint
+          - tl: ayusin
+            en: to fix
+          - tl: naiintindihan
+            en: understood
+      - type: translate
+        prompt_en: Thank you for fixing it.
+        answer_tl: Salamat po sa pag-aayos.
+        extra_words:
+          - pasensya
+          - bayad
+          - mamaya
+      - audio: pwede_po_bang_makausap_ang_manager
+        audio_text: Pwede po bang makausap ang manager?
+        type: choice
+        prompt: "Nothing is fixed. Ask for the manager politely:"
+        answer: Pwede po bang makausap ang manager?
+        distractors:
+          - Tawagin mo ang manager ngayon
+          - Ayaw ko na sa inyo
+          - Hindi ako magbabayad
+      - type: translate
+        prompt_en: It is fine now, thank you.
+        answer_tl: Ayos na po, salamat.
+        extra_words:
+          - mali
+          - mamaya
+          - bayad
+      - audio: salamat_po_sa_pag_aayos
+        type: listen
+        answer_tl: Salamat po sa pag-aayos
+        extra_words:
+          - reklamo
+          - manager
+      - audio: libre_na_lang_po_namin_ito
+        audio_text: Libre na lang po namin ito.
+        type: choice
+        prompt: "'Libre na lang po namin ito' means..."
+        answer: We will make this one free for you
+        distractors:
+          - We will charge you less
+          - We will bring it tomorrow
+          - We will pack it for you
+  - id: restaurant-complaints-1-review-08
+    title: What is wrong - Long-term retention
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: This is not what we ordered.
+        answer_tl: Hindi po ito ang inorder namin.
+        extra_words:
+          - mali
+          - mamaya
+          - bayad
+      - audio: marumi_po_ang_baso
+        audio_text: Marumi po ang baso.
+        type: choice
+        prompt: "'Marumi po ang baso' means..."
+        answer: The glass is dirty
+        distractors:
+          - The glass is empty
+          - The glass is broken
+          - The glass is small
+      - audio: mali_po_yata_ang_order
+        type: listen
+        answer_tl: Mali po yata ang order
+        extra_words:
+          - kulang
+          - malamig
+      - type: fill_blank
+        sentence: ___ po ang isang plato namin.
+        translation: One of our plates is missing.
+        answer: Kulang
+        options:
+          - Kulang
+          - Sobra
+          - Bago
+      - type: translate
+        prompt_tl: Mali po yata ang order namin.
+        answer_en: I think our order is wrong.
+        extra_words:
+          - late
+          - cold
+          - bill
+      - audio: marumi
+        audio_text: Marumi.
+        type: choice
+        prompt: "'Marumi' means..."
+        answer: Dirty
+        distractors:
+          - Broken
+          - Missing
+          - Empty
+      - audio: malamig_na_po_ang_pagkain
+        audio_text: Malamig na po ang pagkain.
+        type: choice
+        prompt: "'Malamig na po ang pagkain' means..."
+        answer: The food has gone cold
+        distractors:
+          - The food is spicy
+          - The food is late
+          - The food is expensive
+      - type: match
+        pairs:
+          - tl: mali
+            en: wrong
+          - tl: kulang
+            en: missing
+          - tl: malamig
+            en: cold
+          - tl: marumi
+            en: dirty

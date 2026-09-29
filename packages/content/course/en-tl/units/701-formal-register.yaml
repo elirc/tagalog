@@ -1,0 +1,396 @@
+id: formal-register
+title: Formal register
+section: mastery
+description: >-
+  Use formal Filipino in letters, speeches, ceremonies, and official notices.
+tip: >-
+  Formal Filipino often favors words such as "ngunit" and "sapagkat", polite
+  forms such as "ninyo", and ay-inverted clauses. These are register choices,
+  not direct one-for-one replacements: context determines whether formal
+  Filipino, conversational Tagalog, English, or code-switching fits best.
+lessons:
+  - id: formal-register-1
+    title: High words, low words
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "The formal equivalent of 'pero' is..."
+        answer: ngunit
+        distractors: [kasi, tapos, siyanga]
+        audio: ngunit
+        audio_text: ngunit
+      - type: match
+        pairs:
+          - { tl: ngunit, en: but (formal) }
+          - { tl: sapagkat, en: because (formal) }
+          - { tl: samakatuwid, en: therefore }
+      - type: translate
+        prompt_tl: Hindi kami dumalo sapagkat malayo ang lugar.
+        answer_en: We did not attend because the place was far.
+        accept: ["We didn't attend because the place was far"]
+        extra_words: [near, sang, cheap, arrived]
+        audio: hindi_kami_dumalo_sapagkat
+      - type: fill_blank
+        sentence: "Malaki ang pinsala; ___, kailangan ng agarang tulong."
+        translation: "The damage is great; therefore, immediate help is needed."
+        answer: samakatuwid
+        options: [samakatuwid, samantala, sapagkat]
+        hint: '"Samakatuwid" draws a conclusion; "sapagkat" gives a cause.'
+      - type: translate
+        prompt_en: The proposal is good, but the budget is insufficient.
+        answer_tl: Mainam ang panukala, ngunit kulang ang pondo.
+        extra_words: [pera, masama, sagana]
+        hint: '"Mainam" is the formal "maganda/mabuti"; "pondo" = fund.'
+      - type: listen
+        audio: hindi_kami_dumalo_sapagkat
+        answer_tl: Hindi kami dumalo sapagkat malayo ang lugar
+        extra_words: [ngunit, samakatuwid, malapit]
+      - type: fill_blank
+        sentence: "___ ang panahon, ipinagpatuloy pa rin ang seremonya."
+        translation: "Notwithstanding the weather, the ceremony still continued."
+        answer: Sa kabila ng
+        options: [Sa kabila ng, Dahil sa, Bago sa]
+        grading: { ng_nang: true }
+      - type: choice
+        prompt: "Which sentence belongs in a printed memo, not a text message?"
+        answer: Kami po ay nagpapaabot ng taos-pusong pasasalamat.
+        distractors: ["Thanks ha!", "Salamat, bes.", "Ok lang, no worries."]
+        audio: kami_po_ay_nagpapaabot_ng_taos_pusong_pasasalamat
+        audio_text: Kami po ay nagpapaabot ng taos-pusong pasasalamat.
+  - id: formal-register-2
+    title: Addressing an audience
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Kagalang-galang na panauhin' means..."
+        answer: Honourable guest
+        distractors: [Late guest, Foreign guest, Hungry guest]
+        audio: kagalang_galang_na_panauhin
+        audio_text: Kagalang-galang na panauhin
+        hint: '"Kagalang-galang" is formed with ka- and a repeated form of "galang".'
+      - type: translate
+        prompt_tl: Magandang umaga po sa inyong lahat, mga kababayan.
+        answer_en: Good morning to all of you, my countrymen.
+        accept: ["Good morning to you all, fellow countrymen"]
+        extra_words: [evening, enemies, none, tomorrow]
+        audio: magandang_umaga_po_sa_inyong_lahat
+      - type: match
+        pairs:
+          - { tl: mga kababayan, en: fellow countrymen }
+          - { tl: panauhing pandangal, en: guest of honour }
+          - { tl: tagapagsalita, en: speaker }
+      - type: fill_blank
+        sentence: "Kagalang-galang na ___, mga bisita, magandang hapon po."
+        translation: "Honourable mayor, guests, good afternoon."
+        answer: alkalde
+        options: [alkalde, katulong, kaibigan]
+        audio: kagalang_galang_na_alkalde
+      - type: translate
+        prompt_en: It is an honour to stand before you today.
+        answer_tl: Isang karangalan pong tumayo sa harap ninyo ngayon.
+        extra_words: [kahihiyan, likod, bukas]
+        hint: '"Karangalan" = honour; "sa harap ninyo" = before you (plural/polite).'
+      - type: listen
+        audio: kagalang_galang_na_panauhin
+        answer_tl: Kagalang-galang na panauhin
+        grading: { hyphens: true }
+        extra_words: [alkalde, kababayan, mga]
+      - type: fill_blank
+        sentence: "Ako po ay ___ ng buong samahan."
+        translation: "I am the representative of the whole organisation."
+        answer: kinatawan
+        options: [kinatawan, katunggali, kasintahan]
+        hint: '"Kinatawan" (from "katawan") = representative.'
+      - type: choice
+        prompt: "'Ako po ay nagpapasalamat' differs from 'Nagpapasalamat po ako' how?"
+        answer: The first uses topic-first ay order, common in formal contexts
+        distractors: [The first is past tense, The first is a question, They mean opposite things]
+        hint: '"Ay" can link a topic-first clause in formal speech and writing.'
+  - id: formal-register-3
+    title: Writing a letter
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: Mahal kong Ginoo, en: Dear Sir }
+          - { tl: Lubos na gumagalang, en: Very respectfully yours }
+          - { tl: liham, en: letter }
+      - type: choice
+        prompt: "How do you sign off a formal Filipino letter?"
+        answer: Lubos na gumagalang
+        distractors: [Ingat ka, See you, Bye na]
+        audio: lubos_na_gumagalang
+        audio_text: Lubos na gumagalang
+      - type: translate
+        prompt_en: I am writing to request your assistance.
+        answer_tl: Sumusulat po ako upang humingi ng inyong tulong.
+        extra_words: [kanyang, tumakbo, pera]
+        grading: { ng_nang: true }
+        hint: '"Upang" is the formal "para" (in order to).'
+      - type: fill_blank
+        sentence: "Mahal kong ___, kalakip po nito ang aking rekomendasyon."
+        translation: "Dear Madam, attached herewith is my recommendation."
+        answer: Ginang
+        options: [Ginang, Kaibigan, Anak]
+        hint: '"Ginoo" = Mr., "Ginang" = Mrs., "Binibini" = Miss.'
+      - type: translate
+        prompt_tl: Umaasa po akong mabibigyan ninyo ito ng magandang pagtingin.
+        answer_en: I hope you will give this favourable consideration.
+        accept: ["I am hoping you will look on this favourably"]
+        extra_words: [refuse, ignore, yesterday, cheap]
+        audio: umaasa_po_akong_mabibigyan
+      - type: listen
+        audio: lubos_na_gumagalang
+        answer_tl: Lubos na gumagalang
+        extra_words: [liham, ginoo, po]
+      - type: fill_blank
+        sentence: "___ po nito ang kopya ng aking katibayan."
+        translation: "Enclosed herewith is a copy of my certificate."
+        answer: Kalakip
+        options: [Kalakip, Kasama, Kalaban]
+      - type: choice
+        prompt: "Which opening suits a complaint letter to an agency?"
+        answer: Nais ko pong iparating ang aking hinaing hinggil sa serbisyo.
+        distractors: ["Ang lala ng service niyo!", "Hoy, ayusin niyo yan.", "Grabe kayo ha."]
+        audio: iparating_ang_aking_hinaing
+        audio_text: Nais ko pong iparating ang aking hinaing hinggil sa serbisyo.
+  - id: formal-register-4
+    title: Deep Tagalog vs Taglish
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "Which jocular coinage is sometimes presented as a 'deep Tagalog' word for chair?"
+        answer: salumpuwit
+        distractors: [upuan, silya, mesa]
+        audio: salumpuwit
+        audio_text: salumpuwit
+        hint: '"Silya" and "upuan" are ordinary words; "salumpuwit" is mainly used as a joke or curiosity.'
+      - type: match
+        pairs:
+          - { tl: silya, en: "chair (borrowed, everyday)" }
+          - { tl: upuan, en: "seat (native, normal)" }
+          - { tl: salumpuwit, en: "chair (jocular coinage)" }
+      - type: translate
+        prompt_tl: Masyadong malalim ang Tagalog niya kaya walang nakaintindi.
+        answer_en: His Tagalog is too deep so nobody understood.
+        accept: ["Her Tagalog is too deep so nobody understood"]
+        extra_words: [shallow, everyone, cheap, sang]
+        audio: masyadong_malalim_ang_tagalog_niya_kaya_walang_nakaintindi
+      - type: fill_blank
+        sentence: "Nag-___ ako ng pagkain gamit ang app kagabi."
+        translation: "I ordered food using the app last night."
+        answer: order
+        options: [order, sulat, tulog]
+        hint: Taglish verbs take real Tagalog affixes — "nag-order" is correct speech.
+      - type: translate
+        prompt_en: Please submit the report by Friday.
+        answer_tl: Pakisumite po ang ulat bago sumapit ang Biyernes.
+        extra_words: [Lunes, pagkatapos, hindi]
+        hint: '"Sumapit" = to arrive (of a time) — formal.'
+      - type: listen
+        audio: masyadong_malalim_ang_tagalog_niya
+        answer_tl: Masyadong malalim ang Tagalog niya
+        extra_words: [mababaw, walang, nakaintindi]
+      - type: fill_blank
+        sentence: "Sa akademikong sanaysay, gamitin ang ___ sa halip na 'discussion'."
+        translation: "In an academic essay, use 'talakayan' instead of 'discussion'."
+        answer: talakayan
+        options: [talakayan, meeting, chikahan]
+      - type: choice
+        prompt: "Which sentence is an example of professional Taglish?"
+        answer: Taglish — "I-check natin ang budget bukas."
+        distractors: ["Pure deep Tagalog with salumpuwit", "Pure Spanish", "Silence only"]
+        hint: Code-switching is one option; register varies by workplace and audience.
+  - id: formal-register-5
+    title: Topic-first clauses with ay
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: Ang bata ay masaya, en: The child is happy (formal) }
+          - { tl: Masaya ang bata, en: The child is happy (normal) }
+          - { tl: Kami ay nagkakaisa, en: We are united (formal) }
+      - type: choice
+        prompt: "'Ang Pilipinas ay isang bansang maunlad' sounds..."
+        answer: Formal / written
+        distractors: [Rude, Childish, Slangy]
+        audio: ang_pilipinas_ay_isang_bansang_maunlad
+        audio_text: Ang Pilipinas ay isang bansang maunlad.
+      - type: translate
+        prompt_en: Education is the key to progress.
+        answer_tl: Ang edukasyon ay susi sa kaunlaran.
+        extra_words: [pinto, kahirapan, hindi]
+        audio: ang_edukasyon_ay_susi_sa_kaunlaran
+      - type: fill_blank
+        sentence: "Ang wika ___ salamin ng kultura."
+        translation: "Language is the mirror of culture."
+        answer: ay
+        options: [ay, ang, sa]
+        hint: '"Ay" links the topic-first construction; it is not simply the verb "to be".'
+      - type: choice
+        prompt: "Rewrite 'Ang guro ay mabait' in everyday order."
+        answer: Mabait ang guro.
+        distractors: [Guro ang mabait., Ay mabait guro., Mabait ay ang guro.]
+        audio: mabait_ang_guro
+        audio_text: Mabait ang guro.
+      - type: listen
+        audio: ang_edukasyon_ay_susi_sa_kaunlaran
+        answer_tl: Ang edukasyon ay susi sa kaunlaran
+        extra_words: [wika, kultura, hindi]
+      - type: translate
+        prompt_tl: Kami po ay handang makipagtulungan sa inyong tanggapan.
+        answer_en: We are ready to cooperate with your office.
+        accept: ["We are willing to work with your office"]
+        extra_words: [unwilling, house, yesterday, alone]
+        audio: kami_po_ay_handang_makipagtulungan
+      - type: fill_blank
+        sentence: "Sila ___ nagpahayag ng kanilang pagsuporta."
+        translation: "They expressed their support."
+        answer: ay
+        options: [ay, ng, kay]
+        grading: { ng_nang: true }
+  - id: formal-register-6
+    title: Ceremonial language
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Taos-pusong pagbati' means..."
+        answer: Heartfelt congratulations
+        distractors: [Cold greeting, Loud shout, Written warning]
+        audio: taos_pusong_pagbati
+        audio_text: Taos-pusong pagbati
+        hint: '"Taos" = sincere, "puso" = heart.'
+      - type: translate
+        prompt_tl: Sa ngalan ng buong pamantasan, binabati namin kayo.
+        answer_en: On behalf of the entire university, we congratulate you.
+        accept: ["In the name of the whole university we congratulate you"]
+        extra_words: [scold, half, tomorrow, market]
+        audio: sa_ngalan_ng_buong_pamantasan
+      - type: match
+        pairs:
+          - { tl: sa ngalan ng, en: on behalf of }
+          - { tl: pagpupugay, en: tribute / salute }
+          - { tl: pagkilala, en: recognition }
+      - type: fill_blank
+        sentence: "Isang ___ sa mga bayaning nag-alay ng buhay."
+        translation: "A tribute to the heroes who offered their lives."
+        answer: pagpupugay
+        options: [pagpupugay, pagkain, paglalaba]
+        audio: isang_pagpupugay_sa_mga_bayani
+      - type: translate
+        prompt_en: We extend our deepest sympathy to the family.
+        answer_tl: Nagpapaabot kami ng taos-pusong pakikiramay sa pamilya.
+        extra_words: [tuwa, galit, malayo]
+        grading: { ng_nang: true }
+        hint: '"Pakikiramay" = condolence; "makiramay" = to share in grief.'
+      - type: listen
+        audio: taos_pusong_pagbati
+        answer_tl: Taos-pusong pagbati
+        grading: { hyphens: true }
+        extra_words: [pagpupugay, pakikiramay, mga]
+      - type: fill_blank
+        sentence: "Nawa'y ___ ng Diyos ang ating bayan."
+        translation: "May God bless our nation."
+        answer: pagpalain
+        options: [pagpalain, kalimutan, iwanan]
+        hint: '"Nawa''y" = may it be that — the optative of prayers and speeches.'
+      - type: choice
+        prompt: "Which is a conventional expression of condolence at a wake?"
+        answer: Nakikiramay po ako sa inyo.
+        distractors: [Congrats po!, Ang saya naman., Balik na ako.]
+        audio: nakikiramay_po_ako_sa_inyo
+        audio_text: Nakikiramay po ako sa inyo.
+  - id: formal-register-7
+    title: News and official prose
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: ayon sa ulat, en: according to the report }
+          - { tl: kautusan, en: order / directive }
+          - { tl: pahayag, en: statement }
+      - type: choice
+        prompt: "'Naglabas ng pahayag ang Malacañang' means..."
+        answer: Malacañang released a statement
+        distractors: [Malacañang closed the road, Malacañang bought a building, Malacañang cancelled classes]
+        audio: naglabas_ng_pahayag_ang_malacanang
+        audio_text: Naglabas ng pahayag ang Malacañang.
+      - type: translate
+        prompt_en: According to the report, the law takes effect next month.
+        answer_tl: Ayon sa ulat, iiral ang batas sa susunod na buwan.
+        extra_words: [nakaraang, tatlong, hindi]
+        grading: { ng_nang: true }
+        hint: '"Iiral" = will take effect / prevail.'
+      - type: fill_blank
+        sentence: "Ipinag-utos ng ___ ang agarang pagsasara ng pabrika."
+        translation: "The department ordered the immediate closure of the factory."
+        answer: kagawaran
+        options: [kagawaran, karinderya, kalabaw]
+        hint: '"Kagawaran" = government department.'
+      - type: translate
+        prompt_tl: Idineklara ng pamahalaan ang lalawigan bilang sakop ng kalamidad.
+        answer_en: The government declared the province under a state of calamity.
+        accept: ["The government declared the province a calamity area"]
+        extra_words: [cancelled, city, cheap, tomorrow]
+        audio: idineklara_ng_pamahalaan_ang_lalawigan
+      - type: listen
+        audio: naglabas_ng_pahayag_ang_malacanang
+        answer_tl: Naglabas ng pahayag ang Malacañang
+        grading: { ng_nang: true }
+        extra_words: [ulat, kautusan, ang]
+      - type: fill_blank
+        sentence: "Ang ___ ay may bisa simula Lunes."
+        translation: "The directive is effective starting Monday."
+        answer: kautusan
+        options: [kautusan, kasiyahan, kasunduan]
+      - type: choice
+        prompt: "Which is a formal headline attribution phrase?"
+        answer: pahayag ni
+        distractors: [chika ni, sabi-sabi ni, hirit ni]
+        hint: Tabloids use "hirit"; broadsheets use "pahayag".
+  - id: formal-register-8
+    title: Switching registers on purpose
+    xp: 15
+    exercises:
+      - type: choice
+        prompt: "You are texting a professor. Which line is right?"
+        answer: Magandang gabi po, Ma'am. Nais ko po sanang magtanong tungkol sa proyekto.
+        distractors: ["Ma'am san na yung project?", "Uy ma'am, ano na?", "Ma'am reply naman."]
+        audio: nais_ko_po_sanang_magtanong
+        audio_text: Nais ko po sanang magtanong tungkol sa proyekto.
+      - type: translate
+        prompt_tl: Sa opisina, pormal; sa barkada, walang pormalan.
+        answer_en: In the office, formal; with friends, no formality.
+        accept: ["At the office formal, with friends no formality"]
+        extra_words: [always, church, expensive, never]
+        audio: sa_opisina_pormal_sa_barkada_walang_pormalan
+      - type: match
+        pairs:
+          - { tl: pormalan, en: formality }
+          - { tl: pakikisama, en: getting along / fitting in }
+          - { tl: hindi bagay, en: not appropriate / doesn't fit }
+      - type: fill_blank
+        sentence: "Hindi ___ ang malalim na Tagalog sa kaswal na usapan."
+        translation: "Deep Tagalog is not appropriate in casual conversation."
+        answer: bagay
+        options: [bagay, mahal, madali]
+      - type: translate
+        prompt_en: Let us keep the formality for the ceremony itself.
+        answer_tl: Itabi na lang natin ang pormalan para sa mismong seremonya.
+        extra_words: [tapon, kalimutan, bukas]
+        hint: '"Itabi" = set aside for later.'
+      - type: listen
+        audio: sa_opisina_pormal
+        answer_tl: Sa opisina, pormal
+        accept: ["Sa opisina pormal"]
+        extra_words: [barkada, walang, pormalan]
+      - type: fill_blank
+        sentence: "Kapag kausap ang lolo ko, madalas akong gumagamit ng ___."
+        translation: "When talking to my grandfather, I often use 'po'."
+        answer: po
+        options: [po, mura, balbal]
+      - type: choice
+        prompt: "Which is a courteous register to try with a stranger your age in Manila?"
+        answer: Polite Taglish with occasional po
+        distractors: [Deep literary Tagalog, Pure English only, Street slang]
+        hint: Over-formality can read as sarcasm; under-formality reads as rude.

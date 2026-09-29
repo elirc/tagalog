@@ -1,0 +1,403 @@
+# Generated from 506-holy-week.yaml. Review pass 8 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: holy-week-review-08
+title: Holy Week - Review 8
+section: culture-and-media
+description: "Review holy week. Recommended interval: three months later."
+tip: Answer from memory before using choices or hints. This long-term retention pass changes the exercise
+  order between reviews.
+lessons:
+  - id: holy-week-2-review-08
+    title: Church and prayer - Long-term retention
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: simbahan
+            en: church
+          - tl: misa
+            en: mass
+          - tl: dasal
+            en: prayer
+          - tl: kandila
+            en: candle
+      - type: translate
+        prompt_tl: Pitong simbahan ang pinuntahan nila.
+        answer_en: They visited seven churches.
+        extra_words:
+          - three
+          - houses
+          - built
+      - type: choice
+        prompt: "'Visita Iglesia' is the custom of..."
+        answer: Visiting several churches in one day
+        distractors:
+          - Staying home all week
+          - Cleaning the church
+          - Ringing the bells at noon
+      - audio: tahimik_ang_simbahan
+        type: listen
+        answer_tl: Tahimik ang simbahan
+        extra_words:
+          - maingay
+          - bahay
+      - type: translate
+        prompt_en: My grandmother prays every afternoon.
+        answer_tl: Nagdarasal ang lola ko tuwing hapon.
+        extra_words:
+          - umaga
+          - kumakain
+          - bata
+      - type: fill_blank
+        sentence: Nagsindi siya ng ___ sa harap ng altar.
+        translation: She lit a candle in front of the altar.
+        answer: kandila
+        options:
+          - kandila
+          - palaspas
+          - dasal
+      - type: translate
+        prompt_tl: Nagsisimba kami tuwing Biyernes Santo.
+        answer_en: We go to church every Good Friday.
+        extra_words:
+          - work
+          - Sunday
+          - cook
+      - audio: nagsisimba
+        audio_text: Nagsisimba.
+        type: choice
+        prompt: "'Nagsisimba' means..."
+        answer: Goes to church
+        distractors:
+          - Goes to work
+          - Cooks a meal
+          - Sings a song
+  - id: holy-week-3-review-08
+    title: Pabasa and Senakulo - Long-term retention
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: pabasa
+            en: chanted reading of the Pasyon
+          - tl: senakulo
+            en: passion play
+          - tl: kanta
+            en: song
+          - tl: kuwento
+            en: story
+      - audio: pabasa
+        audio_text: Pabasa.
+        type: choice
+        prompt: The 'Pabasa' is...
+        answer: The chanted reading of the Pasyon
+        distractors:
+          - A parade of floats
+          - A shared midnight meal
+          - A children's game
+      - type: translate
+        prompt_tl: Hindi lahat ng pamilya ay nagpapabasa.
+        answer_en: Not every family holds a Pabasa.
+        extra_words:
+          - always
+          - church
+          - sings
+      - type: translate
+        prompt_en: The neighbours take turns reading.
+        answer_tl: Nagpapalitan ang mga kapitbahay sa pagbabasa.
+        extra_words:
+          - bata
+          - tumatakbo
+          - gabi
+      - audio: kumakanta_sila_buong_gabi
+        type: listen
+        answer_tl: Kumakanta sila buong gabi
+        extra_words:
+          - natutulog
+          - umaga
+      - type: choice
+        prompt: "'Dula' means..."
+        answer: A play
+        distractors:
+          - A prayer
+          - A candle
+          - A procession
+      - type: fill_blank
+        sentence: Isang dula ang ___ tungkol sa pagpapakasakit ni Kristo.
+        translation: The Senakulo is a play about the passion of Christ.
+        answer: senakulo
+        options:
+          - senakulo
+          - pabasa
+          - palaspas
+      - type: translate
+        prompt_tl: Buong gabi ang pabasa sa kanilang kapilya.
+        answer_en: The Pabasa lasts all night at their chapel.
+        extra_words:
+          - short
+          - morning
+          - school
+  - id: holy-week-4-review-08
+    title: What people give up - Long-term retention
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Walang kumakain ng karne tuwing Biyernes Santo sa bahay namin.
+        answer_en: Nobody eats meat on Good Friday in our house.
+        extra_words:
+          - always
+          - fish
+          - market
+      - audio: nag_aayuno
+        audio_text: Nag-aayuno.
+        type: choice
+        prompt: "'Nag-aayuno' means..."
+        answer: Is fasting
+        distractors:
+          - Is resting
+          - Is singing
+          - Is cooking
+      - type: match
+        pairs:
+          - tl: pag-aayuno
+            en: fasting
+          - tl: karne
+            en: meat
+          - tl: isda
+            en: fish
+          - tl: gulay
+            en: vegetables
+      - type: translate
+        prompt_tl: Nagpapahinga ang karamihan sa bahay.
+        answer_en: Most people rest at home.
+        extra_words:
+          - work
+          - travel
+          - cook
+      - audio: tahimik_ang_mga_kalsada
+        audio_text: Tahimik ang mga kalsada.
+        type: choice
+        prompt: How do you say 'the streets are quiet'?
+        answer: Tahimik ang mga kalsada
+        distractors:
+          - Maingay ang mga kalsada
+          - Bukas ang mga kalsada
+          - Malapit ang mga kalsada
+      - audio: sarado_ang_tindahan
+        type: listen
+        answer_tl: Sarado ang tindahan
+        extra_words:
+          - bukas
+          - palengke
+      - type: translate
+        prompt_en: Many shops are closed on Good Friday.
+        answer_tl: Maraming tindahan ang sarado tuwing Biyernes Santo.
+        extra_words:
+          - bukas
+          - bahay
+          - mabilis
+      - type: fill_blank
+        sentence: Isda at ___ lang ang niluto namin.
+        translation: We only cooked fish and vegetables.
+        answer: gulay
+        options:
+          - gulay
+          - karne
+          - manok
+  - id: holy-week-5-review-08
+    title: Easter morning - Long-term retention
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Naglakad ang ___ mula sa plasa papunta sa simbahan.
+        translation: The procession walked from the plaza to the church.
+        answer: prusisyon
+        options:
+          - prusisyon
+          - kandila
+          - kanta
+      - type: translate
+        prompt_tl: Alas-kuwatro ng madaling-araw ang Salubong.
+        answer_en: The Salubong is at four in the morning.
+        extra_words:
+          - evening
+          - church
+          - six
+      - audio: salubong
+        audio_text: Salubong.
+        type: choice
+        prompt: The 'Salubong' happens...
+        answer: At dawn on Easter Sunday
+        distractors:
+          - At noon on Palm Sunday
+          - At midnight on Good Friday
+          - On Christmas Eve
+      - type: match
+        pairs:
+          - tl: Salubong
+            en: the dawn Easter meeting rite
+          - tl: madaling-araw
+            en: dawn
+          - tl: prusisyon
+            en: procession
+          - tl: pagkabuhay
+            en: resurrection
+      - type: translate
+        prompt_tl: Masaya ang mga tao pagkatapos ng misa.
+        answer_en: The people were happy after the mass.
+        extra_words:
+          - before
+          - sad
+          - church
+      - type: choice
+        prompt: "'Madaling-araw' means..."
+        answer: The small hours before sunrise
+        distractors:
+          - Late afternoon
+          - Around noon
+          - Just after sunset
+      - audio: maaga_kaming_gumising
+        type: listen
+        answer_tl: Maaga kaming gumising
+        extra_words:
+          - natulog
+          - gabi
+      - type: translate
+        prompt_en: The children were still sleepy.
+        answer_tl: Inaantok pa ang mga bata.
+        extra_words:
+          - gutom
+          - matanda
+          - bahay
+  - id: holy-week-6-review-08
+    title: Talking about the week - Long-term retention
+    xp: 10
+    exercises:
+      - audio: uuwi_kami_sa_probinsiya
+        type: listen
+        answer_tl: Uuwi kami sa probinsiya
+        extra_words:
+          - mananatili
+          - bahay
+      - type: fill_blank
+        sentence: Mahaba ang ___ ngayong Semana Santa.
+        translation: The break is long this Holy Week.
+        answer: bakasyon
+        options:
+          - bakasyon
+          - prusisyon
+          - kandila
+      - type: match
+        pairs:
+          - tl: probinsiya
+            en: the province
+          - tl: bakasyon
+            en: holiday break
+          - tl: uuwi
+            en: will go home
+          - tl: plano
+            en: plan
+      - type: translate
+        prompt_en: Are you going home to the province?
+        answer_tl: Uuwi ka ba sa probinsiya?
+        extra_words:
+          - saan
+          - mamaya
+          - bahay
+      - type: choice
+        prompt: Someone asks 'Ano ang plano ninyo sa Mahal na Araw?' A natural answer is...
+        answer: Uuwi po kami sa probinsiya
+        distractors:
+          - Bilog po ang prutas
+          - Alas-dose po ng tanghali
+          - Wala pong palaspas
+      - type: translate
+        prompt_en: We will see each other after Easter.
+        answer_tl: Magkikita tayo pagkatapos ng Pasko ng Pagkabuhay.
+        extra_words:
+          - bago
+          - kahapon
+          - umaga
+      - audio: nanatili_kami_sa_maynila
+        audio_text: Nanatili kami sa Maynila.
+        type: choice
+        prompt: How do you say 'we stayed in Manila'?
+        answer: Nanatili kami sa Maynila
+        distractors:
+          - Umalis kami sa Maynila
+          - Bumalik kami sa Maynila
+          - Naghintay kami sa Maynila
+      - type: translate
+        prompt_tl: Puno ang mga bus papuntang Bikol.
+        answer_en: The buses to Bicol are full.
+        extra_words:
+          - empty
+          - train
+          - cheap
+  - id: holy-week-1-review-08
+    title: The days of the week - Long-term retention
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: Which day is 'Huwebes Santo'?
+        answer: Maundy Thursday
+        distractors:
+          - Good Friday
+          - Black Saturday
+          - Palm Sunday
+      - type: translate
+        prompt_en: Easter Sunday is next week.
+        answer_tl: Sa isang linggo ang Linggo ng Pagkabuhay.
+        extra_words:
+          - kahapon
+          - buwan
+          - umaga
+      - audio: semana_santa
+        type: listen
+        answer_tl: Semana Santa
+        extra_words:
+          - pasko
+          - bagong
+      - type: fill_blank
+        sentence: Pista opisyal ang ___ Santo sa Pilipinas.
+        translation: Good Friday is a public holiday in the Philippines.
+        answer: Biyernes
+        options:
+          - Biyernes
+          - Huwebes
+          - Sabado
+      - type: translate
+        prompt_tl: Nagsisimula ang Mahal na Araw sa Linggo ng Palaspas.
+        answer_en: Holy Week begins on Palm Sunday.
+        extra_words:
+          - ends
+          - Friday
+          - church
+      - audio: palaspas
+        audio_text: Palaspas.
+        type: choice
+        prompt: "'Palaspas' is..."
+        answer: A woven palm frond
+        distractors:
+          - A candle
+          - A wooden cross
+          - A church bell
+      - audio: mahal_na_araw
+        audio_text: Mahal na Araw.
+        type: choice
+        prompt: "'Mahal na Araw' refers to..."
+        answer: Holy Week
+        distractors:
+          - Christmas Day
+          - All Saints' Day
+          - New Year
+      - type: match
+        pairs:
+          - tl: Mahal na Araw
+            en: Holy Week
+          - tl: Linggo ng Palaspas
+            en: Palm Sunday
+          - tl: Biyernes Santo
+            en: Good Friday
+          - tl: Linggo ng Pagkabuhay
+            en: Easter Sunday

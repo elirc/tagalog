@@ -1,0 +1,269 @@
+id: renting-a-motorbike
+title: Renting a motorbike
+section: out-and-about
+description: Rent a motorbike or a bicycle for the day, check it over, and return it without trouble.
+tip: >-
+  A motorcycle or scooter is a "motor" in everyday speech; a bicycle is a
+  "bisikleta" or just a "bike". "Magrenta" is to rent and "magparenta" is to
+  rent out, so the shop is asked "Nagpaparenta po ba kayo ng motor?" Rates come
+  "kada araw" or "kada oras", and shops usually ask for a deposit
+  ("deposito") and hold a copy of your licence.
+lessons:
+  - id: renting-a-motorbike-1
+    title: Renting words
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: motor, en: motorcycle }
+          - { tl: bisikleta, en: bicycle }
+          - { tl: magrenta, en: to rent }
+          - { tl: kada araw, en: per day }
+      - type: choice
+        prompt: "'Magrerenta ako ng motor bukas' means..."
+        answer: I will rent a motorbike tomorrow
+        distractors: [I will buy a motorbike tomorrow, I will return the motorbike tomorrow, I will ride a motorbike tomorrow]
+        audio: magrerenta_ako_ng_motor_bukas
+        audio_text: Magrerenta ako ng motor bukas.
+      - type: translate
+        prompt_en: Do you rent out bicycles?
+        answer_tl: Nagpaparenta po ba kayo ng bisikleta?
+        extra_words: [motor, mamaya, mahal]
+      - type: fill_blank
+        sentence: "Magkano po ang renta ___ araw?"
+        translation: "How much is the rent per day?"
+        answer: kada
+        options: [kada, mamaya, bukas]
+      - type: translate
+        prompt_tl: Tatlong araw po namin itong kailangan.
+        answer_en: We need it for three days.
+        extra_words: [two, hours, tomorrow]
+      - type: choice
+        prompt: "'Pahiram po ng lisensya ninyo' means the shop wants..."
+        answer: To hold your licence
+        distractors: [To hold your passport, To see your receipt, To copy your address]
+        audio: pahiram_po_ng_lisensya_ninyo
+        audio_text: Pahiram po ng lisensya ninyo.
+      - type: listen
+        audio: nagpaparenta_po_ba_kayo_ng_bisikleta
+        answer_tl: Nagpaparenta po ba kayo ng bisikleta
+        extra_words: [motor, magkano]
+      - type: translate
+        prompt_en: I want to rent a scooter for one day.
+        answer_tl: Gusto ko pong magrenta ng scooter nang isang araw.
+        extra_words: [bisikleta, dalawang, mamaya]
+  - id: renting-a-motorbike-2
+    title: Rates and deposit
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: deposito, en: deposit }
+          - { tl: lisensya, en: driver's licence }
+          - { tl: dagdag bayad, en: extra charge }
+          - { tl: lumagpas sa oras, en: went past the time }
+      - type: choice
+        prompt: "'Limang daan po kada araw' means..."
+        answer: It is five hundred per day
+        distractors: [It is five hundred per hour, It is five hundred per week, It is five hundred for the deposit]
+        audio: limang_daan_po_kada_araw
+        audio_text: Limang daan po kada araw.
+      - type: translate
+        prompt_tl: Kailangan po ng deposito na isang libo.
+        answer_en: A deposit of one thousand is needed.
+        extra_words: [two, hundred, receipt]
+      - type: fill_blank
+        sentence: "Ibabalik po ang ___ kapag isinauli ninyo ang motor."
+        translation: "The deposit will be returned when you return the motorbike."
+        answer: deposito
+        options: [deposito, lisensya, resibo]
+      - type: translate
+        prompt_en: Is the fuel included?
+        answer_tl: Kasama po ba ang gasolina?
+        extra_words: [helmet, bayad, bukas]
+      - type: choice
+        prompt: "'May dagdag bayad kapag lumagpas kayo sa oras' means..."
+        answer: There is an extra charge if you go past the time
+        distractors: [There is a discount if you return it early, There is no charge for the first hour, There is an extra charge for the helmet]
+        audio: may_dagdag_bayad_kapag_lumagpas_kayo_sa_oras
+        audio_text: May dagdag bayad kapag lumagpas kayo sa oras.
+      - type: listen
+        audio: kasama_po_ba_ang_gasolina
+        answer_tl: Kasama po ba ang gasolina
+        extra_words: [helmet, deposito]
+      - type: translate
+        prompt_en: May I pay when I come back?
+        answer_tl: Pwede po bang magbayad pagbalik ko?
+        extra_words: [ngayon, deposito, mamaya]
+  - id: renting-a-motorbike-3
+    title: Checking the bike
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: preno, en: brakes }
+          - { tl: ilaw, en: light }
+          - { tl: gasgas, en: scratch }
+          - { tl: hangin sa gulong, en: air in the tires }
+      - type: choice
+        prompt: "'Mahina ang preno' means..."
+        answer: The brakes are weak
+        distractors: [The lights are weak, The tires are flat, The engine is noisy]
+        audio: mahina_ang_preno
+        audio_text: Mahina ang preno.
+      - type: translate
+        prompt_en: There is already a scratch here.
+        answer_tl: May gasgas na po dito.
+        extra_words: [bago, gulong, mamaya]
+      - type: fill_blank
+        sentence: "Kulang po ang ___ sa gulong."
+        translation: "The tire does not have enough air."
+        answer: hangin
+        options: [hangin, tubig, gasolina]
+      - type: translate
+        prompt_tl: Kunan po natin ng litrato ang motor bago umalis.
+        answer_en: Let us take a photo of the motorbike before we leave.
+        extra_words: [after, pay, tomorrow]
+      - type: choice
+        prompt: "The shop says 'Puno po ang tangke.' This means..."
+        answer: The tank is full
+        distractors: [The tank is empty, The tank is leaking, The tank is small]
+        audio: puno_po_ang_tangke
+        audio_text: Puno po ang tangke.
+      - type: listen
+        audio: mahina_ang_preno
+        answer_tl: Mahina ang preno
+        extra_words: [malakas, ilaw]
+      - type: translate
+        prompt_en: Please check the brakes first.
+        answer_tl: Pakitingnan po muna ang preno.
+        extra_words: [ilaw, mamaya, gulong]
+  - id: renting-a-motorbike-4
+    title: Helmet and licence
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: helmet, en: helmet }
+          - { tl: isuot, en: to wear }
+          - { tl: angkas, en: pillion passenger }
+          - { tl: makipot na daan, en: narrow road }
+      - type: choice
+        prompt: "'Isuot mo ang helmet' means..."
+        answer: Put on the helmet
+        distractors: [Take off the helmet, Buy a new helmet, Bring your own helmet]
+        audio: isuot_mo_ang_helmet
+        audio_text: Isuot mo ang helmet.
+      - type: translate
+        prompt_en: A helmet is required here.
+        answer_tl: Kailangan pong magsuot ng helmet dito.
+        extra_words: [bawal, mamaya, bisikleta]
+      - type: fill_blank
+        sentence: "May ___ po ako, dalawa kami."
+        translation: "I have a pillion passenger, there are two of us."
+        answer: angkas
+        options: [angkas, helmet, lisensya]
+      - type: translate
+        prompt_tl: Dalhin mo palagi ang lisensya mo.
+        answer_en: Always bring your licence.
+        extra_words: [helmet, never, tomorrow]
+      - type: choice
+        prompt: "'Dahan-dahan lang sa makipot na daan' advises you to..."
+        answer: Go slowly on the narrow road
+        distractors: [Stop before the narrow road, Turn back at the narrow road, Park beside the narrow road]
+        audio: dahan_dahan_lang_sa_makipot_na_daan
+        audio_text: Dahan-dahan lang sa makipot na daan.
+      - type: listen
+        audio: isuot_mo_ang_helmet
+        answer_tl: Isuot mo ang helmet
+        extra_words: [alisin, lisensya]
+      - type: translate
+        prompt_en: Do you have a helmet for my companion?
+        answer_tl: May helmet po ba para sa kasama ko?
+        extra_words: [angkas, bukas, gulong]
+  - id: renting-a-motorbike-5
+    title: Trouble with the rental
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: nasiraan sa daan, en: broke down on the road }
+          - { tl: naubusan ng gasolina, en: ran out of fuel }
+          - { tl: nawala ang susi, en: the key is lost }
+          - { tl: hindi maibabalik, en: cannot be returned }
+      - type: choice
+        prompt: "'Naubusan ako ng gasolina' means..."
+        answer: I ran out of fuel
+        distractors: [I ran out of money, I lost the key, I had a flat tire]
+        audio: naubusan_ako_ng_gasolina
+        audio_text: Naubusan ako ng gasolina.
+      - type: translate
+        prompt_en: I cannot return it today.
+        answer_tl: Hindi ko po maibabalik ngayon.
+        extra_words: [bukas, deposito, gulong]
+      - type: fill_blank
+        sentence: "___ po ang susi ng motor, hinahanap ko pa."
+        translation: "The motorbike key is lost, I am still looking for it."
+        answer: Nawala
+        options: [Nawala, Nasira, Naubos]
+      - type: translate
+        prompt_tl: Nasiraan ako sa daan, pasensya na po.
+        answer_en: I broke down on the road, I am sorry.
+        extra_words: [tomorrow, tire, late]
+      - type: choice
+        prompt: "You call the shop about a flat tire. Say:"
+        answer: Flat po ang gulong ng motor
+        distractors: [Wala po akong helmet ngayon, Nawala po ang susi ng motor, Ubos na po ang gasolina]
+        audio: flat_po_ang_gulong_ng_motor
+        audio_text: Flat po ang gulong ng motor.
+      - type: listen
+        audio: naubusan_ako_ng_gasolina
+        answer_tl: Naubusan ako ng gasolina
+        extra_words: [susi, motor]
+      - type: translate
+        prompt_en: Where is the nearest gas station?
+        answer_tl: Nasaan po ang pinakamalapit na gasolinahan?
+        extra_words: [talyer, magkano, bukas]
+  - id: renting-a-motorbike-6
+    title: Returning it
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Isasauli ko po bukas ng umaga' means..."
+        answer: I will return it tomorrow morning
+        distractors: [I will rent it again tomorrow morning, I will return it tomorrow evening, I will pay for it tomorrow morning]
+        audio: isasauli_ko_po_bukas_ng_umaga
+        audio_text: Isasauli ko po bukas ng umaga.
+      - type: translate
+        prompt_en: Here is the key and the helmet.
+        answer_tl: Eto po ang susi at ang helmet.
+        extra_words: [gulong, deposito, bukas]
+      - type: match
+        pairs:
+          - { tl: isauli, en: to return something }
+          - { tl: walang sira, en: no damage }
+          - { tl: balik ng deposito, en: deposit refund }
+          - { tl: nasa oras, en: on time }
+      - type: translate
+        prompt_tl: Walang sira, ibabalik ko po ang deposito.
+        answer_en: There is no damage, I will return the deposit.
+        extra_words: [tomorrow, licence, helmet]
+      - type: fill_blank
+        sentence: "___ po kayong nakabalik, salamat."
+        translation: "You got back on time, thank you."
+        answer: Nasa oras
+        options: [Nasa oras, Huli, Maaga]
+      - type: choice
+        prompt: "'Ibinalik ko na po ang motor' means..."
+        answer: I have returned the motorbike
+        distractors: [I have rented the motorbike, I have repaired the motorbike, I have refuelled the motorbike]
+        audio: ibinalik_ko_na_po_ang_motor
+        audio_text: Ibinalik ko na po ang motor.
+      - type: listen
+        audio: isasauli_ko_po_bukas_ng_umaga
+        answer_tl: Isasauli ko po bukas ng umaga
+        extra_words: [hapon, motor]
+      - type: translate
+        prompt_en: We will rent again next time.
+        answer_tl: Magrerenta po ulit kami sa susunod.
+        extra_words: [bukas, deposito, motor]

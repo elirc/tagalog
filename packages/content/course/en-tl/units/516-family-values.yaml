@@ -1,0 +1,261 @@
+id: family-values
+title: Family values
+section: culture-and-media
+description: Discuss the ideas that shape family life — respect for elders, birth order, gratitude, and shared obligation.
+tip: >-
+  Three words carry a lot of weight here: "galang" (respect), "utang na loob"
+  (a debt of gratitude you repay over a lifetime) and "hiya" (a sense of shame
+  or delicacy about imposing). They are ideals people talk about, not rules
+  everyone follows. Example: "May utang na loob ako sa tita ko." = I owe my aunt
+  a debt of gratitude.
+lessons:
+  - id: family-values-1
+    title: Respect for elders
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: galang, en: respect }
+          - { tl: matanda, en: an elder }
+          - { tl: mano, en: the hand-to-forehead greeting }
+          - { tl: po, en: the politeness particle }
+      - type: choice
+        prompt: "'Mano po' is..."
+        answer: Asking to take an elder's hand to your forehead
+        distractors: [Asking for money, Asking permission to leave, Asking for a blessing at church]
+        audio: mano_po
+        audio_text: Mano po.
+      - type: choice
+        prompt: "'Galang' means..."
+        answer: Respect
+        distractors: [Shame, Gratitude, Patience]
+        audio: galang
+        audio_text: Galang.
+      - type: translate
+        prompt_tl: Nagmamano ang mga bata sa lolo nila.
+        answer_en: The children take their grandfather's hand to their forehead.
+        extra_words: [wave, mother, kiss]
+      - type: fill_blank
+        sentence: "Turo sa amin ang ___ sa nakatatanda."
+        translation: "We were taught respect for our elders."
+        answer: paggalang
+        options: [paggalang, pagkain, paglalakad]
+      - type: listen
+        audio: mano_po_lola
+        answer_tl: Mano po lola
+        extra_words: [salamat, bukas]
+      - type: translate
+        prompt_en: We use po when speaking to older people.
+        answer_tl: Ginagamit namin ang po kapag kausap ang nakatatanda.
+        extra_words: [bata, bahay, hindi]
+      - type: choice
+        prompt: "'Nakatatanda' means..."
+        answer: Someone older than you
+        distractors: [Someone younger, Someone the same age, Someone unrelated]
+  - id: family-values-2
+    title: Birth order
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: panganay, en: eldest child }
+          - { tl: bunso, en: youngest child }
+          - { tl: ate, en: older sister }
+          - { tl: kuya, en: older brother }
+      - type: choice
+        prompt: "'Panganay' means..."
+        answer: The eldest child
+        distractors: [The youngest child, The middle child, An only child]
+        audio: panganay
+        audio_text: Panganay.
+      - type: translate
+        prompt_tl: Panganay ako sa apat na magkakapatid.
+        answer_en: I am the eldest of four siblings.
+        extra_words: [youngest, three, cousins]
+      - type: fill_blank
+        sentence: "Si Ana ang ___ kaya siya ang pinakabata."
+        translation: "Ana is the youngest, so she is the smallest one."
+        answer: bunso
+        options: [bunso, panganay, pinsan]
+      - type: translate
+        prompt_en: We call our older brother kuya.
+        answer_tl: Kuya ang tawag namin sa nakatatandang kapatid.
+        extra_words: [ate, bata, bahay]
+      - type: listen
+        audio: panganay_siya
+        answer_tl: Panganay siya
+        extra_words: [bunso, bata]
+      - type: choice
+        prompt: "How do you say 'the eldest often helps out'?"
+        answer: Madalas tumulong ang panganay
+        distractors: [Madalas umalis ang panganay, Bihirang tumulong ang panganay, Hindi tumutulong ang panganay]
+        audio: madalas_tumulong_ang_panganay
+        audio_text: Madalas tumulong ang panganay.
+      - type: translate
+        prompt_tl: Marami ang inaasahan sa panganay.
+        answer_en: A lot is expected of the eldest.
+        extra_words: [little, youngest, nothing]
+  - id: family-values-3
+    title: Utang na loob
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Utang na loob' means..."
+        answer: A debt of gratitude
+        distractors: [A bank loan, An unpaid bill, A promise to a friend]
+        audio: utang_na_loob
+        audio_text: Utang na loob.
+      - type: match
+        pairs:
+          - { tl: utang na loob, en: debt of gratitude }
+          - { tl: kabutihan, en: kindness }
+          - { tl: ganti, en: to repay in kind }
+          - { tl: pasasalamat, en: thanks }
+      - type: translate
+        prompt_tl: May utang na loob ako sa tita ko.
+        answer_en: I owe my aunt a debt of gratitude.
+        extra_words: [money, uncle, paid]
+      - type: fill_blank
+        sentence: "Hindi mabibili ng pera ang ___ nila sa amin."
+        translation: "Their kindness to us cannot be bought with money."
+        answer: kabutihan
+        options: [kabutihan, kaarawan, kaugalian]
+      - type: choice
+        prompt: "'Gagantihan ko ang kabutihan mo' means..."
+        answer: I will repay your kindness
+        distractors: [I will forget your kindness, I will take revenge on you, I will pay you tomorrow]
+      - type: listen
+        audio: malaki_ang_utang_na_loob_ko
+        answer_tl: Malaki ang utang na loob ko
+        extra_words: [maliit, bukas]
+      - type: translate
+        prompt_en: She paid for my schooling.
+        answer_tl: Siya ang nagpaaral sa akin.
+        extra_words: [bahay, bumili, kahapon]
+      - type: translate
+        prompt_tl: Habambuhay kong tatandaan iyon.
+        answer_en: I will remember that for the rest of my life.
+        extra_words: [forget, tomorrow, money]
+  - id: family-values-4
+    title: Hiya and getting along
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: hiya, en: shame or delicacy }
+          - { tl: pakikisama, en: getting along with others }
+          - { tl: nakakahiya, en: embarrassing }
+          - { tl: pabigat, en: a burden }
+      - type: choice
+        prompt: "'Nakakahiya' is closest to..."
+        answer: How embarrassing, I feel awkward imposing
+        distractors: [How exciting, How expensive, How far]
+        audio: nakakahiya
+        audio_text: Nakakahiya.
+      - type: translate
+        prompt_tl: Nahihiya akong manghingi ng tulong.
+        answer_en: I feel awkward about asking for help.
+        extra_words: [happy, money, refuse]
+      - type: fill_blank
+        sentence: "Ayaw niyang maging ___ sa kapatid niya."
+        translation: "He doesn't want to be a burden to his sibling."
+        answer: pabigat
+        options: [pabigat, panganay, pinsan]
+      - type: choice
+        prompt: "'Pakikisama' means..."
+        answer: Getting along and going along with the group
+        distractors: [Speaking your mind, Working alone, Keeping a secret]
+      - type: listen
+        audio: nakakahiya_naman
+        answer_tl: Nakakahiya naman
+        extra_words: [masaya, bukas]
+      - type: translate
+        prompt_en: Sometimes people agree just to keep the peace.
+        answer_tl: Minsan pumapayag ang iba para lang walang gulo.
+        extra_words: [lagi, bahay, malaki]
+      - type: translate
+        prompt_tl: Hindi masama ang tumanggi nang magalang.
+        answer_en: There is nothing wrong with refusing politely.
+        extra_words: [always, agree, family]
+  - id: family-values-5
+    title: Helping each other
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: sinusuportahan, en: is supporting }
+          - { tl: padala, en: money sent home }
+          - { tl: gastusin, en: expenses }
+          - { tl: magkakapatid, en: siblings }
+      - type: choice
+        prompt: "Which sentence means 'she supports her parents'?"
+        answer: Sinusuportahan niya ang mga magulang niya
+        distractors: [Sinusuportahan siya ng mga magulang niya, Iniwan niya ang mga magulang niya, Binisita niya ang mga magulang niya]
+        audio: sinusuportahan_niya_ang_mga_magulang_niya
+        audio_text: Sinusuportahan niya ang mga magulang niya.
+      - type: translate
+        prompt_tl: Buwan-buwan siyang nagpapadala sa probinsiya.
+        answer_en: She sends money to the province every month.
+        extra_words: [yearly, city, receives]
+      - type: fill_blank
+        sentence: "Hinati-hati ng magkakapatid ang ___ sa ospital."
+        translation: "The siblings split the hospital expenses among themselves."
+        answer: gastusin
+        options: [gastusin, pagkain, bahay]
+      - type: translate
+        prompt_en: Many households live together across three generations.
+        answer_tl: Maraming pamilya ang magkakasama sa isang bahay hanggang tatlong salinlahi.
+        extra_words: [mag-isa, malayo, walang]
+      - type: listen
+        audio: magkakasama_sila_sa_isang_bahay
+        answer_tl: Magkakasama sila sa isang bahay
+        extra_words: [magkakalayo, bukas]
+      - type: choice
+        prompt: "'Salinlahi' means..."
+        answer: A generation
+        distractors: [A household, A neighbourhood, An inheritance]
+      - type: translate
+        prompt_tl: Hindi ito ganito sa lahat ng pamilya.
+        answer_en: It is not like this in every family.
+        extra_words: [always, mine, house]
+  - id: family-values-6
+    title: Talking about your family
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "Someone asks 'Ilan kayong magkakapatid?' You answer..."
+        answer: Lima po kami
+        distractors: [Sa Maynila po, Bukas po, Panganay po ang tatay ko]
+      - type: translate
+        prompt_en: Do you live with your parents?
+        answer_tl: Kasama mo ba ang mga magulang mo?
+        extra_words: [saan, bukas, bahay]
+      - type: match
+        pairs:
+          - { tl: kasama, en: living with }
+          - { tl: malapit, en: close }
+          - { tl: umuuwi, en: goes home }
+          - { tl: tuwing Linggo, en: every Sunday }
+      - type: fill_blank
+        sentence: "Umuuwi ako sa amin ___ Linggo."
+        translation: "I go home to my family every Sunday."
+        answer: tuwing
+        options: [tuwing, kahapon, mamaya]
+      - type: listen
+        audio: kasama_ko_ang_lola_ko
+        answer_tl: Kasama ko ang lola ko
+        extra_words: [malayo, bukas]
+      - type: translate
+        prompt_tl: Malapit kami sa isa't isa.
+        answer_en: We are close to one another.
+        extra_words: [far, angry, house]
+      - type: choice
+        prompt: "How do you say 'my family means a lot to me'?"
+        answer: Malaki ang halaga ng pamilya ko sa akin
+        distractors: [Malayo ang pamilya ko sa akin, Maliit ang bahay ng pamilya ko, Marami ang kaibigan ko]
+        audio: malaki_ang_halaga_ng_pamilya_ko_sa_akin
+        audio_text: Malaki ang halaga ng pamilya ko sa akin.
+      - type: translate
+        prompt_en: I call them every week.
+        answer_tl: Tinatawagan ko sila linggo-linggo.
+        extra_words: [minsan, bahay, bukas]

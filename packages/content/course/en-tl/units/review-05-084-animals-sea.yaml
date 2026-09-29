@@ -1,0 +1,406 @@
+# Generated from 084-animals-sea.yaml. Review pass 5 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: animals-sea-review-05
+title: Sea creatures - Review 5
+section: foundations
+description: "Review sea creatures. Recommended interval: two weeks later."
+tip: Answer from memory before using choices or hints. This production pass changes the exercise order between
+  reviews.
+lessons:
+  - id: animals-sea-5-review-05
+    title: Seafood at the table - Production
+    xp: 10
+    exercises:
+      - audio: bilasa
+        audio_text: Bilasa.
+        type: choice
+        prompt: "'Bilasa' means..."
+        answer: No longer fresh
+        distractors:
+          - Very fresh
+          - Salted
+          - Frozen
+      - type: translate
+        prompt_tl: Inihaw na isda ang paborito ko.
+        answer_en: Grilled fish is my favorite.
+        extra_words:
+          - fried
+          - shrimp
+          - soup
+      - type: translate
+        prompt_en: Is this fish fresh?
+        answer_tl: Sariwa po ba ang isdang ito?
+        extra_words:
+          - bilasa
+          - mahal
+          - hipon
+      - type: fill_blank
+        sentence: ___ na hipon ang niluto niya.
+        translation: She cooked fried shrimp.
+        answer: Pinirito
+        options:
+          - Pinirito
+          - Inihaw
+          - Sariwa
+          - Bilasa
+      - type: choice
+        prompt: How do you check freshness at a fish stall?
+        answer: Titingnan ang mata at hasang
+        distractors:
+          - Titingnan ang presyo
+          - Tatanungin ang kapitbahay
+          - Bibilangin ang isda
+      - audio: sariwa_po_ba_ang_isdang_ito
+        type: listen
+        answer_tl: Sariwa po ba ang isdang ito
+        extra_words:
+          - bilasa
+          - mahal
+      - type: choice
+        prompt: "'Kilo' at the fish stall is..."
+        answer: The unit fish is sold by
+        distractors:
+          - The name of a fish
+          - A kind of net
+          - A cooking method
+      - type: match
+        pairs:
+          - tl: inihaw
+            en: grilled
+          - tl: pinirito
+            en: fried
+          - tl: sariwa
+            en: fresh
+          - tl: bilasa
+            en: not fresh
+  - id: animals-sea-6-review-05
+    title: A day by the sea - Production
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: How much is a kilo of squid?
+        answer_tl: Magkano po ang isang kilong pusit?
+        extra_words:
+          - hipon
+          - sariwa
+          - bukas
+      - type: translate
+        prompt_tl: Ipa-ihaw na lang natin ang isda.
+        answer_en: Let us just have the fish grilled.
+        extra_words:
+          - fried
+          - buy
+          - tomorrow
+      - type: fill_blank
+        sentence: ___ po ba ang huli ninyo ngayong umaga?
+        translation: Was your catch good this morning?
+        answer: Marami
+        options:
+          - Marami
+          - Kaunti
+          - Mahal
+          - Bilasa
+      - type: choice
+        prompt: A fisherman says 'Kaunti lang ang huli.' It means...
+        answer: The catch was small
+        distractors:
+          - The catch was huge
+          - The sea was calm
+          - The price went up
+      - audio: magkano_po_ang_isang_kilong_pusit
+        type: listen
+        answer_tl: Magkano po ang isang kilong pusit
+        extra_words:
+          - hipon
+          - sariwa
+      - type: translate
+        prompt_en: We will go to the sea tomorrow.
+        answer_tl: Pupunta kami sa dagat bukas.
+        extra_words:
+          - bukid
+          - kahapon
+          - isda
+      - audio: pabili_po_ng_isang_kilong_hipon
+        audio_text: Pabili po ng isang kilong hipon.
+        type: choice
+        prompt: At a coastal market you want a kilo of shrimp. You say...
+        answer: Pabili po ng isang kilong hipon
+        distractors:
+          - Nasaan po ang hipon?
+          - Mahal po ang hipon
+          - Sariwa po ba kayo?
+      - type: match
+        pairs:
+          - tl: Ano ang huli ninyo?
+            en: What did you catch?
+          - tl: Sariwa po ba?
+            en: Is it fresh?
+          - tl: Magkano ang kilo?
+            en: How much per kilo?
+          - tl: Ipa-ihaw natin.
+            en: Let us have it grilled.
+  - id: animals-sea-1-review-05
+    title: In the sea - Production
+    xp: 10
+    exercises:
+      - audio: marami_pong_isda_sa_dagat
+        type: listen
+        answer_tl: Marami pong isda sa dagat
+        extra_words:
+          - hipon
+          - palengke
+      - type: choice
+        prompt: Which lives in fresh water, not the sea?
+        answer: hito
+        distractors:
+          - pusit
+          - tahong
+          - pating
+      - type: translate
+        prompt_en: I like shrimp and crab.
+        answer_tl: Gusto ko ng hipon at alimango.
+        extra_words:
+          - pusit
+          - ayaw
+          - dagat
+      - type: match
+        pairs:
+          - tl: dagat
+            en: sea
+          - tl: isda
+            en: fish
+          - tl: hipon
+            en: shrimp
+          - tl: alimango
+            en: crab
+      - audio: hipon
+        audio_text: Hipon.
+        type: choice
+        prompt: "'Hipon' means..."
+        answer: Shrimp
+        distractors:
+          - Crab
+          - Squid
+          - Clam
+      - audio: alimango
+        audio_text: Alimango.
+        type: choice
+        prompt: "'Alimango' means..."
+        answer: Crab
+        distractors:
+          - Lobster
+          - Shrimp
+          - Oyster
+      - type: translate
+        prompt_tl: Marami pong isda sa dagat dito.
+        answer_en: There are many fish in the sea here.
+        extra_words:
+          - crab
+          - few
+          - river
+      - type: fill_blank
+        sentence: Mahal ang ___ sa palengke ngayon.
+        translation: Crab is expensive at the market now.
+        answer: alimango
+        options:
+          - alimango
+          - hipon
+          - isda
+  - id: animals-sea-2-review-05
+    title: More sea creatures - Production
+    xp: 10
+    exercises:
+      - audio: sariwa_ang_tahong_ngayon
+        type: listen
+        answer_tl: Sariwa ang tahong ngayon
+        extra_words:
+          - talaba
+          - mahal
+      - type: choice
+        prompt: "'Pawikan' means..."
+        answer: Sea turtle
+        distractors:
+          - Dolphin
+          - Stingray
+          - Jellyfish
+      - type: match
+        pairs:
+          - tl: pusit
+            en: squid
+          - tl: tahong
+            en: mussels
+          - tl: talaba
+            en: oysters
+          - tl: pating
+            en: shark
+      - audio: pusit
+        audio_text: Pusit.
+        type: choice
+        prompt: "'Pusit' means..."
+        answer: Squid
+        distractors:
+          - Octopus
+          - Eel
+          - Shrimp
+      - type: translate
+        prompt_en: The mussels are fresh.
+        answer_tl: Sariwa ang tahong.
+        extra_words:
+          - talaba
+          - mahal
+          - dagat
+      - type: translate
+        prompt_tl: May pating daw sa malalim na bahagi.
+        answer_en: They say there are sharks in the deep part.
+        extra_words:
+          - turtles
+          - shallow
+          - none
+      - type: fill_blank
+        sentence: Sinigang na ___ ang niluto namin.
+        translation: We cooked shrimp in sour soup.
+        answer: hipon
+        options:
+          - hipon
+          - pating
+          - talaba
+          - pusit
+      - type: choice
+        prompt: Which is a shellfish you open?
+        answer: talaba
+        distractors:
+          - pusit
+          - pating
+          - isda
+  - id: animals-sea-3-review-05
+    title: Fishing - Production
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Huli' in 'Ano ang huli ninyo?' means..."
+        answer: The catch
+        distractors:
+          - The last one
+          - Being late
+          - The price
+      - type: match
+        pairs:
+          - tl: mangingisda
+            en: fisherman
+          - tl: mangisda
+            en: to go fishing
+          - tl: lambat
+            en: net
+          - tl: bangka
+            en: boat
+      - audio: mangingisda_kami_bukas
+        audio_text: Mangingisda kami bukas.
+        type: choice
+        prompt: "'Mangingisda kami bukas' means..."
+        answer: We will go fishing tomorrow
+        distractors:
+          - We sell fish tomorrow
+          - We ate fish yesterday
+          - We are fishermen
+      - type: translate
+        prompt_tl: Maaga umaalis ang mga mangingisda.
+        answer_en: The fishermen leave early.
+        extra_words:
+          - late
+          - return
+          - market
+      - type: translate
+        prompt_en: They use a net, not a fishing rod.
+        answer_tl: Lambat ang gamit nila, hindi pamingwit.
+        extra_words:
+          - bangka
+          - dagat
+          - isda
+      - type: fill_blank
+        sentence: Sira ang ___ nila kaya hindi sila nakalabas.
+        translation: Their boat is broken so they could not go out.
+        answer: bangka
+        options:
+          - bangka
+          - lambat
+          - dagat
+          - isda
+      - type: choice
+        prompt: Which tool catches many fish at once?
+        answer: lambat
+        distractors:
+          - pamingwit
+          - kutsilyo
+          - timba
+      - audio: maaga_umaalis_ang_mga_mangingisda
+        type: listen
+        answer_tl: Maaga umaalis ang mga mangingisda
+        extra_words:
+          - gabi
+          - bangka
+  - id: animals-sea-4-review-05
+    title: At the seaside - Production
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: baybayin
+            en: shore
+          - tl: buhangin
+            en: sand
+          - tl: alon
+            en: waves
+          - tl: malalim
+            en: deep
+      - audio: malalim_ang_dagat_dito
+        audio_text: Malalim ang dagat dito.
+        type: choice
+        prompt: "'Malalim ang dagat dito' means..."
+        answer: The sea is deep here
+        distractors:
+          - The sea is calm here
+          - The sea is warm here
+          - The sea is far here
+      - type: translate
+        prompt_en: The waves are big today.
+        answer_tl: Malalaki ang alon ngayon.
+        extra_words:
+          - maliit
+          - buhangin
+          - bukas
+      - type: translate
+        prompt_tl: Mainit ang buhangin sa tanghali.
+        answer_en: The sand is hot at noon.
+        extra_words:
+          - cold
+          - waves
+          - morning
+      - type: fill_blank
+        sentence: Naglalakad kami sa ___ tuwing hapon.
+        translation: We walk on the shore every afternoon.
+        answer: baybayin
+        options:
+          - baybayin
+          - alon
+          - bangka
+          - lambat
+      - type: choice
+        prompt: Which warns a swimmer?
+        answer: Malalim diyan, mag-ingat ka
+        distractors:
+          - Mainit ang buhangin
+          - Sariwa ang tahong
+          - Maaga ang mangingisda
+      - audio: malalaki_ang_alon_ngayon
+        type: listen
+        answer_tl: Malalaki ang alon ngayon
+        extra_words:
+          - maliliit
+          - buhangin
+      - type: choice
+        prompt: "'Mababaw' is the opposite of..."
+        answer: malalim
+        distractors:
+          - malaki
+          - mainit
+          - malayo

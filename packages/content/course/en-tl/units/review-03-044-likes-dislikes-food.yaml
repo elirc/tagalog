@@ -1,0 +1,373 @@
+# Generated from 044-likes-dislikes-food.yaml. Review pass 3 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: likes-dislikes-food-review-03
+title: Food you like and dislike - Review 3
+section: foundations
+description: "Review food you like and dislike. Recommended interval: three days later."
+tip: Answer from memory before using choices or hints. This active recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: likes-dislikes-food-3-review-03
+    title: Describing taste - Active recall
+    xp: 10
+    exercises:
+      - audio: mapait
+        audio_text: Mapait.
+        type: choice
+        prompt: Which taste word means 'bitter'?
+        answer: Mapait
+        distractors:
+          - Maalat
+          - Matamis
+          - Maanghang
+      - audio: masyadong_maalat_ang_sabaw
+        type: listen
+        answer_tl: Masyadong maalat ang sabaw
+        extra_words:
+          - matamis, matabang
+      - type: translate
+        prompt_tl: Matabang ang ulam, kulang ng asin.
+        answer_en: The dish is bland, it needs salt.
+        extra_words:
+          - sweet, sugar, hot
+      - type: match
+        pairs:
+          - tl: maalat
+            en: salty
+          - tl: maasim
+            en: sour
+          - tl: mapait
+            en: bitter
+          - tl: matabang
+            en: bland
+      - audio: matabang
+        audio_text: Matabang.
+        type: choice
+        prompt: "'Matabang' means..."
+        answer: Bland
+        distractors:
+          - Spicy
+          - Sweet
+          - Salty
+      - type: translate
+        prompt_en: The soup is too salty.
+        answer_tl: Masyadong maalat ang sabaw.
+        extra_words:
+          - matamis, kanin, hindi
+      - type: translate
+        prompt_tl: Mapait ang ampalaya.
+        answer_en: Bitter gourd is bitter.
+        extra_words:
+          - sweet, sour, fish
+      - type: fill_blank
+        sentence: ___ ang sinigang kaya masarap.
+        translation: The sinigang is sour, so it is delicious.
+        answer: Maasim
+        options:
+          - Maasim
+          - Matamis
+          - Matabang
+  - id: likes-dislikes-food-4-review-03
+    title: What you cannot eat - Active recall
+    xp: 10
+    exercises:
+      - audio: hindi_ako_kumakain_ng_baboy
+        type: listen
+        answer_tl: Hindi ako kumakain ng baboy
+        extra_words:
+          - manok, gulay
+      - type: translate
+        prompt_tl: Hindi ako kumakain ng karne.
+        answer_en: I don't eat meat.
+        extra_words:
+          - vegetables, buy, sometimes
+      - type: match
+        pairs:
+          - tl: allergic
+            en: allergic
+          - tl: bawal
+            en: not allowed
+          - tl: hindi pwede
+            en: cannot
+          - tl: hipon
+            en: shrimp
+      - audio: allergic_ako_sa_hipon
+        audio_text: Allergic ako sa hipon.
+        type: choice
+        prompt: "'Allergic ako sa hipon' means..."
+        answer: I am allergic to shrimp
+        distractors:
+          - I love shrimp
+          - I bought shrimp
+          - I cooked shrimp
+      - type: translate
+        prompt_en: I cannot eat pork.
+        answer_tl: Hindi ako pwedeng kumain ng baboy.
+        extra_words:
+          - manok, gusto, bukas
+      - type: translate
+        prompt_tl: Bawal sa akin ang matamis.
+        answer_en: Sweets are not allowed for me.
+        extra_words:
+          - salty, favorite, buy
+      - type: fill_blank
+        sentence: ___ ako sa gatas.
+        translation: I am allergic to milk.
+        answer: Allergic
+        options:
+          - Allergic
+          - Mahilig
+          - Gutom
+      - audio: allergic_po_ako_sa_hipon
+        audio_text: Allergic po ako sa hipon, walang hipon po.
+        type: choice
+        prompt: How do you warn the waiter about an allergy?
+        answer: Allergic po ako sa hipon, walang hipon po
+        distractors:
+          - Mahal po ang hipon
+          - Gusto ko po ng hipon
+          - Wala pong hipon dito
+  - id: likes-dislikes-food-5-review-03
+    title: Preferences - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Hindi ako mahilig sa maanghang.
+        answer_en: I am not fond of spicy food.
+        extra_words:
+          - sweet, very, cook
+      - type: match
+        pairs:
+          - tl: mas gusto
+            en: prefer
+          - tl: kaysa
+            en: than
+          - tl: pareho
+            en: the same
+          - tl: minsan
+            en: sometimes
+      - audio: mas_gusto_ko_ang_manok_kaysa_baboy
+        audio_text: Mas gusto ko ang manok kaysa baboy.
+        type: choice
+        prompt: "'Mas gusto ko ang manok kaysa baboy' means..."
+        answer: I prefer chicken to pork
+        distractors:
+          - I like pork more than chicken
+          - I don't like chicken or pork
+          - Chicken and pork are the same
+      - type: translate
+        prompt_en: I prefer fish to meat.
+        answer_tl: Mas gusto ko ang isda kaysa karne.
+        extra_words:
+          - ayaw, gulay, minsan
+      - type: translate
+        prompt_tl: Minsan lang ako kumakain ng matamis.
+        answer_en: I only eat sweets sometimes.
+        extra_words:
+          - always, never, buy
+      - type: fill_blank
+        sentence: Mas gusto ko ang kape ___ tsaa.
+        translation: I prefer coffee to tea.
+        answer: kaysa
+        options:
+          - kaysa
+          - pareho
+          - minsan
+      - audio: pareho_lang_sa_akin
+        audio_text: Pareho lang sa akin.
+        type: choice
+        prompt: "'Pareho lang sa akin' means..."
+        answer: Either is fine with me
+        distractors:
+          - I don't like either
+          - I want both now
+          - It is expensive for me
+      - audio: mas_gusto_ko_ang_isda
+        type: listen
+        answer_tl: Mas gusto ko ang isda
+        extra_words:
+          - karne, minsan
+  - id: likes-dislikes-food-6-review-03
+    title: Talking about food - Active recall
+    xp: 10
+    exercises:
+      - audio: salamat_po_pero_hindi_ako_kumakain_niyan
+        audio_text: Salamat po, pero hindi ako kumakain niyan.
+        type: choice
+        prompt: A host offers a dish you dislike. A polite reply is...
+        answer: Salamat po, pero hindi ako kumakain niyan
+        distractors:
+          - Ayaw ko niyan, panget
+          - Hindi masarap iyan
+          - Wala akong gusto sa inyo
+      - type: translate
+        prompt_en: What food do you dislike?
+        answer_tl: Anong pagkain ang ayaw mo?
+        extra_words:
+          - gusto, saan, bumili
+      - type: match
+        pairs:
+          - tl: Sarap nito!
+            en: This is great!
+          - tl: Hindi ko kaya.
+            en: I can't handle it.
+          - tl: Subukan ko.
+            en: I'll try it.
+          - tl: Hindi para sa akin.
+            en: Not for me.
+      - type: translate
+        prompt_tl: Subukan ko muna bago ako umorder.
+        answer_en: Let me try it first before I order.
+        extra_words:
+          - pay, cook, tomorrow
+      - type: fill_blank
+        sentence: ___ ko muna ang ulam bago ako pumili.
+        translation: Let me taste the dish first before I choose.
+        answer: Titikman
+        options:
+          - Titikman
+          - Bibilhin
+          - Lulutuin
+      - audio: anong_pagkain_ang_ayaw_mo
+        type: listen
+        answer_tl: Anong pagkain ang ayaw mo
+        extra_words:
+          - gusto, saan
+      - audio: hindi_ko_kaya_ang_maanghang
+        audio_text: Hindi ko kaya ang maanghang.
+        type: choice
+        prompt: Someone asks 'Kaya mo ba ang maanghang?' You can't. You say...
+        answer: Hindi ko kaya ang maanghang
+        distractors:
+          - Mahilig ako sa maanghang
+          - Maanghang ang gusto ko
+          - Wala akong maanghang
+      - type: translate
+        prompt_en: My favorite dish is chicken adobo.
+        answer_tl: Ang paborito kong ulam ay adobong manok.
+        extra_words:
+          - ayaw, isda, bukas
+  - id: likes-dislikes-food-1-review-03
+    title: Like and dislike - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Paborito ko ang adobo.
+        answer_en: Adobo is my favorite.
+        extra_words:
+          - dislike, buy, sour
+      - type: fill_blank
+        sentence: ___ ko ng maanghang na pagkain.
+        translation: I like spicy food.
+        answer: Gusto
+        options:
+          - Gusto
+          - Ayaw
+          - Wala
+      - audio: gusto_ko_ng_isda
+        type: listen
+        answer_tl: Gusto ko ng isda
+        extra_words:
+          - ayaw, gulay
+      - audio: mahilig_ako_sa_prutas
+        audio_text: Mahilig ako sa prutas.
+        type: choice
+        prompt: "'Mahilig ako sa prutas' means..."
+        answer: I am fond of fruit
+        distractors:
+          - I am allergic to fruit
+          - I sell fruit
+          - I don't eat fruit
+      - type: translate
+        prompt_en: I don't like fish.
+        answer_tl: Ayaw ko ng isda.
+        extra_words:
+          - gusto, manok, kanin
+      - type: match
+        pairs:
+          - tl: gusto
+            en: to like
+          - tl: ayaw
+            en: to dislike
+          - tl: paborito
+            en: favorite
+          - tl: mahilig
+            en: fond of
+      - audio: gusto_ko_ng_isda
+        audio_text: Gusto ko ng isda.
+        type: choice
+        prompt: "'Gusto ko ng isda' means..."
+        answer: I like fish
+        distractors:
+          - I don't like fish
+          - I bought fish
+          - I am cooking fish
+      - audio: ayaw_ko_ng_gulay
+        audio_text: Ayaw ko ng gulay.
+        type: choice
+        prompt: "'Ayaw ko ng gulay' means..."
+        answer: I don't like vegetables
+        distractors:
+          - I like vegetables
+          - I ate vegetables
+          - I sell vegetables
+  - id: likes-dislikes-food-2-review-03
+    title: Asking others - Active recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ mo ba ng maanghang?
+        translation: Do you like spicy food?
+        answer: Gusto
+        options:
+          - Gusto
+          - Saan
+          - Sino
+      - audio: kahit_ano_po
+        audio_text: Kahit ano po.
+        type: choice
+        prompt: Someone asks what you want and you have no preference. You say...
+        answer: Kahit ano po
+        distractors:
+          - Wala pong pagkain
+          - Mahal po masyado
+          - Ayaw ko po lahat
+      - audio: gusto_mo_ba_ng_sinigang
+        type: listen
+        answer_tl: Gusto mo ba ng sinigang
+        extra_words:
+          - ayaw, adobo
+      - type: translate
+        prompt_tl: Ayaw mo ba ng kape?
+        answer_en: Don't you like coffee?
+        extra_words:
+          - milk, buy, where
+      - type: match
+        pairs:
+          - tl: Gusto mo ba?
+            en: Do you like it?
+          - tl: Ano ang gusto mo?
+            en: What do you like?
+          - tl: Ayaw mo ba?
+            en: Don't you like it?
+          - tl: Kahit ano.
+            en: Anything.
+      - audio: ano_ang_paborito_mong_ulam
+        audio_text: Ano ang paborito mong ulam?
+        type: choice
+        prompt: "'Ano ang paborito mong ulam?' means..."
+        answer: What is your favorite dish?
+        distractors:
+          - How much is the dish?
+          - Where did you eat?
+          - Who cooked the dish?
+      - type: translate
+        prompt_en: Do you like sinigang?
+        answer_tl: Gusto mo ba ng sinigang?
+        extra_words:
+          - ayaw, adobo, saan
+      - type: translate
+        prompt_tl: Kahit ano, hindi ako mapili.
+        answer_en: Anything, I am not picky.
+        extra_words:
+          - everything, favorite, expensive

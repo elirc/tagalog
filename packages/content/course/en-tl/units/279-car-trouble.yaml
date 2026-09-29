@@ -1,0 +1,268 @@
+id: car-trouble
+title: Car trouble on the road
+section: out-and-about
+description: Break down on the road, describe the problem, and get help from a mechanic or a tow truck.
+tip: >-
+  Breaking down is "nasiraan", and the verb takes the person, not the vehicle:
+  "Nasiraan kami sa daan." Pulling over is "tumabi": "Tumabi tayo sa gilid."
+  Roadside tire shops put up a "vulcanizing" sign, and a tow truck is a "tow
+  truck", with "hilahin" for the towing itself.
+lessons:
+  - id: car-trouble-1
+    title: Breaking down
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: nasiraan, en: broke down }
+          - { tl: sasakyan, en: vehicle }
+          - { tl: makina, en: engine }
+          - { tl: gilid ng daan, en: side of the road }
+      - type: choice
+        prompt: "'Nasiraan kami sa daan' means..."
+        answer: Our vehicle broke down on the road
+        distractors: [Our vehicle ran out of fuel on the road, We had an accident on the road, We got lost on the road]
+        audio: nasiraan_kami_sa_daan
+        audio_text: Nasiraan kami sa daan.
+      - type: translate
+        prompt_tl: Ayaw mag-start ng kotse.
+        answer_en: The car will not start.
+        extra_words: [stop, door, again]
+      - type: fill_blank
+        sentence: "Tumabi kami sa ___ ng daan."
+        translation: "We pulled over to the side of the road."
+        answer: gilid
+        options: [gilid, gitna, dulo]
+      - type: translate
+        prompt_en: Our engine suddenly stopped.
+        answer_tl: Biglang tumigil ang makina namin.
+        extra_words: [gulong, mabagal, bukas]
+      - type: listen
+        audio: nasiraan_kami_sa_daan
+        answer_tl: Nasiraan kami sa daan
+        extra_words: [gulong, makina]
+      - type: choice
+        prompt: "'May problema sa makina' means..."
+        answer: There is a problem with the engine
+        distractors: [There is a problem with the tire, There is a problem with the brakes, There is a problem with the battery]
+        audio: may_problema_sa_makina
+        audio_text: May problema sa makina.
+      - type: translate
+        prompt_en: Our car broke down here.
+        answer_tl: Nasira ang kotse namin dito.
+        extra_words: [motor, bukas, mabilis]
+  - id: car-trouble-2
+    title: Stopping safely
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: hazard lights, en: hazard lights }
+          - { tl: babala, en: warning }
+          - { tl: delikado, en: dangerous }
+          - { tl: mag-ingat, en: be careful }
+      - type: choice
+        prompt: "'Buksan mo ang hazard lights' means..."
+        answer: Turn on your hazard lights
+        distractors: [Turn off your hazard lights, Turn on your headlights, Check your hazard lights]
+        audio: buksan_mo_ang_hazard_lights
+        audio_text: Buksan mo ang hazard lights.
+      - type: translate
+        prompt_en: It is dangerous to stop here.
+        answer_tl: Delikado huminto dito.
+        extra_words: [ligtas, mamaya, gilid]
+      - type: fill_blank
+        sentence: "___ kayo, mabilis ang mga sasakyan dito."
+        translation: "Be careful, the vehicles here are fast."
+        answer: Mag-ingat
+        options: [Mag-ingat, Maghintay, Magmadali]
+      - type: translate
+        prompt_tl: Lumabas kayo sa kanang pinto.
+        answer_en: Get out through the right door.
+        extra_words: [left, window, slowly]
+      - type: choice
+        prompt: "'Tumabi muna tayo sa gilid' means..."
+        answer: Let us pull over to the side first
+        distractors: [Let us drive on the side road first, Let us stop at the next town first, Let us wait inside the car first]
+        audio: tumabi_muna_tayo_sa_gilid
+        audio_text: Tumabi muna tayo sa gilid.
+      - type: listen
+        audio: delikado_huminto_dito
+        answer_tl: Delikado huminto dito
+        extra_words: [ligtas, gilid]
+      - type: translate
+        prompt_en: Stay inside the car first.
+        answer_tl: Manatili muna kayo sa loob ng kotse.
+        extra_words: [labas, mamaya, delikado]
+  - id: car-trouble-3
+    title: A flat tire
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: flat ang gulong, en: the tire is flat }
+          - { tl: ekstrang gulong, en: spare tire }
+          - { tl: palitan, en: to change }
+          - { tl: vulcanizing shop, en: tire repair shop }
+      - type: choice
+        prompt: "'Flat ang gulong sa harap' means..."
+        answer: The front tire is flat
+        distractors: [The rear tire is flat, The front tire is new, The spare tire is flat]
+        audio: flat_ang_gulong_sa_harap
+        audio_text: Flat ang gulong sa harap.
+      - type: translate
+        prompt_en: Do you have a spare tire?
+        answer_tl: May ekstrang gulong ka ba?
+        extra_words: [preno, bago, mamaya]
+      - type: fill_blank
+        sentence: "___ natin ang gulong bago dumilim."
+        translation: "Let us change the tire before it gets dark."
+        answer: Palitan
+        options: [Palitan, Hugasan, Bilhin]
+      - type: translate
+        prompt_tl: Malapit po ba ang vulcanizing shop?
+        answer_en: Is the tire repair shop nearby?
+        extra_words: [far, open, cheap]
+      - type: choice
+        prompt: "At the tire shop you say 'Pa-vulcanize po.' You are asking them to..."
+        answer: Patch your flat tire
+        distractors: [Sell you a new tire, Check your spare tire, Wash your dirty tire]
+        audio: pa_vulcanize_po
+        audio_text: Pa-vulcanize po.
+      - type: listen
+        audio: flat_ang_gulong_sa_harap
+        answer_tl: Flat ang gulong sa harap
+        extra_words: [likod, bago]
+      - type: translate
+        prompt_en: How long will the repair take?
+        answer_tl: Gaano po katagal ang kumpuni?
+        extra_words: [magkano, saan, bukas]
+  - id: car-trouble-4
+    title: Overheating and the battery
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: nag-overheat, en: overheated }
+          - { tl: radiator, en: radiator }
+          - { tl: usok, en: smoke }
+          - { tl: baterya, en: battery }
+      - type: choice
+        prompt: "'Nag-overheat ang makina' means..."
+        answer: The engine overheated
+        distractors: [The engine will not start, The engine is making noise, The engine has no oil]
+        audio: nag_overheat_ang_makina
+        audio_text: Nag-overheat ang makina.
+      - type: translate
+        prompt_en: There is smoke coming from the engine.
+        answer_tl: May usok sa makina.
+        extra_words: [tubig, baterya, mabilis]
+      - type: fill_blank
+        sentence: "Kailangan ng ___ ang radiator."
+        translation: "The radiator needs water."
+        answer: tubig
+        options: [tubig, gasolina, hangin]
+      - type: translate
+        prompt_tl: Patay ang baterya ng kotse.
+        answer_en: The car battery is dead.
+        extra_words: [new, tire, full]
+      - type: choice
+        prompt: "'Pahiram po ng jumper cable' asks to borrow..."
+        answer: A jumper cable
+        distractors: [A spare tire, A tow rope, A gas can]
+        audio: pahiram_po_ng_jumper_cable
+        audio_text: Pahiram po ng jumper cable.
+      - type: listen
+        audio: patay_ang_baterya_ng_kotse
+        answer_tl: Patay ang baterya ng kotse
+        extra_words: [bago, makina]
+      - type: translate
+        prompt_en: Let us wait for the engine to cool down.
+        answer_tl: Hintayin nating lumamig ang makina.
+        extra_words: [uminit, bukas, tubig]
+  - id: car-trouble-5
+    title: Calling for help
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: tow truck, en: tow truck }
+          - { tl: hilahin, en: to tow }
+          - { tl: mekaniko, en: mechanic }
+          - { tl: talyer, en: auto repair shop }
+      - type: choice
+        prompt: "'Tatawag ako ng tow truck' means..."
+        answer: I will call a tow truck
+        distractors: [I will call a mechanic, I will wait for a tow truck, I will drive to the repair shop]
+        audio: tatawag_ako_ng_tow_truck
+        audio_text: Tatawag ako ng tow truck.
+      - type: translate
+        prompt_en: Is there a mechanic nearby?
+        answer_tl: May mekaniko po ba dito sa malapit?
+        extra_words: [talyer, mamaya, mahal]
+      - type: fill_blank
+        sentence: "___ na lang po natin ang kotse sa talyer."
+        translation: "Let us just tow the car to the repair shop."
+        answer: Hilahin
+        options: [Hilahin, Iwanan, Hugasan]
+      - type: translate
+        prompt_tl: Darating ang mekaniko sa loob ng isang oras.
+        answer_en: The mechanic will arrive within an hour.
+        extra_words: [tomorrow, leaves, minute]
+      - type: choice
+        prompt: "The mechanic asks 'Ano pong nangyari?' He wants to know..."
+        answer: What happened
+        distractors: [Where you are going, Who was driving, How far you drove]
+        audio: ano_pong_nangyari
+        audio_text: Ano pong nangyari?
+      - type: listen
+        audio: tatawag_ako_ng_tow_truck
+        answer_tl: Tatawag ako ng tow truck
+        extra_words: [mekaniko, bukas]
+      - type: translate
+        prompt_en: How much is the payment for the tow?
+        answer_tl: Magkano po ang bayad sa tow?
+        extra_words: [mekaniko, saan, bukas]
+  - id: car-trouble-6
+    title: Back on the road
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Ayos na ang kotse' means..."
+        answer: The car is fixed now
+        distractors: [The car is broken again, The car is almost fixed, The car is being washed]
+        audio: ayos_na_ang_kotse
+        audio_text: Ayos na ang kotse.
+      - type: translate
+        prompt_en: Thank you for helping us.
+        answer_tl: Salamat po sa pagtulong sa amin.
+        extra_words: [mamaya, bayad, kotse]
+      - type: match
+        pairs:
+          - { tl: kumpuni, en: repair }
+          - { tl: ayos na, en: fixed already }
+          - { tl: resibo ng bayad, en: payment receipt }
+          - { tl: makakaalis na, en: can leave now }
+      - type: translate
+        prompt_tl: Napalitan na po ang gulong ninyo.
+        answer_en: Your tire has been changed.
+        extra_words: [battery, tomorrow, washed]
+      - type: fill_blank
+        sentence: "Magkano po ang ___ ng makina?"
+        translation: "How much is the engine repair?"
+        answer: kumpuni
+        options: [kumpuni, gulong, gasolina]
+      - type: choice
+        prompt: "'Dahan-dahan lang muna kayo sa daan' advises you to..."
+        answer: Drive slowly for now
+        distractors: [Stop at the next town, Go back to the shop, Check the tires again]
+        audio: dahan_dahan_lang_muna_kayo_sa_daan
+        audio_text: Dahan-dahan lang muna kayo sa daan.
+      - type: listen
+        audio: ayos_na_ang_kotse
+        answer_tl: Ayos na ang kotse
+        extra_words: [sira, gulong]
+      - type: translate
+        prompt_en: We can continue our trip now.
+        answer_tl: Pwede na nating ituloy ang biyahe.
+        extra_words: [bukas, hintayin, sira]

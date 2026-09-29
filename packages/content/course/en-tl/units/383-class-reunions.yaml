@@ -1,0 +1,278 @@
+id: class-reunions
+title: Class reunions
+section: people-and-work
+description: Go to a batch reunion — the invitation, recognizing old classmates, catching up and the group photo.
+tip: >-
+  A school reunion is called a "reunion" or a "homecoming", and your graduating
+  class is your "batch": "Batch 2010 kami." When you finally place a face,
+  people say "Ikaw pala si Ben!" ("So you're Ben!") — "pala" marks the
+  realization. "Kumusta ka na?" asks about all the years since, not about today.
+lessons:
+  - id: class-reunions-1
+    title: The invitation
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: reunion, en: reunion }
+          - { tl: batch, en: graduating class }
+          - { tl: paanyaya, en: invitation }
+          - { tl: grupo sa chat, en: chat group }
+      - type: choice
+        prompt: "'May reunion ang batch namin sa Disyembre' means..."
+        answer: Our batch has a reunion in December
+        distractors: [Our batch had a reunion in December, Our batch has a meeting in December, Our class has an exam in December]
+        audio: may_reunion_ang_batch_namin_sa_disyembre
+        audio_text: May reunion ang batch namin sa Disyembre.
+      - type: translate
+        prompt_tl: Idinagdag nila ako sa grupo ng batch sa chat.
+        answer_en: They added me to the batch group in the chat.
+        extra_words: [removed, school, tomorrow]
+      - type: fill_blank
+        sentence: "Natanggap ko ang ___ para sa reunion."
+        translation: "I received the invitation for the reunion."
+        answer: paanyaya
+        options: [paanyaya, larawan, premyo]
+      - type: listen
+        audio: sasama_ka_ba_sa_reunion
+        answer_tl: Sasama ka ba sa reunion
+        extra_words: [pupunta, bukas]
+      - type: choice
+        prompt: "Which reply says you are coming?"
+        answer: "Oo, pupunta ako, matagal ko na itong hinihintay"
+        distractors: ["Hindi ako pupunta, may trabaho ako noon", "Hindi ko pa alam, tatawag na lang ako", "Wala akong balak pumunta sa reunion na iyan"]
+        audio: oo_pupunta_ako_matagal_ko_na_itong_hinihintay
+        audio_text: Oo, pupunta ako, matagal ko na itong hinihintay.
+      - type: translate
+        prompt_en: The reunion is at our old school.
+        answer_tl: Sa dati naming eskuwela ang reunion.
+        extra_words: [bago, bukas, sila]
+      - type: choice
+        prompt: "'Batch 2010 kami' means..."
+        answer: We're the class of 2010
+        distractors: [We're in room 2010, We were ten classmates, We graduated in 2020]
+        audio: batch_2010_kami
+        audio_text: Batch 2010 kami.
+  - id: class-reunions-2
+    title: Recognizing people
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: nakilala, en: recognized }
+          - { tl: kaklase, en: classmate }
+          - { tl: nagbago, en: changed }
+          - { tl: hayskul, en: high school }
+      - type: choice
+        prompt: "'Hindi kita nakilala agad!' means..."
+        answer: I didn't recognize you right away!
+        distractors: [I didn't see you leave earlier!, I didn't know you were coming!, I didn't hear you calling me!]
+        audio: hindi_kita_nakilala_agad
+        audio_text: Hindi kita nakilala agad!
+      - type: translate
+        prompt_tl: Ikaw pala si Ben, ang laki ng ipinagbago mo.
+        answer_en: So you're Ben, you've changed so much.
+        extra_words: [little, forgot, tomorrow]
+      - type: fill_blank
+        sentence: "Halos walang ___ si Ana kahit sampung taon na."
+        translation: "Ana has hardly changed even after ten years."
+        answer: ipinagbago
+        options: [ipinagbago, kaklase, larawan]
+      - type: listen
+        audio: kaklase_kita_noong_hayskul
+        answer_tl: Kaklase kita noong hayskul
+        extra_words: [guro, bukas]
+      - type: choice
+        prompt: "You can't remember a name. Which is the graceful thing to say?"
+        answer: "Pasensiya na, pamilyar ka pero nalimutan ko ang pangalan mo"
+        distractors: ["Hindi kita kilala, umalis ka na nga dito", "Sino ka ba talaga at bakit ka nandito?", "Ayaw kong makipag-usap sa hindi ko kilala"]
+        audio: pasensiya_na_pamilyar_ka_pero_nalimutan_ko_ang_pangalan_mo
+        audio_text: Pasensiya na, pamilyar ka pero nalimutan ko ang pangalan mo.
+      - type: translate
+        prompt_en: You look the same as before.
+        answer_tl: Pareho ka pa rin ng dati.
+        extra_words: [iba, bukas, sila]
+      - type: choice
+        prompt: "'Ang tanda ko na pala' means..."
+        answer: "I'm old now, it turns out"
+        distractors: ["I'm tired now, it turns out", "I'm the eldest, it turns out", "I was late, it turns out"]
+        audio: ang_tanda_ko_na_pala
+        audio_text: Ang tanda ko na pala.
+  - id: class-reunions-3
+    title: Catching up
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: kumusta ka na, en: how have you been }
+          - { tl: trabaho, en: job }
+          - { tl: asawa, en: spouse }
+          - { tl: anak, en: child }
+      - type: choice
+        prompt: "'Kumusta ka na mula noong nagtapos tayo?' asks..."
+        answer: How have you been since we graduated?
+        distractors: ["How have you been since last month?", "Where have you been since this morning?", "Who have you been with since then?"]
+        audio: kumusta_ka_na_mula_noong_nagtapos_tayo
+        audio_text: Kumusta ka na mula noong nagtapos tayo?
+      - type: translate
+        prompt_tl: Nurse na pala si Liza ngayon.
+        answer_en: It turns out Liza is a nurse now.
+        extra_words: [teacher, was, tomorrow]
+      - type: fill_blank
+        sentence: "Dalawa na ang ___ niya, lalaki at babae."
+        translation: "She has two children now, a boy and a girl."
+        answer: anak
+        options: [anak, asawa, kaklase]
+      - type: listen
+        audio: nasa_ibang_bansa_na_siya
+        answer_tl: Nasa ibang bansa na siya
+        extra_words: [dito, bukas]
+      - type: choice
+        prompt: "Which asks about a classmate who didn't come?"
+        answer: "Kumusta na kaya si Marco, bakit hindi siya sumama?"
+        distractors: ["Kailan ba nagsimula ang reunion natin ngayon?", "Sino ba ang nagbayad ng pagkain natin dito?", "Saan ba tayo pupunta pagkatapos ng reunion?"]
+        audio: kumusta_na_kaya_si_marco_bakit_hindi_siya_sumama
+        audio_text: Kumusta na kaya si Marco, bakit hindi siya sumama?
+      - type: translate
+        prompt_en: I'm still working in the same company.
+        answer_tl: Nasa parehong kompanya pa rin ako.
+        extra_words: [ibang, bukas, sila]
+      - type: choice
+        prompt: "'Nagkaroon na rin ako ng sariling negosyo' means..."
+        answer: I finally got my own business too
+        distractors: [I finally left my old job too, I finally moved to another city, I finally finished another course]
+        audio: nagkaroon_na_rin_ako_ng_sariling_negosyo
+        audio_text: Nagkaroon na rin ako ng sariling negosyo.
+  - id: class-reunions-4
+    title: Remembering school days
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: naaalala mo ba, en: do you remember }
+          - { tl: paboritong guro, en: favorite teacher }
+          - { tl: kantina, en: canteen }
+          - { tl: uniporme, en: uniform }
+      - type: choice
+        prompt: "'Naaalala mo ba ang guro natin sa Math?' asks..."
+        answer: Do you remember our Math teacher?
+        distractors: ["Did you like our Math teacher?", "Do you know our new Math teacher?", "Where is our Math teacher now?"]
+        audio: naaalala_mo_ba_ang_guro_natin_sa_math
+        audio_text: Naaalala mo ba ang guro natin sa Math?
+      - type: translate
+        prompt_tl: Palagi tayong bumibili ng pansit sa kantina noon.
+        answer_en: We always used to buy pansit at the canteen.
+        extra_words: [never, market, tomorrow]
+      - type: fill_blank
+        sentence: "Ang ___ natin noon ay puti at asul."
+        translation: "Our uniform back then was white and blue."
+        answer: uniporme
+        options: [uniporme, kantina, guro]
+      - type: listen
+        audio: naaalala_mo_pa_ba_ang_kantina_natin
+        answer_tl: Naaalala mo pa ba ang kantina natin
+        extra_words: [eskuwela, bukas]
+      - type: choice
+        prompt: "Which starts a school memory?"
+        answer: "Naaalala mo ba noong nahuli tayo sa klase ni Sir?"
+        distractors: ["Naaalala mo ba kung saan ang banyo dito?", "Alam mo ba kung magkano ang pagkain dito?", "Sabihin mo nga kung anong oras na ngayon?"]
+        audio: naaalala_mo_ba_noong_nahuli_tayo_sa_klase_ni_sir
+        audio_text: Naaalala mo ba noong nahuli tayo sa klase ni Sir?
+      - type: translate
+        prompt_en: We were always together back then.
+        answer_tl: Lagi tayong magkasama noon.
+        extra_words: [ngayon, bukas, sila]
+      - type: choice
+        prompt: "'Ang bilis ng panahon' means..."
+        answer: Time went by so fast
+        distractors: [The weather changed fast, The school year is long, The day went by slowly]
+        audio: ang_bilis_ng_panahon
+        audio_text: Ang bilis ng panahon.
+  - id: class-reunions-5
+    title: The program and the photo
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: litrato, en: photograph }
+          - { tl: entablado, en: stage }
+          - { tl: talumpati, en: speech }
+          - { tl: awit, en: song }
+      - type: choice
+        prompt: "'Magpakuha tayo ng litrato ng buong batch' means..."
+        answer: Let's have a photo taken of the whole batch
+        distractors: [Let's look at the photos of the whole batch, Let's send the photo to the whole batch, Let's print a photo for the whole batch]
+        audio: magpakuha_tayo_ng_litrato_ng_buong_batch
+        audio_text: Magpakuha tayo ng litrato ng buong batch.
+      - type: translate
+        prompt_tl: Nagtalumpati ang dating presidente ng klase namin.
+        answer_en: Our former class president gave a speech.
+        extra_words: [teacher, sang, tomorrow]
+      - type: fill_blank
+        sentence: "Umakyat sila sa ___ para kumanta."
+        translation: "They went up on the stage to sing."
+        answer: entablado
+        options: [entablado, litrato, talumpati]
+      - type: listen
+        audio: kumuha_kami_ng_maraming_litrato
+        answer_tl: Kumuha kami ng maraming litrato
+        extra_words: [kaunting, bukas]
+      - type: choice
+        prompt: "Which arranges people for the group photo?"
+        answer: "Sa likod ang matatangkad, sa harap ang mga maliit"
+        distractors: ["Isa-isa na lang po tayong kumuha ng litrato", "Huwag na tayong magpalitrato ngayong gabi", "Iuwi na ninyo ang mga litrato ninyo ngayon"]
+        audio: sa_likod_ang_matatangkad_sa_harap_ang_mga_maliit
+        audio_text: Sa likod ang matatangkad, sa harap ang mga maliit.
+      - type: translate
+        prompt_en: Send me the photos later.
+        answer_tl: Ipadala mo sa akin ang mga litrato mamaya.
+        extra_words: [bukas, kanina, sila]
+      - type: choice
+        prompt: "'Sino ang kukuha ng litrato?' asks..."
+        answer: Who will take the photo?
+        distractors: [Who is in the photo?, Who wants a photo?, Who has the photo?]
+        audio: sino_ang_kukuha_ng_litrato
+        audio_text: Sino ang kukuha ng litrato?
+  - id: class-reunions-6
+    title: Saying goodbye again
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "Which closes a reunion warmly?"
+        answer: "Salamat sa lahat, huwag na tayong magtagal bago magkita ulit"
+        distractors: ["Huwag na tayong mag-usap pagkatapos ng gabing ito", "Sayang lang ang oras natin ngayong buong araw", "Hindi na ako pupunta sa susunod na reunion natin"]
+        audio: salamat_sa_lahat_huwag_na_tayong_magtagal_bago_magkita_ulit
+        audio_text: Salamat sa lahat, huwag na tayong magtagal bago magkita ulit.
+      - type: translate
+        prompt_tl: Mag-usap tayo sa chat, huwag lang tuwing reunion.
+        answer_en: Let's talk in the chat, not just during reunions.
+        extra_words: [never, school, tomorrow]
+      - type: match
+        pairs:
+          - { tl: magkita ulit, en: to meet again }
+          - { tl: magparamdam, en: to keep in touch }
+          - { tl: susunod na taon, en: next year }
+          - { tl: ingat ka, en: take care }
+      - type: fill_blank
+        sentence: "___ ka naman kahit sa chat lang."
+        translation: "Keep in touch even if it's just in the chat."
+        answer: Magparamdam
+        options: [Magparamdam, Magpahinga, Magtrabaho]
+      - type: listen
+        audio: magkita_tayo_ulit_sa_susunod_na_taon
+        answer_tl: Magkita tayo ulit sa susunod na taon
+        extra_words: [kahapon, dito]
+      - type: translate
+        prompt_en: It was good to see everyone again.
+        answer_tl: Masaya makita ulit ang lahat.
+        extra_words: [malungkot, bukas, sila]
+      - type: choice
+        prompt: "A classmate says 'Sana mas madalas tayong magkita.' They mean..."
+        answer: They wish you all met more often
+        distractors: [They wish the reunion were shorter, They wish they had come earlier, They wish more people had come]
+        audio: sana_mas_madalas_tayong_magkita
+        audio_text: Sana mas madalas tayong magkita.
+      - type: translate
+        prompt_tl: Parang bumalik kami sa hayskul kahit isang gabi lang.
+        answer_en: It felt like we were back in high school, even for just one night.
+        extra_words: [college, forever, tomorrow]

@@ -1,0 +1,411 @@
+# Generated from 032-classroom-language.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: classroom-language-review-01
+title: Classroom phrases - Review 1
+section: foundations
+description: "Review classroom phrases. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: classroom-language-1-review-01
+    title: Teacher instructions - Recognition
+    xp: 10
+    exercises:
+      - audio: maupo_kayo
+        audio_text: Maupo kayo.
+        type: choice
+        prompt: "'Maupo kayo' means..."
+        answer: Please sit down
+        distractors:
+          - Please stand up
+          - Please listen
+          - Please come in
+      - type: translate
+        prompt_tl: Makinig kayong mabuti.
+        answer_en: Listen carefully.
+        extra_words:
+          - look
+          - write
+          - quietly
+      - type: fill_blank
+        sentence: ___ kayo at magbigay ng halimbawa.
+        translation: Stand up and give an example.
+        answer: Tumayo
+        options:
+          - Tumayo
+          - Maupo
+          - Matulog
+      - audio: makinig_kayong_mabuti
+        type: listen
+        answer_tl: Makinig kayong mabuti
+        extra_words:
+          - tumayo
+          - klase
+      - audio: buksan_ang_libro_sa_pahina_lima
+        audio_text: Buksan ang libro sa pahina lima.
+        type: choice
+        prompt: The teacher says 'Buksan ang libro sa pahina lima.' You should...
+        answer: Open your book to page five
+        distractors:
+          - Close your book
+          - Read page fifty
+          - Buy a new book
+      - type: translate
+        prompt_en: Please be quiet.
+        answer_tl: Tumahimik po kayo.
+        extra_words:
+          - makinig
+          - tumayo
+          - salamat
+      - type: translate
+        prompt_tl: Isara ninyo ang mga libro.
+        answer_en: Close your books.
+        extra_words:
+          - open
+          - page
+          - read
+      - type: match
+        pairs:
+          - tl: tumayo
+            en: stand up
+          - tl: maupo
+            en: sit down
+          - tl: makinig
+            en: listen
+          - tl: tumingin
+            en: look
+  - id: classroom-language-2-review-01
+    title: Asking for help - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Hindi ko po maintindihan.
+        answer_en: I don't understand.
+        extra_words:
+          - hear
+          - know
+          - agree
+      - type: fill_blank
+        sentence: Ano po ang ibig ___ ng salitang ito?
+        translation: What does this word mean?
+        answer: sabihin
+        options:
+          - sabihin
+          - basahin
+          - gawin
+      - audio: hindi_ko_po_maintindihan
+        type: listen
+        answer_tl: Hindi ko po maintindihan
+        extra_words:
+          - pakiulit
+          - salamat
+      - audio: pakidahan_dahan_po
+        audio_text: Pakidahan-dahan po.
+        type: choice
+        prompt: Which asks the teacher to speak more slowly?
+        answer: Pakidahan-dahan po
+        distractors:
+          - Pakilakas po
+          - Pakiulit po
+          - Pakibilis po
+      - type: translate
+        prompt_en: How do you say this in Tagalog?
+        answer_tl: Paano po ito sabihin sa Tagalog?
+        extra_words:
+          - Ingles
+          - basahin
+          - salamat
+      - type: translate
+        prompt_tl: Pwede po bang pakisulat sa pisara?
+        answer_en: Could you write it on the board?
+        extra_words:
+          - read
+          - repeat
+          - book
+      - type: match
+        pairs:
+          - tl: hindi ko maintindihan
+            en: I don't understand
+          - tl: pakiulit
+            en: please repeat
+          - tl: ano ang ibig sabihin
+            en: what does it mean
+          - tl: paano ito basahin
+            en: how do you read this
+      - audio: pakiulit_po
+        audio_text: Pakiulit po.
+        type: choice
+        prompt: You missed what the teacher said. You say...
+        answer: Pakiulit po
+        distractors:
+          - Tapos na po ako
+          - Salamat po
+          - Sige po
+  - id: classroom-language-3-review-01
+    title: Answering - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ po ang sagot ko, pasensya na.
+        translation: My answer is wrong, sorry.
+        answer: Mali
+        options:
+          - Mali
+          - Tama
+          - Tapos
+      - audio: may_tanong_po_ako
+        type: listen
+        answer_tl: May tanong po ako
+        extra_words:
+          - sagot
+          - wala
+      - audio: tama_magaling
+        audio_text: Tama, magaling.
+        type: choice
+        prompt: The teacher says 'Tama, magaling.' You...
+        answer: Answered correctly
+        distractors:
+          - Answered wrongly
+          - Were called to the board
+          - Were asked to repeat
+      - type: translate
+        prompt_en: I don't know the answer.
+        answer_tl: Hindi ko po alam ang sagot.
+        extra_words:
+          - tanong
+          - tama
+          - mali
+      - type: translate
+        prompt_tl: Subukan mo ulit, malapit ka na.
+        answer_en: Try again, you are close.
+        extra_words:
+          - stop
+          - wrong
+          - later
+      - type: match
+        pairs:
+          - tl: sagot
+            en: answer
+          - tl: tanong
+            en: question
+          - tl: tama
+            en: correct
+          - tl: mali
+            en: wrong
+      - audio: sino_ang_makakasagot
+        audio_text: Sino ang makakasagot?
+        type: choice
+        prompt: "'Sino ang makakasagot?' asks..."
+        answer: Who can answer?
+        distractors:
+          - Who is absent?
+          - Who has a question?
+          - Who is next?
+      - type: translate
+        prompt_tl: May tanong po ako.
+        answer_en: I have a question.
+        extra_words:
+          - answer
+          - none
+          - later
+  - id: classroom-language-4-review-01
+    title: Classroom routines - Recognition
+    xp: 10
+    exercises:
+      - audio: anong_oras_ang_recess
+        type: listen
+        answer_tl: Anong oras ang recess
+        extra_words:
+          - uwian
+          - klase
+      - audio: pwede_po_ba_akong_lumabas
+        audio_text: Pwede po ba akong lumabas?
+        type: choice
+        prompt: You need to leave the room. You ask...
+        answer: Pwede po ba akong lumabas?
+        distractors:
+          - Pwede po ba akong pumasok?
+          - Pwede po ba akong umupo?
+          - Pwede po ba akong magsalita?
+      - type: translate
+        prompt_en: I was late for class.
+        answer_tl: Nahuli ako sa klase.
+        extra_words:
+          - maaga
+          - absent
+          - bukas
+      - type: translate
+        prompt_tl: Wala pong pasok bukas.
+        answer_en: There are no classes tomorrow.
+        extra_words:
+          - today
+          - teacher
+          - break
+      - type: match
+        pairs:
+          - tl: pasok
+            en: attendance or class
+          - tl: absent
+            en: absent
+          - tl: recess
+            en: break
+          - tl: uwian
+            en: dismissal
+      - audio: absent_siya_kahapon
+        audio_text: Absent siya kahapon.
+        type: choice
+        prompt: "'Absent siya kahapon' means..."
+        answer: She was absent yesterday
+        distractors:
+          - She was late yesterday
+          - She was early yesterday
+          - She is absent today
+      - type: translate
+        prompt_tl: Anong oras ang recess?
+        answer_en: What time is the break?
+        extra_words:
+          - class
+          - dismissal
+          - where
+      - type: fill_blank
+        sentence: Alas-tres ang ___ namin.
+        translation: Our dismissal is at three.
+        answer: uwian
+        options:
+          - uwian
+          - recess
+          - pasok
+  - id: classroom-language-5-review-01
+    title: Working together - Recognition
+    xp: 10
+    exercises:
+      - audio: tutulungan_kita
+        audio_text: Tutulungan kita.
+        type: choice
+        prompt: Which offers help to a classmate?
+        answer: Tutulungan kita
+        distractors:
+          - Tulungan mo ako
+          - Wala akong alam
+          - Tapos na ako
+      - type: translate
+        prompt_en: Let's study together.
+        answer_tl: Mag-aral tayong sabay.
+        extra_words:
+          - ako
+          - bukas
+          - hindi
+      - type: translate
+        prompt_tl: Tapos na po kami sa proyekto.
+        answer_en: We are done with the project.
+        extra_words:
+          - starting
+          - test
+          - tomorrow
+      - type: match
+        pairs:
+          - tl: kagrupo
+            en: groupmate
+          - tl: pangkat
+            en: group
+          - tl: proyekto
+            en: project
+          - tl: pagsusulit
+            en: test
+      - audio: magpangkat_kayo_ng_tatlo
+        audio_text: Magpangkat kayo ng tatlo.
+        type: choice
+        prompt: "'Magpangkat kayo ng tatlo' means..."
+        answer: Form groups of three
+        distractors:
+          - Bring three books
+          - Answer three questions
+          - Sit in three rows
+      - type: translate
+        prompt_tl: May pagsusulit kami bukas.
+        answer_en: We have a test tomorrow.
+        extra_words:
+          - project
+          - today
+          - none
+      - type: fill_blank
+        sentence: Sino ang ___ mo sa proyekto?
+        translation: Who is your groupmate for the project?
+        answer: kagrupo
+        options:
+          - kagrupo
+          - pangkat
+          - guro
+      - audio: may_pagsusulit_kami_bukas
+        type: listen
+        answer_tl: May pagsusulit kami bukas
+        extra_words:
+          - proyekto
+          - wala
+  - id: classroom-language-6-review-01
+    title: A day in class - Recognition
+    xp: 10
+    exercises:
+      - audio: uwian_na
+        audio_text: Uwian na.
+        type: choice
+        prompt: At the end of class, the teacher says 'Uwian na.' That means...
+        answer: It is time to go home
+        distractors:
+          - It is break time
+          - There is a test now
+          - Class starts now
+      - type: translate
+        prompt_tl: Hanggang bukas po, guro.
+        answer_en: See you tomorrow, teacher.
+        extra_words:
+          - today
+          - thanks
+          - class
+      - audio: magandang_umaga_po
+        audio_text: Magandang umaga po.
+        type: choice
+        prompt: The class greets the teacher in the morning with...
+        answer: Magandang umaga po
+        distractors:
+          - Paalam po
+          - Salamat po sa lahat
+          - Pasensya na po
+      - type: match
+        pairs:
+          - tl: guro
+            en: teacher
+          - tl: klase
+            en: class
+          - tl: aralin
+            en: lesson
+          - tl: pisara
+            en: board
+      - type: translate
+        prompt_tl: Ano ang aralin natin ngayon?
+        answer_en: What is our lesson today?
+        extra_words:
+          - tomorrow
+          - test
+          - teacher
+      - type: fill_blank
+        sentence: Nakasulat sa ___ ang mga bagong salita.
+        translation: The new words are written on the board.
+        answer: pisara
+        options:
+          - pisara
+          - kwaderno
+          - libro
+      - audio: ano_ang_aralin_natin_ngayon
+        type: listen
+        answer_tl: Ano ang aralin natin ngayon
+        extra_words:
+          - klase
+          - bukas
+      - type: translate
+        prompt_en: Thank you for the lesson.
+        answer_tl: Salamat po sa aralin.
+        extra_words:
+          - klase
+          - guro
+          - bukas

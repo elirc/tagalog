@@ -1,0 +1,256 @@
+id: introductions-formal
+title: Formal introductions
+section: foundations
+description: Introduce yourself and others politely and answer the usual first questions.
+tip: >-
+  In formal settings say "Ako po si" plus your name, and use "kayo" and "ninyo"
+  for the person you are addressing, even when there is only one of them. The
+  set phrase for pleased to meet you is "Ikinagagalak ko po kayong makilala."
+  To introduce a third person, start with "Ipapakilala ko po sa inyo si..."
+lessons:
+  - id: introductions-formal-1
+    title: Saying your name
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Ako po si Ana.", en: "I am Ana." }
+          - { tl: "Ano po ang pangalan ninyo?", en: "What is your name?" }
+          - { tl: "Ikinagagalak ko po.", en: "It is a pleasure." }
+          - { tl: "Salamat po.", en: "Thank you." }
+      - type: choice
+        prompt: "The formal way to say 'I am Ana' is..."
+        answer: Ako po si Ana
+        distractors: [Ana ako, Si Ana ito, Ako ay si Ana ba]
+        audio: ako_po_si_ana
+        audio_text: Ako po si Ana.
+      - type: choice
+        prompt: "'Ano po ang pangalan ninyo?' uses 'ninyo' because..."
+        answer: It is the polite form of your
+        distractors: [The listener is plural, The speaker is plural, It marks a question]
+      - type: translate
+        prompt_tl: Ako po si Ginoong Reyes.
+        answer_en: I am Mr. Reyes.
+        extra_words: [Mrs., name, pleasure]
+      - type: fill_blank
+        sentence: "Ako po ___ Marisol."
+        translation: "I am Marisol."
+        answer: si
+        options: [si, ang, ng]
+      - type: listen
+        audio: ako_po_si_ginoong_reyes
+        answer_tl: Ako po si Ginoong Reyes
+        extra_words: [Ginang, pangalan]
+      - type: choice
+        prompt: "'Ginang' is the title for..."
+        answer: A married woman
+        distractors: [An unmarried woman, A man, A child]
+      - type: translate
+        prompt_en: What is your name, ma'am?
+        answer_tl: Ano po ang pangalan ninyo?
+        extra_words: [saan, trabaho, ako]
+  - id: introductions-formal-2
+    title: Pleased to meet you
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Ikinagagalak ko po kayong makilala.", en: "I am pleased to meet you." }
+          - { tl: "Ako rin po.", en: "Likewise." }
+          - { tl: "Kilalanin natin.", en: "Let us get acquainted." }
+          - { tl: "Sa wakas po.", en: "At last." }
+      - type: choice
+        prompt: "How do you say 'I am pleased to meet you'?"
+        answer: Ikinagagalak ko po kayong makilala
+        distractors: [Ikinalulungkot ko po ito, Ipapakilala ko po kayo, Kilala ko po kayo]
+        audio: ikinagagalak_ko_po_kayong_makilala
+        audio_text: Ikinagagalak ko po kayong makilala.
+      - type: translate
+        prompt_en: Likewise, sir.
+        answer_tl: Ako rin po, ginoo.
+        extra_words: [ginang, salamat, kilala]
+      - type: translate
+        prompt_tl: Matagal ko na po kayong gustong makilala.
+        answer_en: I have long wanted to meet you.
+        extra_words: [never, briefly, tomorrow]
+      - type: fill_blank
+        sentence: "___ ko po kayong makilala."
+        translation: "I am pleased to meet you."
+        answer: Ikinagagalak
+        options: [Ikinagagalak, Ipapakilala, Kinakausap, Hinahanap]
+      - type: choice
+        prompt: "A shorter but still polite version is..."
+        answer: Ikinagagalak ko po
+        distractors: [Galak po ako, Kilala po ako, Makilala ko po]
+      - type: listen
+        audio: ako_rin_po_ginang
+        answer_tl: Ako rin po ginang
+        extra_words: [ginoo, salamat]
+      - type: choice
+        prompt: "'Kilala ko po kayo' means..."
+        answer: I know you already
+        distractors: [I am meeting you now, I want to meet you, You know me]
+  - id: introductions-formal-3
+    title: Introducing others
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Ipapakilala ko po.", en: "Let me introduce." }
+          - { tl: "Siya po si...", en: "This is..." }
+          - { tl: "Kasama ko po siya.", en: "He is with me." }
+          - { tl: "Amo ko po siya.", en: "He is my boss." }
+      - type: choice
+        prompt: "'Ipapakilala ko po sa inyo si Bb. Santos' means..."
+        answer: Let me introduce Miss Santos to you
+        distractors: [Miss Santos is looking for you, I know Miss Santos well, Miss Santos introduced me]
+        audio: ipapakilala_ko_po_sa_inyo_si_bb_santos
+        audio_text: Ipapakilala ko po sa inyo si Bb. Santos.
+      - type: translate
+        prompt_en: This is my colleague.
+        answer_tl: Siya po ang kasamahan ko.
+        extra_words: [amo, kaibigan, pangalan]
+      - type: translate
+        prompt_tl: Siya po ang aming pinuno.
+        answer_en: This is our head.
+        extra_words: [colleague, guest, friend]
+      - type: fill_blank
+        sentence: "___ ko po sa inyo ang aking asawa."
+        translation: "Let me introduce my spouse to you."
+        answer: Ipapakilala
+        options: [Ipapakilala, Ikinagagalak, Hinahanap, Kinakausap]
+      - type: choice
+        prompt: "'Bb.' before a name stands for..."
+        answer: "Binibini, an unmarried woman"
+        distractors: ["Ginang, a married woman", "Ginoo, a man", "Bata, a child"]
+      - type: listen
+        audio: siya_po_ang_kasamahan_ko
+        answer_tl: Siya po ang kasamahan ko
+        extra_words: [amo, kaibigan]
+      - type: choice
+        prompt: "After being introduced, the polite reply is..."
+        answer: Ikinagagalak ko po kayong makilala
+        distractors: [Sino po kayo?, Kilala ko na po iyan, Wala po akong pakialam]
+  - id: introductions-formal-4
+    title: Where you are from
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Taga-saan po kayo?", en: "Where are you from?" }
+          - { tl: "Taga-Maynila po ako.", en: "I am from Manila." }
+          - { tl: "Ipinanganak po ako sa...", en: "I was born in..." }
+          - { tl: "Lumaki po ako sa...", en: "I grew up in..." }
+      - type: choice
+        prompt: "'Taga-saan po kayo?' asks..."
+        answer: Where are you from?
+        distractors: [Where are you going?, Where do you work?, Where did you study?]
+        audio: taga_saan_po_kayo
+        audio_text: Taga-saan po kayo?
+      - type: translate
+        prompt_en: I am from Cebu.
+        answer_tl: Taga-Cebu po ako.
+        extra_words: [Maynila, bahay, siya]
+      - type: translate
+        prompt_tl: Lumaki po ako sa probinsya.
+        answer_en: I grew up in the province.
+        extra_words: [city, born, work]
+      - type: fill_blank
+        sentence: "___ po ako sa Davao pero nasa Maynila na ako ngayon."
+        translation: "I was born in Davao but I am in Manila now."
+        answer: Ipinanganak
+        options: [Ipinanganak, Lumaki, Nagtrabaho, Nag-aral]
+      - type: choice
+        prompt: "'Taga-' before a place means..."
+        answer: A person from that place
+        distractors: [Going to that place, Near that place, Working in that place]
+      - type: listen
+        audio: taga_probinsya_po_ako
+        answer_tl: Taga-probinsya po ako
+        extra_words: [Maynila, lumaki]
+      - type: choice
+        prompt: "Which answers 'Taga-saan po kayo?'"
+        answer: Taga-Bulacan po ako
+        distractors: [Guro po ako, Bente anyos po ako, Bukas po ako aalis]
+  - id: introductions-formal-5
+    title: The usual questions
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Ano po ang trabaho ninyo?", en: "What do you do for work?" }
+          - { tl: "Saan po kayo nakatira?", en: "Where do you live?" }
+          - { tl: "May pamilya na po ba kayo?", en: "Do you have a family yet?" }
+          - { tl: "Unang beses po ba ninyo dito?", en: "Is this your first time here?" }
+      - type: choice
+        prompt: "'Unang beses po ba ninyo dito?' asks..."
+        answer: Is this your first time here?
+        distractors: [Have you been here before?, Do you come here often?, When did you arrive?]
+        audio: unang_beses_po_ba_ninyo_dito
+        audio_text: Unang beses po ba ninyo dito?
+      - type: translate
+        prompt_tl: Nagtatrabaho po ako sa isang bangko.
+        answer_en: I work at a bank.
+        extra_words: [study, school, live]
+      - type: translate
+        prompt_en: I live near the church.
+        answer_tl: Malapit po ako sa simbahan.
+        extra_words: [malayo, bangko, trabaho]
+      - type: fill_blank
+        sentence: "___ po ba kayo dito?"
+        translation: "Do you work here?"
+        answer: Nagtatrabaho
+        options: [Nagtatrabaho, Nakatira, Nag-aaral, Kumakain]
+      - type: choice
+        prompt: "A polite way to avoid a personal question is..."
+        answer: Pasensya na po, ayoko pong pag-usapan
+        distractors: [Wala kang pakialam, Bakit mo tinatanong, Hindi ko sasagutin iyan]
+      - type: listen
+        audio: nagtatrabaho_po_ako_sa_bangko
+        answer_tl: Nagtatrabaho po ako sa bangko
+        extra_words: [nakatira, paaralan]
+      - type: choice
+        prompt: "Which question is the least appropriate on a first meeting?"
+        answer: Magkano po ang sahod ninyo?
+        distractors: [Taga-saan po kayo?, Ano po ang trabaho ninyo?, Unang beses po ba ninyo dito?]
+  - id: introductions-formal-6
+    title: A first meeting
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "You meet a client for the first time. Open with..."
+        answer: "Magandang umaga po, ako po si Lito Cruz"
+        distractors: ["Uy, ako si Lito, kilala mo ba?", "Lito po ako ba, tama ba iyon?", "Kilala mo ba ako, sino ka ba?"]
+        audio: magandang_umaga_po_ako_po_si_lito_cruz
+        audio_text: Magandang umaga po, ako po si Lito Cruz.
+      - type: match
+        pairs:
+          - { tl: "Magandang umaga po.", en: "Good morning." }
+          - { tl: "Ako po si Lito.", en: "I am Lito." }
+          - { tl: "Ikinagagalak ko po.", en: "A pleasure." }
+          - { tl: "Maupo po kayo.", en: "Please have a seat." }
+      - type: translate
+        prompt_en: Please have a seat.
+        answer_tl: Maupo po kayo.
+        extra_words: [tumayo, salamat, dito]
+      - type: translate
+        prompt_tl: Salamat po sa oras ninyo.
+        answer_en: Thank you for your time.
+        extra_words: [help, seat, name]
+      - type: fill_blank
+        sentence: "___ po kayo, at kayo po ang unang dumating."
+        translation: "Please have a seat, you are the first to arrive."
+        answer: Maupo
+        options: [Maupo, Tumayo, Umalis, Kumain]
+      - type: choice
+        prompt: "Leaving a first meeting politely, you say..."
+        answer: Salamat po sa oras ninyo, hanggang sa muli
+        distractors: [Tapos na po tayo, Alis na po ako, Wala na po akong sasabihin]
+      - type: listen
+        audio: salamat_po_sa_oras_ninyo
+        answer_tl: Salamat po sa oras ninyo
+        extra_words: [tulong, bukas]
+      - type: translate
+        prompt_en: I hope we meet again.
+        answer_tl: Sana po ay magkita tayong muli.
+        extra_words: [salamat, bukas, kilala]

@@ -1,0 +1,413 @@
+# Generated from 643-opinions-on-the-news.yaml. Review pass 8 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: opinions-on-the-news-review-08
+title: Opinions on the news - Review 8
+section: fluency
+description: "Review opinions on the news. Recommended interval: three months later."
+tip: Answer from memory before using choices or hints. This long-term retention pass changes the exercise
+  order between reviews.
+lessons:
+  - id: opinions-on-the-news-2-review-08
+    title: Reaksyon - Long-term retention
+    xp: 10
+    exercises:
+      - audio: nakakabahala_talaga_iyon_lalo_na_para_sa_mga
+        audio_text: Nakakabahala talaga iyon, lalo na para sa mga maliliit na negosyo.
+        type: choice
+        prompt: Which reaction is strong but still civil?
+        answer: Nakakabahala talaga iyon, lalo na para sa mga maliliit na negosyo.
+        distractors:
+          - Wala akong pakialam.
+          - Tanga ang gumawa niyan.
+          - Ganoon lang naman palagi.
+      - audio: gulat_ang_naramdaman_ko
+        type: fill_blank
+        sentence: ___ ang naramdaman ko nang mabasa ko ang buong kuwento.
+        translation: I felt shocked when I read the whole story.
+        answer: Gulat
+        options:
+          - Gulat
+          - Gutom
+          - Antok
+      - audio: wala_akong_masabi
+        audio_text: Wala akong masabi.
+        type: choice
+        prompt: "'Wala akong masabi' as a reaction means..."
+        answer: I'm at a loss for words
+        distractors:
+          - I have many opinions
+          - I disagree
+          - I didn't read it
+      - audio: nakakabahala_talaga_iyon
+        type: listen
+        answer_tl: Nakakabahala talaga iyon
+        extra_words:
+          - nakakagulat, nagulat
+      - type: translate
+        prompt_en: I was shocked when I first read it.
+        answer_tl: Nagulat ako noong una kong mabasa.
+        extra_words:
+          - natuwa, bukas, mahal
+      - type: fill_blank
+        sentence: ___ naman ang balita tungkol sa mga bagong guro.
+        translation: The news about the new teachers is heartening.
+        answer: Nakakatuwa
+        options:
+          - Nakakatuwa
+          - Nakakabahala
+          - Nakakatakot
+      - audio: sa_totoo_lang_hindi_na_ako_nagulat
+        type: translate
+        prompt_tl: Sa totoo lang, hindi na ako nagulat sa balitang iyon.
+        answer_en: Honestly, that news didn't surprise me anymore.
+        accept:
+          - To be honest, I wasn't surprised by that news
+        extra_words:
+          - shocked, cheaper, tomorrow
+      - type: match
+        pairs:
+          - tl: nakakagulat
+            en: shocking
+          - tl: nakakabahala
+            en: worrying
+          - tl: nakakatuwa
+            en: heartening
+          - tl: hindi ako nagulat
+            en: I wasn't surprised
+  - id: opinions-on-the-news-3-review-08
+    title: Pagtatanong sa pinagmulan - Long-term retention
+    xp: 10
+    exercises:
+      - audio: saan_mo_nga_pala_nabasa_iyan_gusto_ko
+        audio_text: Saan mo nga pala nabasa iyan? Gusto ko rin sanang basahin.
+        type: choice
+        prompt: Which question checks a claim without insulting the person?
+        answer: Saan mo nga pala nabasa iyan? Gusto ko rin sanang basahin.
+        distractors:
+          - Peke iyan, huwag kang maniwala.
+          - Bakit ka naniniwala sa kalokohan?
+          - Mali ka na naman.
+      - type: match
+        pairs:
+          - tl: pinagmulan
+            en: source
+          - tl: saan mo nabasa
+            en: where did you read it
+          - tl: mapagkakatiwalaan
+            en: trustworthy
+          - tl: peke
+            en: fake
+      - audio: ano_ang_pinagmulan_ng_balitang_ito
+        type: fill_blank
+        sentence: Ano ang ___ ng balitang ito, may link ka ba?
+        translation: What's the source of this news, do you have a link?
+        answer: pinagmulan
+        options:
+          - pinagmulan
+          - pinggan
+          - pintuan
+      - audio: baka_naman_photoshop_lang_iyan
+        audio_text: Baka naman photoshop lang iyan.
+        type: choice
+        prompt: "'Baka naman photoshop lang iyan' expresses..."
+        answer: Doubt about an image's authenticity
+        distractors:
+          - Praise for the photo
+          - A request for the file
+          - Agreement with the article
+      - audio: saan_mo_nga_pala_nabasa_iyan
+        type: listen
+        answer_tl: Saan mo nga pala nabasa iyan
+        extra_words:
+          - pinagmulan, peke
+      - type: translate
+        prompt_en: Let's check first before we share it.
+        answer_tl: Tingnan muna natin bago natin i-share.
+        extra_words:
+          - tapos, mahal, bukas
+      - type: fill_blank
+        sentence: Hindi ___ ang pahinang iyan, wala silang pangalan ng manunulat.
+        translation: That page isn't trustworthy, they have no writer's name.
+        answer: mapagkakatiwalaan
+        options:
+          - mapagkakatiwalaan
+          - masarap
+          - mabango
+      - audio: maraming_pekeng_balita_sa_social_media
+        type: translate
+        prompt_tl: Maraming pekeng balita sa social media, kaya nagtitingin muna ako ng dalawang pinagmulan.
+        answer_en: There's a lot of fake news on social media, so I check two sources first.
+        accept:
+          - Social media has plenty of fake news, so I look at two sources
+        extra_words:
+          - never, cheaper, angry
+  - id: opinions-on-the-news-4-review-08
+    title: Sariling opinyon - Long-term retention
+    xp: 10
+    exercises:
+      - audio: dalawa_ang_panig_dito_at_parehong_may_punto
+        type: translate
+        prompt_tl: Dalawa ang panig dito, at parehong may punto ang magkabilang panig.
+        answer_en: There are two sides here, and both sides have a point.
+        accept:
+          - This has two sides, and each side has a valid point
+        extra_words:
+          - nobody, cheaper, tomorrow
+      - type: match
+        pairs:
+          - tl: sa tingin ko
+            en: I think
+          - tl: hindi ako sigurado
+            en: I'm not sure
+          - tl: dalawa ang panig
+            en: there are two sides
+          - tl: kailangang tingnan
+            en: it needs looking at
+      - audio: sa_tingin_ko_mas_mabuting_ipagpaliban_muna_nila_ito
+        audio_text: Sa tingin ko, mas mabuting ipagpaliban muna nila ito hanggang malinaw ang datos.
+        type: choice
+        prompt: Which gives an opinion and marks it clearly as one?
+        answer: Sa tingin ko, mas mabuting ipagpaliban muna nila ito hanggang malinaw ang datos.
+        distractors:
+          - Ipagpaliban nila ito, tapos.
+          - Ganoon talaga ang tama.
+          - Alam ng lahat iyan.
+      - audio: kailangan_pang_tingnan_ang_buong_ulat
+        type: fill_blank
+        sentence: ___ pang tingnan ang buong ulat bago tayo magkomento.
+        translation: The full report still needs to be looked at before we comment.
+        answer: Kailangan
+        options:
+          - Kailangan
+          - Ayaw
+          - Tapos
+      - audio: hindi_ko_pa_masasabi
+        audio_text: Hindi ko pa masasabi.
+        type: choice
+        prompt: "'Hindi ko pa masasabi' about a news story means..."
+        answer: I'm holding off on judging
+        distractors:
+          - I refuse to discuss it
+          - I already decided
+          - I didn't read it
+      - audio: dalawa_ang_panig_dito
+        type: listen
+        answer_tl: Dalawa ang panig dito
+        extra_words:
+          - opinyon, sigurado
+      - type: translate
+        prompt_en: I'd rather wait before forming an opinion.
+        answer_tl: Mas gusto kong maghintay bago ako magbigay ng opinyon.
+        extra_words:
+          - ayoko, mahal, bukas
+      - type: fill_blank
+        sentence: Hindi ako ___ kung tama ang mga numerong iyon.
+        translation: I'm not sure whether those numbers are right.
+        answer: sigurado
+        options:
+          - sigurado
+          - sikat
+          - sunod
+  - id: opinions-on-the-news-5-review-08
+    title: Epekto sa ordinaryong tao - Long-term retention
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Marami ang ___ sa kita ngayong may bagong buwis.
+        translation: Many are short on income now that there's a new tax.
+        answer: kapos
+        options:
+          - kapos
+          - sobra
+          - tapos
+      - audio: ang_ibig_sabihin_niyan_mas_mahal_ang_bigas
+        audio_text: Ang ibig sabihin niyan, mas mahal ang bigas sa palengke bukas.
+        type: choice
+        prompt: Which comment connects a headline to daily life?
+        answer: Ang ibig sabihin niyan, mas mahal ang bigas sa palengke bukas.
+        distractors:
+          - Malaking balita iyan.
+          - Nasa diyaryo iyan.
+          - Ganoon talaga ang balita.
+      - audio: ang_mga_ordinaryong_tao_ang_laging_pinakaapektado_kapag
+        type: translate
+        prompt_tl: Ang mga ordinaryong tao ang laging pinakaapektado kapag tumaas ang presyo.
+        answer_en: Ordinary people are always the worst affected when prices rise.
+        accept:
+          - It's regular folks who suffer most when prices go up
+        extra_words:
+          - nobody, cheaper, yesterday
+      - type: match
+        pairs:
+          - tl: ordinaryong tao
+            en: ordinary people
+          - tl: pinakaapektado
+            en: worst affected
+          - tl: kapos sa kita
+            en: short on income
+          - tl: pang-araw-araw
+            en: day-to-day
+      - audio: ang_mga_mahihirap_na_pamilya_ang_unang_matatamaan
+        type: fill_blank
+        sentence: Ang mga ___ na pamilya ang unang matatamaan.
+        translation: Poor families will be hit first.
+        answer: mahihirap
+        options:
+          - mahihirap
+          - mayayaman
+          - malalayo
+      - audio: sino_ang_makikinabang_dito
+        audio_text: Sino ang makikinabang dito?
+        type: choice
+        prompt: "'Sino ang makikinabang dito?' asks..."
+        answer: Who stands to gain
+        distractors:
+          - Who wrote it
+          - When it starts
+          - Where it happened
+      - audio: ang_mga_ordinaryong_tao_ang_laging_pinakaapektado
+        type: listen
+        answer_tl: Ang mga ordinaryong tao ang laging pinakaapektado
+        extra_words:
+          - kapos, gastos
+      - type: translate
+        prompt_en: This affects our day-to-day expenses.
+        answer_tl: Nakakaapekto ito sa pang-araw-araw naming gastos.
+        extra_words:
+          - wala, bukas, malaki
+        grading:
+          hyphens: true
+  - id: opinions-on-the-news-6-review-08
+    title: Usapang balita - Long-term retention
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Maybe we should stop before this turns into an argument.
+        answer_tl: Baka mas mabuting tumigil na tayo bago ito maging away.
+        extra_words:
+          - magpatuloy, bukas, mahal
+      - type: fill_blank
+        sentence: Pag-usapan natin ito nang ___ para walang masaktan.
+        translation: Let's talk about this calmly so no one gets hurt.
+        answer: mahinahon
+        options:
+          - mahinahon
+          - mabilis
+          - malakas
+      - audio: iba_ang_tingin_ko_doon_pero_interesado_akong
+        type: translate
+        prompt_tl: Iba ang tingin ko doon, pero interesado akong marinig ang dahilan mo.
+        answer_en: I see that differently, but I'm interested to hear your reasoning.
+        accept:
+          - My view on that differs, though I'd like to hear why you think so
+        extra_words:
+          - refuse, cheaper, angry
+      - type: match
+        pairs:
+          - tl: nabasa ko rin iyon
+            en: I read that too
+          - tl: iba ang tingin ko
+            en: I see it differently
+          - tl: pag-usapan natin nang mahinahon
+            en: let's discuss it calmly
+          - tl: iwasan ang away
+            en: avoid a fight
+      - audio: nabasa_ko_rin_iyon_ano_ang_pinaka_nagulat_sa_iyo_doon
+        audio_text: Nabasa ko rin iyon — ano ang pinaka-nagulat sa iyo doon?
+        type: choice
+        prompt: A friend brings up a heated headline. Which reply keeps the talk productive?
+        answer: Nabasa ko rin iyon — ano ang pinaka-nagulat sa iyo doon?
+        distractors:
+          - Ayoko ng usapang ganyan.
+          - Mali ang pinaniniwalaan mo.
+          - Hindi ako nagbabasa ng balita.
+      - audio: napanood_ko_rin_iyon_kagabi_sa_telebisyon
+        type: fill_blank
+        sentence: ___ ko rin iyon kagabi sa telebisyon.
+        translation: I saw that too last night on television.
+        answer: Napanood
+        options:
+          - Napanood
+          - Naiwan
+          - Nakain
+      - audio: magkaiba_tayo_ng_tingin_dito
+        audio_text: Magkaiba tayo ng tingin dito, pero mas mahalaga sa akin ang pagkakaibigan natin.
+        type: choice
+        prompt: Which line ends a news argument without hard feelings?
+        answer: Magkaiba tayo ng tingin dito, pero mas mahalaga sa akin ang pagkakaibigan natin.
+        distractors:
+          - Wala akong pakialam sa iniisip mo.
+          - Ikaw na ang tama, bahala ka.
+          - Tapos na, huwag mo na akong kausapin.
+      - audio: iba_ang_tingin_ko_doon
+        type: listen
+        answer_tl: Iba ang tingin ko doon
+        extra_words:
+          - mahinahon, away
+  - id: opinions-on-the-news-1-review-08
+    title: Ano ang balita - Long-term retention
+    xp: 10
+    exercises:
+      - audio: may_bago_daw_patakaran_tungkol_sa_mga_motor
+        type: fill_blank
+        sentence: May bago ___ patakaran tungkol sa mga motor.
+        translation: There's supposedly a new rule about motorcycles.
+        answer: daw
+        options:
+          - daw
+          - ba
+          - pa
+      - audio: sinabi_raw_niya
+        audio_text: Sinabi raw niya.
+        type: choice
+        prompt: "'Raw' instead of 'daw' is used when..."
+        answer: The previous word ends in a vowel
+        distractors:
+          - The news is bad
+          - You are certain
+          - You are being polite
+      - audio: tataas_daw_ang_pamasahe_sa_susunod_na_buwan
+        type: listen
+        answer_tl: Tataas daw ang pamasahe sa susunod na buwan
+        extra_words:
+          - balita, ulat
+      - type: translate
+        prompt_en: Did you see the news last night?
+        answer_tl: Napanood mo ba ang balita kagabi?
+        extra_words:
+          - bukas, ayoko, mahal
+      - type: fill_blank
+        sentence: ___ sa ulat, tatlong araw pa bago tumama ang bagyo.
+        translation: According to the report, the storm hits in three days.
+        answer: Ayon
+        options:
+          - Ayon
+          - Dahil
+          - Kaya
+      - audio: nabasa_ko_sa_balita_na_maraming_eskuwelahan
+        type: translate
+        prompt_tl: Nabasa ko sa balita na maraming eskuwelahan ang isasara ngayong taon.
+        answer_en: I read in the news that many schools will close this year.
+        accept:
+          - The news said a lot of schools are closing this year
+        extra_words:
+          - opened, cheaper, tomorrow
+      - audio: tataas_daw_ang_pamasahe_sa_susunod_na_buwan
+        audio_text: Tataas daw ang pamasahe sa susunod na buwan.
+        type: choice
+        prompt: Which sentence passes on a claim without endorsing it?
+        answer: Tataas daw ang pamasahe sa susunod na buwan.
+        distractors:
+          - Tataas ang pamasahe, sigurado ako.
+          - Mahal na ang pamasahe.
+          - Ayoko sa pamasahe.
+      - type: match
+        pairs:
+          - tl: balita
+            en: news
+          - tl: ulat
+            en: report
+          - tl: nabasa ko
+            en: I read
+          - tl: napanood ko
+            en: I watched

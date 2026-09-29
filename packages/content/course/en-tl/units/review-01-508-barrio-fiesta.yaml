@@ -1,0 +1,405 @@
+# Generated from 508-barrio-fiesta.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: barrio-fiesta-review-01
+title: The barrio fiesta - Review 1
+section: culture-and-media
+description: "Review the barrio fiesta. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: barrio-fiesta-1-review-01
+    title: The feast day - Recognition
+    xp: 10
+    exercises:
+      - audio: pista
+        audio_text: Pista.
+        type: choice
+        prompt: "'Pista' means..."
+        answer: A town's annual feast day
+        distractors:
+          - A weekly market
+          - A wedding
+          - A funeral wake
+      - type: choice
+        prompt: "'Kapistahan ng bayan' refers to..."
+        answer: The town's feast
+        distractors:
+          - The town's election
+          - The town's market day
+          - The town's school fair
+      - type: translate
+        prompt_tl: Bukas na ang pista ng bayan namin.
+        answer_en: Our town's fiesta is tomorrow.
+        extra_words:
+          - yesterday
+          - village
+          - wedding
+      - type: fill_blank
+        sentence: Iba-iba ang petsa ng ___ sa bawat bayan.
+        translation: The date of the fiesta is different in every town.
+        answer: pista
+        options:
+          - pista
+          - misa
+          - bisita
+      - audio: pista_na_bukas
+        type: listen
+        answer_tl: Pista na bukas
+        extra_words:
+          - kahapon
+          - umaga
+      - type: translate
+        prompt_en: The whole village is preparing.
+        answer_tl: Naghahanda ang buong baryo.
+        extra_words:
+          - natutulog
+          - bahay
+          - bisita
+      - audio: tuloy_po_kayo
+        audio_text: Tuloy po kayo.
+        type: choice
+        prompt: Which greeting welcomes a visitor into the house?
+        answer: Tuloy po kayo
+        distractors:
+          - Alis po kayo
+          - Teka po kayo
+          - Bili po kayo
+      - type: match
+        pairs:
+          - tl: pista
+            en: town fiesta
+          - tl: baryo
+            en: village
+          - tl: patron
+            en: patron saint
+          - tl: bisita
+            en: guest
+  - id: barrio-fiesta-2-review-01
+    title: The food - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Umagang-umaga niluto ang lechon.
+        answer_en: The roast pig was cooked very early in the morning.
+        extra_words:
+          - evening
+          - bought
+          - chicken
+      - type: fill_blank
+        sentence: Sobra-sobra ang ___ kahit kaunti ang bisita.
+        translation: There was far too much food even though there were few guests.
+        answer: handa
+        options:
+          - handa
+          - bisita
+          - mesa
+      - type: translate
+        prompt_en: Everyone is invited to eat.
+        answer_tl: Lahat ay inaanyayahang kumain.
+        extra_words:
+          - bahay
+          - umalis
+          - mamaya
+      - audio: ang_sarap_ng_lechon
+        type: listen
+        answer_tl: Ang sarap ng lechon
+        extra_words:
+          - pangit
+          - pansit
+      - audio: busog_na_po_ako
+        audio_text: Busog na po ako.
+        type: choice
+        prompt: How do you politely refuse more food?
+        answer: Busog na po ako
+        distractors:
+          - Gutom na po ako
+          - Uhaw na po ako
+          - Pagod na po ako
+      - type: translate
+        prompt_tl: Nagdala kami ng kakanin para sa kanila.
+        answer_en: We brought rice cakes for them.
+        extra_words:
+          - ate
+          - bought
+          - noodles
+      - type: match
+        pairs:
+          - tl: lechon
+            en: roast pig
+          - tl: pansit
+            en: noodles
+          - tl: kakanin
+            en: rice cakes
+          - tl: handa
+            en: the spread of food
+      - audio: kakanin
+        audio_text: Kakanin.
+        type: choice
+        prompt: "'Kakanin' means..."
+        answer: Rice-based sweets and cakes
+        distractors:
+          - Grilled fish
+          - Fried chicken
+          - Vegetable soup
+  - id: barrio-fiesta-3-review-01
+    title: The procession and the band - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Tumutugtog ang ___ sa harap ng karosa.
+        translation: The band plays in front of the float.
+        answer: banda
+        options:
+          - banda
+          - plasa
+          - bisita
+      - type: choice
+        prompt: "'Tumutugtog' means..."
+        answer: Is playing music
+        distractors:
+          - Is dancing
+          - Is walking
+          - Is praying
+      - audio: nasa_plasa_ang_mga_tao
+        type: listen
+        answer_tl: Nasa plasa ang mga tao
+        extra_words:
+          - simbahan
+          - bukas
+      - type: translate
+        prompt_en: We watched from the corner.
+        answer_tl: Nanood kami mula sa kanto.
+        extra_words:
+          - bahay
+          - tumakbo
+          - gabi
+      - type: translate
+        prompt_tl: Pagkatapos ng misa, nagsimula ang prusisyon.
+        answer_en: After the mass, the procession started.
+        extra_words:
+          - before
+          - ended
+          - band
+      - audio: prusisyon
+        audio_text: Prusisyon.
+        type: choice
+        prompt: "'Prusisyon' means..."
+        answer: A religious procession
+        distractors:
+          - A parade of floats
+          - A basketball game
+          - A beauty contest
+      - type: match
+        pairs:
+          - tl: prusisyon
+            en: procession
+          - tl: banda
+            en: brass band
+          - tl: karosa
+            en: processional float
+          - tl: plasa
+            en: town square
+      - type: translate
+        prompt_tl: Umikot ang prusisyon sa buong bayan.
+        answer_en: The procession went around the whole town.
+        extra_words:
+          - stopped
+          - village
+          - church
+  - id: barrio-fiesta-4-review-01
+    title: Games and the evening - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: There is a dance in the plaza tonight.
+        answer_tl: May sayawan sa plasa mamayang gabi.
+        extra_words:
+          - umaga
+          - bahay
+          - wala
+      - audio: sino_ang_nanalo
+        type: listen
+        answer_tl: Sino ang nanalo
+        extra_words:
+          - natalo
+          - saan
+      - audio: natalo_kami_pero_masaya
+        audio_text: Natalo kami pero masaya.
+        type: choice
+        prompt: How do you say 'we lost but it was fun'?
+        answer: Natalo kami pero masaya
+        distractors:
+          - Nanalo kami pero masaya
+          - Umalis kami pero masaya
+          - Natulog kami pero masaya
+      - type: translate
+        prompt_tl: Hanggang madaling-araw ang sayawan.
+        answer_en: The dance went on until dawn.
+        extra_words:
+          - noon
+          - started
+          - band
+      - type: match
+        pairs:
+          - tl: palaro
+            en: fiesta games
+          - tl: palosebo
+            en: greased-pole climbing
+          - tl: sayawan
+            en: dance party
+          - tl: premyo
+            en: prize
+      - audio: palaro
+        audio_text: Palaro.
+        type: choice
+        prompt: "'Palaro' means..."
+        answer: The games held during a fiesta
+        distractors:
+          - The evening mass
+          - The food stalls
+          - The visiting relatives
+      - type: translate
+        prompt_tl: Sumali ang mga bata sa palaro.
+        answer_en: The children joined the games.
+        extra_words:
+          - watched
+          - adults
+          - won
+      - type: fill_blank
+        sentence: Pera ang ___ sa palosebo.
+        translation: The prize in the greased-pole game is money.
+        answer: premyo
+        options:
+          - premyo
+          - palaro
+          - plasa
+  - id: barrio-fiesta-5-review-01
+    title: Putting it together - Recognition
+    xp: 10
+    exercises:
+      - audio: uuwi_ang_mga_kamag_anak
+        type: listen
+        answer_tl: Uuwi ang mga kamag-anak
+        extra_words:
+          - aalis
+          - bukas
+      - type: choice
+        prompt: "'Kamag-anak' means..."
+        answer: A relative
+        distractors:
+          - A neighbour
+          - A godparent
+          - A guest
+      - type: translate
+        prompt_tl: Isang beses lang sa isang taon ito.
+        answer_en: This happens only once a year.
+        extra_words:
+          - twice
+          - month
+          - never
+      - type: match
+        pairs:
+          - tl: nagdiriwang
+            en: celebrating
+          - tl: nagpapasalamat
+            en: giving thanks
+          - tl: taunan
+            en: yearly
+          - tl: bayan
+            en: town
+      - audio: taunan_ang_pista
+        audio_text: Taunan ang pista.
+        type: choice
+        prompt: Which sentence means 'the fiesta is held every year'?
+        answer: Taunan ang pista
+        distractors:
+          - Buwanan ang pista
+          - Lingguhan ang pista
+          - Minsanan ang pista
+      - type: translate
+        prompt_tl: Nagpapasalamat ang mga magsasaka sa magandang ani.
+        answer_en: The farmers give thanks for a good harvest.
+        extra_words:
+          - ask
+          - rain
+          - poor
+      - type: fill_blank
+        sentence: Umuuwi ang mga taga-Maynila para sa ___ ng bayan.
+        translation: People from Manila come home for the town fiesta.
+        answer: pista
+        options:
+          - pista
+          - plasa
+          - banda
+      - type: translate
+        prompt_en: The house was full of relatives.
+        answer_tl: Puno ng kamag-anak ang bahay.
+        extra_words:
+          - walang
+          - bisita
+          - malaki
+  - id: barrio-fiesta-6-review-01
+    title: Being a guest - Recognition
+    xp: 10
+    exercises:
+      - audio: mauuna_na_po_kami
+        audio_text: Mauuna na po kami.
+        type: choice
+        prompt: How do you take your leave politely?
+        answer: Mauuna na po kami
+        distractors:
+          - Kakain pa po kami
+          - Nandito pa po kami
+          - Bibili pa po kami
+      - type: translate
+        prompt_en: Thank you, the food was delicious.
+        answer_tl: Salamat po, masarap ang handa.
+        extra_words:
+          - pangit
+          - bukas
+          - tubig
+      - type: choice
+        prompt: Your host says 'Kain po tayo.' The polite reply is...
+        answer: Salamat po, kakain po ako
+        distractors:
+          - Wala po akong pera
+          - Mainit po ang araw
+          - Saan po ang plasa
+      - type: translate
+        prompt_en: May I bring a friend?
+        answer_tl: Puwede ko bang isama ang kaibigan ko?
+        extra_words:
+          - saan
+          - bukas
+          - bahay
+      - type: match
+        pairs:
+          - tl: isama
+            en: to bring along
+          - tl: pasalubong
+            en: a gift brought for those at home
+          - tl: paalam
+            en: goodbye
+          - tl: muli
+            en: again
+      - type: fill_blank
+        sentence: May dala kaming ___ para sa lola nila.
+        translation: We have a little something for their grandmother.
+        answer: pasalubong
+        options:
+          - pasalubong
+          - premyo
+          - karosa
+      - audio: salamat_po_sa_pagtanggap
+        type: listen
+        answer_tl: Salamat po sa pagtanggap
+        extra_words:
+          - paalam
+          - bukas
+      - type: translate
+        prompt_tl: Balik po kayo sa susunod na taon.
+        answer_en: Please come back next year.
+        extra_words:
+          - leave
+          - yesterday
+          - town

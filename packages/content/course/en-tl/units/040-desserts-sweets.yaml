@@ -1,0 +1,272 @@
+id: desserts-sweets
+title: Desserts
+section: foundations
+description: Name Filipino desserts and sweets and say which ones you prefer.
+tip: >-
+  Dessert is "panghimagas", though in everyday talk people just name the dish.
+  "Matamis" means sweet, and adding "masyado" makes it too sweet: "Masyadong
+  matamis ang leche flan." = The leche flan is too sweet. Note the "-ng" on
+  "masyado" before the adjective.
+lessons:
+  - id: desserts-sweets-1
+    title: Sweet words
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: panghimagas, en: dessert }
+          - { tl: matamis, en: sweet }
+          - { tl: kendi, en: candy }
+          - { tl: keyk, en: cake }
+      - type: choice
+        prompt: "'Panghimagas' means..."
+        answer: Dessert
+        distractors: [Appetizer, Main dish, Drink]
+        audio: panghimagas
+        audio_text: Panghimagas.
+      - type: choice
+        prompt: "'Matamis' means..."
+        answer: Sweet
+        distractors: [Sour, Salty, Bitter]
+        audio: matamis
+        audio_text: Matamis.
+      - type: translate
+        prompt_tl: Masarap ang panghimagas.
+        answer_en: The dessert is delicious.
+        extra_words: [drink, cheap, cold]
+      - type: fill_blank
+        sentence: "Gusto ko ng ___ pagkatapos kumain."
+        translation: "I want dessert after eating."
+        answer: panghimagas
+        options: [panghimagas, almusal, sawsawan]
+      - type: listen
+        audio: masarap_ang_panghimagas
+        answer_tl: Masarap ang panghimagas
+        extra_words: [matamis, keyk]
+      - type: choice
+        prompt: "'Kendi' means..."
+        answer: Candy
+        distractors: [Cake, Ice cream, Cookie]
+        audio: kendi
+        audio_text: Kendi.
+      - type: translate
+        prompt_en: The cake is sweet.
+        answer_tl: Matamis ang keyk.
+        extra_words: [maasim, kendi, malaki]
+  - id: desserts-sweets-2
+    title: Classic Filipino desserts
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: leche flan, en: caramel custard }
+          - { tl: halo-halo, en: shaved ice dessert }
+          - { tl: ube, en: purple yam }
+          - { tl: sorbetes, en: ice cream }
+      - type: choice
+        prompt: "'Halo-halo' means..."
+        answer: A mixed shaved ice dessert
+        distractors: [A hot noodle soup, A fried meat snack, A sweet rice roll]
+        audio: halo_halo
+        audio_text: Halo-halo.
+      - type: translate
+        prompt_en: I want halo-halo.
+        answer_tl: Gusto ko ng halo-halo.
+        extra_words: [ayaw, sorbetes, tubig]
+      - type: translate
+        prompt_tl: Ube ang paborito kong lasa.
+        answer_en: Purple yam is my favorite flavor.
+        extra_words: [color, buy, cheese]
+      - type: fill_blank
+        sentence: "Malamig ang ___ tuwing tag-init."
+        translation: "Halo-halo is cold during summer."
+        answer: halo-halo
+        options: [halo-halo, lugaw, kape]
+      - type: choice
+        prompt: "'Sorbetes' means..."
+        answer: Ice cream
+        distractors: [Custard, Candy, Syrup]
+        audio: sorbetes
+        audio_text: Sorbetes.
+      - type: listen
+        audio: gusto_ko_ng_halo_halo
+        answer_tl: Gusto ko ng halo-halo
+        extra_words: [ayaw, sorbetes]
+      - type: translate
+        prompt_tl: Matamis na matamis ang leche flan.
+        answer_en: The leche flan is very sweet.
+        accept: ["Leche flan is very sweet"]
+        extra_words: [sour, ice, cheap]
+  - id: desserts-sweets-3
+    title: Fruit for dessert
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: mangga, en: mango }
+          - { tl: buko, en: young coconut }
+          - { tl: langka, en: jackfruit }
+          - { tl: hinog, en: ripe }
+      - type: choice
+        prompt: "'Hinog' means..."
+        answer: Ripe
+        distractors: [Unripe, Rotten, Frozen]
+        audio: hinog
+        audio_text: Hinog.
+      - type: translate
+        prompt_en: The mango is ripe.
+        answer_tl: Hinog ang mangga.
+        extra_words: [buko, hilaw, malaki]
+      - type: translate
+        prompt_tl: Malamig ang buko juice.
+        answer_en: The coconut juice is cold.
+        extra_words: [hot, sweet, mango]
+      - type: fill_blank
+        sentence: "Matamis ang hinog na ___."
+        translation: "The ripe mango is sweet."
+        answer: mangga
+        options: [mangga, kendi, keso]
+      - type: choice
+        prompt: "'Hilaw na mangga' means..."
+        answer: Unripe mango
+        distractors: [Ripe mango, Dried mango, Mango juice]
+        audio: hilaw_na_mangga
+        audio_text: Hilaw na mangga.
+      - type: listen
+        audio: hinog_ang_mangga
+        answer_tl: Hinog ang mangga
+        extra_words: [hilaw, buko]
+      - type: translate
+        prompt_tl: May langka ang halo-halo.
+        answer_en: The halo-halo has jackfruit.
+        extra_words: [without, mango, ice]
+  - id: desserts-sweets-4
+    title: Saying how sweet
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: masyadong matamis, en: too sweet }
+          - { tl: hindi masyadong matamis, en: not too sweet }
+          - { tl: sakto lang, en: just right }
+          - { tl: medyo, en: somewhat }
+      - type: choice
+        prompt: "'Sakto lang ang tamis' means..."
+        answer: The sweetness is just right
+        distractors: [It is too sweet, It is not sweet, It is very sour]
+        audio: sakto_lang_ang_tamis
+        audio_text: Sakto lang ang tamis.
+      - type: translate
+        prompt_en: It is too sweet for me.
+        answer_tl: Masyadong matamis para sa akin.
+        extra_words: [maasim, sakto, hindi]
+      - type: translate
+        prompt_tl: Medyo matamis ang keyk.
+        answer_en: The cake is somewhat sweet.
+        extra_words: [very, sour, cold]
+      - type: fill_blank
+        sentence: "___ lang ang asukal, hindi masyadong matamis."
+        translation: "The sugar is just right, not too sweet."
+        answer: Sakto
+        options: [Sakto, Masyado, Medyo]
+      - type: choice
+        prompt: "How do you order a drink with less sugar?"
+        answer: Konting asukal lang po
+        distractors: [Maraming asukal po, Walang baso po, Sobrang yelo po]
+        audio: konting_asukal_lang_po
+        audio_text: Konting asukal lang po.
+      - type: listen
+        audio: masyadong_matamis_ang_keyk
+        answer_tl: Masyadong matamis ang keyk
+        extra_words: [sakto, medyo]
+      - type: translate
+        prompt_tl: Hindi masyadong matamis ang puto.
+        answer_en: The rice cake is not too sweet.
+        extra_words: [very, salty, ice]
+  - id: desserts-sweets-5
+    title: Choosing a dessert
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: Alin ang gusto mo?, en: Which one do you want? }
+          - { tl: "Ito na lang.", en: "This one, then." }
+          - { tl: lasa, en: flavor }
+          - { tl: pili, en: to choose }
+      - type: choice
+        prompt: "'Alin ang paborito mong lasa?' means..."
+        answer: Which is your favorite flavor?
+        distractors: [How much is your dessert?, Where is your dessert?, Who made the dessert?]
+        audio: alin_ang_paborito_mong_lasa
+        audio_text: Alin ang paborito mong lasa?
+      - type: translate
+        prompt_en: I will choose the ice cream.
+        answer_tl: Pipiliin ko ang sorbetes.
+        extra_words: [keyk, ayaw, bukas]
+      - type: translate
+        prompt_tl: Dalawang lasa po, ube at mangga.
+        answer_en: Two flavors, please, purple yam and mango.
+        extra_words: [three, cheese, ice]
+      - type: fill_blank
+        sentence: "Anong ___ ang gusto mo?"
+        translation: "What flavor do you want?"
+        answer: lasa
+        options: [lasa, kulay, oras]
+      - type: choice
+        prompt: "How do you say 'this one, please'?"
+        answer: Ito na lang po
+        distractors: [Wala na po, Saan na po, Sino na po]
+        audio: ito_na_lang_po
+        audio_text: Ito na lang po.
+      - type: listen
+        audio: anong_lasa_ang_gusto_mo
+        answer_tl: Anong lasa ang gusto mo
+        extra_words: [kulay, oras]
+      - type: translate
+        prompt_tl: Ayaw ko ng masyadong matamis.
+        answer_en: I don't like things that are too sweet.
+        accept: ["I don't want anything too sweet"]
+        extra_words: [salty, buy, morning]
+  - id: desserts-sweets-6
+    title: Dessert with company
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "You want to share a dessert. You say..."
+        answer: Hatian natin ito
+        distractors: [Akin lang ito, Wala akong panghimagas, Bili ka na lang]
+        audio: hatian_natin_ito
+        audio_text: Hatian natin ito.
+      - type: translate
+        prompt_en: Try this, it is delicious.
+        answer_tl: Tikman mo ito, masarap.
+        extra_words: [ayaw, bumili, mahal]
+      - type: match
+        pairs:
+          - { tl: Tikman mo., en: Try it. }
+          - { tl: Sobrang sarap!, en: So delicious! }
+          - { tl: Busog na ako., en: I'm full. }
+          - { tl: "Isa pa nga.", en: "One more, please." }
+      - type: translate
+        prompt_tl: Gawa ng lola ko ang leche flan.
+        answer_en: My grandmother made the leche flan.
+        extra_words: [bought, father, cake]
+      - type: fill_blank
+        sentence: "___ mo ang halo-halo ko."
+        translation: "Try my halo-halo."
+        answer: Tikman
+        options: [Tikman, Bilhin, Lutuin]
+      - type: listen
+        audio: tikman_mo_ito
+        answer_tl: Tikman mo ito
+        extra_words: [bilhin, masarap]
+      - type: choice
+        prompt: "Someone says 'Sobrang sarap!' They mean..."
+        answer: It's really delicious
+        distractors: [It's too expensive, It's really cold, It's not enough]
+        audio: sobrang_sarap
+        audio_text: Sobrang sarap!
+      - type: translate
+        prompt_en: We ate dessert after dinner.
+        answer_tl: Kumain kami ng panghimagas pagkatapos ng hapunan.
+        extra_words: [almusal, bago, uminom]

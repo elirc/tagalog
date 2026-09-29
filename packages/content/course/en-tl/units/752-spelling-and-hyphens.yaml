@@ -1,0 +1,312 @@
+id: spelling-and-hyphens
+title: Spelling and hyphens
+section: mastery
+description: >-
+  Write Tagalog the way it is written now — hyphens after prefixes and in
+  repeated words, ng against nang, rin against din, capitals, and the
+  abbreviations you meet in print.
+tip: >-
+  A prefix ending in a consonant normally takes a hyphen before a root that
+  begins with a vowel: "mag-aral", "nag-isip", "pag-asa", "pang-abay". A few
+  long-settled words are written solid, so check a dictionary for cases like
+  "pangulo" and "panganay". Repeated words and roots take a hyphen too:
+  "araw-araw", "kanya-kanya", "bahay-bahay". So does a prefix before a name or
+  a word kept in its foreign spelling: "taga-Maynila", "mag-Ingles". "Ng" marks
+  an object or an owner, while "nang" covers when, the adverb marker, and so
+  that: "Kumain ng tinapay" beside "Kumain nang mabilis". "Rin" and "raw"
+  follow a vowel or the letters w and y, and "din" and "daw" follow other
+  consonants: "ako rin", "ikaw rin", "masarap din". Days, months and names of
+  languages take capitals: "Lunes", "Enero", "Ingles".
+lessons:
+  - id: spelling-and-hyphens-1
+    title: Hyphens after prefixes
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: mag-aral, en: to study }
+          - { tl: pag-asa, en: hope }
+          - { tl: nag-isip, en: thought about it }
+          - { tl: pang-abay, en: adverb }
+      - type: choice
+        prompt: Which spelling is the standard one?
+        answer: mag-aral
+        distractors:
+          - magaral
+          - mag aral
+          - maga-ral
+      - type: translate
+        prompt_tl: Mag-aaral ako nang mabuti para sa pagsusulit bukas.
+        answer_en: I will study hard for the test tomorrow.
+        accept: ["I am going to study well for the exam tomorrow"]
+        extra_words: ["yesterday", "teach", "slowly", "letter"]
+        audio: mag_aaral_ako_nang_mabuti_para_sa_pagsusulit_bukas
+      - type: fill_blank
+        sentence: "Huwag kang mawalan ng ___, may bukas pa."
+        translation: "Do not lose hope, there is still tomorrow."
+        answer: "pag-asa"
+        options: ["pag-asa", "pagasa", "pag asa"]
+      - type: translate
+        prompt_en: He thought about it for a long time before answering.
+        answer_tl: Nag-isip siya nang matagal bago sumagot.
+        extra_words: ["nagbasa", "mabilis", "kami"]
+      - type: listen
+        audio: mag_aaral_ako_nang_mabuti_para_sa_pagsusulit_bukas
+        answer_tl: Mag-aaral ako nang mabuti para sa pagsusulit bukas
+        extra_words: ["nag-isip", "kahapon", "siya"]
+      - type: fill_blank
+        sentence: "Ang ___ ay isang uri ng salita tulad ng mabilis."
+        translation: "An adverb is a kind of word such as quickly."
+        answer: "pang-abay"
+        options: ["pang-abay", "pangabay", "pang abay"]
+      - type: choice
+        prompt: "The hyphen in 'mag-aral' is there because..."
+        answer: The prefix ends in a consonant and the root starts with a vowel
+        distractors:
+          - "The prefix ends in a vowel and the root starts with a consonant"
+          - "The word is a repeated root written twice in a row"
+          - "The word is borrowed and keeps its foreign spelling"
+  - id: spelling-and-hyphens-2
+    title: Repeated words and names
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: araw-araw, en: every day }
+          - { tl: bahay-bahay, en: from house to house }
+          - { tl: taga-Maynila, en: from Manila }
+          - { tl: mag-Ingles, en: to speak English }
+      - type: choice
+        prompt: Which one follows Filipino spelling?
+        answer: taga-Maynila
+        distractors:
+          - tagaMaynila
+          - taga Maynila
+          - taga-Manila
+      - type: translate
+        prompt_tl: Naglilinis siya ng bahay araw-araw bago pumasok sa trabaho.
+        answer_en: She cleans the house every day before going to work.
+        accept: ["He cleans the house daily before leaving for work"]
+        extra_words: ["weekly", "school", "after", "cooks"]
+        audio: naglilinis_siya_ng_bahay_araw_araw_bago_pumasok_sa_trabaho
+      - type: fill_blank
+        sentence: "Nagbebenta sila ng gulay ___ sa aming lugar."
+        translation: "They sell vegetables from house to house in our area."
+        answer: "bahay-bahay"
+        options: ["bahay-bahay", "bahay bahay", "bahaybahay"]
+      - type: translate
+        prompt_en: My cousin is from Manila.
+        answer_tl: Taga-Maynila ang pinsan ko.
+        extra_words: ["taga-Cebu", "kaibigan", "hindi"]
+      - type: listen
+        audio: naglilinis_siya_ng_bahay_araw_araw_bago_pumasok_sa_trabaho
+        answer_tl: Naglilinis siya ng bahay araw-araw bago pumasok sa trabaho
+        extra_words: ["bahay-bahay", "kami", "pagkatapos"]
+      - type: fill_blank
+        sentence: "Sanay siyang ___ sa mga bisitang galing sa ibang bansa."
+        translation: "She is used to speaking English with visitors from abroad."
+        answer: "mag-Ingles"
+        options: ["mag-Ingles", "magIngles", "mag ingles"]
+      - type: choice
+        prompt: "A hyphen before a name as in 'taga-Maynila' keeps..."
+        answer: The capital letter of the name visible
+        distractors:
+          - "The word from being read as a question"
+          - "The prefix from changing its meaning"
+          - "The name from taking a plural marker"
+  - id: spelling-and-hyphens-3
+    title: Ng and nang
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Kumain ng tinapay.", en: Ate some bread. }
+          - { tl: "Kumain nang mabilis.", en: Ate quickly. }
+          - { tl: "Nang dumating siya.", en: When he arrived. }
+          - { tl: "Bahay ng lola ko.", en: My grandmother's house. }
+      - type: choice
+        prompt: "'Tumakbo siya nang mabilis' uses 'nang' because..."
+        answer: It marks how the action was done
+        distractors:
+          - "It marks what the action affected"
+          - "It marks who owns the thing"
+          - "It marks where the action happened"
+        audio: tumakbo_siya_nang_mabilis
+        audio_text: Tumakbo siya nang mabilis.
+      - type: translate
+        prompt_tl: Nang makita niya ang sulat, umiyak siya nang tahimik.
+        answer_en: When she saw the letter, she cried quietly.
+        accept: ["When he saw the letter he wept quietly"]
+        extra_words: ["loudly", "wrote", "laughed", "before"]
+        audio: nang_makita_niya_ang_sulat_umiyak_siya_nang_tahimik
+      - type: fill_blank
+        sentence: "Bumili ako ___ gatas sa tindahan."
+        translation: "I bought milk at the store."
+        answer: "ng"
+        options: ["ng", "nang", "na ang"]
+      - type: translate
+        prompt_en: He answered slowly.
+        answer_tl: Sumagot siya nang mabagal.
+        extra_words: ["ng", "tanong", "mabilis"]
+      - type: listen
+        audio: nang_makita_niya_ang_sulat_umiyak_siya_nang_tahimik
+        answer_tl: "Nang makita niya ang sulat, umiyak siya nang tahimik"
+        extra_words: ["ng", "sumagot", "malakas"]
+      - type: fill_blank
+        sentence: "Natulog na sila ___ dumating ang bisita."
+        translation: "They were already asleep when the visitor arrived."
+        answer: "nang"
+        options: ["nang", "ng", "na ang"]
+      - type: choice
+        prompt: Which blank needs the spelling ng rather than nang?
+        answer: "Nagluto siya ___ adobo."
+        distractors:
+          - "Kumanta siya ___ malakas."
+          - "Umalis siya ___ tahimik."
+          - "Dumating siya ___ maaga."
+  - id: spelling-and-hyphens-4
+    title: Rin, din, raw and daw
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Ako rin.", en: Me too. }
+          - { tl: "Ikaw rin.", en: You too. }
+          - { tl: "Siya raw.", en: They say it is him. }
+          - { tl: "Bukas daw.", en: They say it is tomorrow. }
+      - type: choice
+        prompt: Which sentence is spelled the way it is usually written?
+        answer: "Masarap din ang ulam."
+        distractors:
+          - "Masarap rin ang ulam."
+          - "Ako din ang pumunta."
+          - "Ikaw din ang tinawag."
+        audio: masarap_din_ang_ulam
+        audio_text: Masarap din ang ulam.
+      - type: translate
+        prompt_tl: Darating daw sila mamayang hapon ayon sa kapatid ko.
+        answer_en: They are said to be arriving this afternoon according to my sibling.
+        accept: ["My sibling says they will arrive this afternoon"]
+        extra_words: ["morning", "leaving", "neighbor", "refused"]
+        audio: darating_daw_sila_mamayang_hapon_ayon_sa_kapatid_ko
+      - type: fill_blank
+        sentence: "Sasama ___ siya sa amin bukas."
+        translation: "They say he will come with us tomorrow."
+        answer: "raw"
+        options: ["raw", "daw", "rin"]
+      - type: translate
+        prompt_en: I am tired too.
+        answer_tl: Pagod din ako.
+        extra_words: ["rin", "gutom", "siya"]
+      - type: listen
+        audio: masarap_din_ang_ulam
+        answer_tl: Masarap din ang ulam
+        extra_words: ["rin", "matamis", "hindi"]
+      - type: fill_blank
+        sentence: "Ikaw ___ ang tinanong nila kanina."
+        translation: "You too were the one they asked earlier."
+        answer: "rin"
+        options: ["rin", "din", "raw"]
+      - type: choice
+        prompt: "'Rin' and 'raw' are used after a word that ends in..."
+        answer: A vowel or the letters w and y
+        distractors:
+          - "Any consonant except w and y"
+          - "The letters n and g only"
+          - "A stressed final syllable"
+  - id: spelling-and-hyphens-5
+    title: Capitals and borrowed spellings
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: Lunes, en: Monday }
+          - { tl: Enero, en: January }
+          - { tl: Ingles, en: English }
+          - { tl: kutsara, en: spoon }
+      - type: choice
+        prompt: How are days and months written in Filipino?
+        answer: With capital letters, as in Lunes and Enero
+        distractors:
+          - "With small letters, as in lunes and enero"
+          - "With capitals only at the start of a sentence"
+          - "With capitals only when a date follows them"
+      - type: translate
+        prompt_tl: Tuwing Lunes ng umaga ay may pulong kami sa opisina.
+        answer_en: Every Monday morning we have a meeting at the office.
+        accept: ["We have a meeting at the office every Monday morning"]
+        extra_words: ["Friday", "evening", "school", "party"]
+        audio: tuwing_lunes_ng_umaga_ay_may_pulong_kami_sa_opisina
+      - type: fill_blank
+        sentence: "Ang unang buwan ng taon ay ___."
+        translation: "The first month of the year is January."
+        answer: "Enero"
+        options: ["Enero", "Ebrero", "Hunyo"]
+      - type: translate
+        prompt_en: She speaks English and Filipino.
+        answer_tl: Nagsasalita siya ng Ingles at Filipino.
+        extra_words: ["Tsino", "sumusulat", "kami"]
+      - type: listen
+        audio: tuwing_lunes_ng_umaga_ay_may_pulong_kami_sa_opisina
+        answer_tl: Tuwing Lunes ng umaga ay may pulong kami sa opisina
+        extra_words: ["Biyernes", "hapon", "sila"]
+      - type: fill_blank
+        sentence: "Kumuha siya ng ___ mula sa kusina para sa sopas."
+        translation: "She got a spoon from the kitchen for the soup."
+        answer: "kutsara"
+        options: ["kutsara", "cuchara", "kuchara"]
+      - type: choice
+        prompt: Long-settled Spanish loans in Tagalog are usually written...
+        answer: In Tagalog spelling, as in kutsara
+        distractors:
+          - "In Spanish spelling, as in cuchara"
+          - "With a hyphen, as in kut-sara"
+          - "With a capital, as in Kutsara"
+  - id: spelling-and-hyphens-6
+    title: Abbreviations in print
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "G.", en: Mr. }
+          - { tl: "Gng.", en: Mrs. }
+          - { tl: "Bb.", en: Miss }
+          - { tl: "atbp.", en: and so on }
+      - type: choice
+        prompt: "'Bb.' before a name on a form stands for..."
+        answer: Binibini, used for an unmarried woman
+        distractors:
+          - "Ginang, used for a married woman"
+          - "Ginoo, used for a man of any age"
+          - "Bilang, used before a number"
+      - type: translate
+        prompt_tl: Isulat po ninyo ang inyong pangalan at tirahan sa itaas.
+        answer_en: Please write your name and address at the top.
+        accept: ["Kindly write your name and address above"]
+        extra_words: ["below", "number", "sign", "tomorrow"]
+        audio: isulat_po_ninyo_ang_inyong_pangalan_at_tirahan_sa_itaas
+      - type: fill_blank
+        sentence: "Bumili siya ng papel, lapis, ___ sa tindahan ng libro."
+        translation: "He bought paper, pencils, and so on at the bookstore."
+        answer: "atbp."
+        options: ["atbp.", "Blg.", "Gng."]
+      - type: translate
+        prompt_en: Write your house number on this line.
+        answer_tl: Isulat ang numero ng bahay mo sa linyang ito.
+        extra_words: ["pangalan", "bukas", "kami"]
+      - type: listen
+        audio: isulat_po_ninyo_ang_inyong_pangalan_at_tirahan_sa_itaas
+        answer_tl: Isulat po ninyo ang inyong pangalan at tirahan sa itaas
+        extra_words: ["numero", "bukas", "kami"]
+      - type: fill_blank
+        sentence: "Nakasulat sa pinto ang ___ 12 para sa silid namin."
+        translation: "Number 12 for our room is written on the door."
+        answer: "Blg."
+        options: ["Blg.", "atbp.", "Gng."]
+      - type: choice
+        prompt: Which pair is spelled the way it is normally written?
+        answer: araw-araw at pag-asa
+        distractors:
+          - arawaraw at pagasa
+          - araw araw at pag asa
+          - araw-araw at pagasa

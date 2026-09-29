@@ -1,0 +1,268 @@
+id: new-year
+title: New Year
+section: culture-and-media
+description: Talk about New Year's Eve in Filipino households — the midnight meal, the noise, and the customs people keep.
+tip: >-
+  New Year's Eve is "Bisperas ng Bagong Taon," and the midnight meal is "Media
+  Noche," a Spanish phrase kept whole in Tagalog. The usual greeting is
+  "Manigong Bagong Taon" (a prosperous New Year); "Maligayang Bagong Taon"
+  works too. Many Metro Manila households set out round fruit and make noise at
+  midnight: "Naghahanda kami ng labindalawang bilog na prutas." = We prepare
+  twelve round fruits.
+lessons:
+  - id: new-year-1
+    title: New Year's Eve
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: bagong taon, en: new year }
+          - { tl: bisperas, en: eve }
+          - { tl: hatinggabi, en: midnight }
+          - { tl: paputok, en: firecracker }
+      - type: choice
+        prompt: "'Bisperas' means..."
+        answer: The eve, the night before
+        distractors: [Midnight, Dawn, A holiday]
+      - type: choice
+        prompt: "'Paputok' means..."
+        answer: Firecracker
+        distractors: [Fruit, Lantern, Feast]
+        audio: paputok
+        audio_text: Paputok.
+      - type: translate
+        prompt_tl: Malapit na ang Bagong Taon.
+        answer_en: New Year is coming soon.
+        accept: ["It's almost New Year"]
+        extra_words: [far, last, party]
+      - type: fill_blank
+        sentence: "Nagdiriwang kami tuwing ___ ng Bagong Taon."
+        translation: "We celebrate every New Year's Eve."
+        answer: bisperas
+        options: [bisperas, hatinggabi, umaga]
+      - type: listen
+        audio: hatinggabi_na
+        answer_tl: Hatinggabi na
+        extra_words: [umaga, tanghali]
+      - type: translate
+        prompt_en: A prosperous New Year.
+        answer_tl: Manigong Bagong Taon.
+        extra_words: [Maligayang, Pasko, po]
+      - type: choice
+        prompt: "'Hatinggabi' means..."
+        answer: Midnight
+        distractors: [Noon, Evening, Dawn]
+        audio: hatinggabi
+        audio_text: Hatinggabi.
+  - id: new-year-2
+    title: Media Noche
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: media noche, en: the midnight meal }
+          - { tl: handaan, en: feast }
+          - { tl: pansit, en: noodles }
+          - { tl: bilog na prutas, en: round fruit }
+      - type: choice
+        prompt: "'Handaan' means..."
+        answer: A feast, a spread of food
+        distractors: [A kitchen, An invitation, A neighbour]
+        audio: handaan
+        audio_text: Handaan.
+      - type: translate
+        prompt_en: We prepare food at midnight.
+        answer_tl: Naghahanda kami ng pagkain sa hatinggabi.
+        extra_words: [tubig, umaga, bumibili]
+      - type: fill_blank
+        sentence: "Kumakain kami ng ___ para sa mahabang buhay."
+        translation: "We eat noodles for a long life."
+        answer: pansit
+        options: [pansit, kanin, prutas]
+      - type: translate
+        prompt_tl: Labindalawang bilog na prutas ang inihanda namin.
+        answer_en: We prepared twelve round fruits.
+        extra_words: [ten, square, bought]
+      - type: listen
+        audio: masarap_ang_handa
+        answer_tl: Masarap ang handa
+        extra_words: [pangit, kaunti]
+      - type: choice
+        prompt: "How do you say 'the table is full'?"
+        answer: Puno ang mesa
+        distractors: [Walang mesa, Mahaba ang mesa, Bukas ang mesa]
+        audio: puno_ang_mesa
+        audio_text: Puno ang mesa.
+      - type: translate
+        prompt_en: The whole family eats together.
+        answer_tl: Sabay-sabay kumakain ang buong pamilya.
+        extra_words: [mag-isa, bisita, mamaya]
+  - id: new-year-3
+    title: Noise and safety
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Mag-ingat' means..."
+        answer: To be careful
+        distractors: [To hurry, To look, To shout]
+      - type: match
+        pairs:
+          - { tl: mag-ingat, en: to be careful }
+          - { tl: delikado, en: dangerous }
+          - { tl: ingay, en: noise }
+          - { tl: torotot, en: party horn }
+      - type: translate
+        prompt_tl: Delikado ang paputok para sa mga bata.
+        answer_en: Firecrackers are dangerous for children.
+        extra_words: [safe, adults, cheap]
+      - type: fill_blank
+        sentence: "Huwag kang maglaro ng ___."
+        translation: "Don't play with firecrackers."
+        answer: paputok
+        options: [paputok, prutas, torotot]
+      - type: choice
+        prompt: "Which one warns someone to take care?"
+        answer: Mag-ingat ka
+        distractors: [Mabilis ka, Malakas ka, Masaya ka]
+        audio: mag_ingat_ka
+        audio_text: Mag-ingat ka.
+      - type: listen
+        audio: ang_ingay_sa_labas
+        answer_tl: Ang ingay sa labas
+        extra_words: [tahimik, bahay]
+      - type: translate
+        prompt_en: The children blow party horns.
+        answer_tl: Humihip ng torotot ang mga bata.
+        extra_words: [matanda, kumakain, paputok]
+      - type: translate
+        prompt_tl: Mas ligtas ang torotot kaysa paputok.
+        answer_en: Party horns are safer than firecrackers.
+        extra_words: [louder, cheaper, smaller]
+  - id: new-year-4
+    title: Customs and beliefs
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: suwerte, en: luck }
+          - { tl: malas, en: bad luck }
+          - { tl: pamahiin, en: superstition }
+          - { tl: bilog, en: round }
+      - type: choice
+        prompt: "'Suwerte' means..."
+        answer: Luck
+        distractors: [Noise, Belief, A coin]
+        audio: suwerte
+        audio_text: Suwerte.
+      - type: translate
+        prompt_tl: Bilog ang prutas para sa suwerte.
+        answer_en: The fruit is round, for luck.
+        extra_words: [square, money, expensive]
+      - type: fill_blank
+        sentence: "Nagtatalon ang mga bata para ___."
+        translation: "The children jump so they will grow taller."
+        answer: tumangkad
+        options: [tumangkad, tumakbo, tumawa]
+        hint: '"Tumangkad" is to grow taller; the root is "tangkad".'
+      - type: choice
+        prompt: "'Malas' means..."
+        answer: Bad luck
+        distractors: [Good luck, Money, A belief]
+      - type: listen
+        audio: para_sa_suwerte
+        answer_tl: Para sa suwerte
+        extra_words: [malas, taon]
+      - type: translate
+        prompt_en: Some people believe that round shapes bring money.
+        answer_tl: Naniniwala ang iba na nagdadala ng pera ang bilog.
+        extra_words: [lahat, walang, kulay]
+      - type: translate
+        prompt_tl: Hindi ako naniniwala sa mga pamahiin.
+        answer_en: I don't believe in superstitions.
+        extra_words: [always, luck, stories]
+  - id: new-year-5
+    title: Putting it together
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: handaan, en: feast }
+          - { tl: tumangkad, en: to grow taller }
+          - { tl: nagdiriwang, en: celebrating }
+          - { tl: manigong bagong taon, en: a prosperous new year }
+      - type: choice
+        prompt: "Which sentence means 'we celebrate at home'?"
+        answer: Nagdiriwang kami sa bahay
+        distractors: [Nagluluto kami sa bahay, Natutulog kami sa bahay, Naghihintay kami sa bahay]
+        audio: nagdiriwang_kami_sa_bahay
+        audio_text: Nagdiriwang kami sa bahay.
+      - type: translate
+        prompt_tl: Naghihintay kami ng hatinggabi.
+        answer_en: We are waiting for midnight.
+        extra_words: [morning, cooking, noon]
+      - type: fill_blank
+        sentence: "Kumpleto ang ___ ngayong taon."
+        translation: "The spread of food is complete this year."
+        answer: handa
+        options: [handa, ingay, malas]
+      - type: translate
+        prompt_en: Every family has its own custom.
+        answer_tl: May sariling kaugalian ang bawat pamilya.
+        extra_words: [walang, bagong, malaki]
+      - type: listen
+        audio: masaya_ang_bisperas
+        answer_tl: Masaya ang bisperas
+        extra_words: [malungkot, umaga]
+      - type: choice
+        prompt: "'Kaugalian' means..."
+        answer: A custom
+        distractors: [A neighbour, A holiday, A song]
+        audio: kaugalian
+        audio_text: Kaugalian.
+      - type: translate
+        prompt_tl: Nagdala ng prutas ang mga bisita.
+        answer_en: The guests brought fruit.
+        extra_words: [ate, noise, cooked]
+  - id: new-year-6
+    title: Talking about the night
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "A neighbour asks 'Saan kayo magmemedia noche?' You answer..."
+        answer: Sa bahay po ng lola ko
+        distractors: [Alas-otso po ng umaga, Bilog po ang prutas, Wala pong ingay]
+      - type: translate
+        prompt_en: Where will you spend New Year's Eve?
+        answer_tl: Saan kayo magbabagong taon?
+        extra_words: [kailan, sino, mamaya]
+        hint: '"Magbagong taon" is used as a verb — to spend New Year.'
+      - type: match
+        pairs:
+          - { tl: bisita, en: guest }
+          - { tl: kapitbahay, en: neighbour }
+          - { tl: mamaya, en: later }
+          - { tl: sabay-sabay, en: all together }
+      - type: fill_blank
+        sentence: "___ na po tayo kumain, hinihintay pa namin sila."
+        translation: "Let's eat later, we're still waiting for them."
+        answer: Mamaya
+        options: [Mamaya, Kahapon, Kanina]
+      - type: listen
+        audio: manigong_bagong_taon_po
+        answer_tl: Manigong Bagong Taon po
+        extra_words: [maligayang, pasko]
+      - type: translate
+        prompt_tl: Salamat po sa pagdalaw ninyo.
+        answer_en: Thank you for visiting.
+        accept: ["Thank you for coming to visit"]
+        extra_words: [food, tomorrow, guest]
+      - type: choice
+        prompt: "How do you invite someone to eat with you, politely?"
+        answer: Kain po tayo
+        distractors: [Alis po tayo, Tulog po tayo, Bili po tayo]
+        audio: kain_po_tayo
+        audio_text: Kain po tayo.
+      - type: translate
+        prompt_en: See you next year.
+        answer_tl: Hanggang sa susunod na taon.
+        extra_words: [kahapon, bisperas, umaga]

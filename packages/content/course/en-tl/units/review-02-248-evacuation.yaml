@@ -1,0 +1,413 @@
+# Generated from 248-evacuation.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: evacuation-review-02
+title: Evacuation - Review 2
+section: out-and-about
+description: "Review evacuation. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: evacuation-2-review-02
+    title: Packing fast - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Bring only what you can carry.
+        answer_tl: Dalhin lang ang kaya ninyong buhatin.
+        extra_words:
+          - lahat
+          - bukas
+          - bahay
+      - audio: damit_lang_at_gamot
+        audio_text: Damit lang at gamot.
+        type: choice
+        prompt: "'Damit lang at gamot' means..."
+        answer: Just clothes and medicine
+        distractors:
+          - Just food and water
+          - Just money and papers
+          - Just blankets and mats
+      - type: match
+        pairs:
+          - tl: damit
+            en: clothes
+          - tl: gamot
+            en: medicine
+          - tl: papeles
+            en: documents
+          - tl: pagkain
+            en: food
+      - type: translate
+        prompt_en: Lock the house before we go.
+        answer_tl: I-lock natin ang bahay bago umalis.
+        extra_words:
+          - buksan
+          - bukas
+          - bag
+      - audio: iwan_na_natin_ang_mabibigat
+        audio_text: Iwan na natin ang mabibigat.
+        type: choice
+        prompt: Which sentence tells you to leave the heavy things?
+        answer: Iwan na natin ang mabibigat
+        distractors:
+          - Dalhin natin lahat
+          - Ibenta natin ang mabibigat
+          - Itago natin sa labas
+      - audio: bilisan_natin_walang_oras
+        type: listen
+        answer_tl: Bilisan natin, walang oras
+        extra_words:
+          - dahan
+          - bukas
+      - type: translate
+        prompt_tl: Tubig at de-lata para sa dalawang araw.
+        answer_en: Water and canned food for two days.
+        extra_words:
+          - week
+          - clothes
+          - later
+      - type: fill_blank
+        sentence: Huwag kalimutan ang mga ___ at ID.
+        translation: Don't forget the documents and IDs.
+        answer: papeles
+        options:
+          - papeles
+          - kumot
+          - kaldero
+  - id: evacuation-3-review-02
+    title: Getting there - Guided recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Pumila po kayo dito sa ___ ng eskuwelahan.
+        translation: Please line up here at the school gate.
+        answer: gate
+        options:
+          - gate
+          - bubong
+          - kusina
+      - type: translate
+        prompt_tl: Sumakay po kayo sa trak.
+        answer_en: Please get on the truck.
+        extra_words:
+          - walk
+          - later
+          - house
+      - audio: una_ang_bata_at_matanda
+        audio_text: Una ang bata at matanda.
+        type: choice
+        prompt: "'Una ang bata at matanda' means..."
+        answer: Children and the elderly go first
+        distractors:
+          - Children and the elderly stay behind
+          - Children go with the elderly
+          - Only adults ride first
+      - type: match
+        pairs:
+          - tl: trak
+            en: truck
+          - tl: sakay
+            en: ride
+          - tl: bata at matanda
+            en: children and elderly
+          - tl: pila
+            en: line
+      - type: translate
+        prompt_tl: Nasaan ang lola? Huwag natin siyang maiwan.
+        answer_en: Where is grandma? Let's not leave her behind.
+        extra_words:
+          - truck
+          - later
+          - bag
+      - audio: magkasama_ang_isang_pamilya
+        audio_text: Magkasama ang isang pamilya.
+        type: choice
+        prompt: "'Magkasama ang isang pamilya' means..."
+        answer: Each family stays together
+        distractors:
+          - Families ride separately
+          - One person per family
+          - Families wait outside
+      - audio: huwag_pong_maghiwalay
+        type: listen
+        answer_tl: Huwag pong maghiwalay
+        extra_words:
+          - magsama
+          - pila
+      - type: translate
+        prompt_en: Do you have room for two more?
+        answer_tl: May puwang pa po ba para sa dalawa?
+        extra_words:
+          - wala
+          - bukas
+          - trak
+  - id: evacuation-4-review-02
+    title: At the centre - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Nasa gym po ang mga banig at kumot.
+        answer_en: The mats and blankets are in the gym.
+        extra_words:
+          - outside
+          - later
+          - food
+      - type: fill_blank
+        sentence: May ___ po ba para sa mga bata?
+        translation: Is there a ration for the children?
+        answer: rasyon
+        options:
+          - rasyon
+          - banig
+          - gamot
+      - type: translate
+        prompt_en: Where can our family sleep?
+        answer_tl: Saan po puwedeng matulog ang pamilya namin?
+        extra_words:
+          - kailan
+          - magkano
+          - bukas
+      - audio: magpalista_po_kayo
+        audio_text: Magpalista po kayo.
+        type: choice
+        prompt: "'Magpalista po kayo' means..."
+        answer: Please register your name
+        distractors:
+          - Please line up for food
+          - Please find a space
+          - Please wait outside
+      - type: match
+        pairs:
+          - tl: evacuation center
+            en: evacuation centre
+          - tl: himpilan
+            en: station
+          - tl: banig
+            en: sleeping mat
+          - tl: rasyon
+            en: ration
+      - type: translate
+        prompt_en: We have a baby, we need clean water.
+        answer_tl: May sanggol po kami, kailangan namin ng malinis na tubig.
+        extra_words:
+          - wala
+          - bukas
+          - banig
+      - audio: saan_po_ang_mga_banyo
+        audio_text: Saan po ang mga banyo?
+        type: choice
+        prompt: Which sentence asks where the toilets are?
+        answer: Saan po ang mga banyo?
+        distractors:
+          - Saan po ang pagkain?
+          - Saan po ang trak?
+          - Saan po ang barangay?
+      - audio: apat_kami_sa_pamilya
+        type: listen
+        answer_tl: Apat kami sa pamilya
+        extra_words:
+          - lima
+          - bata
+  - id: evacuation-5-review-02
+    title: Daily life inside - Guided recall
+    xp: 10
+    exercises:
+      - audio: hindi_pa_po_ligtas_sa_inyo
+        type: listen
+        answer_tl: Hindi pa po ligtas sa inyo
+        extra_words:
+          - ligtas
+          - bukas
+      - type: translate
+        prompt_en: When can we go home?
+        answer_tl: Kailan po kami makakauwi?
+        extra_words:
+          - magkano
+          - saan
+          - kahapon
+      - type: fill_blank
+        sentence: ___ muna tayo hanggang may abiso.
+        translation: Let's just wait until there's an announcement.
+        answer: Maghintay
+        options:
+          - Maghintay
+          - Umuwi
+          - Matulog
+      - type: translate
+        prompt_tl: Mahaba ang pila sa pagkain.
+        answer_en: The food line is long.
+        extra_words:
+          - short
+          - water
+          - later
+      - audio: anong_balita_sa_amin
+        audio_text: Anong balita sa amin?
+        type: choice
+        prompt: "'Anong balita sa amin?' asks..."
+        answer: What's the news about our area?
+        distractors:
+          - What's for dinner?
+          - Who is in charge?
+          - When do we sleep?
+      - type: match
+        pairs:
+          - tl: pila para sa pagkain
+            en: food line
+          - tl: matulog
+            en: to sleep
+          - tl: maghintay
+            en: to wait
+          - tl: balita
+            en: news
+      - type: translate
+        prompt_tl: Salamat po sa pagkain at tubig.
+        answer_en: Thank you for the food and water.
+        extra_words:
+          - mat
+          - later
+          - house
+      - audio: bukas_pa_raw_ang_uwian
+        audio_text: Bukas pa raw ang uwian.
+        type: choice
+        prompt: "'Bukas pa raw ang uwian' means..."
+        answer: They say we can only go home tomorrow
+        distractors:
+          - We're going home tonight
+          - We're not going home at all
+          - Home was destroyed
+  - id: evacuation-6-review-02
+    title: Going home - Guided recall
+    xp: 10
+    exercises:
+      - audio: tutulungan_ka_naming_maglinis
+        audio_text: Tutulungan ka naming maglinis.
+        type: choice
+        prompt: Which sentence offers to help a neighbour clean up?
+        answer: Tutulungan ka naming maglinis
+        distractors:
+          - Iiwan ka naming maglinis
+          - Bayaran mo kami sa paglilinis
+          - Bukas na lang ang linis
+      - audio: salamat_po_sa_lahat_ng_tulong
+        type: listen
+        answer_tl: Salamat po sa lahat ng tulong
+        extra_words:
+          - bukas
+          - bahay
+      - type: fill_blank
+        sentence: Magsisimula kaming ___ mula sa simula.
+        translation: We'll start rebuilding from scratch.
+        answer: magtayo
+        options:
+          - magtayo
+          - magbenta
+          - maglakad
+      - type: translate
+        prompt_tl: Aayusin namin ang bahay sa susunod na linggo.
+        answer_en: We'll fix up the house next week.
+        extra_words:
+          - sold
+          - yesterday
+          - truck
+      - type: match
+        pairs:
+          - tl: umuwi
+            en: to go home
+          - tl: ayusin
+            en: to fix up
+          - tl: bahay
+            en: house
+          - tl: simula ulit
+            en: start again
+      - type: translate
+        prompt_en: Is our street safe now?
+        answer_tl: Ligtas na po ba ang kalye namin?
+        extra_words:
+          - delikado
+          - bukas
+          - trak
+      - audio: puwede_na_po_kayong_umuwi
+        audio_text: Puwede na po kayong umuwi.
+        type: choice
+        prompt: An official says 'Puwede na po kayong umuwi.' That means...
+        answer: You may go home now
+        distractors:
+          - You must stay one more night
+          - You must register again
+          - You may take extra rations
+      - type: translate
+        prompt_en: We're safe, that's what matters.
+        answer_tl: Ligtas kami, iyon ang mahalaga.
+        extra_words:
+          - hindi
+          - bahay
+          - bukas
+  - id: evacuation-1-review-02
+    title: The order - Guided recall
+    xp: 10
+    exercises:
+      - audio: lumikas_na_po_kayo
+        audio_text: Lumikas na po kayo.
+        type: choice
+        prompt: "'Lumikas na po kayo' means..."
+        answer: Please evacuate now
+        distractors:
+          - Please stay indoors
+          - Please close the gate
+          - Please call the office
+      - type: match
+        pairs:
+          - tl: lumikas
+            en: to evacuate
+          - tl: utos
+            en: order
+          - tl: barangay
+            en: village office
+          - tl: ngayon din
+            en: right now
+      - type: translate
+        prompt_en: Everyone in this street must leave.
+        answer_tl: Kailangang umalis ang lahat sa kalyeng ito.
+        extra_words:
+          - manatili
+          - bukas
+          - bahay
+      - audio: delikado_na_dito
+        audio_text: Delikado na dito.
+        type: choice
+        prompt: "'Delikado na dito' means..."
+        answer: It's dangerous here now
+        distractors:
+          - It's quiet here now
+          - It's crowded here now
+          - It's dark here now
+      - audio: paalis_na_po_ang_trak
+        type: listen
+        answer_tl: Paalis na po ang trak
+        extra_words:
+          - dating
+          - bukas
+      - type: fill_blank
+        sentence: Kailangan po tayong ___ bago mag-alas-sais.
+        translation: We need to evacuate before six.
+        answer: lumikas
+        options:
+          - lumikas
+          - matulog
+          - magluto
+      - type: translate
+        prompt_tl: May utos na lumikas mula sa barangay.
+        answer_en: There's an order to evacuate from the barangay.
+        extra_words:
+          - stay
+          - tomorrow
+          - school
+      - audio: ngayon_din
+        audio_text: Ngayon din.
+        type: choice
+        prompt: "'Ngayon din' means..."
+        answer: Right now
+        distractors:
+          - Later today
+          - Tomorrow morning
+          - In a while

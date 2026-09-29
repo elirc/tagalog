@@ -1,0 +1,413 @@
+# Generated from 233-camping.yaml. Review pass 6 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: camping-review-06
+title: Camping - Review 6
+section: out-and-about
+description: "Review camping. Recommended interval: one month later."
+tip: Answer from memory before using choices or hints. This durable recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: camping-6-review-06
+    title: Camp talk - Durable recall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: kapitbahay na tent
+            en: the next tent over
+          - tl: umaga
+            en: morning
+          - tl: manatili
+            en: to stay
+          - tl: umalis
+            en: to leave
+      - type: translate
+        prompt_en: We came from Manila, we arrived this afternoon.
+        answer_tl: Galing kami sa Maynila, dumating kami ngayong hapon.
+        extra_words:
+          - bukas
+          - bundok
+          - umuwi
+      - audio: saan_kayo_galing
+        audio_text: Saan kayo galing?
+        type: choice
+        prompt: A neighbour at the next tent asks 'Saan kayo galing?' They want to know...
+        answer: Where you came from
+        distractors:
+          - Where you are going
+          - What time you arrived
+          - How long you will stay
+      - type: translate
+        prompt_en: It was nice meeting you, take care going down.
+        answer_tl: Ikinagagalak kong makilala kayo, ingat po pababa.
+        extra_words:
+          - paalam
+          - bundok
+          - bukas
+      - audio: kape_muna_kayo_sa_amin
+        audio_text: Kape muna kayo sa amin.
+        type: choice
+        prompt: Which reply offers to share your coffee?
+        answer: Kape muna kayo sa amin
+        distractors:
+          - Wala kaming kape
+          - Bawal ang kape dito
+          - Saan ang kape?
+      - audio: sabay_na_tayong_bumaba_bukas
+        type: listen
+        answer_tl: Sabay na tayong bumaba bukas
+        extra_words:
+          - umakyat
+          - gabi
+      - type: fill_blank
+        sentence: Puwede po bang ___ ng tubig?
+        translation: May we borrow some water?
+        answer: humiram
+        options:
+          - humiram
+          - magbenta
+          - magtayo
+      - type: translate
+        prompt_tl: Dalawang gabi kami dito.
+        answer_en: We're here for two nights.
+        extra_words:
+          - one
+          - week
+          - leave
+  - id: camping-1-review-06
+    title: Camp gear - Durable recall
+    xp: 10
+    exercises:
+      - audio: nasaan_ang_tent_natin
+        type: listen
+        answer_tl: Nasaan ang tent natin
+        extra_words:
+          - banig
+          - kumot
+      - type: fill_blank
+        sentence: Magdala ka ng makapal na ___, malamig sa gabi.
+        translation: Bring a thick blanket, it's cold at night.
+        answer: kumot
+        options:
+          - kumot
+          - banig
+          - tubig
+      - type: translate
+        prompt_tl: May dala kang flashlight?
+        answer_en: Did you bring a flashlight?
+        extra_words:
+          - blanket
+          - tent
+          - forget
+      - audio: kumot
+        audio_text: Kumot.
+        type: choice
+        prompt: "'Kumot' means..."
+        answer: Blanket
+        distractors:
+          - Pillow
+          - Towel
+          - Jacket
+      - audio: banig
+        audio_text: Banig.
+        type: choice
+        prompt: "'Banig' means..."
+        answer: A woven sleeping mat
+        distractors:
+          - A folding chair
+          - A rain cover
+          - A backpack
+      - type: match
+        pairs:
+          - tl: tent
+            en: tent
+          - tl: banig
+            en: sleeping mat
+          - tl: kumot
+            en: blanket
+          - tl: flashlight
+            en: flashlight
+      - type: translate
+        prompt_en: I forgot my mat.
+        answer_tl: Nakalimutan ko ang banig ko.
+        extra_words:
+          - kumot
+          - dala
+          - bukas
+      - audio: malamig_sa_gabi_sa_bundok
+        audio_text: Malamig sa gabi sa bundok.
+        type: choice
+        prompt: "'Malamig sa gabi sa bundok' means..."
+        answer: It's cold at night in the mountains
+        distractors:
+          - It rains at night in the mountains
+          - It's quiet at night here
+          - The nights are short here
+  - id: camping-2-review-06
+    title: Pitching the tent - Durable recall
+    xp: 10
+    exercises:
+      - audio: saan_po_ang_campsite
+        audio_text: Saan po ang campsite?
+        type: choice
+        prompt: Which sentence asks where the campsite is?
+        answer: Saan po ang campsite?
+        distractors:
+          - Magkano po ang campsite?
+          - Bukas po ba ang campsite?
+          - Sino po ang nasa campsite?
+      - audio: dito_tayo_magkakampo
+        type: listen
+        answer_tl: Dito tayo magkakampo
+        extra_words:
+          - doon
+          - tent
+      - type: translate
+        prompt_tl: Huwag sa ilalim ng malaking puno kapag umuulan.
+        answer_en: Not under a big tree when it's raining.
+        extra_words:
+          - beside
+          - fire
+          - morning
+      - type: fill_blank
+        sentence: Ilagay natin ang tent sa ___ ng puno.
+        translation: Let's put the tent beside the tree.
+        answer: tabi
+        options:
+          - tabi
+          - ibabaw
+          - loob
+      - type: translate
+        prompt_en: This spot is flat.
+        answer_tl: Patag ang lugar na ito.
+        extra_words:
+          - matarik
+          - malayo
+          - bato
+      - audio: magtayo_tayo_ng_tent
+        audio_text: Magtayo tayo ng tent.
+        type: choice
+        prompt: "'Magtayo tayo ng tent' means..."
+        answer: Let's pitch a tent
+        distractors:
+          - Let's fold the tent
+          - Let's buy a tent
+          - Let's move the tent
+      - type: match
+        pairs:
+          - tl: magtayo
+            en: to pitch or set up
+          - tl: patag
+            en: flat
+          - tl: lilim
+            en: shade
+          - tl: tabi
+            en: beside
+      - type: translate
+        prompt_en: The ground here is rocky.
+        answer_tl: Mabato ang lupa dito.
+        extra_words:
+          - patag
+          - malambot
+          - tubig
+  - id: camping-3-review-06
+    title: Fire and cooking - Durable recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Wala tayong dalang asin.
+        answer_en: We didn't bring any salt.
+        extra_words:
+          - pot
+          - sugar
+          - fire
+      - audio: magsaing
+        audio_text: Magsaing.
+        type: choice
+        prompt: "'Magsaing' means..."
+        answer: To cook rice
+        distractors:
+          - To grill meat
+          - To boil water
+          - To wash dishes
+      - audio: mag_ingat_sa_apoy
+        type: listen
+        answer_tl: Mag-ingat sa apoy
+        extra_words:
+          - kahoy
+          - tubig
+      - type: translate
+        prompt_en: Put out the fire before we sleep.
+        answer_tl: Patayin natin ang apoy bago matulog.
+        extra_words:
+          - buhayin
+          - umaga
+          - kahoy
+      - type: fill_blank
+        sentence: Magsaing tayo sa ___.
+        translation: Let's cook rice in the pot.
+        answer: kaldero
+        options:
+          - kaldero
+          - apoy
+          - banig
+      - type: translate
+        prompt_tl: Kumuha tayo ng tuyong kahoy.
+        answer_en: Let's get some dry firewood.
+        extra_words:
+          - wet
+          - water
+          - pot
+      - audio: buhayin_mo_ang_apoy
+        audio_text: Buhayin mo ang apoy.
+        type: choice
+        prompt: "'Buhayin mo ang apoy' means..."
+        answer: Get the fire going
+        distractors:
+          - Put out the fire
+          - Move away from the fire
+          - Cook over the fire
+      - type: match
+        pairs:
+          - tl: apoy
+            en: fire
+          - tl: kahoy
+            en: firewood
+          - tl: uling
+            en: charcoal
+          - tl: kaldero
+            en: cooking pot
+  - id: camping-4-review-06
+    title: Night at camp - Durable recall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: madilim
+            en: dark
+          - tl: bituin
+            en: star
+          - tl: lamok
+            en: mosquito
+          - tl: ingay
+            en: noise
+      - type: translate
+        prompt_tl: Isara mo ang tent, pumapasok ang lamok.
+        answer_en: Close the tent, mosquitoes are getting in.
+        extra_words:
+          - open
+          - star
+          - cold
+      - audio: hindi_ako_makatulog
+        audio_text: Hindi ako makatulog.
+        type: choice
+        prompt: Which sentence says you can't sleep?
+        answer: Hindi ako makatulog
+        distractors:
+          - Antok na ako
+          - Gising na ako
+          - Tulog na sila
+      - audio: may_narinig_ako_sa_labas
+        type: listen
+        answer_tl: May narinig ako sa labas
+        extra_words:
+          - loob
+          - tent
+      - type: translate
+        prompt_en: Please keep the noise down, people are sleeping.
+        answer_tl: Hinaan po natin, may natutulog.
+        extra_words:
+          - lakasan
+          - umaga
+          - apoy
+      - type: fill_blank
+        sentence: ___ na, sindihan mo ang flashlight.
+        translation: It's dark now, turn on the flashlight.
+        answer: Madilim
+        options:
+          - Madilim
+          - Maliwanag
+          - Mainit
+      - type: translate
+        prompt_tl: Ang linaw ng mga bituin ngayong gabi.
+        answer_en: The stars are so clear tonight.
+        extra_words:
+          - cloudy
+          - morning
+          - fire
+      - audio: ang_dami_ng_lamok
+        audio_text: Ang dami ng lamok.
+        type: choice
+        prompt: "'Ang dami ng lamok' means..."
+        answer: There are so many mosquitoes
+        distractors:
+          - There are so many stars
+          - It's very dark
+          - It's very noisy
+  - id: camping-5-review-06
+    title: Weather and packing up - Durable recall
+    xp: 10
+    exercises:
+      - audio: hamog
+        audio_text: Hamog.
+        type: choice
+        prompt: "'Hamog' means..."
+        answer: Dew or mist
+        distractors:
+          - Thunder
+          - Hail
+          - Smoke
+      - type: match
+        pairs:
+          - tl: ambon
+            en: drizzle
+          - tl: hamog
+            en: dew or mist
+          - tl: maglinis
+            en: to clean up
+          - tl: magligpit
+            en: to pack up
+      - type: translate
+        prompt_en: Fold the mat and put it in the bag.
+        answer_tl: Tiklupin mo ang banig at ilagay sa bag.
+        extra_words:
+          - buksan
+          - apoy
+          - bukas
+      - audio: walang_bakas_ang_iiwan_natin
+        audio_text: Walang bakas ang iiwan natin.
+        type: choice
+        prompt: "'Walang bakas ang iiwan natin' means..."
+        answer: We'll leave no trace behind
+        distractors:
+          - We'll leave the tent behind
+          - We'll leave early
+          - We'll leave the trash here
+      - audio: linisin_natin_ang_kampo
+        type: listen
+        answer_tl: Linisin natin ang kampo
+        extra_words:
+          - basura
+          - umaga
+      - type: translate
+        prompt_tl: Umaambon, takpan mo ang bag.
+        answer_en: It's drizzling, cover the bag.
+        extra_words:
+          - sun
+          - fire
+          - star
+      - type: fill_blank
+        sentence: ___ na tayo, aalis tayo mamayang alas-otso.
+        translation: Let's pack up, we leave at eight.
+        answer: Magligpit
+        options:
+          - Magligpit
+          - Magtayo
+          - Magsaing
+      - type: translate
+        prompt_en: The tent is wet from the dew.
+        answer_tl: Basa ang tent dahil sa hamog.
+        extra_words:
+          - tuyo
+          - apoy
+          - gabi

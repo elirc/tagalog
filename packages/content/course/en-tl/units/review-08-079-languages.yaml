@@ -1,0 +1,406 @@
+# Generated from 079-languages.yaml. Review pass 8 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: languages-review-08
+title: Languages - Review 8
+section: foundations
+description: "Review languages. Recommended interval: three months later."
+tip: Answer from memory before using choices or hints. This long-term retention pass changes the exercise
+  order between reviews.
+lessons:
+  - id: languages-2-review-08
+    title: How well - Long-term retention
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: kaunti lang
+            en: just a little
+          - tl: medyo
+            en: somewhat
+          - tl: mahusay
+            en: skilled
+          - tl: hindi masyado
+            en: not very much
+      - type: choice
+        prompt: Which answer admits limited ability most politely?
+        answer: Kaunti lang po, pasensya na
+        distractors:
+          - Hindi ako marunong
+          - Ayaw ko nga
+          - Mahirap ang wika ninyo
+      - audio: kaunti_lang_ang_tagalog_ko
+        type: listen
+        answer_tl: Kaunti lang ang Tagalog ko
+        extra_words:
+          - Ingles
+          - marami
+      - type: choice
+        prompt: "'Mahusay siyang mag-Tagalog' means..."
+        answer: She speaks Tagalog well
+        distractors:
+          - She is learning Tagalog
+          - She teaches Tagalog
+          - She likes Tagalog
+      - type: fill_blank
+        sentence: ___ akong marunong mag-Bisaya.
+        translation: I somewhat know how to speak Cebuano.
+        answer: Medyo
+        options:
+          - Medyo
+          - Hindi
+          - Sobrang
+          - Wala
+      - type: translate
+        prompt_tl: Hindi masyado, pero nauunawaan ko.
+        answer_en: Not very well, but I understand.
+        extra_words:
+          - fluently
+          - speak
+          - never
+      - type: translate
+        prompt_en: I speak a little Tagalog.
+        answer_tl: Kaunti lang ang Tagalog ko.
+        extra_words:
+          - Ingles
+          - marami
+          - marunong
+      - audio: kaunti_lang_po
+        audio_text: Kaunti lang po.
+        type: choice
+        prompt: "'Kaunti lang po' as an answer means..."
+        answer: Only a little
+        distractors:
+          - Not at all
+          - Very well
+          - Only in writing
+  - id: languages-3-review-08
+    title: Understanding - Long-term retention
+    xp: 10
+    exercises:
+      - audio: hindi_ko_po_maintindihan
+        audio_text: Hindi ko po maintindihan.
+        type: choice
+        prompt: "'Hindi ko po maintindihan' means..."
+        answer: I do not understand
+        distractors:
+          - I do not agree
+          - I cannot hear you
+          - I do not know him
+      - type: match
+        pairs:
+          - tl: naiintindihan
+            en: understood
+          - tl: hindi ko maintindihan
+            en: I do not understand
+          - tl: pakiulit
+            en: please repeat
+          - tl: pakibagalan
+            en: please slow down
+      - type: choice
+        prompt: "'Paano ito sabihin sa Tagalog?' asks..."
+        answer: How do you say this in Tagalog?
+        distractors:
+          - What does this mean?
+          - Who says this in Tagalog?
+          - Is this correct Tagalog?
+      - audio: pakiulit_po_hindi_ko_narinig
+        type: listen
+        answer_tl: Pakiulit po, hindi ko narinig
+        extra_words:
+          - pakibagalan
+          - salamat
+      - audio: ano_po_ang_ibig_sabihin_nito
+        audio_text: Ano po ang ibig sabihin nito?
+        type: choice
+        prompt: Which asks what a word means?
+        answer: Ano po ang ibig sabihin nito?
+        distractors:
+          - Saan po ito galing?
+          - Sino po ang nagsabi?
+          - Kailan po ito?
+      - type: fill_blank
+        sentence: ___ ko na po, salamat.
+        translation: I understand now, thank you.
+        answer: Naiintindihan
+        options:
+          - Naiintindihan
+          - Nakikita
+          - Naririnig
+          - Nalilimutan
+      - type: translate
+        prompt_tl: Pakiulit po, hindi ko narinig.
+        answer_en: Please repeat, I did not hear it.
+        extra_words:
+          - understand
+          - slowly
+          - again
+      - type: translate
+        prompt_en: Please speak slowly.
+        answer_tl: Pakibagalan po ninyo ang pagsasalita.
+        extra_words:
+          - mabilis
+          - ulit
+          - salamat
+  - id: languages-4-review-08
+    title: Philippine languages - Long-term retention
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Ilokano ang wika nila sa bahay.
+        answer_en: Ilocano is the language they use at home.
+        extra_words:
+          - Cebuano
+          - school
+          - learn
+      - type: choice
+        prompt: Filipino, the national language, is largely based on...
+        answer: Tagalog
+        distractors:
+          - Cebuano
+          - Ilocano
+          - Spanish
+      - type: match
+        pairs:
+          - tl: Filipino
+            en: the national language
+          - tl: Ilokano
+            en: Ilocano
+          - tl: Kapampangan
+            en: Kapampangan
+          - tl: Hiligaynon
+            en: Ilonggo
+      - type: choice
+        prompt: "'Salita' can mean..."
+        answer: A word or speech
+        distractors:
+          - A country
+          - A letter of the alphabet
+          - An accent
+      - audio: maraming_wika_sa_pilipinas
+        type: listen
+        answer_tl: Maraming wika sa Pilipinas
+        extra_words:
+          - isa
+          - bansa
+      - type: choice
+        prompt: Which is spoken mainly in Northern Luzon?
+        answer: Ilokano
+        distractors:
+          - Hiligaynon
+          - Waray
+          - Bisaya
+      - type: fill_blank
+        sentence: Maraming ___ sa Pilipinas, hindi lang isa.
+        translation: There are many languages in the Philippines, not just one.
+        answer: wika
+        options:
+          - wika
+          - bansa
+          - lungsod
+          - tao
+      - type: translate
+        prompt_en: In Cebu they speak Cebuano.
+        answer_tl: Bisaya ang salita nila sa Cebu.
+        extra_words:
+          - Tagalog
+          - Maynila
+          - wika
+  - id: languages-5-review-08
+    title: Taglish - Long-term retention
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Pure Tagalog is used in formal speeches.
+        answer_tl: Malalim na Tagalog ang gamit sa mga pormal na talumpati.
+        extra_words:
+          - Ingles
+          - opisina
+          - kaibigan
+      - type: translate
+        prompt_tl: Nag-Taglish kami sa opisina.
+        answer_en: We speak Taglish at the office.
+        extra_words:
+          - home
+          - formal
+          - wrote
+      - audio: taglish
+        audio_text: Taglish.
+        type: choice
+        prompt: Taglish is...
+        answer: A natural mix of Tagalog and English
+        distractors:
+          - Broken Tagalog
+          - A separate language
+          - A regional dialect
+      - type: match
+        pairs:
+          - tl: Taglish
+            en: Tagalog mixed with English
+          - tl: paghahalo
+            en: mixing
+          - tl: pormal
+            en: formal
+          - tl: pang-araw-araw
+            en: everyday
+      - type: choice
+        prompt: "'Nosebleed' as Filipino slang means..."
+        answer: Struggling with heavy English
+        distractors:
+          - Feeling ill
+          - Being embarrassed
+          - Speaking too loudly
+      - audio: nag_taglish_kami_sa_opisina
+        type: listen
+        answer_tl: Nag-Taglish kami sa opisina
+        extra_words:
+          - bahay
+          - pormal
+      - type: choice
+        prompt: Where is Taglish most at home?
+        answer: Casual city conversation
+        distractors:
+          - Court documents
+          - Church liturgy
+          - School textbooks
+      - type: fill_blank
+        sentence: ___ na Tagalog ang mahirap intindihin.
+        translation: Deep Tagalog is the hard kind to understand.
+        answer: Malalim
+        options:
+          - Malalim
+          - Mababaw
+          - Bago
+          - Mabilis
+  - id: languages-6-review-08
+    title: Practising - Long-term retention
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ po ba ang sinabi ko?
+        translation: Was what I said correct?
+        answer: Tama
+        options:
+          - Tama
+          - Mali
+          - Bago
+          - Mabilis
+      - type: translate
+        prompt_tl: Nahihiya akong magsalita pero sinusubukan ko.
+        answer_en: I am shy about speaking but I keep trying.
+        extra_words:
+          - proud
+          - refuse
+          - forget
+      - type: translate
+        prompt_en: Please correct me if I am wrong.
+        answer_tl: Pakitama po ninyo ako kung mali.
+        extra_words:
+          - tama
+          - salamat
+          - bukas
+      - type: match
+        pairs:
+          - tl: Nag-aaral po ako ng Tagalog.
+            en: I am studying Tagalog.
+          - tl: Pakitama po ako.
+            en: Please correct me.
+          - tl: Tama po ba ito?
+            en: Is this correct?
+          - tl: Salamat sa pasensya.
+            en: Thanks for your patience.
+      - audio: pwede_po_ba_tayong_mag_tagalog
+        audio_text: Pwede po ba tayong mag-Tagalog para makapag-ensayo ako?
+        type: choice
+        prompt: You want practice. A good line is...
+        answer: Pwede po ba tayong mag-Tagalog para makapag-ensayo ako?
+        distractors:
+          - Mag-Ingles na lang po tayo
+          - Ayoko pong magsalita
+          - Marunong na po ako
+      - type: translate
+        prompt_en: Thank you for your patience with me.
+        answer_tl: Salamat po sa pasensya ninyo sa akin.
+        extra_words:
+          - tulong
+          - bukas
+          - Tagalog
+      - audio: nag_aaral_po_ako_ng_tagalog
+        type: listen
+        answer_tl: Nag-aaral po ako ng Tagalog
+        extra_words:
+          - Ingles
+          - marunong
+      - type: choice
+        prompt: Someone praises your Tagalog. A modest reply is...
+        answer: Nag-aaral pa po ako
+        distractors:
+          - Oo naman, magaling ako
+          - Alam ko na lahat
+          - Madali lang ito
+  - id: languages-1-review-08
+    title: Naming languages - Long-term retention
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I am learning Tagalog.
+        answer_tl: Nag-aaral ako ng Tagalog.
+        extra_words:
+          - Ingles
+          - marunong
+          - bahay
+      - type: choice
+        prompt: Which is a major language of the Visayas?
+        answer: Bisaya
+        distractors:
+          - Ilokano
+          - Kapampangan
+          - Pangasinense
+      - audio: marunong_po_ba_kayong_mag_ingles
+        type: listen
+        answer_tl: Marunong po ba kayong mag-Ingles
+        extra_words:
+          - Tagalog
+          - gusto
+      - type: fill_blank
+        sentence: Anong ___ ang sinasalita ninyo sa bahay?
+        translation: What language do you speak at home?
+        answer: wika
+        options:
+          - wika
+          - bansa
+          - tao
+      - type: translate
+        prompt_tl: Marunong akong mag-Ingles.
+        answer_en: I can speak English.
+        extra_words:
+          - Tagalog
+          - learn
+          - write
+      - audio: marunong_kang_mag_tagalog
+        audio_text: Marunong kang mag-Tagalog?
+        type: choice
+        prompt: "'Marunong kang mag-Tagalog?' asks..."
+        answer: Can you speak Tagalog?
+        distractors:
+          - Do you like Tagalog?
+          - Are you learning Tagalog?
+          - Is that Tagalog?
+      - audio: wika
+        audio_text: Wika.
+        type: choice
+        prompt: "'Wika' means..."
+        answer: Language
+        distractors:
+          - Word
+          - Accent
+          - Voice
+      - type: match
+        pairs:
+          - tl: wika
+            en: language
+          - tl: Tagalog
+            en: Tagalog
+          - tl: Ingles
+            en: English
+          - tl: Bisaya
+            en: Cebuano

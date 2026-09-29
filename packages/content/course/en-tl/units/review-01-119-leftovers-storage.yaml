@@ -1,0 +1,415 @@
+# Generated from 119-leftovers-storage.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: leftovers-storage-review-01
+title: Leftovers and storing food - Review 1
+section: everyday
+description: "Review leftovers and storing food. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: leftovers-storage-1-review-01
+    title: Leftovers - Recognition
+    xp: 10
+    exercises:
+      - audio: tira
+        audio_text: Tira.
+        type: choice
+        prompt: "'Tira' means..."
+        answer: Leftovers
+        distractors:
+          - Dessert
+          - Snack
+          - Recipe
+      - audio: ilagay_mo_sa_ref
+        audio_text: Ilagay mo sa ref.
+        type: choice
+        prompt: "'Ilagay mo sa ref' means..."
+        answer: Put it in the fridge
+        distractors:
+          - Take it out of the fridge
+          - Heat it up
+          - Throw it away
+      - type: translate
+        prompt_tl: May tira pa ng adobo.
+        answer_en: There's still some adobo left.
+        extra_words:
+          - none
+          - cooked
+          - plate
+      - type: fill_blank
+        sentence: Nasa ___ ang tira ng kanin.
+        translation: The leftover rice is in the fridge.
+        answer: ref
+        options:
+          - ref
+          - mesa
+          - banyo
+      - audio: may_tira_pa_ng_adobo
+        type: listen
+        answer_tl: May tira pa ng adobo
+        extra_words:
+          - wala
+          - kanin
+      - audio: wala_nang_tira
+        audio_text: Wala nang tira.
+        type: choice
+        prompt: How do you say there's nothing left?
+        answer: Wala nang tira
+        distractors:
+          - May tira pa
+          - Marami pang tira
+          - Bagong luto ito
+      - type: translate
+        prompt_en: Put the leftovers in a container.
+        answer_tl: Ilagay mo ang tira sa lalagyan.
+        extra_words:
+          - basura
+          - mesa
+          - kunin
+      - type: match
+        pairs:
+          - tl: tira
+            en: leftovers
+          - tl: ref
+            en: fridge
+          - tl: lalagyan
+            en: container
+          - tl: takip
+            en: lid
+  - id: leftovers-storage-2-review-01
+    title: Keeping it fresh - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Sariwa pa ang gulay.
+        answer_en: The vegetables are still fresh.
+        extra_words:
+          - spoiled
+          - cooked
+          - cold
+      - type: translate
+        prompt_en: Don't leave it out overnight.
+        answer_tl: Huwag mong iwan sa labas magdamag.
+        extra_words:
+          - ref
+          - umaga
+          - kainin
+      - type: fill_blank
+        sentence: Masangsang ang ___ nito.
+        translation: This has a strong bad smell.
+        answer: amoy
+        options:
+          - amoy
+          - lasa
+          - kulay
+      - audio: panis_na_ang_sabaw
+        type: listen
+        answer_tl: Panis na ang sabaw
+        extra_words:
+          - sariwa
+          - mainit
+      - audio: huwag_mong_kainin_panis_na
+        audio_text: Huwag mong kainin, panis na.
+        type: choice
+        prompt: Which warns someone not to eat something?
+        answer: Huwag mong kainin, panis na
+        distractors:
+          - Kainin mo na, sariwa pa
+          - Initin mo muna bago kainin
+          - Ilagay mo sa ref pagkatapos
+      - type: translate
+        prompt_tl: Itago mo sa ref para hindi mapanis.
+        answer_en: Store it in the fridge so it doesn't spoil.
+        extra_words:
+          - table
+          - eat
+          - throw
+      - type: match
+        pairs:
+          - tl: sariwa
+            en: fresh
+          - tl: panis
+            en: spoiled
+          - tl: amoy
+            en: smell
+          - tl: itago
+            en: to store
+      - audio: panis_na_ang_sabaw
+        audio_text: Panis na ang sabaw.
+        type: choice
+        prompt: "'Panis na ang sabaw' means..."
+        answer: The broth has gone bad
+        distractors:
+          - The broth is fresh
+          - The broth is hot
+          - The broth is salty
+  - id: leftovers-storage-3-review-01
+    title: Reheating - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Malamig pa ang ulam, ___ mo sa kawali.
+        translation: The dish is still cold, heat it in the pan.
+        answer: initin
+        options:
+          - initin
+          - itapon
+          - hugasan
+      - audio: i_microwave_ko_na_lang
+        audio_text: I-microwave ko na lang.
+        type: choice
+        prompt: How do you say you'll microwave it?
+        answer: I-microwave ko na lang
+        distractors:
+          - Ilalaba ko na lang
+          - Itatapon ko na lang
+          - Ihahain ko nang malamig
+      - audio: iinitin_ko_ang_kanin
+        type: listen
+        answer_tl: Iinitin ko ang kanin
+        extra_words:
+          - ulam
+          - bukas
+      - type: translate
+        prompt_tl: Mas masarap ang adobo kinabukasan.
+        answer_en: Adobo tastes better the next day.
+        extra_words:
+          - worse
+          - cold
+          - morning
+      - type: translate
+        prompt_en: Careful, the pan is hot.
+        answer_tl: Ingat, mainit ang kawali.
+        extra_words:
+          - malamig
+          - pinggan
+          - kunin
+      - type: match
+        pairs:
+          - tl: initin
+            en: to heat up
+          - tl: mainit
+            en: hot
+          - tl: malamig
+            en: cold
+          - tl: kawali
+            en: frying pan
+      - audio: initin_mo_muna
+        audio_text: Initin mo muna.
+        type: choice
+        prompt: "'Initin mo muna' means..."
+        answer: Heat it up first
+        distractors:
+          - Cool it down first
+          - Wash it first
+          - Taste it first
+      - type: translate
+        prompt_en: I'll reheat the rice.
+        answer_tl: Iinitin ko ang kanin.
+        extra_words:
+          - ulam
+          - bukas
+          - kakainin
+  - id: leftovers-storage-4-review-01
+    title: Sharing and packing - Recognition
+    xp: 10
+    exercises:
+      - audio: may_tira_kami_gusto_mo_ba
+        audio_text: May tira kami, gusto mo ba?
+        type: choice
+        prompt: How do you offer leftovers to a neighbor?
+        answer: May tira kami, gusto mo ba?
+        distractors:
+          - Ubos na ang pagkain namin
+          - Panis na ito kanina pa
+          - Bumili ka na lang sa labas
+      - audio: balutin_mo_ang_pagkain
+        type: listen
+        answer_tl: Balutin mo ang pagkain
+        extra_words:
+          - kainin
+          - bukas
+      - type: translate
+        prompt_en: I packed lunch for the children.
+        answer_tl: Naghanda ako ng baon para sa mga bata.
+        extra_words:
+          - hapunan
+          - bukas
+          - bumili
+      - type: translate
+        prompt_tl: Ipamigay mo na lang sa kapitbahay.
+        answer_en: Just give it away to the neighbor.
+        extra_words:
+          - throw
+          - keep
+          - eat
+      - type: match
+        pairs:
+          - tl: baunan
+            en: lunch box
+          - tl: baon
+            en: packed food
+          - tl: ipamigay
+            en: to give away
+          - tl: balutin
+            en: to wrap
+      - audio: baon
+        audio_text: Baon.
+        type: choice
+        prompt: "'Baon' means..."
+        answer: Food you bring with you
+        distractors:
+          - Food you order
+          - Food you throw out
+          - Food you cook slowly
+      - type: translate
+        prompt_tl: Baon ko ang tira kahapon.
+        answer_en: I brought yesterday's leftovers for lunch.
+        accept:
+          - Yesterday's leftovers are my packed lunch
+        extra_words:
+          - cooked
+          - fresh
+          - bought
+      - type: fill_blank
+        sentence: ___ mo ang pagkain bago ilagay sa bag.
+        translation: Wrap the food before putting it in the bag.
+        answer: Balutin
+        options:
+          - Balutin
+          - Kainin
+          - Hugasan
+  - id: leftovers-storage-5-review-01
+    title: Mixed practice - Recognition
+    xp: 10
+    exercises:
+      - audio: sayang_ang_pagkain
+        type: listen
+        answer_tl: Sayang ang pagkain
+        extra_words:
+          - masarap
+          - itapon
+      - type: translate
+        prompt_en: We eat the leftovers for breakfast.
+        answer_tl: Kinakain namin ang tira sa almusal.
+        extra_words:
+          - hapunan
+          - bumibili
+          - bukas
+      - type: translate
+        prompt_tl: Dalawang araw na iyan sa ref.
+        answer_en: That's been in the fridge for two days.
+        extra_words:
+          - three
+          - table
+          - hours
+      - type: match
+        pairs:
+          - tl: magdamag
+            en: overnight
+          - tl: kinabukasan
+            en: the next day
+          - tl: sayang
+            en: what a waste
+          - tl: itapon
+            en: to throw out
+      - audio: sayang_naman
+        audio_text: Sayang naman.
+        type: choice
+        prompt: "'Sayang naman' means..."
+        answer: What a waste
+        distractors:
+          - How delicious
+          - How cheap
+          - How strange
+      - type: translate
+        prompt_tl: Sayang ang pagkain, huwag mong itapon.
+        answer_en: The food would go to waste, don't throw it out.
+        extra_words:
+          - eat
+          - cook
+          - buy
+      - type: fill_blank
+        sentence: Naiwan sa labas ___, kaya panis na.
+        translation: It was left out overnight, so it has gone bad.
+        answer: magdamag
+        options:
+          - magdamag
+          - sandali
+          - kanina
+      - audio: ilagay_natin_sa_ref_ang_tira
+        audio_text: Ilagay natin sa ref ang tira.
+        type: choice
+        prompt: Which sentence saves food rather than wasting it?
+        answer: Ilagay natin sa ref ang tira
+        distractors:
+          - Itapon natin ang tira
+          - Iwan natin sa mesa ang tira
+          - Kalimutan natin ang tira
+  - id: leftovers-storage-6-review-01
+    title: In the kitchen together - Recognition
+    xp: 10
+    exercises:
+      - audio: magbaon_ka_marami_pa_kami
+        audio_text: Magbaon ka, marami pa kami.
+        type: choice
+        prompt: A guest is leaving and there's plenty of food. What do you say?
+        answer: Magbaon ka, marami pa kami
+        distractors:
+          - Ubos na po ang pagkain
+          - Panis na po ang ulam
+          - Wala po kaming lalagyan
+      - type: translate
+        prompt_en: Smell it first before you eat it.
+        answer_tl: Amuyin mo muna bago mo kainin.
+        extra_words:
+          - initin
+          - itapon
+          - bukas
+      - audio: kaunti_na_lang
+        audio_text: Kaunti na lang.
+        type: choice
+        prompt: Someone asks 'May tira pa ba?' Answer that there is a little.
+        answer: Kaunti na lang
+        distractors:
+          - Marami pa
+          - Wala na
+          - Bukas na lang
+      - type: match
+        pairs:
+          - tl: kaunti
+            en: a little
+          - tl: marami
+            en: a lot
+          - tl: sapat
+            en: enough
+          - tl: sobra
+            en: too much
+      - type: translate
+        prompt_en: There's enough for two people.
+        answer_tl: Sapat para sa dalawang tao.
+        extra_words:
+          - kulang
+          - isang
+          - bukas
+      - type: translate
+        prompt_tl: Sobra ang niluto ko kagabi.
+        answer_en: I cooked too much last night.
+        extra_words:
+          - little
+          - tomorrow
+          - bought
+      - type: fill_blank
+        sentence: Kunin mo ang tira, ___ mo bukas.
+        translation: Take the leftovers, you can eat them tomorrow.
+        answer: kakainin
+        options:
+          - kakainin
+          - itatapon
+          - huhugasan
+      - audio: sapat_para_sa_dalawang_tao
+        type: listen
+        answer_tl: Sapat para sa dalawang tao
+        extra_words:
+          - kulang
+          - isang

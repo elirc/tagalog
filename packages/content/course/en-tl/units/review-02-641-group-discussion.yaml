@@ -1,0 +1,421 @@
+# Generated from 641-group-discussion.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: group-discussion-review-02
+title: Group discussion - Review 2
+section: fluency
+description: "Review group discussion. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: group-discussion-2-review-02
+    title: Pagsali sa iba - Guided recall
+    xp: 10
+    exercises:
+      - audio: hindi_pa_natin_narinig_si_mark
+        type: translate
+        prompt_tl: Hindi pa natin narinig si Mark — Mark, may idadagdag ka ba?
+        answer_en: We haven't heard from Mark yet — Mark, anything to add?
+        accept:
+          - Mark hasn't spoken yet; Mark, do you have anything to add?
+        extra_words:
+          - nobody, cheaper, refused
+      - type: match
+        pairs:
+          - tl: ano sa tingin mo
+            en: what do you think
+          - tl: may idadagdag ka ba
+            en: anything to add
+          - tl: marinig natin siya
+            en: let's hear from her
+          - tl: panig
+            en: side / perspective
+      - audio: ana_ikaw_ano_sa_tingin_mo_gusto_ko
+        audio_text: Ana, ikaw, ano sa tingin mo? Gusto ko sanang marinig ang panig mo.
+        hint: Using the person's name makes the invitation feel personal, not accusing.
+        type: choice
+        prompt: Someone has been quiet the whole meeting. What do you say?
+        answer: Ana, ikaw, ano sa tingin mo? Gusto ko sanang marinig ang panig mo.
+        distractors:
+          - Ana, bakit tahimik ka?
+          - Ana, wala ka bang opinyon?
+          - Ana, hindi ka ba nakikinig?
+      - audio: pakinggan_muna_natin_siya_bago_tayo_magpasya
+        type: fill_blank
+        sentence: ___ muna natin siya bago tayo magpasya.
+        translation: Let's hear her first before we decide.
+        answer: Pakinggan
+        options:
+          - Pakinggan
+          - Kalimutan
+          - Iwanan
+      - audio: banggitin_ang_pangalan
+        audio_text: Banggitin ang pangalan.
+        type: choice
+        prompt: Why is naming the person important when bringing them in?
+        answer: It makes the invitation direct and personal
+        distractors:
+          - It's grammatically required
+          - It shows seniority
+          - It ends the discussion
+      - audio: ana_ikaw_ano_sa_tingin_mo
+        type: listen
+        answer_tl: Ana, ikaw, ano sa tingin mo
+        accept:
+          - Ana ikaw ano sa tingin mo
+        extra_words:
+          - panig, idadagdag
+      - type: translate
+        prompt_en: You've worked on this longest, so please go ahead.
+        answer_tl: Ikaw ang pinakamatagal dito, kaya sige, ikaw muna.
+        extra_words:
+          - huli, mahal, bukas
+      - type: fill_blank
+        sentence: Gusto ko sanang marinig ang ___ ng mga nasa field.
+        translation: I'd like to hear the perspective of those in the field.
+        answer: panig
+        options:
+          - panig
+          - pangalan
+          - panahon
+  - id: group-discussion-3-review-02
+    title: Pagbubuo sa sinabi ng iba - Guided recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ kami ng iniisip ni Ben tungkol diyan.
+        translation: Ben and I are thinking the same about that.
+        answer: Parehas
+        options:
+          - Parehas
+          - Magkaiba
+          - Malayo
+      - audio: dagdag_ko_lang_sa_sinabi_niya_kailangan_din
+        type: translate
+        prompt_tl: Dagdag ko lang sa sinabi niya, kailangan din nating tingnan ang gastos.
+        answer_en: Just adding to what she said, we also need to look at the cost.
+        accept:
+          - To add to his point, we should also consider the cost
+        extra_words:
+          - ignore, cheaper, yesterday
+      - audio: kaugnay_ng_sinabi_ni_joy
+        audio_text: Kaugnay ng sinabi ni Joy, pwede rin nating subukan sa isang sangay muna.
+        type: choice
+        prompt: Which reply builds on someone's idea instead of restarting?
+        answer: Kaugnay ng sinabi ni Joy, pwede rin nating subukan sa isang sangay muna.
+        distractors:
+          - Iba ang sasabihin ko.
+          - Balik tayo sa umpisa.
+          - Kalimutan na natin iyon.
+      - type: match
+        pairs:
+          - tl: kaugnay ng sinabi mo
+            en: building on what you said
+          - tl: dagdag ko lang
+            en: just to add
+          - tl: kabaligtaran nga
+            en: on the contrary
+          - tl: parehas kami ng iniisip
+            en: we're thinking the same
+      - audio: kaugnay_ng_sinabi_mo_may_isa_pa_akong_halimbawa
+        type: fill_blank
+        sentence: ___ ng sinabi mo, may isa pa akong halimbawa.
+        translation: Building on what you said, I have one more example.
+        answer: Kaugnay
+        options:
+          - Kaugnay
+          - Kabaligtaran
+          - Kahapon
+      - audio: kabaligtaran_nga
+        audio_text: Kabaligtaran nga.
+        type: choice
+        prompt: "'Kabaligtaran nga' signals..."
+        answer: A contrast with what was just said
+        distractors:
+          - Full agreement
+          - A summary
+          - A question
+      - audio: dagdag_ko_lang_sa_sinabi_niya
+        type: listen
+        answer_tl: Dagdag ko lang sa sinabi niya
+        extra_words:
+          - kaugnay, parehas
+      - type: translate
+        prompt_en: That's a good point, and it connects to what we discussed last week.
+        answer_tl: Magandang punto iyan, at may kinalaman ito sa napag-usapan natin noong isang linggo.
+        extra_words:
+          - wala, mahal, bukas
+  - id: group-discussion-4-review-02
+    title: Pagpapanatili sa paksa - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Let's decide this one before we move on.
+        answer_tl: Pagpasyahan muna natin ito bago tayo lumipat.
+        extra_words:
+          - kalimutan, mahal, bukas
+      - type: fill_blank
+        sentence: ___ na tayo sa oras, kaya dalawang punto na lang.
+        translation: We're running short on time, so just two more points.
+        answer: Kulang
+        options:
+          - Kulang
+          - Sobra
+          - Tapos
+      - audio: medyo_nalihis_na_tayo_pag_usapan_na_lang
+        type: translate
+        prompt_tl: Medyo nalihis na tayo — pag-usapan na lang natin iyan sa susunod na pulong.
+        answer_en: We've drifted a bit — let's take that up in the next meeting.
+        accept:
+          - We've gone off topic; let's save that for the next meeting
+        extra_words:
+          - never, cheaper, angry
+      - type: match
+        pairs:
+          - tl: nalihis tayo
+            en: we've drifted off
+          - tl: pangunahing tanong
+            en: the main question
+          - tl: pag-usapan natin mamaya
+            en: let's discuss it later
+          - tl: kulang na tayo sa oras
+            en: we're running out of time
+      - audio: interesante_iyan_pero_balikan_muna_natin
+        audio_text: Interesante iyan, pero balikan muna natin ang pangunahing tanong.
+        type: choice
+        prompt: The discussion has drifted. Which line brings it back gently?
+        answer: Interesante iyan, pero balikan muna natin ang pangunahing tanong.
+        distractors:
+          - Wala tayong napapala dito.
+          - Tumahimik na lang kayo.
+          - Ayoko na, tapos na ito.
+      - audio: ano_nga_ba_ang_pangunahing_nating_tanong_dito
+        type: fill_blank
+        sentence: Ano nga ba ang ___ nating tanong dito?
+        translation: What is our main question here again?
+        answer: pangunahing
+        options:
+          - pangunahing
+          - panghuling
+          - pangalawang
+      - audio: ilagay_na_lang_natin_sa_parking_lot
+        audio_text: Ilagay na lang natin sa parking lot.
+        type: choice
+        prompt: "'Ilagay na lang natin sa parking lot' in a meeting means..."
+        answer: Park the topic for later
+        distractors:
+          - Take a break outside
+          - Cancel the idea
+          - Vote on it now
+      - audio: medyo_nalihis_na_tayo
+        type: listen
+        answer_tl: Medyo nalihis na tayo
+        extra_words:
+          - pangunahing, oras
+  - id: group-discussion-5-review-02
+    title: Pagbubuod at pagpapasya - Guided recall
+    xp: 10
+    exercises:
+      - audio: para_malinaw_si_rina_ang_bahala_sa_ulat
+        type: listen
+        answer_tl: Para malinaw, si Rina ang bahala sa ulat
+        accept:
+          - Para malinaw si Rina ang bahala sa ulat
+        extra_words:
+          - napagkasunduan, deadline
+      - type: translate
+        prompt_en: Let me repeat the decision so nobody is confused.
+        answer_tl: Uulitin ko ang desisyon para walang malito.
+        extra_words:
+          - kalimutan, mahal, bukas
+      - type: fill_blank
+        sentence: ___ ang gagawa nito, at kailan natin aasahan?
+        translation: Who will do this, and when should we expect it?
+        answer: Sino
+        options:
+          - Sino
+          - Saan
+          - Bakit
+      - audio: kaya_ang_napagkasunduan_susubukan_natin_sa_isang_sangay
+        audio_text: "Kaya ang napagkasunduan: susubukan natin sa isang sangay, ulat sa Biyernes."
+        type: choice
+        prompt: Which line closes a discussion with clear next steps?
+        answer: "Kaya ang napagkasunduan: susubukan natin sa isang sangay, ulat sa Biyernes."
+        distractors:
+          - Sige, tapos na tayo.
+          - Bahala na kung sino ang gagawa.
+          - Pag-usapan na lang natin ulit.
+      - audio: para_malinaw_si_rina_ang_bahala_sa_ulat_at_ako_naman_sa_budget
+        type: translate
+        prompt_tl: Para malinaw, si Rina ang bahala sa ulat at ako naman sa budget.
+        answer_en: Just to be clear, Rina handles the report and I handle the budget.
+        accept:
+          - To be clear, Rina takes the report and I take the budget
+        extra_words:
+          - nobody, cheaper, tomorrow
+      - type: match
+        pairs:
+          - tl: para malinaw
+            en: just to be clear
+          - tl: napagkasunduan
+            en: what was agreed
+          - tl: sino ang gagawa
+            en: who will do it
+          - tl: kailan ang deadline
+            en: when is the deadline
+      - audio: ano_ang_deadline_natin_biyernes_ba_o_lunes
+        type: fill_blank
+        sentence: Ano ang ___ natin, Biyernes ba o Lunes?
+        translation: What's our deadline, Friday or Monday?
+        answer: deadline
+        options:
+          - deadline
+          - tanghalian
+          - pahinga
+      - audio: kung_walang_pangalan_walang_gagawa
+        audio_text: Kung walang pangalan, walang gagawa.
+        type: choice
+        prompt: Ending without naming an owner usually means...
+        answer: Nobody does it
+        distractors:
+          - Everyone does it
+          - The boss does it
+          - It gets done faster
+  - id: group-discussion-6-review-02
+    title: Buong pulong - Guided recall
+    xp: 10
+    exercises:
+      - audio: naiintindihan_ko_ang_punto_mo_pag_usapan_natin_ito_nang_mahinahon
+        audio_text: Naiintindihan ko ang punto mo — pag-usapan natin ito nang mahinahon.
+        type: choice
+        prompt: A colleague disagrees strongly in front of everyone. Which response keeps the room calm?
+        answer: Naiintindihan ko ang punto mo — pag-usapan natin ito nang mahinahon.
+        distractors:
+          - Hindi ito ang lugar para diyan.
+          - Mali ka, tapos na ang usapan.
+          - Bakit ka ba palaging kontra?
+      - audio: may_sasabihin_pa_ba_kayo_bago_natin_tapusin
+        type: listen
+        answer_tl: May sasabihin pa ba kayo bago natin tapusin
+        extra_words:
+          - agenda, salamat
+      - type: translate
+        prompt_en: Thanks everyone, that was a useful discussion.
+        answer_tl: Salamat sa lahat, kapaki-pakinabang ang usapan natin.
+        extra_words:
+          - walang, mahal, bukas
+        grading:
+          hyphens: true
+      - type: fill_blank
+        sentence: Nasa ___ natin ngayon ang tatlong paksa.
+        translation: There are three topics on our agenda today.
+        answer: agenda
+        options:
+          - agenda
+          - almusal
+          - aparador
+      - audio: may_sasabihin_pa_ba_kayo_bago_natin_tapusin_ang_pulong
+        type: translate
+        prompt_tl: May sasabihin pa ba kayo bago natin tapusin ang pulong?
+        answer_en: Does anyone have anything else before we end the meeting?
+        accept:
+          - Anything more before we close the meeting?
+        extra_words:
+          - nothing, cheaper, yesterday
+      - type: match
+        pairs:
+          - tl: agenda
+            en: agenda
+          - tl: magsimula na tayo
+            en: let's begin
+          - tl: may sasabihin pa ba
+            en: anything else
+          - tl: salamat sa lahat
+            en: thanks everyone
+      - audio: tatlumpung_minuto_lang_tayo
+        audio_text: Tatlumpung minuto lang tayo — tatlong bagay ang pag-uusapan, at may desisyon tayo sa huli.
+        type: choice
+        prompt: You're chairing. Which opening sets expectations well?
+        answer: Tatlumpung minuto lang tayo — tatlong bagay ang pag-uusapan, at may desisyon tayo sa huli.
+        distractors:
+          - Simulan na natin kung sino ang gustong magsalita.
+          - Basta mag-usap tayo.
+          - Wala akong agenda.
+      - audio: magsimula_na_tayo_para_matapos_tayo_sa_oras
+        type: fill_blank
+        sentence: ___ na tayo para matapos tayo sa oras.
+        translation: Let's begin so we can finish on time.
+        answer: Magsimula
+        options:
+          - Magsimula
+          - Magtapos
+          - Matulog
+  - id: group-discussion-1-review-02
+    title: Pagsingit sa usapan - Guided recall
+    xp: 10
+    exercises:
+      - audio: pasensiya_na_pwede_lang_ba_akong_magsingit_sandali
+        audio_text: Pasensiya na, pwede lang ba akong magsingit sandali?
+        type: choice
+        prompt: Which is a polite way to interrupt?
+        answer: Pasensiya na, pwede lang ba akong magsingit sandali?
+        distractors:
+          - Tumigil ka nga.
+          - Ako naman ang magsasalita.
+          - Mali ka diyan.
+      - type: match
+        pairs:
+          - tl: pwede akong magsingit
+            en: may I cut in
+          - tl: sandali lang
+            en: just a moment
+          - tl: tapusin mo muna
+            en: finish first
+          - tl: sabay tayo
+            en: we spoke at the same time
+      - audio: pwede_ba_akong_magdagdag_ng_isang_punto_lang
+        type: fill_blank
+        sentence: Pwede ba akong ___ ng isang punto lang?
+        translation: May I add just one point?
+        answer: magdagdag
+        options:
+          - magdagdag
+          - matulog
+          - umalis
+      - audio: sandali_lang_hindi_pa_ako_tapos
+        audio_text: Sandali lang, hindi pa ako tapos.
+        type: choice
+        prompt: "'Sandali lang, hindi pa ako tapos' is..."
+        answer: Reclaiming the floor politely
+        distractors:
+          - Ending your turn
+          - Agreeing strongly
+          - Asking a question
+      - audio: pasensiya_na_pwede_lang_ba_akong_magsingit
+        type: listen
+        answer_tl: Pasensiya na, pwede lang ba akong magsingit
+        accept:
+          - Pasensiya na pwede lang ba akong magsingit
+        extra_words:
+          - sandali, tapusin
+      - type: translate
+        prompt_en: Sorry to interrupt, but I think we're missing something.
+        answer_tl: Pasensiya sa pagsingit, pero sa tingin ko may nakakaligtaan tayo.
+        extra_words:
+          - tapos, mahal, bukas
+      - type: fill_blank
+        sentence: ___ mo muna ang sinasabi mo, saka ako magkokomento.
+        translation: Finish what you're saying first, then I'll comment.
+        answer: Tapusin
+        options:
+          - Tapusin
+          - Kalimutan
+          - Itigil
+      - audio: ay_sorry_sabay_tayo_ikaw_muna
+        type: translate
+        prompt_tl: Ay sorry, sabay tayo — ikaw muna, sunod na lang ako.
+        answer_en: Oh sorry, we spoke at the same time — you go first, I'll follow.
+        accept:
+          - '"Sorry, we talked over each other; you first'
+          - I'll go after"
+        extra_words:
+          - never, cheaper, tomorrow

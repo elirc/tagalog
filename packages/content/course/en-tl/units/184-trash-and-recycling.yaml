@@ -1,0 +1,268 @@
+id: trash-and-recycling
+title: Trash and recycling
+section: everyday
+description: Take out the trash, sort what can be recycled, and follow the collection day in your street.
+tip: >-
+  "Basura" is the trash and "basurahan" is the bin; in Metro Manila "basurero"
+  usually means the collector. "Itapon mo ang basura." = Throw out the trash.
+  Bins are often labelled "nabubulok" (rots) and "di nabubulok". Collection days
+  are set by each barangay, so ask: "Kailan po ang kuha ng basura dito?"
+lessons:
+  - id: trash-and-recycling-1
+    title: Trash words
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: basura, en: trash }
+          - { tl: basurahan, en: trash can }
+          - { tl: itapon, en: to throw away }
+          - { tl: mabaho, en: smelly }
+      - type: choice
+        prompt: "'Itapon mo ang basura' means..."
+        answer: Throw out the trash
+        distractors: [Take in the laundry, Sweep the front yard, Wash the rice pot]
+        audio: itapon_mo_ang_basura
+        audio_text: Itapon mo ang basura.
+      - type: choice
+        prompt: "Which word is the bin itself?"
+        answer: Basurahan
+        distractors: [Basurero, Basahan, Basura]
+        hint: 'In Metro Manila "basurero" usually refers to the collector.'
+      - type: translate
+        prompt_tl: Mabaho na ang basura.
+        answer_en: The trash already stinks.
+        extra_words: [clean, empty, tomorrow]
+      - type: fill_blank
+        sentence: "Ilagay mo ang ___ sa basurahan."
+        translation: "Put the trash in the bin."
+        answer: basura
+        options: [basura, plato, damit]
+      - type: listen
+        audio: itapon_mo_na_ang_basura
+        answer_tl: Itapon mo na ang basura
+        extra_words: [basurahan, mabaho]
+      - type: choice
+        prompt: "Which asks where the bin is?"
+        answer: Nasaan ang basurahan?
+        distractors: ["Nasaan ang basahan?", "Nasaan ang sabon?", "Nasaan ang tubig?"]
+      - type: translate
+        prompt_en: The bin is full.
+        answer_tl: Puno na ang basurahan.
+        extra_words: [walang, bago, bahay]
+  - id: trash-and-recycling-2
+    title: Sorting the trash
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: nabubulok, en: biodegradable }
+          - { tl: di nabubulok, en: non-biodegradable }
+          - { tl: plastik, en: plastic }
+          - { tl: bote, en: bottle }
+      - type: choice
+        prompt: "'Nabubulok' describes trash that..."
+        answer: Rots, like food scraps
+        distractors: ["Melts, like candle wax", "Burns, like dry paper", "Rusts, like old nails"]
+        audio: nabubulok
+        audio_text: Nabubulok.
+      - type: choice
+        prompt: "Which one is non-biodegradable?"
+        answer: Plastik na supot
+        distractors: [Balat ng saging, Tira sa ulam, Dahon ng puno]
+      - type: fill_blank
+        sentence: "Ihiwalay mo ang mga ___ sa nabubulok."
+        translation: "Separate the bottles from the biodegradable trash."
+        answer: bote
+        options: [bote, tinapay, gamot]
+      - type: translate
+        prompt_en: Separate the plastic first.
+        answer_tl: Ihiwalay mo muna ang plastik.
+        extra_words: [bote, mamaya, basura]
+      - type: translate
+        prompt_tl: Huwag mong ihalo ang bote sa pagkain.
+        answer_en: Do not mix the bottles with the food.
+        extra_words: [wash, buy, tomorrow]
+      - type: listen
+        audio: ihiwalay_mo_muna_ang_plastik
+        answer_tl: Ihiwalay mo muna ang plastik
+        extra_words: [bote, basura]
+      - type: translate
+        prompt_tl: May hiwalay kaming lalagyan ng bote.
+        answer_en: We have a separate container for bottles.
+        extra_words: [small, plastic, none]
+  - id: trash-and-recycling-3
+    title: Collection day
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: trak ng basura, en: garbage truck }
+          - { tl: basurero, en: garbage collector }
+          - { tl: ilabas, en: to take out }
+          - { tl: koleksyon, en: collection }
+      - type: choice
+        prompt: "'Tuwing Martes ang kuha ng basura' means..."
+        answer: The trash is collected on Tuesdays
+        distractors:
+          - "The trash is collected on Sundays"
+          - "The trash is burned every Tuesday"
+          - "The trash is paid for on Tuesdays"
+        audio: tuwing_martes_ang_kuha_ng_basura
+        audio_text: Tuwing Martes ang kuha ng basura.
+      - type: translate
+        prompt_en: When is the garbage collection here?
+        answer_tl: Kailan po ang kuha ng basura dito?
+        extra_words: [magkano, saan, bukas]
+      - type: fill_blank
+        sentence: "___ mo na ang basura, malapit na ang trak."
+        translation: "Take the trash out, the truck is near."
+        answer: Ilabas
+        options: [Ilabas, Ibalik, Itago]
+      - type: translate
+        prompt_tl: Nakalimutan kong ilabas ang basura kagabi.
+        answer_en: I forgot to take out the trash last night.
+        extra_words: [morning, buy, again]
+      - type: listen
+        audio: ilabas_mo_na_ang_basura
+        answer_tl: Ilabas mo na ang basura
+        extra_words: [trak, bukas]
+      - type: choice
+        prompt: "The truck already passed. Which says your trash was left behind?"
+        answer: Naiwan ang basura namin
+        distractors:
+          - "Nakuha na ang basura namin"
+          - "Naunahan namin ang trak"
+          - "Maaga pa ang trak ngayon"
+      - type: translate
+        prompt_en: The truck comes every morning.
+        answer_tl: Dumadating ang trak tuwing umaga.
+        extra_words: [gabi, hindi, basura]
+  - id: trash-and-recycling-4
+    title: Recycling and the junk shop
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: lata, en: tin can }
+          - { tl: karton, en: cardboard }
+          - { tl: dyaryo, en: newspaper }
+          - { tl: bakal, en: scrap metal }
+      - type: choice
+        prompt: "Someone shouting 'Bote, dyaryo!' in the street is..."
+        answer: Buying old bottles and papers
+        distractors: [Selling fresh bread daily, Collecting the water bill, Delivering bottled water]
+        hint: 'In many Metro Manila neighborhoods junk buyers call out what they buy.'
+      - type: translate
+        prompt_en: We sell the bottles to the junk shop.
+        answer_tl: Ibinebenta namin ang bote sa junk shop.
+        extra_words: [binili, plastik, bukas]
+      - type: fill_blank
+        sentence: "Tinitipon namin ang ___ bago ibenta."
+        translation: "We collect the cardboard before selling it."
+        answer: karton
+        options: [karton, kanin, kutsara]
+      - type: translate
+        prompt_tl: Magkano ang kilo ng lata ngayon?
+        answer_en: How much is a kilo of cans now?
+        extra_words: [bottle, heavy, yesterday]
+      - type: listen
+        audio: ibinebenta_namin_ang_bote_sa_junk_shop
+        answer_tl: Ibinebenta namin ang bote sa junk shop
+        extra_words: [karton, bukas]
+      - type: choice
+        prompt: "Which one can be recycled?"
+        answer: Lata ng sardinas
+        distractors: [Tira ng kanin, Balat ng itlog, Basang tisyu]
+      - type: translate
+        prompt_en: Do not throw the newspapers away.
+        answer_tl: Huwag mong itapon ang mga dyaryo.
+        extra_words: [bote, bilhin, mamaya]
+  - id: trash-and-recycling-5
+    title: Making less trash
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: supot, en: plastic bag }
+          - { tl: eco bag, en: reusable bag }
+          - { tl: sayang, en: what a waste }
+          - { tl: aksaya, en: wasteful }
+      - type: choice
+        prompt: "'Sayang ang pagkain' means..."
+        answer: The food is going to waste
+        distractors: [The food is very tasty, The food is still hot, The food is too salty]
+        audio: sayang_ang_pagkain
+        audio_text: Sayang ang pagkain.
+      - type: translate
+        prompt_en: I have my own bag with me.
+        answer_tl: May dala akong sariling bag.
+        extra_words: [wala, bote, bumili]
+      - type: fill_blank
+        sentence: "___ ang tubig kapag hindi mo sinasara ang gripo."
+        translation: "Water is wasted when you do not close the tap."
+        answer: Nasasayang
+        options: [Nasasayang, Nadadagdagan, Nalilinis]
+      - type: translate
+        prompt_tl: Ginagamit namin ulit ang mga garapon.
+        answer_en: We use the jars again.
+        extra_words: [throw, buy, never]
+      - type: listen
+        audio: may_dala_akong_sariling_bag
+        answer_tl: May dala akong sariling bag
+        extra_words: [palengke, supot]
+      - type: choice
+        prompt: "Which cuts down on plastic at the store?"
+        answer: Magdala ka ng sariling bag
+        distractors:
+          - "Humingi ka ng dagdag na supot"
+          - "Bumili ka ng bagong supot"
+          - "Itapon mo agad ang supot"
+      - type: translate
+        prompt_en: The bottle can still be used.
+        answer_tl: Pwede pang gamitin ang bote.
+        extra_words: [hindi, basura, bukas]
+  - id: trash-and-recycling-6
+    title: Trash on the street
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "A sign says 'Bawal magtapon ng basura dito.' It means..."
+        answer: Do not throw trash here
+        distractors: [Throw your trash here, Trash is collected here, Pay for your trash here]
+        audio: bawal_magtapon_ng_basura_dito
+        audio_text: Bawal magtapon ng basura dito.
+      - type: match
+        pairs:
+          - { tl: bawal, en: not allowed }
+          - { tl: multa, en: fine }
+          - { tl: kanal, en: canal }
+          - { tl: nakalat, en: scattered }
+      - type: translate
+        prompt_tl: May multa kapag nagtapon ka sa kanal.
+        answer_en: There is a fine if you throw trash in the canal.
+        extra_words: [truck, clean, tomorrow]
+      - type: fill_blank
+        sentence: "___ magtapon ng basura sa daan."
+        translation: "Throwing trash on the street is not allowed."
+        answer: Bawal
+        options: [Bawal, Pwede, Dapat]
+      - type: listen
+        audio: bawal_magtapon_ng_basura_dito
+        answer_tl: Bawal magtapon ng basura dito
+        extra_words: [multa, kanal]
+      - type: translate
+        prompt_en: The neighbors clean the street every Saturday.
+        answer_tl: Naglilinis ng kalsada ang mga kapitbahay tuwing Sabado.
+        extra_words: [Linggo, bahay, basura]
+      - type: choice
+        prompt: "Your neighbor's trash is scattered. Which is the polite thing to say?"
+        answer: Kuya, nakalat po ang basura ninyo
+        distractors:
+          - "Kuya, kayo po ang naglinis dito"
+          - "Kuya, wala po kayong basura"
+          - "Kuya, ako po ang nagtapon niyan"
+      - type: translate
+        prompt_en: I will take out the trash tonight.
+        answer_tl: Ilalabas ko ang basura mamayang gabi.
+        extra_words: [kahapon, umaga, plastik]

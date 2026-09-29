@@ -1,0 +1,265 @@
+id: funerals
+title: Funerals
+section: culture-and-media
+description: Speak carefully about a death in the family — the wake, the burial, the novena, and what to say to those grieving.
+tip: >-
+  A wake is a "lamay" and the body lies in "burol," often for several nights, at
+  home or in a funeral parlour. Visitors give "abuloy," a contribution towards
+  costs, and the family prays a nine-day "pasiyam" after the burial. The safe
+  thing to say is "Nakikiramay po ako." = My condolences.
+lessons:
+  - id: funerals-1
+    title: The words for loss
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: yumao, en: passed away }
+          - { tl: lamay, en: wake }
+          - { tl: burol, en: lying in state }
+          - { tl: libing, en: burial }
+      - type: choice
+        prompt: "'Nakikiramay po ako' means..."
+        answer: My condolences
+        distractors: [Congratulations, Thank you for coming, I'm sorry I'm late]
+        audio: nakikiramay_po_ako
+        audio_text: Nakikiramay po ako.
+      - type: choice
+        prompt: "'Lamay' means..."
+        answer: A wake, the nights of watching over the dead
+        distractors: [The burial itself, The ninth-day prayer, The reading of the will]
+        audio: lamay
+        audio_text: Lamay.
+      - type: translate
+        prompt_tl: Yumao ang tatay niya noong Martes.
+        answer_en: His father passed away on Tuesday.
+        extra_words: [Sunday, arrived, mother]
+      - type: fill_blank
+        sentence: "Tatlong gabi ang ___ bago ang libing."
+        translation: "The wake lasts three nights before the burial."
+        answer: lamay
+        options: [lamay, libing, misa]
+      - type: listen
+        audio: nakikiramay_po_kami
+        answer_tl: Nakikiramay po kami
+        extra_words: [nagpapasalamat, bukas]
+      - type: translate
+        prompt_en: We are very sorry for your loss.
+        answer_tl: Lubos po kaming nakikiramay sa inyo.
+        extra_words: [masaya, bukas, bahay]
+      - type: choice
+        prompt: "Which is the gentler way to say someone died?"
+        answer: Pumanaw na siya
+        distractors: [Namatay na siya, Nawala na siya, Umalis na siya]
+  - id: funerals-2
+    title: At the wake
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: abuloy, en: a contribution to the family }
+          - { tl: punerarya, en: funeral parlour }
+          - { tl: kabaong, en: coffin }
+          - { tl: kapatid, en: sibling }
+      - type: choice
+        prompt: "'Abuloy' is..."
+        answer: Money given to help with funeral costs
+        distractors: [A wreath of flowers, A prayer card, A share of the food]
+        audio: abuloy
+        audio_text: Abuloy.
+      - type: translate
+        prompt_tl: Nagbigay kami ng abuloy sa pamilya.
+        answer_en: We gave a contribution to the family.
+        extra_words: [received, flowers, church]
+      - type: fill_blank
+        sentence: "Nasa ___ ang burol hanggang Sabado."
+        translation: "The wake is at the funeral parlour until Saturday."
+        answer: punerarya
+        options: [punerarya, palengke, paaralan]
+      - type: translate
+        prompt_en: Many neighbours stayed until dawn.
+        answer_tl: Maraming kapitbahay ang nagpuyat hanggang madaling-araw.
+        extra_words: [umuwi, bahay, tanghali]
+      - type: listen
+        audio: magdamag_ang_lamay
+        answer_tl: Magdamag ang lamay
+        extra_words: [saglit, umaga]
+      - type: choice
+        prompt: "How do you say 'we brought coffee and bread'?"
+        answer: Nagdala kami ng kape at tinapay
+        distractors: [Bumili kami ng kape at tinapay, Umiinom kami ng kape at tinapay, Nagluto kami ng kape at tinapay]
+        audio: nagdala_kami_ng_kape_at_tinapay
+        audio_text: Nagdala kami ng kape at tinapay.
+      - type: translate
+        prompt_tl: Nagkuwentuhan sila tungkol sa kaniya.
+        answer_en: They shared stories about him.
+        extra_words: [argued, sang, house]
+  - id: funerals-3
+    title: The burial
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Libing' means..."
+        answer: The burial
+        distractors: [The wake, The novena, The anniversary]
+        audio: libing
+        audio_text: Libing.
+      - type: match
+        pairs:
+          - { tl: hukay, en: the dug grave }
+          - { tl: korona ng bulaklak, en: wreath }
+          - { tl: luksa, en: mourning }
+          - { tl: itim, en: black }
+      - type: translate
+        prompt_tl: Naglakad kami mula simbahan hanggang sementeryo.
+        answer_en: We walked from the church to the cemetery.
+        extra_words: [rode, market, house]
+      - type: fill_blank
+        sentence: "Nakaitim ang buong pamilya bilang tanda ng ___."
+        translation: "The whole family wore black as a sign of mourning."
+        answer: luksa
+        options: [luksa, tuwa, pasasalamat]
+      - type: choice
+        prompt: "'Nakaitim' means..."
+        answer: Dressed in black
+        distractors: [Standing outside, Holding candles, Walking slowly]
+      - type: listen
+        audio: alas_dos_ang_libing
+        answer_tl: Alas-dos ang libing
+        extra_words: [alas-siyete, bukas]
+      - type: translate
+        prompt_en: The children carried the flowers.
+        answer_tl: Ang mga bata ang nagdala ng bulaklak.
+        extra_words: [matanda, bahay, kandila]
+      - type: translate
+        prompt_tl: Umulan habang inililibing siya.
+        answer_en: It rained while he was being buried.
+        extra_words: [sunny, before, church]
+  - id: funerals-4
+    title: The nine days
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: pasiyam, en: the nine days of prayer }
+          - { tl: nobena, en: novena }
+          - { tl: babang-luksa, en: the end of mourning }
+          - { tl: alaala, en: memory }
+      - type: choice
+        prompt: "The 'pasiyam' is..."
+        answer: Nine nights of prayer after the burial
+        distractors: [Nine visits to different churches, The ninth month after a death, A gift of nine candles]
+        audio: pasiyam
+        audio_text: Pasiyam.
+      - type: translate
+        prompt_tl: Siyam na gabi kaming nagdasal sa bahay nila.
+        answer_en: We prayed for nine nights at their house.
+        extra_words: [three, church, sang]
+      - type: fill_blank
+        sentence: "Isang taon pagkatapos ay ginanap ang ___."
+        translation: "A year later they held the end-of-mourning rite."
+        answer: babang-luksa
+        options: [babang-luksa, pasiyam, binyag]
+      - type: translate
+        prompt_en: Relatives came every night.
+        answer_tl: Dumarating ang mga kamag-anak gabi-gabi.
+        extra_words: [umaga, walang, bahay]
+      - type: listen
+        audio: gabi_gabi_kaming_nagdadasal
+        answer_tl: Gabi-gabi kaming nagdadasal
+        extra_words: [minsan, umaga]
+      - type: choice
+        prompt: "How do you say 'the house was full every night'?"
+        answer: Puno ang bahay gabi-gabi
+        distractors: [Sarado ang bahay gabi-gabi, Tahimik ang bahay gabi-gabi, Malayo ang bahay gabi-gabi]
+        audio: puno_ang_bahay_gabi_gabi
+        audio_text: Puno ang bahay gabi-gabi.
+      - type: translate
+        prompt_tl: Pagkatapos ng pasiyam, unti-unti silang bumalik sa dati.
+        answer_en: After the nine days, they slowly went back to normal.
+        extra_words: [before, quickly, church]
+  - id: funerals-5
+    title: Putting it together
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: namatayan, en: bereaved }
+          - { tl: pakikiramay, en: condolence }
+          - { tl: tulong, en: help }
+          - { tl: bawat gabi, en: every night }
+      - type: choice
+        prompt: "'Namatayan sila' means..."
+        answer: Someone in their family died
+        distractors: [They lost their house, They fell ill, They moved away]
+        audio: namatayan_sila
+        audio_text: Namatayan sila.
+      - type: translate
+        prompt_tl: Tinulungan ng barangay ang namatayan.
+        answer_en: The barangay helped the bereaved family.
+        extra_words: [ignored, paid, church]
+      - type: fill_blank
+        sentence: "Nag-ambag ang mga kapitbahay para sa gastos sa ___."
+        translation: "The neighbours chipped in for the funeral costs."
+        answer: libing
+        options: [libing, binyag, kasal]
+      - type: translate
+        prompt_en: Grief takes a long time.
+        answer_tl: Matagal bago maghilom ang kalungkutan.
+        extra_words: [mabilis, bahay, umaga]
+      - type: listen
+        audio: matagal_pa_ang_paghilom
+        answer_tl: Matagal pa ang paghilom
+        extra_words: [mabilis, bukas]
+      - type: choice
+        prompt: "'Nag-ambag' means..."
+        answer: Chipped in, contributed
+        distractors: [Complained, Borrowed, Left early]
+      - type: translate
+        prompt_tl: Hindi sila iniwan ng mga kaibigan nila.
+        answer_en: Their friends did not leave them alone.
+        extra_words: [called, paid, house]
+  - id: funerals-6
+    title: What to say
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "Arriving at a wake, the first thing you say to the family is..."
+        answer: Nakikiramay po ako sa inyo
+        distractors:
+          - Binabati po kita
+          - "Magandang gabi, kumusta ang trabaho"
+          - Salamat po sa paanyaya
+      - type: translate
+        prompt_en: If you need anything, tell me.
+        answer_tl: Kung may kailangan kayo, sabihin ninyo sa akin.
+        extra_words: [wala, bukas, bahay]
+      - type: match
+        pairs:
+          - { tl: lakas ng loob, en: courage }
+          - { tl: kailangan, en: need }
+          - { tl: sabihin, en: to tell }
+          - { tl: nandito, en: here }
+      - type: fill_blank
+        sentence: "Nandito lang po kami kung may ___ kayo."
+        translation: "We're right here if you need anything."
+        answer: kailangan
+        options: [kailangan, kaibigan, kandila]
+      - type: listen
+        audio: nandito_lang_po_kami
+        answer_tl: Nandito lang po kami
+        extra_words: [aalis, bukas]
+      - type: translate
+        prompt_tl: Salamat po sa pagdalaw at sa dasal.
+        answer_en: Thank you for visiting and for the prayers.
+        extra_words: [money, tomorrow, food]
+      - type: choice
+        prompt: "How do you wish the family strength?"
+        answer: Lakasan po ninyo ang loob ninyo
+        distractors: [Bilisan po ninyo ang lakad ninyo, Ayusin po ninyo ang bahay ninyo, Dalhin po ninyo ang bulaklak ninyo]
+        audio: lakasan_po_ninyo_ang_loob_ninyo
+        audio_text: Lakasan po ninyo ang loob ninyo.
+      - type: translate
+        prompt_en: We will pray for him.
+        answer_tl: Ipagdarasal namin siya.
+        extra_words: [bukas, bahay, hindi]

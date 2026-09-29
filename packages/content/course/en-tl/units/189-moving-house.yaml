@@ -1,0 +1,281 @@
+id: moving-house
+title: Moving house
+section: everyday
+description: Announce a move, pack your things, hire a truck, and settle into the new place.
+tip: >-
+  "Lumipat" is to move house: "Lumipat kami sa Cavite." Add "ng bahay" when it
+  could be mistaken for changing seats or jobs: "Lilipat kami ng bahay." To
+  pack, people say "mag-empake" or simply "magbalot ng gamit". In Metro Manila
+  many families hire a small van or truck for the day and count the job in
+  "biyahe" (trips).
+lessons:
+  - id: moving-house-1
+    title: We are moving
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: lumipat, en: to move house }
+          - { tl: bagong bahay, en: new house }
+          - { tl: dating bahay, en: old house }
+          - { tl: petsa ng lipat, en: moving date }
+      - type: choice
+        prompt: "'Lilipat kami ng bahay sa Sabado' means..."
+        answer: We are moving house on Saturday
+        distractors:
+          - "We are cleaning the house on Saturday"
+          - "We are painting the house on Saturday"
+          - "We are selling the house on Saturday"
+        audio: lilipat_kami_ng_bahay_sa_sabado
+        audio_text: Lilipat kami ng bahay sa Sabado.
+      - type: translate
+        prompt_en: We found a new house.
+        answer_tl: May nakita kaming bagong bahay.
+        extra_words: [luma, wala, bukas]
+      - type: fill_blank
+        sentence: "___ kami ng bahay sa susunod na buwan."
+        translation: "We are moving house next month."
+        answer: Lilipat
+        options: [Lilipat, Bibili, Maglilinis]
+      - type: translate
+        prompt_tl: Malapit ang bagong bahay sa eskwelahan.
+        answer_en: The new house is near the school.
+        extra_words: [far, market, old]
+      - type: listen
+        audio: lilipat_kami_ng_bahay_sa_susunod_na_buwan
+        answer_tl: Lilipat kami ng bahay sa susunod na buwan
+        extra_words: [Sabado, luma]
+      - type: choice
+        prompt: "Which asks when they are moving?"
+        answer: Kailan kayo lilipat?
+        distractors: ["Saan kayo lilipat?", "Bakit kayo lilipat?", "Sino ang lilipat?"]
+      - type: translate
+        prompt_en: We have lived here for five years.
+        answer_tl: Limang taon na kaming nakatira dito.
+        extra_words: [buwan, bago, doon]
+  - id: moving-house-2
+    title: Packing
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: kahon, en: box }
+          - { tl: balutin, en: to wrap }
+          - { tl: mag-empake, en: to pack }
+          - { tl: babasagin, en: breakables }
+      - type: choice
+        prompt: "'Babasagin' means..."
+        answer: Things that can break
+        distractors: [Things that can burn, Things that can float, Things that can melt]
+        audio: babasagin
+        audio_text: Babasagin.
+      - type: translate
+        prompt_en: Wrap the plates in newspaper.
+        answer_tl: Balutin mo ang mga plato ng dyaryo.
+        extra_words: [baso, kahon, bukas]
+      - type: fill_blank
+        sentence: "Kulang pa ang ___ para sa mga libro."
+        translation: "There are not enough boxes for the books."
+        answer: kahon
+        options: [kahon, dyaryo, tape]
+      - type: translate
+        prompt_tl: Sulatan mo ang kahon para malaman kung ano ang laman.
+        answer_en: Write on the box so we know what is inside.
+        extra_words: [open, heavy, later]
+      - type: listen
+        audio: balutin_mo_ang_mga_plato_ng_dyaryo
+        answer_tl: Balutin mo ang mga plato ng dyaryo
+        extra_words: [kahon, baso]
+      - type: choice
+        prompt: "Which warns that the box is fragile?"
+        answer: Ingat, babasagin ang laman
+        distractors:
+          - "Ingat, mabigat ang laman"
+          - "Ingat, basa ang laman"
+          - "Ingat, mainit ang laman"
+      - type: translate
+        prompt_en: Put your clothes in the box tonight.
+        answer_tl: Ilagay mo sa kahon ang damit mo mamayang gabi.
+        extra_words: [bukas, libro, plato]
+  - id: moving-house-3
+    title: Hiring a truck
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: trak, en: truck }
+          - { tl: umupa, en: to hire }
+          - { tl: singil, en: charge }
+          - { tl: biyahe, en: trip }
+      - type: choice
+        prompt: "'Magkano ang singil sa isang biyahe?' asks..."
+        answer: How much one trip costs
+        distractors: [How many trips are needed, How long one trip takes, Who will drive the truck]
+        audio: magkano_ang_singil_sa_isang_biyahe
+        audio_text: Magkano ang singil sa isang biyahe?
+      - type: translate
+        prompt_en: We will hire a small truck.
+        answer_tl: Uupa kami ng maliit na trak.
+        extra_words: [malaki, kotse, bukas]
+      - type: fill_blank
+        sentence: "Dalawang ___ ang kailangan namin para sa gamit."
+        translation: "We need two trips for our things."
+        answer: biyahe
+        options: [biyahe, trak, araw]
+      - type: translate
+        prompt_tl: May tutulong po bang magbuhat?
+        answer_en: Will someone help carry?
+        extra_words: [drive, pay, tomorrow]
+      - type: listen
+        audio: uupa_kami_ng_maliit_na_trak
+        answer_tl: Uupa kami ng maliit na trak
+        extra_words: [malaki, bukas]
+      - type: choice
+        prompt: "Which asks what time the truck will arrive?"
+        answer: Anong oras darating ang trak?
+        distractors:
+          - "Magkano ang bayad sa trak?"
+          - "Sino ang magmamaneho ng trak?"
+          - "Gaano kalaki ang trak?"
+      - type: translate
+        prompt_en: Please come early on Saturday.
+        answer_tl: Pumunta po kayo nang maaga sa Sabado.
+        extra_words: [gabi, Linggo, trak]
+  - id: moving-house-4
+    title: Moving day
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: buhatin, en: to carry }
+          - { tl: mabigat, en: heavy }
+          - { tl: maingat, en: careful }
+          - { tl: isakay, en: to load onto }
+      - type: choice
+        prompt: "'Isakay mo muna ang mabibigat' means..."
+        answer: Load the heavy things first
+        distractors:
+          - "Carry the light things first"
+          - "Unload the heavy things first"
+          - "Leave the heavy things behind"
+        audio: isakay_mo_muna_ang_mabibigat
+        audio_text: Isakay mo muna ang mabibigat.
+      - type: translate
+        prompt_en: Careful, that is heavy.
+        answer_tl: Ingat, mabigat iyan.
+        extra_words: [magaan, kahon, bukas]
+      - type: fill_blank
+        sentence: "___ natin ang aparador nang dalawahan."
+        translation: "Let's carry the cabinet, the two of us."
+        answer: Buhatin
+        options: [Buhatin, Linisin, Balutin]
+      - type: translate
+        prompt_tl: Mag-ingat kayo sa hagdan.
+        answer_en: Be careful on the stairs.
+        extra_words: [door, fast, heavy]
+      - type: listen
+        audio: ingat_mabigat_iyan
+        answer_tl: Ingat mabigat iyan
+        extra_words: [magaan, kahon]
+      - type: choice
+        prompt: "Which says everything fits in one trip?"
+        answer: Kasya lahat sa isang biyahe
+        distractors:
+          - "Kulang ang isang biyahe para dito"
+          - "Dalawang biyahe ang kailangan natin"
+          - "Hindi kasya ang gamit sa trak"
+      - type: translate
+        prompt_en: We finished at noon.
+        answer_tl: Natapos kami nang tanghali.
+        extra_words: [umaga, gabi, bukas]
+  - id: moving-house-5
+    title: Settling in
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: ayusin, en: to arrange }
+          - { tl: ilagay, en: to put }
+          - { tl: magulo, en: messy }
+          - { tl: istante, en: shelf }
+      - type: choice
+        prompt: "'Magulo pa ang bahay' means..."
+        answer: The house is still messy
+        distractors: [The house is already clean, The house is still empty, The house is already sold]
+        audio: magulo_pa_ang_bahay
+        audio_text: Magulo pa ang bahay.
+      - type: translate
+        prompt_tl: Nasaan ang kahon ng mga plato?
+        answer_en: Where is the box of plates?
+        extra_words: [books, heavy, new]
+      - type: fill_blank
+        sentence: "___ mo ang mga libro sa istante."
+        translation: "Put the books on the shelf."
+        answer: Ilagay
+        options: [Ilagay, Itapon, Ibenta]
+      - type: translate
+        prompt_en: We are still arranging our things.
+        answer_tl: Inaayos pa namin ang mga gamit.
+        extra_words: [tapos, bukas, kahon]
+      - type: listen
+        audio: nasaan_ang_kahon_ng_mga_plato
+        answer_tl: Nasaan ang kahon ng mga plato
+        extra_words: [libro, mabigat]
+      - type: choice
+        prompt: "Which says they are almost done?"
+        answer: Konti na lang at tapos na
+        distractors:
+          - "Marami pang gagawin dito"
+          - "Kakasimula pa lang namin"
+          - "Bukas pa kami magsisimula"
+      - type: translate
+        prompt_en: The kitchen is done but the bedroom is not.
+        answer_tl: Tapos na ang kusina pero hindi pa ang kwarto.
+        extra_words: [banyo, bukas, magulo]
+  - id: moving-house-6
+    title: The new neighbors
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "You meet a neighbor on your first day. Which is a good opening?"
+        answer: Bago po kami dito sa kalye
+        distractors:
+          - "Matagal po kami dito sa kalye"
+          - "Aalis po kami dito sa kalye"
+          - "Wala po kami dito sa kalye"
+        audio: bago_po_kami_dito_sa_kalye
+        audio_text: Bago po kami dito sa kalye.
+      - type: match
+        pairs:
+          - { tl: kapitbahay, en: neighbor }
+          - { tl: magpakilala, en: to introduce yourself }
+          - { tl: dumalaw, en: to visit }
+          - { tl: tulong, en: help }
+      - type: translate
+        prompt_en: We moved here last week.
+        answer_tl: Lumipat kami dito noong isang linggo.
+        extra_words: [bukas, bahay, malayo]
+      - type: fill_blank
+        sentence: "___ po kayo sa bahay namin."
+        translation: "Please visit our house."
+        answer: Dumalaw
+        options: [Dumalaw, Umalis, Matulog]
+      - type: translate
+        prompt_tl: Mabait po ang mga kapitbahay dito.
+        answer_en: The neighbors here are kind.
+        extra_words: [noisy, far, new]
+      - type: listen
+        audio: lumipat_kami_dito_noong_isang_linggo
+        answer_tl: Lumipat kami dito noong isang linggo
+        extra_words: [bukas, bahay]
+      - type: choice
+        prompt: "Which thanks the people who helped you move?"
+        answer: Salamat po sa tulong sa lipat
+        distractors:
+          - "Salamat po sa tulong sa luto"
+          - "Salamat po sa tulong sa laba"
+          - "Salamat po sa tulong sa bayad"
+      - type: translate
+        prompt_en: Come by, our house is just there.
+        answer_tl: Dumaan po kayo, nandiyan lang ang bahay namin.
+        extra_words: [malayo, bukas, kwarto]

@@ -1,0 +1,258 @@
+id: music-basics
+title: Music
+section: foundations
+description: Talk about songs, instruments, singing, and the videoke that comes with them.
+tip: >-
+  "Kumanta" is to sing and "tumugtog" is to play an instrument: "Tumutugtog
+  siya ng gitara." Videoke is a home and street fixture, so "Magvi-videoke tayo"
+  is a real invitation, not a joke. Ask for a favorite with "Ano ang paboritong
+  kanta mo?"
+lessons:
+  - id: music-basics-1
+    title: Songs and singing
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: kanta, en: song }
+          - { tl: kumanta, en: to sing }
+          - { tl: mang-aawit, en: singer }
+          - { tl: boses, en: voice }
+      - type: choice
+        prompt: "'Mang-aawit' means..."
+        answer: Singer
+        distractors: [Songwriter, Dancer, Listener]
+        audio: mang_aawit
+        audio_text: Mang-aawit.
+      - type: choice
+        prompt: "'Maganda ang boses niya' means..."
+        answer: She has a beautiful voice
+        distractors: [She sings loudly, She likes that song, She is a famous singer]
+        audio: maganda_ang_boses_niya
+        audio_text: Maganda ang boses niya.
+      - type: translate
+        prompt_tl: Kumakanta siya tuwing gabi.
+        answer_en: He sings every night.
+        extra_words: [morning, dances, listens]
+      - type: fill_blank
+        sentence: "Paborito kong ___ iyan."
+        translation: "That is my favorite song."
+        answer: kanta
+        options: [kanta, boses, gitara]
+      - type: listen
+        audio: kumakanta_siya_tuwing_gabi
+        answer_tl: Kumakanta siya tuwing gabi
+        extra_words: [umaga, sumasayaw]
+      - type: choice
+        prompt: "Which word means 'to sing'?"
+        answer: kumanta
+        distractors: [sumayaw, tumugtog, makinig]
+      - type: translate
+        prompt_en: I like that song.
+        answer_tl: Gusto ko ang kantang iyon.
+        extra_words: [ayaw, boses, gitara]
+  - id: music-basics-2
+    title: Instruments
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: gitara, en: guitar }
+          - { tl: piyano, en: piano }
+          - { tl: tambol, en: drum }
+          - { tl: plawta, en: flute }
+      - type: choice
+        prompt: "'Tumutugtog siya ng gitara' means..."
+        answer: He plays the guitar
+        distractors: [He sells guitars, He is learning guitar, He likes guitar music]
+        audio: tumutugtog_siya_ng_gitara
+        audio_text: Tumutugtog siya ng gitara.
+      - type: translate
+        prompt_en: I want to learn the piano.
+        answer_tl: Gusto kong matutong tumugtog ng piyano.
+        extra_words: [gitara, kanta, bukas]
+      - type: translate
+        prompt_tl: Malakas ang tunog ng tambol.
+        answer_en: The sound of the drum is loud.
+        extra_words: [soft, guitar, voice]
+      - type: fill_blank
+        sentence: "May ___ kami sa bahay, luma na."
+        translation: "We have a guitar at home, an old one."
+        answer: gitara
+        options: [gitara, piyano, tambol, plawta]
+      - type: choice
+        prompt: "Which instrument do you blow?"
+        answer: plawta
+        distractors: [gitara, piyano, tambol]
+      - type: listen
+        audio: tumutugtog_siya_ng_gitara_gabi
+        answer_tl: Tumutugtog siya ng gitara
+        extra_words: [piyano, kumakanta]
+      - type: choice
+        prompt: "'Tumugtog' differs from 'kumanta' because it is..."
+        answer: Playing an instrument, not singing
+        distractors: ["Singing loudly, not playing", "Dancing to music, not playing", "Listening to music, not playing"]
+  - id: music-basics-3
+    title: Listening
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: makinig, en: to listen }
+          - { tl: radyo, en: radio }
+          - { tl: himig, en: melody }
+          - { tl: liriko, en: lyrics }
+      - type: choice
+        prompt: "'Nakikinig ako ng radyo' means..."
+        answer: I listen to the radio
+        distractors: [I watch television, I play the radio for others, I fix radios]
+        audio: nakikinig_ako_ng_radyo
+        audio_text: Nakikinig ako ng radyo.
+      - type: translate
+        prompt_tl: Maganda ang himig ng kantang ito.
+        answer_en: The melody of this song is beautiful.
+        extra_words: [lyrics, loud, voice]
+      - type: translate
+        prompt_en: I do not know the lyrics.
+        answer_tl: Hindi ko alam ang liriko.
+        extra_words: [himig, kanta, gitara]
+      - type: fill_blank
+        sentence: "___ tayo ng musika habang naglalakbay."
+        translation: "Let us listen to music while we travel."
+        answer: Makinig
+        options: [Makinig, Kumanta, Tumugtog, Sumayaw]
+      - type: choice
+        prompt: "Which pair goes together?"
+        answer: himig and liriko
+        distractors: [himig and tambol, radyo and gitara, boses and plawta]
+      - type: listen
+        audio: nakikinig_ako_ng_musika
+        answer_tl: Nakikinig ako ng musika
+        extra_words: [radyo, kumakanta]
+      - type: choice
+        prompt: "'Paulit-ulit kong pinapakinggan' means..."
+        answer: I listen to it over and over
+        distractors: [I heard it once, I sing it often, I cannot hear it well]
+  - id: music-basics-4
+    title: Videoke
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: videoke, en: karaoke machine }
+          - { tl: mikropono, en: microphone }
+          - { tl: sabayan, en: to sing along }
+          - { tl: iskor, en: the machine's score }
+      - type: choice
+        prompt: "'Magvi-videoke tayo' means..."
+        answer: Let us do videoke
+        distractors: [Let us watch a video, Let us buy a machine, Let us go dancing]
+        audio: magvi_videoke_tayo
+        audio_text: Magvi-videoke tayo.
+      - type: translate
+        prompt_en: Sing along with me.
+        answer_tl: Sabayan mo ako.
+        extra_words: [kanta, mikropono, bukas]
+      - type: translate
+        prompt_tl: Nakakuha siya ng isandaang iskor.
+        answer_en: He got a perfect score of one hundred.
+        extra_words: [lost, sang, machine]
+      - type: fill_blank
+        sentence: "Pahingi po ng ___, ako naman ang kakanta."
+        translation: "Pass me the microphone, it is my turn to sing."
+        answer: mikropono
+        options: [mikropono, gitara, radyo, tambol]
+      - type: choice
+        prompt: "A hundred on the videoke screen means..."
+        answer: A perfect score
+        distractors: [A hundred songs, The song number, The volume level]
+      - type: listen
+        audio: sabayan_mo_ako_sa_kanta
+        answer_tl: Sabayan mo ako sa kanta
+        extra_words: [mikropono, bukas]
+      - type: choice
+        prompt: "Politely declining to sing, you say..."
+        answer: Hindi po ako marunong kumanta
+        distractors: [Ayoko sa inyo, Pangit ang kanta ninyo, Umuwi na tayo]
+  - id: music-basics-5
+    title: Kinds of music
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: OPM, en: Original Pilipino Music }
+          - { tl: kundiman, en: traditional love song }
+          - { tl: banda, en: band }
+          - { tl: konsyerto, en: concert }
+      - type: choice
+        prompt: "'Kundiman' is..."
+        answer: A traditional Filipino love song
+        distractors: [A traditional dance style, A bamboo folk instrument, A modern church hymn]
+        audio: kundiman
+        audio_text: Kundiman.
+      - type: translate
+        prompt_tl: Mahilig ako sa OPM.
+        answer_en: I am fond of Filipino pop music.
+        extra_words: [classical, band, concert]
+      - type: translate
+        prompt_en: Their band plays every Friday.
+        answer_tl: Tumutugtog ang banda nila tuwing Biyernes.
+        extra_words: [konsyerto, kanta, Sabado]
+      - type: fill_blank
+        sentence: "May ___ sila sa Luneta sa Sabado."
+        translation: "They have a concert at Luneta on Saturday."
+        answer: konsyerto
+        options: [konsyerto, kundiman, banda, radyo]
+      - type: choice
+        prompt: "'OPM' stands for..."
+        answer: Original Pilipino Music
+        distractors: [Old Philippine Melodies, One People Music, Official Pinoy Media]
+      - type: listen
+        audio: mahilig_ako_sa_opm
+        answer_tl: Mahilig ako sa OPM
+        extra_words: [kundiman, banda]
+      - type: choice
+        prompt: "Which would you hear at an old family gathering?"
+        answer: kundiman
+        distractors: [heavy metal, rap, electronic dance music]
+  - id: music-basics-6
+    title: Talking music
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "A friend asks 'Ano ang paboritong kanta mo?' You answer..."
+        answer: Iyong kanta ng banda nila, paborito ko iyon
+        distractors: [Wala akong radyo sa bahay, Bukas na lang tayo kumanta, Hindi ko gusto ang musika]
+        audio: paborito_kong_kanta_iyon
+        audio_text: Iyong kanta ng banda nila, paborito ko iyon.
+      - type: match
+        pairs:
+          - { tl: "Ano ang paborito mong kanta?", en: "What is your favorite song?" }
+          - { tl: "Marunong ka bang kumanta?", en: "Can you sing?" }
+          - { tl: "Kanta ka naman.", en: "Come on, sing." }
+          - { tl: "Ang galing mo.", en: "You are really good." }
+      - type: translate
+        prompt_en: Can you play the guitar?
+        answer_tl: Marunong ka bang tumugtog ng gitara?
+        extra_words: [kumanta, piyano, bukas]
+      - type: translate
+        prompt_tl: Ang galing mong kumanta, sino ang nagturo sa iyo?
+        answer_en: You sing so well, who taught you?
+        extra_words: [play, badly, when]
+      - type: fill_blank
+        sentence: "___ ka naman, isang kanta lang."
+        translation: "Come on and sing, just one song."
+        answer: Kumanta
+        options: [Kumanta, Tumugtog, Makinig, Sumayaw]
+      - type: choice
+        prompt: "Which compliments a singer naturally?"
+        answer: Ang ganda ng boses mo
+        distractors: [Ang lakas ng radyo mo, Ang bilis mong maglakad, Ang haba ng kanta mo]
+      - type: listen
+        audio: marunong_ka_bang_kumanta
+        answer_tl: Marunong ka bang kumanta
+        extra_words: [tumugtog, bukas]
+      - type: translate
+        prompt_en: Let us sing together later.
+        answer_tl: Kumanta tayo mamaya.
+        extra_words: [bukas, gitara, banda]

@@ -1,0 +1,406 @@
+# Generated from 080-hobbies-simple.yaml. Review pass 5 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: hobbies-simple-review-05
+title: Simple hobbies - Review 5
+section: foundations
+description: "Review simple hobbies. Recommended interval: two weeks later."
+tip: Answer from memory before using choices or hints. This production pass changes the exercise order between
+  reviews.
+lessons:
+  - id: hobbies-simple-5-review-05
+    title: How often - Production
+    xp: 10
+    exercises:
+      - audio: bihira
+        audio_text: Bihira.
+        type: choice
+        prompt: "'Bihira' means..."
+        answer: Rarely
+        distractors:
+          - Always
+          - Often
+          - Never
+      - type: translate
+        prompt_tl: Palagi akong naglalakad tuwing umaga.
+        answer_en: I always walk in the morning.
+        extra_words:
+          - rarely
+          - evening
+          - cook
+      - type: translate
+        prompt_en: I rarely watch television.
+        answer_tl: Bihira akong manood ng telebisyon.
+        extra_words:
+          - palagi
+          - libro
+          - gabi
+      - type: fill_blank
+        sentence: ___ lang ako nagluluto, tuwing Linggo.
+        translation: I only cook sometimes, on Sundays.
+        answer: Minsan
+        options:
+          - Minsan
+          - Palagi
+          - Madalas
+          - Bihira
+      - type: choice
+        prompt: Order from most to least frequent.
+        answer: palagi, madalas, minsan, bihira
+        distractors:
+          - bihira, minsan, madalas, palagi
+          - madalas, palagi, bihira, minsan
+          - minsan, bihira, palagi, madalas
+      - audio: palagi_akong_naglalakad_sa_umaga
+        type: listen
+        answer_tl: Palagi akong naglalakad sa umaga
+        extra_words:
+          - bihira
+          - gabi
+      - type: choice
+        prompt: "'Tuwing Sabado' means..."
+        answer: Every Saturday
+        distractors:
+          - Last Saturday
+          - Next Saturday
+          - One Saturday
+      - type: match
+        pairs:
+          - tl: madalas
+            en: often
+          - tl: minsan
+            en: sometimes
+          - tl: palagi
+            en: always
+          - tl: bihira
+            en: rarely
+  - id: hobbies-simple-6-review-05
+    title: Talking about pastimes - Production
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I like cooking and gardening.
+        answer_tl: Mahilig akong magluto at maghalaman.
+        extra_words:
+          - magbasa
+          - gabi
+          - bahay
+      - type: translate
+        prompt_tl: Wala akong libangan, puro trabaho lang.
+        answer_en: I have no hobbies, just work.
+        extra_words:
+          - plenty
+          - cooking
+          - weekend
+      - type: fill_blank
+        sentence: ___ ka sa amin sa parke bukas.
+        translation: Come with us to the park tomorrow.
+        answer: Sumama
+        options:
+          - Sumama
+          - Umuwi
+          - Magluto
+          - Magbasa
+      - type: choice
+        prompt: Someone invites you and you want to accept. You say...
+        answer: Sige, sasama ako
+        distractors:
+          - Ayoko nga
+          - Wala akong oras
+          - Bukas na lang ulit
+      - audio: sumama_ka_sa_amin_bukas
+        type: listen
+        answer_tl: Sumama ka sa amin bukas
+        extra_words:
+          - ngayon
+          - parke
+      - type: translate
+        prompt_en: What do you like to do in your free time?
+        answer_tl: Ano ang gusto mong gawin sa bakanteng oras mo?
+        extra_words:
+          - trabaho
+          - saan
+          - kailan
+      - audio: mahilig_akong_magbasa_at_maglakad
+        audio_text: Mahilig akong magbasa at maglakad tuwing weekend.
+        type: choice
+        prompt: A new friend asks about your hobbies. A full answer is...
+        answer: Mahilig akong magbasa at maglakad tuwing weekend
+        distractors:
+          - Wala akong ginagawa kahit kailan
+          - Nagtatrabaho ako araw-araw
+          - Hindi ko alam ang libangan
+      - type: match
+        pairs:
+          - tl: Ano ang libangan mo?
+            en: What is your hobby?
+          - tl: Mahilig akong magluto.
+            en: I love cooking.
+          - tl: Sumama ka sa akin.
+            en: Come along with me.
+          - tl: Sige, gusto ko iyan.
+            en: Sure, I would like that.
+  - id: hobbies-simple-1-review-05
+    title: Free time - Production
+    xp: 10
+    exercises:
+      - audio: ano_ang_libangan_mo_tuwing_weekend
+        type: listen
+        answer_tl: Ano ang libangan mo tuwing weekend
+        extra_words:
+          - trabaho
+          - saan
+      - type: choice
+        prompt: Which phrase means 'in my free time'?
+        answer: sa bakanteng oras ko
+        distractors:
+          - sa trabaho ko
+          - sa bahay ko
+          - sa umaga ko
+      - type: translate
+        prompt_en: I read on weekends.
+        answer_tl: Nagbabasa ako tuwing weekend.
+        extra_words:
+          - nagluluto
+          - umaga
+          - libangan
+      - type: match
+        pairs:
+          - tl: libangan
+            en: hobby
+          - tl: bakanteng oras
+            en: free time
+          - tl: mahilig
+            en: fond of
+          - tl: tuwing weekend
+            en: on weekends
+      - audio: ano_ang_libangan_mo
+        audio_text: Ano ang libangan mo?
+        type: choice
+        prompt: "'Ano ang libangan mo?' asks..."
+        answer: What is your hobby?
+        distractors:
+          - What is your job?
+          - What do you want?
+          - Where do you go?
+      - audio: mahilig_ako_sa_musika
+        audio_text: Mahilig ako sa musika.
+        type: choice
+        prompt: "'Mahilig ako sa musika' means..."
+        answer: I am fond of music
+        distractors:
+          - I play music
+          - I study music
+          - I sell music
+      - type: translate
+        prompt_tl: Wala akong bakanteng oras ngayon.
+        answer_en: I have no free time now.
+        extra_words:
+          - tomorrow
+          - hobby
+          - plenty
+      - type: fill_blank
+        sentence: ___ ako sa pagluluto.
+        translation: I am fond of cooking.
+        answer: Mahilig
+        options:
+          - Mahilig
+          - Marunong
+          - Malungkot
+  - id: hobbies-simple-2-review-05
+    title: Things people do - Production
+    xp: 10
+    exercises:
+      - audio: mahilig_akong_magluto
+        type: listen
+        answer_tl: Mahilig akong magluto
+        extra_words:
+          - magbasa
+          - gabi
+      - type: choice
+        prompt: "'Maglakad-lakad' suggests..."
+        answer: Strolling for pleasure
+        distractors:
+          - Walking to work
+          - Marching in line
+          - Running fast
+      - type: match
+        pairs:
+          - tl: magluto
+            en: to cook
+          - tl: maglakad
+            en: to walk
+          - tl: magbasa
+            en: to read
+          - tl: manood
+            en: to watch
+      - audio: mahilig_akong_maglakad
+        audio_text: Mahilig akong maglakad.
+        type: choice
+        prompt: "'Mahilig akong maglakad' means..."
+        answer: I love walking
+        distractors:
+          - I love running
+          - I love swimming
+          - I love resting
+      - type: translate
+        prompt_en: I love cooking on Sundays.
+        answer_tl: Mahilig akong magluto tuwing Linggo.
+        extra_words:
+          - magbasa
+          - gabi
+          - trabaho
+      - type: translate
+        prompt_tl: Nanonood ako ng pelikula sa bahay.
+        answer_en: I watch movies at home.
+        extra_words:
+          - read
+          - cinema
+          - cook
+      - type: fill_blank
+        sentence: Mahilig siyang ___ ng libro sa gabi.
+        translation: She loves reading books at night.
+        answer: magbasa
+        options:
+          - magbasa
+          - magluto
+          - maglakad
+          - manood
+      - type: choice
+        prompt: Which verb goes with 'ng pelikula'?
+        answer: manood
+        distractors:
+          - magluto
+          - maglakad
+          - matulog
+  - id: hobbies-simple-3-review-05
+    title: Gardening and crafts - Production
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Plantito' and 'plantita' are playful words for..."
+        answer: People obsessed with houseplants
+        distractors:
+          - Plant sellers
+          - Farmers
+          - Flower arrangers
+      - type: match
+        pairs:
+          - tl: maghalaman
+            en: to garden
+          - tl: halaman
+            en: plant
+          - tl: mananahi
+            en: to sew
+          - tl: gumuhit
+            en: to draw
+      - audio: maghalaman
+        audio_text: Maghalaman.
+        type: choice
+        prompt: "'Maghalaman' means..."
+        answer: To tend plants
+        distractors:
+          - To sell plants
+          - To water the lawn
+          - To pick flowers
+      - type: translate
+        prompt_en: My mother loves gardening.
+        answer_tl: Mahilig maghalaman ang nanay ko.
+        extra_words:
+          - tatay
+          - magluto
+          - bahay
+      - type: translate
+        prompt_tl: Marunong siyang manahi ng damit.
+        answer_en: She knows how to sew clothes.
+        extra_words:
+          - draw
+          - cook
+          - buy
+      - type: fill_blank
+        sentence: Marami kaming ___ sa bakuran.
+        translation: We have many plants in the yard.
+        answer: halaman
+        options:
+          - halaman
+          - libro
+          - damit
+          - laro
+      - type: choice
+        prompt: Which hobby needs a pencil?
+        answer: gumuhit
+        distractors:
+          - maghalaman
+          - manahi
+          - magluto
+      - audio: mahilig_maghalaman_ang_nanay_ko
+        type: listen
+        answer_tl: Mahilig maghalaman ang nanay ko
+        extra_words:
+          - tatay
+          - magluto
+  - id: hobbies-simple-4-review-05
+    title: Asking others - Production
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: Ano ang gusto mong gawin?
+            en: What do you like to do?
+          - tl: Mahilig ka ba sa...?
+            en: Are you fond of...?
+          - tl: Madalas ba?
+            en: Often?
+          - tl: Sumasama ka ba?
+            en: Do you come along?
+      - audio: mahilig_ka_ba_sa_pagluluto
+        audio_text: Mahilig ka ba sa pagluluto?
+        type: choice
+        prompt: "'Mahilig ka ba sa pagluluto?' asks..."
+        answer: Are you fond of cooking?
+        distractors:
+          - Can you cook?
+          - Did you cook?
+          - Do you want to eat?
+      - type: translate
+        prompt_en: What do you do on weekends?
+        answer_tl: Ano ang ginagawa mo tuwing weekend?
+        extra_words:
+          - saan
+          - trabaho
+          - gabi
+      - type: translate
+        prompt_tl: Madalas ba kayong maglakad sa parke?
+        answer_en: Do you often walk in the park?
+        extra_words:
+          - rarely
+          - cook
+          - market
+      - type: fill_blank
+        sentence: ___ ka ba sa musika o sa sports?
+        translation: Are you fond of music or sports?
+        answer: Mahilig
+        options:
+          - Mahilig
+          - Marunong
+          - Malapit
+          - Masaya
+      - type: choice
+        prompt: "'Minsan lang' as an answer means..."
+        answer: Only sometimes
+        distractors:
+          - Every day
+          - Never
+          - All the time
+      - audio: mahilig_ka_ba_sa_musika
+        type: listen
+        answer_tl: Mahilig ka ba sa musika
+        extra_words:
+          - sports
+          - madalas
+      - type: choice
+        prompt: Which invites someone to join you?
+        answer: Sumama ka sa amin
+        distractors:
+          - Mauna ka na
+          - Umuwi ka na
+          - Maghintay ka doon

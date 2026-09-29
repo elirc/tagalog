@@ -1,0 +1,375 @@
+# Generated from 050-goodbyes.yaml. Review pass 3 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: goodbyes-review-03
+title: Saying goodbye - Review 3
+section: foundations
+description: "Review saying goodbye. Recommended interval: three days later."
+tip: Answer from memory before using choices or hints. This active recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: goodbyes-3-review-03
+    title: Leaving a house - Active recall
+    xp: 10
+    exercises:
+      - audio: salamat_po_sa_pagtanggap
+        audio_text: Salamat po sa pagtanggap.
+        type: choice
+        prompt: A polite way to thank a host as you leave is...
+        answer: Salamat po sa pagtanggap
+        distractors:
+          - Wala akong nakain
+          - Mahal ang pagkain ninyo
+          - Bakit kami inimbita
+      - audio: aalis_na_po_kami
+        type: listen
+        answer_tl: Aalis na po kami
+        extra_words:
+          - darating, salamat
+      - type: translate
+        prompt_tl: Sa susunod naman kayo sa amin.
+        answer_en: Next time it's your turn to visit us.
+        extra_words:
+          - yesterday, food, cook
+      - type: match
+        pairs:
+          - tl: Aalis na po kami.
+            en: We're leaving now.
+          - tl: Salamat po sa pagkain.
+            en: Thank you for the food.
+          - tl: Balik po kayo.
+            en: Please come back.
+          - tl: Dahan-dahan po.
+            en: Go slowly and safely.
+      - audio: balik_po_kayo
+        audio_text: Balik po kayo.
+        type: choice
+        prompt: The host says 'Balik po kayo.' That means...
+        answer: Please come back again
+        distractors:
+          - Please leave now
+          - Please pay first
+          - Please stay outside
+      - type: translate
+        prompt_en: Thank you for the food, we are leaving now.
+        answer_tl: Salamat po sa pagkain, aalis na po kami.
+        extra_words:
+          - dumating, bukas, wala
+      - type: translate
+        prompt_tl: Dahan-dahan po kayo sa pag-uwi.
+        answer_en: Go home safely.
+        accept:
+          - Take it slow going home
+        extra_words:
+          - hurry, arrive, tomorrow
+      - type: fill_blank
+        sentence: ___ na po kami, salamat sa lahat.
+        translation: We are leaving now, thank you for everything.
+        answer: Aalis
+        options:
+          - Aalis
+          - Darating
+          - Kakain
+  - id: goodbyes-4-review-03
+    title: On the phone - Active recall
+    xp: 10
+    exercises:
+      - audio: text_mo_ako_pagdating_mo
+        type: listen
+        answer_tl: Text mo ako pagdating mo
+        extra_words:
+          - tawag, bukas
+      - type: translate
+        prompt_tl: Tatawag ako ulit bukas.
+        answer_en: I will call again tomorrow.
+        extra_words:
+          - yesterday, text, arrive
+      - type: match
+        pairs:
+          - tl: Sige, bye.
+            en: Okay, bye.
+          - tl: Tatawag ako ulit.
+            en: I'll call again.
+          - tl: Text mo ako.
+            en: Text me.
+          - tl: Mag-ingat ka.
+            en: Be careful.
+      - audio: tatawag_na_lang_ako_mamaya
+        audio_text: Tatawag na lang ako mamaya.
+        type: choice
+        prompt: "'Tatawag na lang ako mamaya' means..."
+        answer: I'll just call later
+        distractors:
+          - I called earlier
+          - Don't call me
+          - I'll text you now
+      - type: translate
+        prompt_en: Text me when you arrive.
+        answer_tl: Text mo ako pagdating mo.
+        extra_words:
+          - tawag, umalis, bukas
+      - type: translate
+        prompt_tl: Sige po, salamat sa tawag.
+        answer_en: Alright, thank you for the call.
+        extra_words:
+          - message, visit, tomorrow
+      - type: fill_blank
+        sentence: ___ mo ako pagdating mo sa bahay.
+        translation: Text me when you get home.
+        answer: Text
+        options:
+          - Text
+          - Bili
+          - Luto
+      - audio: sige_po_ingat_po_kayo
+        audio_text: Sige po, ingat po kayo.
+        type: choice
+        prompt: How do you end a call politely with an elder?
+        answer: Sige po, ingat po kayo
+        distractors:
+          - Bye na, tapos na
+          - Ayoko nang makipag-usap
+          - Wala na akong sasabihin
+  - id: goodbyes-5-review-03
+    title: Longer goodbyes - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Paalam, hanggang sa muli nating pagkikita.
+        answer_en: Farewell, until we meet again.
+        extra_words:
+          - morning, arrive, thank
+      - type: match
+        pairs:
+          - tl: Salamat sa lahat.
+            en: Thanks for everything.
+          - tl: Miss na kita agad.
+            en: I'll miss you already.
+          - tl: Bumalik ka ha.
+            en: Come back, okay.
+          - tl: Sulatan mo ako.
+            en: Write to me.
+      - audio: miss_na_kita_agad
+        audio_text: Miss na kita agad.
+        type: choice
+        prompt: "'Miss na kita agad' means..."
+        answer: I already miss you
+        distractors:
+          - I forgot about you
+          - I saw you already
+          - I will visit you
+      - type: translate
+        prompt_en: Thank you for everything, I will miss you.
+        answer_tl: Salamat sa lahat, mami-miss kita.
+        extra_words:
+          - paalam, bukas, wala
+      - type: translate
+        prompt_tl: Bumalik ka agad, ha?
+        answer_en: Come back soon, okay?
+        extra_words:
+          - leave, tomorrow, slowly
+      - type: fill_blank
+        sentence: ___ kita, ingat ka lagi.
+        translation: I will miss you, always take care.
+        answer: Mami-miss
+        options:
+          - Mami-miss
+          - Bibilhin
+          - Tatawagan
+      - audio: ingat_ka_doon_lagi_kang_mag_update
+        audio_text: Ingat ka doon, lagi kang mag-update.
+        type: choice
+        prompt: Someone is moving abroad. A warm farewell is...
+        answer: Ingat ka doon, lagi kang mag-update
+        distractors:
+          - Wala akong pakialam
+          - Huwag ka nang bumalik
+          - Sana malimutan mo kami
+      - audio: salamat_sa_lahat
+        type: listen
+        answer_tl: Salamat sa lahat
+        extra_words:
+          - paalam, ingat
+  - id: goodbyes-6-review-03
+    title: Wrapping up a visit - Active recall
+    xp: 10
+    exercises:
+      - audio: mauuna_na_ako_may_lakad_pa_ako
+        audio_text: Pasensya po, mauuna na ako, may lakad pa ako.
+        type: choice
+        prompt: You need to leave a gathering early. A polite line is...
+        answer: Pasensya po, mauuna na ako, may lakad pa ako
+        distractors:
+          - Boring na dito, alis na ako
+          - Ayoko na sa inyo
+          - Wala na akong gusto dito
+      - type: translate
+        prompt_en: It is late already, we should go home.
+        answer_tl: Gabi na, uuwi na kami.
+        extra_words:
+          - umaga, darating, bukas
+      - type: match
+        pairs:
+          - tl: Gabi na.
+            en: It's late.
+          - tl: Uuwi na kami.
+            en: We're going home.
+          - tl: Sige, ingat.
+            en: Alright, take care.
+          - tl: Salamat ulit.
+            en: Thanks again.
+      - type: translate
+        prompt_tl: Salamat ulit, napakasarap ng hapunan.
+        answer_en: Thanks again, the dinner was delicious.
+        extra_words:
+          - breakfast, expensive, tomorrow
+      - type: fill_blank
+        sentence: Gabi na po, ___ na po kami.
+        translation: It's late, we're going home now.
+        answer: uuwi
+        options:
+          - uuwi
+          - kakain
+          - darating
+      - audio: gabi_na_uuwi_na_kami
+        type: listen
+        answer_tl: Gabi na uuwi na kami
+        extra_words:
+          - umaga, kakain
+      - audio: salamat_po_kayo_rin
+        audio_text: Salamat po, kayo rin.
+        type: choice
+        prompt: The host walks you to the gate and says 'Ingat po kayo.' You reply...
+        answer: Salamat po, kayo rin
+        distractors:
+          - Wala po akong sagot
+          - Bakit po kayo lumabas
+          - Hindi po ako aalis
+      - type: translate
+        prompt_en: See you again next week.
+        answer_tl: Kita tayo ulit sa susunod na linggo.
+        extra_words:
+          - kahapon, wala, umaga
+  - id: goodbyes-1-review-03
+    title: Leaving words - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Ingat ka sa daan.
+        answer_en: Take care on the road.
+        extra_words:
+          - hurry, arrive, tomorrow
+      - type: fill_blank
+        sentence: Sige, ___ na ako.
+        translation: Alright, I'll go ahead.
+        answer: mauna
+        options:
+          - mauna
+          - mahuli
+          - magluto
+      - audio: alis_na_ako
+        type: listen
+        answer_tl: Alis na ako
+        extra_words:
+          - ingat, sige
+      - audio: ikaw_rin_ingat
+        audio_text: Ikaw rin, ingat.
+        type: choice
+        prompt: Someone says 'Ingat ka.' You reply...
+        answer: Ikaw rin, ingat
+        distractors:
+          - Wala akong ingat
+          - Hindi ako aalis
+          - Bakit ka umaalis
+      - type: translate
+        prompt_en: Take care, see you.
+        answer_tl: Ingat ka, kita tayo.
+        extra_words:
+          - paalam, bukas, hindi
+      - type: match
+        pairs:
+          - tl: paalam
+            en: farewell
+          - tl: alis na ako
+            en: I'm off
+          - tl: mauna na ako
+            en: I'll go ahead
+          - tl: ingat
+            en: take care
+      - audio: ingat_ka
+        audio_text: Ingat ka.
+        type: choice
+        prompt: "'Ingat ka' means..."
+        answer: Take care
+        distractors:
+          - Come back
+          - Hurry up
+          - Wait here
+      - audio: alis_na_ako
+        audio_text: Alis na ako.
+        type: choice
+        prompt: Which is the most everyday way to say you're leaving?
+        answer: Alis na ako
+        distractors:
+          - Paalam sa inyong lahat
+          - Ako ay lilisan na
+          - Aking iiwan kayo
+  - id: goodbyes-2-review-03
+    title: See you later - Active recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Kita tayo sa ___ linggo.
+        translation: See you next week.
+        answer: susunod
+        options:
+          - susunod
+          - nakaraang
+          - buong
+      - audio: hanggang_sa_muli
+        audio_text: Hanggang sa muli.
+        type: choice
+        prompt: How do you say 'until next time'?
+        answer: Hanggang sa muli
+        distractors:
+          - Simula ngayon
+          - Wala nang muli
+          - Noong nakaraan
+      - audio: kita_tayo_bukas
+        type: listen
+        answer_tl: Kita tayo bukas
+        extra_words:
+          - mamaya, susunod
+      - type: translate
+        prompt_tl: Magkita tayo ulit sa Linggo.
+        answer_en: Let's meet again on Sunday.
+        extra_words:
+          - Monday, work, yesterday
+      - type: match
+        pairs:
+          - tl: kita tayo
+            en: see you
+          - tl: sa susunod
+            en: next time
+          - tl: mamaya
+            en: later
+          - tl: bukas
+            en: tomorrow
+      - audio: kita_tayo_bukas
+        audio_text: Kita tayo bukas.
+        type: choice
+        prompt: "'Kita tayo bukas' means..."
+        answer: See you tomorrow
+        distractors:
+          - I saw you yesterday
+          - We met today
+          - I will call you tonight
+      - type: translate
+        prompt_en: See you next time.
+        answer_tl: Kita tayo sa susunod.
+        extra_words:
+          - kahapon, wala, mamaya
+      - type: translate
+        prompt_tl: Kita tayo mamaya sa opisina.
+        answer_en: See you later at the office.
+        extra_words:
+          - yesterday, home, morning

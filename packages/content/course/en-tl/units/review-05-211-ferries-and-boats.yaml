@@ -1,0 +1,409 @@
+# Generated from 211-ferries-and-boats.yaml. Review pass 5 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: ferries-and-boats-review-05
+title: Ferries and boats - Review 5
+section: out-and-about
+description: "Review ferries and boats. Recommended interval: two weeks later."
+tip: Answer from memory before using choices or hints. This production pass changes the exercise order between
+  reviews.
+lessons:
+  - id: ferries-and-boats-5-review-05
+    title: Boat trips together - Production
+    xp: 10
+    exercises:
+      - audio: nabasa_kami_sa_alon
+        audio_text: Nabasa kami sa alon.
+        type: choice
+        prompt: "'Nabasa kami sa alon' means..."
+        answer: We got wet from the waves
+        distractors:
+          - We read on the boat
+          - We waited for the waves
+          - We swam in the sea
+      - type: translate
+        prompt_en: The boatman knows the way.
+        answer_tl: Kilala ng bangkero ang daan.
+        extra_words:
+          - dagat
+          - hindi
+          - bangka
+      - type: fill_blank
+        sentence: Sira ang ___ ng bangka.
+        translation: The boat engine is broken.
+        answer: motor
+        options:
+          - motor
+          - payong
+          - kubyerta
+      - type: translate
+        prompt_tl: Magdala ka ng payong, umuulan sa dagat.
+        answer_en: Bring an umbrella, it is raining at sea.
+        extra_words:
+          - sunny
+          - boat
+          - forget
+      - audio: sira_ang_motor_ng_bangka
+        type: listen
+        answer_tl: Sira ang motor ng bangka
+        extra_words:
+          - bago
+          - bangkero
+      - type: choice
+        prompt: You want to know if the boat is safe. You ask...
+        answer: Ligtas po ba ang bangka?
+        distractors:
+          - Mahal po ba ang bangka?
+          - Malaki po ba ang bangka?
+          - Bago po ba ang bangka?
+      - type: translate
+        prompt_en: Keep your bag dry.
+        answer_tl: Huwag mabasa ang bag mo.
+        extra_words:
+          - payong
+          - dagat
+          - bangka
+      - type: match
+        pairs:
+          - tl: bangkero
+            en: boatman
+          - tl: motor ng bangka
+            en: boat engine
+          - tl: basa
+            en: wet
+          - tl: payong
+            en: umbrella
+  - id: ferries-and-boats-6-review-05
+    title: At the pier - Production
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: What time is the first crossing tomorrow?
+        answer_tl: Anong oras ang unang biyahe bukas?
+        extra_words:
+          - huling
+          - kanselado
+          - barko
+      - type: fill_blank
+        sentence: Isang tiket po papuntang ___ .
+        translation: One ticket to Romblon, please.
+        answer: Romblon
+        options:
+          - Romblon
+          - kubyerta
+          - pantalan
+      - type: translate
+        prompt_tl: Nasa pantalan na po ako, papasok na ba?
+        answer_en: I am at the pier already, can I go in?
+        extra_words:
+          - outside
+          - later
+          - ship
+      - audio: anong_oras_po_ang_alis
+        type: listen
+        answer_tl: Anong oras po ang alis
+        extra_words:
+          - dating
+          - barko
+      - type: choice
+        prompt: You need to know which pier. You ask...
+        answer: Aling pantalan po ang sa Romblon?
+        distractors:
+          - Magkano po ang kubyerta?
+          - Maalon po ba bukas?
+          - Sira po ba ang motor?
+      - type: translate
+        prompt_en: Thank you, see you tomorrow.
+        answer_tl: Salamat po, hanggang bukas.
+        extra_words:
+          - tiket
+          - alis
+          - barko
+      - type: match
+        pairs:
+          - tl: Anong oras ang alis?
+            en: What time is the departure?
+          - tl: Isang tiket po.
+            en: One ticket, please.
+          - tl: Kanselado po ngayon.
+            en: It is cancelled today.
+          - tl: Bukas na lang po.
+            en: Tomorrow instead, then.
+      - audio: sige_po_bukas_na_lang
+        audio_text: Sige po, bukas na lang.
+        type: choice
+        prompt: The clerk says 'Kanselado po ngayon, maalon.' Your best reply is...
+        answer: Sige po, bukas na lang.
+        distractors:
+          - Dalawang tiket po.
+          - Nahihilo po ako.
+          - Sa kubyerta po ako.
+  - id: ferries-and-boats-1-review-05
+    title: Boats and the sea - Production
+    xp: 10
+    exercises:
+      - audio: nasa_pantalan_na_ang_bangka
+        type: listen
+        answer_tl: Nasa pantalan na ang bangka
+        extra_words:
+          - barko
+          - alon
+      - audio: malakas_ang_alon
+        audio_text: Malakas ang alon.
+        type: choice
+        prompt: "'Malakas ang alon' means..."
+        answer: The waves are strong
+        distractors:
+          - The wind is calm
+          - The ship is fast
+          - The sea is shallow
+      - type: translate
+        prompt_en: The sea is calm today.
+        answer_tl: Kalmado ang dagat ngayon.
+        extra_words:
+          - maalon
+          - bangka
+          - bukas
+      - type: match
+        pairs:
+          - tl: barko
+            en: ship
+          - tl: bangka
+            en: outrigger boat
+          - tl: pantalan
+            en: pier
+          - tl: alon
+            en: waves
+      - audio: bangka
+        audio_text: Bangka.
+        type: choice
+        prompt: "'Bangka' means..."
+        answer: Outrigger boat
+        distractors:
+          - Ship
+          - Pier
+          - Anchor
+      - audio: pantalan
+        audio_text: Pantalan.
+        type: choice
+        prompt: "'Pantalan' means..."
+        answer: Pier
+        distractors:
+          - Beach
+          - Deck
+          - Ticket booth
+      - type: translate
+        prompt_tl: Malaki ang barko.
+        answer_en: The ship is big.
+        extra_words:
+          - small
+          - boat
+          - pier
+      - type: fill_blank
+        sentence: Nasa ___ na ang bangka.
+        translation: The boat is already at the pier.
+        answer: pantalan
+        options:
+          - pantalan
+          - dagat
+          - barko
+  - id: ferries-and-boats-2-review-05
+    title: Departures and arrivals - Production
+    xp: 10
+    exercises:
+      - audio: naantala_ang_alis_nang_isang_oras
+        audio_text: Naantala ang alis nang isang oras.
+        type: choice
+        prompt: "'Naantala ang alis nang isang oras' means..."
+        answer: The departure is delayed by an hour
+        distractors:
+          - The arrival is early by an hour
+          - The trip lasts one hour
+          - One boat is missing
+      - type: translate
+        prompt_en: When is the next crossing?
+        answer_tl: Kailan ang susunod na biyahe?
+        extra_words:
+          - kanselado
+          - barko
+          - dating
+      - type: match
+        pairs:
+          - tl: alis
+            en: departure
+          - tl: dating
+            en: arrival
+          - tl: kanselado
+            en: cancelled
+          - tl: naantala
+            en: delayed
+      - audio: anong_oras_ang_alis_ng_barko
+        audio_text: Anong oras ang alis ng barko?
+        type: choice
+        prompt: "'Anong oras ang alis ng barko?' means..."
+        answer: What time does the ship leave?
+        distractors:
+          - What time does the ship arrive?
+          - How much is the ship fare?
+          - Where does the ship dock?
+      - type: translate
+        prompt_en: The trip was cancelled.
+        answer_tl: Kanselado ang biyahe.
+        extra_words:
+          - naantala
+          - barko
+          - alis
+      - type: fill_blank
+        sentence: ___ po ang biyahe dahil sa bagyo.
+        translation: The trip is cancelled because of the storm.
+        answer: Kanselado
+        options:
+          - Kanselado
+          - Bukas
+          - Mabilis
+      - type: translate
+        prompt_tl: Alas-otso ang dating sa Batangas.
+        answer_en: The arrival in Batangas is at eight.
+        extra_words:
+          - departure
+          - ticket
+          - nine
+      - audio: kanselado_ang_biyahe
+        type: listen
+        answer_tl: Kanselado ang biyahe
+        extra_words:
+          - naantala
+          - barko
+  - id: ferries-and-boats-3-review-05
+    title: Ferry tickets - Production
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I would like a bunk, please.
+        answer_tl: Kama po sana ang gusto ko.
+        extra_words:
+          - kubyerta
+          - tiket
+          - mura
+      - type: match
+        pairs:
+          - tl: tiket sa barko
+            en: ship ticket
+          - tl: terminal fee
+            en: terminal fee
+          - tl: kubyerta
+            en: deck
+          - tl: kama sa barko
+            en: bunk
+      - audio: may_terminal_fee_po_ba
+        audio_text: May terminal fee po ba?
+        type: choice
+        prompt: "'May terminal fee po ba?' means..."
+        answer: Is there a terminal fee?
+        distractors:
+          - Is the terminal open?
+          - Where is the terminal?
+          - Is the fee refundable?
+      - type: translate
+        prompt_en: Two tickets for the morning trip.
+        answer_tl: Dalawang tiket po sa biyahe ng umaga.
+        extra_words:
+          - gabi
+          - kubyerta
+          - barko
+      - type: fill_blank
+        sentence: Sa ___ po ako, mas mura.
+        translation: I will take the deck, it is cheaper.
+        answer: kubyerta
+        options:
+          - kubyerta
+          - kama
+          - pantalan
+      - type: translate
+        prompt_tl: Kasama na po ba ang terminal fee?
+        answer_en: Is the terminal fee included?
+        extra_words:
+          - ticket
+          - separate
+          - boat
+      - audio: dalawang_tiket_po_sa_umaga
+        type: listen
+        answer_tl: Dalawang tiket po sa umaga
+        extra_words:
+          - gabi
+          - barko
+      - audio: may_bagahe_po_kayo
+        audio_text: May bagahe po kayo?
+        type: choice
+        prompt: The clerk asks 'May bagahe po kayo?' She wants to know...
+        answer: Whether you have luggage
+        distractors:
+          - Whether you are travelling alone
+          - Whether you paid the fee
+          - Whether you booked online
+  - id: ferries-and-boats-4-review-05
+    title: On the water - Production
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: maalon
+            en: rough
+          - tl: nahihilo
+            en: dizzy
+          - tl: salvavida
+            en: life vest
+          - tl: tumawid
+            en: to cross
+      - audio: nahihilo_ako_sa_alon
+        audio_text: Nahihilo ako sa alon.
+        type: choice
+        prompt: "'Nahihilo ako sa alon' means..."
+        answer: The waves are making me dizzy
+        distractors:
+          - The waves are beautiful
+          - I am afraid of the water
+          - I am cold on the deck
+      - type: translate
+        prompt_tl: Isuot mo ang salvavida.
+        answer_en: Put on the life vest.
+        extra_words:
+          - remove
+          - boat
+          - deck
+      - type: fill_blank
+        sentence: ___ po ang dagat ngayon.
+        translation: The sea is rough today.
+        answer: Maalon
+        options:
+          - Maalon
+          - Kalmado
+          - Mababaw
+      - type: translate
+        prompt_en: We will cross to the island.
+        answer_tl: Tatawid tayo sa isla.
+        extra_words:
+          - bangka
+          - maalon
+          - babalik
+      - audio: maalon_po_ang_dagat
+        type: listen
+        answer_tl: Maalon po ang dagat
+        extra_words:
+          - kalmado
+          - bangka
+      - audio: isang_oras_ang_tawid
+        audio_text: Isang oras ang tawid.
+        type: choice
+        prompt: "'Isang oras ang tawid' means..."
+        answer: The crossing takes an hour
+        distractors:
+          - The boat leaves in an hour
+          - The fare is one hundred
+          - One boat is left
+      - type: translate
+        prompt_tl: Huwag kang tumayo sa gilid.
+        answer_en: Do not stand at the edge.
+        extra_words:
+          - sit
+          - front
+          - water

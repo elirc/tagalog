@@ -1,0 +1,404 @@
+# Generated from 076-po-and-opo.yaml. Review pass 4 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: po-and-opo-review-04
+title: Po and opo - Review 4
+section: foundations
+description: "Review po and opo. Recommended interval: one week later."
+tip: Answer from memory before using choices or hints. This mixed retrieval pass changes the exercise order
+  between reviews.
+lessons:
+  - id: po-and-opo-4-review-04
+    title: Kayo and ninyo - Mixed retrieval
+    xp: 10
+    exercises:
+      - audio: kayo_po_ang_mauna
+        type: listen
+        answer_tl: Kayo po ang mauna
+        extra_words:
+          - ako
+          - bukas
+      - type: choice
+        prompt: Why does polite Tagalog use plural pronouns for one person?
+        answer: Plurality signals respect
+        distractors:
+          - It avoids gender
+          - It shows the past tense
+          - It is a Spanish spelling rule
+      - type: fill_blank
+        sentence: Kumain na po ba ___?
+        translation: Have you eaten?
+        answer: kayo
+        options:
+          - kayo
+          - ka
+          - mo
+          - ninyo
+      - type: translate
+        prompt_tl: Kayo po ang mauna.
+        answer_en: You go first.
+        extra_words:
+          - me
+          - later
+          - together
+      - type: translate
+        prompt_en: Where do you live, sir?
+        answer_tl: Saan po kayo nakatira, ginoo?
+        extra_words:
+          - ninyo
+          - bahay
+          - trabaho
+      - audio: ano_po_ang_pangalan_ninyo_polite
+        audio_text: Ano po ang pangalan ninyo?
+        type: choice
+        prompt: The polite version of 'Ano ang pangalan mo?' is...
+        answer: Ano po ang pangalan ninyo?
+        distractors:
+          - Ano po ang pangalan mo?
+          - Ano ang pangalan ninyo ba?
+          - Pangalan po mo ano?
+      - type: match
+        pairs:
+          - tl: kayo
+            en: you politely
+          - tl: ninyo
+            en: your politely
+          - tl: ka
+            en: you casually
+          - tl: mo
+            en: your casually
+      - type: choice
+        prompt: Which pair is consistent?
+        answer: kayo and ninyo
+        distractors:
+          - kayo and mo
+          - ka and ninyo
+          - ka and kayo
+  - id: po-and-opo-5-review-04
+    title: Polite habits - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Pasensya na po' is used when..."
+        answer: You are apologizing
+        distractors:
+          - You are thanking
+          - You are greeting
+          - You are leaving
+      - audio: walang_anuman_po
+        type: listen
+        answer_tl: Walang anuman po
+        extra_words:
+          - salamat
+          - mano
+      - type: choice
+        prompt: After someone says 'Salamat po', you reply...
+        answer: Walang anuman po
+        distractors:
+          - Mano po
+          - Tabi po
+          - Paalam po
+      - type: fill_blank
+        sentence: ___ po, Lolo.
+        translation: May I have your blessing, Grandpa.
+        answer: Mano
+        options:
+          - Mano
+          - Tabi
+          - Sige
+          - Paalam
+      - type: translate
+        prompt_tl: Walang anuman po.
+        answer_en: You are welcome.
+        extra_words:
+          - sorry
+          - please
+          - goodbye
+      - type: translate
+        prompt_en: Excuse me, coming through.
+        answer_tl: Tabi po.
+        extra_words:
+          - salamat
+          - paalam
+          - sige
+      - audio: mano_po
+        audio_text: Mano po.
+        type: choice
+        prompt: "'Mano po' is said when..."
+        answer: Greeting an elder with a hand blessing
+        distractors:
+          - Passing behind someone
+          - Apologizing for a mistake
+          - Entering a shop
+      - type: match
+        pairs:
+          - tl: Mano po.
+            en: May I take your hand in blessing.
+          - tl: Tabi po.
+            en: Excuse me, coming through.
+          - tl: Pasensya na po.
+            en: My apologies.
+          - tl: Walang anuman po.
+            en: You are welcome.
+  - id: po-and-opo-6-review-04
+    title: Choosing your register - Mixed retrieval
+    xp: 10
+    exercises:
+      - audio: magandang_umaga_po_lola
+        audio_text: Magandang umaga po, Lola.
+        type: choice
+        prompt: Speaking to your grandmother, the right greeting is...
+        answer: Magandang umaga po, Lola
+        distractors:
+          - Magandang umaga, Lola
+          - Umaga na, Lola
+          - Uy Lola gising ka na
+      - type: translate
+        prompt_en: Thank you very much, Grandma.
+        answer_tl: Maraming salamat po, Lola.
+        extra_words:
+          - paalam
+          - opo
+          - bukas
+      - audio: opo_sasama_po_ako
+        type: listen
+        answer_tl: Opo, sasama po ako
+        extra_words:
+          - hindi
+          - bukas
+      - type: choice
+        prompt: Which reply mixes registers awkwardly?
+        answer: Opo, alam mo naman
+        distractors:
+          - Opo, alam po ninyo naman
+          - Oo, alam mo naman
+          - Hindi po, hindi ko alam
+      - type: fill_blank
+        sentence: ___ po, hindi ko po alam ang sagot.
+        translation: Sorry, I do not know the answer.
+        answer: Pasensya
+        options:
+          - Pasensya
+          - Salamat
+          - Paalam
+          - Kumusta
+      - type: translate
+        prompt_tl: Opo, sasama po ako sa inyo.
+        answer_en: Yes, I will come with you.
+        extra_words:
+          - no
+          - stay
+          - later
+      - type: translate
+        prompt_en: No thank you, I am full.
+        answer_tl: Hindi na po, busog pa ako.
+        extra_words:
+          - opo
+          - gutom
+          - salamat
+      - type: match
+        pairs:
+          - tl: Opo, kakain na po ako.
+            en: Yes, I will eat now.
+          - tl: Hindi po, salamat.
+            en: No, thank you.
+          - tl: Sige po, sasama ako.
+            en: All right, I will come along.
+          - tl: Pasensya na po, hindi ko alam.
+            en: Sorry, I do not know.
+  - id: po-and-opo-1-review-04
+    title: Yes and no politely - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Opo, tapos na po ako.
+        answer_en: Yes, I am done.
+        extra_words:
+          - no
+          - later
+          - ready
+      - audio: hindi_po
+        audio_text: Hindi po.
+        type: choice
+        prompt: The polite form of 'Hindi' is...
+        answer: Hindi po
+        distractors:
+          - Opo
+          - Hindi ho ba
+          - Wala po
+      - audio: opo
+        audio_text: Opo.
+        type: choice
+        prompt: A child answering a grandparent's question says...
+        answer: Opo
+        distractors:
+          - Oo
+          - Hindi
+          - Ha
+      - type: match
+        pairs:
+          - tl: opo
+            en: yes politely
+          - tl: hindi po
+            en: no politely
+          - tl: oo
+            en: yes casually
+          - tl: hindi
+            en: no casually
+      - type: translate
+        prompt_en: No, I have not eaten yet.
+        answer_tl: Hindi po, hindi pa ako kumakain.
+        extra_words:
+          - opo
+          - bukas
+          - tapos
+      - type: choice
+        prompt: Which is wrong when answering a stranger politely?
+        answer: Oo
+        distractors:
+          - Opo
+          - Hindi po
+          - Sige po
+      - audio: opo_tapos_na_po_ako
+        type: listen
+        answer_tl: Opo, tapos na po ako
+        extra_words:
+          - hindi
+          - bukas
+      - type: fill_blank
+        sentence: ___, kumain na po ako.
+        translation: Yes, I have eaten.
+        answer: Opo
+        options:
+          - Opo
+          - Oo
+          - Hindi
+  - id: po-and-opo-2-review-04
+    title: Where po goes - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Magandang gabi ___ sa inyo.
+        translation: Good evening to you.
+        answer: po
+        options:
+          - po
+          - ba
+          - na
+          - pa
+      - type: translate
+        prompt_tl: Sige po, mauna na kayo.
+        answer_en: All right, you go ahead.
+        extra_words:
+          - wait
+          - later
+          - thanks
+      - type: translate
+        prompt_en: Thank you very much.
+        answer_tl: Maraming salamat po.
+        extra_words:
+          - paalam
+          - sige
+          - opo
+      - audio: hindi_po_ako_taga_rito
+        audio_text: Hindi po ako taga-rito.
+        type: choice
+        prompt: Which sentence places 'po' correctly?
+        answer: Hindi po ako taga-rito
+        distractors:
+          - Hindi ako po taga-rito
+          - Hindi ako taga-rito po ba
+          - Po hindi ako taga-rito
+      - type: match
+        pairs:
+          - tl: Salamat po.
+            en: Thank you.
+          - tl: Sige po.
+            en: All right.
+          - tl: Paalam po.
+            en: Goodbye.
+          - tl: Pasensya na po.
+            en: Sorry about that.
+      - type: choice
+        prompt: "'Ho' compared with 'po' is..."
+        answer: Softer and more casual
+        distractors:
+          - More formal
+          - Only for children
+          - Only in writing
+      - audio: maraming_salamat_po_sa_inyo
+        type: listen
+        answer_tl: Maraming salamat po sa inyo
+        extra_words:
+          - paalam
+          - sige
+      - type: choice
+        prompt: "'Po' usually comes..."
+        answer: After the first word or phrase
+        distractors:
+          - Only at the end
+          - Only at the start
+          - Only after verbs
+  - id: po-and-opo-3-review-04
+    title: Who gets po - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: Dropping 'po' with an elder usually sounds...
+        answer: Rude or too familiar
+        distractors:
+          - Warm and friendly
+          - More educated
+          - Perfectly neutral
+      - type: fill_blank
+        sentence: Kumusta ___ kayo, Lola?
+        translation: How are you, Grandma?
+        answer: po
+        options:
+          - po
+          - ba
+          - na
+          - pa
+      - type: translate
+        prompt_en: Good evening, ma'am.
+        answer_tl: Magandang gabi po, ginang.
+        extra_words:
+          - umaga
+          - ginoo
+          - salamat
+      - type: translate
+        prompt_tl: Hindi po ako gagalaw dito.
+        answer_en: I will not move from here.
+        extra_words:
+          - yes
+          - later
+          - there
+      - type: choice
+        prompt: You should use 'po' with...
+        answer: An older stranger
+        distractors:
+          - A younger sibling
+          - A close friend
+          - A classmate your age
+      - type: match
+        pairs:
+          - tl: matanda
+            en: an older person
+          - tl: guro
+            en: a teacher
+          - tl: kaklase
+            en: a classmate
+          - tl: kaibigan
+            en: a friend
+      - type: choice
+        prompt: With your own younger brother you would say...
+        answer: Oo, sige
+        distractors:
+          - Opo po
+          - Opo ginoo
+          - Hindi po ako
+      - audio: kumusta_po_kayo_lola
+        type: listen
+        answer_tl: Kumusta po kayo Lola
+        extra_words:
+          - salamat
+          - opo

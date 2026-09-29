@@ -1,0 +1,256 @@
+id: how-you-feel
+title: How you feel
+section: foundations
+description: Say how you feel, from happy and tired to hungry and worried, and ask others the same.
+tip: >-
+  Many feelings are plain adjectives with no verb: "Masaya ako." = I am happy,
+  "Pagod ako." = I am tired. Body states often take "na" for a change: "Gutom na
+  ako." = I am hungry now. A few use verb forms: "Nauuhaw ako." = I am thirsty,
+  "Inaantok ako." = I am sleepy.
+lessons:
+  - id: how-you-feel-1
+    title: Happy and sad
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: masaya, en: happy }
+          - { tl: malungkot, en: sad }
+          - { tl: ayos lang, en: fine }
+          - { tl: problema, en: problem }
+      - type: choice
+        prompt: "'Masaya ako ngayon' means..."
+        answer: I am happy today
+        distractors: [I am sad today, I am busy today, I was happy before]
+        audio: masaya_ako_ngayon
+        audio_text: Masaya ako ngayon.
+      - type: translate
+        prompt_tl: Malungkot siya kanina.
+        answer_en: She was sad earlier.
+        extra_words: [happy, tomorrow, tired]
+      - type: translate
+        prompt_en: I am happy because you are here.
+        answer_tl: Masaya ako dahil nandito ka.
+        extra_words: [malungkot, bukas, siya]
+      - type: fill_blank
+        sentence: "Bakit ka ___? May problema ba?"
+        translation: "Why are you sad? Is there a problem?"
+        answer: malungkot
+        options: [malungkot, masaya, gutom]
+      - type: listen
+        audio: masaya_kami_sa_bahay
+        answer_tl: Masaya kami sa bahay
+        extra_words: [malungkot, sila]
+      - type: choice
+        prompt: "Someone asks 'Kumusta ka?' and you feel fine. You say..."
+        answer: "Ayos lang ako"
+        distractors: ["Wala akong oras", "Nandito lang ako", "Sino ka ba?"]
+      - type: choice
+        prompt: "'Malungkot' means..."
+        answer: Sad
+        distractors: [Happy, Angry, Tired]
+  - id: how-you-feel-2
+    title: Tired and sleepy
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: pagod, en: tired }
+          - { tl: inaantok, en: sleepy }
+          - { tl: magpahinga, en: to rest }
+          - { tl: puyat, en: short on sleep }
+      - type: choice
+        prompt: "'Pagod ako sa trabaho' means..."
+        answer: I am tired from work
+        distractors: [I am late for work, I am busy at work, I am happy at work]
+        audio: pagod_ako_sa_trabaho
+        audio_text: Pagod ako sa trabaho.
+      - type: translate
+        prompt_tl: Inaantok ako tuwing hapon.
+        answer_en: I get sleepy every afternoon.
+        extra_words: [hungry, morning, sometimes]
+      - type: translate
+        prompt_en: I want to rest now.
+        answer_tl: Gusto ko nang magpahinga.
+        extra_words: [matulog, bukas, siya]
+      - type: fill_blank
+        sentence: "___ ako kagabi kaya inaantok ako ngayon."
+        translation: "I did not get enough sleep last night, so I am sleepy now."
+        answer: Puyat
+        options: [Puyat, Busog, Masaya]
+      - type: listen
+        audio: pagod_na_pagod_ako_ngayon
+        answer_tl: Pagod na pagod ako ngayon
+        extra_words: [masaya, siya]
+      - type: choice
+        prompt: "'Magpahinga' means..."
+        answer: To rest
+        distractors: [To sleep, To work, To wake up]
+      - type: choice
+        prompt: "Which word fits someone who slept very little?"
+        answer: puyat
+        distractors: [busog, masaya, mabait]
+  - id: how-you-feel-3
+    title: Hungry and thirsty
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: gutom, en: hungry }
+          - { tl: uhaw, en: thirsty }
+          - { tl: busog, en: full }
+          - { tl: tubig, en: water }
+      - type: choice
+        prompt: "'Gutom na ako' means..."
+        answer: I am hungry now
+        distractors: [I am full now, I am thirsty now, I was hungry then]
+        audio: gutom_na_ako
+        audio_text: Gutom na ako.
+      - type: translate
+        prompt_tl: Nauuhaw ako, may tubig ka ba?
+        answer_en: I am thirsty, do you have water?
+        extra_words: [hungry, food, hot]
+      - type: translate
+        prompt_en: I am full, thank you.
+        answer_tl: Busog na ako, salamat.
+        extra_words: [gutom, po, uhaw]
+      - type: fill_blank
+        sentence: "___ na ako kaya kakain na ako."
+        translation: "I am hungry now, so I will eat."
+        answer: Gutom
+        options: [Gutom, Busog, Pagod]
+      - type: listen
+        audio: nauuhaw_ako_ngayon
+        answer_tl: Nauuhaw ako ngayon
+        extra_words: [gutom, siya]
+      - type: choice
+        prompt: "After a big meal you say..."
+        answer: "Busog na ako"
+        distractors: ["Gutom na ako", "Uhaw na ako", "Pagod na ako"]
+      - type: choice
+        prompt: "'Uhaw' means..."
+        answer: Thirsty
+        distractors: [Hungry, Full, Sleepy]
+  - id: how-you-feel-4
+    title: Worried and afraid
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: natatakot, en: afraid }
+          - { tl: kinakabahan, en: nervous }
+          - { tl: nag-aalala, en: worried }
+          - { tl: dilim, en: darkness }
+      - type: choice
+        prompt: "'Kinakabahan ako ngayon' means..."
+        answer: I am nervous now
+        distractors: [I am afraid now, I am angry now, I am tired now]
+        audio: kinakabahan_ako_ngayon
+        audio_text: Kinakabahan ako ngayon.
+      - type: translate
+        prompt_tl: Natatakot ako sa dilim.
+        answer_en: I am afraid of the dark.
+        extra_words: [worried, noise, night]
+      - type: translate
+        prompt_en: Do not be afraid, I am here.
+        answer_tl: Huwag kang matakot, nandito ako.
+        extra_words: [malungkot, siya, bukas]
+      - type: fill_blank
+        sentence: "___ ako sa aso nila."
+        translation: "I am afraid of their dog."
+        answer: Natatakot
+        options: [Natatakot, Nagugutom, Nagagalit]
+      - type: listen
+        audio: huwag_kang_kabahan
+        answer_tl: Huwag kang kabahan
+        extra_words: [matulog, ako]
+      - type: choice
+        prompt: "'Nag-aalala ako sa kanya' means..."
+        answer: I am worried about him
+        distractors: [I am angry at him, I am waiting for him, I am talking about him]
+      - type: choice
+        prompt: "'Kinakabahan' means..."
+        answer: Nervous
+        distractors: [Excited, Bored, Angry]
+  - id: how-you-feel-5
+    title: Angry and annoyed
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: galit, en: angry }
+          - { tl: inis, en: annoyance }
+          - { tl: "Pasensya na.", en: "Sorry about that." }
+          - { tl: "Wala iyon.", en: "It is nothing." }
+      - type: choice
+        prompt: "'Galit siya sa akin' means..."
+        answer: He is angry at me
+        distractors: [He is angry at you, He is worried about me, He is laughing at me]
+        audio: galit_siya_sa_akin
+        audio_text: Galit siya sa akin.
+      - type: translate
+        prompt_tl: Nainis ako sa traffic kanina.
+        answer_en: I got annoyed at the traffic earlier.
+        extra_words: [happy, tomorrow, noise]
+      - type: translate
+        prompt_en: Do not be angry, it was my mistake.
+        answer_tl: Huwag kang magalit, kasalanan ko.
+        extra_words: [matakot, iyo, pasensya]
+      - type: fill_blank
+        sentence: "___ na, hindi ko sinasadya."
+        translation: "Sorry, I did not mean it."
+        answer: Pasensya
+        options: [Pasensya, Salamat, Paalam]
+      - type: listen
+        audio: galit_ang_kapatid_ko
+        answer_tl: Galit ang kapatid ko
+        extra_words: [masaya, ako]
+      - type: choice
+        prompt: "Someone apologizes to you and you accept. You say..."
+        answer: "Ayos lang, wala iyon"
+        distractors: ["Galit pa rin ako", "Hindi kita kilala", "Huwag kang magalit"]
+      - type: choice
+        prompt: "'Inis' is..."
+        answer: A mild annoyance
+        distractors: [A strong fear, A deep sadness, A great joy]
+  - id: how-you-feel-6
+    title: Asking how someone feels
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Kumusta ka na?", en: "How have you been?" }
+          - { tl: "Ayos ka lang ba?", en: "Are you okay?" }
+          - { tl: "Bakit ka malungkot?", en: "Why are you sad?" }
+          - { tl: "Anong nararamdaman mo?", en: "How do you feel?" }
+      - type: choice
+        prompt: "'Ayos ka lang ba?' asks..."
+        answer: Are you okay?
+        distractors: [Are you ready?, Are you coming?, Are you alone?]
+        audio: ayos_ka_lang_ba
+        audio_text: Ayos ka lang ba?
+      - type: translate
+        prompt_tl: Mukhang pagod ka ngayon.
+        answer_en: You look tired today.
+        extra_words: [happy, yesterday, sick]
+      - type: translate
+        prompt_en: I feel good today.
+        answer_tl: Maganda ang pakiramdam ko ngayon.
+        extra_words: [masama, bukas, siya]
+      - type: fill_blank
+        sentence: "___ ang pakiramdam ko kaya hindi ako pumasok."
+        translation: "I do not feel well, so I did not go to work."
+        answer: Masama
+        options: [Masama, Maganda, Mabait]
+      - type: listen
+        audio: kumusta_ang_pakiramdam_mo
+        answer_tl: Kumusta ang pakiramdam mo
+        extra_words: [saan, trabaho]
+      - type: choice
+        prompt: "A friend looks sad. You ask..."
+        answer: "Ayos ka lang ba?"
+        distractors: ["Saan ka pupunta?", "Ano ang trabaho mo?", "Ilan ang anak mo?"]
+      - type: choice
+        prompt: "'Nararamdaman' is about..."
+        answer: What you feel
+        distractors: [What you think, What you say, What you hear]

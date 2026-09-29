@@ -1,0 +1,278 @@
+id: in-laws
+title: In-laws
+section: people-and-work
+description: Name the in-laws, meet your spouse's family, and get along under one roof.
+tip: >-
+  In-law terms are specific: "biyenan" is a parent-in-law, "manugang" a
+  son- or daughter-in-law, "bayaw" a brother-in-law, "hipag" a sister-in-law,
+  and "balae" the other parents when your child marries. Add "lalaki" or
+  "babae" when the sex matters: "biyenan kong babae". Fitting in with them is
+  "makisama": "Marunong siyang makisama."
+lessons:
+  - id: in-laws-1
+    title: Who is who
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: biyenan, en: parent-in-law }
+          - { tl: manugang, en: child-in-law }
+          - { tl: bayaw, en: brother-in-law }
+          - { tl: hipag, en: sister-in-law }
+      - type: choice
+        prompt: "'Biyenan kong babae si Aling Rosa' means..."
+        answer: Aling Rosa is my mother-in-law
+        distractors: [Aling Rosa is my sister-in-law, Aling Rosa is my older cousin, Aling Rosa is my godmother]
+        audio: biyenan_kong_babae_si_aling_rosa
+        audio_text: Biyenan kong babae si Aling Rosa.
+      - type: translate
+        prompt_tl: Dalawa ang hipag ko.
+        answer_en: I have two sisters-in-law.
+        extra_words: [three, cousins, brothers-in-law]
+      - type: fill_blank
+        sentence: "___ ko ang nanay ng asawa ko."
+        translation: "The mother of my spouse is my mother-in-law."
+        answer: Biyenan
+        options: [Biyenan, Manugang, Hipag]
+      - type: listen
+        audio: manugang_nila_ako
+        answer_tl: Manugang nila ako
+        extra_words: [kapatid, bukas]
+      - type: choice
+        prompt: "Which introduces your father-in-law?"
+        answer: "Siya po ang biyenan kong lalaki"
+        distractors: ["Siya po ang bayaw kong bunso", "Siya po ang kaibigan kong matanda", "Siya po ang kapitbahay kong bago"]
+        audio: siya_po_ang_biyenan_kong_lalaki
+        audio_text: Siya po ang biyenan kong lalaki.
+      - type: translate
+        prompt_en: My brother-in-law works abroad.
+        answer_tl: Nagtatrabaho sa ibang bansa ang bayaw ko.
+        extra_words: [hipag, dito, bukas]
+      - type: choice
+        prompt: "Who are your 'balae'?"
+        answer: the parents of your child's spouse
+        distractors: [the parents of your own spouse, the spouse of your own sibling, the parents of your godchild]
+        hint: Two sets of parents become balae when their children marry.
+  - id: in-laws-2
+    title: Meeting the family
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: ipakilala, en: to introduce }
+          - { tl: kabado, en: nervous }
+          - { tl: pasalubong, en: a gift you bring }
+          - { tl: mabait, en: kind }
+      - type: choice
+        prompt: "'Ipinakilala ako ng asawa ko sa pamilya niya' means..."
+        answer: My spouse introduced me to their family
+        distractors: [My spouse brought me to their family home, My spouse told me about their whole family, My spouse invited my family to dinner]
+        audio: ipinakilala_ako_ng_asawa_ko_sa_pamilya_niya
+        audio_text: Ipinakilala ako ng asawa ko sa pamilya niya.
+      - type: translate
+        prompt_tl: Kabado ako bago kami dumating sa bahay nila.
+        answer_en: I was nervous before we arrived at their house.
+        extra_words: [happy, left, tomorrow]
+      - type: fill_blank
+        sentence: "Nagdala kami ng ___ para sa biyenan ko."
+        translation: "We brought a gift for my parents-in-law."
+        answer: pasalubong
+        options: [pasalubong, pahinga, panahon]
+      - type: listen
+        audio: mabait_naman_sila_sa_akin
+        answer_tl: Mabait naman sila sa akin
+        extra_words: [masungit, bukas]
+      - type: choice
+        prompt: "Which is the polite thing to say on a first visit?"
+        answer: "Magandang gabi po, ako po si Ben"
+        distractors: ["Gutom na po ako, kailan tayo kakain", "Ang liit po ng bahay ninyo dito", "Aalis na po ako, ayaw ko dito"]
+        audio: magandang_gabi_po_ako_po_si_ben
+        audio_text: Magandang gabi po, ako po si Ben.
+      - type: translate
+        prompt_en: They asked where I work.
+        answer_tl: Tinanong nila kung saan ako nagtatrabaho.
+        extra_words: [kailan, bukas, siya]
+      - type: choice
+        prompt: "'Nagmano ako sa kanila' means..."
+        answer: I took their hand to my forehead
+        distractors: [I shook their hand in greeting, I kissed them on the cheek, I waved at them from the door]
+        audio: nagmano_ako_sa_kanila
+        audio_text: Nagmano ako sa kanila.
+  - id: in-laws-3
+    title: Under one roof
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: gawaing bahay, en: housework }
+          - { tl: kuwarto, en: room }
+          - { tl: ambag, en: contribution }
+          - { tl: masikip, en: cramped }
+      - type: choice
+        prompt: "'Sa biyenan ko kami nakatira ngayon' means..."
+        answer: "We live at my in-laws' house now"
+        distractors: ["We lived at my in-laws' house before", "We visit my in-laws' house often", "We built a house near my in-laws"]
+        audio: sa_biyenan_ko_kami_nakatira_ngayon
+        audio_text: Sa biyenan ko kami nakatira ngayon.
+      - type: translate
+        prompt_tl: Tumutulong ako sa gawaing bahay tuwing Sabado.
+        answer_en: I help with the housework every Saturday.
+        extra_words: [cook, Sunday, yesterday]
+      - type: fill_blank
+        sentence: "Nag-aambag kami sa ___ tuwing buwan."
+        translation: "We chip in for the electricity every month."
+        answer: kuryente
+        options: [kuryente, kusina, kuwarto]
+      - type: listen
+        audio: may_sarili_kaming_kuwarto_sa_itaas
+        answer_tl: May sarili kaming kuwarto sa itaas
+        extra_words: [maliit, bukas]
+      - type: choice
+        prompt: "Which offers to do a chore?"
+        answer: "Ako na po ang maghuhugas ng pinggan"
+        distractors: ["Kayo na po ang maghugas ng pinggan", "Ayaw ko pong maghugas ng pinggan", "Mamaya na po ang hugas ng pinggan"]
+        audio: ako_na_po_ang_maghuhugas_ng_pinggan
+        audio_text: Ako na po ang maghuhugas ng pinggan.
+      - type: translate
+        prompt_en: The house is cramped but we are fine.
+        answer_tl: Masikip ang bahay pero ayos lang kami.
+        extra_words: [malaki, bukas, sila]
+      - type: choice
+        prompt: "'Nagluluto si Aling Rosa araw-araw' means..."
+        answer: Aling Rosa cooks every day
+        distractors: [Aling Rosa cleans every day, Aling Rosa cooked last night, Aling Rosa eats with us daily]
+        audio: nagluluto_si_aling_rosa_araw_araw
+        audio_text: Nagluluto si Aling Rosa araw-araw.
+  - id: in-laws-4
+    title: Getting along
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: makisama, en: to get along }
+          - { tl: patakaran, en: rule }
+          - { tl: makialam, en: to meddle }
+          - { tl: ituring, en: to regard as }
+      - type: choice
+        prompt: "'Marunong siyang makisama sa biyenan niya' means..."
+        answer: He knows how to get along with his in-laws
+        distractors: [He rarely speaks with his own in-laws, He often argues with his own in-laws, He lives far away from his own in-laws]
+        audio: marunong_siyang_makisama_sa_biyenan_niya
+        audio_text: Marunong siyang makisama sa biyenan niya.
+      - type: translate
+        prompt_tl: Sinusunod ko ang mga patakaran sa bahay nila.
+        answer_en: I follow the rules in their house.
+        extra_words: [change, office, tomorrow]
+      - type: fill_blank
+        sentence: "Hindi ako ___ sa usapan ng biyenan ko."
+        translation: "I do not meddle in my in-laws' conversation."
+        answer: nakikialam
+        options: [nakikialam, nagluluto, naliligo]
+      - type: listen
+        audio: itinuturing_nila_akong_tunay_na_anak
+        answer_tl: Itinuturing nila akong tunay na anak
+        extra_words: [kaibigan, bukas]
+      - type: choice
+        prompt: "Which thanks your in-laws warmly?"
+        answer: "Salamat po sa lahat ng tulong ninyo sa amin"
+        distractors: ["Wala po kaming natanggap na tulong sa inyo", "Huwag na po kayong tumulong sa amin ulit", "Kayo po ang dapat magpasalamat sa amin"]
+        audio: salamat_po_sa_lahat_ng_tulong_ninyo_sa_amin
+        audio_text: Salamat po sa lahat ng tulong ninyo sa amin.
+      - type: translate
+        prompt_en: I respect their ways.
+        answer_tl: Iginagalang ko ang mga paraan nila.
+        extra_words: [pera, bukas, siya]
+      - type: choice
+        prompt: "'Nakisama siya sa pamilya ng asawa niya' means..."
+        answer: She fit in with her spouse's family
+        distractors: [She moved in with her spouse's family, She argued with her spouse's family, She was raised by her spouse's family]
+        audio: nakisama_siya_sa_pamilya_ng_asawa_niya
+        audio_text: Nakisama siya sa pamilya ng asawa niya.
+  - id: in-laws-5
+    title: When you disagree
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: magkaiba, en: different from each other }
+          - { tl: opinyon, en: opinion }
+          - { tl: magtampo, en: to take offense quietly }
+          - { tl: magpaliwanag, en: to explain oneself }
+      - type: choice
+        prompt: "'Iba ang paraan nila sa pagpapalaki ng bata' means..."
+        answer: Their way of raising a child is different
+        distractors: [Their way of teaching a child is strict, Their way of feeding a child is simple, Their way of praising a child is quiet]
+        audio: iba_ang_paraan_nila_sa_pagpapalaki_ng_bata
+        audio_text: Iba ang paraan nila sa pagpapalaki ng bata.
+      - type: translate
+        prompt_tl: Magkaiba ang opinyon namin pero hindi kami nag-aaway.
+        answer_en: Our opinions are different but we do not fight.
+        extra_words: [same, always, tomorrow]
+      - type: fill_blank
+        sentence: "___ si Aling Rosa nang hindi kami dumalo."
+        translation: "Aling Rosa took offense when we did not attend."
+        answer: Nagtampo
+        options: [Nagtampo, Natulog, Nagluto]
+      - type: listen
+        audio: kinakausap_ko_muna_ang_asawa_ko
+        answer_tl: Kinakausap ko muna ang asawa ko
+        extra_words: [anak, bukas]
+      - type: choice
+        prompt: "Which apologizes without blaming anyone?"
+        answer: "Pasensiya na po kung may nasabi akong mali"
+        distractors: ["Kasalanan po ninyo kung bakit tayo nag-away", "Wala po akong ginawang mali sa inyo", "Kayo po ang nagsimula ng away kanina"]
+        audio: pasensiya_na_po_kung_may_nasabi_akong_mali
+        audio_text: Pasensiya na po kung may nasabi akong mali.
+      - type: translate
+        prompt_en: Let us talk about this calmly.
+        answer_tl: Pag-usapan natin ito nang mahinahon.
+        extra_words: [bukas, galit, sila]
+      - type: choice
+        prompt: "Your father-in-law says 'Huwag na nating pag-awayan ito.' He means..."
+        answer: Let us not fight over this anymore
+        distractors: [Let us not talk about this again, Let us not decide on this today, Let us not tell the others about this]
+        audio: huwag_na_nating_pag_awayan_ito
+        audio_text: Huwag na nating pag-awayan ito.
+  - id: in-laws-6
+    title: Family occasions
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Dumadalo kami sa mga handaan ng pamilya niya' means..."
+        answer: "We attend his family's parties"
+        distractors: ["We host the parties of his family", "We skip most parties of his family", "We pay for the parties of his family"]
+        audio: dumadalo_kami_sa_mga_handaan_ng_pamilya_niya
+        audio_text: Dumadalo kami sa mga handaan ng pamilya niya.
+      - type: translate
+        prompt_tl: Nagluto si Aling Rosa ng adobo para sa amin.
+        answer_en: Aling Rosa cooked adobo for us.
+        extra_words: [bought, them, tomorrow]
+      - type: match
+        pairs:
+          - { tl: handaan, en: a feast at home }
+          - { tl: regalo, en: gift }
+          - { tl: magsalo, en: to share a meal }
+          - { tl: kaarawan, en: birthday }
+      - type: fill_blank
+        sentence: "Sabay-sabay kaming kumakain tuwing ___."
+        translation: "We eat together every Christmas."
+        answer: Pasko
+        options: [Pasko, Lunes, gabi]
+      - type: listen
+        audio: nagbibigay_ako_ng_regalo_tuwing_kaarawan_niya
+        answer_tl: Nagbibigay ako ng regalo tuwing kaarawan niya
+        extra_words: [pagkain, bukas]
+      - type: choice
+        prompt: "Which invites your in-laws to your house?"
+        answer: "Sa bahay naman po kayo kumain sa Linggo"
+        distractors: ["Sa bahay po ninyo na lang kami kakain", "Hindi po kami makakadalo sa Linggo", "Wala po kaming handa para sa Linggo"]
+        audio: sa_bahay_naman_po_kayo_kumain_sa_linggo
+        audio_text: Sa bahay naman po kayo kumain sa Linggo.
+      - type: translate
+        prompt_en: We are one family now.
+        answer_tl: Isang pamilya na kami ngayon.
+        extra_words: [bukas, malayo, sila]
+      - type: translate
+        prompt_tl: Taon-taon kaming nagkikita sa bahay nila.
+        answer_en: We see each other at their house every year.
+        extra_words: [never, office, tomorrow]

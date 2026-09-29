@@ -1,0 +1,407 @@
+# Generated from 210-tricycle-and-habal.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: tricycle-and-habal-review-01
+title: Tricycles and habal-habal - Review 1
+section: out-and-about
+description: "Review tricycles and habal-habal. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: tricycle-and-habal-1-review-01
+    title: Tricycle words - Recognition
+    xp: 10
+    exercises:
+      - audio: traysikel
+        audio_text: Traysikel.
+        type: choice
+        prompt: "'Traysikel' means..."
+        answer: Tricycle
+        distractors:
+          - Bicycle
+          - Motorbike
+          - Pedicab
+      - audio: special_po
+        audio_text: Special po.
+        type: choice
+        prompt: "'Special' on a tricycle means..."
+        answer: The whole ride is yours alone
+        distractors:
+          - The fare is discounted
+          - The driver is licensed
+          - The route is longer
+      - type: translate
+        prompt_tl: Magkano po ang special?
+        answer_en: How much is a private trip?
+        extra_words:
+          - shared
+          - discount
+          - driver
+      - type: fill_blank
+        sentence: Pwede po bang ___ ?
+        translation: Can I get a discount?
+        answer: tawad
+        options:
+          - tawad
+          - special
+          - sakay
+      - audio: magkano_po_ang_special
+        type: listen
+        answer_tl: Magkano po ang special
+        extra_words:
+          - tawad
+          - traysikel
+      - audio: sidecar
+        audio_text: Sidecar.
+        type: choice
+        prompt: "'Sidecar' is the part where..."
+        answer: The passengers sit
+        distractors:
+          - The engine is
+          - The driver sits
+          - The fare box is
+      - type: translate
+        prompt_en: Three of us will ride.
+        answer_tl: Tatlo po kaming sasakay.
+        extra_words:
+          - dalawa
+          - tawad
+          - special
+      - type: match
+        pairs:
+          - tl: traysikel
+            en: tricycle
+          - tl: sidecar
+            en: sidecar
+          - tl: special
+            en: private trip
+          - tl: tawad
+            en: discount
+  - id: tricycle-and-habal-2-review-01
+    title: Agreeing on the fare - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Fifty pesos is too expensive.
+        answer_tl: Sobrang mahal po ang singkuwenta.
+        extra_words:
+          - mura
+          - tawad
+          - traysikel
+      - type: fill_blank
+        sentence: ___ na po, apatnapu na lang.
+        translation: Come on, please, just forty.
+        answer: Sige
+        options:
+          - Sige
+          - Mahal
+          - Wala
+      - type: translate
+        prompt_tl: Beinte lang po ang pamasahe dito.
+        answer_en: The fare here is only twenty.
+        extra_words:
+          - thirty
+          - expensive
+          - driver
+      - audio: mahal_naman_po
+        type: listen
+        answer_tl: Mahal naman po
+        extra_words:
+          - mura
+          - tawad
+      - audio: wala_pong_tawad
+        audio_text: Wala pong tawad.
+        type: choice
+        prompt: The driver says 'Wala pong tawad.' He means...
+        answer: There is no discount
+        distractors:
+          - There is no change
+          - There is no seat
+          - There is no route
+      - type: translate
+        prompt_en: All right, that is the price.
+        answer_tl: Sige po, iyan na ang presyo.
+        extra_words:
+          - tawad
+          - mahal
+          - sakay
+      - type: match
+        pairs:
+          - tl: mahal
+            en: expensive
+          - tl: mura
+            en: cheap
+          - tl: sige na po
+            en: come on, please
+          - tl: presyo
+            en: price
+      - audio: mahal_naman_po
+        audio_text: Mahal naman po.
+        type: choice
+        prompt: "'Mahal naman po' means..."
+        answer: That is expensive
+        distractors:
+          - That is cheap
+          - That is fine
+          - That is far
+  - id: tricycle-and-habal-3-review-01
+    title: Short hops - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ ninyo po ako mamaya.
+        translation: Come back for me later.
+        answer: Babalikan
+        options:
+          - Babalikan
+          - Iiwan
+          - Ihahatid
+      - type: translate
+        prompt_tl: Teka lang po, bibili lang ako.
+        answer_en: Wait a moment, I will just buy something.
+        extra_words:
+          - leave
+          - later
+          - tricycle
+      - audio: teka_lang_po
+        type: listen
+        answer_tl: Teka lang po
+        extra_words:
+          - sige
+          - sunduin
+      - type: choice
+        prompt: You want the driver to wait outside. You say...
+        answer: Hintayin niyo po ako sa labas.
+        distractors:
+          - Ihatid niyo po ako sa labas.
+          - Wala pong tawad.
+          - Special po ba ito?
+      - type: translate
+        prompt_en: Drop me off at the corner store.
+        answer_tl: Sa tindahan po sa kanto ako ihatid.
+        extra_words:
+          - palengke
+          - sunduin
+          - tawad
+      - type: match
+        pairs:
+          - tl: ihatid
+            en: to drop off
+          - tl: sunduin
+            en: to fetch
+          - tl: babalikan
+            en: to come back for
+          - tl: teka
+            en: wait
+      - audio: ihatid_mo_po_ako_sa_palengke
+        audio_text: Ihatid mo po ako sa palengke.
+        type: choice
+        prompt: "'Ihatid mo po ako sa palengke' means..."
+        answer: Please drop me off at the market
+        distractors:
+          - Pick me up at the market
+          - Wait for me at the market
+          - The market is closed
+      - type: translate
+        prompt_en: Can you fetch me later at four?
+        answer_tl: Pwede po ba akong sunduin mamayang alas-kuwatro?
+        extra_words:
+          - ihatid
+          - traysikel
+          - tawad
+  - id: tricycle-and-habal-4-review-01
+    title: The habal-habal - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: The road up the mountain is rough.
+        answer_tl: Baku-bako ang daan paakyat ng bundok.
+        extra_words:
+          - makinis
+          - helmet
+          - kapit
+      - audio: dahan_dahan_lang_po
+        type: listen
+        answer_tl: Dahan-dahan lang po
+        extra_words:
+          - mabilis
+          - kapit
+      - audio: isang_oras_pa_bago_tayo_makarating
+        audio_text: Isang oras pa bago tayo makarating.
+        type: choice
+        prompt: "'Isang oras pa bago tayo makarating' means..."
+        answer: We still have an hour before we arrive
+        distractors:
+          - We arrived an hour ago
+          - The ride costs one hundred
+          - One more passenger will join
+      - type: translate
+        prompt_tl: Isakay mo na ang bag sa harap.
+        answer_en: Put the bag in front.
+        extra_words:
+          - behind
+          - helmet
+          - slowly
+      - type: match
+        pairs:
+          - tl: habal-habal
+            en: motorbike taxi
+          - tl: helmet
+            en: helmet
+          - tl: kapit
+            en: hold on
+          - tl: dahan-dahan
+            en: slowly
+      - audio: kapit_ka_nang_mabuti
+        audio_text: Kapit ka nang mabuti.
+        type: choice
+        prompt: "'Kapit ka nang mabuti' means..."
+        answer: Hold on tight
+        distractors:
+          - Sit up straight
+          - Get off here
+          - Pay in advance
+      - type: translate
+        prompt_tl: May helmet po ba kayo?
+        answer_en: Do you have a helmet?
+        extra_words:
+          - ticket
+          - seat
+          - license
+      - type: fill_blank
+        sentence: ___ lang po, natatakot ako.
+        translation: Slowly please, I am scared.
+        answer: Dahan-dahan
+        options:
+          - Dahan-dahan
+          - Mabilis
+          - Malayo
+  - id: tricycle-and-habal-5-review-01
+    title: Around the barangay - Recognition
+    xp: 10
+    exercises:
+      - audio: nasaan_po_ang_terminal
+        type: listen
+        answer_tl: Nasaan po ang terminal
+        extra_words:
+          - traysikel
+          - pila
+      - type: choice
+        prompt: You want the first tricycle in line. You say...
+        answer: Sino po ang una sa hanay?
+        distractors:
+          - Wala pong tawad.
+          - Special po ba ito?
+          - Baku-bako po ang daan.
+      - type: translate
+        prompt_en: The fare inside the barangay is fixed.
+        answer_tl: Tiyak ang pamasahe sa loob ng barangay.
+        extra_words:
+          - tawad
+          - mahal
+          - terminal
+      - type: match
+        pairs:
+          - tl: barangay
+            en: village district
+          - tl: terminal
+            en: terminal
+          - tl: hanay
+            en: line of vehicles
+          - tl: pila ng traysikel
+            en: tricycle queue
+      - audio: nasa_terminal_ang_mga_traysikel
+        audio_text: Nasa terminal ang mga traysikel.
+        type: choice
+        prompt: "'Nasa terminal ang mga traysikel' means..."
+        answer: The tricycles are at the terminal
+        distractors:
+          - The tricycles are full
+          - The terminal is closed
+          - The tricycle broke down
+      - type: translate
+        prompt_en: Where is the tricycle terminal?
+        answer_tl: Nasaan po ang terminal ng traysikel?
+        extra_words:
+          - tawad
+          - special
+          - hanay
+      - type: fill_blank
+        sentence: Sa loob ng ___ lang po ito.
+        translation: This is only within the barangay.
+        answer: barangay
+        options:
+          - barangay
+          - terminal
+          - sidecar
+      - type: translate
+        prompt_tl: Mahaba ang pila ng traysikel sa umaga.
+        answer_en: The tricycle queue is long in the morning.
+        extra_words:
+          - evening
+          - short
+          - fare
+  - id: tricycle-and-habal-6-review-01
+    title: Bargaining out loud - Recognition
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: The ride is over. What do you say handing the money?
+        answer: Eto po, salamat sa paghatid.
+        distractors:
+          - Kapit po kayo nang mabuti.
+          - Sunduin niyo po ako.
+          - Baku-bako po ang daan.
+      - type: translate
+        prompt_en: Thank you for taking me here.
+        answer_tl: Salamat po sa paghatid.
+        extra_words:
+          - tawad
+          - sakay
+          - presyo
+      - type: match
+        pairs:
+          - tl: Magkano po hanggang pier?
+            en: How much as far as the pier?
+          - tl: Sitenta po.
+            en: Seventy.
+          - tl: Singkuwenta na lang po.
+            en: Make it fifty.
+          - tl: Sige, sakay na po.
+            en: All right, get in.
+      - audio: animnapu_na_lang_po_sige_na
+        audio_text: Animnapu na lang po, sige na.
+        type: choice
+        prompt: The driver quotes eighty. You counter with...
+        answer: Animnapu na lang po, sige na.
+        distractors:
+          - Walumpu po, sige.
+          - Wala pong tawad.
+          - Special na lang po lahat.
+      - type: translate
+        prompt_en: How much as far as the pier?
+        answer_tl: Magkano po hanggang pier?
+        extra_words:
+          - tawad
+          - special
+          - traysikel
+      - type: fill_blank
+        sentence: Sige po, ___ na.
+        translation: All right, get in.
+        answer: sakay
+        options:
+          - sakay
+          - baba
+          - hintay
+      - type: translate
+        prompt_tl: Kilala niyo po ba ang lugar na iyon?
+        answer_en: Do you know that place?
+        extra_words:
+          - far
+          - cheap
+          - wait
+      - audio: sige_po_sakay_na
+        type: listen
+        answer_tl: Sige po sakay na
+        extra_words:
+          - tawad
+          - presyo

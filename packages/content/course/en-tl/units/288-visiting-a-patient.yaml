@@ -1,0 +1,269 @@
+id: visiting-a-patient
+title: Visiting a patient
+section: out-and-about
+description: Find a hospital room, follow the visiting rules, ask how the patient is, and say goodbye.
+tip: >-
+  A visit is a "dalaw" and the verb is "dumalaw": "Dadalaw kami bukas." The
+  relative who stays with the patient day and night is the "bantay", which is
+  why you hear "Isa lang po ang pwedeng magbantay sa gabi." Ward staff mix in
+  Spanish and English words such as "presyon" (blood pressure) and "swero" (the
+  IV drip). Being discharged is "makakalabas": "Bukas na po siya makakalabas."
+lessons:
+  - id: visiting-a-patient-1
+    title: Finding the room
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: ospital, en: hospital }
+          - { tl: kwarto, en: room }
+          - { tl: palapag, en: floor }
+          - { tl: dumalaw, en: to visit }
+      - type: choice
+        prompt: "'Nasa ikatlong palapag po ang kwarto niya' means..."
+        answer: His room is on the third floor
+        distractors: [His room is on the second floor, His room is beside the lobby, He is still in the emergency room]
+        audio: nasa_ikatlong_palapag_po_ang_kwarto_niya
+        audio_text: Nasa ikatlong palapag po ang kwarto niya.
+      - type: translate
+        prompt_tl: Dadalawin ko po ang kapatid ko.
+        answer_en: I will visit my sibling.
+        extra_words: [friend, doctor, tomorrow]
+      - type: fill_blank
+        sentence: "Anong ___ po ang kwarto niya?"
+        translation: "What is his room number?"
+        answer: numero
+        options: [numero, oras, pangalan]
+      - type: translate
+        prompt_en: Which floor is his room on?
+        answer_tl: Anong palapag po ang kwarto niya?
+        extra_words: [numero, bukas, ospital]
+      - type: choice
+        prompt: "'Sino po ang dadalawin ninyo?' asks..."
+        answer: Who are you visiting?
+        distractors: [Who brought the patient?, Who is the doctor here?, Who will stay tonight?]
+        audio: sino_po_ang_dadalawin_ninyo
+        audio_text: Sino po ang dadalawin ninyo?
+      - type: listen
+        audio: dadalawin_ko_po_ang_kapatid_ko
+        answer_tl: Dadalawin ko po ang kapatid ko
+        extra_words: [doktor, bukas]
+      - type: translate
+        prompt_en: We are looking for the private room.
+        answer_tl: Hinahanap po namin ang private room.
+        extra_words: [ward, bukas, kwarto]
+  - id: visiting-a-patient-2
+    title: Visiting hours
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: oras ng dalaw, en: visiting hours }
+          - { tl: bisita, en: visitor }
+          - { tl: magbantay, en: to stay with the patient }
+          - { tl: tahimik, en: quiet }
+      - type: choice
+        prompt: "'Alas-tres po magsisimula ang dalaw' means..."
+        answer: Visiting starts at three
+        distractors: [Visiting ends at three, Visiting starts at two, The doctor arrives at three]
+        audio: alas_tres_po_magsisimula_ang_dalaw
+        audio_text: Alas-tres po magsisimula ang dalaw.
+      - type: translate
+        prompt_tl: Dalawang bisita lang po ang pwede.
+        answer_en: Only two visitors are allowed.
+        extra_words: [three, doctors, tomorrow]
+      - type: fill_blank
+        sentence: "___ po ang mga bata sa loob ng ward."
+        translation: "Children are not allowed inside the ward."
+        answer: Bawal
+        options: [Bawal, Pwede, Libre]
+      - type: translate
+        prompt_en: Until what time are visitors allowed?
+        answer_tl: Hanggang anong oras po ang bisita?
+        extra_words: [magkano, bukas, doktor]
+      - type: choice
+        prompt: "'Isa lang po ang pwedeng magbantay sa gabi' means..."
+        answer: Only one may stay overnight
+        distractors: [No one may stay overnight here, Two may stay with the patient, Only one visitor may come at a time]
+        audio: isa_lang_po_ang_pwedeng_magbantay_sa_gabi
+        audio_text: Isa lang po ang pwedeng magbantay sa gabi.
+      - type: listen
+        audio: dalawang_bisita_lang_po_ang_pwede
+        answer_tl: Dalawang bisita lang po ang pwede
+        extra_words: [tatlong, bata]
+      - type: translate
+        prompt_en: We will be quiet, he is sleeping.
+        answer_tl: Tatahimik po kami, natutulog siya.
+        extra_words: [gising, bukas, bisita]
+  - id: visiting-a-patient-3
+    title: How is he doing
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: gumaling, en: got better }
+          - { tl: lagnat, en: fever }
+          - { tl: gamot, en: medicine }
+          - { tl: mahina pa, en: still weak }
+      - type: choice
+        prompt: "'Medyo maayos na po siya' means..."
+        answer: He is a bit better now
+        distractors: [He is much worse now, He is still asleep now, He is going home now]
+        audio: medyo_maayos_na_po_siya
+        audio_text: Medyo maayos na po siya.
+      - type: translate
+        prompt_tl: Wala na po siyang lagnat.
+        answer_en: He does not have a fever anymore.
+        extra_words: [cough, still, tomorrow]
+      - type: fill_blank
+        sentence: "___ na po ba siya kaninang umaga?"
+        translation: "Did he already eat earlier this morning?"
+        answer: Kumain
+        options: [Kumain, Kakain, Kumakain]
+      - type: translate
+        prompt_en: What did the doctor say?
+        answer_tl: Ano po ang sabi ng doktor?
+        extra_words: [nars, bukas, gamot]
+      - type: choice
+        prompt: "'Hindi pa po nakakabisita ang doktor' means..."
+        answer: The doctor has not visited yet
+        distractors: [The doctor has already visited, The doctor will not come today, The nurse has not visited yet]
+        audio: hindi_pa_po_nakakabisita_ang_doktor
+        audio_text: Hindi pa po nakakabisita ang doktor.
+      - type: listen
+        audio: wala_na_po_siyang_lagnat
+        answer_tl: Wala na po siyang lagnat
+        extra_words: [ubo, gamot]
+      - type: translate
+        prompt_en: He is still weak but he can sit up.
+        answer_tl: Mahina pa po siya pero nakakaupo na.
+        extra_words: [malakas, bukas, kumakain]
+  - id: visiting-a-patient-4
+    title: What to bring
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: lugaw, en: rice porridge }
+          - { tl: prutas, en: fruit }
+          - { tl: tuwalya, en: towel }
+          - { tl: matigas na pagkain, en: hard food }
+      - type: choice
+        prompt: "'May dala po kaming prutas' means..."
+        answer: We brought some fruit
+        distractors: [We brought some flowers, We bought some fruit here, We will bring fruit later]
+        audio: may_dala_po_kaming_prutas
+        audio_text: May dala po kaming prutas.
+      - type: translate
+        prompt_tl: Pwede po ba siyang kumain ng lugaw?
+        answer_en: Can he eat rice porridge?
+        extra_words: [drink, water, tomorrow]
+      - type: fill_blank
+        sentence: "Nagdala po kami ng ___ para sa kanya."
+        translation: "We brought a towel for him."
+        answer: tuwalya
+        options: [tuwalya, bulaklak, gamot]
+      - type: translate
+        prompt_en: Is he allowed to drink water?
+        answer_tl: Pwede po ba siyang uminom ng tubig?
+        extra_words: [kumain, bukas, gatas]
+      - type: choice
+        prompt: "'Bawal po muna ang matigas na pagkain' means..."
+        answer: Hard food is not allowed yet
+        distractors: [Cold food is not allowed yet, Hard food is allowed already, Soft food is not allowed yet]
+        audio: bawal_po_muna_ang_matigas_na_pagkain
+        audio_text: Bawal po muna ang matigas na pagkain.
+      - type: listen
+        audio: pwede_po_ba_siyang_kumain_ng_lugaw
+        answer_tl: Pwede po ba siyang kumain ng lugaw
+        extra_words: [uminom, tubig]
+      - type: translate
+        prompt_en: I will leave the food on the table.
+        answer_tl: Iiwan ko po ang pagkain sa mesa.
+        extra_words: [silya, bukas, tubig]
+  - id: visiting-a-patient-5
+    title: Talking to the nurse
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: nars, en: nurse }
+          - { tl: presyon, en: blood pressure }
+          - { tl: swero, en: IV drip }
+          - { tl: pakitawag, en: please call }
+      - type: choice
+        prompt: "'Titingnan ko lang po ang swero' means..."
+        answer: I will just check the IV drip
+        distractors: [I will just check the medicine, I will just change the sheets, I will just call the doctor]
+        audio: titingnan_ko_lang_po_ang_swero
+        audio_text: Titingnan ko lang po ang swero.
+      - type: translate
+        prompt_tl: Pakitawag po ang nars.
+        answer_en: Please call the nurse.
+        extra_words: [doctor, guard, tomorrow]
+      - type: fill_blank
+        sentence: "Susukatin ko po ang ___ niya."
+        translation: "I will take his blood pressure."
+        answer: presyon
+        options: [presyon, gamot, pagkain]
+      - type: translate
+        prompt_en: What time is his medicine?
+        answer_tl: Anong oras po ang gamot niya?
+        extra_words: [pagkain, bukas, nars]
+      - type: choice
+        prompt: "'Tumawag po kayo kung may kailangan' means..."
+        answer: Call us if you need anything
+        distractors: [Call the doctor if it hurts, Press the button to call us, Wait outside if you need to]
+        audio: tumawag_po_kayo_kung_may_kailangan
+        audio_text: Tumawag po kayo kung may kailangan.
+      - type: listen
+        audio: pakitawag_po_ang_nars
+        answer_tl: Pakitawag po ang nars
+        extra_words: [doktor, gamot]
+      - type: translate
+        prompt_en: His stomach still hurts, please call the doctor.
+        answer_tl: Masakit pa po ang tiyan niya, pakitawag po ang doktor.
+        extra_words: [ulo, nars, bukas]
+  - id: visiting-a-patient-6
+    title: Going home
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: makakalabas, en: can be discharged }
+          - { tl: bayarin, en: the bill to pay }
+          - { tl: resulta, en: results }
+          - { tl: salamat sa pagdalaw, en: thanks for visiting }
+      - type: choice
+        prompt: "'Bukas na po siya makakalabas' means..."
+        answer: He can go home tomorrow
+        distractors: [He can go home today, He came home yesterday, He will be moved tomorrow]
+        audio: bukas_na_po_siya_makakalabas
+        audio_text: Bukas na po siya makakalabas.
+      - type: translate
+        prompt_tl: Hinihintay pa po namin ang resulta.
+        answer_en: We are still waiting for the results.
+        extra_words: [doctor, bill, tomorrow]
+      - type: fill_blank
+        sentence: "Malaki po ang ___ sa ospital."
+        translation: "The hospital bill is big."
+        answer: bayarin
+        options: [bayarin, kwarto, dalaw]
+      - type: translate
+        prompt_en: We will visit again on Sunday.
+        answer_tl: Dadalaw po ulit kami sa Linggo.
+        extra_words: [Sabado, bukas, ospital]
+      - type: choice
+        prompt: "'Salamat po sa pagdalaw' means..."
+        answer: Thank you for visiting
+        distractors: [Thank you for the food, Thank you for waiting, Thank you for the help]
+        audio: salamat_po_sa_pagdalaw
+        audio_text: Salamat po sa pagdalaw.
+      - type: listen
+        audio: bukas_na_po_siya_makakalabas
+        answer_tl: Bukas na po siya makakalabas
+        extra_words: [ngayon, ospital]
+      - type: translate
+        prompt_en: I hope you get better soon.
+        answer_tl: Sana gumaling ka agad.
+        extra_words: [bukas, masakit, ospital]

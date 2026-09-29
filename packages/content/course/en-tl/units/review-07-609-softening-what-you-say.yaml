@@ -1,0 +1,441 @@
+# Generated from 609-softening-what-you-say.yaml. Review pass 7 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: softening-what-you-say-review-07
+title: Softening what you say - Review 7
+section: fluency
+description: "Review softening what you say. Recommended interval: six weeks later."
+tip: Answer from memory before using choices or hints. This interleaved practice pass changes the exercise
+  order between reviews.
+lessons:
+  - id: softening-what-you-say-6-review-07
+    title: Mahirap na usapan - Interleaved practice
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Tell me if you can still manage, and we'll adjust the plan.
+        answer_tl: Sabihin mo kung kaya pa, at aayusin natin ang plano.
+        extra_words:
+          - hindi
+          - bukas
+          - malaki
+      - audio: hindi_personal_ito
+        type: listen
+        answer_tl: Hindi personal ito
+        extra_words:
+          - tulungan
+          - deadline
+      - audio: tulungan_kita
+        audio_text: Tulungan kita?
+        type: choice
+        prompt: Ending the criticism with 'tulungan kita?' does what?
+        answer: turns the correction into shared work
+        distractors:
+          - shifts all the blame to the listener
+          - closes the topic
+          - asks for an apology
+      - audio: kailangan_pang_ayusin_ang_unang_bahagi
+        type: fill_blank
+        sentence: Kailangan pang ___ ang unang bahagi bago natin ipasa.
+        translation: The first part still needs fixing before we submit it.
+        answer: ayusin
+        options:
+          - ayusin
+          - itapon
+          - ipagbili
+      - audio: maganda_ang_direksyon_kaso_kailangan_pang_ulitin
+        audio_text: Maganda ang direksyon, kaso kailangan pang ulitin ang bahaging ito — tulungan kita?
+        type: choice
+        prompt: You must tell a colleague their work needs redoing. Which is best?
+        answer: Maganda ang direksyon, kaso kailangan pang ulitin ang bahaging ito — tulungan kita?
+        distractors:
+          - Mali lahat, gawin mo ulit.
+          - Ayaw ko nito.
+          - Bakit ba lagi kang nagkakamali?
+      - type: match
+        pairs:
+          - tl: tulungan kita
+            en: let me help you
+          - tl: kailangan pang ayusin
+            en: it still needs fixing
+          - tl: hindi personal ito
+            en: this isn't personal
+          - tl: sabihin mo kung kaya pa
+            en: tell me if you can still manage
+      - audio: hindi_personal_ito_tungkol_lang_sa_deadline
+        type: translate
+        prompt_tl: Hindi personal ito, tungkol lang sa deadline na hindi natin maabot.
+        answer_en: This isn't personal, it's only about the deadline we can't meet.
+        accept:
+          - It's nothing personal, it's just about the deadline we won't hit
+        extra_words:
+          - everything
+          - louder
+          - cheaper
+      - type: fill_blank
+        sentence: ___ kita sa natitirang bahagi para mas mabilis.
+        translation: Let me help you with the remaining part so it goes faster.
+        answer: Tulungan
+        options:
+          - Tulungan
+          - Iwasan
+          - Kalimutan
+  - id: softening-what-you-say-5-review-07
+    title: Hindi direkta - Interleaved practice
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Baka ___ naman, pero parang may mali sa bilang.
+        translation: It's probably nothing, but the count seems off.
+        answer: lang
+        options:
+          - lang
+          - nga
+          - pa
+      - type: translate
+        prompt_en: They just happened to mention that the deadline moved.
+        answer_tl: May nabanggit lang sila na inilipat daw ang deadline.
+        extra_words:
+          - wala
+          - mabagal
+          - bukas
+      - audio: nasabi_ko_lang_naman
+        type: listen
+        answer_tl: Nasabi ko lang naman
+        extra_words:
+          - nabanggit
+          - nagrereklamo
+      - audio: nasabi_ko_lang
+        audio_text: Nasabi ko lang.
+        type: choice
+        prompt: "'Nasabi ko lang' at the end of a criticism signals..."
+        answer: the speaker is not pressing the point further
+        distractors:
+          - the speaker is demanding action
+          - the speaker is asking a question
+          - the speaker is very angry
+      - audio: may_nabanggit_lang_sila_tungkol_sa_bagong_patakaran
+        type: fill_blank
+        sentence: May ___ lang sila tungkol sa bagong patakaran.
+        translation: They just happened to mention something about the new policy.
+        answer: nabanggit
+        options:
+          - nabanggit
+          - nakalimutan
+          - natapos
+      - type: match
+        pairs:
+          - tl: may nabanggit lang sila
+            en: they just happened to mention
+          - tl: baka lang naman
+            en: it's probably nothing but
+          - tl: nasabi ko lang
+            en: I'm only saying
+          - tl: hindi naman sa nagrereklamo ako
+            en: it's not that I'm complaining
+      - audio: hindi_naman_sa_nagrereklamo_ako_pero_medyo_naaabala_ang_team
+        audio_text: Hindi naman sa nagrereklamo ako, pero medyo naaabala ang team sa ingay.
+        type: choice
+        prompt: Which line raises a problem without accusing anyone?
+        answer: Hindi naman sa nagrereklamo ako, pero medyo naaabala ang team sa ingay.
+        distractors:
+          - Ang ingay ninyo, tumigil kayo.
+          - Wala kayong konsiderasyon.
+          - Ayoko na dito.
+      - audio: nasabi_ko_lang_baka_may_mas_simpleng_paraan
+        type: translate
+        prompt_tl: Nasabi ko lang, baka may hindi tayo nakikitang mas simpleng paraan.
+        answer_en: I'm only saying there might be a simpler way we haven't seen.
+        accept:
+          - I'm just saying, maybe there's a simpler way we're missing
+        extra_words:
+          - harder
+          - yesterday
+          - refuse
+  - id: softening-what-you-say-4-review-07
+    title: Bago ko sabihin - Interleaved practice
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Please don't get upset, I'm saying this because I care.
+        answer_tl: Huwag ka sanang magagalit, sinasabi ko ito dahil mahalaga ka sa akin.
+        extra_words:
+          - galit
+          - malayo
+          - bukas
+      - type: fill_blank
+        sentence: Huwag ka ___ magagalit sa sasabihin ko.
+        translation: Please don't get upset at what I'm about to say.
+        answer: sanang
+        options:
+          - sanang
+          - lamang
+          - palang
+      - audio: naiintindihan_ko_kung_masakit_itong_marinig
+        type: translate
+        prompt_tl: Naiintindihan ko kung masakit itong marinig, pero mas masakit kung itatago ko pa.
+        answer_en: I understand if this hurts to hear, but hiding it would hurt more.
+        accept:
+          - I get it if this is painful to hear, but keeping it from you would be worse
+        extra_words:
+          - easier
+          - tomorrow
+          - cheaper
+      - audio: may_sasabihin_sana_ako_sa_iyo
+        type: listen
+        answer_tl: May sasabihin sana ako sa iyo
+        extra_words:
+          - magagalit
+          - masakit
+      - audio: may_sasabihin_sana_ako
+        audio_text: May sasabihin sana ako.
+        type: choice
+        prompt: Adding 'sana' to 'May sasabihin ako' does what?
+        answer: asks permission for the conversation to happen
+        distractors:
+          - makes the statement past tense
+          - makes it a formal announcement
+          - turns it into a refusal
+      - audio: sa_mabuting_paraan_ko_sana_ito_sasabihin
+        type: fill_blank
+        sentence: Sa mabuting ___ ko sana ito sasabihin sa iyo.
+        translation: I'd like to say this to you in the kindest way.
+        answer: paraan
+        options:
+          - paraan
+          - panahon
+          - pangalan
+      - audio: may_sasabihin_sana_ako_baka_hindi_madaling_marinig
+        audio_text: May sasabihin sana ako, at baka hindi ito madaling marinig.
+        type: choice
+        prompt: Which opening prepares someone for bad news?
+        answer: May sasabihin sana ako, at baka hindi ito madaling marinig.
+        distractors:
+          - May balita ako, masaya ka rito.
+          - Tapos na, wala nang magagawa.
+          - Wala akong sasabihin.
+      - type: match
+        pairs:
+          - tl: may sasabihin sana ako
+            en: there's something I'd like to say
+          - tl: huwag ka sanang magagalit
+            en: please don't get upset
+          - tl: sa mabuting paraan sana
+            en: in the kindest way I can put it
+          - tl: naiintindihan ko kung masakit
+            en: I understand if it stings
+  - id: softening-what-you-say-3-review-07
+    title: Hindi masyado - Interleaved practice
+    xp: 10
+    exercises:
+      - audio: masarap_naman_may_kulang_lang_siguro_sa_asin
+        audio_text: Masarap naman, may kulang lang siguro sa asin.
+        type: choice
+        prompt: You disliked a friend's cooking. Which reply is honest but kind?
+        answer: Masarap naman, may kulang lang siguro sa asin.
+        distractors:
+          - Hindi masarap.
+          - Ayoko nito.
+          - Bakit ganito ang lasa?
+      - audio: hindi_ko_lang_gaano_nagustuhan_ang_dulo
+        type: translate
+        prompt_tl: Hindi ko lang gaano nagustuhan ang dulo, pero maganda ang buong kwento.
+        answer_en: I didn't quite love the ending, but the whole story was good.
+        accept:
+          - I wasn't crazy about the ending, but the story overall was good
+        extra_words:
+          - hated
+          - cheaper
+          - tomorrow
+      - type: fill_blank
+        sentence: Hindi ___ malamig ngayon kumpara kahapon.
+        translation: It's not very cold today compared to yesterday.
+        answer: masyadong
+        options:
+          - masyadong
+          - sobrang
+          - walang
+      - type: translate
+        prompt_en: It could still get better, but this version already works.
+        answer_tl: Pwede pang gumanda, pero gumagana na ang bersyong ito.
+        extra_words:
+          - sira
+          - bukas
+          - malayo
+      - audio: may_kulang_lang_siguro
+        type: listen
+        answer_tl: May kulang lang siguro
+        extra_words:
+          - masyado
+          - gumanda
+      - audio: hindi_masyado
+        audio_text: hindi masyado
+        type: choice
+        prompt: Why is 'hindi masyado' preferred over a flat 'hindi'?
+        answer: it downgrades instead of denying outright
+        distractors:
+          - it is more formal in writing
+          - it changes the tense
+          - it makes the sentence a question
+      - audio: pwede_pang_gumanda_kung_bibigyan_ng_isa_pang_linggo
+        type: fill_blank
+        sentence: Pwede pang ___ kung bibigyan natin ng isa pang linggo.
+        translation: It could still improve if we give it another week.
+        answer: gumanda
+        options:
+          - gumanda
+          - sumama
+          - matapos
+      - type: match
+        pairs:
+          - tl: hindi masyado
+            en: not very
+          - tl: hindi ko lang gaano nagustuhan
+            en: I didn't quite love it
+          - tl: may kulang lang siguro
+            en: something's just missing
+          - tl: pwede pang gumanda
+            en: it could still get better
+  - id: softening-what-you-say-2-review-07
+    title: Baka pwedeng - Interleaved practice
+    xp: 10
+    exercises:
+      - audio: baka_pwedeng_pakiusap
+        audio_text: Baka pwedeng pakiusap...
+        type: choice
+        prompt: "'Baka pwedeng pakiusap' is used to..."
+        answer: open a request as tentatively as possible
+        distractors:
+          - refuse a request firmly
+          - give an order
+          - end a meeting
+      - type: match
+        pairs:
+          - tl: baka pwedeng
+            en: might it be possible to
+          - tl: kung hindi po abala
+            en: if it isn't a bother
+          - tl: pasensiya na sa abala
+            en: sorry for the trouble
+          - tl: kung maaari lang
+            en: if it's at all possible
+      - type: translate
+        prompt_en: If it isn't a bother, might we move the meeting to Thursday?
+        answer_tl: Kung hindi po abala, baka pwedeng ilipat ang meeting sa Huwebes?
+        extra_words:
+          - ayaw
+          - mabilis
+          - malayo
+      - type: fill_blank
+        sentence: Kung ___ lang, gusto ko sanang humiling ng isang araw.
+        translation: If it's at all possible, I'd like to ask for one day.
+        answer: maaari
+        options:
+          - maaari
+          - malayo
+          - mabigat
+      - audio: pasensiya_na_po_sa_abala
+        type: translate
+        prompt_tl: Pasensiya na po sa abala, alam kong marami rin kayong ginagawa.
+        answer_en: Sorry for the trouble, I know you have a lot on your plate too.
+        accept:
+          - Sorry to bother you, I know you're busy as well
+        extra_words:
+          - nothing
+          - louder
+          - tomorrow
+      - audio: baka_pwedeng_ilipat_sa_huwebes
+        type: listen
+        answer_tl: Baka pwedeng ilipat sa Huwebes
+        extra_words:
+          - abala
+          - maaari
+      - audio: baka_pwedeng_pakibigay_na_lang_po_mamaya
+        audio_text: Baka pwedeng pakibigay na lang po mamaya kung okay lang.
+        type: choice
+        prompt: Which version of the same request is softest?
+        answer: Baka pwedeng pakibigay na lang po mamaya kung okay lang.
+        distractors:
+          - Ibigay mo mamaya.
+          - Pakibigay mamaya.
+          - Bigay mo na kasi.
+      - audio: kung_hindi_po_abala_pwede_po_bang_magtanong
+        type: fill_blank
+        sentence: Kung hindi po ___, pwede po bang magtanong sandali?
+        translation: If it isn't a bother, may I ask something briefly?
+        answer: abala
+        options:
+          - abala
+          - mahal
+          - malayo
+  - id: softening-what-you-say-1-review-07
+    title: Naman at lang - Interleaved practice
+    xp: 10
+    exercises:
+      - audio: sana_po_makabalik_kayo_bago_mag_alas_singko
+        type: fill_blank
+        sentence: ___ po sana makabalik kayo bago mag-alas-singko.
+        translation: I hope you can get back before five.
+        answer: Sana
+        options:
+          - Sana
+          - Dapat
+          - Kailangan
+      - type: match
+        pairs:
+          - tl: naman
+            en: softening contrast particle
+          - tl: lang
+            en: just / only
+          - tl: medyo
+            en: somewhat
+          - tl: sana
+            en: I wish / hopefully
+      - audio: pakitingnan_lang_sana_ito_kung_may_oras_kayo
+        audio_text: Pakitingnan lang sana ito kung may oras kayo.
+        type: choice
+        prompt: Which request sounds smallest and least demanding?
+        answer: Pakitingnan lang sana ito kung may oras kayo.
+        distractors:
+          - Tingnan mo ito.
+          - Kailangan mong tingnan ito ngayon.
+          - Bakit hindi mo pa ito tinitingnan?
+      - audio: medyo_mahirap_sa_akin_ang_oras_na_iyon
+        type: translate
+        prompt_tl: Medyo mahirap sa akin ang oras na iyon, pero titingnan ko kung kaya.
+        answer_en: That time is a bit hard for me, but I'll see if I can manage.
+        accept:
+          - That time is somewhat difficult for me, but I'll try to make it work
+        extra_words:
+          - easy
+          - never
+          - cheaper
+      - type: fill_blank
+        sentence: ___ mahal, pero sulit naman sa kalidad.
+        translation: It's a bit expensive, but it's worth it for the quality.
+        answer: Medyo
+        options:
+          - Medyo
+          - Sobrang
+          - Hindi
+      - type: translate
+        prompt_en: I just wanted to ask one small question.
+        answer_tl: Isang maliit na tanong lang sana ang gusto kong itanong.
+        extra_words:
+          - malaki
+          - bukas
+          - tumakbo
+      - audio: pakitingnan_lang_sana_ito
+        type: listen
+        answer_tl: Pakitingnan lang sana ito
+        extra_words:
+          - medyo
+          - naman
+      - audio: ang_tagal_naman
+        audio_text: Ang tagal naman.
+        type: choice
+        prompt: "'Ang tagal naman' compared with 'Ang tagal' is..."
+        answer: a complaint softened into shared exasperation
+        distractors:
+          - a much angrier complaint
+          - a compliment
+          - a question about time

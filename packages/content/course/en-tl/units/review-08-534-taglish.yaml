@@ -1,0 +1,401 @@
+# Generated from 534-taglish.yaml. Review pass 8 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: taglish-review-08
+title: Taglish - Review 8
+section: culture-and-media
+description: "Review taglish. Recommended interval: three months later."
+tip: Answer from memory before using choices or hints. This long-term retention pass changes the exercise
+  order between reviews.
+lessons:
+  - id: taglish-2-review-08
+    title: The i- prefix - Long-term retention
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: i-save
+            en: save it
+          - tl: i-cancel
+            en: cancel it
+          - tl: i-print
+            en: print it
+          - tl: i-text
+            en: text it
+      - type: choice
+        prompt: "'Na-cancel ang flight' means..."
+        answer: The flight got cancelled
+        distractors:
+          - Cancel the flight
+          - The flight will be cancelled
+          - I cancelled the flight
+      - type: translate
+        prompt_en: I already sent it yesterday.
+        answer_tl: Na-send ko na kahapon.
+        extra_words:
+          - bukas
+          - ako
+          - hindi
+      - audio: i_save_mo_muna
+        type: listen
+        answer_tl: I-save mo muna
+        extra_words:
+          - i-print
+          - bukas
+      - type: fill_blank
+        sentence: Paki-___ na lang ang resibo.
+        translation: Please print the receipt.
+        answer: print
+        options:
+          - print
+          - kain
+          - tulog
+      - type: translate
+        prompt_tl: I-save mo muna bago ka umalis.
+        answer_en: Save it first before you leave.
+        extra_words:
+          - print
+          - after
+          - sleep
+      - audio: i_cancel_mo_ang_meeting
+        audio_text: I-cancel mo ang meeting.
+        type: choice
+        prompt: Which is natural Taglish for "cancel the meeting"?
+        answer: I-cancel mo ang meeting
+        distractors:
+          - Cancel ka ng meeting
+          - Nag-cancel ang meeting mo
+          - Meeting cancel na ikaw
+      - type: choice
+        prompt: The "i-" prefix marks a command whose focus is...
+        answer: The thing being acted on
+        distractors:
+          - The person doing it
+          - The place
+          - The time
+  - id: taglish-3-review-08
+    title: Ang plus an English adjective - Long-term retention
+    xp: 10
+    exercises:
+      - audio: ang_hassle_ng_traffic
+        audio_text: Ang hassle ng traffic.
+        type: choice
+        prompt: "'Ang hassle ng traffic' is closest to..."
+        answer: The traffic is such a hassle
+        distractors:
+          - The traffic is fine
+          - There is no traffic
+          - Traffic is far
+      - type: match
+        pairs:
+          - tl: ang hassle
+            en: such a hassle
+          - tl: ang init
+            en: so hot
+          - tl: sobrang busy
+            en: super busy
+          - tl: medyo awkward
+            en: a bit awkward
+      - type: choice
+        prompt: Which is the most natural casual Taglish?
+        answer: Ang sarap ng lunch natin
+        distractors:
+          - Delicious ang kumain natin lunch
+          - Lunch natin ang masarap ay
+          - Sarap ng we lunch
+      - type: translate
+        prompt_en: The meeting was a bit long.
+        answer_tl: Medyo mahaba ang meeting.
+        extra_words:
+          - maikli
+          - sobrang
+          - wala
+      - audio: sobrang_init_ngayon
+        type: listen
+        answer_tl: Sobrang init ngayon
+        extra_words:
+          - medyo
+          - lamig
+      - type: fill_blank
+        sentence: ___ awkward ng usapan namin.
+        translation: Our conversation was a bit awkward.
+        answer: Medyo
+        options:
+          - Medyo
+          - Sobrang
+          - Wala
+      - type: translate
+        prompt_tl: Sobrang busy ko ngayong linggo.
+        answer_en: I am extremely busy this week.
+        extra_words:
+          - free
+          - tired
+          - month
+      - type: choice
+        prompt: Which intensifier means "extremely"?
+        answer: sobrang
+        distractors:
+          - medyo
+          - konti
+          - saka
+  - id: taglish-4-review-08
+    title: Office and school Taglish - Long-term retention
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_tl: Bukas na lang natin i-discuss.
+        answer_en: Let us just discuss it tomorrow.
+        extra_words:
+          - today
+          - cancel
+          - again
+      - audio: follow_up_ko_lang
+        audio_text: Follow up ko lang.
+        type: choice
+        prompt: A coworker says "Follow up ko lang." They are...
+        answer: Gently checking on something they asked for
+        distractors:
+          - Apologizing
+          - Resigning
+          - Inviting you to lunch
+      - type: match
+        pairs:
+          - tl: deadline
+            en: deadline
+          - tl: pasahan
+            en: submission
+          - tl: pasok
+            en: going in to work or class
+          - tl: uwi
+            en: going home
+      - type: translate
+        prompt_tl: Tapos na ang deadline kahapon.
+        answer_en: The deadline was yesterday.
+        accept:
+          - The deadline already passed yesterday
+        extra_words:
+          - today
+          - meeting
+          - start
+      - type: translate
+        prompt_en: I will follow up tomorrow.
+        answer_tl: Mag-follow up ako bukas.
+        extra_words:
+          - kahapon
+          - siya
+          - hindi
+      - audio: na_late_ako_sa_meeting
+        type: listen
+        answer_tl: Na-late ako sa meeting
+        extra_words:
+          - pasok
+          - hindi
+      - type: choice
+        prompt: Which sentence belongs in a formal Filipino report, not a chat?
+        answer: Naipadala na po ang ulat kahapon.
+        distractors:
+          - Na-send ko na yung report kahapon.
+          - Sent ko na po yung report.
+          - Na-forward ko na, ha.
+      - type: fill_blank
+        sentence: Na-___ ako sa traffic kaya late ako.
+        translation: I got stuck in traffic, so I was late.
+        answer: stuck
+        options:
+          - stuck
+          - save
+          - print
+  - id: taglish-5-review-08
+    title: Knowing when to switch - Long-term retention
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_tl: Sa opisina, karaniwan ang Taglish.
+        answer_en: In the office, Taglish is ordinary.
+        extra_words:
+          - rare
+          - school
+          - forbidden
+      - audio: mostly_tagalog_po
+        audio_text: Tagalog po tayo.
+        type: choice
+        prompt: Talking to a village elder in the province, the safer choice is...
+        answer: Mostly Tagalog with po and opo
+        distractors:
+          - Mostly English
+          - Heavy Taglish
+          - English only with slang
+      - type: choice
+        prompt: Where is heavy Taglish least appropriate?
+        answer: A school composition in Filipino
+        distractors:
+          - A group chat
+          - A coffee break
+          - A phone call to a friend
+      - type: match
+        pairs:
+          - tl: pormal
+            en: formal
+          - tl: pabalbal
+            en: slangy
+          - tl: pasulat
+            en: in writing
+          - tl: pasalita
+            en: spoken
+      - type: choice
+        prompt: Which claim about Taglish is accurate?
+        answer: It follows consistent patterns and is used by educated speakers
+        distractors:
+          - It means the speaker knows neither language
+          - It is only used by children
+          - It has no grammar rules at all
+      - type: translate
+        prompt_en: Taglish is normal in Metro Manila.
+        answer_tl: Normal ang Taglish sa Metro Manila.
+        extra_words:
+          - bawal
+          - probinsya
+          - hindi
+      - audio: pormal_po_ang_sulat_na_ito
+        type: listen
+        answer_tl: Pormal po ang sulat na ito
+        extra_words:
+          - pabalbal
+          - hindi
+      - type: fill_blank
+        sentence: Sa pormal na sulat, mas angkop ang ___ na Filipino.
+        translation: In formal writing, straight Filipino is more appropriate.
+        answer: purong
+        options:
+          - purong
+          - halong
+          - biglang
+  - id: taglish-6-review-08
+    title: A Taglish conversation - Long-term retention
+    xp: 15
+    exercises:
+      - audio: text_mo_na_lang_ako
+        type: listen
+        answer_tl: Text mo na lang ako
+        extra_words:
+          - tawagan
+          - bukas
+      - type: fill_blank
+        sentence: Sige, ___ na lang tayo sa lobby.
+        translation: Sure, let us just meet at the lobby.
+        answer: magkita
+        options:
+          - magkita
+          - matulog
+          - kumain
+      - type: match
+        pairs:
+          - tl: mamaya
+            en: later today
+          - tl: kanina
+            en: earlier today
+          - tl: samahan
+            en: to accompany
+          - tl: sabay
+            en: together
+      - type: translate
+        prompt_en: Let us meet after work.
+        answer_tl: Magkita tayo pagkatapos ng trabaho.
+        extra_words:
+          - bago
+          - siya
+          - kumain
+      - audio: oo_free_ako_after_five
+        audio_text: Oo, free ako after five.
+        type: choice
+        prompt: A friend texts "Libre ka ba mamaya?" A natural Taglish reply is...
+        answer: Oo, free ako after five
+        distractors:
+          - Hindi ako libre bukas ng meeting
+          - Wala akong Taglish
+          - Free ka ba ako
+      - type: translate
+        prompt_en: I am on my way.
+        answer_tl: Papunta na ako.
+        extra_words:
+          - uuwi
+          - hindi
+          - bukas
+      - type: translate
+        prompt_tl: I-text mo na lang ako pagdating mo.
+        answer_en: Just text me when you arrive.
+        extra_words:
+          - call
+          - leave
+          - before
+      - type: choice
+        prompt: Which is a polite Taglish way to decline?
+        answer: Pasensya, may lakad ako
+        distractors:
+          - Ayoko sa iyo
+          - Wala akong pakialam
+          - Huwag ka nang mag-text
+  - id: taglish-1-review-08
+    title: English verbs, Tagalog affixes - Long-term retention
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Let us check it tomorrow.
+        answer_tl: Mag-check tayo bukas.
+        extra_words:
+          - kanina
+          - ako
+          - nag-check
+      - type: choice
+        prompt: "'Na-stress ako' means..."
+        answer: I got stressed
+        distractors:
+          - I will get stressed
+          - I am stressing someone
+          - I am not stressed
+      - audio: nag_email_na_ako
+        type: listen
+        answer_tl: Nag-email na ako
+        extra_words:
+          - mag
+          - bukas
+      - type: fill_blank
+        sentence: ___-download ako ng app kagabi.
+        translation: I downloaded an app last night.
+        answer: Nag
+        options:
+          - Nag
+          - Mag
+          - Ma
+      - type: translate
+        prompt_tl: Nag-email na ako kanina.
+        answer_en: I already emailed earlier.
+        extra_words:
+          - called
+          - tomorrow
+          - will
+      - audio: paki_send_na_lang_ang_file
+        audio_text: Paki-send na lang ang file.
+        type: choice
+        prompt: How would a Manila office worker say "please send the file"?
+        answer: Paki-send na lang ang file
+        distractors:
+          - Send mo file
+          - Sendan mo ako file
+          - File send mo na
+      - type: choice
+        prompt: Which prefix makes an English verb a completed action?
+        answer: nag-
+        distractors:
+          - mag-
+          - i-
+          - ka-
+      - type: match
+        pairs:
+          - tl: i-send mo
+            en: send it
+          - tl: nag-email ako
+            en: I emailed
+          - tl: na-late ako
+            en: I was late
+          - tl: mag-check tayo
+            en: let us check

@@ -1,0 +1,269 @@
+id: optical-shop
+title: At the optical shop
+section: out-and-about
+description: Have your eyes checked, choose frames and lenses, and pick up your new glasses.
+tip: >-
+  Eyeglasses are "salamin" or "salamin sa mata"; the eye itself is "mata" and
+  eyesight is "paningin". The counter runs largely on Taglish: "Magpapa-check
+  po ako ng mata", "Ano po ang grado ninyo?", "Pwede ko po bang isukat?".
+  "Malabo" covers both blurry eyesight and a cloudy lens: "Malabo na ang
+  paningin ko."
+lessons:
+  - id: optical-shop-1
+    title: Glasses words
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: salamin sa mata, en: eyeglasses }
+          - { tl: lente, en: lens }
+          - { tl: grado, en: eye grade }
+          - { tl: paningin, en: eyesight }
+      - type: choice
+        prompt: "'Malabo na ang paningin ko' means..."
+        answer: My eyesight is blurry now
+        distractors: [My eyes are itchy now, My eyes are red now, My head hurts now]
+        audio: malabo_na_ang_paningin_ko
+        audio_text: Malabo na ang paningin ko.
+      - type: translate
+        prompt_tl: Nasira ang salamin ko kahapon.
+        answer_en: My glasses broke yesterday.
+        extra_words: [today, lost, bought]
+      - type: fill_blank
+        sentence: "___ po ba kayo ng salamin dito?"
+        translation: "Do you sell eyeglasses here?"
+        answer: Nagbebenta
+        options: [Nagbebenta, Bumibili, Naghihintay]
+      - type: translate
+        prompt_en: I want to have my eyes checked.
+        answer_tl: Gusto ko pong magpa-check ng mata.
+        extra_words: [ngipin, bukas, mahal]
+      - type: choice
+        prompt: "'Ilang taon na ang salamin ninyo?' asks..."
+        answer: How old are your glasses?
+        distractors: [How much were your glasses?, Where did you buy your glasses?, What is your eye grade now?]
+        audio: ilang_taon_na_ang_salamin_ninyo
+        audio_text: Ilang taon na ang salamin ninyo?
+      - type: listen
+        audio: malabo_na_ang_paningin_ko
+        answer_tl: Malabo na ang paningin ko
+        extra_words: [malinaw, mata]
+      - type: translate
+        prompt_en: How much is an eye check here?
+        answer_tl: Magkano po ang check-up ng mata dito?
+        extra_words: [ngipin, salamin, bukas]
+  - id: optical-shop-2
+    title: The eye check
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: mata, en: eye }
+          - { tl: doktor ng mata, en: eye doctor }
+          - { tl: letra, en: letter }
+          - { tl: takpan, en: to cover }
+      - type: choice
+        prompt: "'Basahin po ninyo ang mga letra' means..."
+        answer: Please read the letters
+        distractors: [Please cover your left eye, Please look at the light, Please sit down here]
+        audio: basahin_po_ninyo_ang_mga_letra
+        audio_text: Basahin po ninyo ang mga letra.
+      - type: translate
+        prompt_tl: Takpan po ninyo ang kaliwang mata.
+        answer_en: Please cover your left eye.
+        extra_words: [right, hand, close]
+      - type: fill_blank
+        sentence: "Malabo po ang ___ ko sa malayo."
+        translation: "My eyesight is blurry at a distance."
+        answer: paningin
+        options: [paningin, pagkain, panahon]
+      - type: translate
+        prompt_en: I cannot read the small letters.
+        answer_tl: Hindi ko po mabasa ang maliliit na letra.
+        extra_words: [malalaki, bukas, mata]
+      - type: choice
+        prompt: "'May grado na po kayo sa kanan' means..."
+        answer: Your right eye already has a grade
+        distractors: [Your right eye has no grade at all, Your left eye has a grade already, Your right eye needs a new lens]
+        audio: may_grado_na_po_kayo_sa_kanan
+        audio_text: May grado na po kayo sa kanan.
+      - type: listen
+        audio: takpan_po_ninyo_ang_kaliwang_mata
+        answer_tl: Takpan po ninyo ang kaliwang mata
+        extra_words: [kanang, kamay]
+      - type: translate
+        prompt_en: My eyes get tired quickly.
+        answer_tl: Madaling mapagod ang mata ko.
+        extra_words: [ulo, mabagal, bukas]
+  - id: optical-shop-3
+    title: Choosing frames
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: frame, en: frame }
+          - { tl: masikip, en: too tight }
+          - { tl: magaan, en: light in weight }
+          - { tl: bagay, en: suits you }
+      - type: choice
+        prompt: "'Masikip po sa akin ito' means..."
+        answer: This is too tight for me
+        distractors: [This is too loose for me, This is too heavy for me, This is too dark for me]
+        audio: masikip_po_sa_akin_ito
+        audio_text: Masikip po sa akin ito.
+      - type: translate
+        prompt_tl: Meron po ba kayong mas magaan na frame?
+        answer_en: Do you have a lighter frame?
+        extra_words: [darker, cheaper, heavier]
+      - type: fill_blank
+        sentence: "___ po ba kayong itim na frame?"
+        translation: "Do you have a black frame?"
+        answer: Meron
+        options: [Meron, Gusto, Bagay]
+      - type: translate
+        prompt_en: Does this frame suit me?
+        answer_tl: Bagay po ba sa akin ang frame na ito?
+        extra_words: [mura, kulay, bukas]
+      - type: choice
+        prompt: "'Pwede ko po bang isukat?' means..."
+        answer: May I try it on?
+        distractors: [May I return it?, May I pay later?, May I see another?]
+        audio: pwede_ko_po_bang_isukat
+        audio_text: Pwede ko po bang isukat?
+      - type: listen
+        audio: bagay_po_ba_sa_akin_ang_frame_na_ito
+        answer_tl: Bagay po ba sa akin ang frame na ito
+        extra_words: [magkano, kulay]
+      - type: translate
+        prompt_en: How much is this frame?
+        answer_tl: Magkano po ang frame na ito?
+        extra_words: [lente, mura, bukas]
+  - id: optical-shop-4
+    title: Lenses and price
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: presyo, en: price }
+          - { tl: kasama na, en: already included }
+          - { tl: dagdag, en: extra }
+          - { tl: kalahati, en: half }
+      - type: choice
+        prompt: "'Dagdag po ang anti-radiation' means..."
+        answer: Anti-radiation costs extra
+        distractors: [Anti-radiation is included, Anti-radiation is free today, Anti-radiation is not available]
+        audio: dagdag_po_ang_anti_radiation
+        audio_text: Dagdag po ang anti-radiation.
+      - type: translate
+        prompt_tl: Kasama na po ba ang lente sa presyo?
+        answer_en: Is the lens included in the price?
+        extra_words: [frame, free, tomorrow]
+      - type: fill_blank
+        sentence: "Magkano po ang ___ na may anti-radiation?"
+        translation: "How much is the lens with anti-radiation?"
+        answer: lente
+        options: [lente, mata, presyo]
+      - type: translate
+        prompt_en: Is there a cheaper lens?
+        answer_tl: May mas murang lente po ba?
+        extra_words: [mahal, frame, bukas]
+      - type: choice
+        prompt: "'Dalawang libo po lahat' means..."
+        answer: It is two thousand in total
+        distractors: [It is two hundred in total, It is one thousand in total, It is two thousand for the frame]
+        audio: dalawang_libo_po_lahat
+        audio_text: Dalawang libo po lahat.
+      - type: listen
+        audio: may_mas_murang_lente_po_ba
+        answer_tl: May mas murang lente po ba
+        extra_words: [mahal, frame]
+      - type: translate
+        prompt_en: I will pay half now.
+        answer_tl: Magbabayad po ako ng kalahati ngayon.
+        extra_words: [bukas, lahat, lente]
+  - id: optical-shop-5
+    title: Contact lenses
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: contact lens, en: contact lens }
+          - { tl: mahapdi, en: stinging }
+          - { tl: alisin, en: to remove }
+          - { tl: maghugas ng kamay, en: to wash your hands }
+      - type: choice
+        prompt: "'Mahapdi po ang mata ko' means..."
+        answer: My eye stings
+        distractors: [My eye is itchy, My eye is watery, My eye is swollen]
+        audio: mahapdi_po_ang_mata_ko
+        audio_text: Mahapdi po ang mata ko.
+      - type: translate
+        prompt_tl: Huwag po kayong matulog na suot ang contact lens.
+        answer_en: Do not sleep wearing the contact lens.
+        extra_words: [drive, remove, morning]
+      - type: fill_blank
+        sentence: "___ po ninyo ang contact lens bago matulog."
+        translation: "Remove the contact lens before sleeping."
+        answer: Alisin
+        options: [Alisin, Isuot, Bilhin]
+      - type: translate
+        prompt_en: Wash your hands first.
+        answer_tl: Maghugas po muna kayo ng kamay.
+        extra_words: [mata, mamaya, tubig]
+      - type: choice
+        prompt: "'Gaano po katagal pwedeng isuot?' asks..."
+        answer: How long can it be worn?
+        distractors: [How much does it cost?, How many pairs are there?, When will it be ready?]
+        audio: gaano_po_katagal_pwedeng_isuot
+        audio_text: Gaano po katagal pwedeng isuot?
+      - type: listen
+        audio: mahapdi_po_ang_mata_ko
+        answer_tl: Mahapdi po ang mata ko
+        extra_words: [masakit, kamay]
+      - type: translate
+        prompt_en: My eyes get dry in the afternoon.
+        answer_tl: Natutuyo ang mata ko sa hapon.
+        extra_words: [umaga, masakit, kamay]
+  - id: optical-shop-6
+    title: Repairs and pick-up
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: naluwag, en: became loose }
+          - { tl: tornilyo, en: screw }
+          - { tl: nawawala, en: missing }
+          - { tl: malinaw, en: clear }
+      - type: choice
+        prompt: "'Naluwag po ang frame ko' means..."
+        answer: My frame became loose
+        distractors: [My frame got scratched, My frame got broken, My lens got dirty]
+        audio: naluwag_po_ang_frame_ko
+        audio_text: Naluwag po ang frame ko.
+      - type: translate
+        prompt_tl: Nawawala po ang tornilyo sa gilid.
+        answer_en: The screw on the side is missing.
+        extra_words: [lens, broken, front]
+      - type: fill_blank
+        sentence: "Pwede po bang ___ ang frame ko?"
+        translation: "Can my frame be adjusted?"
+        answer: i-adjust
+        options: [i-adjust, bilhin, isuot]
+      - type: translate
+        prompt_en: When can I pick it up?
+        answer_tl: Kailan ko po ito pwedeng kunin?
+        extra_words: [magkano, bukas, salamin]
+      - type: choice
+        prompt: "'Bukas po ng hapon, balikan na lang ninyo' means..."
+        answer: Come back tomorrow afternoon
+        distractors: [Come back tomorrow morning, Come back the day after tomorrow, Come back next week instead]
+        audio: bukas_po_ng_hapon_balikan_na_lang_ninyo
+        audio_text: Bukas po ng hapon, balikan na lang ninyo.
+      - type: listen
+        audio: kailan_ko_po_ito_pwedeng_kunin
+        answer_tl: Kailan ko po ito pwedeng kunin
+        extra_words: [magkano, bukas]
+      - type: translate
+        prompt_en: Thank you, the glasses are clear now.
+        answer_tl: Salamat po, malinaw na ang salamin.
+        extra_words: [malabo, bukas, mata]

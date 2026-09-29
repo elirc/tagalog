@@ -1,0 +1,335 @@
+id: explaining-how-things-work
+title: Explaining how something works
+section: fluency
+description: Walk someone through a process step by step and explain why each step matters.
+tip: >-
+  Process talk leans on "muna" (first), "tapos" or "pagkatapos" (then), and
+  "bago" (before). The pattern "Ang ginagawa mo, pinipindot mo ang pula" —
+  topic first, action after — is very common when explaining. For the reason
+  behind a step use "kasi" in speech and "dahil" in writing: "Huwag mong
+  patayin agad kasi nagse-save pa siya."
+lessons:
+  - id: explaining-how-things-work-1
+    title: Hakbang-hakbang
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: hakbang, en: step }
+          - { tl: muna, en: first / for now }
+          - { tl: pagkatapos, en: after that }
+          - { tl: paraan, en: method / way }
+      - type: choice
+        prompt: "Which sentence sets up the first step of a process?"
+        answer: Buksan mo muna ang takip bago mo hawakan ang loob.
+        distractors:
+          - Sarado na ang takip.
+          - Ang takip ay pula.
+          - Wala akong takip.
+        audio: buksan_mo_muna_ang_takip_bago_mo_hawakan_ang_loob
+        audio_text: Buksan mo muna ang takip bago mo hawakan ang loob.
+      - type: translate
+        prompt_tl: Unang hakbang, isaksak mo ang kable; pangalawa, pindutin mo ang pula.
+        answer_en: First step, plug in the cable; second, press the red one.
+        accept: ["Step one, plug in the cable; step two, press the red button"]
+        extra_words: [remove, later, tomorrow]
+        audio: unang_hakbang_isaksak_mo_ang_kable
+      - type: fill_blank
+        sentence: "___ mo ang tubig bago mo ilagay ang bigas."
+        translation: "Boil the water before you put in the rice."
+        answer: Pakuluan
+        options: [Pakuluan, Ibuhos, Ihagis]
+      - type: translate
+        prompt_en: After that, wait about two minutes.
+        answer_tl: Pagkatapos noon, maghintay ka ng mga dalawang minuto.
+        extra_words: [muna, mabilis, kahapon]
+      - type: listen
+        audio: buksan_mo_muna_ang_takip_bago_mo_hawakan_ang_loob
+        answer_tl: Buksan mo muna ang takip bago mo hawakan ang loob
+        extra_words: [pagkatapos, hakbang]
+      - type: choice
+        prompt: "'Ganito ang paraan' means..."
+        answer: This is how it's done
+        distractors:
+          - That's the wrong way
+          - I don't know how
+          - It's already finished
+        audio: ganito_ang_paraan
+        audio_text: Ganito ang paraan.
+      - type: fill_blank
+        sentence: "May tatlong ___ lang, madali lang talaga."
+        translation: "There are only three steps, it really is easy."
+        answer: hakbang
+        options: [hakbang, bahay, tao]
+        audio: may_tatlong_hakbang_lang_madali_lang_talaga
+  - id: explaining-how-things-work-2
+    title: Bakit ganito
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "Which line explains the reason behind a step?"
+        answer: Huwag mong patayin agad kasi nagse-save pa siya.
+        distractors:
+          - Patayin mo na.
+          - Ayoko niyan.
+          - Sira na yata.
+        audio: huwag_mong_patayin_agad_kasi_nagse_save_pa_siya
+        audio_text: Huwag mong patayin agad kasi nagse-save pa siya.
+      - type: match
+        pairs:
+          - { tl: kasi, en: because (spoken) }
+          - { tl: dahil, en: because (formal) }
+          - { tl: kaya, en: that's why }
+          - { tl: para, en: so that }
+      - type: translate
+        prompt_en: We do it slowly so nothing breaks.
+        answer_tl: Dahan-dahan natin itong ginagawa para walang masira.
+        extra_words: [mabilis, bukas, malaki]
+        grading: { hyphens: true }
+      - type: fill_blank
+        sentence: "Mainit ang makina, ___ kailangang hintayin muna."
+        translation: "The machine is hot, that's why you have to wait first."
+        answer: kaya
+        options: [kaya, kasi, pero]
+      - type: translate
+        prompt_tl: Kailangan ng malamig na tubig para hindi mapaso ang kamay mo.
+        answer_en: You need cold water so your hand doesn't get burned.
+        accept: ["Cold water is needed so you don't burn your hand"]
+        extra_words: [hot, forget, cheap]
+        audio: kailangan_ng_malamig_na_tubig_para_hindi_mapaso
+      - type: listen
+        audio: huwag_mong_patayin_agad_kasi_nagse_save_pa_siya
+        answer_tl: Huwag mong patayin agad kasi nagse-save pa siya
+        accept: ["Huwag mong patayin agad kasi nagse save pa siya"]
+        extra_words: [dahil, kaya]
+        grading: { hyphens: true }
+      - type: choice
+        prompt: "A learner asks 'Bakit ganoon?' You are being asked for..."
+        answer: The reason
+        distractors:
+          - The price
+          - The time
+          - The place
+        audio: bakit_ganoon
+        audio_text: Bakit ganoon?
+      - type: fill_blank
+        sentence: "Pinipiga mo ito ___ lumabas ang tubig."
+        translation: "You squeeze it so the water comes out."
+        answer: para
+        options: [para, kasi, pero]
+        audio: pinipiga_mo_ito_para_lumabas_ang_tubig
+  - id: explaining-how-things-work-3
+    title: Mga bahagi
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: bahagi, en: part }
+          - { tl: pindutan, en: button }
+          - { tl: takip, en: cover / lid }
+          - { tl: kable, en: cable }
+      - type: choice
+        prompt: "Which sentence names a part and says what it does?"
+        answer: Ang berdeng pindutan ang nagbubukas ng makina.
+        distractors:
+          - May pindutan diyan.
+          - Berde ang makina.
+          - Wala akong makita.
+        audio: ang_berdeng_pindutan_ang_nagbubukas_ng_makina
+        audio_text: Ang berdeng pindutan ang nagbubukas ng makina.
+      - type: translate
+        prompt_en: This part controls the temperature.
+        answer_tl: Ang bahaging ito ang kumokontrol sa temperatura.
+        extra_words: [tubig, mahal, kahapon]
+      - type: fill_blank
+        sentence: "Nasa likod ang ___ ng kuryente."
+        translation: "The power cable is at the back."
+        answer: kable
+        options: [kable, takip, pinto]
+      - type: translate
+        prompt_tl: Kapag pula ang ilaw, ibig sabihin hindi pa handa ang makina.
+        answer_en: When the light is red, it means the machine isn't ready yet.
+        accept: ["A red light means the machine is not ready"]
+        extra_words: [green, broken, cheaper]
+        audio: kapag_pula_ang_ilaw_ibig_sabihin_hindi_pa_handa
+      - type: listen
+        audio: ang_berdeng_pindutan_ang_nagbubukas_ng_makina
+        answer_tl: Ang berdeng pindutan ang nagbubukas ng makina
+        extra_words: [kable, takip]
+      - type: choice
+        prompt: "'Ibig sabihin' introduces..."
+        answer: An explanation of what something means
+        distractors:
+          - A question
+          - A complaint
+          - An apology
+        audio: ibig_sabihin
+        audio_text: Ibig sabihin
+      - type: fill_blank
+        sentence: "Alisin mo ang ___ bago mo linisin ang loob."
+        translation: "Remove the cover before you clean the inside."
+        answer: takip
+        options: [takip, kable, ilaw]
+        audio: alisin_mo_ang_takip_bago_mo_linisin_ang_loob
+  - id: explaining-how-things-work-4
+    title: Pag-uulit at paglilinaw
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "The listener didn't follow. Which is the most helpful response?"
+        answer: Sige, uulitin ko nang mas mabagal.
+        distractors:
+          - Sabi ko na nga ba.
+          - Ikaw na lang bahala.
+          - Tapos na ang usapan.
+        audio: sige_uulitin_ko_nang_mas_mabagal
+        audio_text: Sige, uulitin ko nang mas mabagal.
+      - type: match
+        pairs:
+          - { tl: ulitin, en: to repeat }
+          - { tl: linawin, en: to clarify }
+          - { tl: naiintindihan mo ba, en: do you understand }
+          - { tl: subukan mo, en: you try it }
+      - type: translate
+        prompt_tl: "Linawin ko lang: hindi mo pinipindot, hinahawakan mo nang matagal."
+        answer_en: "Let me clarify: you don't tap it, you hold it down."
+        accept: ["To be clear, you don't press it, you hold it"]
+        extra_words: [never, faster, tomorrow]
+        audio: linawin_ko_lang_hindi_mo_pinipindot
+      - type: fill_blank
+        sentence: "___ mo muna, tutulungan kita kung mahirapan ka."
+        translation: "You try it first, I'll help if you struggle."
+        answer: Subukan
+        options: [Subukan, Kalimutan, Ibenta]
+      - type: translate
+        prompt_en: Tell me which step wasn't clear.
+        answer_tl: Sabihin mo kung aling hakbang ang hindi malinaw.
+        extra_words: [lahat, mahal, bukas]
+      - type: listen
+        audio: sige_uulitin_ko_nang_mas_mabagal
+        answer_tl: Sige, uulitin ko nang mas mabagal
+        accept: ["Sige uulitin ko nang mas mabagal"]
+        extra_words: [linawin, subukan]
+      - type: choice
+        prompt: "Which question invites the listener to show they understood?"
+        answer: Pwede mo bang ulitin sa akin ang mga hakbang?
+        distractors:
+          - Tapos na ba tayo?
+          - Gusto mo bang umuwi?
+          - Mahal ba ito?
+        audio: pwede_mo_bang_ulitin_sa_akin_ang_mga_hakbang
+        audio_text: Pwede mo bang ulitin sa akin ang mga hakbang?
+      - type: fill_blank
+        sentence: "Kung hindi pa ___, tanungin mo lang ako ulit."
+        translation: "If it's still not clear, just ask me again."
+        answer: malinaw
+        options: [malinaw, masarap, mabigat]
+        audio: kung_hindi_pa_malinaw_tanungin_mo_lang_ako_ulit
+  - id: explaining-how-things-work-5
+    title: Buong proseso
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: proseso, en: process }
+          - { tl: sa huli, en: in the end }
+          - { tl: awtomatiko, en: automatic }
+          - { tl: mano-mano, en: done by hand }
+      - type: translate
+        prompt_tl: Awtomatiko ang una at pangalawang hakbang, mano-mano lang ang huli.
+        answer_en: The first and second steps are automatic, only the last one is manual.
+        accept: ["Steps one and two are automatic, the last is done by hand"]
+        extra_words: [broken, cheaper, yesterday]
+        audio: awtomatiko_ang_una_at_pangalawang_hakbang
+      - type: choice
+        prompt: "Which sentence summarises a whole process in one line?"
+        answer: Sa madaling salita, sinasala mo, tapos pinapainit, tapos binobote.
+        distractors:
+          - Mahirap ipaliwanag.
+          - Ganoon lang iyon.
+          - May makina kami.
+        audio: sa_madaling_salita_sinasala_mo_tapos_pinapainit_tapos
+        audio_text: Sa madaling salita, sinasala mo, tapos pinapainit, tapos binobote.
+      - type: fill_blank
+        sentence: "Sa ___, dalawang oras lang ang buong proseso."
+        translation: "In the end, the whole process takes only two hours."
+        answer: huli
+        options: [huli, umaga, gabi]
+      - type: translate
+        prompt_en: The rest of it the machine does on its own.
+        answer_tl: Ang natitira, ang makina na ang gumagawa nito.
+        extra_words: [tao, mahal, bukas]
+      - type: listen
+        audio: sa_madaling_salita_sinasala_mo_tapos_pinapainit
+        answer_tl: Sa madaling salita, sinasala mo, tapos pinapainit
+        accept: ["Sa madaling salita sinasala mo tapos pinapainit"]
+        extra_words: [binobote, proseso]
+      - type: choice
+        prompt: "'Mano-mano' describes work that is..."
+        answer: Done by hand
+        distractors:
+          - Done by machine
+          - Done tomorrow
+          - Done for free
+        audio: mano_mano
+        audio_text: Mano-mano
+      - type: fill_blank
+        sentence: "Mahaba ang ___, pero hindi naman mahirap."
+        translation: "The process is long, but it isn't difficult."
+        answer: proseso
+        options: [proseso, gabi, presyo]
+        audio: mahaba_ang_proseso_pero_hindi_naman_mahirap
+  - id: explaining-how-things-work-6
+    title: Turuan mo ako
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "A colleague asks you to teach them. Which reply is warm and clear?"
+        answer: Sige, ipapakita ko sa iyo — panoorin mo muna ako minsan.
+        distractors:
+          - Ayoko, abala ako.
+          - Basahin mo na lang ang manual.
+          - Hindi mo matututuhan iyan.
+        audio: sige_ipapakita_ko_sa_iyo_panoorin_mo_muna_ako_minsan
+        audio_text: Sige, ipapakita ko sa iyo — panoorin mo muna ako minsan.
+      - type: match
+        pairs:
+          - { tl: ipakita, en: to show }
+          - { tl: panoorin, en: to watch }
+          - { tl: sanayin, en: to practice / train }
+          - { tl: kabisaduhin, en: to memorize }
+      - type: translate
+        prompt_tl: Panoorin mo muna ako, tapos ikaw naman ang susubok.
+        answer_en: Watch me first, then it's your turn to try.
+        accept: ["Watch me first, then you try it yourself"]
+        extra_words: [later, refuse, expensive]
+        audio: panoorin_mo_muna_ako_tapos_ikaw_naman_ang_susubok
+      - type: fill_blank
+        sentence: "Hindi mo kailangang ___, basta alam mo ang dahilan."
+        translation: "You don't need to memorize it, as long as you know the reason."
+        answer: kabisaduhin
+        options: [kabisaduhin, itapon, bilhin]
+      - type: translate
+        prompt_en: Don't worry, everyone gets it wrong the first time.
+        answer_tl: Huwag kang mag-alala, lahat namin nagkamali noong una.
+        extra_words: [galit, mahal, bukas]
+      - type: listen
+        audio: panoorin_mo_muna_ako_tapos_ikaw_naman_ang_susubok
+        answer_tl: Panoorin mo muna ako, tapos ikaw naman ang susubok
+        accept: ["Panoorin mo muna ako tapos ikaw naman ang susubok"]
+        extra_words: [ipakita, sanayin]
+      - type: choice
+        prompt: "Which closes the lesson and leaves the door open?"
+        answer: Ayan, kaya mo na — tawagan mo lang ako kung may tanong.
+        distractors:
+          - Tapos na, huwag ka nang magtatanong.
+          - Mali pa rin iyan.
+          - Bahala ka na sa buhay mo.
+        audio: ayan_kaya_mo_na_tawagan_mo_lang_ako_kung_may_tanong
+        audio_text: Ayan, kaya mo na — tawagan mo lang ako kung may tanong.
+      - type: fill_blank
+        sentence: "Kailangan mo lang ___ nang paulit-ulit hanggang sanay ka na."
+        translation: "You just need to practice over and over until you're used to it."
+        answer: magsanay
+        options: [magsanay, matulog, umalis]
+        audio: kailangan_mo_lang_magsanay_nang_paulit_ulit

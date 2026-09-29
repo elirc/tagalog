@@ -1,0 +1,441 @@
+# Generated from 618-recounting-a-conversation.yaml. Review pass 8 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: recounting-a-conversation-review-08
+title: Recounting a conversation - Review 8
+section: fluency
+description: "Review recounting a conversation. Recommended interval: three months later."
+tip: Answer from memory before using choices or hints. This long-term retention pass changes the exercise
+  order between reviews.
+lessons:
+  - id: recounting-a-conversation-2-review-08
+    title: Sabi raw ng iba - Long-term retention
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: sabi raw ng kapatid niya
+            en: his sibling supposedly said
+          - tl: narinig ko lang sa iba
+            en: I only heard it from someone else
+          - tl: hindi ko na alam kung totoo
+            en: I no longer know if it is true
+          - tl: galing sa kanya mismo
+            en: it came from her directly
+      - audio: sabi_niya_aalis_daw_sila_bukas_ng_umaga
+        type: fill_blank
+        sentence: Sabi niya, aalis ___ sila bukas ng umaga.
+        translation: She said they're leaving tomorrow morning.
+        answer: daw
+        options:
+          - daw
+          - raw
+          - po
+      - audio: sabi_raw_ng_kapatid_niya
+        audio_text: Sabi raw ng kapatid niya.
+        type: choice
+        prompt: "'Sabi raw ng kapatid niya' tells you the information..."
+        answer: passed through at least two people before it reached you
+        distractors:
+          - came straight from the sibling to you
+          - has already been confirmed
+          - is about you
+      - audio: hindi_ko_na_alam_kung_totoo_iyon
+        type: listen
+        answer_tl: Hindi ko na alam kung totoo iyon
+        extra_words:
+          - tsismis
+          - narinig
+      - type: translate
+        prompt_en: He says he isn't sure whether the outing is still on.
+        answer_tl: Hindi raw siya sigurado kung tuloy ang lakad.
+        extra_words:
+          - kanselado
+          - bukas
+          - kami
+      - type: fill_blank
+        sentence: Galing ___ kanya mismo ang balita, hindi tsismis.
+        translation: The news came from her directly, it isn't gossip.
+        answer: sa
+        options:
+          - sa
+          - ng
+          - ang
+      - audio: narinig_ko_lang_sa_iba
+        type: translate
+        prompt_tl: Narinig ko lang sa iba, kaya hindi ko masasabing totoo.
+        answer_en: I only heard it from other people, so I can't say it's true.
+        accept:
+          - I just heard it from others, so I can't say that it is true
+        extra_words:
+          - saw
+          - cheaper
+          - tomorrow
+      - audio: sabi_niya_sabi_raw_ng_kapatid_niya
+        audio_text: Sabi niya, sabi raw ng kapatid niya, lilipat sila sa Cebu.
+        type: choice
+        prompt: Which makes clear that you are passing on a second-hand report?
+        answer: Sabi niya, sabi raw ng kapatid niya, lilipat sila sa Cebu.
+        distractors:
+          - Lilipat sila sa Cebu, sigurado ako.
+          - Nakita ko silang naglilipat ng gamit.
+          - Lilipat sila, sabi ko sa kanila.
+  - id: recounting-a-conversation-3-review-08
+    title: Eksakto o pahapyaw - Long-term retention
+    xp: 10
+    exercises:
+      - audio: hindi_ko_na_maalala_ang_eksaktong_salita
+        audio_text: Hindi ko na maalala ang eksaktong salita, pero ganito ang ibig niyang sabihin.
+        type: choice
+        prompt: Which signals that you are paraphrasing rather than quoting?
+        answer: Hindi ko na maalala ang eksaktong salita, pero ganito ang ibig niyang sabihin.
+        distractors:
+          - Ito mismo ang sinabi niya, tandang-tanda ko ang bawat salita.
+          - Narinig ko mismo ang bawat salita niya, wala akong nakaligtaan.
+          - Salita sa salita, ganito mismo ang sinabi niya sa amin.
+      - type: match
+        pairs:
+          - tl: ang eksaktong sinabi niya
+            en: her exact words
+          - tl: ganito ang ibig niyang sabihin
+            en: this is what she meant
+          - tl: hindi ko na maalala ang salita
+            en: I can no longer recall the wording
+          - tl: ang punto niya
+            en: her point was
+      - audio: ito_mismo_ang_sinabi_niya
+        type: fill_blank
+        sentence: Ito ___ ang sinabi niya, hindi ko binago ang kahit isang salita.
+        translation: This is exactly what she said, I didn't change a single word.
+        answer: mismo
+        options:
+          - mismo
+          - lang
+          - kaya
+      - audio: ang_punto_niya
+        audio_text: Ang punto niya...
+        type: choice
+        prompt: Why say 'ang punto niya' instead of quoting the person?
+        answer: it gives the gist when the exact words don't matter
+        distractors:
+          - it proves that you were there
+          - it makes the report sound formal
+          - it shows that you disagree
+      - audio: ganito_ang_ibig_niyang_sabihin
+        type: listen
+        answer_tl: Ganito ang ibig niyang sabihin
+        extra_words:
+          - eksakto
+          - punto
+      - type: translate
+        prompt_en: I'm only summarizing what he told me.
+        answer_tl: Binubuod ko lang ang sinabi niya sa akin.
+        extra_words:
+          - kinalimutan
+          - bukas
+          - kami
+      - type: fill_blank
+        sentence: Ang ___ niya, wala siyang oras ngayong linggo.
+        translation: Her point was that she has no time this week.
+        answer: punto
+        options:
+          - punto
+          - tanong
+          - pangalan
+      - audio: ang_eksaktong_sinabi_niya_hindi_ko_kaya_ngayon
+        type: translate
+        prompt_tl: Ang eksaktong sinabi niya, 'Hindi ko kaya ngayon.'
+        answer_en: Her exact words were that she can't do it right now.
+        accept:
+          - What she said exactly was that she cannot do it right now
+        extra_words:
+          - never
+          - louder
+          - tomorrow
+  - id: recounting-a-conversation-4-review-08
+    title: Kuno at diumano - Long-term retention
+    xp: 10
+    exercises:
+      - audio: nahuli_diumano_ang_suspek_kagabi
+        type: translate
+        prompt_tl: Nahuli diumano ang suspek kagabi.
+        answer_en: The suspect was allegedly caught last night.
+        accept:
+          - Reportedly the suspect was caught last night
+        extra_words:
+          - released
+          - quietly
+          - tomorrow
+      - audio: mabait_kuno_siya_pero_ang_sungit_niya
+        audio_text: Mabait kuno siya, pero ang sungit niya sa mga katulong.
+        type: choice
+        prompt: "'Mabait kuno siya, pero ang sungit niya sa mga katulong.' The speaker..."
+        answer: doubts the claim that he is kind
+        distractors:
+          - confirms that he is kind
+          - is asking whether he is kind
+          - says that he used to be kind
+      - type: match
+        pairs:
+          - tl: kuno
+            en: supposedly
+          - tl: diumano
+            en: allegedly
+          - tl: tsismis lang iyan
+            en: that is only gossip
+          - tl: may narinig akong iba
+            en: I heard something different
+      - audio: mabait_kuno_siya_pero_wala_pa_akong_nakikitang_patunay
+        type: fill_blank
+        sentence: Mabait ___ siya, pero wala pa akong nakikitang patunay.
+        translation: He's supposedly kind, but I haven't seen any proof yet.
+        answer: kuno
+        options:
+          - kuno
+          - kaya
+          - dahil
+      - audio: diumano
+        audio_text: diumano
+        type: choice
+        prompt: "'Diumano' belongs mostly to..."
+        answer: news reports and formal writing
+        distractors:
+          - casual talk among close friends
+          - baby talk
+          - text messages between barkada
+      - audio: huwag_mong_basta_paniwalaan_iyan
+        type: listen
+        answer_tl: Huwag mong basta paniwalaan iyan
+        extra_words:
+          - tsismis
+          - totoo
+      - type: translate
+        prompt_en: He supposedly left earlier, but his bag is still here.
+        answer_tl: Umalis kuno siya kanina, pero nandito pa ang bag niya.
+        extra_words:
+          - dumating
+          - bukas
+          - wala
+      - type: fill_blank
+        sentence: Busy ___ siya, pero nakita ko siyang nasa mall kanina.
+        translation: He's supposedly busy, but I saw him at the mall earlier.
+        answer: kuno
+        options:
+          - kuno
+          - po
+          - nga
+  - id: recounting-a-conversation-5-review-08
+    title: Tanong at pakiusap - Long-term retention
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ niya ako kung libre ako sa Sabado.
+        translation: He asked me whether I'm free on Saturday.
+        answer: Tinanong
+        options:
+          - Tinanong
+          - Sinabi
+          - Sinagot
+      - audio: tinanong_niya_kung_kailan_ako_uuwi
+        type: translate
+        prompt_tl: Tinanong niya kung kailan ako uuwi, sabi ko mamayang gabi.
+        answer_en: She asked when I was going home, and I said tonight.
+        accept:
+          - She asked me when I would go home, and I said this evening
+        extra_words:
+          - yesterday
+          - cheaper
+          - refused
+      - audio: pinakiusapan_niya_akong_samahan_siya_sa_ospital
+        audio_text: Pinakiusapan niya akong samahan siya sa ospital.
+        type: choice
+        prompt: Which one reports a request rather than a plain statement?
+        answer: Pinakiusapan niya akong samahan siya sa ospital.
+        distractors:
+          - Sinabi niyang pupunta siya sa ospital.
+          - Tinanong niya kung nasaan ang ospital.
+          - Nagreklamo siya tungkol sa ospital.
+      - type: match
+        pairs:
+          - tl: tinanong niya kung
+            en: she asked whether
+          - tl: pinakiusapan niya ako
+            en: she asked me a favour
+          - tl: inutusan niya ako
+            en: she ordered me
+          - tl: sumagot ako ng hindi
+            en: I answered no
+      - audio: sumagot_ako_ng_hindi_dahil_wala_akong_pera
+        type: fill_blank
+        sentence: ___ ako ng hindi dahil wala akong pera noon.
+        translation: I answered no because I had no money then.
+        answer: Sumagot
+        options:
+          - Sumagot
+          - Tumawag
+          - Nagtanong
+      - audio: inutusan_o_pinakiusapan
+        audio_text: Inutusan o pinakiusapan?
+        type: choice
+        prompt: "'Inutusan niya ako' differs from 'pinakiusapan niya ako' because..."
+        answer: an utos is an order while a pakiusap is a request
+        distractors:
+          - an utos is the politer of the two
+          - they are only spelling variants
+          - a pakiusap cannot be refused
+      - audio: pinakiusapan_niya_akong_maghintay
+        type: listen
+        answer_tl: Pinakiusapan niya akong maghintay
+        extra_words:
+          - inutusan
+          - umalis
+      - type: translate
+        prompt_en: She had me buy medicine on the way home.
+        answer_tl: Pinabili niya ako ng gamot pauwi.
+        extra_words:
+          - pagkain
+          - bukas
+          - kanina
+  - id: recounting-a-conversation-6-review-08
+    title: Buong usapan - Long-term retention
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: His reply was that he would think about it first.
+        answer_tl: Ang sagot niya, pag-iisipan muna niya.
+        extra_words:
+          - tatanggihan
+          - bukas
+          - kami
+      - type: fill_blank
+        sentence: Ang ___ kong sinabi sa kanya, pasensya na.
+        translation: The first thing I said to her was sorry.
+        answer: una
+        options:
+          - una
+          - bukas
+          - wala
+      - audio: doon_nagtapos_ang_usapan_namin
+        type: translate
+        prompt_tl: Doon nagtapos ang usapan namin, hindi na kami nagkaintindihan.
+        answer_en: That's where our conversation ended, we couldn't understand each other anymore.
+        accept:
+          - Our talk ended there, we no longer understood each other
+        extra_words:
+          - began
+          - cheaper
+          - tomorrow
+      - type: match
+        pairs:
+          - tl: una kong sinabi
+            en: the first thing I said
+          - tl: ang sagot naman niya
+            en: his reply was
+          - tl: doon nagtapos ang usapan
+            en: that is where the talk ended
+          - tl: ang kinalabasan
+            en: the outcome
+      - audio: tinanong_niya_kung_tuloy_ang_lakad
+        audio_text: Tinanong niya kung tuloy ang lakad, sabi ko oo, tapos sabi niya susunod na lang siya.
+        type: choice
+        prompt: Which retells the exchange in an order the listener can follow?
+        answer: Tinanong niya kung tuloy ang lakad, sabi ko oo, tapos sabi niya susunod na lang siya.
+        distractors:
+          - Susunod na lang daw siya, tapos tinanong niya kung tuloy ang lakad.
+          - Sabi ko oo, bago pa siya magtanong kung tuloy ang lakad.
+          - Sabi niya susunod siya, kaya tinanong ko kung sino siya.
+      - audio: sa_huli_pumayag_siyang_tumulong_sa_amin
+        type: fill_blank
+        sentence: Sa huli, ___ siyang tumulong sa amin.
+        translation: In the end she agreed to help us.
+        answer: pumayag
+        options:
+          - pumayag
+          - tumanggi
+          - natulog
+      - audio: ang_kinalabasan_pumayag_siyang_tumulong
+        audio_text: Ang kinalabasan, pumayag siyang tumulong.
+        type: choice
+        prompt: Which line hands the listener the outcome of the conversation?
+        answer: Ang kinalabasan, pumayag siyang tumulong.
+        distractors:
+          - Nag-usap kami nang matagal.
+          - Tumawag siya nang alas-otso.
+          - Nasa opisina kami noon.
+      - audio: doon_nagsimula_ang_hindi_pagkakaintindihan
+        type: listen
+        answer_tl: Doon nagsimula ang hindi pagkakaintindihan
+        extra_words:
+          - nagtapos
+          - usapan
+  - id: recounting-a-conversation-1-review-08
+    title: Sabi ko sabi niya - Long-term retention
+    xp: 10
+    exercises:
+      - audio: ang_sabi_niya_sa_akin_huwag_daw_akong_mag_alala
+        type: fill_blank
+        sentence: Ang ___ niya sa akin, huwag daw akong mag-alala.
+        translation: What she told me was not to worry.
+        answer: sabi
+        options:
+          - sabi
+          - tanong
+          - sagot
+      - audio: sabi_ko_sabi_niya
+        audio_text: Sabi ko... sabi niya...
+        type: choice
+        prompt: In a retelling, why alternate 'sabi ko' and 'sabi niya'?
+        answer: it lets the listener follow who is speaking
+        distractors:
+          - it makes the story sound formal
+          - it shows that you disagreed
+          - it marks the verbs as past tense
+      - audio: ganito_kasi_ang_usapan_namin
+        type: listen
+        answer_tl: Ganito kasi ang usapan namin
+        extra_words:
+          - sagot
+          - kahapon
+      - type: translate
+        prompt_en: She said she would call me tonight.
+        answer_tl: Sabi niya, tatawagan niya ako mamayang gabi.
+        extra_words:
+          - bukas
+          - sinulatan
+          - hindi
+      - type: fill_blank
+        sentence: ___ ko sa kanya, hindi ako makakapunta.
+        translation: I told her that I couldn't come.
+        answer: Sabi
+        options:
+          - Sabi
+          - Tanong
+          - Sagot
+      - audio: sabi_ko_sa_kanya_na_pagod_ako
+        type: translate
+        prompt_tl: Sabi ko sa kanya, pagod ako, sabi naman niya, magpahinga raw ako.
+        answer_en: I told her I was tired, and she said I should rest.
+        accept:
+          - I said to her that I was tired, and she said for me to rest
+        extra_words:
+          - angry
+          - cheaper
+          - tomorrow
+      - audio: ganito_ang_usapan_namin_kahapon
+        audio_text: Ganito ang usapan namin kahapon, sabi ko sa kanya...
+        type: choice
+        prompt: Which line sets up a conversation you are about to retell?
+        answer: Ganito ang usapan namin kahapon, sabi ko sa kanya...
+        distractors:
+          - Wala kaming pinag-usapan kahapon, normal lang ang araw.
+          - Hindi ko siya nakausap kahapon, pareho kaming abala.
+          - Bukas pa kami mag-uusap, wala pa akong maikukwento.
+      - type: match
+        pairs:
+          - tl: sabi ko sa kanya
+            en: I told her
+          - tl: sabi naman niya
+            en: and she said
+          - tl: ang sabi niya sa akin
+            en: what she told me
+          - tl: ganito ang usapan namin
+            en: here is how our talk went

@@ -1,0 +1,593 @@
+# Generated from 402-particles.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: particles-review-02
+title: Enclitic particles - Review 2
+section: grammar-core
+description: "Review enclitic particles. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: particles-2-review-02
+    title: Ba, the question particle - Guided recall
+    xp: 10
+    exercises:
+      - audio: kumain_ka_ba
+        type: fill_blank
+        sentence: Kumain ka ___?
+        translation: Did you eat?
+        answer: ba
+        options:
+          - ba
+          - na
+          - pa
+      - hint: Tagalog has no question word order — "ba" does the job.
+        type: choice
+        prompt: Adding 'ba' to a statement turns it into...
+        answer: A yes/no question
+        distractors:
+          - A command
+          - A past-tense sentence
+          - A polite request
+      - type: match
+        pairs:
+          - tl: Ikaw ba?
+            en: Is it you?
+          - tl: Talaga ba?
+            en: Really?
+          - tl: Sigurado ka ba?
+            en: Are you sure?
+      - type: fill_blank
+        sentence: Pupunta ___ kayo sa pista?
+        translation: Are you going to the fiesta?
+        answer: ba
+        options:
+          - ba
+          - daw
+          - lang
+      - hint: '"ba" follows the pronoun, not the whole phrase.'
+        type: choice
+        prompt: "Turn 'Gusto mo ito' into a question:"
+        answer: Gusto mo ba ito?
+        distractors:
+          - Ba gusto mo ito?
+          - Gusto mo ito ba?
+          - Gusto ba mo ito?
+      - audio: masarap_ba_ang_adobo
+        type: translate
+        prompt_tl: Masarap ba ang adobo?
+        answer_en: Is the adobo delicious?
+        extra_words:
+          - expensive
+          - was
+          - they
+      - audio: pilipino_ka_ba
+        type: listen
+        answer_tl: Pilipino ka ba
+        accept:
+          - Pilipino ka ba?
+        extra_words:
+          - siya
+          - hindi
+      - audio: pilipino_ka_ba
+        type: translate
+        prompt_en: Are you Filipino?
+        answer_tl: Pilipino ka ba?
+        extra_words:
+          - siya
+          - hindi
+          - na
+  - id: particles-3-review-02
+    title: Daw and raw - Guided recall
+    xp: 10
+    exercises:
+      - audio: uulan_daw_bukas
+        type: fill_blank
+        sentence: Uulan ___ bukas.
+        translation: They say it will rain tomorrow.
+        answer: daw
+        options:
+          - daw
+          - raw
+          - lang
+      - type: match
+        pairs:
+          - tl: daw / raw
+            en: reportedly
+          - tl: sabi nila
+            en: they said
+          - tl: balita ko
+            en: I heard
+      - audio: mayaman_daw_siya
+        type: translate
+        prompt_tl: Mayaman daw siya.
+        answer_en: They say he is rich.
+        accept:
+          - They say she is rich
+          - Apparently he is rich
+          - Supposedly he is rich
+        extra_words:
+          - poor
+          - was
+          - here
+      - hint: It marks the information as second-hand.
+        type: choice
+        prompt: "'daw' in a sentence means..."
+        answer: They say / reportedly
+        distractors:
+          - Also
+          - Only
+          - Already
+      - hint: After a vowel, "raw" is the standard written form; conversational usage varies.
+        type: fill_blank
+        sentence: Maganda ___ ang pelikula.
+        translation: They say the movie is good.
+        answer: raw
+        options:
+          - raw
+          - daw
+          - ba
+      - audio: masarap_daw_ang_pagkain
+        type: translate
+        prompt_en: They say the food is delicious.
+        answer_tl: Masarap daw ang pagkain.
+        extra_words:
+          - raw
+          - mahal
+          - po
+      - audio: uulan_daw_bukas
+        type: listen
+        answer_tl: Uulan daw bukas
+        extra_words:
+          - raw
+          - ngayon
+      - hint: Same vowel rule as din/rin.
+        type: choice
+        prompt: After a word ending in a vowel, 'daw' becomes...
+        answer: raw
+        distractors:
+          - rin
+          - na
+          - po
+  - id: particles-4-review-02
+    title: Naman - Guided recall
+    xp: 10
+    exercises:
+      - audio: ako_naman
+        type: translate
+        prompt_en: My turn now.
+        answer_tl: Ako naman.
+        accept:
+          - Ako naman ngayon
+        extra_words:
+          - ikaw
+          - siya
+          - lang
+      - hint: '"naman" turns a bare order into a friendly plea.'
+        type: fill_blank
+        sentence: Tulungan mo ___ ako.
+        translation: Please help me.
+        answer: naman
+        options:
+          - naman
+          - lang
+          - daw
+      - audio: ang_init_naman_ngayon
+        type: translate
+        prompt_tl: Ang init naman ngayon.
+        answer_en: It is so hot today.
+        accept:
+          - It's so hot today
+          - It's really hot today
+        extra_words:
+          - cold
+          - tomorrow
+          - was
+      - audio: ikaw_naman
+        audio_text: Ikaw naman.
+        type: choice
+        prompt: At videoke, your friend hands you the mic and says 'Ikaw naman.' They mean...
+        answer: Your turn now
+        distractors:
+          - You are too loud
+          - You sing badly
+          - Sing with me
+      - type: match
+        pairs:
+          - tl: Ikaw naman.
+            en: Your turn.
+          - tl: Ako naman.
+            en: My turn. / As for me.
+          - tl: Ang init naman!
+            en: It is so hot!
+      - type: fill_blank
+        sentence: Ang bagal ___ ng jeep.
+        translation: The jeep is so slow.
+        answer: naman
+        options:
+          - naman
+          - lang
+          - pala
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: What does 'naman' do to a request?
+        answer: Softens it, making it sound gentler
+        distractors:
+          - Makes it a question
+          - Makes it past tense
+          - Makes it formal
+      - audio: ikaw_naman
+        type: listen
+        answer_tl: Ikaw naman
+        extra_words:
+          - ako
+          - siya
+  - id: particles-5-review-02
+    title: Lang - Guided recall
+    xp: 10
+    exercises:
+      - audio: tubig_lang_salamat
+        type: listen
+        answer_tl: Tubig lang salamat
+        accept:
+          - Tubig lang, salamat
+        extra_words:
+          - kape
+          - sandali
+      - audio: isang_daan_lang
+        type: translate
+        prompt_en: It is only one hundred pesos.
+        answer_tl: Isang daan lang.
+        accept:
+          - Isang daan lang po
+        extra_words:
+          - mahal
+          - sobra
+          - ba
+      - audio: tingin_lang_ako
+        hint: What you tell a tindera who asks if you are buying.
+        type: fill_blank
+        sentence: Tingin ___ ako.
+        translation: I am just looking.
+        answer: lang
+        options:
+          - lang
+          - na
+          - ba
+      - audio: tubig_lang_salamat
+        type: translate
+        prompt_tl: Tubig lang, salamat.
+        answer_en: Just water, thanks.
+        accept:
+          - Water only, thanks
+          - Just water, thank you
+        extra_words:
+          - coffee
+          - more
+          - please
+      - type: match
+        pairs:
+          - tl: Tubig lang.
+            en: Just water.
+          - tl: Konti lang.
+            en: Just a little.
+          - tl: Sandali lang.
+            en: Just a moment.
+      - hint: It shrinks whatever comes before it.
+        type: choice
+        prompt: "'lang' means..."
+        answer: Only / just
+        distractors:
+          - Already
+          - Also
+          - Very
+      - hint: You will see "lamang" in news and signage.
+        type: choice
+        prompt: The formal, written form of 'lang' is...
+        answer: lamang
+        distractors:
+          - laman
+          - langan
+          - lamang na
+      - type: fill_blank
+        sentence: Sandali ___, papunta na ako.
+        translation: Just a moment, I am on my way.
+        answer: lang
+        options:
+          - lang
+          - pala
+          - naman
+  - id: particles-6-review-02
+    title: Pala and kasi - Guided recall
+    xp: 10
+    exercises:
+      - hint: '"Kasi" can begin a reply or follow the clause it explains.'
+        type: choice
+        prompt: How does 'kasi' differ from 'dahil'?
+        answer: It is generally more conversational than dahil
+        distractors:
+          - It is more formal
+          - It only works in questions
+          - It means "although"
+      - type: translate
+        prompt_tl: Hindi ako pumasok kasi may sakit ako.
+        answer_en: I did not go to work because I was sick.
+        accept:
+          - I didn't go to work because I was sick
+          - I didn't go to school because I was sick
+        extra_words:
+          - tomorrow
+          - happy
+          - went
+      - audio: ikaw_pala
+        type: listen
+        answer_tl: Ikaw pala
+        accept:
+          - Ikaw pala!
+        extra_words:
+          - kasi
+          - naman
+      - audio: nahuli_ako_kasi_may_trapik
+        type: translate
+        prompt_en: I was late because there was traffic.
+        answer_tl: Nahuli ako kasi may trapik.
+        extra_words:
+          - dahil
+          - pala
+          - wala
+      - hint: '"Pala" marks a new realization or newly learned information.'
+        type: fill_blank
+        sentence: Kaarawan mo ___ ngayon!
+        translation: Oh, it is your birthday today!
+        answer: pala
+        options:
+          - pala
+          - naman
+          - lang
+      - audio: ikaw_pala
+        audio_text: Ikaw pala!
+        type: choice
+        prompt: You bump into a friend you did not expect. You say 'Ikaw pala!' — this means...
+        answer: Oh, it is you!
+        distractors:
+          - It is your fault!
+          - Are you here?
+          - You again!
+      - type: match
+        pairs:
+          - tl: pala
+            en: oh! (I just realised)
+          - tl: kasi
+            en: because
+          - tl: Ikaw pala!
+            en: Oh, it is you!
+      - type: fill_blank
+        sentence: May pasok ___ bukas.
+        translation: Oh right, there is school tomorrow.
+        answer: pala
+        options:
+          - pala
+          - kasi
+          - raw
+  - id: particles-7-review-02
+    title: Nga and po - Guided recall
+    xp: 10
+    exercises:
+      - audio: kumain_na_po_kayo
+        hint: Short particles come before po in this stack.
+        type: fill_blank
+        sentence: Kumain ___ po kayo.
+        translation: Please go ahead and eat.
+        answer: na
+        options:
+          - na
+          - ba
+          - pala
+      - type: translate
+        prompt_en: Thank you very much, ma'am.
+        answer_tl: Maraming salamat po, ma'am.
+        accept:
+          - Maraming salamat po ma'am
+        extra_words:
+          - nga
+          - ho
+          - lang
+      - audio: tama_nga_siya
+        type: listen
+        answer_tl: Tama nga siya
+        extra_words:
+          - pala
+          - hindi
+      - hint: '"Salamat po", "Hindi po ako", "Kumain po kayo".'
+        type: choice
+        prompt: Where does 'po' normally sit?
+        answer: As early as possible, right after the first word
+        distractors:
+          - At the very end of the sentence
+          - Before the verb
+          - Only after a name
+      - type: fill_blank
+        sentence: Sabihin mo ___ sa akin.
+        translation: Go on, tell me.
+        answer: nga
+        options:
+          - nga
+          - lang
+          - pala
+      - type: match
+        pairs:
+          - tl: nga
+            en: indeed / do (emphasis)
+          - tl: po
+            en: respect marker
+          - tl: ho
+            en: conversational respect marker
+      - audio: tama_nga_siya
+        type: translate
+        prompt_tl: Tama nga siya.
+        answer_en: He was right after all.
+        accept:
+          - She was right after all
+          - He really was right
+          - He was indeed right
+        extra_words:
+          - wrong
+          - again
+          - never
+      - audio: pakiabot_nga_ang_asin
+        audio_text: Pakiabot nga ang asin.
+        hint: The tone of "nga" depends on the sentence and delivery.
+        type: choice
+        prompt: "'Pakiabot nga ang asin.' — what does 'nga' add?"
+        answer: Emphasis or an encouraging nudge
+        distractors:
+          - A question
+          - Past tense
+          - Doubt
+  - id: particles-8-review-02
+    title: Stacking particles - Guided recall
+    xp: 15
+    exercises:
+      - audio: kumain_ka_na_ba
+        type: translate
+        prompt_tl: Kumain ka na ba?
+        answer_en: Have you eaten yet?
+        accept:
+          - Have you eaten already?
+          - Did you eat already?
+        extra_words:
+          - will
+          - cook
+          - tomorrow
+      - type: fill_blank
+        sentence: Mamaya ___ lang tayo kakain.
+        translation: Let us just eat later instead.
+        answer: na
+        options:
+          - na
+          - pa
+          - daw
+      - type: choice
+        prompt: Short particles such as na, pa and ba attach...
+        answer: Right after the first full word of the clause
+        distractors:
+          - At the end of the sentence
+          - Before the first word
+          - Directly after the verb only
+      - audio: kumain_ka_na_ba
+        type: listen
+        answer_tl: Kumain ka na ba
+        accept:
+          - Kumain ka na ba?
+        extra_words:
+          - pala
+          - lang
+      - audio: uuwi_na_lang_ako
+        type: translate
+        prompt_en: I am just going home now.
+        answer_tl: Uuwi na lang ako.
+        extra_words:
+          - pala
+          - ba
+          - siya
+      - type: match
+        pairs:
+          - tl: Wala na raw.
+            en: They say it is gone.
+          - tl: Ako na lang.
+            en: I will just do it.
+          - tl: Ganoon pala.
+            en: Oh, so that is how it is.
+      - hint: na (already) then raw (reportedly) — short before long.
+        type: fill_blank
+        sentence: Wala ___ raw siyang pera.
+        translation: They say he has no money anymore.
+        answer: na
+        options:
+          - na
+          - pa
+          - ba
+      - hint: The pronoun "ka" comes first, then na, then ba.
+        type: choice
+        prompt: Which order is natural?
+        answer: Kumain ka na ba?
+        distractors:
+          - Kumain ba ka na?
+          - Kumain na ka ba?
+          - Ba kumain ka na?
+  - id: particles-1-review-02
+    title: Na and pa - Guided recall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: na
+            en: already / now
+          - tl: pa
+            en: still / yet / more
+          - tl: hindi pa
+            en: not yet
+      - audio: kumain_ka_na
+        audio_text: Kumain ka na?
+        hint: '"na" marks a change of state — it has happened by now.'
+        type: choice
+        prompt: "'Kumain ka na?' means..."
+        answer: Have you eaten already?
+        distractors:
+          - Will you eat later?
+          - Do you want to eat?
+          - Are you still eating?
+      - audio: nandito_pa_ako
+        audio_text: Nandito pa ako.
+        type: choice
+        prompt: "Your friend asks if you have left. You are still there. Say:"
+        answer: Nandito pa ako
+        distractors:
+          - Nandito na ako
+          - Wala na ako
+          - Aalis na ako
+      - hint: '"hindi pa" = not yet; "hindi na" = not anymore.'
+        type: fill_blank
+        sentence: Hindi ___ ako kumakain.
+        translation: I am not eating yet.
+        answer: pa
+        options:
+          - pa
+          - na
+          - daw
+      - audio: kumakain_pa_ako
+        type: listen
+        answer_tl: Kumakain pa ako
+        extra_words:
+          - na
+          - tapos
+      - audio: kumakain_pa_ako
+        hint: '"pa" says the situation has not changed yet.'
+        type: translate
+        prompt_en: I am still eating.
+        answer_tl: Kumakain pa ako.
+        extra_words:
+          - na
+          - tapos
+          - siya
+      - audio: kumain_na_ako
+        type: fill_blank
+        sentence: Kumain ___ ako.
+        translation: I already ate.
+        answer: na
+        options:
+          - na
+          - pa
+          - ba
+      - audio: tapos_na_ako
+        type: translate
+        prompt_tl: Tapos na ako.
+        answer_en: I am done already.
+        accept:
+          - I'm done already
+          - I'm already done
+          - I am already done
+        extra_words:
+          - still
+          - eating
+          - tomorrow

@@ -1,0 +1,270 @@
+id: life-abroad
+title: Life abroad
+section: people-and-work
+description: Describe daily life in another country — housing, work, community and settling in.
+tip: >-
+  To describe a settled life abroad, "nakatira" (residing) and "nakabase" (based)
+  are both common: "Nakatira ako sa Toronto." Comparisons use "mas": "Mas mahal
+  dito kaysa sa Pilipinas." Filipinos overseas call their local community
+  "kababayan" and their gatherings "Filipino community" events, in Taglish.
+lessons:
+  - id: life-abroad-1
+    title: Where I live now
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: nakatira, en: residing }
+          - { tl: apartment, en: apartment }
+          - { tl: kapitbahay, en: neighbor }
+          - { tl: lungsod, en: city }
+      - type: choice
+        prompt: "'Nakatira ako sa Toronto' means..."
+        answer: I live in Toronto
+        distractors: [I visited Toronto, I work in Toronto only, I was born in Toronto]
+        audio: nakatira_ako_sa_toronto
+        audio_text: Nakatira ako sa Toronto.
+      - type: choice
+        prompt: "'Lungsod' means..."
+        answer: City
+        distractors: [Province, Village, Country]
+        audio: lungsod
+        audio_text: Lungsod.
+      - type: translate
+        prompt_tl: Maliit lang ang apartment ko dito.
+        answer_en: My apartment here is small.
+        extra_words: [big, city, tomorrow]
+      - type: fill_blank
+        sentence: "Mabait ang mga ___ ko sa gusali."
+        translation: "My neighbors in the building are kind."
+        answer: kapitbahay
+        options: [kapitbahay, lungsod, apartment]
+      - type: listen
+        audio: nakatira_ako_sa_lungsod
+        answer_tl: Nakatira ako sa lungsod
+        extra_words: [probinsiya, bukas]
+      - type: choice
+        prompt: "'Ilang taon ka na dito?' asks..."
+        answer: How many years have you been here?
+        distractors: [How old are you?, How long is your visa?, When are you leaving?]
+        audio: ilang_taon_ka_na_dito
+        audio_text: Ilang taon ka na dito?
+      - type: translate
+        prompt_en: I've been here five years.
+        answer_tl: Limang taon na ako dito.
+        extra_words: [tatlong, doon, sila]
+  - id: life-abroad-2
+    title: Work and routine
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: shift, en: work shift }
+          - { tl: byahe papasok, en: commute to work }
+          - { tl: araw ng pahinga, en: day off }
+          - { tl: dalawang trabaho, en: two jobs }
+      - type: choice
+        prompt: "'Gabi ang shift ko' means..."
+        answer: My shift is at night
+        distractors: [My shift is in the morning, I have no shift, I finished my shift]
+        audio: gabi_ang_shift_ko
+        audio_text: Gabi ang shift ko.
+      - type: translate
+        prompt_tl: Isang oras ang byahe ko papasok araw-araw.
+        answer_en: My commute to work is an hour every day.
+        extra_words: [two, home, tomorrow]
+      - type: fill_blank
+        sentence: "Martes ang ___ ko ngayong linggo."
+        translation: "Tuesday is my day off this week."
+        answer: araw ng pahinga
+        options: [araw ng pahinga, byahe, shift]
+      - type: translate
+        prompt_en: I have two jobs here.
+        answer_tl: May dalawang trabaho ako dito.
+        extra_words: [isa, pahinga, sila]
+      - type: listen
+        audio: gabi_ang_shift_ko
+        answer_tl: Gabi ang shift ko
+        extra_words: [umaga, bukas]
+      - type: choice
+        prompt: "Which describes a tiring but stable routine?"
+        answer: Pagod pero sanay na ako, sampung oras kada araw
+        distractors: [Wala akong trabaho, Isang oras lang ako nagtatrabaho, Ayaw ko na sa lahat]
+        audio: pagod_pero_sanay_na_ako
+        audio_text: Pagod pero sanay na ako.
+      - type: translate
+        prompt_tl: Natutulog ako sa umaga at nagtatrabaho sa gabi.
+        answer_en: I sleep in the morning and work at night.
+        extra_words: [afternoon, rest, tomorrow]
+  - id: life-abroad-3
+    title: Comparing places
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: mas mahal, en: more expensive }
+          - { tl: mas mabilis, en: faster }
+          - { tl: mas malinis, en: cleaner }
+          - { tl: kaysa, en: than }
+      - type: choice
+        prompt: "'Mas mahal dito kaysa sa Pilipinas' means..."
+        answer: It's more expensive here than in the Philippines
+        distractors: [It's cheaper here, It's the same price, The Philippines is expensive]
+        audio: mas_mahal_dito_kaysa_sa_pilipinas
+        audio_text: Mas mahal dito kaysa sa Pilipinas.
+      - type: translate
+        prompt_tl: Mas mabilis ang tren dito kaysa sa bus sa amin.
+        answer_en: The train here is faster than the bus back home.
+        extra_words: [slower, jeep, tomorrow]
+      - type: fill_blank
+        sentence: "Mas ___ ang kalsada dito kaysa sa Maynila."
+        translation: "The streets here are cleaner than in Manila."
+        answer: malinis
+        options: [malinis, madumi, mahal]
+      - type: translate
+        prompt_en: The food back home is tastier.
+        answer_tl: Mas masarap ang pagkain sa atin.
+        extra_words: [dito, mahal, sila]
+      - type: listen
+        audio: mas_mahal_ang_lahat_dito
+        answer_tl: Mas mahal ang lahat dito
+        extra_words: [mura, bukas]
+      - type: choice
+        prompt: "Which comparison is balanced?"
+        answer: Mas malaki ang kita dito pero mas mataas din ang gastos
+        distractors: [Perpekto ang lahat dito, Walang maganda dito, Pareho lang ang lahat]
+        audio: mas_malaki_ang_kita_pero_mas_mataas_ang_gastos
+        audio_text: Mas malaki ang kita pero mas mataas ang gastos.
+      - type: translate
+        prompt_tl: Mas malamig dito kaysa sa inaasahan ko.
+        answer_en: It's colder here than I expected.
+        extra_words: [hotter, cheaper, tomorrow]
+  - id: life-abroad-4
+    title: Community
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: kababayan, en: fellow Filipino }
+          - { tl: simbahan, en: church }
+          - { tl: pagtitipon, en: gathering }
+          - { tl: tulungan, en: mutual help }
+      - type: choice
+        prompt: "'May pagtitipon ng mga Pilipino tuwing Linggo' means..."
+        answer: There's a Filipino gathering every Sunday
+        distractors: [Filipinos work every Sunday, There's no gathering, The gathering was last Sunday]
+        audio: may_pagtitipon_ng_mga_pilipino_tuwing_linggo
+        audio_text: May pagtitipon ng mga Pilipino tuwing Linggo.
+      - type: translate
+        prompt_tl: Nakilala ko ang mga kababayan ko sa simbahan.
+        answer_en: I met my fellow Filipinos at church.
+        extra_words: [lost, office, tomorrow]
+      - type: fill_blank
+        sentence: "Malakas ang ___ sa komunidad namin dito."
+        translation: "Mutual help is strong in our community here."
+        answer: tulungan
+        options: [tulungan, pagtitipon, simbahan]
+      - type: translate
+        prompt_en: They helped me when I first arrived.
+        answer_tl: Tinulungan nila ako noong bago ako dito.
+        extra_words: [iniwan, simbahan, sila]
+      - type: listen
+        audio: nakilala_ko_ang_mga_kababayan_ko
+        answer_tl: Nakilala ko ang mga kababayan ko
+        extra_words: [nawala, bukas]
+      - type: choice
+        prompt: "Which shows community in one line?"
+        answer: Kapag may kailangan ang isa, nagtutulungan agad kami
+        distractors: [Walang nagkakakilala dito, Hindi kami nag-uusap, Bawal ang pagtitipon]
+        audio: nagtutulungan_agad_kami
+        audio_text: Nagtutulungan agad kami.
+      - type: translate
+        prompt_tl: Nagdadala kami ng pagkain sa bawat pagtitipon.
+        answer_en: We each bring food to every gathering.
+        extra_words: [buy, none, church]
+  - id: life-abroad-5
+    title: Mixed practice
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: permanenteng paninirahan, en: permanent residency }
+          - { tl: mamamayan, en: citizen }
+          - { tl: dokumento, en: papers }
+          - { tl: mag-petisyon, en: to petition }
+      - type: choice
+        prompt: "'Mag-a-apply ako ng residency' means..."
+        answer: I'll apply for residency
+        distractors: [I'll leave the country, I'll renew my ticket, I'll change jobs]
+        audio: mag_a_apply_ako_ng_residency
+        audio_text: Mag-a-apply ako ng residency.
+      - type: translate
+        prompt_tl: Pipetisyunan ko ang asawa at anak ko.
+        answer_en: I'll petition for my spouse and child.
+        extra_words: [parents, left, tomorrow]
+      - type: fill_blank
+        sentence: "Naging ___ ako noong nakaraang taon."
+        translation: "I became a citizen last year."
+        answer: mamamayan
+        options: [mamamayan, bisita, aplikante]
+      - type: translate
+        prompt_en: My papers are complete now.
+        answer_tl: Kompleto na ang dokumento ko.
+        extra_words: [kulang, bukas, sila]
+      - type: listen
+        audio: kompleto_na_ang_dokumento_ko
+        answer_tl: Kompleto na ang dokumento ko
+        extra_words: [kulang, bukas]
+      - type: choice
+        prompt: "Which is a fair description of settling in?"
+        answer: Matagal bago ako nasanay, pero tahanan ko na rin ito ngayon
+        distractors: [Isang araw lang at sanay na ako, Hindi ako kailanman mananatili, Wala akong natutunan dito]
+        audio: tahanan_ko_na_rin_ito_ngayon
+        audio_text: Tahanan ko na rin ito ngayon.
+      - type: translate
+        prompt_tl: Dalawang tahanan ang mayroon ako ngayon.
+        answer_en: I have two homes now.
+        extra_words: [one, none, city]
+  - id: life-abroad-6
+    title: Explaining your life
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "New acquaintance: 'Bakit ka napunta dito?' Best reply..."
+        answer: Nagtrabaho po ako dito noong 2018, tapos dito na ako tumira
+        distractors: [Wala po akong dahilan, Bukas po ang alis ko, Hindi po ako Pilipino]
+        audio: nagtrabaho_po_ako_dito_noong_2018
+        audio_text: Nagtrabaho po ako dito noong 2018.
+      - type: translate
+        prompt_tl: Nasanay na ako pero hindi ko nakakalimutan ang pinanggalingan ko.
+        answer_en: I've gotten used to it, but I haven't forgotten where I came from.
+        extra_words: [remember, never, tomorrow]
+      - type: match
+        pairs:
+          - { tl: pinanggalingan, en: place of origin }
+          - { tl: pagkakataon, en: opportunity }
+          - { tl: pamilya, en: family }
+          - { tl: kinabukasan, en: future }
+      - type: fill_blank
+        sentence: "Mas maraming ___ dito para sa mga anak ko."
+        translation: "There are more opportunities here for my children."
+        answer: pagkakataon
+        options: [pagkakataon, pinanggalingan, kapitbahay]
+      - type: listen
+        audio: hindi_ko_nakakalimutan_ang_pinanggalingan_ko
+        answer_tl: Hindi ko nakakalimutan ang pinanggalingan ko
+        extra_words: [naaalala, bukas]
+      - type: translate
+        prompt_en: My family is the reason for everything.
+        answer_tl: Ang pamilya ko ang dahilan ng lahat.
+        extra_words: [trabaho, wala, sila]
+      - type: choice
+        prompt: "Which closes the story with dignity?"
+        answer: Mahirap ang simula pero hindi ko pinagsisisihan
+        distractors: [Sayang ang lahat ng taon ko, Wala akong narating, Hindi ko alam kung bakit ako narito]
+        audio: mahirap_ang_simula_pero_hindi_ko_pinagsisisihan
+        audio_text: Mahirap ang simula pero hindi ko pinagsisisihan.
+      - type: translate
+        prompt_tl: Balang-araw, uuwi rin ako para manatili na.
+        answer_en: Someday, I'll come home for good.
+        extra_words: [never, leave, city]

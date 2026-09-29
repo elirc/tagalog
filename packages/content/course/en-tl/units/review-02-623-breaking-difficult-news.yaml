@@ -1,0 +1,452 @@
+# Generated from 623-breaking-difficult-news.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: breaking-difficult-news-review-02
+title: Breaking difficult news - Review 2
+section: fluency
+description: "Review breaking difficult news. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: breaking-difficult-news-2-review-02
+    title: Ang balita mismo - Guided recall
+    xp: 10
+    exercises:
+      - audio: namatay_po_ang_lola_namin_kaninang_umaga
+        type: translate
+        prompt_tl: Namatay po ang lola namin kaninang umaga, wala naman siyang naramdamang sakit.
+        answer_en: Our grandmother died this morning, she didn't feel any pain.
+        accept:
+          - Our grandmother passed away this morning, she felt no pain
+        extra_words:
+          - louder
+          - cheaper
+          - tomorrow
+      - audio: na_ospital_si_tatay_kagabi
+        audio_text: Na-ospital si Tatay kagabi, pero stable naman siya ngayon.
+        type: choice
+        prompt: Which states the news clearly instead of circling around it?
+        answer: Na-ospital si Tatay kagabi, pero stable naman siya ngayon.
+        distractors:
+          - May kaunting nangyari kay Tatay, pero huwag kang mag-alala.
+          - Baka may narinig ka na tungkol kay Tatay.
+          - Wala naman, basta tumawag lang ako.
+      - type: match
+        pairs:
+          - tl: na-ospital
+            en: was taken to hospital
+          - tl: natanggal sa trabaho
+            en: lost the job
+          - tl: pumanaw
+            en: passed away
+          - tl: nawala ang bag
+            en: the bag was lost
+      - audio: pumanaw_na_po_siya_kagabi
+        hint: '"Pumanaw" is the gentler word for "namatay".'
+        type: fill_blank
+        sentence: ___ na po siya kagabi, alas-dos ng madaling araw.
+        translation: He passed away last night, at two in the morning.
+        answer: Pumanaw
+        options:
+          - Pumanaw
+          - Umalis
+          - Dumating
+      - audio: sabihin_nang_diretso
+        audio_text: Sabihin nang diretso.
+        type: choice
+        prompt: Why say the fact plainly instead of hinting at it?
+        answer: guessing usually makes the listener imagine something worse
+        distractors:
+          - hinting is considered impolite in Tagalog
+          - plain words are the more formal choice
+          - a hint takes longer to say than the fact
+      - audio: na_ospital_siya_kagabi
+        type: listen
+        answer_tl: Na-ospital siya kagabi
+        accept:
+          - Na ospital siya kagabi
+        extra_words:
+          - umuwi
+          - bukas
+        grading:
+          hyphens: true
+      - type: translate
+        prompt_en: I'll tell you everything I know, I won't hide anything.
+        answer_tl: Sasabihin ko sa iyo ang lahat ng alam ko, walang itatago.
+        extra_words:
+          - kalimutan
+          - bukas
+          - siya
+      - type: fill_blank
+        sentence: ___ sa trabaho si Kuya noong isang linggo.
+        translation: My older brother lost his job last week.
+        answer: Natanggal
+        options:
+          - Natanggal
+          - Nahuli
+          - Natulog
+  - id: breaking-difficult-news-3-review-02
+    title: Sa telepono - Guided recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ lang ako, huwag kang mag-alala.
+        translation: I'm okay, don't worry.
+        answer: Ayos
+        options:
+          - Ayos
+          - Galit
+          - Tulog
+      - audio: walang_nasaktan_sa_amin_nasa_ospital_lang_kami
+        type: translate
+        prompt_tl: Walang nasaktan sa amin, nasa ospital lang kami para ipatingin.
+        answer_en: None of us got hurt, we're only at the hospital to get checked.
+        accept:
+          - No one among us was hurt, we are just at the hospital to be checked
+        extra_words:
+          - everyone
+          - cheaper
+          - tomorrow
+      - audio: ayos_lang_ako_pero_may_nangyaring_aksidente
+        audio_text: Ayos lang ako, pero may nangyaring aksidente kanina.
+        type: choice
+        prompt: You're calling home about an accident. Which first line is best?
+        answer: Ayos lang ako, pero may nangyaring aksidente kanina.
+        distractors:
+          - Nasa ospital ako ngayon.
+          - Grabe ang nangyari, hindi mo maiisip.
+          - Wala akong masabi sa nangyari.
+      - type: match
+        pairs:
+          - tl: ayos lang ako
+            en: I am okay
+          - tl: walang nasaktan
+            en: no one got hurt
+          - tl: nasa ospital kami ngayon
+            en: we are at the hospital now
+          - tl: tatawagan kita ulit
+            en: I will call you again
+      - audio: tatawagan_kita_ulit_kapag_may_bago_akong_nalaman
+        type: fill_blank
+        sentence: ___ kita ulit kapag may bago akong nalaman.
+        translation: I'll call you again when I learn anything new.
+        answer: Tatawagan
+        options:
+          - Tatawagan
+          - Kakalimutan
+          - Iiwanan
+      - audio: ayos_lang_ako
+        audio_text: Ayos lang ako.
+        type: choice
+        prompt: On the phone, why say 'ayos lang ako' first?
+        answer: it keeps the listener from fearing the worst while you explain
+        distractors:
+          - it is the usual greeting on the phone
+          - it ends the call quickly
+          - it means the news is small
+      - audio: nasa_ospital_kami_ngayon
+        type: listen
+        answer_tl: Nasa ospital kami ngayon
+        extra_words:
+          - bahay
+          - bukas
+      - type: translate
+        prompt_en: I'll call you again as soon as the doctor comes out.
+        answer_tl: Tatawagan kita ulit paglabas ng doktor.
+        extra_words:
+          - bukas
+          - hindi
+          - kami
+  - id: breaking-difficult-news-4-review-02
+    title: Pagkatapos sabihin - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Take it slowly, we don't have to decide today.
+        answer_tl: Dahan-dahan lang, hindi natin kailangang magdesisyon ngayon.
+        extra_words:
+          - mabilis
+          - bukas
+          - siya
+        grading:
+          hyphens: true
+      - type: fill_blank
+        sentence: Kung may ___ ka, itanong mo lang sa akin.
+        translation: If you have a question, just ask me.
+        answer: tanong
+        options:
+          - tanong
+          - pera
+          - oras
+      - audio: hindi_ko_rin_alam_lahat
+        type: translate
+        prompt_tl: Hindi ko rin alam lahat, pero itatanong ko sa doktor mamaya.
+        answer_en: I don't know everything either, but I'll ask the doctor later.
+        accept:
+          - I do not know it all either, but I will ask the doctor later
+        extra_words:
+          - nothing
+          - cheaper
+          - yesterday
+      - audio: ano_ang_gusto_mong_malaman
+        audio_text: Ano ang gusto mong malaman? Sasabihin ko ang alam ko.
+        type: choice
+        prompt: Right after the news, which line invites their questions?
+        answer: Ano ang gusto mong malaman? Sasabihin ko ang alam ko.
+        distractors:
+          - Huwag ka nang magtanong.
+          - Tapos na, wala nang pag-usapan.
+          - Ako na ang bahala sa lahat.
+      - type: match
+        pairs:
+          - tl: ano ang gusto mong malaman
+            en: what do you want to know
+          - tl: itanong mo lang sa akin
+            en: just ask me
+          - tl: hindi ko rin alam lahat
+            en: I do not know everything either
+          - tl: kung ano ang alam ko sasabihin ko
+            en: whatever I know I will tell you
+      - audio: dahan_dahan_lang_hindi_mo_kailangang_magdesisyon_agad
+        type: fill_blank
+        sentence: ___ lang, hindi mo kailangang magdesisyon agad.
+        translation: Take it slowly, you don't have to decide right away.
+        answer: Dahan-dahan
+        options:
+          - Dahan-dahan
+          - Mabilis
+          - Ngayon
+        grading:
+          hyphens: true
+      - audio: huwag_manghula
+        audio_text: Huwag manghula.
+        type: choice
+        prompt: Why say 'hindi ko rin alam lahat' instead of guessing?
+        answer: a guess can turn into a second shock later
+        distractors:
+          - it shows that you do not care
+          - it is the more formal choice
+          - it ends the conversation
+      - audio: kung_ano_ang_alam_ko_sasabihin_ko
+        type: listen
+        answer_tl: Kung ano ang alam ko sasabihin ko
+        extra_words:
+          - itatago
+          - bukas
+  - id: breaking-difficult-news-5-review-02
+    title: Masamang balita sa trabaho - Guided recall
+    xp: 10
+    exercises:
+      - audio: ito_po_ang_plano_namin
+        type: listen
+        answer_tl: Ito po ang plano namin
+        extra_words:
+          - wala
+          - bukas
+      - type: translate
+        prompt_en: I'm telling you early so we can still do something about it.
+        answer_tl: Sinasabi ko po nang maaga para may magawa pa tayo.
+        accept:
+          - Maaga ko pong sinasabi para may magawa pa tayo
+        extra_words:
+          - bukas
+          - wala
+          - hindi
+      - type: fill_blank
+        sentence: ___ po ang kliyente sa amin noong isang buwan.
+        translation: We lost the client last month.
+        answer: Nawala
+        options:
+          - Nawala
+          - Natulog
+          - Nagluto
+      - audio: may_kailangan_po_akong_ipaalam
+        type: translate
+        prompt_tl: May kailangan po akong ipaalam bago pa ninyo marinig sa iba.
+        answer_en: There's something I need to tell you before you hear it from someone else.
+        accept:
+          - I have something to report to you before you hear it from others
+        extra_words:
+          - nothing
+          - cheaper
+          - tomorrow
+      - audio: hindi_po_natin_naabot_ang_deadline
+        audio_text: Sir, hindi po natin naabot ang deadline. Ito po ang plano namin.
+        type: choice
+        prompt: Telling a manager about a missed deadline, which is best?
+        answer: Sir, hindi po natin naabot ang deadline. Ito po ang plano namin.
+        distractors:
+          - Sir, may problema po, pero ayos lang, kaya pa naman.
+          - Sir, kasalanan po ng ibang team kaya nahuli tayo.
+          - Sir, hindi ko po alam kung ano ang nangyari doon.
+      - type: match
+        pairs:
+          - tl: may kailangan po akong ipaalam
+            en: there is something I must report
+          - tl: hindi natin naabot ang deadline
+            en: we did not make the deadline
+          - tl: nawala ang kliyente
+            en: we lost the client
+          - tl: ito po ang plano namin
+            en: here is our plan
+      - audio: hindi_po_natin_naabot_ang_deadline_pero_kalahati_na_ang_tapos
+        type: fill_blank
+        sentence: Hindi po natin ___ ang deadline, pero kalahati na po ang tapos.
+        translation: We didn't make the deadline, but half of it is done.
+        answer: naabot
+        options:
+          - naabot
+          - nakain
+          - nabili
+      - audio: may_balita_may_plano
+        audio_text: May balita, may plano.
+        type: choice
+        prompt: Why bring a plan when you bring bad news at work?
+        answer: it moves the talk from blame to the next step
+        distractors:
+          - it hides the problem from your manager
+          - it is a requirement in every company
+          - it makes the meeting end much sooner
+  - id: breaking-difficult-news-6-review-02
+    title: Sa pamilya - Guided recall
+    xp: 10
+    exercises:
+      - audio: manatili_lang_sa_tabi
+        audio_text: Manatili lang sa tabi.
+        type: choice
+        prompt: After the news has been told, what usually helps most?
+        answer: staying nearby without filling the silence
+        distractors:
+          - explaining at length why it happened
+          - changing the subject quickly
+          - listing what they should do next
+      - audio: mas_mabuting_malaman_niya_sa_atin
+        type: listen
+        answer_tl: Mas mabuting malaman niya sa atin
+        extra_words:
+          - huwag
+          - bukas
+      - type: translate
+        prompt_en: Let her cry, don't stop her right away.
+        answer_tl: Hayaan mo siyang umiyak, huwag mo siyang pigilan agad.
+        extra_words:
+          - tumawa
+          - bukas
+          - kami
+      - type: fill_blank
+        sentence: Huwag mong ___ ang pagsabi, mas masakit kapag huli na.
+        translation: Don't delay telling her, it hurts more when it's too late.
+        answer: itagal
+        options:
+          - itagal
+          - ulitin
+          - isulat
+      - audio: mas_mabuting_sabihin_agad
+        type: translate
+        prompt_tl: Mas mabuting sabihin agad kaysa malaman niya sa iba.
+        answer_en: Better to tell her now than let her hear it elsewhere.
+        accept:
+          - It is better to tell her right away than for her to hear it from others
+        extra_words:
+          - worse
+          - cheaper
+          - tomorrow
+      - type: match
+        pairs:
+          - tl: ipaalam sa pamilya
+            en: tell the family
+          - tl: huwag itagal
+            en: do not delay it
+          - tl: hayaan siyang umiyak
+            en: let her cry
+          - tl: manatili ka sa tabi niya
+            en: stay beside her
+      - audio: paghahanda_tapos_ang_balita_tapos_ang_mga_tanong
+        audio_text: Paghahanda, tapos ang balita mismo, tapos ang mga tanong nila.
+        type: choice
+        prompt: Which order usually handles bad news best?
+        answer: Paghahanda, tapos ang balita mismo, tapos ang mga tanong nila.
+        distractors:
+          - Ang balita mismo, tapos umalis ka agad.
+          - Mga tanong muna bago mo sabihin ang balita.
+          - Paghahanda lang, huwag nang sabihin ang balita.
+      - audio: hayaan_mo_siyang_umiyak_huwag_mo_munang_payuhan
+        type: fill_blank
+        sentence: ___ mo siyang umiyak, huwag mo munang payuhan.
+        translation: Let her cry, don't give advice just yet.
+        answer: Hayaan
+        options:
+          - Hayaan
+          - Pigilan
+          - Tawagan
+  - id: breaking-difficult-news-1-review-02
+    title: Paghahanda sa balita - Guided recall
+    xp: 10
+    exercises:
+      - audio: may_sasabihin_sana_ako_ayos_lang_naman_ang_lahat
+        audio_text: May sasabihin sana ako, ayos lang naman ang lahat, pero kailangan mong malaman.
+        type: choice
+        prompt: Which prepares the listener without frightening them more than needed?
+        answer: May sasabihin sana ako, ayos lang naman ang lahat, pero kailangan mong malaman.
+        distractors:
+          - Naku, malaking problema, hindi ko alam kung paano sasabihin!
+          - Wala, wala, kalimutan mo na.
+          - Tawagan mo na lang ako mamaya.
+      - type: match
+        pairs:
+          - tl: may sasabihin sana ako
+            en: there is something I need to tell you
+          - tl: maupo ka muna
+            en: sit down first
+          - tl: hindi maganda ang balita
+            en: the news is not good
+          - tl: kalma ka lang
+            en: stay calm
+      - audio: hindi_maganda_ang_balita_pero_kailangan_mo_itong_malaman
+        type: fill_blank
+        sentence: Hindi ___ ang balita, pero kailangan mo itong malaman.
+        translation: The news isn't good, but you need to know it.
+        answer: maganda
+        options:
+          - maganda
+          - mabilis
+          - mahal
+      - audio: paghahanda_bago_ang_balita
+        audio_text: Paghahanda bago ang balita.
+        type: choice
+        prompt: Why give a short warning before bad news?
+        answer: it gives the listener a second to brace
+        distractors:
+          - it makes the news smaller
+          - it is required before any news
+          - it hides what happened
+      - audio: may_sasabihin_sana_ako_sa_iyo
+        type: listen
+        answer_tl: May sasabihin sana ako sa iyo
+        extra_words:
+          - balita
+          - bukas
+      - type: translate
+        prompt_en: The news isn't good, but there's still something we can do.
+        answer_tl: Hindi maganda ang balita, pero may magagawa pa tayo.
+        extra_words:
+          - wala
+          - bukas
+          - siya
+      - type: fill_blank
+        sentence: ___ ka lang, walang nasaktan sa aming lahat.
+        translation: Stay calm, none of us got hurt.
+        answer: Kalma
+        options:
+          - Kalma
+          - Tumakbo
+          - Umalis
+      - audio: maupo_ka_muna_may_kailangan_akong_sabihin
+        type: translate
+        prompt_tl: Maupo ka muna, may kailangan akong sabihin sa iyo.
+        answer_en: Sit down first, there's something I need to tell you.
+        accept:
+          - Have a seat first, I have something I need to tell you
+        extra_words:
+          - nothing
+          - cheaper
+          - tomorrow

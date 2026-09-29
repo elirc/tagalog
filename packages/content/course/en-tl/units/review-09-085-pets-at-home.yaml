@@ -1,0 +1,401 @@
+# Generated from 085-pets-at-home.yaml. Review pass 9 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: pets-at-home-review-09
+title: Pets at home - Review 9
+section: foundations
+description: "Review pets at home. Recommended interval: at the mastery checkpoint."
+tip: Answer from memory before using choices or hints. This mastery check pass changes the exercise order
+  between reviews.
+lessons:
+  - id: pets-at-home-2-review-09
+    title: Feeding and caring - Mastery check
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Pinapaliguan namin ang aso tuwing Sabado.
+        answer_en: We bathe the dog every Saturday.
+        extra_words:
+          - feed
+          - Sunday
+          - cat
+      - type: translate
+        prompt_en: I put water in the bowl.
+        answer_tl: Naglalagay ako ng tubig sa mangkok.
+        extra_words:
+          - pagkain
+          - bahay
+          - kumakain
+      - type: fill_blank
+        sentence: ___ mo na ang pusa, gutom na siya.
+        translation: Feed the cat, it is hungry already.
+        answer: Pakainin
+        options:
+          - Pakainin
+          - Paliguan
+          - Hanapin
+      - audio: malinis_ang_hawla_ng_ibon
+        type: listen
+        answer_tl: Malinis ang hawla ng ibon
+        extra_words:
+          - marumi
+          - pusa
+      - type: choice
+        prompt: Where does a pet bird usually stay?
+        answer: sa hawla
+        distractors:
+          - sa mangkok
+          - sa mesa
+          - sa banyo
+      - type: choice
+        prompt: "'Nag-aalaga kami ng pusa' means..."
+        answer: We look after a cat
+        distractors:
+          - We are feeding a cat
+          - We are looking for a cat
+          - We want to buy a cat
+      - type: match
+        pairs:
+          - tl: pakainin
+            en: to feed
+          - tl: paliguan
+            en: to bathe
+          - tl: mangkok
+            en: bowl
+          - tl: hawla
+            en: cage
+      - audio: pinapakain_ko_ang_aso_tuwing_umaga
+        audio_text: Pinapakain ko ang aso tuwing umaga.
+        type: choice
+        prompt: "'Pinapakain ko ang aso tuwing umaga' means..."
+        answer: I feed the dog every morning
+        distractors:
+          - I bathe the dog every morning
+          - I feed the dog every evening
+          - I walk the dog every morning
+  - id: pets-at-home-1-review-09
+    title: Our pets - Mastery check
+    xp: 10
+    exercises:
+      - audio: may_alagang_aso_ako
+        audio_text: May alagang aso ako.
+        type: choice
+        prompt: "'May alagang aso ako' means..."
+        answer: I have a pet dog
+        distractors:
+          - I want a pet dog
+          - I had a pet dog
+          - I feed a pet dog
+      - type: choice
+        prompt: In 'alagang pusa', what does 'alaga' add?
+        answer: That the cat is kept as a pet
+        distractors:
+          - That the cat is a stray
+          - That the cat is a kitten
+          - That the cat is a neighbor's
+      - type: translate
+        prompt_tl: May alagang pusa kami sa bahay.
+        answer_en: We have a pet cat at home.
+        extra_words:
+          - dog
+          - garden
+          - two
+      - type: translate
+        prompt_en: I have two pet fish.
+        answer_tl: May dalawa akong alagang isda.
+        accept:
+          - May dalawang alagang isda ako.
+        extra_words:
+          - pusa
+          - tatlo
+          - aso
+      - type: fill_blank
+        sentence: May ___ ibon kami sa bahay.
+        translation: We have a pet bird at home.
+        answer: alagang
+        options:
+          - alagang
+          - malaking
+          - bagong
+      - audio: aso_ang_alaga_ko
+        type: listen
+        answer_tl: Aso ang alaga ko
+        extra_words:
+          - pusa
+          - ibon
+      - type: choice
+        prompt: Which animal is a 'pusa'?
+        answer: Cat
+        distractors:
+          - Dog
+          - Bird
+          - Fish
+      - type: match
+        pairs:
+          - tl: alaga
+            en: pet
+          - tl: aso
+            en: dog
+          - tl: pusa
+            en: cat
+          - tl: ibon
+            en: bird
+  - id: pets-at-home-6-review-09
+    title: When a pet is sick - Mastery check
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: Which word means 'medicine'?
+        answer: gamot
+        distractors:
+          - pagkain
+          - tubig
+          - hawla
+      - type: choice
+        prompt: "'Malusog' describes an animal that is..."
+        answer: Healthy
+        distractors:
+          - Hungry
+          - Sleepy
+          - Noisy
+      - type: match
+        pairs:
+          - tl: beterinaryo
+            en: veterinarian
+          - tl: may sakit
+            en: sick
+          - tl: gamot
+            en: medicine
+          - tl: malusog
+            en: healthy
+      - audio: dinala_namin_ang_aso_sa_beterinaryo
+        audio_text: Dinala namin ang aso sa beterinaryo.
+        type: choice
+        prompt: "'Dinala namin ang aso sa beterinaryo' means..."
+        answer: We took the dog to the vet
+        distractors:
+          - We take the dog to the vet
+          - We took the cat to the vet
+          - We took the dog to the market
+      - type: translate
+        prompt_tl: May sakit ang pusa namin kahapon.
+        answer_en: Our cat was sick yesterday.
+        extra_words:
+          - today
+          - dog
+          - healthy
+      - type: translate
+        prompt_en: The dog is healthy now.
+        answer_tl: Malusog na ang aso ngayon.
+        extra_words:
+          - pusa
+          - bukas
+          - malungkot
+      - type: fill_blank
+        sentence: Dinadala namin ang aso sa ___ kapag may sakit siya.
+        translation: We take the dog to the vet when it is sick.
+        answer: beterinaryo
+        options:
+          - beterinaryo
+          - palengke
+          - paaralan
+      - audio: malusog_ang_alaga_namin
+        type: listen
+        answer_tl: Malusog ang alaga namin
+        extra_words:
+          - pagod
+          - aso
+  - id: pets-at-home-5-review-09
+    title: Asking about pets - Mastery check
+    xp: 10
+    exercises:
+      - audio: may_alagang_ibon_ang_kapitbahay_namin
+        type: listen
+        answer_tl: May alagang ibon ang kapitbahay namin
+        extra_words:
+          - aso
+          - kaibigan
+      - type: choice
+        prompt: Someone asks 'May alaga ka ba?' and you have none. You answer...
+        answer: Wala po
+        distractors:
+          - Oo, may aso ako
+          - Opo, dalawa po
+          - Oo, mabait siya
+      - type: choice
+        prompt: "'Ilan ang alaga mo?' asks..."
+        answer: How many pets do you have?
+        distractors:
+          - What is your pet?
+          - Where is your pet?
+          - How old is your pet?
+      - type: match
+        pairs:
+          - tl: May alaga ka ba?
+            en: Do you have a pet?
+          - tl: Ano ang pangalan niya?
+            en: What is its name?
+          - tl: Ilang taon na siya?
+            en: How old is it?
+          - tl: Kumakagat ba siya?
+            en: Does it bite?
+      - audio: may_alaga_ka_ba_sa_bahay
+        audio_text: May alaga ka ba sa bahay?
+        type: choice
+        prompt: "'May alaga ka ba sa bahay?' asks..."
+        answer: Do you have a pet at home?
+        distractors:
+          - Do you have work at home?
+          - Do you have a garden at home?
+          - Do you have a guest at home?
+      - type: translate
+        prompt_tl: Dalawa ang aso namin sa bahay.
+        answer_en: We have two dogs at home.
+        extra_words:
+          - three
+          - cats
+          - garden
+      - type: translate
+        prompt_en: What is the name of your dog?
+        answer_tl: Ano ang pangalan ng aso mo?
+        extra_words:
+          - pusa
+          - saan
+          - kulay
+      - type: fill_blank
+        sentence: ___ taon na ang pusa mo?
+        translation: How old is your cat?
+        answer: Ilang
+        options:
+          - Ilang
+          - Anong
+          - Sinong
+  - id: pets-at-home-4-review-09
+    title: Describing your pet - Mastery check
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Puti ang ___ ng pusa ko.
+        translation: My cat's fur is white.
+        answer: balahibo
+        options:
+          - balahibo
+          - pangalan
+          - pagkain
+      - audio: maamo_ang_pusa_namin
+        type: listen
+        answer_tl: Maamo ang pusa namin
+        extra_words:
+          - maingay
+          - aso
+      - type: choice
+        prompt: "'Balahibo' means..."
+        answer: Fur
+        distractors:
+          - Tail
+          - Paw
+          - Ear
+      - type: choice
+        prompt: Which phrase means 'a small dog'?
+        answer: maliit na aso
+        distractors:
+          - malaking aso
+          - matandang aso
+          - maingay na aso
+      - type: match
+        pairs:
+          - tl: mabait
+            en: good-natured
+          - tl: maamo
+            en: tame
+          - tl: mataba
+            en: fat
+          - tl: payat
+            en: thin
+      - audio: mabait_ang_aso_namin
+        audio_text: Mabait ang aso namin.
+        type: choice
+        prompt: "'Mabait ang aso namin' means..."
+        answer: Our dog is good-natured
+        distractors:
+          - Our dog is noisy
+          - Our dog is small
+          - Our dog is old
+      - type: translate
+        prompt_tl: Itim at maliit ang pusa ko.
+        answer_en: My cat is black and small.
+        extra_words:
+          - white
+          - big
+          - dog
+      - type: translate
+        prompt_en: Our dog is big and noisy.
+        answer_tl: Malaki at maingay ang aso namin.
+        extra_words:
+          - maliit
+          - tahimik
+          - pusa
+  - id: pets-at-home-3-review-09
+    title: What pets do - Mastery check
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: The dog is sleeping under the table.
+        answer_tl: Natutulog ang aso sa ilalim ng mesa.
+        extra_words:
+          - pusa
+          - naglalaro
+          - silya
+      - type: fill_blank
+        sentence: ___ ang pusa kapag gutom siya.
+        translation: The cat meows when it is hungry.
+        answer: Ngumingiyaw
+        options:
+          - Ngumingiyaw
+          - Tumatahol
+          - Natutulog
+      - audio: tumatakbo_ang_aso_sa_bakuran
+        type: listen
+        answer_tl: Tumatakbo ang aso sa bakuran
+        extra_words:
+          - pusa
+          - natutulog
+      - type: choice
+        prompt: Which sound does a cat make?
+        answer: ngiyaw
+        distractors:
+          - tahol
+          - huni
+          - ungol
+      - type: choice
+        prompt: "'Kumakagat ba ang aso mo?' asks..."
+        answer: Does your dog bite?
+        distractors:
+          - Does your dog bark?
+          - Is your dog eating?
+          - Is your dog sleeping?
+      - type: match
+        pairs:
+          - tl: tumatahol
+            en: barking
+          - tl: ngumingiyaw
+            en: meowing
+          - tl: natutulog
+            en: sleeping
+          - tl: naglalaro
+            en: playing
+      - audio: tumatahol_ang_aso
+        audio_text: Tumatahol ang aso.
+        type: choice
+        prompt: "'Tumatahol ang aso' means..."
+        answer: The dog is barking
+        distractors:
+          - The dog is sleeping
+          - The dog is eating
+          - The dog is running
+      - type: translate
+        prompt_tl: Naglalaro ang pusa sa labas.
+        answer_en: The cat is playing outside.
+        extra_words:
+          - sleeping
+          - inside
+          - dog

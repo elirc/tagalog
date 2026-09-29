@@ -1,0 +1,325 @@
+id: feeling-verbs
+title: Feeling verbs
+section: mastery
+description: >-
+  Go beyond the basic ma- feeling verbs: state against event, making someone
+  feel it, the mag- and ika- feelings, and the nerve verbs like kinakabahan.
+tip: >-
+  A bare feeling word is a standing state, the ma- verb is the moment it came
+  over you: "Galit ako." (I am angry.) against "Nagalit ako." (I got angry.)
+  To make someone else feel it, switch to -in: "Huwag mo akong takutin." (Do
+  not scare me.) Note that "galitin" is to make someone angry, while
+  "pagalitan" is to scold. A few feelings take mag- instead of ma-: "nag-alala"
+  (worried), "nagtaka" (wondered), "nagtampo" (sulked). With ika- the cause
+  becomes the ang phrase: "Ikinatuwa ko ang balita." (The news pleased me.)
+  Another group takes -in or -an endings but still keeps the person who feels
+  it as the ang phrase: "Kinakabahan ako." (I am nervous.) "Kinilabutan ako."
+  (I got goosebumps.) Registers differ too: "natutuwa ako" is everyday,
+  "nagagalak ako" is what many speakers keep for speeches and letters.
+lessons:
+  - id: feeling-verbs-1
+    title: State or moment
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Galit ako.", en: "I am angry." }
+          - { tl: "Nagalit ako.", en: "I got angry." }
+          - { tl: "Takot ako.", en: "I am afraid." }
+          - { tl: "Natakot ako.", en: "I got frightened." }
+      - type: choice
+        prompt: "'Takot ako sa aso' and 'Natakot ako sa aso' differ in that..."
+        answer: the first is a standing fear, the second is a moment of fright
+        distractors:
+          - "the first is a moment of fright, the second is a standing fear"
+          - "the first is about one dog, the second is about several dogs"
+          - "the first is the polite version, the second is the casual one"
+      - type: translate
+        prompt_tl: Hindi pa ako galit, nayayamot lang ako.
+        answer_en: I am not angry yet, I am just annoyed.
+        accept: ["I am not angry yet, I am only irritated"]
+        extra_words: ["happy", "tired", "again"]
+        audio: hindi_pa_ako_galit_nayayamot_lang_ako
+      - type: fill_blank
+        sentence: "___ pa rin siya sa akin hanggang ngayon."
+        translation: "He is still angry at me up to now."
+        answer: Galit
+        options: ["Galit", "Nagalit", "Magagalit"]
+        hint: A standing state, not the moment the anger started.
+      - type: translate
+        prompt_en: The teacher got angry, but she is not angry anymore.
+        answer_tl: Nagalit ang guro, pero hindi na siya galit.
+        extra_words: ["natuwa", "bukas", "takot"]
+      - type: listen
+        audio: hindi_pa_ako_galit_nayayamot_lang_ako
+        answer_tl: Hindi pa ako galit, nayayamot lang ako
+        extra_words: ["natakot", "siya", "tuwa"]
+      - type: fill_blank
+        sentence: "Sobrang ___ ko nang marinig ko ang balita."
+        translation: "I was overjoyed when I heard the news."
+        answer: tuwa
+        options: ["tuwa", "takot", "inis"]
+        hint: 'The word "sobrang" is followed by the plain feeling word, not the verb.'
+      - type: choice
+        prompt: "Which is the more formal way to say the news pleases you?"
+        answer: Nagagalak ako sa balita
+        distractors:
+          - "Natutuwa ako sa balita"
+          - "Nagugulat ako sa balita"
+          - "Nalulungkot ako sa balita"
+        hint: 'Both of the first two are correct Tagalog; many speakers keep "nagagalak" for speeches and letters.'
+  - id: feeling-verbs-2
+    title: Making someone feel it
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: takutin, en: to scare someone }
+          - { tl: gulatin, en: to startle someone }
+          - { tl: inisin, en: to annoy someone }
+          - { tl: pasayahin, en: to make someone happy }
+      - type: choice
+        prompt: "'Huwag mo akong gulatin' means..."
+        answer: Do not startle me
+        distractors:
+          - "Do not be startled by me"
+          - "I was startled by you"
+          - "Do not annoy me"
+        audio: huwag_mo_akong_gulatin
+        audio_text: Huwag mo akong gulatin.
+      - type: translate
+        prompt_tl: Ininis ng kapatid ko ang aso hanggang sa tumahol ito.
+        answer_en: My sibling annoyed the dog until it barked.
+        accept: ["My brother annoyed the dog until it barked", "My sister annoyed the dog until it barked"]
+        extra_words: ["cat", "fed", "cousin", "slept"]
+        audio: ininis_ng_kapatid_ko_ang_aso_hanggang_sa_tumahol_ito
+      - type: fill_blank
+        sentence: "___ mo ang bata, hindi siya makatulog."
+        translation: "You scared the child, he cannot sleep."
+        answer: Tinakot
+        options: ["Tinakot", "Natakot", "Takutin"]
+      - type: translate
+        prompt_en: Do not make your mother angry.
+        answer_tl: Huwag mong galitin ang nanay mo.
+        extra_words: ["nagalit", "tatay", "takutin"]
+      - type: listen
+        audio: huwag_mo_akong_gulatin
+        answer_tl: Huwag mo akong gulatin
+        extra_words: ["takutin", "siya", "inisin"]
+      - type: fill_blank
+        sentence: "___ ako ng kaibigan ko sa nakakatawang kuwento niya."
+        translation: "My friend made me laugh with his funny story."
+        answer: Pinatawa
+        options: ["Pinatawa", "Tumawa", "Natawa"]
+      - type: choice
+        prompt: "To scold someone, Tagalog uses..."
+        answer: pagalitan, with the -an ending
+        distractors:
+          - "galitin, with the -in ending"
+          - "magalit, with the ma- prefix"
+          - "nakakagalit, with the nakaka- prefix"
+        hint: '"Galitin" means to make someone angry, not to tell them off.'
+  - id: feeling-verbs-3
+    title: Feelings with mag-
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: nag-alala, en: worried }
+          - { tl: nagtaka, en: wondered }
+          - { tl: nagsisi, en: regretted }
+          - { tl: nagtampo, en: "sulked, felt slighted" }
+      - type: choice
+        prompt: "'Nagsawa na ako sa pansit' means..."
+        answer: I have grown tired of noodles
+        distractors:
+          - "I have grown fond of noodles"
+          - "I have run out of noodles"
+          - "I have never tried noodles"
+        audio: nagsawa_na_ako_sa_pansit
+        audio_text: Nagsawa na ako sa pansit.
+      - type: translate
+        prompt_tl: Nag-alala ang mga magulang dahil hindi umuwi ang anak nila.
+        answer_en: The parents worried because their child did not come home.
+        accept: ["The parents were worried since their child did not go home"]
+        extra_words: ["laughed", "early", "cousin", "although"]
+        audio: nag_alala_ang_mga_magulang_dahil_hindi_umuwi_ang_anak_nila
+      - type: fill_blank
+        sentence: "___ ako kung bakit sarado ang tindahan."
+        translation: "I wondered why the store was closed."
+        answer: Nagtaka
+        options: ["Nagtaka", "Nataka", "Tinaka"]
+      - type: translate
+        prompt_en: He regretted what he said.
+        answer_tl: Nagsisi siya sa sinabi niya.
+        extra_words: ["nagtaka", "ginawa", "hindi"]
+      - type: listen
+        audio: nagsawa_na_ako_sa_pansit
+        answer_tl: Nagsawa na ako sa pansit
+        extra_words: ["nagtampo", "kanin", "siya"]
+      - type: fill_blank
+        sentence: "___ ang bunso dahil hindi siya isinama sa lakad."
+        translation: "The youngest sulked because he was not taken along on the outing."
+        answer: Nagtampo
+        options: ["Nagtampo", "Nagsawa", "Nagtaka"]
+      - type: choice
+        prompt: "Which feeling verb takes mag- rather than ma-?"
+        answer: mag-alala, to worry
+        distractors:
+          - "magalit, to get angry"
+          - "matuwa, to be pleased"
+          - "matakot, to be afraid"
+        hint: '"Magalit" is ma- plus "galit", not mag- plus "alit".'
+  - id: feeling-verbs-4
+    title: Ika- for the cause
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Ikinatuwa ko ang balita.", en: The news pleased me. }
+          - { tl: "Ikinagalit niya ang sagot ko.", en: My answer angered him. }
+          - { tl: "Ikinalulungkot ko.", en: I am sorry to say. }
+          - { tl: "Ikinagagalak kong makilala kayo.", en: I am pleased to meet you. }
+      - type: choice
+        prompt: "'Ikinabahala ng mga magulang ang bagyo' means..."
+        answer: The storm worried the parents
+        distractors:
+          - "The parents ignored the storm"
+          - "The parents welcomed the storm"
+          - "The storm passed the parents by"
+        audio: ikinabahala_ng_mga_magulang_ang_bagyo
+        audio_text: Ikinabahala ng mga magulang ang bagyo.
+      - type: translate
+        prompt_tl: Ikinagulat ng lahat ang biglaang pagbibitiw niya.
+        answer_en: His sudden resignation surprised everyone.
+        accept: ["Everyone was surprised by her sudden resignation"]
+        extra_words: ["pleased", "slow", "nobody", "arrival"]
+        audio: ikinagulat_ng_lahat_ang_biglaang_pagbibitiw_niya
+      - type: fill_blank
+        sentence: "___ ko ang pagkamatay ng inyong lolo."
+        translation: "I am sorry about the death of your grandfather."
+        answer: Ikinalulungkot
+        options: ["Ikinalulungkot", "Nalulungkot", "Malungkot"]
+      - type: translate
+        prompt_en: The news pleased my grandmother.
+        answer_tl: Ikinatuwa ng lola ko ang balita.
+        extra_words: ["ikinagalit", "natuwa", "sulat"]
+      - type: listen
+        audio: ikinabahala_ng_mga_magulang_ang_bagyo
+        answer_tl: Ikinabahala ng mga magulang ang bagyo
+        extra_words: ["ikinatuwa", "bata", "ulan"]
+      - type: fill_blank
+        sentence: "___ kong makilala kayo."
+        translation: "I am pleased to meet you."
+        answer: Ikinagagalak
+        options: ["Ikinagagalak", "Nagagalak", "Magalak"]
+        hint: Formal introductions use this fixed phrase.
+      - type: choice
+        prompt: "In 'Ikinatuwa ko ang balita', the ang phrase is..."
+        answer: The cause of the feeling
+        distractors:
+          - "The person who feels it"
+          - "The person who is told"
+          - "The place where it happens"
+  - id: feeling-verbs-5
+    title: Nerves, thrills and goosebumps
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: kinakabahan, en: is nervous }
+          - { tl: kinikilig, en: is giddy with delight }
+          - { tl: kinilabutan, en: got goosebumps }
+          - { tl: nakonsensiya, en: felt guilty }
+      - type: choice
+        prompt: "'Kinakabahan ako sa interview bukas' means..."
+        answer: I am nervous about the interview tomorrow
+        distractors:
+          - "I am excited about the interview tomorrow"
+          - "I am ready for the interview tomorrow"
+          - "I am late for the interview tomorrow"
+        audio: kinakabahan_ako_sa_interview_bukas
+        audio_text: Kinakabahan ako sa interview bukas.
+      - type: translate
+        prompt_tl: Kinilabutan ako sa kuwento ng lola ko.
+        answer_en: The story of my grandmother gave me goosebumps.
+        accept: ["I got goosebumps from the story of my grandmother"]
+        extra_words: ["laughed", "song", "uncle"]
+        audio: kinilabutan_ako_sa_kuwento_ng_lola_ko
+      - type: fill_blank
+        sentence: "___ ako nang hindi ko siya tinulungan."
+        translation: "I felt guilty when I did not help him."
+        answer: Nakonsensiya
+        options: ["Nakonsensiya", "Kinabahan", "Kinilig"]
+      - type: translate
+        prompt_en: I get nervous whenever there is a test.
+        answer_tl: Kinakabahan ako tuwing may pagsusulit.
+        extra_words: ["kinikilig", "bukas", "siya"]
+      - type: listen
+        audio: kinakabahan_ako_sa_interview_bukas
+        answer_tl: Kinakabahan ako sa interview bukas
+        extra_words: ["kinilig", "siya", "pagsusulit"]
+      - type: fill_blank
+        sentence: "___ na ako sa matamis, ayaw ko na."
+        translation: "I have had my fill of sweets, I do not want any more."
+        answer: Nauumay
+        options: ["Nauumay", "Nagugutom", "Nauuhaw"]
+        hint: 'The root "umay" is the feeling of having had too much of one rich or sweet food.'
+      - type: choice
+        prompt: "In 'Kinakabahan ako', the person who feels it is..."
+        answer: the ang phrase, ako
+        distractors:
+          - "the ng phrase, ko"
+          - "the sa phrase, akin"
+          - "the para phrase, sa akin"
+        hint: These feeling verbs carry -in or -an endings but still keep the one who feels it as the ang phrase.
+  - id: feeling-verbs-6
+    title: Feelings in a story
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: natakot siya, en: he got scared }
+          - { tl: tinakot siya, en: someone scared him }
+          - { tl: nakakatakot siya, en: he is frightening }
+          - { tl: takutin siya, en: scare him }
+      - type: choice
+        prompt: "'Ikinagalit ng guro ang ingay' means..."
+        answer: The noise angered the teacher
+        distractors:
+          - "The teacher made the noise"
+          - "The teacher ignored the noise"
+          - "The noise came from the teacher"
+        audio: ikinagalit_ng_guro_ang_ingay
+        audio_text: Ikinagalit ng guro ang ingay.
+      - type: translate
+        prompt_tl: Nahiya ako nang matawag ang pangalan ko sa harap ng lahat.
+        answer_en: I was embarrassed when my name was called in front of everyone.
+        accept: ["I felt shy when they called my name in front of everybody"]
+        extra_words: ["proud", "behind", "nobody", "teacher"]
+        audio: nahiya_ako_nang_matawag_ang_pangalan_ko_sa_harap_ng_lahat
+      - type: fill_blank
+        sentence: "Huwag mong ___ ang kapatid mo, natatakot na siya."
+        translation: "Do not scare your sibling, he is already frightened."
+        answer: takutin
+        options: ["takutin", "matakot", "nakakatakot"]
+      - type: translate
+        prompt_en: We were surprised by the result.
+        answer_tl: Nagulat kami sa resulta.
+        extra_words: ["nagalit", "ikinagulat", "kayo"]
+      - type: listen
+        audio: ikinagalit_ng_guro_ang_ingay
+        answer_tl: Ikinagalit ng guro ang ingay
+        extra_words: ["ikinatuwa", "bata", "sulat"]
+      - type: fill_blank
+        sentence: "___ ang pelikula, umiyak ang lahat sa dulo."
+        translation: "The film was a tearjerker, everyone cried at the end."
+        answer: Nakakaiyak
+        options: ["Nakakaiyak", "Umiyak", "Iniyakan"]
+      - type: choice
+        prompt: "'Natutuwa ako' and 'nakakatuwa' differ in that..."
+        answer: One says I feel it, the other says it causes it
+        distractors:
+          - "One is past, the other is future"
+          - "One is polite, the other is rude"
+          - "One is a noun, the other is a verb"

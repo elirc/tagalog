@@ -1,0 +1,403 @@
+# Generated from 174-grandparents.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: grandparents-review-01
+title: Grandparents - Review 1
+section: everyday
+description: "Review grandparents. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: grandparents-1-review-01
+    title: Greeting them - Recognition
+    xp: 10
+    exercises:
+      - audio: mano_po
+        audio_text: Mano po.
+        type: choice
+        prompt: "'Mano po' is..."
+        answer: A greeting asking for an elder's blessing
+        distractors:
+          - A way to say goodbye
+          - A word for grandfather
+          - A request for money
+      - audio: kumusta_po_kayo
+        audio_text: Kumusta po kayo?
+        type: choice
+        prompt: Which is the respectful 'How are you?' to a grandparent?
+        answer: Kumusta po kayo?
+        distractors:
+          - Kumusta ka?
+          - Sino po kayo?
+          - Nasaan po kayo?
+      - type: translate
+        prompt_tl: Mano po, Lola.
+        answer_en: Your blessing, Grandma.
+        extra_words:
+          - Grandpa
+          - goodbye
+          - sorry
+      - type: fill_blank
+        sentence: Kumain na ___ ba kayo, Lolo?
+        translation: Have you eaten yet, Grandpa?
+        answer: po
+        options:
+          - po
+          - ba
+          - na
+      - audio: kumusta_po_kayo_lola
+        type: listen
+        answer_tl: Kumusta po kayo Lola
+        extra_words:
+          - Lolo
+          - salamat
+      - type: choice
+        prompt: Which greets a grandparent in the morning?
+        answer: Magandang umaga po, Lola
+        distractors:
+          - Magandang gabi po, Lola
+          - Paalam na po, Lola
+          - Bakit po kayo nandito
+      - type: translate
+        prompt_en: Good evening, Grandpa.
+        answer_tl: Magandang gabi po, Lolo.
+        extra_words:
+          - umaga
+          - Lola
+          - salamat
+      - type: match
+        pairs:
+          - tl: mano po
+            en: blessing greeting
+          - tl: kayo
+            en: you (respectful)
+          - tl: ninyo
+            en: your (respectful)
+          - tl: bendisyon
+            en: blessing
+  - id: grandparents-2-review-01
+    title: How they're doing - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Does your knee still hurt?
+        answer_tl: Masakit pa po ba ang tuhod ninyo?
+        extra_words:
+          - ulo
+          - bukas
+          - gamot
+      - type: translate
+        prompt_tl: Mabuti naman po ang pakiramdam ko.
+        answer_en: I'm feeling fine.
+        extra_words:
+          - bad
+          - tomorrow
+          - medicine
+      - type: fill_blank
+        sentence: Kailan po kayo pupunta sa ___?
+        translation: When are you going to the doctor?
+        answer: doktor
+        options:
+          - doktor
+          - palengke
+          - simbahan
+      - audio: nainom_niyo_na_po_ba_ang_gamot
+        type: listen
+        answer_tl: Nainom niyo na po ba ang gamot
+        extra_words:
+          - tuhod
+          - doktor
+      - type: choice
+        prompt: Which offers to go with them to the clinic?
+        answer: Samahan ko po kayo sa klinika
+        distractors:
+          - Pumunta po kayo mag-isa
+          - Wala po akong oras
+          - Bukas na lang po kayo
+      - type: translate
+        prompt_en: Rest first, I'll take care of it.
+        answer_tl: Magpahinga po muna kayo, ako na ang bahala.
+        extra_words:
+          - tumayo
+          - bukas
+          - gamot
+      - type: match
+        pairs:
+          - tl: kalusugan
+            en: health
+          - tl: gamot
+            en: medicine
+          - tl: tuhod
+            en: knee
+          - tl: ininom
+            en: took (a drink)
+      - audio: nainom_niyo_na_po_ba_ang_gamot
+        audio_text: Nainom niyo na po ba ang gamot?
+        type: choice
+        prompt: "'Nainom niyo na po ba ang gamot?' means..."
+        answer: Have you taken your medicine?
+        distractors:
+          - Did you buy the medicine?
+          - Where is the medicine?
+          - Is the medicine expensive?
+  - id: grandparents-3-review-01
+    title: Helping around - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Hold on to my arm.
+        answer_tl: Hawakan niyo po ang braso ko.
+        extra_words:
+          - kamay
+          - bukas
+          - hagdan
+      - type: fill_blank
+        sentence: ___ po kayo, madulas ang sahig.
+        translation: Be careful, the floor is slippery.
+        answer: Ingat
+        options:
+          - Ingat
+          - Bilis
+          - Tayo
+      - audio: dahan_dahan_lang_po_lola
+        type: listen
+        answer_tl: Dahan-dahan lang po Lola
+        extra_words:
+          - hagdan
+          - alalay
+      - audio: ako_na_po_ang_magdadala_niyan
+        audio_text: Ako na po ang magdadala niyan.
+        type: choice
+        prompt: Which offers to carry something for them?
+        answer: Ako na po ang magdadala niyan
+        distractors:
+          - Kayo na po ang magdala
+          - Iwan niyo na po yan
+          - Mabigat po talaga yan
+      - type: translate
+        prompt_en: Sit here, Grandma.
+        answer_tl: Umupo po kayo dito, Lola.
+        extra_words:
+          - tumayo
+          - Lolo
+          - bukas
+      - type: match
+        pairs:
+          - tl: alalayan
+            en: to support or steady
+          - tl: dahan-dahan
+            en: slowly
+          - tl: hawakan
+            en: to hold
+          - tl: hagdan
+            en: stairs
+      - audio: alalayan_ko_po_kayo
+        audio_text: Alalayan ko po kayo.
+        type: choice
+        prompt: "'Alalayan ko po kayo' means..."
+        answer: Let me help steady you
+        distractors:
+          - Let me call you
+          - Let me leave you
+          - Let me feed you
+      - type: translate
+        prompt_tl: Dahan-dahan po sa hagdan.
+        answer_en: Take the stairs slowly.
+        extra_words:
+          - fast
+          - door
+          - tomorrow
+  - id: grandparents-4-review-01
+    title: Their stories - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Naaalala ko pa po ang ___ ninyo.
+        translation: I still remember your story.
+        answer: kuwento
+        options:
+          - kuwento
+          - gamot
+          - hagdan
+      - audio: ikuwento_niyo_po_ulit
+        type: listen
+        answer_tl: Ikuwento niyo po ulit
+        extra_words:
+          - kabataan
+          - probinsya
+      - type: choice
+        prompt: Which shows interest in an elder's story?
+        answer: Talaga po? Ano pa po ang nangyari?
+        distractors:
+          - Narinig ko na po yan
+          - Wala po akong oras
+          - Tapos na po ba?
+      - type: translate
+        prompt_tl: Ang ganda po ng kuwento ninyo.
+        answer_en: Your story is lovely.
+        extra_words:
+          - boring
+          - young
+          - tomorrow
+      - type: match
+        pairs:
+          - tl: noong araw
+            en: back in the day
+          - tl: kabataan
+            en: youth
+          - tl: probinsya
+            en: province
+          - tl: naaalala
+            en: remembers
+      - audio: noong_araw
+        audio_text: Noong araw.
+        type: choice
+        prompt: "'Noong araw' means..."
+        answer: Back in the day
+        distractors:
+          - Tomorrow
+          - All day
+          - At noon
+      - type: translate
+        prompt_tl: Taga-probinsya po sila noong bata pa sila.
+        answer_en: They were from the province when they were young.
+        extra_words:
+          - city
+          - old
+          - tomorrow
+      - type: translate
+        prompt_en: Tell me about your youth, Grandpa.
+        answer_tl: Ikuwento niyo po ang kabataan ninyo, Lolo.
+        extra_words:
+          - Lola
+          - bukas
+          - probinsya
+  - id: grandparents-5-review-01
+    title: Family mix - Recognition
+    xp: 10
+    exercises:
+      - audio: dadalaw_po_kami_sa_linggo
+        type: listen
+        answer_tl: Dadalaw po kami sa Linggo
+        extra_words:
+          - pasalubong
+          - apo
+      - type: choice
+        prompt: Which invites grandparents to stay over?
+        answer: Dito na po kayo matulog
+        distractors:
+          - Umuwi na po kayo agad
+          - Huwag na po kayong pumunta
+          - Wala po kaming kwarto
+      - type: translate
+        prompt_en: The grandchildren want to see you.
+        answer_tl: Gusto po kayong makita ng mga apo.
+        extra_words:
+          - ayaw
+          - bukas
+          - dalaw
+      - type: match
+        pairs:
+          - tl: apo
+            en: grandchild
+          - tl: dalaw
+            en: visit
+          - tl: pasalubong
+            en: gift brought home
+          - tl: nangungulila
+            en: missing someone
+      - type: translate
+        prompt_en: We'll visit on Sunday.
+        answer_tl: Dadalaw po kami sa Linggo.
+        extra_words:
+          - Sabado
+          - bukas
+          - pasalubong
+      - audio: pasalubong
+        audio_text: Pasalubong.
+        type: choice
+        prompt: "'Pasalubong' is..."
+        answer: A gift you bring back from a trip
+        distractors:
+          - A birthday gift
+          - A wedding gift
+          - Money for the fare
+      - type: fill_blank
+        sentence: Nangungulila na po sa inyo ang mga ___.
+        translation: The grandchildren miss you.
+        answer: apo
+        options:
+          - apo
+          - bisita
+          - kaklase
+      - type: translate
+        prompt_tl: May pasalubong po kami para sa inyo.
+        answer_en: We brought you something from our trip.
+        extra_words:
+          - nothing
+          - tomorrow
+          - money
+  - id: grandparents-6-review-01
+    title: A visit - Recognition
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: Which is the warmest way to end a visit?
+        answer: Mano po, salamat sa lahat
+        distractors:
+          - Aalis na kami, wala kaming oras
+          - Huwag na kayong maghatid
+          - Bakit po kayo ganyan
+      - type: translate
+        prompt_tl: Mag-iingat po kayo, tatawag ako bukas.
+        answer_en: Take care, I'll call tomorrow.
+        extra_words:
+          - yesterday
+          - visit
+          - never
+      - audio: kain_muna_kayo_marami_akong_niluto
+        audio_text: Kain muna kayo, marami akong niluto.
+        type: choice
+        prompt: Lola says 'Kain muna kayo, marami akong niluto.' What is she doing?
+        answer: Insisting you eat
+        distractors:
+          - Asking you to cook
+          - Saying goodbye
+          - Asking for help
+      - type: translate
+        prompt_en: Thank you, we'll have a little.
+        answer_tl: Salamat po, konti lang po.
+        extra_words:
+          - marami
+          - bukas
+          - gamot
+      - type: match
+        pairs:
+          - tl: konti lang
+            en: just a little
+          - tl: aalis na po kami
+            en: we're leaving now
+          - tl: babalik kami
+            en: we'll come back
+          - tl: ingat po kayo
+            en: take care
+      - type: translate
+        prompt_tl: Aalis na po kami, babalik kami sa Linggo.
+        answer_en: We're leaving now, we'll come back on Sunday.
+        extra_words:
+          - Saturday
+          - never
+          - tomorrow
+      - type: fill_blank
+        sentence: Salamat po sa pagkain, ___ po kayo.
+        translation: Thank you for the food, take care.
+        answer: ingat
+        options:
+          - ingat
+          - alis
+          - tulog
+      - audio: babalik_po_kami_lola
+        type: listen
+        answer_tl: Babalik po kami Lola
+        extra_words:
+          - aalis
+          - ingat

@@ -1,0 +1,452 @@
+# Generated from 617-telling-a-story.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: telling-a-story-review-02
+title: Telling a story - Review 2
+section: fluency
+description: "Review telling a story. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: telling-a-story-2-review-02
+    title: Tapos, biglang - Guided recall
+    xp: 10
+    exercises:
+      - audio: habang_naghihintay_ako_ng_jeep
+        type: translate
+        prompt_tl: Habang naghihintay ako ng jeep, biglang bumuhos ang ulan.
+        answer_en: While I was waiting for a jeep, the rain suddenly poured down.
+        accept:
+          - As I waited for a jeep, it suddenly started pouring
+        extra_words:
+          - slowly
+          - tomorrow
+          - cheaper
+      - type: match
+        pairs:
+          - tl: tapos
+            en: then
+          - tl: biglang
+            en: suddenly
+          - tl: habang
+            en: while
+          - tl: nung tumagal
+            en: as time went on
+      - audio: tapos
+        audio_text: tapos
+        type: choice
+        prompt: Which word pushes a story forward to the next event?
+        answer: tapos
+        distractors:
+          - dahil
+          - kung
+          - para
+      - audio: habang_kumakain_kami_dumating_ang_bisita
+        type: fill_blank
+        sentence: ___ kumakain kami, dumating ang bisita.
+        translation: While we were eating, the visitor arrived.
+        answer: Habang
+        options:
+          - Habang
+          - Bago
+          - Kaya
+      - audio: nung_tumagal
+        audio_text: Nung tumagal...
+        type: choice
+        prompt: "'Nung tumagal' signals that..."
+        answer: some time passed before the next development
+        distractors:
+          - the event happened instantly
+          - the story is over
+          - the speaker is unsure
+      - audio: tapos_biglang_bumuhos_ang_ulan
+        type: listen
+        answer_tl: Tapos biglang bumuhos ang ulan
+        extra_words:
+          - habang
+          - tumagal
+      - type: translate
+        prompt_en: Suddenly the lights went out and everyone went quiet.
+        answer_tl: Biglang namatay ang ilaw at tumahimik ang lahat.
+        extra_words:
+          - maingay
+          - bukas
+          - malayo
+      - type: fill_blank
+        sentence: ___ tumawag siya nang hindi ko inaasahan.
+        translation: Then she called when I wasn't expecting it.
+        answer: Tapos
+        options:
+          - Tapos
+          - Dahil
+          - Kung
+  - id: telling-a-story-3-review-02
+    title: Tapos ano ang nangyari - Guided recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___? Anong sinabi niya sa iyo?
+        translation: Really? What did she say to you?
+        answer: Talaga
+        options:
+          - Talaga
+          - Salamat
+          - Sandali
+      - audio: grabe_naman_ano_na_ang_nangyari
+        type: translate
+        prompt_tl: Grabe naman, ano na ang nangyari sa kanya pagkatapos noon?
+        answer_en: That's intense, so what happened to her after that?
+        accept:
+          - Wow, so what became of him after that?
+        extra_words:
+          - nothing
+          - cheaper
+          - quietly
+      - audio: tapos_ano_pa
+        audio_text: Tapos? Ano pa?
+        type: choice
+        prompt: A friend says 'Tapos?' while you're telling a story. That means...
+        answer: keep going, I'm listening
+        distractors:
+          - stop, that's enough
+          - I don't believe you
+          - repeat the last part
+      - type: match
+        pairs:
+          - tl: tapos
+            en: and then?
+          - tl: talaga
+            en: really?
+          - tl: grabe naman
+            en: that's intense
+          - tl: ano na ang nangyari
+            en: so what happened
+      - audio: grabe_naman_hindi_ko_akalain
+        type: fill_blank
+        sentence: ___ naman, hindi ko akalaing ganoon kalala.
+        translation: That's intense, I didn't think it was that bad.
+        answer: Grabe
+        options:
+          - Grabe
+          - Salamat
+          - Sayang
+      - audio: ang_pakikinig_ay_may_sagot
+        audio_text: Ang pakikinig ay may sagot.
+        type: choice
+        prompt: Why do Filipino listeners keep reacting during a story?
+        answer: reacting is how a listener shows they're engaged
+        distractors:
+          - it is considered rude to stay silent in class
+          - it is a way to end the story
+          - it corrects the storyteller
+      - audio: talaga_ano_na_ang_nangyari
+        type: listen
+        answer_tl: Talaga? Ano na ang nangyari?
+        accept:
+          - Talaga ano na ang nangyari
+        extra_words:
+          - grabe
+          - tapos
+      - type: translate
+        prompt_en: And then what happened, did they find it?
+        answer_tl: Tapos ano ang nangyari, nakita ba nila iyon?
+        extra_words:
+          - hindi
+          - bukas
+          - malayo
+  - id: telling-a-story-4-review-02
+    title: Ang kasukdulan - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: That's where the trouble started, and it got worse from there.
+        answer_tl: Doon nagsimula ang gulo, at lalo pang lumala pagkatapos.
+        extra_words:
+          - gumanda
+          - bukas
+          - malayo
+      - hint: '"pala" marks a fact the speaker only just discovered.'
+        type: fill_blank
+        sentence: Nakalimutan ko ___ ang susi sa loob ng bahay.
+        translation: It turns out I left the keys inside the house.
+        answer: pala
+        options:
+          - pala
+          - lang
+          - nga
+      - audio: hindi_ko_akalaing_siya_pala_ang_kapatid_ng_amo_ko
+        type: translate
+        prompt_tl: Hindi ko akalaing siya pala ang kapatid ng amo ko.
+        answer_en: I never expected that she was my boss's sister.
+        accept:
+          - I had no idea he turned out to be my boss's brother
+        extra_words:
+          - always
+          - cheaper
+          - tomorrow
+      - type: match
+        pairs:
+          - tl: at doon ko na-realize
+            en: and that's when I realized
+          - tl: pala
+            en: turns out
+          - tl: hindi ko akalain
+            en: I never expected
+          - tl: doon nagsimula ang gulo
+            en: that's where the trouble started
+      - audio: at_doon_ko_na_realize_na_wala_akong_pera
+        audio_text: At doon ko na-realize na wala pala akong dalang pera.
+        type: choice
+        prompt: Which line marks the turning point of a story?
+        answer: At doon ko na-realize na wala pala akong dalang pera.
+        distractors:
+          - Maganda ang panahon noon.
+          - Nakaupo ako sa may bintana.
+          - Alas-otso na noon.
+      - audio: hindi_ko_akalain_na_darating_siya
+        type: fill_blank
+        sentence: Hindi ko ___ na darating siya nang walang paalam.
+        translation: I never expected that she'd arrive without warning.
+        answer: akalain
+        options:
+          - akalain
+          - kalimutan
+          - tapusin
+      - audio: pala
+        audio_text: pala
+        type: choice
+        prompt: What does 'pala' do in 'Siya pala ang kapatid niya'?
+        answer: marks the fact as newly discovered by the speaker
+        distractors:
+          - makes the sentence a question
+          - marks the sentence as past tense
+          - shows the speaker doubts it
+      - audio: at_doon_ko_na_realize_lahat
+        type: listen
+        answer_tl: At doon ko na-realize lahat
+        accept:
+          - At doon ko na realize lahat
+        extra_words:
+          - akalain
+          - gulo
+        grading:
+          hyphens: true
+  - id: telling-a-story-5-review-02
+    title: Pagtatapos ng kwento - Guided recall
+    xp: 10
+    exercises:
+      - audio: natuto_ako_sa_nangyaring_iyon
+        type: listen
+        answer_tl: Natuto ako sa nangyaring iyon
+        extra_words:
+          - payong
+          - natatawa
+      - type: translate
+        prompt_en: That's all there was to it, nothing dramatic in the end.
+        answer_tl: Iyon lang naman, walang gaanong drama sa huli.
+        extra_words:
+          - marami
+          - bukas
+          - malayo
+      - type: fill_blank
+        sentence: ___ ngayon, laging may dala akong payong.
+        translation: So these days I always carry an umbrella.
+        answer: Kaya
+        options:
+          - Kaya
+          - Dahil
+          - Bago
+      - audio: natuto_ako_doon_at_hanggang_ngayon_natatawa_ako
+        type: translate
+        prompt_tl: Natuto ako doon, at hanggang ngayon natatawa pa rin ako kapag naaalala ko.
+        answer_en: I learned from that, and I still laugh whenever I remember it.
+        accept:
+          - It taught me something, and I still laugh when I think of it
+        extra_words:
+          - cry
+          - cheaper
+          - tomorrow
+      - audio: kaya_ngayon_hindi_na_ako_umaalis_nang_hindi_tumitingin_sa_oras
+        audio_text: Kaya ngayon, hindi na ako umaalis nang hindi tumitingin sa oras.
+        type: choice
+        prompt: Which ending tells the listener why the story was told?
+        answer: Kaya ngayon, hindi na ako umaalis nang hindi tumitingin sa oras.
+        distractors:
+          - Iyon lang.
+          - Tapos na.
+          - Wala na akong maalala.
+      - type: match
+        pairs:
+          - tl: kaya ngayon
+            en: so these days
+          - tl: iyon lang naman
+            en: that's all there was to it
+          - tl: natuto ako doon
+            en: I learned from that
+          - tl: hanggang ngayon natatawa ako
+            en: I still laugh about it now
+      - audio: hanggang_ngayon_natatawa_pa_rin_ako
+        type: fill_blank
+        sentence: Hanggang ngayon ___ pa rin ako kapag naiisip ko iyon.
+        translation: I still laugh even now whenever I think about it.
+        answer: natatawa
+        options:
+          - natatawa
+          - natutulog
+          - nagugutom
+      - audio: kaya_ngayon
+        audio_text: Kaya ngayon...
+        type: choice
+        prompt: Why end a story with 'kaya ngayon...'?
+        answer: it ties the past event to how you behave now
+        distractors:
+          - it starts a second story
+          - it apologizes for the length
+          - it asks the listener a question
+  - id: telling-a-story-6-review-02
+    title: Buong kwento - Guided recall
+    xp: 10
+    exercises:
+      - audio: sa_gitna_ng_kwento
+        audio_text: sa gitna ng kwento
+        type: choice
+        prompt: Which detail belongs in the middle of a story, not the opening?
+        answer: at doon ko na-realize na wala na kaming pamasahe
+        distractors:
+          - noong isang gabi, pauwi kami galing trabaho
+          - kwento ko sa iyo ang nangyari sa amin
+          - may nangyari sa amin kagabi
+      - audio: na_stranded_kami_sa_edsa_noong_isang_gabi
+        type: listen
+        answer_tl: Na-stranded kami sa EDSA noong isang gabi
+        accept:
+          - Na stranded kami sa EDSA noong isang gabi
+        extra_words:
+          - estranghero
+          - wakas
+        grading:
+          hyphens: true
+      - type: translate
+        prompt_en: In the end we got home at two in the morning, soaked but laughing.
+        answer_tl: Sa wakas, nakauwi kami ng alas-dos ng madaling araw, basang-basa pero tumatawa.
+        extra_words:
+          - tuyo
+          - malayo
+          - kahapon
+      - type: fill_blank
+        sentence: Ang ___ ng kwento, huwag mong maliitin ang tulong ng iba.
+        translation: The lesson of the story is, don't underestimate other people's help.
+        answer: aral
+        options:
+          - aral
+          - alaala
+          - aklat
+      - audio: noong_isang_gabi_na_stranded_kami_sa_edsa
+        type: translate
+        prompt_tl: Noong isang gabi, na-stranded kami sa EDSA, tapos may tumulong sa aming estranghero.
+        answer_en: One night we got stranded on EDSA, and then a stranger helped us.
+        accept:
+          - One evening we were stranded on EDSA, then a stranger came to help
+        extra_words:
+          - nobody
+          - cheaper
+          - quietly
+      - type: match
+        pairs:
+          - tl: simula
+            en: beginning
+          - tl: gitna
+            en: middle
+          - tl: wakas
+            en: ending
+          - tl: aral ng kwento
+            en: the lesson of the story
+      - audio: pagkakasunod_sunod_ng_kwento
+        audio_text: Pagkakasunod-sunod ng kwento.
+        type: choice
+        prompt: Which sequence of markers tells a story in the right order?
+        answer: Noong isang araw... tapos... at doon ko na-realize... kaya ngayon...
+        distractors:
+          - Kaya ngayon... noong isang araw... tapos...
+          - At doon ko na-realize... noong isang araw...
+          - Tapos... kaya ngayon... noong isang araw...
+      - audio: sa_wakas_nakauwi_rin_kami_nang_ligtas
+        type: fill_blank
+        sentence: Sa ___, nakauwi rin kami nang ligtas.
+        translation: In the end we got home safely after all.
+        answer: wakas
+        options:
+          - wakas
+          - simula
+          - gitna
+  - id: telling-a-story-1-review-02
+    title: Noong isang araw - Guided recall
+    xp: 10
+    exercises:
+      - audio: kwento_ko_sa_iyo_may_nangyari_sa_akin_kahapon
+        audio_text: Kwento ko sa iyo — may nangyari sa akin kahapon na hindi mo mapapaniwalaan.
+        type: choice
+        prompt: Which opening pulls a listener in fastest?
+        answer: Kwento ko sa iyo — may nangyari sa akin kahapon na hindi mo mapapaniwalaan.
+        distractors:
+          - May sasabihin ako.
+          - Kanina lang iyon.
+          - Wala naman akong kwento.
+      - type: match
+        pairs:
+          - tl: noong isang araw
+            en: the other day
+          - tl: may nangyari sa akin
+            en: something happened to me
+          - tl: hindi mo mapapaniwalaan
+            en: you won't believe it
+          - tl: kwento ko sa iyo
+            en: let me tell you
+      - audio: hindi_mo_mapapaniwalaan_ang_sunod_na_nangyari
+        type: fill_blank
+        sentence: Hindi mo ___ ang sunod na nangyari.
+        translation: You won't believe what happened next.
+        answer: mapapaniwalaan
+        options:
+          - mapapaniwalaan
+          - makakain
+          - matutulog
+      - audio: kwento_ko_sa_iyo
+        audio_text: Kwento ko sa iyo.
+        type: choice
+        prompt: "'Kwento ko sa iyo' functions as..."
+        answer: a signal that a story is starting
+        distractors:
+          - a request for a story
+          - an apology
+          - a goodbye
+      - audio: may_nangyari_sa_akin_kahapon
+        type: listen
+        answer_tl: May nangyari sa akin kahapon
+        extra_words:
+          - kwento
+          - wallet
+      - type: translate
+        prompt_en: You won't believe what happened at the office last night.
+        answer_tl: Hindi mo mapapaniwalaan ang nangyari sa opisina kagabi.
+        extra_words:
+          - umaga
+          - malayo
+          - tumakbo
+      - type: fill_blank
+        sentence: ___ isang araw, nakasalubong ko siya sa palengke.
+        translation: The other day I ran into her at the market.
+        answer: Noong
+        options:
+          - Noong
+          - Bukas
+          - Mamaya
+      - audio: noong_isang_araw_naiwan_ko_ang_wallet_ko
+        type: translate
+        prompt_tl: Noong isang araw, naiwan ko ang wallet ko sa jeep papuntang trabaho.
+        answer_en: The other day I left my wallet in the jeep on the way to work.
+        accept:
+          - A few days ago I left my wallet on the jeep going to work
+        extra_words:
+          - found
+          - cheaper
+          - tomorrow

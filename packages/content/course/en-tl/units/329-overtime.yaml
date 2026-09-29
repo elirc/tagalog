@@ -1,0 +1,268 @@
+id: overtime
+title: Overtime
+section: people-and-work
+description: Handle overtime — being asked to stay, agreeing or declining, night shifts, filing OT and talking about burnout.
+tip: >-
+  "OT" is said as the English letters and takes Filipino affixes: "Mag-o-OT ako
+  mamaya." = I'm working overtime later. Declining is easier if you give the
+  constraint rather than the refusal: "Hindi po ako pwede, may susunduin po
+  akong anak." "Sobrang pagod na ako." = I'm exhausted, is honest and normal to
+  say to a teammate.
+lessons:
+  - id: overtime-1
+    title: Being asked to stay
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: obertaym, en: overtime }
+          - { tl: matagal, en: long }
+          - { tl: manatili, en: to stay }
+          - { tl: kailangan, en: needed }
+      - type: choice
+        prompt: "'Pwede ka bang mag-OT mamaya?' asks..."
+        answer: Can you work overtime later?
+        distractors: [Can you come in early?, Can you take leave?, Can you go home now?]
+        audio: pwede_ka_bang_mag_ot_mamaya
+        audio_text: Pwede ka bang mag-OT mamaya?
+      - type: translate
+        prompt_tl: Kailangan nating tapusin ito ngayong gabi.
+        answer_en: We need to finish this tonight.
+        extra_words: [tomorrow, start, cheap]
+      - type: fill_blank
+        sentence: "Mag-o-___ ako ng dalawang oras."
+        translation: "I'll work two hours of overtime."
+        answer: OT
+        options: [OT, leave, lunch]
+      - type: translate
+        prompt_en: How long will it take?
+        answer_tl: Gaano katagal ito?
+        extra_words: [magkano, saan, sila]
+      - type: listen
+        audio: hanggang_alas_otso_lang_po
+        answer_tl: Hanggang alas-otso lang po
+        extra_words: [alas-diyes, hindi]
+      - type: choice
+        prompt: "'Konti na lang, tapos na tayo' means..."
+        answer: A little more and we're done
+        distractors: [We're just starting, We can stop now, We have days left]
+        audio: konti_na_lang_tapos_na_tayo
+        audio_text: Konti na lang, tapos na tayo.
+      - type: translate
+        prompt_tl: Sige po, kaya ko pa.
+        answer_en: Okay, I can still manage.
+        extra_words: [never, tomorrow, tired]
+  - id: overtime-2
+    title: Saying no
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "Which declines overtime well?"
+        answer: Pasensya po, may susunduin po akong anak
+        distractors: [Ayoko po talaga, Bakit po ako palagi?, Wala po akong sasabihin]
+        audio: pasensya_po_may_susunduin_po_akong_anak
+        audio_text: Pasensya po, may susunduin po akong anak.
+      - type: match
+        pairs:
+          - { tl: susunduin, en: to pick up }
+          - { tl: lakad, en: prior plan }
+          - { tl: bukas na lang, en: tomorrow instead }
+          - { tl: pasensya, en: apology }
+      - type: translate
+        prompt_tl: May lakad po ako mamaya.
+        answer_en: I have plans later.
+        extra_words: [wala, bukas, sila]
+      - type: fill_blank
+        sentence: "Bukas na lang po, ___ na po ako talaga."
+        translation: "Tomorrow instead, I'm really exhausted."
+        answer: pagod
+        options: [pagod, masaya, gutom]
+      - type: translate
+        prompt_en: Can we finish it first thing tomorrow?
+        answer_tl: Pwede po bang tapusin natin ito bukas ng umaga?
+        extra_words: [kahapon, hindi, sila]
+      - type: listen
+        audio: hindi_po_ako_pwede_ngayong_gabi
+        answer_tl: Hindi po ako pwede ngayong gabi
+        extra_words: [oo, bukas]
+      - type: choice
+        prompt: "Why give the reason rather than a flat no?"
+        answer: Mas madaling tanggapin kapag may dahilan
+        distractors: [Para hindi ka na tanungin ulit, Para hindi ka mabayaran, Para tumagal ang usapan]
+        hint: "A constraint is easier to accept than a refusal."
+      - type: translate
+        prompt_tl: Pwede po ako sa Huwebes kung kailangan pa rin.
+        answer_en: I'm available Thursday if it's still needed.
+        extra_words: [never, buy, money]
+  - id: overtime-3
+    title: Night shift
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: gabing shift, en: night shift }
+          - { tl: puyat, en: sleep-deprived }
+          - { tl: kape, en: coffee }
+          - { tl: madaling araw, en: early morning hours }
+      - type: choice
+        prompt: "'Puyat ako' means..."
+        answer: I'm short on sleep
+        distractors: [I'm hungry, I'm late, I'm early]
+        audio: puyat_ako
+        audio_text: Puyat ako.
+      - type: translate
+        prompt_en: I work the night shift.
+        answer_tl: Gabing shift ang trabaho ko.
+        extra_words: [umaga, hindi, siya]
+      - type: fill_blank
+        sentence: "Umuuwi ako ng ___ araw."
+        translation: "I go home in the early morning hours."
+        answer: madaling
+        options: [madaling, mabagal na, malayong]
+      - type: translate
+        prompt_tl: May night differential po ba?
+        answer_en: Is there a night differential?
+        extra_words: [bonus, tomorrow, none]
+      - type: listen
+        audio: nakatulog_ako_ng_tatlong_oras
+        answer_tl: Nakatulog ako ng tatlong oras
+        extra_words: [walong, hindi]
+      - type: choice
+        prompt: "'Baliktad ang body clock ko' means..."
+        answer: My body clock is flipped
+        distractors: [My alarm is broken, My schedule changed rooms, My watch is wrong]
+        audio: baliktad_ang_body_clock_ko
+        audio_text: Baliktad ang body clock ko.
+      - type: translate
+        prompt_en: I sleep during the day.
+        answer_tl: Sa araw ako natutulog.
+        extra_words: [gabi, hindi, sila]
+  - id: overtime-4
+    title: Filing OT
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: aprubado, en: approved }
+          - { tl: bayad sa OT, en: OT pay }
+          - { tl: talaan, en: record }
+          - { tl: oras na inilagi, en: hours logged }
+      - type: choice
+        prompt: "'Kailangan ba ng approval bago mag-OT?' asks..."
+        answer: Is approval needed before working overtime?
+        distractors: [Is overtime paid double?, Is the office open at night?, Is dinner provided?]
+        audio: kailangan_ba_ng_approval_bago_mag_ot
+        audio_text: Kailangan ba ng approval bago mag-OT?
+      - type: translate
+        prompt_en: I filed four hours of overtime.
+        answer_tl: Nag-file po ako ng apat na oras na OT.
+        extra_words: [dalawang, hindi, sila]
+      - type: fill_blank
+        sentence: "Nakatala po ang mga ___ ko sa system."
+        translation: "My hours are logged in the system."
+        answer: oras
+        options: [oras, pera, papel]
+      - type: translate
+        prompt_tl: Hindi pa po aprubado ang OT ko.
+        answer_en: My overtime isn't approved yet.
+        extra_words: [already, cancelled, tomorrow]
+      - type: listen
+        audio: kasama_ba_ito_sa_susunod_na_sahod
+        answer_tl: Kasama ba ito sa susunod na sahod
+        extra_words: [hindi, bukas]
+      - type: choice
+        prompt: "'Kasama sa susunod na sahod' means..."
+        answer: It's included in the next payout
+        distractors: [It's deducted next month, It's paid in cash today, It's not payable]
+        audio: kasama_sa_susunod_na_sahod
+        audio_text: Kasama sa susunod na sahod.
+      - type: translate
+        prompt_en: Please approve my overtime request.
+        answer_tl: Pakiaprubahan po ang OT request ko.
+        extra_words: [huwag, bukas, sila]
+  - id: overtime-5
+    title: Too much of it
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: pagod, en: tired }
+          - { tl: sobra, en: excessive }
+          - { tl: balanse, en: balance }
+          - { tl: kalusugan, en: health }
+      - type: choice
+        prompt: "'Sobrang pagod na ako' means..."
+        answer: I'm completely exhausted
+        distractors: [I'm slightly bored, I'm nearly finished, I'm quite happy]
+        audio: sobrang_pagod_na_ako
+        audio_text: Sobrang pagod na ako.
+      - type: translate
+        prompt_tl: Tuwing gabi na ako umuuwi.
+        answer_en: I've been going home late every night.
+        extra_words: [early, never, tomorrow]
+      - type: fill_blank
+        sentence: "Hindi maganda sa ___ ang palaging puyat."
+        translation: "Constant lack of sleep isn't good for your health."
+        answer: kalusugan
+        options: [kalusugan, opisina, sahod]
+      - type: translate
+        prompt_en: We need more people on this team.
+        answer_tl: Kailangan natin ng dagdag na tao sa team na ito.
+        extra_words: [bawas, hindi, bukas]
+      - type: listen
+        audio: kailangan_ko_ng_pahinga
+        answer_tl: Kailangan ko ng pahinga
+        extra_words: [trabaho, hindi]
+      - type: choice
+        prompt: "Which raises the workload issue constructively?"
+        answer: Tatlong linggo na po tayong nag-o-OT, pwede po bang tingnan ang iskedyul?
+        distractors: [Wala na po akong pakialam, Kayo na po ang gumawa ng lahat, Aalis na po ako bukas]
+        audio: tatlong_linggo_na_po_tayong_nag_o_ot
+        audio_text: Tatlong linggo na po tayong nag-o-OT, pwede po bang tingnan ang iskedyul?
+      - type: translate
+        prompt_tl: Gusto ko pong maging balanse ang trabaho at pamilya.
+        answer_en: I want a balance between work and family.
+        extra_words: [never, money, buy]
+  - id: overtime-6
+    title: A late night
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: "Anong oras ka umuwi kagabi?"
+        answer_en: What time did you get home last night?
+        extra_words: [where, buy, tomorrow]
+      - type: choice
+        prompt: "A teammate is still working late. You say..."
+        answer: Uwi ka na, bukas na natin tapusin
+        distractors: [Magtrabaho ka pa hanggang umaga, Wala kang ginagawa, Huwag ka nang umuwi]
+        audio: uwi_ka_na_bukas_na_natin_tapusin
+        audio_text: Uwi ka na, bukas na natin tapusin.
+      - type: fill_blank
+        sentence: "Alas-onse na po ako ___ kagabi."
+        translation: "I got home at eleven last night."
+        answer: nakauwi
+        options: [nakauwi, nakakain, nakabili]
+      - type: translate
+        prompt_en: Thank you for staying late.
+        answer_tl: Salamat po sa pananatili ninyo hanggang gabi.
+        extra_words: [maaga, hindi, sila]
+      - type: match
+        pairs:
+          - { tl: nakauwi, en: got home }
+          - { tl: pananatili, en: staying }
+          - { tl: bayad, en: pay }
+          - { tl: bawi, en: to make up for }
+      - type: listen
+        audio: magbabawi_tayo_sa_weekend
+        answer_tl: Magbabawi tayo sa weekend
+        extra_words: [hindi, Lunes]
+      - type: choice
+        prompt: "'Magbabawi tayo sa weekend' means..."
+        answer: We'll make up for it on the weekend
+        distractors: [We'll work the weekend, We'll be paid on the weekend, We'll meet on the weekend]
+        audio: magbabawi_tayo_sa_weekend_2
+        audio_text: Magbabawi tayo sa weekend.
+      - type: translate
+        prompt_tl: Mahirap ang gabing ito pero natapos din natin.
+        answer_en: Tonight was hard but we got it done.
+        extra_words: [easy, never, money]

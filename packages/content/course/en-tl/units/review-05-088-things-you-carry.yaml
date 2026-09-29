@@ -1,0 +1,399 @@
+# Generated from 088-things-you-carry.yaml. Review pass 5 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: things-you-carry-review-05
+title: Things you carry - Review 5
+section: foundations
+description: "Review things you carry. Recommended interval: two weeks later."
+tip: Answer from memory before using choices or hints. This production pass changes the exercise order between
+  reviews.
+lessons:
+  - id: things-you-carry-5-review-05
+    title: Whose is this? - Production
+    xp: 10
+    exercises:
+      - audio: kanino_ang_payong_na_ito
+        audio_text: Kanino ang payong na ito?
+        type: choice
+        prompt: "'Kanino ang payong na ito?' asks..."
+        answer: Whose umbrella is this?
+        distractors:
+          - Where is this umbrella?
+          - How much is this umbrella?
+          - Which umbrella is this?
+      - type: translate
+        prompt_tl: Akin ang bag na iyan.
+        answer_en: That bag is mine.
+        extra_words:
+          - yours
+          - this
+          - key
+      - type: translate
+        prompt_en: This key is not mine.
+        answer_tl: Hindi akin ang susing ito.
+        extra_words:
+          - iyo
+          - bag
+          - payong
+      - type: fill_blank
+        sentence: ___ ang relong ito?
+        translation: Whose watch is this?
+        answer: Kanino
+        options:
+          - Kanino
+          - Sino
+          - Saan
+      - audio: sa_iyo_ba_ang_payong_na_ito
+        type: listen
+        answer_tl: Sa iyo ba ang payong na ito
+        extra_words:
+          - akin
+          - relo
+      - type: choice
+        prompt: Someone hands you a wallet that is not yours. You say...
+        answer: Hindi po akin iyan
+        distractors:
+          - Salamat po sa pitaka
+          - Akin po ang pitaka
+          - Nawawala po ang pitaka
+      - type: choice
+        prompt: "'Sa akin ito' means..."
+        answer: This is mine
+        distractors:
+          - This is yours
+          - This is ours
+          - This is his
+      - type: match
+        pairs:
+          - tl: Kanino ito?
+            en: Whose is this?
+          - tl: Akin ito.
+            en: This is mine.
+          - tl: Sa iyo ba ito?
+            en: Is this yours?
+          - tl: Hindi akin iyan.
+            en: That is not mine.
+  - id: things-you-carry-6-review-05
+    title: Before you go out - Production
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Ilagay mo ang payong sa bag.
+        answer_en: Put the umbrella in the bag.
+        extra_words:
+          - wallet
+          - table
+          - take
+      - type: translate
+        prompt_en: The key is on the table.
+        answer_tl: Nasa mesa ang susi.
+        extra_words:
+          - pitaka
+          - bag
+          - silya
+      - type: fill_blank
+        sentence: ___ ka na ba? Aalis na tayo.
+        translation: Are you ready? We are leaving.
+        answer: Handa
+        options:
+          - Handa
+          - Pagod
+          - Gutom
+      - audio: dala_ko_na_ang_lahat
+        type: listen
+        answer_tl: Dala ko na ang lahat
+        extra_words:
+          - wala
+          - susi
+      - type: choice
+        prompt: Which question asks where something is?
+        answer: Nasaan ang susi?
+        distractors:
+          - Kanino ang susi?
+          - Ilan ang susi?
+          - Bakit may susi?
+      - type: choice
+        prompt: Before leaving the house, you check for...
+        answer: pitaka, susi at telepono
+        distractors:
+          - mesa, silya at pinto
+          - ulan, hangin at araw
+          - aso, pusa at ibon
+      - type: match
+        pairs:
+          - tl: Nasa mesa ang susi.
+            en: The key is on the table.
+          - tl: Ilagay mo sa bag.
+            en: Put it in the bag.
+          - tl: Huwag mong kalimutan.
+            en: Do not forget it.
+          - tl: Handa ka na ba?
+            en: Are you ready?
+      - audio: huwag_mong_kalimutan_ang_susi
+        audio_text: Huwag mong kalimutan ang susi.
+        type: choice
+        prompt: "'Huwag mong kalimutan ang susi' means..."
+        answer: Do not forget the key
+        distractors:
+          - Do not lose the key
+          - Do not bring the key
+          - Do not touch the key
+  - id: things-you-carry-1-review-05
+    title: In your bag - Production
+    xp: 10
+    exercises:
+      - audio: nasaan_ang_susi_ko
+        type: listen
+        answer_tl: Nasaan ang susi ko
+        extra_words:
+          - pitaka
+          - bag
+      - type: choice
+        prompt: "'Susi' means..."
+        answer: Key
+        distractors:
+          - Lock
+          - Door
+          - Bag
+      - type: choice
+        prompt: Which one do you use to pay?
+        answer: pera
+        distractors:
+          - susi
+          - payong
+          - panyo
+      - type: match
+        pairs:
+          - tl: bag
+            en: bag
+          - tl: pitaka
+            en: wallet
+          - tl: susi
+            en: key
+          - tl: telepono
+            en: phone
+      - audio: nasa_bag_ko_ang_pitaka
+        audio_text: Nasa bag ko ang pitaka.
+        type: choice
+        prompt: "'Nasa bag ko ang pitaka' means..."
+        answer: My wallet is in my bag
+        distractors:
+          - My wallet is on my desk
+          - My key is in my bag
+          - My bag is in my room
+      - type: translate
+        prompt_tl: Nasaan ang susi ng bahay?
+        answer_en: Where is the house key?
+        extra_words:
+          - wallet
+          - who
+          - car
+      - type: translate
+        prompt_en: My phone is in my bag.
+        answer_tl: Nasa bag ko ang telepono ko.
+        extra_words:
+          - pitaka
+          - mesa
+          - susi
+      - type: fill_blank
+        sentence: May pera sa ___ ko.
+        translation: There is money in my wallet.
+        answer: pitaka
+        options:
+          - pitaka
+          - susi
+          - payong
+  - id: things-you-carry-2-review-05
+    title: Useful things - Production
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: A 'panyo' is used for...
+        answer: Wiping your face
+        distractors:
+          - Opening a door
+          - Telling the time
+          - Keeping off the rain
+      - type: choice
+        prompt: "'Salamin' can mean a mirror or..."
+        answer: Eyeglasses
+        distractors:
+          - A window
+          - A watch
+          - A wallet
+      - type: match
+        pairs:
+          - tl: payong
+            en: umbrella
+          - tl: panyo
+            en: handkerchief
+          - tl: relo
+            en: watch
+          - tl: salamin
+            en: eyeglasses
+      - audio: may_dala_akong_payong
+        audio_text: May dala akong payong.
+        type: choice
+        prompt: "'May dala akong payong' means..."
+        answer: I have an umbrella with me
+        distractors:
+          - I am buying an umbrella today
+          - I left my umbrella at home
+          - I need an umbrella now
+      - type: translate
+        prompt_tl: Sira ang relo ko.
+        answer_en: My watch is broken.
+        extra_words:
+          - new
+          - phone
+          - lost
+      - type: translate
+        prompt_en: I am wearing glasses.
+        answer_tl: Nakasuot ako ng salamin.
+        extra_words:
+          - payong
+          - damit
+          - bago
+      - type: fill_blank
+        sentence: Umuulan, may dala ka bang ___?
+        translation: It is raining, do you have an umbrella with you?
+        answer: payong
+        options:
+          - payong
+          - relo
+          - panyo
+      - audio: may_dala_akong_bote_ng_tubig
+        type: listen
+        answer_tl: May dala akong bote ng tubig
+        extra_words:
+          - payong
+          - pagkain
+  - id: things-you-carry-3-review-05
+    title: Carrying and forgetting - Production
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: You are leaving and want to check you have everything. You ask...
+        answer: Kumpleto ba ang dala ko?
+        distractors:
+          - Saan ka ba pupunta?
+          - Ano ba ang pangalan mo?
+          - Magkano ba ang bag mo?
+      - type: match
+        pairs:
+          - tl: dala
+            en: carried with you
+          - tl: nakalimutan
+            en: forgot
+          - tl: naiwan
+            en: left behind
+          - tl: mabigat
+            en: heavy
+      - audio: nakalimutan_ko_ang_payong_ko_sa_bahay
+        audio_text: Nakalimutan ko ang payong ko sa bahay.
+        type: choice
+        prompt: "'Nakalimutan ko ang payong ko sa bahay' means..."
+        answer: I forgot my umbrella at home
+        distractors:
+          - I forgot my wallet at home
+          - I forgot my umbrella at work
+          - I left my umbrella in the car
+      - type: translate
+        prompt_tl: Naiwan ko ang bag ko sa jeep.
+        answer_en: I left my bag in the jeepney.
+        extra_words:
+          - wallet
+          - bus
+          - found
+      - type: translate
+        prompt_en: Do you have the key with you?
+        answer_tl: Dala mo ba ang susi?
+        extra_words:
+          - pitaka
+          - nasaan
+          - bahay
+      - type: fill_blank
+        sentence: ___ ko ang pitaka ko sa bahay.
+        translation: I forgot my wallet at home.
+        answer: Nakalimutan
+        options:
+          - Nakalimutan
+          - Binili
+          - Hinanap
+      - audio: mabigat_ang_bag_ko
+        type: listen
+        answer_tl: Mabigat ang bag ko
+        extra_words:
+          - magaan
+          - pitaka
+      - type: choice
+        prompt: "'Mabigat' means..."
+        answer: Heavy
+        distractors:
+          - Light
+          - Empty
+          - Full
+  - id: things-you-carry-4-review-05
+    title: Lost and found - Production
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: nawawala
+            en: missing
+          - tl: hanapin
+            en: to look for
+          - tl: nakita
+            en: saw
+          - tl: nahanap
+            en: found
+      - audio: nawawala_ang_pitaka_ko
+        audio_text: Nawawala ang pitaka ko.
+        type: choice
+        prompt: "'Nawawala ang pitaka ko' means..."
+        answer: My wallet is missing
+        distractors:
+          - My wallet is empty
+          - My wallet is broken
+          - My wallet is heavy
+      - type: translate
+        prompt_tl: Hinahanap ko ang susi ko.
+        answer_en: I am looking for my key.
+        extra_words:
+          - wallet
+          - found
+          - buying
+      - type: translate
+        prompt_en: I found my phone in the bag.
+        answer_tl: Nakita ko ang telepono ko sa bag.
+        extra_words:
+          - pitaka
+          - hinanap
+          - mesa
+      - type: fill_blank
+        sentence: ___ ang telepono ko kahapon.
+        translation: My phone went missing yesterday.
+        answer: Nawala
+        options:
+          - Nawala
+          - Nakita
+          - Binili
+      - audio: hinahanap_ko_ang_bag_ko
+        type: listen
+        answer_tl: Hinahanap ko ang bag ko
+        extra_words:
+          - susi
+          - nakita
+      - type: choice
+        prompt: You lost a wallet at the mall. You ask the guard...
+        answer: May nakita po ba kayong pitaka?
+        distractors:
+          - Magkano po ba ang pitaka?
+          - Saan po ba ang banyo dito?
+          - Anong oras na po ngayon?
+      - type: choice
+        prompt: "'Nahanap ko na' means..."
+        answer: I have found it
+        distractors:
+          - I am looking for it
+          - I lost it again
+          - I bought a new one

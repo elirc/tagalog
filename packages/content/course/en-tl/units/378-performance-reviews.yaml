@@ -1,0 +1,280 @@
+id: performance-reviews
+title: Performance reviews
+section: people-and-work
+description: Go through a work evaluation — the schedule, the praise, the criticism and the goals that follow.
+tip: >-
+  In private offices the review is usually called "evaluation" even when the
+  rest of the sentence is Tagalog: "Kailan ang evaluation natin?" The Filipino
+  word "ebalwasyon" is the one used in schools and government offices. A
+  comment on your work is "puna", praise is "papuri", and what you must work on
+  is what you "dapat pagbutihin".
+lessons:
+  - id: performance-reviews-1
+    title: Before the review
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: ebalwasyon, en: evaluation }
+          - { tl: superbisor, en: supervisor }
+          - { tl: iskedyul, en: schedule }
+          - { tl: taunan, en: annual }
+      - type: choice
+        prompt: "'Kailan ang evaluation natin?' means..."
+        answer: When is our evaluation?
+        distractors: [Where is our evaluation?, Who does our evaluation?, Why is there an evaluation?]
+        audio: kailan_ang_evaluation_natin
+        audio_text: Kailan ang evaluation natin?
+      - type: choice
+        prompt: "'Taunan ang ebalwasyon dito' means..."
+        answer: The evaluation here is yearly
+        distractors: [The evaluation here is monthly, The evaluation here is weekly, The evaluation here is finished]
+        audio: taunan_ang_ebalwasyon_dito
+        audio_text: Taunan ang ebalwasyon dito.
+      - type: translate
+        prompt_tl: Kakausapin ako ng superbisor ko sa Biyernes.
+        answer_en: My supervisor will talk to me on Friday.
+        extra_words: [yesterday, teacher, called]
+      - type: fill_blank
+        sentence: "Nasa ___ ko ang iskedyul ng ebalwasyon."
+        translation: "The evaluation schedule is on my calendar."
+        answer: kalendaryo
+        options: [kalendaryo, superbisor, papuri]
+      - type: listen
+        audio: kailan_ang_evaluation_natin
+        answer_tl: Kailan ang evaluation natin
+        extra_words: [saan, bukas]
+      - type: choice
+        prompt: "Which asks a colleague what the review looks at?"
+        answer: Ano ba ang sinusuri sa evaluation?
+        distractors: ["Ano ba ang pangalan ng bago?", "Ano ba ang oras ng meeting?", "Ano ba ang problema sa printer?"]
+        audio: ano_ba_ang_sinusuri_sa_evaluation
+        audio_text: Ano ba ang sinusuri sa evaluation?
+      - type: translate
+        prompt_en: I'm a little nervous about my evaluation.
+        answer_tl: Medyo kinakabahan ako sa ebalwasyon ko.
+        extra_words: [masaya, bukas, sila]
+  - id: performance-reviews-2
+    title: Reporting your work
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: natapos, en: finished }
+          - { tl: proyekto, en: project }
+          - { tl: target, en: target }
+          - { tl: ulat, en: report }
+      - type: choice
+        prompt: "'Naabot ko ang target ko noong nakaraang quarter' means..."
+        answer: I hit my target last quarter
+        distractors: [I missed my target last quarter, I set my target last quarter, I changed my target last quarter]
+        audio: naabot_ko_ang_target_ko_noong_nakaraang_quarter
+        audio_text: Naabot ko ang target ko noong nakaraang quarter.
+      - type: translate
+        prompt_tl: Tatlong malaking proyekto ang natapos ko ngayong taon.
+        answer_en: I finished three big projects this year.
+        extra_words: [started, small, tomorrow]
+      - type: fill_blank
+        sentence: "___ ko po ang ulat tuwing Lunes."
+        translation: "I submit the report every Monday."
+        answer: Ipinapasa
+        options: [Ipinapasa, Ipinasa, Ipapasa]
+        hint: After "tuwing" the verb stays in the ongoing form.
+      - type: listen
+        audio: natapos_ko_na_ang_ulat_ko
+        answer_tl: Natapos ko na ang ulat ko
+        extra_words: [sinimulan, bukas]
+      - type: choice
+        prompt: "Which sums up your year without bragging?"
+        answer: Marami akong natutunan at natapos ko ang mga proyekto ko
+        distractors: [Ako ang pinakamagaling na tao dito sa buong opisina, Wala akong natapos na kahit ano ngayong taon, Hindi ko pa rin alam ang trabaho ko dito]
+        audio: marami_akong_natutunan_at_natapos_ko_ang_mga_proyekto_ko
+        audio_text: Marami akong natutunan at natapos ko ang mga proyekto ko.
+      - type: translate
+        prompt_en: I helped train the new staff.
+        answer_tl: Tumulong ako sa pagsasanay ng mga bagong tauhan.
+        extra_words: [umalis, luma, sila]
+      - type: choice
+        prompt: "'Kulang pa ako ng dalawang ulat' means..."
+        answer: I'm still two reports short
+        distractors: [I already sent two reports, I finished two reports today, I wrote two reports again]
+        audio: kulang_pa_ako_ng_dalawang_ulat
+        audio_text: Kulang pa ako ng dalawang ulat.
+  - id: performance-reviews-3
+    title: Praise and strengths
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: papuri, en: praise }
+          - { tl: kalakasan, en: strength }
+          - { tl: masipag, en: hardworking }
+          - { tl: maaasahan, en: dependable }
+      - type: choice
+        prompt: "'Maaasahan ka sa deadline' means..."
+        answer: You can be counted on for deadlines
+        distractors: [You are always late for deadlines, You are the one who sets deadlines, You keep forgetting the deadlines]
+        audio: maaasahan_ka_sa_deadline
+        audio_text: Maaasahan ka sa deadline.
+      - type: translate
+        prompt_tl: Pinuri ng manager ko ang ulat ko.
+        answer_en: My manager praised my report.
+        extra_words: [criticized, meeting, tomorrow]
+      - type: fill_blank
+        sentence: "Ang ___ mo ay ang pakikisama sa team."
+        translation: "Your strength is getting along with the team."
+        answer: kalakasan
+        options: [kalakasan, kahinaan, iskedyul]
+      - type: listen
+        audio: salamat_po_sa_papuri
+        answer_tl: Salamat po sa papuri
+        extra_words: [puna, bukas]
+      - type: choice
+        prompt: "Your boss praises your work. Which reply is gracious?"
+        answer: Salamat po, malaking tulong din ang team namin
+        distractors: [Alam ko naman pong magaling ako dito, Hindi po totoo ang sinasabi ninyo, Wala naman po akong ginawang mabuti]
+        audio: salamat_po_malaking_tulong_din_ang_team_namin
+        audio_text: Salamat po, malaking tulong din ang team namin.
+      - type: translate
+        prompt_en: She is hardworking and always on time.
+        answer_tl: Masipag siya at laging nasa oras.
+        extra_words: [tamad, minsan, kami]
+      - type: choice
+        prompt: "'Kalakasan' means..."
+        answer: Strength
+        distractors: [Weakness, Goal, Salary]
+        audio: kalakasan
+        audio_text: Kalakasan.
+  - id: performance-reviews-4
+    title: Criticism and improving
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: puna, en: criticism }
+          - { tl: kahinaan, en: weakness }
+          - { tl: pagbutihin, en: to improve }
+          - { tl: pagkakamali, en: mistake }
+      - type: choice
+        prompt: "'May puna ang boss ko sa ulat ko' means..."
+        answer: My boss has a criticism of my report
+        distractors: [My boss has a question about my report, My boss has a copy of my report, My boss has praise for my report]
+        audio: may_puna_ang_boss_ko_sa_ulat_ko
+        audio_text: May puna ang boss ko sa ulat ko.
+      - type: translate
+        prompt_tl: Dapat kong pagbutihin ang pagsusulat ko.
+        answer_en: I should improve my writing.
+        extra_words: [reading, yesterday, stop]
+      - type: fill_blank
+        sentence: "Inamin ko ang ___ ko at inayos ko agad."
+        translation: "I admitted my mistake and fixed it right away."
+        answer: pagkakamali
+        options: [pagkakamali, papuri, kalakasan]
+      - type: listen
+        audio: tatandaan_ko_po_ang_puna_ninyo
+        answer_tl: Tatandaan ko po ang puna ninyo
+        extra_words: [kakalimutan, bukas]
+      - type: choice
+        prompt: "Your supervisor points out a mistake. Best reply?"
+        answer: Pasensiya na po, aayusin ko agad ang bahaging iyon
+        distractors: [Hindi po ako ang may kasalanan sa bahaging iyon, Ganoon po talaga ang nangyayari sa amin dito, Wala po akong magagawa sa bahaging iyon]
+        audio: pasensiya_na_po_aayusin_ko_agad_ang_bahaging_iyon
+        audio_text: Pasensiya na po, aayusin ko agad ang bahaging iyon.
+      - type: translate
+        prompt_en: I'm slow with numbers, but I'm studying.
+        answer_tl: Mabagal ako sa numero, pero nag-aaral ako.
+        extra_words: [mabilis, kahapon, sila]
+      - type: choice
+        prompt: "Which asks for specific feedback?"
+        answer: Puwede po bang pakisabi kung saan ako kulang?
+        distractors: ["Puwede po bang umuwi ako nang maaga?", "Puwede po bang magpalit ako ng team?", "Puwede po bang magpahinga muna ako?"]
+        audio: puwede_po_bang_pakisabi_kung_saan_ako_kulang
+        audio_text: Puwede po bang pakisabi kung saan ako kulang?
+  - id: performance-reviews-5
+    title: Goals for next time
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: layunin, en: goal }
+          - { tl: plano, en: plan }
+          - { tl: pagsasanay, en: training }
+          - { tl: susunod na taon, en: next year }
+      - type: choice
+        prompt: "'Layunin kong matuto ng bagong sistema' means..."
+        answer: My goal is to learn the new system
+        distractors: [My goal is to teach the new system, My goal is to finish the new system, My goal is to buy the new system]
+        audio: layunin_kong_matuto_ng_bagong_sistema
+        audio_text: Layunin kong matuto ng bagong sistema.
+      - type: translate
+        prompt_tl: Sa susunod na taon, gusto kong mamuno ng maliit na team.
+        answer_en: Next year, I want to lead a small team.
+        extra_words: [big, join, yesterday]
+      - type: fill_blank
+        sentence: "Sasali ako sa ___ tungkol sa Excel sa susunod na buwan."
+        translation: "I'll join the training about Excel next month."
+        answer: pagsasanay
+        options: [pagsasanay, layunin, papuri]
+      - type: listen
+        audio: tatlong_layunin_ang_isinulat_ko
+        answer_tl: Tatlong layunin ang isinulat ko
+        extra_words: [plano, bukas]
+      - type: choice
+        prompt: "Which goal is concrete enough to track?"
+        answer: Bawasan ang mali sa ulat bago matapos ang Hunyo
+        distractors: [Maging mas mabuting tao sa lahat ng bagay, Gawin ang lahat ng gusto ng boss ko, Huwag nang magkamali kahit kailan ulit]
+        audio: bawasan_ang_mali_sa_ulat_bago_matapos_ang_hunyo
+        audio_text: Bawasan ang mali sa ulat bago matapos ang Hunyo.
+      - type: translate
+        prompt_en: I want to learn to lead a meeting.
+        answer_tl: Gusto kong matutong mamuno ng meeting.
+        extra_words: [ayaw, bukas, sila]
+      - type: choice
+        prompt: "'Susubaybayan natin ito kada buwan' means..."
+        answer: We'll track this every month
+        distractors: [We'll finish this every month, We'll cancel this every month, We'll pay for this every month]
+        audio: susubaybayan_natin_ito_kada_buwan
+        audio_text: Susubaybayan natin ito kada buwan.
+  - id: performance-reviews-6
+    title: After the review
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "Your review went well. Which tells a friend the news?"
+        answer: Ayos daw ang evaluation ko, pinuri pa ako ng boss
+        distractors: [Wala pala akong evaluation ngayong buong taon, Hindi ko talaga alam kung anong nangyari doon, Sa susunod na buwan pa pala ang evaluation ko]
+        audio: ayos_daw_ang_evaluation_ko_pinuri_pa_ako_ng_boss
+        audio_text: Ayos daw ang evaluation ko, pinuri pa ako ng boss.
+      - type: translate
+        prompt_tl: Pinirmahan ko ang papel pagkatapos ng usapan.
+        answer_en: I signed the paper after the talk.
+        extra_words: [lost, before, tomorrow]
+      - type: match
+        pairs:
+          - { tl: pirma, en: signature }
+          - { tl: resulta, en: result }
+          - { tl: kopya, en: copy }
+          - { tl: susunod na hakbang, en: next step }
+      - type: fill_blank
+        sentence: "Humingi ako ng ___ ng ebalwasyon para sa record ko."
+        translation: "I asked for a copy of the evaluation for my records."
+        answer: kopya
+        options: [kopya, resulta, puna]
+      - type: listen
+        audio: maganda_ang_resulta_ng_ebalwasyon_ko
+        answer_tl: Maganda ang resulta ng ebalwasyon ko
+        extra_words: [pangit, bukas]
+      - type: translate
+        prompt_en: Thank you for your feedback.
+        answer_tl: Salamat po sa feedback ninyo.
+        extra_words: [puna, bukas, namin]
+      - type: choice
+        prompt: "Which fairly describes a mixed review?"
+        answer: "May papuri at may puna, patas naman ang usapan"
+        distractors: ["Puro puna lang, wala akong narinig na maganda", "Puro papuri lang, wala akong dapat ayusin", "Walang nangyari, hindi naman kami nag-usap"]
+        audio: may_papuri_at_may_puna_patas_naman_ang_usapan
+        audio_text: May papuri at may puna, patas naman ang usapan.
+      - type: translate
+        prompt_tl: Mas malinaw na sa akin kung ano ang dapat kong gawin.
+        answer_en: It's clearer to me now what I should do.
+        extra_words: [harder, nothing, tomorrow]

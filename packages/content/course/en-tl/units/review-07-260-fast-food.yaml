@@ -1,0 +1,413 @@
+# Generated from 260-fast-food.yaml. Review pass 7 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: fast-food-review-07
+title: Fast food - Review 7
+section: out-and-about
+description: "Review fast food. Recommended interval: six weeks later."
+tip: Answer from memory before using choices or hints. This interleaved practice pass changes the exercise
+  order between reviews.
+lessons:
+  - id: fast-food-6-review-07
+    title: A full order - Interleaved practice
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ po ang pagkain dito, babalik ako.
+        translation: The food here is delicious, I will come back.
+        answer: Masarap
+        options:
+          - Masarap
+          - Mahal
+          - Malamig
+      - audio: ulitin_po_natin_ang_order
+        audio_text: Ulitin po natin ang order.
+        type: choice
+        prompt: "'Ulitin po natin ang order' means..."
+        answer: Let's go over the order again
+        distractors:
+          - Let's cancel the order
+          - Let's pay for the order
+          - Let's wait for the order
+      - audio: yun_lang_po_salamat
+        type: listen
+        answer_tl: Yun lang po salamat
+        extra_words:
+          - dagdag
+          - bayad
+      - type: translate
+        prompt_en: We will eat here.
+        answer_tl: Dito na po kami kakain.
+        extra_words:
+          - uuwi
+          - mamaya
+          - bukas
+      - audio: dalawang_chicken_meal_po_na_may_kanin
+        audio_text: Dalawang chicken meal po na may kanin, take out.
+        type: choice
+        prompt: "You order two chicken meals with rice, to go. Say:"
+        answer: Dalawang chicken meal po na may kanin, take out
+        distractors:
+          - Isang chicken meal po, dine in
+          - Dalawang burger po, dine in
+          - Wala po akong order
+      - type: translate
+        prompt_en: That is all, thank you.
+        answer_tl: Yun lang po, salamat.
+        extra_words:
+          - dagdag
+          - mamaya
+          - bayad
+      - type: match
+        pairs:
+          - tl: yun lang po
+            en: that is all
+          - tl: kasama
+            en: included
+          - tl: ulit
+            en: again
+          - tl: masarap
+            en: delicious
+      - type: translate
+        prompt_tl: Kasama na po ba ang inumin sa meal?
+        answer_en: Is the drink included in the meal?
+        extra_words:
+          - rice
+          - extra
+          - price
+  - id: fast-food-5-review-07
+    title: Paying at the counter - Interleaved practice
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Pahingi po ng ___ ko.
+        translation: May I have my change.
+        answer: sukli
+        options:
+          - sukli
+          - tray
+          - sarsa
+      - type: translate
+        prompt_tl: Meron po kaming senior discount.
+        answer_en: We have a senior citizen discount.
+        extra_words:
+          - student
+          - receipt
+          - none
+      - audio: tumatanggap_po_ba_kayo_ng_gcash
+        audio_text: Tumatanggap po ba kayo ng GCash?
+        type: choice
+        prompt: How do you ask if they accept e-wallet payment?
+        answer: Tumatanggap po ba kayo ng GCash?
+        distractors:
+          - Meron po ba kayong GCash?
+          - Magkano po ang GCash?
+          - Saan po ang GCash?
+      - audio: heto_po_ang_resibo_ninyo
+        type: listen
+        answer_tl: Heto po ang resibo ninyo
+        extra_words:
+          - sukli
+          - bayad
+      - type: translate
+        prompt_en: Separate bills, please.
+        answer_tl: Hiwalay po ang bayad namin.
+        extra_words:
+          - magkasama
+          - sukli
+          - resibo
+      - type: match
+        pairs:
+          - tl: kabuuan
+            en: total
+          - tl: bayad
+            en: payment
+          - tl: sukli
+            en: change
+          - tl: resibo
+            en: receipt
+      - audio: dos_syentos_po_ang_kabuuan
+        audio_text: Dos syentos po ang kabuuan.
+        type: choice
+        prompt: "'Dos syentos po ang kabuuan' means..."
+        answer: The total is two hundred
+        distractors:
+          - The change is two hundred
+          - Each one is two hundred
+          - The discount is two hundred
+      - type: translate
+        prompt_en: Here is five hundred.
+        answer_tl: Heto po ang limang daan.
+        extra_words:
+          - sukli
+          - resibo
+          - dalawang
+  - id: fast-food-4-review-07
+    title: Waiting and getting the order - Interleaved practice
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Gaano po katagal ang hintay?
+        answer_en: How long is the wait?
+        extra_words:
+          - how much
+          - where
+          - when
+      - type: translate
+        prompt_en: My drink is missing.
+        answer_tl: Kulang po ang inumin ko.
+        extra_words:
+          - mali
+          - kanin
+          - sobra
+      - type: fill_blank
+        sentence: ___ po yata ang order, hindi ito ang inorder ko.
+        translation: The order seems wrong, this is not what I ordered.
+        answer: Mali
+        options:
+          - Mali
+          - Tama
+          - Handa
+      - audio: kuya_kulang_po_yata_ang_isang_kanin
+        audio_text: Kuya, kulang po yata ang isang kanin.
+        type: choice
+        prompt: How do you politely point out a missing item?
+        answer: Kuya, kulang po yata ang isang kanin
+        distractors:
+          - Kuya, mahal po ang kanin
+          - Kuya, sarado na po ba kayo
+          - Kuya, saan po ang mesa
+      - audio: limang_minuto_na_lang_po
+        type: listen
+        answer_tl: Limang minuto na lang po
+        extra_words:
+          - handa
+          - antayin
+      - type: translate
+        prompt_tl: Pasensya na po, ipapalit namin agad.
+        answer_en: Sorry, we will replace it right away.
+        extra_words:
+          - tomorrow
+          - refund
+          - wait
+      - type: match
+        pairs:
+          - tl: antayin
+            en: to wait for
+          - tl: handa na
+            en: ready
+          - tl: kulang
+            en: missing
+          - tl: mali
+            en: wrong
+      - audio: handa_na_po_ang_order_ninyo
+        audio_text: Handa na po ang order ninyo.
+        type: choice
+        prompt: "'Handa na po ang order ninyo' means..."
+        answer: Your order is ready
+        distractors:
+          - Your order is cancelled
+          - Your order will take long
+          - Your order is paid
+  - id: fast-food-3-review-07
+    title: Dine in or take out - Interleaved practice
+    xp: 10
+    exercises:
+      - audio: dine_in_po_ba_o_take_out
+        audio_text: Dine in po ba o take out?
+        type: choice
+        prompt: "'Dine in po ba o take out?' asks..."
+        answer: Whether you are eating in or taking it away
+        distractors:
+          - Whether you want rice or fries
+          - How you will pay
+          - If you want a receipt
+      - type: translate
+        prompt_en: Take out, please.
+        answer_tl: Take out po.
+        extra_words:
+          - dine in
+          - mamaya
+          - isa
+      - type: fill_blank
+        sentence: Antayin po ninyo ang ___ ninyo.
+        translation: Please wait for your order number.
+        answer: numero
+        options:
+          - numero
+          - tray
+          - resibo
+      - type: translate
+        prompt_tl: Dalhin po ninyo ang tray sa mesa.
+        answer_en: Please take the tray to the table.
+        extra_words:
+          - counter
+          - receipt
+          - later
+      - audio: ihiwalay_po_ninyo_sa_supot
+        audio_text: Ihiwalay po ninyo sa supot.
+        type: choice
+        prompt: How do you ask them to bag it separately?
+        answer: Ihiwalay po ninyo sa supot
+        distractors:
+          - Pagsamahin po ninyo sa supot
+          - Itapon po ninyo ang supot
+          - Bilangin po ninyo ang supot
+      - audio: dine_in_po_kami
+        type: listen
+        answer_tl: Dine in po kami
+        extra_words:
+          - take out
+          - numero
+      - type: translate
+        prompt_en: We are three people.
+        answer_tl: Tatlo po kami.
+        extra_words:
+          - dalawa
+          - mesa
+          - kumain
+      - type: match
+        pairs:
+          - tl: dine in
+            en: dine in
+          - tl: take out
+            en: take out
+          - tl: tray
+            en: tray
+          - tl: numero
+            en: order number
+  - id: fast-food-2-review-07
+    title: Meals and sides - Interleaved practice
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: meal
+            en: combo meal
+          - tl: dagdag
+            en: add-on
+          - tl: palit
+            en: swap
+          - tl: sarsa
+            en: sauce
+      - audio: rice_po_sana_hindi_fries
+        audio_text: Rice po sana, hindi fries.
+        type: choice
+        prompt: How do you swap fries for rice?
+        answer: Rice po sana, hindi fries
+        distractors:
+          - Fries po sana, hindi rice
+          - Wala pong rice
+          - Dalawang fries po
+      - type: translate
+        prompt_tl: Dagdag na isang kanin po.
+        answer_en: One extra rice, please.
+        extra_words:
+          - less
+          - drink
+          - chicken
+      - type: translate
+        prompt_en: Can I swap the drink for water?
+        answer_tl: Pwede po bang palitan ng tubig ang inumin?
+        extra_words:
+          - kanin
+          - dagdag
+          - mainit
+      - type: fill_blank
+        sentence: Pahingi po ng dagdag na ___.
+        translation: May I have extra sauce.
+        answer: sarsa
+        options:
+          - sarsa
+          - kanin
+          - yelo
+      - audio: ano_pong_meal
+        audio_text: Ano pong meal?
+        type: choice
+        prompt: "'Ano pong meal?' asks..."
+        answer: Which combo meal you want
+        distractors:
+          - How many people are eating
+          - If it is for here
+          - What your name is
+      - audio: dagdag_po_ng_isang_kanin
+        type: listen
+        answer_tl: Dagdag po ng isang kanin
+        extra_words:
+          - inumin
+          - palit
+      - type: translate
+        prompt_tl: Walang sibuyas po sana.
+        answer_en: No onions, please.
+        extra_words:
+          - ice
+          - sauce
+          - extra
+  - id: fast-food-1-review-07
+    title: On the menu - Interleaved practice
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: One hamburger and a soft drink.
+        answer_tl: Isang hamburger at softdrinks po.
+        extra_words:
+          - dalawang
+          - kanin
+          - manok
+      - type: match
+        pairs:
+          - tl: manok
+            en: chicken
+          - tl: kanin
+            en: rice
+          - tl: hamburger
+            en: hamburger
+          - tl: inumin
+            en: drink
+      - audio: kanin
+        audio_text: Kanin.
+        type: choice
+        prompt: "'Kanin' means..."
+        answer: Cooked rice
+        distractors:
+          - Uncooked rice
+          - Noodles
+          - Bread
+      - audio: inumin
+        audio_text: Inumin.
+        type: choice
+        prompt: "'Inumin' means..."
+        answer: Drink
+        distractors:
+          - Dessert
+          - Side dish
+          - Sauce
+      - type: translate
+        prompt_tl: Gusto ko po ng manok at kanin.
+        answer_en: I want chicken and rice.
+        extra_words:
+          - fish
+          - noodles
+          - drink
+      - type: fill_blank
+        sentence: Ano pong ___ ninyo?
+        translation: What drink would you like?
+        answer: inumin
+        options:
+          - inumin
+          - kanin
+          - manok
+      - audio: manok_at_kanin_po
+        type: listen
+        answer_tl: Manok at kanin po
+        extra_words:
+          - isda
+          - inumin
+      - audio: palaman
+        audio_text: Palaman.
+        type: choice
+        prompt: "'Palaman' on a burger means..."
+        answer: The filling
+        distractors:
+          - The bun
+          - The wrapper
+          - The tray

@@ -1,0 +1,263 @@
+id: pwede-and-dapat
+title: Pwede and dapat
+section: grammar-core
+description: Talk about permission, obligation and prohibition with pwede, dapat, bawal, and kaya.
+tip: >-
+  "Pwede" is permission or possibility — "Pwede ka nang umuwi." "Dapat" is
+  obligation — "Dapat kang matulog nang maaga." "Bawal" states a prohibition,
+  usually on a sign — "Bawal pumasok." For ability rather than permission, use
+  "kaya" or a maka- verb: "Kaya ko itong buhatin." Both pwede and dapat take
+  the ang-set pronoun with a linker: pwede kang, dapat kang.
+lessons:
+  - id: pwede-and-dapat-1
+    title: Pwede — may and can
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: Pwede ka nang umuwi., en: You may go home now. }
+          - { tl: Pwede po ba?, en: Is it allowed? }
+          - { tl: Pwede tayong kumain., en: We can eat. }
+          - { tl: Hindi pwede., en: That is not possible. }
+      - type: choice
+        prompt: "'Pwede' expresses..."
+        answer: Permission or possibility
+        distractors: [Obligation, Prohibition, The past]
+      - type: translate
+        prompt_tl: Pwede ka nang umuwi.
+        answer_en: You may go home now.
+        extra_words: [must, tomorrow, eat]
+        audio: pwede_ka_nang_umuwi
+        grading: { ng_nang: true }
+      - type: fill_blank
+        sentence: "___ po ba akong umupo dito?"
+        translation: "May I sit here?"
+        answer: Pwede
+        options: [Pwede, Bawal, Dapat]
+      - type: translate
+        prompt_en: We can start now.
+        answer_tl: Pwede na tayong magsimula.
+        extra_words: [bawal, bukas, wala]
+      - type: listen
+        audio: pwede_ka_nang_umuwi
+        answer_tl: Pwede ka nang umuwi
+        extra_words: [dapat, kumain]
+        grading: { ng_nang: true }
+      - type: choice
+        prompt: "'Hindi pwede' means..."
+        answer: It is not possible or not allowed
+        distractors: [It is required, It is easy, It is free]
+      - type: fill_blank
+        sentence: "Pwede ___ magbayad gamit ang card?"
+        translation: "Can I pay with a card?"
+        answer: bang
+        options: [bang, ba, daw]
+  - id: pwede-and-dapat-2
+    title: Dapat — should and must
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Dapat kang matulog nang maaga' means..."
+        answer: You should sleep early
+        distractors: [You may sleep early, You cannot sleep early, You slept early]
+      - type: match
+        pairs:
+          - { tl: Dapat kang magpahinga., en: You should rest. }
+          - { tl: Dapat tayong umalis., en: We should leave. }
+          - { tl: Dapat po ba?, en: Is it required? }
+          - { tl: Hindi dapat., en: It should not be done. }
+      - type: translate
+        prompt_tl: Dapat kang magpahinga muna.
+        answer_en: You should rest first.
+        extra_words: [may, tomorrow, eat]
+        audio: dapat_kang_magpahinga_muna
+      - type: fill_blank
+        sentence: "___ tayong umalis bago mag-alas-sais."
+        translation: "We should leave before six."
+        answer: Dapat
+        options: [Dapat, Pwede, Bawal]
+      - type: translate
+        prompt_en: You should call your mother.
+        answer_tl: Dapat mong tawagan ang nanay mo.
+        extra_words: [bawal, bukas, wala]
+      - type: listen
+        audio: dapat_kang_magpahinga_muna
+        answer_tl: Dapat kang magpahinga muna
+        extra_words: [pwede, kumain]
+      - type: choice
+        prompt: "'Dapat' with a past verb, as in 'Dapat tumawag ka', suggests..."
+        answer: A regret — you should have called
+        distractors: [A permission, A prohibition, A wish for the future]
+      - type: fill_blank
+        sentence: "Dapat ___ nagdala ako ng payong."
+        translation: "I should have brought an umbrella."
+        answer: "pala"
+        options: ["pala", "ba", "daw"]
+  - id: pwede-and-dapat-3
+    title: Bawal — forbidden
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: Bawal pumasok., en: No entry. }
+          - { tl: Bawal manigarilyo., en: No smoking. }
+          - { tl: Bawal umihi dito., en: Do not urinate here. }
+          - { tl: Bawal magtapon ng basura., en: No littering. }
+      - type: choice
+        prompt: "Where do you usually see 'bawal'?"
+        answer: On signs and rules
+        distractors: [Only in poetry, Only in questions, Only with names]
+      - type: translate
+        prompt_tl: Bawal pong pumarada dito.
+        answer_en: Parking is not allowed here.
+        extra_words: [tomorrow, eating, expensive]
+        audio: bawal_pong_pumarada_dito
+      - type: fill_blank
+        sentence: "___ ang cellphone habang nagmamaneho."
+        translation: "Phones are not allowed while driving."
+        answer: Bawal
+        options: [Bawal, Pwede, Dapat]
+      - type: translate
+        prompt_en: Photos are not allowed inside.
+        answer_tl: Bawal kumuha ng litrato sa loob.
+        extra_words: [pwede, bukas, wala]
+        grading: { ng_nang: true }
+      - type: listen
+        audio: bawal_pong_pumarada_dito
+        answer_tl: Bawal pong pumarada dito
+        extra_words: [pwede, bukas]
+      - type: choice
+        prompt: "How does 'bawal' differ from 'huwag'?"
+        answer: Bawal states a rule; huwag addresses a person
+        distractors: [Bawal is politer, Huwag is a noun, They are the same]
+      - type: fill_blank
+        sentence: "Bawal po bang ___ dito?"
+        translation: "Is eating not allowed here?"
+        answer: kumain
+        options: [kumain, matulog, tumakbo]
+  - id: pwede-and-dapat-4
+    title: Kaya — ability
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Kaya ko ito' means..."
+        answer: I can handle this
+        distractors: [I am allowed this, I should do this, I want this]
+      - type: match
+        pairs:
+          - { tl: Kaya ko na., en: I can manage now. }
+          - { tl: Kaya mo ba?, en: Can you do it? }
+          - { tl: Hindi ko kaya., en: I cannot do it. }
+          - { tl: Kaya natin ito., en: We can do this. }
+      - type: translate
+        prompt_tl: Kaya ko itong buhatin.
+        answer_en: I can carry this.
+        extra_words: [cannot, tomorrow, eat]
+        audio: kaya_ko_itong_buhatin
+      - type: fill_blank
+        sentence: "___ mo bang tapusin ito bukas?"
+        translation: "Can you finish this by tomorrow?"
+        answer: Kaya
+        options: [Kaya, Bawal, Dapat]
+      - type: translate
+        prompt_en: I cannot do it alone.
+        answer_tl: Hindi ko kayang gawin mag-isa.
+        extra_words: [pwede, bukas, wala]
+      - type: listen
+        audio: kaya_ko_itong_buhatin
+        answer_tl: Kaya ko itong buhatin
+        extra_words: [hindi, bukas]
+      - type: choice
+        prompt: "'Pwede' versus 'kaya' — the difference is..."
+        answer: Permission versus ability
+        distractors: [Past versus future, Polite versus rude, Singular versus plural]
+      - type: fill_blank
+        sentence: "Hindi ko ___ ang bigat nito."
+        translation: "I cannot manage how heavy this is."
+        answer: kaya
+        options: [kaya, pwede, dapat]
+  - id: pwede-and-dapat-5
+    title: Mixed practice
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: pwede, en: "may, allowed" }
+          - { tl: dapat, en: "should, must" }
+          - { tl: bawal, en: forbidden }
+          - { tl: kaya, en: able to }
+      - type: choice
+        prompt: "A sign says 'Bawal tumawid.' It means..."
+        answer: No crossing
+        distractors: [Crossing is required, You may cross, Cross carefully]
+      - type: translate
+        prompt_tl: Pwede tayong tumawid dito, hindi bawal.
+        answer_en: We can cross here, it is not forbidden.
+        extra_words: [must, tomorrow, expensive]
+        audio: pwede_tayong_tumawid_dito_hindi_bawal
+      - type: fill_blank
+        sentence: "___ kang magsuot ng helmet, patakaran iyan."
+        translation: "You must wear a helmet, that is the rule."
+        answer: Dapat
+        options: [Dapat, Pwede, Kaya]
+        grading: { ng_nang: true }
+      - type: translate
+        prompt_en: You may go in, but you should be quiet.
+        answer_tl: Pwede kang pumasok, pero dapat kang tumahimik.
+        extra_words: [bawal, bukas, wala]
+      - type: listen
+        audio: pwede_tayong_tumawid_dito_hindi_bawal
+        answer_tl: Pwede tayong tumawid dito hindi bawal
+        extra_words: [dapat, bukas]
+      - type: choice
+        prompt: "Which sentence expresses ability, not permission?"
+        answer: Kaya kong magmaneho.
+        distractors: ["Pwede akong magmaneho.", "Dapat akong magmaneho.", "Bawal akong magmaneho."]
+      - type: fill_blank
+        sentence: "Hindi ___ magdala ng pagkain sa loob."
+        translation: "Bringing food inside is not allowed."
+        answer: pwedeng
+        options: [pwedeng, dapat, kaya]
+  - id: pwede-and-dapat-6
+    title: Rules and advice
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "A friend is stressed about work. What advice fits?"
+        answer: Dapat kang magpahinga, huwag mong pilitin.
+        distractors: ["Bawal kang magpahinga.", "Pwede bang magpahinga bawal.", "Kaya ka magpahinga dapat bawal."]
+        audio: dapat_kang_magpahinga_huwag_mong_pilitin
+        audio_text: Dapat kang magpahinga, huwag mong pilitin.
+      - type: translate
+        prompt_en: You should see a doctor if it does not get better.
+        answer_tl: Dapat kang magpatingin sa doktor kung hindi gumaling.
+        extra_words: [bawal, bukas, wala]
+      - type: match
+        pairs:
+          - { tl: Dapat kang mag-ingat., en: You should be careful. }
+          - { tl: Pwede naman., en: "Sure, that is fine." }
+          - { tl: Bawal po iyan., en: That is not allowed. }
+          - { tl: Kaya mo iyan., en: You can do it. }
+      - type: translate
+        prompt_tl: Kaya mo iyan, huwag kang mag-alala.
+        answer_en: You can do it, do not worry.
+        extra_words: [tomorrow, tired, expensive]
+        audio: kaya_mo_iyan_huwag_kang_mag_alala
+      - type: fill_blank
+        sentence: "___ naman, walang problema sa akin."
+        translation: "Sure, that is no problem for me."
+        answer: Pwede
+        options: [Pwede, Bawal, Dapat]
+      - type: listen
+        audio: kaya_mo_iyan_huwag_kang_mag_alala
+        answer_tl: Kaya mo iyan huwag kang mag-alala
+        extra_words: [bukas, pagod]
+      - type: choice
+        prompt: "Which reply grants permission most warmly?"
+        answer: Oo naman, pwede.
+        distractors: ["Bawal.", "Hindi pwede.", "Dapat hindi."]
+      - type: fill_blank
+        sentence: "Dapat po ba kaming ___ ng bayad ngayon?"
+        translation: "Should we pay now?"
+        answer: magbayad
+        options: [magbayad, kumain, matulog]

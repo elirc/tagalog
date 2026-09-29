@@ -1,0 +1,258 @@
+id: age-and-birthdays
+title: Age and birthdays
+section: foundations
+description: Ask and tell ages, name the months, and talk about birthdays.
+tip: >-
+  Ages use "taong gulang" in careful speech — "Tatlumpung taong gulang ako." —
+  but everyday Manila speech shortens it to "Trenta anyos ako." from Spanish.
+  To ask, say "Ilang taon ka na?" For birthdays: "Kailan ang kaarawan mo?" and
+  the reply "Sa Marso po."
+lessons:
+  - id: age-and-birthdays-1
+    title: How old
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: edad, en: age }
+          - { tl: taong gulang, en: years old }
+          - { tl: anyos, en: years old casually }
+          - { tl: "Ilang taon ka na?", en: "How old are you?" }
+      - type: choice
+        prompt: "'Ilang taon ka na?' asks..."
+        answer: How old are you?
+        distractors: [What year is it?, How long have you been here?, When is your birthday?]
+        audio: ilang_taon_ka_na
+        audio_text: Ilang taon ka na?
+      - type: choice
+        prompt: "'Taong gulang' means..."
+        answer: Years of age
+        distractors: [This year, Every year, Last year]
+        audio: taong_gulang
+        audio_text: Taong gulang.
+      - type: translate
+        prompt_tl: Dalawampung taong gulang ako.
+        answer_en: I am twenty years old.
+        extra_words: [thirty, birthday, month]
+      - type: fill_blank
+        sentence: "___ taon ka na?"
+        translation: "How old are you?"
+        answer: Ilang
+        options: [Ilang, Anong, Saang]
+      - type: listen
+        audio: ilang_taon_na_po_kayo
+        answer_tl: Ilang taon na po kayo
+        extra_words: [kailan, edad]
+      - type: choice
+        prompt: "The polite way to ask an elder their age is..."
+        answer: Ilang taon na po kayo?
+        distractors: [Ilang taon ka na?, Matanda ka na ba?, Anong edad mo?]
+      - type: translate
+        prompt_en: I am thirty years old.
+        answer_tl: Trenta anyos na ako.
+        extra_words: [bente, kaarawan, buwan]
+  - id: age-and-birthdays-2
+    title: Months
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: Enero, en: January }
+          - { tl: Marso, en: March }
+          - { tl: Hunyo, en: June }
+          - { tl: Disyembre, en: December }
+      - type: choice
+        prompt: "'Hunyo' means..."
+        answer: June
+        distractors: [July, January, August]
+        audio: hunyo
+        audio_text: Hunyo.
+      - type: translate
+        prompt_en: My birthday is in March.
+        answer_tl: Sa Marso ang kaarawan ko.
+        extra_words: [Enero, bukas, taon]
+      - type: translate
+        prompt_tl: Mainit sa Abril at Mayo.
+        answer_en: It is hot in April and May.
+        extra_words: [cold, December, January]
+      - type: fill_blank
+        sentence: "Malamig sa ___ dito sa Baguio."
+        translation: "It is cold in December here in Baguio."
+        answer: Disyembre
+        options: [Disyembre, Marso, Hunyo, Mayo]
+      - type: choice
+        prompt: "Which month comes right after Enero?"
+        answer: Pebrero
+        distractors: [Marso, Abril, Disyembre]
+      - type: listen
+        audio: sa_disyembre_ang_kaarawan_niya
+        answer_tl: Sa Disyembre ang kaarawan niya
+        extra_words: [Marso, bukas]
+      - type: choice
+        prompt: "'Agosto' is which month?"
+        answer: August
+        distractors: [April, October, September]
+  - id: age-and-birthdays-3
+    title: Dates
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: petsa, en: date }
+          - { tl: "Anong petsa ngayon?", en: "What is the date today?" }
+          - { tl: ika-lima, en: the fifth }
+          - { tl: taon, en: year }
+      - type: choice
+        prompt: "'Anong petsa ngayon?' asks..."
+        answer: What is today's date?
+        distractors: [What time is it?, What day is it?, What month is it?]
+        audio: anong_petsa_ngayon
+        audio_text: Anong petsa ngayon?
+      - type: translate
+        prompt_tl: Ika-lima ng Hunyo ang kaarawan ko.
+        answer_en: My birthday is the fifth of June.
+        extra_words: [March, third, year]
+      - type: translate
+        prompt_en: Today is the first of May.
+        answer_tl: Ika-una ng Mayo ngayon.
+        extra_words: [Hunyo, kaarawan, bukas]
+      - type: fill_blank
+        sentence: "Anong ___ ang kaarawan mo?"
+        translation: "What date is your birthday?"
+        answer: petsa
+        options: [petsa, taon, oras, buwan]
+      - type: choice
+        prompt: "How do you say 'the twenty fifth'?"
+        answer: ika-dalawampu't lima
+        distractors: [ika-dalawampu, ika-lima, ika-labinlima]
+      - type: listen
+        audio: anong_petsa_po_ngayon
+        answer_tl: Anong petsa po ngayon
+        extra_words: [oras, taon]
+      - type: choice
+        prompt: "'Sa susunod na buwan' means..."
+        answer: Next month
+        distractors: [Last month, This month, In a year]
+  - id: age-and-birthdays-4
+    title: Birthday talk
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: kaarawan, en: birthday }
+          - { tl: "Maligayang kaarawan!", en: "Happy birthday!" }
+          - { tl: handaan, en: party }
+          - { tl: regalo, en: gift }
+      - type: choice
+        prompt: "'Kailan ang kaarawan mo?' asks..."
+        answer: When is your birthday?
+        distractors: [How old are you?, Where is the party?, Who is celebrating?]
+        audio: kailan_ang_kaarawan_mo
+        audio_text: Kailan ang kaarawan mo?
+      - type: translate
+        prompt_en: Happy birthday, Grandma.
+        answer_tl: Maligayang kaarawan po, Lola.
+        extra_words: [salamat, regalo, handaan]
+      - type: translate
+        prompt_tl: May handaan kami sa Sabado.
+        answer_en: We have a party on Saturday.
+        extra_words: [Sunday, gift, birthday]
+      - type: fill_blank
+        sentence: "May dala akong ___ para sa iyo."
+        translation: "I brought a gift for you."
+        answer: regalo
+        options: [regalo, handaan, kaarawan, petsa]
+      - type: choice
+        prompt: "The birthday celebrant is called..."
+        answer: ang may kaarawan
+        distractors: [ang bisita, ang handaan, ang regalo]
+      - type: listen
+        audio: maligayang_kaarawan_sa_iyo
+        answer_tl: Maligayang kaarawan sa iyo
+        extra_words: [salamat, regalo]
+      - type: choice
+        prompt: "'Blowout' in Filipino birthday talk means..."
+        answer: Treating friends to food
+        distractors: [Blowing out candles, Cancelling the party, Opening gifts]
+  - id: age-and-birthdays-5
+    title: Ages of others
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: sanggol, en: baby }
+          - { tl: bata, en: child }
+          - { tl: kabataan, en: youth }
+          - { tl: matanda, en: elderly }
+      - type: choice
+        prompt: "'Sanggol' means..."
+        answer: Baby
+        distractors: [Toddler, Teenager, Elder]
+        audio: sanggol
+        audio_text: Sanggol.
+      - type: translate
+        prompt_tl: Limang buwang gulang ang sanggol.
+        answer_en: The baby is five months old.
+        extra_words: [years, child, born]
+      - type: translate
+        prompt_en: My grandfather is eighty years old.
+        answer_tl: Otsenta anyos na ang lolo ko.
+        extra_words: [bente, lola, kaarawan]
+      - type: fill_blank
+        sentence: "___ pa siya, sampung taong gulang lang."
+        translation: "She is still a child, only ten years old."
+        answer: Bata
+        options: [Bata, Matanda, Sanggol, Kabataan]
+      - type: choice
+        prompt: "Which describes someone in their late teens?"
+        answer: kabataan
+        distractors: [sanggol, matanda, bagong panganak]
+      - type: listen
+        audio: limang_buwang_gulang_ang_sanggol
+        answer_tl: Limang buwang gulang ang sanggol
+        extra_words: [taong, bata]
+      - type: choice
+        prompt: "'Magkasing-edad kami' means..."
+        answer: We are the same age
+        distractors: [We are twins, We are close friends, We were born in the same town]
+  - id: age-and-birthdays-6
+    title: Talking birthdays
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "Someone asks 'Kailan ang birthday mo?' A good reply is..."
+        answer: Sa ika-lima ng Agosto po
+        distractors: [Bente anyos na po ako, Sa bahay po namin, Salamat po sa regalo]
+        audio: sa_ika_lima_ng_agosto_po
+        audio_text: Sa ika-lima ng Agosto po.
+      - type: match
+        pairs:
+          - { tl: "Kailan ang kaarawan mo?", en: "When is your birthday?" }
+          - { tl: "Ilang taon ka na?", en: "How old are you?" }
+          - { tl: "May handaan ba?", en: "Is there a party?" }
+          - { tl: "Salamat sa bati.", en: "Thanks for the greeting." }
+      - type: translate
+        prompt_en: Thank you for the birthday greeting.
+        answer_tl: Salamat po sa pagbati sa kaarawan ko.
+        extra_words: [regalo, handaan, bukas]
+      - type: translate
+        prompt_tl: Sa susunod na linggo ang kaarawan ng bunso namin.
+        answer_en: Our youngest child's birthday is next week.
+        extra_words: [month, eldest, party]
+      - type: fill_blank
+        sentence: "___ na po ako sa Enero, kwarenta anyos."
+        translation: "I will turn forty in January."
+        answer: Magbibirthday
+        options: [Magbibirthday, Magtatrabaho, Magluluto, Magbabakasyon]
+      - type: choice
+        prompt: "Which greeting fits a debut, an eighteenth birthday?"
+        answer: Maligayang ika-labingwalong kaarawan
+        distractors: [Maligayang bagong taon, Maligayang pasko, Maligayang pista]
+      - type: listen
+        audio: kailan_po_ang_kaarawan_ninyo
+        answer_tl: Kailan po ang kaarawan ninyo
+        extra_words: [ilang, taon]
+      - type: translate
+        prompt_en: I will treat you on my birthday.
+        answer_tl: Ako ang manlilibre sa kaarawan ko.
+        extra_words: [regalo, bukas, handaan]

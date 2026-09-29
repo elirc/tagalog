@@ -1,0 +1,447 @@
+# Generated from 427-order-of-enclitics.yaml. Review pass 6 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: order-of-enclitics-review-06
+title: The order of enclitics - Review 6
+section: grammar-core
+description: "Review the order of enclitics. Recommended interval: one month later."
+tip: Answer from memory before using choices or hints. This durable recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: order-of-enclitics-6-review-06
+    title: Sounding natural - Durable recall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: Sandali lang po.
+            en: Just a moment, please.
+          - tl: Pasensya na po.
+            en: Sorry about that.
+          - tl: Sige na nga.
+            en: Fine, all right then.
+          - tl: Ikaw naman.
+            en: Oh, you.
+      - type: translate
+        prompt_en: I am just resting for a bit.
+        answer_tl: Nagpapahinga lang ako sandali.
+        extra_words:
+          - ba
+          - po
+          - bukas
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: Which request sounds warmest?
+        answer: Pakiabot naman po ng tubig.
+        distractors:
+          - Abot tubig.
+          - Iabot mo tubig ngayon.
+          - Tubig po naman ng abot.
+      - type: fill_blank
+        sentence: Kain ___ po kayo, marami pa.
+        translation: Please help yourselves, there is plenty more.
+        answer: na
+        options:
+          - na
+          - ba
+          - daw
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: "'Naman' in a request does what?"
+        answer: softens it into a friendly ask
+        distractors:
+          - makes it a command
+          - makes it a question
+          - negates it
+      - audio: pakiabot_naman_po_ng_tubig
+        type: listen
+        answer_tl: Pakiabot naman po ng tubig
+        extra_words:
+          - kanin
+          - sandali
+        grading:
+          ng_nang: true
+      - audio: sandali_lang_po_tatawagin_ko_siya
+        type: translate
+        prompt_tl: Sandali lang po, tatawagin ko siya.
+        answer_en: Just a moment, I will call him.
+        extra_words:
+          - tomorrow
+          - market
+          - wrote
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Sige ___ nga, susunod na ako sa iyo.
+        translation: Fine then, I will go along with you.
+        answer: na
+        options:
+          - na
+          - pa
+          - po
+        grading:
+          ng_nang: true
+  - id: order-of-enclitics-1-review-06
+    title: na and pa - Durable recall
+    xp: 10
+    exercises:
+      - audio: umuwi_na_siya_kanina
+        type: listen
+        answer_tl: Umuwi na siya kanina
+        extra_words:
+          - dumating
+          - pa
+      - type: translate
+        prompt_en: The bus has not arrived yet.
+        answer_tl: Hindi pa dumarating ang bus.
+        extra_words:
+          - na
+          - ng
+          - bukas
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Hindi ___ ako tapos sa trabaho.
+        translation: I am not finished with work yet.
+        answer: pa
+        options:
+          - pa
+          - na
+          - ba
+        grading:
+          ng_nang: true
+      - audio: umuwi_na_siya_kanina
+        type: translate
+        prompt_tl: Umuwi na siya kanina.
+        answer_en: He already went home earlier.
+        extra_words:
+          - arrived
+          - still
+          - tomorrow
+      - type: choice
+        prompt: "'Na' adds the sense of..."
+        answer: already, now
+        distractors:
+          - still
+          - never
+          - maybe
+      - type: match
+        pairs:
+          - tl: Kumain na ako.
+            en: I have already eaten.
+          - tl: Kumakain pa ako.
+            en: I am still eating.
+          - tl: Wala pa siya.
+            en: He is not here yet.
+          - tl: Nandito na siya.
+            en: He is here now.
+      - type: fill_blank
+        sentence: Tapos ___ ang klase namin.
+        translation: Our class is over now.
+        answer: na
+        options:
+          - na
+          - pa
+          - ba
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: Where does 'na' sit?
+        answer: right after the first word of the clause
+        distractors:
+          - at the very end
+          - before the verb
+          - after the subject only
+  - id: order-of-enclitics-2-review-06
+    title: ba for questions - Durable recall
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Ba' is dropped when the question already has..."
+        answer: a question word like ano or saan
+        distractors:
+          - a negative
+          - a pronoun
+          - a name
+      - audio: nakauwi_ka_na_ba_kagabi
+        type: listen
+        answer_tl: Nakauwi ka na ba kagabi
+        extra_words:
+          - umalis
+          - bukas
+      - type: translate
+        prompt_en: Are they still waiting?
+        answer_tl: Naghihintay pa ba sila?
+        extra_words:
+          - na
+          - ng
+          - bukas
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: May trabaho ka ___ bukas?
+        translation: Do you have work tomorrow?
+        answer: ba
+        options:
+          - ba
+          - na
+          - pa
+        grading:
+          ng_nang: true
+      - audio: nakauwi_ka_na_ba_kagabi
+        type: translate
+        prompt_tl: Nakauwi ka na ba kagabi?
+        answer_en: Did you manage to get home last night?
+        extra_words:
+          - left
+          - tomorrow
+          - market
+      - type: match
+        pairs:
+          - tl: Kumain ka na ba?
+            en: Have you eaten already?
+          - tl: Gutom ka pa ba?
+            en: Are you still hungry?
+          - tl: Nandito ba siya?
+            en: Is he here?
+          - tl: Tapos na ba?
+            en: Is it done?
+      - type: choice
+        prompt: Which is correctly ordered?
+        answer: Kumain ka na ba?
+        distractors:
+          - Kumain ba ka na?
+          - Kumain na ba ka?
+          - Ba kumain ka na?
+      - type: fill_blank
+        sentence: Gusto mo ___ ng kape o tsaa?
+        translation: Do you want coffee or tea?
+        answer: ba
+        options:
+          - ba
+          - na
+          - po
+        grading:
+          ng_nang: true
+  - id: order-of-enclitics-3-review-06
+    title: po and opo - Durable recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Pasensya ___, ma-late ako nang kaunti.
+        translation: Sorry, I will be a little late.
+        answer: na po
+        options:
+          - na po
+          - po na
+          - ba po
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: With 'po' you normally switch 'ka' to...
+        answer: kayo
+        distractors:
+          - ikaw
+          - mo
+          - siya
+      - audio: kumain_na_po_ba_kayo
+        type: listen
+        answer_tl: Kumain na po ba kayo
+        extra_words:
+          - hindi
+          - salamat
+      - type: translate
+        prompt_en: Yes, I have eaten already.
+        answer_tl: Opo, kumain na po ako.
+        extra_words:
+          - hindi
+          - ba
+          - bukas
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Salamat ___ sa tulong ninyo.
+        translation: Thank you for your help.
+        answer: po
+        options:
+          - po
+          - ba
+          - na
+        grading:
+          ng_nang: true
+      - audio: magandang_umaga_po_sa_inyo
+        type: translate
+        prompt_tl: Magandang umaga po sa inyo.
+        answer_en: Good morning to you.
+        extra_words:
+          - evening
+          - tomorrow
+          - market
+      - audio: kumain_na_po_ba_kayo
+        audio_text: Kumain na po ba kayo?
+        type: choice
+        prompt: Where does 'po' go in 'Kumain ka na ba?'
+        answer: Kumain na po ba kayo?
+        distractors:
+          - Kumain po na ba kayo?
+          - Po kumain na ba kayo?
+          - Kumain na ba po kayo ka?
+      - type: match
+        pairs:
+          - tl: Salamat po.
+            en: Thank you (polite).
+          - tl: Opo.
+            en: Yes (polite).
+          - tl: Hindi po.
+            en: No (polite).
+          - tl: Kumain na po ba kayo?
+            en: Have you eaten already, sir or ma'am?
+  - id: order-of-enclitics-4-review-06
+    title: daw, naman, nga and lang - Durable recall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: daw
+            en: reportedly, they say
+          - tl: naman
+            en: on the other hand, softener
+          - tl: nga
+            en: indeed, do it please
+          - tl: lang
+            en: just, only
+      - type: fill_blank
+        sentence: Ang bait mo ___, salamat.
+        translation: You are so kind, thank you.
+        answer: naman
+        options:
+          - naman
+          - lang
+          - daw
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: After a word ending in a vowel, 'daw' becomes...
+        answer: raw
+        distractors:
+          - naw
+          - law
+          - saw
+      - audio: uulan_daw_bukas
+        type: listen
+        answer_tl: Uulan daw bukas
+        extra_words:
+          - kahapon
+          - hindi
+      - type: translate
+        prompt_en: It is just a joke.
+        answer_tl: Biro lang.
+        extra_words:
+          - ba
+          - po
+          - totoo
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Tulungan mo ___ ako.
+        translation: Help me, please.
+        answer: nga
+        options:
+          - nga
+          - daw
+          - na
+        grading:
+          ng_nang: true
+      - audio: masarap_daw_ang_kainan_sa_kanto
+        type: translate
+        prompt_tl: Masarap daw ang kainan sa kanto.
+        answer_en: They say the eatery on the corner is good.
+        extra_words:
+          - bad
+          - tomorrow
+          - market
+      - audio: uulan_daw_bukas
+        audio_text: Uulan daw bukas.
+        type: choice
+        prompt: "'Uulan daw bukas' means..."
+        answer: They say it will rain tomorrow.
+        distractors:
+          - It rained yesterday.
+          - It will not rain.
+          - Please make it rain.
+  - id: order-of-enclitics-5-review-06
+    title: Putting the cluster in order - Durable recall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: Kumain ka na ba?
+            en: Have you eaten yet?
+          - tl: Kumain na raw siya.
+            en: They say he already ate.
+          - tl: Kumain lang ako ng kaunti.
+            en: I only ate a little.
+          - tl: Kumain ka na nga.
+            en: Go on and eat already.
+      - type: choice
+        prompt: Which order is right?
+        answer: Kumain na po ba kayo?
+        distractors:
+          - Kumain ba po na kayo?
+          - Kumain po na kayo ba?
+          - Kumain kayo na po ba?
+      - type: fill_blank
+        sentence: Bigyan mo ___ ako ng tubig.
+        translation: Give me some water, please.
+        answer: nga
+        options:
+          - nga
+          - daw
+          - po
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: One-syllable pronouns such as ka and ko...
+        answer: come first inside the cluster
+        distractors:
+          - come last
+          - cannot be used with particles
+          - go before the verb
+      - audio: hindi_pa_raw_siya_nakakauwi
+        type: listen
+        answer_tl: Hindi pa raw siya nakakauwi
+        extra_words:
+          - na
+          - dumating
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: Have you all eaten yet?
+        answer_tl: Kumain na po ba kayo?
+        extra_words:
+          - ka
+          - lang
+          - bukas
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Wala ___ siyang pera kahapon.
+        translation: They say he had no money yesterday.
+        answer: daw
+        options:
+          - daw
+          - ba
+          - po
+        grading:
+          ng_nang: true
+      - audio: hindi_pa_raw_siya_nakakauwi
+        type: translate
+        prompt_tl: Hindi pa raw siya nakakauwi.
+        answer_en: They say he has not been able to get home yet.
+        extra_words:
+          - already
+          - tomorrow
+          - market
+        grading:
+          ng_nang: true

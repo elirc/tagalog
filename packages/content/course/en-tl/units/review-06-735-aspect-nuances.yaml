@@ -1,0 +1,452 @@
+# Generated from 735-aspect-nuances.yaml. Review pass 6 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: aspect-nuances-review-06
+title: Aspect nuances - Review 6
+section: mastery
+description: "Review aspect nuances. Recommended interval: one month later."
+tip: Answer from memory before using choices or hints. This durable recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: aspect-nuances-6-review-06
+    title: Checking with people - Durable recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I have not started yet, I will begin after lunch.
+        answer_tl: Hindi pa ako nagsisimula, magsisimula ako pagkatapos ng tanghalian.
+        extra_words:
+          - tapos
+          - agahan
+          - hindi
+      - type: match
+        pairs:
+          - tl: Tapos ka na ba?
+            en: Are you done?
+          - tl: Malapit na.
+            en: Almost.
+          - tl: Hindi pa.
+            en: Not yet.
+          - tl: Ngayon ko lang natapos.
+            en: I only just finished.
+      - audio: naipadala_ko_na_kanina
+        audio_text: Naipadala ko na kanina.
+        type: choice
+        prompt: "A colleague asks if you sent the file. You sent it an hour ago. Say:"
+        answer: Naipadala ko na kanina.
+        distractors:
+          - Ipapadala ko pa lang.
+          - Ipinapadala ko ngayon.
+          - Hindi ko pa ipinapadala.
+      - type: fill_blank
+        sentence: ___ pa lang ang pulong nang sumulpot siya.
+        translation: The meeting had only just started when he showed up.
+        answer: Nagsisimula
+        options:
+          - Nagsisimula
+          - Nagsimula
+          - Magsisimula
+      - audio: naipadala_ko_na_kanina
+        type: listen
+        answer_tl: Naipadala ko na kanina
+        extra_words:
+          - ipapadala
+          - bukas
+          - hindi
+      - type: choice
+        prompt: "Your friend says 'Kakagising ko lang.' The right reply is:"
+        answer: Sige, mamaya na lang tayo mag-usap.
+        distractors:
+          - Ang tagal mo naman matulog mamaya.
+          - Kanina ka pa ba tulog bukas?
+          - Natapos mo na pala ang trabaho kagabi.
+      - audio: ginagawa_ko_pa_pero_matatapos_ko
+        type: translate
+        prompt_tl: Ginagawa ko pa, pero matatapos ko ito bago mag-alas-singko.
+        answer_en: I am still working on it, but I will finish it before five.
+        accept:
+          - I am not done yet, but it will be finished before five
+        extra_words:
+          - started
+          - seven
+          - refused
+          - walked
+        grading:
+          hyphens: true
+      - type: fill_blank
+        sentence: ___ mo na ba ang bayad sa kuryente?
+        translation: Have you paid the electric bill?
+        answer: Nabayaran
+        options:
+          - Nabayaran
+          - Babayaran
+          - Binabayaran
+  - id: aspect-nuances-1-review-06
+    title: Three aspects, one root - Durable recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: We will eat after the rain stops.
+        answer_tl: Kakain tayo pagkatapos ng ulan.
+        extra_words:
+          - kumain
+          - bago
+          - siya
+      - audio: naglalaba_ako_kanina
+        type: translate
+        prompt_tl: Naglalaba ako kanina kaya hindi ko narinig ang tawag mo.
+        answer_en: I was doing the laundry earlier, so I did not hear your call.
+        accept:
+          - I was washing clothes earlier and missed your call
+        extra_words:
+          - slept
+          - tomorrow
+          - answered
+          - cooked
+      - type: fill_blank
+        sentence: ___ pa sila nang dumating ako sa opisina.
+        translation: They were still working when I got to the office.
+        answer: Nagtatrabaho
+        options:
+          - Nagtatrabaho
+          - Nagtrabaho
+          - Magtatrabaho
+      - type: choice
+        prompt: Which form says the action has not started?
+        answer: Magluluto
+        distractors:
+          - Nagluto
+          - Nagluluto
+          - Lutuin
+      - audio: kumakain_ako
+        audio_text: Kumakain ako.
+        type: choice
+        prompt: "'Kumakain ako' can mean all of these except..."
+        answer: I have already eaten
+        distractors:
+          - I am eating
+          - I eat
+          - I was eating
+      - type: match
+        pairs:
+          - tl: naglaba
+            en: did the laundry
+          - tl: naglalaba
+            en: is doing the laundry
+          - tl: maglalaba
+            en: will do the laundry
+          - tl: maglaba
+            en: to do the laundry
+      - type: fill_blank
+        sentence: ___ na sila kagabi bago pa kami dumating.
+        translation: They had already eaten last night before we even arrived.
+        answer: Kumain
+        options:
+          - Kumain
+          - Kumakain
+          - Kakain
+      - audio: kumakain_ako
+        type: listen
+        answer_tl: Kumakain ako
+        extra_words:
+          - kumain
+          - kakain
+          - siya
+  - id: aspect-nuances-2-review-06
+    title: na and pa with aspect - Durable recall
+    xp: 10
+    exercises:
+      - audio: kakain_pa_ako
+        type: listen
+        answer_tl: Kakain pa ako
+        extra_words:
+          - kumain
+          - na
+          - siya
+      - audio: natapos_na_ang_klase
+        type: translate
+        prompt_tl: Natapos na ang klase pero nag-aaral pa rin sila sa aklatan.
+        answer_en: The class is over, but they are still studying in the library.
+        accept:
+          - Class has ended, yet they continue studying at the library
+        extra_words:
+          - began
+          - market
+          - refused
+          - tomorrow
+        grading:
+          hyphens: true
+      - type: choice
+        prompt: Why does 'Hindi pa ako kumakain' use the ongoing form?
+        answer: Negation with 'pa' takes the ongoing form to mean not yet
+        distractors:
+          - Because it is polite
+          - Because 'hindi' always needs it
+          - Because the speaker is eating right now
+      - type: translate
+        prompt_en: I am not going anymore, it is too late.
+        answer_tl: Hindi na ako pupunta, gabi na kasi.
+        extra_words:
+          - oo
+          - umaga
+          - sasama
+      - type: fill_blank
+        sentence: Hindi ___ tapos ang ulat, bukas ko na ipapasa.
+        translation: The report is not finished yet, I will submit it tomorrow.
+        answer: pa
+        options:
+          - pa
+          - na
+          - ba
+      - type: match
+        pairs:
+          - tl: Kumain na ako
+            en: I have eaten
+          - tl: Kumakain pa ako
+            en: I am still eating
+          - tl: Hindi pa ako kumakain
+            en: I have not eaten yet
+          - tl: Hindi na ako kakain
+            en: I will not eat anymore
+      - audio: kakain_pa_ako
+        audio_text: Kakain pa ako.
+        type: choice
+        prompt: "'Kakain pa ako' means..."
+        answer: I still have to eat
+        distractors:
+          - I already ate
+          - I am eating now
+          - I will not eat
+      - type: fill_blank
+        sentence: Tapos ___ ako, ikaw na lang ang naghihintay.
+        translation: I am done already, you are the only one still waiting.
+        answer: na
+        options:
+          - na
+          - pa
+          - daw
+  - id: aspect-nuances-3-review-06
+    title: Habits and repetition - Durable recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ akong naglalakad papuntang trabaho noon.
+        translation: I used to walk to work back then.
+        answer: Dati
+        options:
+          - Dati
+          - Bukas
+          - Ngayon
+      - audio: madalas_kaming_kumakain_sa_labas
+        type: listen
+        answer_tl: Madalas kaming kumakain sa labas
+        extra_words:
+          - bihira
+          - bahay
+          - tuwing
+      - audio: madalas_kaming_kumakain_sa_labas_tuwing_katapusan_ng
+        type: translate
+        prompt_tl: Madalas kaming kumakain sa labas tuwing katapusan ng buwan.
+        answer_en: We often eat out at the end of the month.
+        accept:
+          - We frequently eat outside when the month ends
+        extra_words:
+          - rarely
+          - morning
+          - cooked
+          - refused
+      - type: choice
+        prompt: "'Nagbabasa siya ng diyaryo' with no time word most likely means..."
+        answer: Either he is reading now or he reads regularly
+        distractors:
+          - Only that he read yesterday
+          - Only that he will read
+          - That he cannot read
+      - type: translate
+        prompt_en: I rarely watch television these days.
+        answer_tl: Bihira na akong manood ng telebisyon ngayon.
+        extra_words:
+          - madalas
+          - kahapon
+          - kumakain
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: ___ siya ng gitara tuwing Sabado ng hapon.
+        translation: He plays the guitar every Saturday afternoon.
+        answer: Tumutugtog
+        options:
+          - Tumutugtog
+          - Tumugtog
+          - Tutugtog
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: For a habit like 'I drink coffee every morning', use...
+        answer: The ongoing form with a time word
+        distractors:
+          - The completed form
+          - The contemplated form
+          - The plain root
+      - type: match
+        pairs:
+          - tl: araw-araw
+            en: every day
+          - tl: tuwing Linggo
+            en: every Sunday
+          - tl: minsan
+            en: sometimes
+          - tl: madalas
+            en: often
+  - id: aspect-nuances-4-review-06
+    title: Recent and about to - Durable recall
+    xp: 10
+    exercises:
+      - audio: aalis_na_sana_ako_pero_umulan
+        audio_text: Aalis na sana ako pero umulan.
+        type: choice
+        prompt: "'Aalis na sana ako pero umulan' means..."
+        answer: I was about to leave but it rained
+        distractors:
+          - I left because it rained
+          - I will leave when it rains
+          - I never leave in the rain
+      - type: fill_blank
+        sentence: ___ lang ng kapatid ko, kaya mainit pa ang kanin.
+        translation: My sibling just cooked, so the rice is still hot.
+        answer: Kaluluto
+        options:
+          - Kaluluto
+          - Nagluto
+          - Magluluto
+      - audio: aalis_na_sana_ako_pero_umulan
+        type: listen
+        answer_tl: Aalis na sana ako pero umulan
+        extra_words:
+          - paparating
+          - kanto
+          - siya
+      - audio: papasok_na_sana_ako_sa_opisina
+        type: translate
+        prompt_tl: Papasok na sana ako sa opisina pero sinabihan akong mag-work from home.
+        answer_en: I was about to head to the office but I was told to work from home.
+        accept:
+          - I was going to go in to the office, but they told me to work from home
+        extra_words:
+          - left
+          - weekend
+          - refused
+          - cooked
+        grading:
+          hyphens: true
+      - type: choice
+        prompt: The word 'sana' with a contemplated verb usually signals...
+        answer: An intention that did not happen
+        distractors:
+          - A finished action
+          - A polite command
+          - A strong certainty
+      - type: translate
+        prompt_en: We were about to order when the power went out.
+        answer_tl: Mag-oorder na sana kami nang mawalan ng kuryente.
+        extra_words:
+          - kumain
+          - umaga
+          - hindi
+        grading:
+          ng_nang: true
+          hyphens: true
+      - type: fill_blank
+        sentence: ___ na siya, nasa kanto na daw.
+        translation: He is on the way, he says he is already at the corner.
+        answer: Paparating
+        options:
+          - Paparating
+          - Kararating
+          - Darating
+      - type: match
+        pairs:
+          - tl: papaalis na
+            en: about to leave
+          - tl: kaaalis lang
+            en: just left
+          - tl: paparating na
+            en: on the way
+          - tl: kararating lang
+            en: just arrived
+  - id: aspect-nuances-5-review-06
+    title: Aspect in stories - Durable recall
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: In 'Habang naglalakad ako, bigla akong natapilok', which verb is the background?
+        answer: naglalakad
+        distractors:
+          - natapilok
+          - bigla
+          - ako
+      - type: match
+        pairs:
+          - tl: Habang naglalakad ako
+            en: While I was walking
+          - tl: bigla akong natapilok
+            en: I suddenly tripped
+          - tl: nang dumating siya
+            en: when he arrived
+          - tl: pagkatapos noon
+            en: after that
+      - type: fill_blank
+        sentence: Nang ___ kami sa bahay, tulog na ang lahat.
+        translation: When we got home, everyone was already asleep.
+        answer: dumating
+        options:
+          - dumating
+          - dumarating
+          - darating
+      - audio: nagbabasa_ako_nang_tumunog_ang_telepono
+        type: listen
+        answer_tl: Nagbabasa ako nang tumunog ang telepono
+        extra_words:
+          - kumakain
+          - pinto
+          - bigla
+        grading:
+          ng_nang: true
+      - audio: nagbabasa_ako_nang_tumunog_ang_telepono_kaya_nawala
+        type: translate
+        prompt_tl: Nagbabasa ako nang tumunog ang telepono kaya nawala ang konsentrasyon ko.
+        answer_en: I was reading when the phone rang, so I lost my concentration.
+        accept:
+          - The phone rang while I was reading and I lost my focus
+        extra_words:
+          - sleeping
+          - quiet
+          - tomorrow
+          - bought
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: Which sequence tells a story correctly?
+        answer: Gumising ako, naligo, at pumasok sa trabaho.
+        distractors:
+          - Gumigising ako, naliligo, at papasok sa trabaho kahapon.
+          - Gigising ako, maliligo, at pumasok sa trabaho kahapon.
+          - Gumising ako, maliligo, at papasok kahapon.
+      - type: translate
+        prompt_en: While she was cooking, I was cleaning the kitchen.
+        answer_tl: Habang nagluluto siya, naglilinis ako ng kusina.
+        extra_words:
+          - natulog
+          - hardin
+          - bukas
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: ___ kami ng hapunan nang biglang nawalan ng kuryente.
+        translation: We were eating dinner when the power suddenly went out.
+        answer: Kumakain
+        options:
+          - Kumakain
+          - Kumain
+          - Kakain
+        grading:
+          ng_nang: true

@@ -1,0 +1,269 @@
+id: a-night-out
+title: A night out
+section: out-and-about
+description: Arrange a night out, order and share the bill, and get home safely afterwards.
+tip: >-
+  A night out is colloquially a "gimik", or more plainly a "lakad"; a drinking
+  session is an "inuman" and the food eaten with it is "pulutan". Splitting the
+  bill is "hatian", often called "KKB" (kanya-kanyang bayad). Late at night the
+  useful questions are "Anong oras ang huling biyahe?" and, from a friend,
+  "Ihahatid na kita."
+lessons:
+  - id: a-night-out-1
+    title: Making plans
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: gimik, en: a night out }
+          - { tl: lakad, en: an outing }
+          - { tl: tagpuan, en: meeting place }
+          - { tl: sasama, en: will come along }
+      - type: choice
+        prompt: "'May gimik ba tayo mamayang gabi?' asks..."
+        answer: Are we going out tonight?
+        distractors: [Are we eating out tomorrow?, Are we going home early?, Are we meeting in the morning?]
+        audio: may_gimik_ba_tayo_mamayang_gabi
+        audio_text: May gimik ba tayo mamayang gabi?
+      - type: translate
+        prompt_tl: Saan tayo magkikita mamaya?
+        answer_en: Where shall we meet later?
+        extra_words: [when, tomorrow, eat]
+      - type: fill_blank
+        sentence: "Sa harap ng mall ang ___ natin."
+        translation: "Our meeting place is in front of the mall."
+        answer: tagpuan
+        options: [tagpuan, bahay, sakayan]
+      - type: translate
+        prompt_en: I will go there at nine.
+        answer_tl: Pupunta ako doon nang alas-nuwebe.
+        extra_words: [dito, bukas, umaga]
+      - type: choice
+        prompt: "'Sino pa ang sasama?' asks..."
+        answer: Who else is coming along?
+        distractors: [Who will pay the bill?, Where will we meet up?, What time are we leaving?]
+        audio: sino_pa_ang_sasama
+        audio_text: Sino pa ang sasama?
+      - type: listen
+        audio: saan_tayo_magkikita_mamaya
+        answer_tl: Saan tayo magkikita mamaya
+        extra_words: [bukas, kakain]
+      - type: translate
+        prompt_en: Let us meet at the corner.
+        answer_tl: Magkita tayo sa kanto.
+        extra_words: [bahay, bukas, mamaya]
+  - id: a-night-out-2
+    title: Ordering drinks
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: inumin, en: a drink }
+          - { tl: alak, en: alcohol }
+          - { tl: yelo, en: ice }
+          - { tl: pulutan, en: food eaten with drinks }
+      - type: choice
+        prompt: "'Isang bote pa nga' means..."
+        answer: "One more bottle, please"
+        distractors: ["One more glass, please", "One more plate, please", "One more chair, please"]
+        audio: isang_bote_pa_nga
+        audio_text: Isang bote pa nga.
+      - type: translate
+        prompt_tl: May pulutan po ba kayo dito?
+        answer_en: Do you have bar snacks here?
+        extra_words: [drinks, cold, tomorrow]
+      - type: fill_blank
+        sentence: "Malamig po ba ang ___ ninyo?"
+        translation: "Is your beer cold?"
+        answer: beer
+        options: [beer, yelo, mesa]
+      - type: translate
+        prompt_en: I do not drink alcohol.
+        answer_tl: Hindi po ako umiinom ng alak.
+        extra_words: [kape, bukas, marami]
+      - type: choice
+        prompt: "'Tama na po sa akin' means..."
+        answer: That is enough for me
+        distractors: [That is not enough for me, That one is not mine, That is for my friend]
+        audio: tama_na_po_sa_akin
+        audio_text: Tama na po sa akin.
+      - type: listen
+        audio: hindi_po_ako_umiinom_ng_alak
+        answer_tl: Hindi po ako umiinom ng alak
+        extra_words: [kape, marami]
+      - type: translate
+        prompt_en: Water for me, please.
+        answer_tl: Tubig na lang po para sa akin.
+        extra_words: [alak, yelo, bukas]
+  - id: a-night-out-3
+    title: Sharing the bill
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: KKB, en: each one pays their own }
+          - { tl: hatiin ang bayad, en: to split the bill }
+          - { tl: libre, en: someone's treat }
+          - { tl: resibo, en: receipt }
+      - type: choice
+        prompt: "'KKB tayo ha?' means..."
+        answer: Each of us pays our own
+        distractors: [I will pay for everyone, Let us split it in two, Let us pay tomorrow instead]
+        audio: kkb_tayo_ha
+        audio_text: KKB tayo ha?
+      - type: translate
+        prompt_tl: Ako na ang bahala sa bill.
+        answer_en: I will take care of the bill.
+        extra_words: [you, food, later]
+      - type: fill_blank
+        sentence: "___ na lang natin ang bayad, apat tayo."
+        translation: "Let us just split the bill, there are four of us."
+        answer: Hatiin
+        options: [Hatiin, Bayaran, Dagdagan]
+      - type: translate
+        prompt_en: How much is each share?
+        answer_tl: Magkano po ang hati natin?
+        extra_words: [lahat, bukas, bayad]
+      - type: choice
+        prompt: "'Libre ko na ito' means..."
+        answer: This one is on me
+        distractors: [This one is on you, This one is free today, This one is not paid yet]
+        audio: libre_ko_na_ito
+        audio_text: Libre ko na ito.
+      - type: listen
+        audio: ako_na_ang_bahala_sa_bill
+        answer_tl: Ako na ang bahala sa bill
+        extra_words: [ikaw, bukas]
+      - type: translate
+        prompt_en: Please ask for the bill.
+        answer_tl: Pakihingi po ng bill.
+        extra_words: [resibo, bukas, tubig]
+  - id: a-night-out-4
+    title: Music and the crowd
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: tugtog, en: the music playing }
+          - { tl: ingay, en: noise }
+          - { tl: siksikan, en: packed with people }
+          - { tl: sayaw, en: dance }
+      - type: choice
+        prompt: "'Ang ingay dito, hindi kita marinig' means..."
+        answer: It is noisy here, I cannot hear you
+        distractors: ["It is crowded here, I cannot move", "It is hot here, I want to go out", "It is late here, we should go home"]
+        audio: ang_ingay_dito_hindi_kita_marinig
+        audio_text: Ang ingay dito, hindi kita marinig.
+      - type: translate
+        prompt_tl: Masyadong siksikan sa loob.
+        answer_en: It is too crowded inside.
+        extra_words: [quiet, outside, early]
+      - type: fill_blank
+        sentence: "Maganda ang ___ ngayong gabi."
+        translation: "The music is good tonight."
+        answer: tugtog
+        options: [tugtog, ulan, presyo]
+      - type: translate
+        prompt_en: Let us go outside for a while.
+        answer_tl: Lumabas muna tayo sandali.
+        extra_words: [pumasok, bukas, mamaya]
+      - type: choice
+        prompt: "'Sayaw tayo!' means..."
+        answer: Let us dance!
+        distractors: [Let us sing!, Let us sit!, Let us go!]
+        audio: sayaw_tayo
+        audio_text: Sayaw tayo!
+      - type: listen
+        audio: masyadong_siksikan_sa_loob
+        answer_tl: Masyadong siksikan sa loob
+        extra_words: [labas, tahimik]
+      - type: translate
+        prompt_en: I cannot hear you, say it again.
+        answer_tl: Hindi kita marinig, ulitin mo.
+        extra_words: [nakikita, mamaya, bukas]
+  - id: a-night-out-5
+    title: Getting home
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: huling biyahe, en: the last trip }
+          - { tl: ihatid, en: to take someone home }
+          - { tl: mag-isa, en: alone }
+          - { tl: ingat sa daan, en: take care on the way }
+      - type: choice
+        prompt: "'Anong oras ang huling biyahe?' asks..."
+        answer: What time is the last trip?
+        distractors: [What time is the first trip?, How much is the last trip?, Where does the bus stop?]
+        audio: anong_oras_ang_huling_biyahe
+        audio_text: Anong oras ang huling biyahe?
+      - type: translate
+        prompt_tl: Ihahatid na kita sa inyo.
+        answer_en: I will take you to your place.
+        extra_words: [tomorrow, alone, wait]
+      - type: fill_blank
+        sentence: "Gabi na, mag-book na lang tayo ng ___."
+        translation: "It is late, let us just book a taxi."
+        answer: taxi
+        options: [taxi, kape, kwarto]
+      - type: translate
+        prompt_en: Text me when you get home.
+        answer_tl: I-text mo ako pagdating mo sa bahay.
+        extra_words: [tawagan, bukas, umalis]
+      - type: choice
+        prompt: "'Huwag kang umuwing mag-isa' means..."
+        answer: Do not go home alone
+        distractors: [Do not go home late, Do not walk on the road, Do not wait for a taxi]
+        audio: huwag_kang_umuwing_mag_isa
+        audio_text: Huwag kang umuwing mag-isa.
+      - type: listen
+        audio: anong_oras_ang_huling_biyahe
+        answer_tl: Anong oras ang huling biyahe
+        extra_words: [magkano, bukas]
+      - type: translate
+        prompt_en: I will go home early tonight.
+        answer_tl: Uuwi po ako nang maaga mamayang gabi.
+        extra_words: [huli, bukas, umaga]
+  - id: a-night-out-6
+    title: The next morning
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: puyat, en: short on sleep }
+          - { tl: masakit ang ulo, en: a headache }
+          - { tl: maghapon, en: all day }
+          - { tl: magpahinga, en: to rest }
+      - type: choice
+        prompt: "'Masakit pa ang ulo ko' means..."
+        answer: My head still hurts
+        distractors: [My head hurt yesterday, My stomach still hurts, My eyes still hurt]
+        audio: masakit_pa_ang_ulo_ko
+        audio_text: Masakit pa ang ulo ko.
+      - type: translate
+        prompt_tl: Hindi ako nakatulog nang maayos kagabi.
+        answer_en: I did not sleep well last night.
+        extra_words: [tomorrow, early, drank]
+      - type: fill_blank
+        sentence: "___ ako kagabi kaya inaantok ako ngayon."
+        translation: "I was short on sleep last night so I am sleepy now."
+        answer: Puyat
+        options: [Puyat, Gutom, Busog]
+      - type: translate
+        prompt_en: I drank too much last night.
+        answer_tl: Sobra akong uminom kagabi.
+        extra_words: [kumain, bukas, kaunti]
+      - type: choice
+        prompt: "'Uminom ka ng maraming tubig' means..."
+        answer: Drink a lot of water
+        distractors: [Drink a little coffee, Eat some warm soup, Sleep for a few hours]
+        audio: uminom_ka_ng_maraming_tubig
+        audio_text: Uminom ka ng maraming tubig.
+      - type: listen
+        audio: masakit_pa_ang_ulo_ko
+        answer_tl: Masakit pa ang ulo ko
+        extra_words: [tiyan, mata]
+      - type: translate
+        prompt_en: I will rest the whole day.
+        answer_tl: Magpapahinga ako maghapon.
+        extra_words: [trabaho, bukas, gabi]

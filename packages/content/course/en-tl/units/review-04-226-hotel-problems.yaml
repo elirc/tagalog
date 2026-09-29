@@ -1,0 +1,405 @@
+# Generated from 226-hotel-problems.yaml. Review pass 4 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: hotel-problems-review-04
+title: Hotel problems - Review 4
+section: out-and-about
+description: "Review hotel problems. Recommended interval: one week later."
+tip: Answer from memory before using choices or hints. This mixed retrieval pass changes the exercise order
+  between reviews.
+lessons:
+  - id: hotel-problems-4-review-04
+    title: Changing rooms - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: The clerk says 'Wala na pong bakante ngayon.' You could ask...
+        answer: Bukas po kaya, may bakante na?
+        distractors:
+          - Anong oras po ang almusal?
+          - Sira po ba ang wifi?
+          - Magkano po kada gabi?
+      - audio: pwede_po_bang_lumipat_kami
+        type: listen
+        answer_tl: Pwede po bang lumipat kami
+        extra_words:
+          - kuwarto
+          - palapag
+      - type: translate
+        prompt_tl: Ililipat po namin kayo sa 502.
+        answer_en: We will move you to 502.
+        extra_words:
+          - refund
+          - later
+          - key
+      - type: fill_blank
+        sentence: Sa mas mataas na ___ po sana kami.
+        translation: We would like a higher floor, please.
+        answer: palapag
+        options:
+          - palapag
+          - kuwarto
+          - banyo
+      - type: translate
+        prompt_en: Do you have another room available?
+        answer_tl: May ibang bakanteng kuwarto po ba kayo?
+        extra_words:
+          - lumipat
+          - palapag
+          - susi
+      - audio: pwede_po_bang_lumipat_kami_ng_kuwarto
+        audio_text: Pwede po bang lumipat kami ng kuwarto?
+        type: choice
+        prompt: "'Pwede po bang lumipat kami ng kuwarto?' means..."
+        answer: Can we change rooms?
+        distractors:
+          - Can we check out early?
+          - Can we stay another night?
+          - Can we have another key?
+      - type: match
+        pairs:
+          - tl: lumipat ng kuwarto
+            en: to change rooms
+          - tl: ibang kuwarto
+            en: another room
+          - tl: mas mataas na palapag
+            en: a higher floor
+          - tl: bakante pang kuwarto
+            en: a free room
+      - type: translate
+        prompt_en: Thank you, the new room is much better.
+        answer_tl: Salamat po, mas maganda ang bagong kuwarto.
+        extra_words:
+          - pangit
+          - maingay
+          - lumipat
+  - id: hotel-problems-5-review-04
+    title: Bills and mistakes - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: We would like the deposit back.
+        answer_tl: Gusto po naming maibalik ang deposito.
+        extra_words:
+          - dagdag
+          - mali
+          - bukas
+      - type: choice
+        prompt: You want the charge removed. You say...
+        answer: Pwede po bang tanggalin iyon sa bill?
+        distractors:
+          - Pwede po bang lumipat kami?
+          - Pwede po bang ipaayos?
+          - Pwede po bang mag-check-in?
+      - audio: may_mali_po_sa_bill_namin
+        type: listen
+        answer_tl: May mali po sa bill namin
+        extra_words:
+          - tama
+          - dagdag
+      - type: translate
+        prompt_tl: Pakitingnan po ulit ang bayarin.
+        answer_en: Please check the bill again.
+        extra_words:
+          - pay
+          - room
+          - tomorrow
+      - type: fill_blank
+        sentence: Ano po itong ___ na singil?
+        translation: What is this extra charge?
+        answer: dagdag
+        options:
+          - dagdag
+          - mali
+          - bagong
+      - type: translate
+        prompt_en: We did not use the minibar.
+        answer_tl: Hindi po namin ginamit ang minibar.
+        extra_words:
+          - bayad
+          - mali
+          - kuwarto
+      - audio: may_mali_po_sa_bill_namin
+        audio_text: May mali po sa bill namin.
+        type: choice
+        prompt: "'May mali po sa bill namin' means..."
+        answer: There is a mistake on our bill
+        distractors:
+          - We would like the bill
+          - We already paid the bill
+          - The bill is expensive
+      - type: match
+        pairs:
+          - tl: mali sa bill
+            en: mistake on the bill
+          - tl: dagdag na singil
+            en: extra charge
+          - tl: hindi namin ginamit
+            en: we did not use it
+          - tl: ibalik ang bayad
+            en: refund the payment
+  - id: hotel-problems-6-review-04
+    title: Sorting it out - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: Pasensya na po.
+            en: Sorry to bother you.
+          - tl: Ano po ang problema?
+            en: What is the problem?
+          - tl: Hindi gumagana ang aircon.
+            en: The aircon is not working.
+          - tl: Aayusin po namin agad.
+            en: We will fix it right away.
+      - type: translate
+        prompt_en: Thank you for fixing it so quickly.
+        answer_tl: Salamat po sa mabilis na pag-aayos.
+        extra_words:
+          - mabagal
+          - sira
+          - kuwarto
+      - type: choice
+        prompt: The technician finishes. You say...
+        answer: Salamat po, ayos na.
+        distractors:
+          - Sira pa rin po.
+          - Maingay pa rin po.
+          - Wala pa rin pong tubig.
+      - audio: aayusin_po_namin_agad
+        type: listen
+        answer_tl: Aayusin po namin agad
+        extra_words:
+          - papalitan
+          - mamaya
+      - type: translate
+        prompt_tl: Kung hindi po maaayos, pwede po bang lumipat kami?
+        answer_en: If it cannot be fixed, may we change rooms?
+        extra_words:
+          - pay
+          - later
+          - key
+      - type: fill_blank
+        sentence: ___ po namin agad, sandali lang po.
+        translation: We will fix it right away, just a moment.
+        answer: Aayusin
+        options:
+          - Aayusin
+          - Papalitan
+          - Ibabalik
+      - type: translate
+        prompt_en: The aircon is not working and the room is hot.
+        answer_tl: Hindi gumagana ang aircon at mainit ang kuwarto.
+        extra_words:
+          - malamig
+          - sira
+          - susi
+      - audio: pasensya_na_po_may_problema_sa_kuwarto_namin
+        audio_text: Pasensya na po, may problema sa kuwarto namin.
+        type: choice
+        prompt: You call the front desk. Your opening is...
+        answer: Pasensya na po, may problema sa kuwarto namin.
+        distractors:
+          - Salamat po sa lahat.
+          - Anong oras ang almusal?
+          - Aalis na po kami bukas.
+  - id: hotel-problems-1-review-04
+    title: Not working - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Sira po ang ilaw sa banyo.
+        answer_en: The light in the bathroom is broken.
+        extra_words:
+          - working
+          - new
+          - kitchen
+      - audio: tumutulo_ang_gripo
+        audio_text: Tumutulo ang gripo.
+        type: choice
+        prompt: "'Tumutulo ang gripo' means..."
+        answer: The tap is leaking
+        distractors:
+          - The tap is broken off
+          - There is no water
+          - The sink is blocked
+      - audio: hindi_gumagana_ang_aircon
+        audio_text: Hindi gumagana ang aircon.
+        type: choice
+        prompt: "'Hindi gumagana ang aircon' means..."
+        answer: The air-conditioning is not working
+        distractors:
+          - The air-conditioning is too cold
+          - The room has no aircon
+          - The aircon is new
+      - type: match
+        pairs:
+          - tl: hindi gumagana
+            en: not working
+          - tl: sira
+            en: broken
+          - tl: tumutulo
+            en: leaking
+          - tl: baradong lababo
+            en: blocked sink
+      - type: translate
+        prompt_en: The television is not working.
+        answer_tl: Hindi gumagana ang telebisyon.
+        extra_words:
+          - sira
+          - bago
+          - ilaw
+      - audio: walang_tubig_sa_shower
+        audio_text: Walang tubig sa shower.
+        type: choice
+        prompt: "'Walang tubig sa shower' means..."
+        answer: There is no water in the shower
+        distractors:
+          - The shower is cold
+          - The shower is dirty
+          - The shower is broken off
+      - audio: hindi_gumagana_ang_aircon
+        type: listen
+        answer_tl: Hindi gumagana ang aircon
+        extra_words:
+          - sira
+          - ilaw
+      - type: fill_blank
+        sentence: ___ po ang lababo sa banyo.
+        translation: The bathroom sink is blocked.
+        answer: Barado
+        options:
+          - Barado
+          - Malinis
+          - Bago
+  - id: hotel-problems-2-review-04
+    title: Reporting politely - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Puwede po bang ngayon na, hindi mamaya?
+        answer_en: Could it be now, not later?
+        extra_words:
+          - tomorrow
+          - never
+          - room
+      - type: fill_blank
+        sentence: ___ po namin ang tuwalya mamaya.
+        translation: We will replace the towel later.
+        answer: Papalitan
+        options:
+          - Papalitan
+          - Bibilhin
+          - Huhugasan
+      - type: translate
+        prompt_en: Could you have the aircon repaired?
+        answer_tl: Pwede po bang ipaayos ang aircon?
+        extra_words:
+          - sira
+          - kuwarto
+          - susi
+      - audio: pasensya_na_po_may_problema_sa_kuwarto
+        audio_text: Pasensya na po, may problema sa kuwarto.
+        type: choice
+        prompt: "'Pasensya na po, may problema sa kuwarto' opens..."
+        answer: A polite complaint
+        distractors:
+          - A request for the bill
+          - A booking change
+          - A thank-you note
+      - type: match
+        pairs:
+          - tl: pasensya na po
+            en: sorry to bother you
+          - tl: ipaayos
+            en: to have it repaired
+          - tl: papalitan
+            en: will be replaced
+          - tl: mamaya po
+            en: later
+      - type: translate
+        prompt_en: Sorry to bother you, but the light is broken.
+        answer_tl: Pasensya na po, sira ang ilaw.
+        extra_words:
+          - gumagana
+          - kuwarto
+          - mamaya
+      - audio: papadala_po_namin_ang_technician
+        audio_text: Papadala po namin ang technician.
+        type: choice
+        prompt: The clerk says 'Papadala po namin ang technician.' It means...
+        answer: They will send a technician
+        distractors:
+          - They will change your room
+          - They will refund you
+          - They will call you back
+      - audio: pwede_po_bang_ipaayos
+        type: listen
+        answer_tl: Pwede po bang ipaayos
+        extra_words:
+          - papalitan
+          - mamaya
+  - id: hotel-problems-3-review-04
+    title: Noise and comfort - Mixed retrieval
+    xp: 10
+    exercises:
+      - audio: maingay_po_sa_tabi_namin
+        type: listen
+        answer_tl: Maingay po sa tabi namin
+        extra_words:
+          - tahimik
+          - madumi
+      - type: translate
+        prompt_en: The room is smaller than in the photos.
+        answer_tl: Mas maliit ang kuwarto kaysa sa litrato.
+        extra_words:
+          - malaki
+          - maingay
+          - madumi
+      - type: fill_blank
+        sentence: ___ po ang kuwarto, parang may amoy.
+        translation: The room smells, there seems to be an odour.
+        answer: Mabaho
+        options:
+          - Mabaho
+          - Mabango
+          - Malinis
+      - type: translate
+        prompt_tl: Madumi po ang punda ng unan.
+        answer_en: The pillowcase is dirty.
+        extra_words:
+          - clean
+          - new
+          - towel
+      - audio: maingay_po_sa_tabi_namin
+        audio_text: Maingay po sa tabi namin.
+        type: choice
+        prompt: "'Maingay po sa tabi namin' means..."
+        answer: It is noisy next door
+        distractors:
+          - It is dirty next door
+          - It is cold in our room
+          - It is dark in the hall
+      - type: match
+        pairs:
+          - tl: maingay
+            en: noisy
+          - tl: mabaho
+            en: smelly
+          - tl: madumi
+            en: dirty
+          - tl: masikip
+            en: cramped
+      - type: translate
+        prompt_tl: Pakilinis po ulit ang kuwarto namin.
+        answer_en: Please clean our room again.
+        extra_words:
+          - tomorrow
+          - later
+          - never
+      - type: choice
+        prompt: You cannot sleep because of the noise. You say...
+        answer: Hindi kami makatulog sa ingay.
+        distractors:
+          - Wala kaming tubig.
+          - Sira po ang susi.
+          - Mahal po ang kuwarto.

@@ -1,0 +1,417 @@
+# Generated from 038-street-food.yaml. Review pass 8 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: street-food-review-08
+title: Street food - Review 8
+section: foundations
+description: "Review street food. Recommended interval: three months later."
+tip: Answer from memory before using choices or hints. This long-term retention pass changes the exercise
+  order between reviews.
+lessons:
+  - id: street-food-2-review-08
+    title: Grilled favorites - Long-term retention
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: isaw
+            en: grilled chicken intestine
+          - tl: betamax
+            en: grilled chicken blood
+          - tl: barbecue
+            en: grilled pork skewer
+          - tl: inihaw
+            en: grilled
+      - type: translate
+        prompt_tl: Inihaw ang paborito ko.
+        answer_en: Grilled food is my favorite.
+        accept:
+          - My favorite is grilled
+        extra_words:
+          - fried
+          - sweet
+          - sauce
+      - audio: mainit_pa_ang_isaw
+        type: listen
+        answer_tl: Mainit pa ang isaw
+        extra_words:
+          - malamig
+          - barbecue
+      - audio: dalawang_isaw_po
+        audio_text: Dalawang isaw po.
+        type: choice
+        prompt: How do you ask for two isaw politely?
+        answer: Dalawang isaw po
+        distractors:
+          - Isaw dalawa wala
+          - Po isaw dalawa
+          - Dalawa isaw hindi
+      - type: fill_blank
+        sentence: ___ na baboy ang barbecue.
+        translation: Barbecue is grilled pork.
+        answer: Inihaw
+        options:
+          - Inihaw
+          - Pritong
+          - Nilagang
+      - type: translate
+        prompt_tl: Mainit pa ang isaw.
+        answer_en: The isaw is still hot.
+        extra_words:
+          - cold
+          - cheap
+          - sauce
+      - type: translate
+        prompt_en: I want three barbecue sticks.
+        answer_tl: Tatlong barbecue po.
+        extra_words:
+          - isaw
+          - dalawa
+          - tubig
+      - audio: inihaw
+        audio_text: Inihaw.
+        type: choice
+        prompt: "'Inihaw' means..."
+        answer: Grilled
+        distractors:
+          - Fried
+          - Boiled
+          - Steamed
+  - id: street-food-3-review-08
+    title: How many sticks - Long-term retention
+    xp: 10
+    exercises:
+      - audio: apat_po
+        audio_text: Apat po.
+        type: choice
+        prompt: The vendor asks 'Ilan?' You want four. You say...
+        answer: Apat po
+        distractors:
+          - Apat na piso po
+          - Saan po
+          - Wala po
+      - type: match
+        pairs:
+          - tl: Ilan?
+            en: How many?
+          - tl: isang tusok
+            en: one stick
+          - tl: limang tusok
+            en: five sticks
+          - tl: Magkano?
+            en: How much?
+      - type: translate
+        prompt_tl: Mura lang ang street food dito.
+        answer_en: The street food here is cheap.
+        extra_words:
+          - expensive
+          - hot
+          - tomorrow
+      - audio: magkano_ang_isang_tusok
+        type: listen
+        answer_tl: Magkano ang isang tusok
+        extra_words:
+          - ilan
+          - barbecue
+      - audio: dalawampung_piso
+        audio_text: Dalawampung piso.
+        type: choice
+        prompt: "'Dalawampung piso' means..."
+        answer: Twenty pesos
+        distractors:
+          - Two pesos
+          - Twelve pesos
+          - Two hundred pesos
+      - type: fill_blank
+        sentence: ___ po ang isang barbecue?
+        translation: How much is one barbecue?
+        answer: Magkano
+        options:
+          - Magkano
+          - Ilan
+          - Saan
+      - type: translate
+        prompt_tl: Limang tusok po, pakisuyo.
+        answer_en: Five sticks, please.
+        extra_words:
+          - three
+          - water
+          - sauce
+      - type: translate
+        prompt_en: How much is one stick?
+        answer_tl: Magkano ang isang tusok?
+        extra_words:
+          - ilan
+          - dalawang
+          - saan
+  - id: street-food-4-review-08
+    title: Snacks in a cup - Long-term retention
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I like fish balls.
+        answer_tl: Gusto ko ng fishball.
+        extra_words:
+          - ayaw
+          - mais
+          - kanin
+      - audio: kwek_kwek
+        audio_text: Kwek-kwek.
+        type: choice
+        prompt: "'Kwek-kwek' is made from..."
+        answer: Quail eggs
+        distractors:
+          - Fish
+          - Pork
+          - Corn
+      - type: match
+        pairs:
+          - tl: kwek-kwek
+            en: battered quail eggs
+          - tl: fishball
+            en: fish ball
+          - tl: kikiam
+            en: kikiam roll
+          - tl: mais
+            en: corn
+      - type: translate
+        prompt_en: The corn is sweet.
+        answer_tl: Matamis ang mais.
+        extra_words:
+          - maasim
+          - suka
+          - malaki
+      - audio: gusto_ko_ng_kwek_kwek
+        type: listen
+        answer_tl: Gusto ko ng kwek-kwek
+        extra_words:
+          - ayaw
+          - fishball
+      - audio: maanghang
+        audio_text: Maanghang.
+        type: choice
+        prompt: "'Maanghang' means..."
+        answer: Spicy
+        distractors:
+          - Sweet
+          - Salty
+          - Bland
+      - type: fill_blank
+        sentence: Bumili ako ng ___ sa kanto.
+        translation: I bought corn at the corner.
+        answer: mais
+        options:
+          - mais
+          - suka
+          - tusok
+      - type: translate
+        prompt_tl: Maanghang ang sawsawan ng fishball.
+        answer_en: The fish ball sauce is spicy.
+        extra_words:
+          - sweet
+          - sour
+          - rice
+  - id: street-food-5-review-08
+    title: Mixing it up - Long-term retention
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I will take it away.
+        answer_tl: Takeout ko na lang.
+        extra_words:
+          - dito
+          - kakain
+          - wala
+      - type: translate
+        prompt_tl: Bumili ako ng barbecue sa tindera.
+        answer_en: I bought barbecue from the vendor.
+        extra_words:
+          - sold
+          - corner
+          - sauce
+      - audio: mahaba_ang_pila
+        audio_text: Mahaba ang pila.
+        type: choice
+        prompt: "'Mahaba ang pila' means..."
+        answer: The line is long
+        distractors:
+          - The line is short
+          - The food is cheap
+          - The stall is closed
+      - type: match
+        pairs:
+          - tl: tindero
+            en: male vendor
+          - tl: tindera
+            en: female vendor
+          - tl: pila
+            en: line
+          - tl: takeout
+            en: to take away
+      - type: translate
+        prompt_tl: Kumakain kami ng street food pagkatapos ng klase.
+        answer_en: We eat street food after class.
+        extra_words:
+          - before
+          - work
+          - morning
+      - audio: mahaba_ang_pila_sa_kariton
+        type: listen
+        answer_tl: Mahaba ang pila sa kariton
+        extra_words:
+          - maikli
+          - tindera
+      - audio: mabait_ang_tindera
+        audio_text: Mabait ang tindera.
+        type: choice
+        prompt: How do you say 'the vendor is kind'?
+        answer: Mabait ang tindera
+        distractors:
+          - Mahal ang tindera
+          - Mabilis ang suka
+          - Mabait ang pila
+      - type: fill_blank
+        sentence: Mahaba ang ___ sa kariton.
+        translation: The line at the food cart is long.
+        answer: pila
+        options:
+          - pila
+          - suka
+          - mais
+  - id: street-food-6-review-08
+    title: Ordering out loud - Long-term retention
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ po ng suka.
+        translation: Please add more vinegar.
+        answer: Pakidagdagan
+        options:
+          - Pakidagdagan
+          - Pakibawasan
+          - Pakiabot
+      - type: translate
+        prompt_tl: Wala na po akong barya.
+        answer_en: I don't have coins anymore.
+        accept:
+          - I have no more change
+        extra_words:
+          - vendor
+          - sauce
+          - tomorrow
+      - type: match
+        pairs:
+          - tl: Ilan po?
+            en: How many?
+          - tl: Dalawa lang po.
+            en: Just two.
+          - tl: Salamat po.
+            en: Thank you.
+          - tl: Sukli po.
+            en: My change, please.
+      - type: translate
+        prompt_en: Please make it less spicy.
+        answer_tl: Pakibawasan po ng anghang.
+        extra_words:
+          - dagdagan
+          - asin
+          - mainit
+      - audio: tatlong_fishball_po
+        audio_text: Tatlong fishball po, may sawsawan.
+        type: choice
+        prompt: You want three fish balls with sauce. You say...
+        answer: Tatlong fishball po, may sawsawan
+        distractors:
+          - Fishball po wala tatlo
+          - Tatlo po ang pila
+          - Sawsawan po ng tatlong pila
+      - type: translate
+        prompt_en: Thank you, I will come back tomorrow.
+        answer_tl: Salamat po, babalik ako bukas.
+        extra_words:
+          - kahapon
+          - wala
+          - pila
+      - audio: kwarenta_po_lahat
+        audio_text: Kwarenta po lahat.
+        type: choice
+        prompt: The vendor says 'Kwarenta po lahat.' That means...
+        answer: Forty pesos in all
+        distractors:
+          - Fourteen pesos in all
+          - Four sticks in all
+          - Forty sticks left
+      - audio: tatlong_barbecue_po
+        type: listen
+        answer_tl: Tatlong barbecue po
+        extra_words:
+          - dalawang
+          - isaw
+  - id: street-food-1-review-08
+    title: At the food cart - Long-term retention
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I want vinegar.
+        answer_tl: Gusto ko ng suka.
+        extra_words:
+          - asukal
+          - ayaw
+          - tubig
+      - audio: sa_kariton
+        audio_text: Sa kariton.
+        type: choice
+        prompt: Where is street food usually sold?
+        answer: Sa kariton
+        distractors:
+          - Sa banyo
+          - Sa kwarto
+          - Sa aparador
+      - audio: masarap_ang_sawsawan
+        type: listen
+        answer_tl: Masarap ang sawsawan
+        extra_words:
+          - maasim
+          - suka
+      - type: fill_blank
+        sentence: Maasim ang ___.
+        translation: The vinegar is sour.
+        answer: suka
+        options:
+          - suka
+          - asukal
+          - kanin
+      - type: translate
+        prompt_tl: Masarap ang sawsawan.
+        answer_en: The dipping sauce is delicious.
+        extra_words:
+          - vinegar
+          - cheap
+          - cold
+      - audio: suka
+        audio_text: Suka.
+        type: choice
+        prompt: "'Suka' means..."
+        answer: Vinegar
+        distractors:
+          - Soy sauce
+          - Sugar
+          - Chili
+      - audio: sawsawan
+        audio_text: Sawsawan.
+        type: choice
+        prompt: "'Sawsawan' means..."
+        answer: Dipping sauce
+        distractors:
+          - Skewer
+          - Grill
+          - Napkin
+      - type: match
+        pairs:
+          - tl: kariton
+            en: food cart
+          - tl: tusok
+            en: skewer
+          - tl: sawsawan
+            en: dipping sauce
+          - tl: suka
+            en: vinegar

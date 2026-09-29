@@ -1,0 +1,257 @@
+id: teleseryes
+title: Teleseryes
+section: culture-and-media
+description: Discuss Filipino television dramas, their characters and plots, and say what you are watching.
+tip: >-
+  "Teleserye" blends "telebisyon" and "serye" and names the nightly drama that
+  anchors Filipino primetime. Two words carry most conversations: "bida" for the
+  hero and "kontrabida" for the villain, both from Spanish "vida" and "contra".
+  A common question is "Anong teleserye ang pinapanood mo?" = Which teleserye are
+  you watching?
+lessons:
+  - id: teleseryes-1
+    title: Cast and characters
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: bida, en: lead character }
+          - { tl: kontrabida, en: villain }
+          - { tl: artista, en: actor }
+          - { tl: palabas, en: show }
+      - type: choice
+        prompt: "'Kontrabida' means..."
+        answer: The villain
+        distractors: [The hero, The director, The audience]
+        audio: kontrabida
+        audio_text: Kontrabida.
+      - type: choice
+        prompt: "'Teleserye' is a blend of which two words?"
+        answer: Telebisyon and serye
+        distractors: [Teleponong serye, Tela and serye, Telon and serye]
+      - type: translate
+        prompt_tl: Ang ganda ng bida sa palabas na iyan.
+        answer_en: The lead in that show is beautiful.
+        extra_words: [villain, ugly, film]
+      - type: fill_blank
+        sentence: "Galit ang lahat sa ___ ng teleserye."
+        translation: "Everyone hates the villain of the teleserye."
+        answer: kontrabida
+        options: [kontrabida, bida, direktor]
+      - type: listen
+        audio: ang_ganda_ng_bida
+        answer_tl: Ang ganda ng bida
+        extra_words: [kontrabida, hindi]
+      - type: choice
+        prompt: Which word means an actor?
+        answer: Artista
+        distractors: [Manunulat, Doktor, Drayber]
+      - type: translate
+        prompt_en: I watch that show every night.
+        answer_tl: Pinapanood ko ang palabas na iyan gabi-gabi.
+        extra_words: [kahapon, hindi, siya]
+  - id: teleseryes-2
+    title: Watching along
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: kabanata, en: episode }
+          - { tl: eksena, en: scene }
+          - { tl: primetime, en: evening slot }
+          - { tl: patuloy, en: to be continued }
+      - type: choice
+        prompt: "'Anong kabanata na?' asks..."
+        answer: Which episode is it up to?
+        distractors: [Who is the actor?, Where is the remote?, When does it end?]
+        audio: anong_kabanata_na
+        audio_text: Anong kabanata na?
+      - type: choice
+        prompt: You missed last night's episode. You say...
+        answer: Na-miss ko ang kagabi
+        distractors: [Nanood ako kagabi, Bukas ang palabas, Wala akong telebisyon]
+      - type: translate
+        prompt_tl: Nakaabot ka ba sa huling eksena?
+        answer_en: Did you catch the last scene?
+        extra_words: [first, actor, tomorrow]
+      - type: fill_blank
+        sentence: "Alas-otso ang ___ ng palabas."
+        translation: "The show starts at eight."
+        answer: simula
+        options: [simula, katapusan, presyo]
+      - type: listen
+        audio: nanood_ka_ba_kagabi
+        answer_tl: Nanood ka ba kagabi
+        extra_words: [bukas, hindi]
+      - type: translate
+        prompt_en: I will watch the replay later.
+        answer_tl: Panonoorin ko ang replay mamaya.
+        extra_words: [kahapon, hindi, siya]
+      - type: choice
+        prompt: "'Patuloy' at the end of an episode means..."
+        answer: To be continued
+        distractors: [The end, Repeat, Cancelled]
+  - id: teleseryes-3
+    title: Plot talk
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: kuwento, en: plot }
+          - { tl: pag-ibig, en: love }
+          - { tl: paghihiganti, en: revenge }
+          - { tl: lihim, en: secret }
+      - type: choice
+        prompt: A "twist" in a teleserye is often called...
+        answer: Isang malaking pagbabago sa kuwento
+        distractors: [Ang unang kabanata, Ang pangalan ng artista, Ang oras ng palabas]
+      - type: choice
+        prompt: Which sentence says the truth came out?
+        answer: Nabunyag na ang lihim
+        distractors: [Itinago pa ang lihim, Walang lihim doon, Nakalimutan na nila]
+        audio: nabunyag_na_ang_lihim
+        audio_text: Nabunyag na ang lihim.
+      - type: translate
+        prompt_tl: Nagkita silang muli pagkatapos ng sampung taon.
+        answer_en: They met again after ten years.
+        extra_words: [parted, months, never]
+      - type: fill_blank
+        sentence: "Puno ng ___ ang kuwento nila."
+        translation: "Their story is full of secrets."
+        answer: lihim
+        options: [lihim, gulay, tubig]
+      - type: listen
+        audio: nagkita_silang_muli
+        answer_tl: Nagkita silang muli
+        extra_words: [naghiwalay, hindi]
+      - type: translate
+        prompt_en: I did not expect that ending.
+        answer_tl: Hindi ko inaasahan ang ending na iyon.
+        extra_words: [simula, oo, bukas]
+      - type: choice
+        prompt: "'Paghihiganti' means..."
+        answer: Revenge
+        distractors: [Forgiveness, Marriage, Travel]
+  - id: teleseryes-4
+    title: Reacting out loud
+    xp: 15
+    exercises:
+      - type: match
+        pairs:
+          - { tl: kilig, en: giddy thrill }
+          - { tl: iyak, en: crying }
+          - { tl: inis, en: irritation }
+          - { tl: gulat, en: shock }
+      - type: choice
+        prompt: A romantic scene makes viewers...
+        answer: Kilig
+        distractors: [Gutom, Antok, Galit]
+        audio: kilig_ang_lahat
+        audio_text: Kilig ang lahat.
+      - type: translate
+        prompt_tl: Umiyak ako sa huling eksena.
+        answer_en: I cried at the last scene.
+        extra_words: [laughed, first, tomorrow]
+      - type: fill_blank
+        sentence: "Nakakainis ang ___ sa palabas."
+        translation: "The villain in the show is infuriating."
+        answer: kontrabida
+        options: [kontrabida, bida, tiyahin]
+      - type: choice
+        prompt: Which comment avoids spoiling the plot?
+        answer: Manood ka na lang, ayokong ma-spoil ka
+        distractors: [Namatay siya sa dulo, Kontrabida pala ang kapatid, Nagkabalikan sila]
+      - type: listen
+        audio: umiyak_ako_sa_huling_eksena
+        answer_tl: Umiyak ako sa huling eksena
+        extra_words: [tumawa, hindi]
+      - type: translate
+        prompt_en: My mother shouts at the television.
+        answer_tl: Sumisigaw ang nanay ko sa telebisyon.
+        extra_words: [tumatawa, hindi, bukas]
+      - type: translate
+        prompt_tl: Grabe ang gulat ko kanina.
+        answer_en: I was really shocked earlier.
+        extra_words: [bored, tomorrow, happy]
+  - id: teleseryes-5
+    title: Networks and streaming
+    xp: 15
+    exercises:
+      - type: match
+        pairs:
+          - { tl: istasyon, en: network }
+          - { tl: channel, en: channel }
+          - { tl: pang-umaga, en: morning slot }
+          - { tl: panonood online, en: watching online }
+      - type: choice
+        prompt: Many viewers now watch teleseryes...
+        answer: On streaming apps after the broadcast
+        distractors: [Only in cinemas, Only on the radio, Only in newspapers]
+      - type: choice
+        prompt: Which sentence says you stream instead of watching live?
+        answer: Sa app na lang ako nanonood
+        distractors: [Sa sinehan ako nanonood, Sa radyo ko naririnig, Hindi ako nanonood]
+        audio: sa_app_na_lang_ako_nanonood
+        audio_text: Sa app na lang ako nanonood.
+      - type: translate
+        prompt_tl: Marami nang episode ang na-upload.
+        answer_en: Many episodes have been uploaded.
+        extra_words: [deleted, few, tomorrow]
+      - type: fill_blank
+        sentence: "Nasa ___ na ang lahat ng kabanata."
+        translation: "All the episodes are already online."
+        answer: internet
+        options: [internet, palengke, simbahan]
+      - type: listen
+        audio: nasa_internet_na_ang_lahat
+        answer_tl: Nasa internet na ang lahat
+        extra_words: [radyo, hindi]
+      - type: translate
+        prompt_en: We watched five episodes in one night.
+        answer_tl: Limang kabanata ang pinanood namin sa isang gabi.
+        extra_words: [isa, bukas, hindi]
+      - type: choice
+        prompt: "'Sunod-sunod na panonood' describes..."
+        answer: Binge-watching
+        distractors: [Watching once a month, Reading the plot, Skipping episodes]
+  - id: teleseryes-6
+    title: Recommending a show
+    xp: 15
+    exercises:
+      - type: choice
+        prompt: A friend asks for a recommendation. Start with...
+        answer: Subukan mo itong palabas
+        distractors: [Huwag kang manood, Wala akong alam, Magkano ba ito]
+        audio: subukan_mo_itong_palabas
+        audio_text: Subukan mo itong palabas.
+      - type: translate
+        prompt_en: The story is slow at the start but it gets better.
+        answer_tl: Mabagal ang kuwento sa simula pero gumaganda.
+        extra_words: [mabilis, hindi, bukas]
+      - type: match
+        pairs:
+          - { tl: subukan, en: to try }
+          - { tl: irekomenda, en: to recommend }
+          - { tl: gumaganda, en: getting better }
+          - { tl: nakakabitin, en: leaves you hanging }
+      - type: fill_blank
+        sentence: "___ ang ending kaya kailangan ng season two."
+        translation: "The ending leaves you hanging, so a second season is needed."
+        answer: Nakakabitin
+        options: [Nakakabitin, Nakakabusog, Nakakaantok]
+      - type: listen
+        audio: nakakabitin_ang_ending
+        answer_tl: Nakakabitin ang ending
+        extra_words: [maganda, hindi]
+      - type: choice
+        prompt: Which question invites your friend's opinion?
+        answer: Ano sa tingin mo sa huling kabanata?
+        distractors: [Magkano ang tiket?, Nasaan ang bahay mo?, Kailan ka uuwi?]
+      - type: translate
+        prompt_tl: Panoorin natin nang sabay bukas.
+        answer_en: Let us watch it together tomorrow.
+        extra_words: [alone, yesterday, again]
+      - type: translate
+        prompt_en: I do not want to know the ending yet.
+        answer_tl: Ayoko pang malaman ang ending.
+        extra_words: [gusto, simula, hindi]

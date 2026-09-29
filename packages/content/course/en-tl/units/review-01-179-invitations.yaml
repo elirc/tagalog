@@ -1,0 +1,403 @@
+# Generated from 179-invitations.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: invitations-review-01
+title: Invitations - Review 1
+section: everyday
+description: "Review invitations. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: invitations-1-review-01
+    title: Inviting - Recognition
+    xp: 10
+    exercises:
+      - audio: tara_kain_tayo
+        audio_text: Tara, kain tayo.
+        type: choice
+        prompt: "'Tara, kain tayo' means..."
+        answer: Come on, let's eat
+        distractors:
+          - Wait, I'm eating
+          - No thanks, I ate
+          - Where do you eat
+      - audio: gusto_mo_bang_sumama
+        audio_text: Gusto mo bang sumama?
+        type: choice
+        prompt: "'Gusto mo bang sumama?' means..."
+        answer: Do you want to come along?
+        distractors:
+          - Do you want to eat?
+          - Are you going home?
+          - Have you been there?
+      - type: translate
+        prompt_tl: Yayain natin si Ana.
+        answer_en: Let's invite Ana along.
+        extra_words:
+          - leave
+          - tomorrow
+          - alone
+      - type: fill_blank
+        sentence: May ___ kami mamaya, sumama ka.
+        translation: We have an outing later, come along.
+        answer: lakad
+        options:
+          - lakad
+          - pasok
+          - gawain
+      - audio: tara_sumama_ka_sa_amin
+        type: listen
+        answer_tl: Tara sumama ka sa amin
+        extra_words:
+          - lakad
+          - yaya
+      - audio: dumaan_ka_sa_bahay_mamaya
+        audio_text: Dumaan ka sa bahay mamaya.
+        type: choice
+        prompt: Which invites someone to your house?
+        answer: Dumaan ka sa bahay mamaya
+        distractors:
+          - Huwag kang pumunta
+          - Wala akong bahay
+          - Umuwi ka na agad
+      - type: translate
+        prompt_en: Come with us to the beach.
+        answer_tl: Sumama ka sa amin sa beach.
+        extra_words:
+          - bundok
+          - bukas
+          - lakad
+      - type: match
+        pairs:
+          - tl: tara
+            en: come on
+          - tl: sumama
+            en: to come along
+          - tl: yaya
+            en: to invite along
+          - tl: lakad
+            en: an outing
+  - id: invitations-2-review-01
+    title: Saying yes - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Sure, I'll come.
+        answer_tl: Sige, pupunta ako.
+        extra_words:
+          - hindi
+          - bukas
+          - lakad
+      - type: translate
+        prompt_tl: Sasama ako, sandali lang, magbibihis ako.
+        answer_en: I'll come along, one moment, I'll change clothes.
+        extra_words:
+          - tomorrow
+          - alone
+          - sorry
+      - type: fill_blank
+        sentence: Sige, ___ oras tayo magkita?
+        translation: Sure, what time should we meet?
+        answer: anong
+        options:
+          - anong
+          - saang
+          - sinong
+      - audio: sige_pupunta_ako
+        type: listen
+        answer_tl: Sige pupunta ako
+        extra_words:
+          - game
+          - lakad
+      - type: choice
+        prompt: Which accepts and asks a detail?
+        answer: Sige, saan ba tayo magkikita?
+        distractors:
+          - Hindi ako pupunta
+          - Wala akong pakialam
+          - Bukas na lang
+      - type: translate
+        prompt_en: I'm excited, see you there.
+        answer_tl: Excited ako, kita tayo doon.
+        extra_words:
+          - pagod
+          - bukas
+          - sige
+      - type: match
+        pairs:
+          - tl: sige
+            en: sure
+          - tl: game
+            en: I'm in
+          - tl: pupunta ako
+            en: I'll come
+          - tl: anong oras
+            en: what time
+      - audio: game_ako
+        audio_text: Game ako.
+        type: choice
+        prompt: "'Game ako' in casual speech means..."
+        answer: I'm in
+        distractors:
+          - I'm playing a game
+          - I'm tired
+          - I'm late
+  - id: invitations-3-review-01
+    title: Saying no kindly - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Baka sa Sabado na lang ako makasama.
+        answer_en: Maybe I can join on Saturday instead.
+        extra_words:
+          - Sunday
+          - never
+          - tonight
+      - type: fill_blank
+        sentence: May ___ na ako mamaya, pasensya na.
+        translation: I already have plans later, sorry.
+        answer: lakad
+        options:
+          - lakad
+          - pagkain
+          - bahay
+      - audio: pasensya_na_hindi_ako_pwede
+        type: listen
+        answer_tl: Pasensya na hindi ako pwede
+        extra_words:
+          - susunod
+          - lakad
+      - type: choice
+        prompt: Which declines but keeps the door open?
+        answer: Hindi ngayon, pero yayain mo ulit ako
+        distractors:
+          - Huwag mo na akong yayain
+          - Ayaw ko sa inyo
+          - Wala akong oras kailanman
+      - type: translate
+        prompt_en: I'd love to but I have work.
+        answer_tl: Gusto ko sana pero may trabaho ako.
+        extra_words:
+          - wala
+          - bukas
+          - lakad
+      - type: match
+        pairs:
+          - tl: sa susunod na lang
+            en: next time
+          - tl: may lakad ako
+            en: I have plans
+          - tl: pasensya na
+            en: sorry
+          - tl: baka
+            en: maybe
+      - audio: sa_susunod_na_lang_may_lakad_ako
+        audio_text: Sa susunod na lang, may lakad ako.
+        type: choice
+        prompt: "'Sa susunod na lang, may lakad ako' means..."
+        answer: Next time, I have plans
+        distractors:
+          - Right now, I'm free
+          - Tomorrow, I'm busy
+          - Never, don't ask
+      - type: translate
+        prompt_en: Sorry, I can't tonight.
+        answer_tl: Pasensya na, hindi ako pwede mamayang gabi.
+        extra_words:
+          - sige
+          - bukas
+          - lakad
+  - id: invitations-4-review-01
+    title: Details - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ ba ang budget para dito?
+        translation: How much is the budget for this?
+        answer: Magkano
+        options:
+          - Magkano
+          - Saan
+          - Sino
+      - audio: saan_ba_ang_tagpuan_natin
+        type: listen
+        answer_tl: Saan ba ang tagpuan natin
+        extra_words:
+          - oras
+          - magkano
+      - type: choice
+        prompt: Which asks about the dress code?
+        answer: Ano ang suot natin?
+        distractors:
+          - Sino ang magbabayad?
+          - Anong oras ang uwian?
+          - Bakit tayo pupunta?
+      - type: translate
+        prompt_en: We'll split the bill.
+        answer_tl: Hatian natin ang bayad.
+        extra_words:
+          - libre
+          - bukas
+          - tagpuan
+      - type: match
+        pairs:
+          - tl: tagpuan
+            en: meeting place
+          - tl: oras
+            en: time
+          - tl: sino-sino
+            en: who all
+          - tl: magkano
+            en: how much
+      - audio: sino_sino_ang_pupunta
+        audio_text: Sino-sino ang pupunta?
+        type: choice
+        prompt: "'Sino-sino ang pupunta?' means..."
+        answer: Who all is coming?
+        distractors:
+          - Where are we going?
+          - When are we going?
+          - Why are we going?
+      - type: translate
+        prompt_en: Where's the meeting place?
+        answer_tl: Saan ang tagpuan?
+        extra_words:
+          - kailan
+          - bukas
+          - oras
+      - type: translate
+        prompt_tl: Alas singko sa harap ng mall.
+        answer_en: Five o'clock in front of the mall.
+        extra_words:
+          - behind
+          - morning
+          - tomorrow
+  - id: invitations-5-review-01
+    title: Invitation mix - Recognition
+    xp: 10
+    exercises:
+      - audio: libre_ko_ngayon_kain_tayo
+        type: listen
+        answer_tl: Libre ko ngayon kain tayo
+        extra_words:
+          - hatian
+          - kasama
+      - type: choice
+        prompt: Which invites a coworker without pressure?
+        answer: Kung libre ka, sumama ka sa amin
+        distractors:
+          - Dapat sumama ka
+          - Wala kang choice
+          - Bakit ayaw mo
+      - type: translate
+        prompt_en: Bring your friend if you like.
+        answer_tl: Isama mo ang kaibigan mo kung gusto mo.
+        extra_words:
+          - iwan
+          - bukas
+          - libre
+      - type: match
+        pairs:
+          - tl: libre
+            en: free or my treat
+          - tl: kasama
+            en: companion
+          - tl: dalhin
+            en: to bring
+          - tl: mag-abot
+            en: to meet up
+      - type: translate
+        prompt_en: My treat this time.
+        answer_tl: Libre ko ngayon.
+        extra_words:
+          - hatian
+          - bukas
+          - bayad
+      - audio: may_kasama_ka_ba
+        audio_text: May kasama ka ba?
+        type: choice
+        prompt: "'May kasama ka ba?' means..."
+        answer: Are you bringing someone?
+        distractors:
+          - Are you late?
+          - Are you paying?
+          - Are you leaving?
+      - type: fill_blank
+        sentence: Magdala ka ng ___, marami tayong kakain.
+        translation: Bring food, a lot of us will be eating.
+        answer: pagkain
+        options:
+          - pagkain
+          - silya
+          - laruan
+      - type: translate
+        prompt_tl: Mag-abot na lang tayo sa istasyon.
+        answer_en: Let's just meet up at the station.
+        extra_words:
+          - mall
+          - tomorrow
+          - alone
+  - id: invitations-6-review-01
+    title: Making the plan - Recognition
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: Which closes the plan clearly?
+        answer: Sige, alas singko sa mall, kita tayo
+        distractors:
+          - Basta doon na lang
+          - Bahala ka na
+          - Hindi ko alam kung saan
+      - type: translate
+        prompt_tl: Kita tayo sa Sabado, huwag kang male-late.
+        answer_en: See you Saturday, don't be late.
+        extra_words:
+          - yesterday
+          - early
+          - never
+      - audio: tara_sa_sabado_gala_tayo
+        audio_text: Tara, sa Sabado, gala tayo.
+        type: choice
+        prompt: Someone texts 'Tara, sa Sabado, gala tayo.' What are they doing?
+        answer: Inviting you out on Saturday
+        distractors:
+          - Cancelling Saturday
+          - Asking for a ride
+          - Saying they're busy
+      - type: translate
+        prompt_en: Sounds good, what time?
+        answer_tl: Sige, ayos yan, anong oras?
+        extra_words:
+          - saan
+          - bukas
+          - hindi
+      - type: match
+        pairs:
+          - tl: gala
+            en: to go out and roam
+          - tl: ayos yan
+            en: sounds good
+          - tl: sabihan mo ako
+            en: let me know
+          - tl: kumpirmahin
+            en: to confirm
+      - type: translate
+        prompt_tl: Sabihan mo ako kung matutuloy.
+        answer_en: Let me know if it's pushing through.
+        extra_words:
+          - cancelled
+          - tomorrow
+          - never
+      - type: fill_blank
+        sentence: ___ ko na lang bukas kung tuloy tayo.
+        translation: I'll confirm tomorrow whether we're on.
+        answer: Kukumpirmahin
+        options:
+          - Kukumpirmahin
+          - Kakanselahin
+          - Kalilimutan
+      - audio: sabihan_mo_ako_kung_matutuloy
+        type: listen
+        answer_tl: Sabihan mo ako kung matutuloy
+        extra_words:
+          - gala
+          - kumpirmahin

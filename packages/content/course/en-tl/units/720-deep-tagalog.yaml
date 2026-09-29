@@ -1,0 +1,279 @@
+id: deep-tagalog
+title: Deep Tagalog
+section: mastery
+description: >-
+  Recognise "malalim na Tagalog" — the native vocabulary behind everyday words.
+tip: >-
+  "Malalim na Tagalog" means the native word where a borrowed one is normal:
+  "guniguni" for imagination, "dalumat" for concept, "pangungusap" for
+  sentence. Some are alive in writing ("sanaysay", "talakayan"), some survive
+  only in poetry ("dalamhati"), and a few are jokes invented to mock the
+  project ("salumpuwit" for chair). Use the living ones and enjoy the rest.
+lessons:
+  - id: deep-tagalog-1
+    title: Native and borrowed pairs
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: guniguni, en: imagination }
+          - { tl: dalumat, en: concept }
+          - { tl: sanaysay, en: essay }
+          - { tl: talakayan, en: discussion }
+      - type: choice
+        prompt: "'Guniguni' is the deep Tagalog for..."
+        answer: Imagination
+        distractors: ["Memory", "Argument", "Silence"]
+        audio: guniguni
+        audio_text: guniguni
+      - type: translate
+        prompt_tl: Guniguni mo lang iyon, walang nangyari kagabi.
+        answer_en: That was only your imagination, nothing happened last night.
+        accept: ["It was just in your head", "nothing happened last night"]
+        extra_words: ["real", "cheap", "sang", "tomorrow"]
+        audio: guniguni_mo_lang_iyon
+      - type: fill_blank
+        sentence: "Ginamit niya ang salitang ___ sa halip na concept."
+        translation: "He used the word \"dalumat\" instead of \"concept\"."
+        answer: dalumat
+        options: ["dalumat", "damit", "daanan"]
+      - type: translate
+        prompt_en: We use "talakayan" instead of "discussion" in academic writing.
+        answer_tl: Ginagamit namin ang talakayan sa halip na discussion sa akademikong sulatin.
+        extra_words: ["kanta", "bukas", "hindi"]
+      - type: listen
+        audio: guniguni
+        answer_tl: guniguni
+        extra_words: ["dalumat", "sanaysay", "talakayan"]
+      - type: fill_blank
+        sentence: "Ang ___ ay ang katutubong salita para sa essay."
+        translation: "\"Sanaysay\" is the native word for essay."
+        answer: sanaysay
+        options: ["sanaysay", "sabaw", "sapatos"]
+      - type: choice
+        prompt: "Which deep word is fully alive in ordinary writing today?"
+        answer: sanaysay
+        distractors: ["salumpuwit", "salipawpaw", "salumbahay"]
+        hint: The other three are jokes or failed coinages.
+  - id: deep-tagalog-2
+    title: Feelings with no English match
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Tampo' is best described as..."
+        answer: A quiet withdrawal after being hurt by someone close
+        distractors: ["Loud anger", "Physical pain", "Envy of a stranger"]
+        audio: tampo
+        audio_text: tampo
+        hint: You feel "tampo" only toward someone whose affection you expect.
+      - type: match
+        pairs:
+          - { tl: tampo, en: hurt withdrawal }
+          - { tl: gigil, en: overwhelming tender aggression }
+          - { tl: kilig, en: romantic thrill }
+          - { tl: lambing, en: affectionate coaxing }
+      - type: translate
+        prompt_tl: Nagtatampo siya kaya hindi siya sumasagot sa mga tawag ko.
+        answer_en: She is sulking so she is not answering my calls.
+        accept: ["He is in a huff so he does not answer my calls"]
+        extra_words: ["happy", "cheap", "sang", "tomorrow"]
+        audio: nagtatampo_siya
+      - type: fill_blank
+        sentence: "Nakaka-___ ang pisngi ng sanggol, gusto kong kurutin."
+        translation: "The baby's cheeks give me gigil, I want to pinch them."
+        answer: gigil
+        options: ["gigil", "galit", "gutom"]
+      - type: translate
+        prompt_en: That scene in the film gave me kilig.
+        answer_tl: Kinilig ako sa eksenang iyon sa pelikula.
+        extra_words: ["nainis", "bukas", "wala"]
+      - type: listen
+        audio: tampo
+        answer_tl: tampo
+        extra_words: ["gigil", "kilig", "lambing"]
+      - type: fill_blank
+        sentence: "___ niya ang tatay niya para pumayag sa lakad."
+        translation: "She coaxed her father affectionately so he would allow the outing."
+        answer: Nilambing
+        options: ["Nilambing", "Nilinis", "Niluto"]
+      - type: choice
+        prompt: "Why is 'tampo' badly served by the word 'sulking'?"
+        answer: Tampo expects the other person to notice and come closer
+        distractors: ["Tampo is louder", "Tampo is only for children", "Tampo means anger"]
+  - id: deep-tagalog-3
+    title: Old words in poetry
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: dalamhati, en: deep grief }
+          - { tl: pighati, en: sorrow }
+          - { tl: ligaya, en: joy }
+          - { tl: pag-ibig, en: love }
+      - type: choice
+        prompt: "'Dalamhati' differs from 'lungkot' how?"
+        answer: It names a heavy, literary grief
+        distractors: ["It means mild boredom", "It is a modern coinage", "It is a verb"]
+        audio: dalamhati
+        audio_text: dalamhati
+      - type: translate
+        prompt_tl: Puno ng dalamhati ang tahanan matapos ang libing.
+        answer_en: The home was full of grief after the funeral.
+        accept: ["The house was filled with sorrow after the burial"]
+        extra_words: ["laughter", "cheap", "sang", "tomorrow"]
+        audio: puno_ng_dalamhati_ang_tahanan
+      - type: fill_blank
+        sentence: "Ang ___ ay hindi lamang damdamin kundi pasya rin."
+        translation: "Love is not only a feeling but also a decision."
+        answer: pag-ibig
+        options: ["pag-ibig", "pagkain", "paglalakad"]
+        grading: { hyphens: true }
+      - type: translate
+        prompt_en: Joy and sorrow live in the same house.
+        answer_tl: Magkasama sa iisang bahay ang ligaya at ang pighati.
+        extra_words: ["malayo", "bukas", "hindi"]
+      - type: listen
+        audio: dalamhati
+        answer_tl: dalamhati
+        extra_words: ["pighati", "ligaya", "pag-ibig"]
+      - type: fill_blank
+        sentence: "Sa tula, mas madalas ang ___ kaysa sa saya."
+        translation: "In poetry, \"ligaya\" appears more often than \"saya\"."
+        answer: ligaya
+        options: ["ligaya", "lamesa", "lupa"]
+      - type: choice
+        prompt: "Saying 'Nasa dalamhati ako' about a delayed bus is..."
+        answer: Comically overblown
+        distractors: ["Perfectly ordinary", "Grammatically wrong", "Impolite"]
+  - id: deep-tagalog-4
+    title: The coinage project
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Salumpuwit' is best described as..."
+        answer: A jocular coinage for chair, rarely used seriously
+        distractors: ["The standard word for chair", "An old Tagalog word", "A Spanish loan"]
+        audio: salumpuwit
+        audio_text: salumpuwit
+        hint: The ordinary words are "upuan" and "silya".
+      - type: match
+        pairs:
+          - { tl: upuan, en: seat (normal native word) }
+          - { tl: silya, en: "chair (borrowed, everyday)" }
+          - { tl: salumpuwit, en: chair (jocular coinage) }
+          - { tl: salipawpaw, en: airplane (failed coinage) }
+      - type: translate
+        prompt_tl: Walang gumagamit ng salipawpaw, eroplano ang sinasabi ng lahat.
+        answer_en: Nobody uses "salipawpaw", everyone says "eroplano".
+        accept: ["No one uses salipawpaw", "everybody says eroplano"]
+        extra_words: ["always", "cheap", "sang", "tomorrow"]
+        audio: walang_gumagamit_ng_salipawpaw
+      - type: fill_blank
+        sentence: "Umupo ka sa ___ sa tabi ng bintana."
+        translation: "Sit on the chair beside the window."
+        answer: upuan
+        options: ["upuan", "ulam", "ulan"]
+      - type: translate
+        prompt_en: Some coined words survived and some became jokes.
+        answer_tl: May mga likhang salita na nanatili at may naging biro na lamang.
+        extra_words: ["lahat", "kahapon", "hindi"]
+      - type: listen
+        audio: salumpuwit
+        answer_tl: salumpuwit
+        extra_words: ["upuan", "silya", "eroplano"]
+      - type: fill_blank
+        sentence: "Nanatili ang salitang ___ dahil ginamit ito sa paaralan."
+        translation: "The word \"guro\" survived because it was used in schools."
+        answer: guro
+        options: ["guro", "gulay", "gabi"]
+      - type: choice
+        prompt: "Why did some coinages fail?"
+        answer: Speakers never needed them; the borrowed word already worked
+        distractors: ["They were banned", "They were too short", "They came from English"]
+  - id: deep-tagalog-5
+    title: Reading old text
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: nawa, en: may it be }
+          - { tl: kundi, en: but rather }
+          - { tl: bagkus, en: on the contrary }
+          - { tl: datapwat, en: however (archaic) }
+      - type: choice
+        prompt: "'Bagkus' signals..."
+        answer: A correction of what was just said
+        distractors: ["An addition", "A conclusion", "A question"]
+        audio: bagkus
+        audio_text: bagkus
+      - type: translate
+        prompt_tl: Hindi siya nagalit, bagkus ay ngumiti pa.
+        answer_en: He did not get angry, on the contrary he even smiled.
+        accept: ["She was not angry", "instead she even smiled"]
+        extra_words: ["shouted", "cheap", "sang", "tomorrow"]
+        audio: hindi_siya_nagalit_bagkus
+      - type: fill_blank
+        sentence: "Hindi tayo kaaway ___ magkapatid."
+        translation: "We are not enemies but rather siblings."
+        answer: kundi
+        options: ["kundi", "dahil", "kahit"]
+      - type: translate
+        prompt_en: However, the plan was never carried out.
+        answer_tl: Datapwat hindi naisagawa ang balak.
+        extra_words: ["natapos", "bukas", "wala"]
+      - type: listen
+        audio: bagkus
+        answer_tl: bagkus
+        extra_words: ["kundi", "datapwat", "nawa"]
+      - type: fill_blank
+        sentence: "___ ay hindi na ginagamit sa pang-araw-araw na usapan."
+        translation: "\"Datapwat\" is no longer used in everyday conversation."
+        answer: Datapwat
+        options: ["Datapwat", "Pero", "Kasi"]
+      - type: choice
+        prompt: "You meet 'datapwat' in a 1930s novel. What do you do?"
+        answer: Read it as "however" and keep going
+        distractors: ["Assume a typo", "Skip the sentence", "Look for a Spanish root"]
+  - id: deep-tagalog-6
+    title: Knowing when to go deep
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "Where does deep Tagalog belong most naturally?"
+        answer: Sa tula, talumpati, at akademikong sulatin
+        distractors: ["Sa text message sa barkada", "Sa pagbili ng gulay", "Sa pakikipag-usap sa driver"]
+      - type: match
+        pairs:
+          - { tl: bagay sa pagkakataon, en: fits the occasion }
+          - { tl: pagpapasikat, en: showing off }
+          - { tl: nakakalito, en: confusing }
+          - { tl: malinaw, en: clear }
+      - type: translate
+        prompt_en: Deep words become showing off when nobody understands them.
+        answer_tl: Nagiging pagpapasikat ang malalalim na salita kapag walang nakakaintindi.
+        extra_words: ["malinaw", "kahapon", "hindi"]
+      - type: fill_blank
+        sentence: "___ ang sulatin niya kaya inulit-ulit kong basahin."
+        translation: "His writing was confusing so I had to read it again and again."
+        answer: Nakakalito
+        options: ["Nakakalito", "Nakakatawa", "Nakakabusog"]
+      - type: translate
+        prompt_tl: Ang layunin ay maintindihan ka, hindi ang mangibabaw sa kausap.
+        answer_en: The goal is to be understood, not to tower over your listener.
+        accept: ["The aim is to be understood", "not to outdo the person you speak to"]
+        extra_words: ["confuse", "cheap", "sang", "tomorrow"]
+        audio: ang_layunin_ay_maintindihan_ka_hindi_ang_mangibabaw
+      - type: listen
+        audio: ang_layunin_ay_maintindihan_ka
+        answer_tl: Ang layunin ay maintindihan ka
+        extra_words: ["malinaw", "nakakalito", "pagpapasikat"]
+      - type: fill_blank
+        sentence: "Piliin ang salitang ___ sa pagkakataon, hindi ang pinakamalalim."
+        translation: "Choose the word that fits the occasion, not the deepest one."
+        answer: bagay
+        options: ["bagay", "mahal", "mahaba"]
+      - type: choice
+        prompt: "A learner uses 'dalumat' at a market stall. The effect?"
+        answer: Friendly confusion, then laughter
+        distractors: ["Instant respect", "Offence", "A lower price"]
+        hint: Register is a form of courtesy; matching it is the skill, not depth alone.

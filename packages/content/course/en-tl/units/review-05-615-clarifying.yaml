@@ -1,0 +1,443 @@
+# Generated from 615-clarifying.yaml. Review pass 5 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: clarifying-review-05
+title: Clarifying - Review 5
+section: fluency
+description: "Review clarifying. Recommended interval: two weeks later."
+tip: Answer from memory before using choices or hints. This production pass changes the exercise order between
+  reviews.
+lessons:
+  - id: clarifying-5-review-05
+    title: Pagkumpirma ng detalye - Production
+    xp: 10
+    exercises:
+      - audio: kumpirmahin_ko_lang_para_sigurado
+        audio_text: Kumpirmahin ko lang para sigurado — alas-tres, sa lobby, tama po?
+        type: choice
+        prompt: Which line confirms details without sounding suspicious?
+        answer: Kumpirmahin ko lang para sigurado — alas-tres, sa lobby, tama po?
+        distractors:
+          - Sigurado ka ba diyan?
+          - Baka nagsisinungaling ka.
+          - Ulitin mo, hindi kita pinaniniwalaan.
+      - audio: isulat_ko_muna_ang_address
+        type: translate
+        prompt_tl: Isulat ko muna ang address, madalas kasi akong makalimot ng numero.
+        answer_en: Let me write the address down, I often forget numbers.
+        accept:
+          - I'll write the address down first, I tend to forget numbers
+        extra_words:
+          - remember
+          - cheaper
+          - louder
+      - type: fill_blank
+        sentence: ___ ko lang po, Huwebes po ang pulong, hindi Miyerkules?
+        translation: Let me just confirm, the meeting is Thursday, not Wednesday?
+        answer: Kumpirmahin
+        options:
+          - Kumpirmahin
+          - Kalimutan
+          - Kanselahin
+      - type: translate
+        prompt_en: Just to be sure, please send it by message too.
+        answer_tl: Para sigurado, pakipadala rin po sa mensahe.
+        extra_words:
+          - huwag
+          - bukas
+          - malayo
+      - audio: kumpirmahin_ko_lang_ang_oras
+        type: listen
+        answer_tl: Kumpirmahin ko lang ang oras
+        extra_words:
+          - sigurado
+          - isulat
+      - audio: ulitin_ang_detalye_bilang_tanong
+        audio_text: Ulitin ang detalye bilang tanong.
+        type: choice
+        prompt: Why repeat details back as a question?
+        answer: it lets the other person correct you immediately
+        distractors:
+          - it shows you doubt them
+          - it ends the call faster
+          - it is required in business
+      - audio: tama_po_ba_ang_pagkakasulat_ko_ng_pangalan_ninyo
+        type: fill_blank
+        sentence: Tama po ba ang ___ ko ng pangalan ninyo?
+        translation: Did I write your name correctly?
+        answer: pagkakasulat
+        options:
+          - pagkakasulat
+          - pagkakatulog
+          - pagkakakain
+      - type: match
+        pairs:
+          - tl: kumpirmahin ko lang
+            en: let me just confirm
+          - tl: para sigurado
+            en: just to be sure
+          - tl: isulat ko muna
+            en: let me write it down
+          - tl: tama ba ang pagkakasulat ko
+            en: did I write it correctly
+  - id: clarifying-6-review-05
+    title: Nawawalang detalye - Production
+    xp: 10
+    exercises:
+      - audio: malinaw_na_sa_akin_ang_proseso
+        type: translate
+        prompt_tl: Malinaw na sa akin ang proseso, isang bagay na lang ang hindi ko alam.
+        answer_en: The process is clear to me now, there's just one thing I still don't know.
+        accept:
+          - I understand the process now, only one thing is still unclear
+        extra_words:
+          - everything
+          - cheaper
+          - tomorrow
+      - type: fill_blank
+        sentence: Ang ___ lang po ay ang petsa ng pagpasa.
+        translation: The only thing missing is the submission date.
+        answer: kulang
+        options:
+          - kulang
+          - sobra
+          - tapos
+      - type: translate
+        prompt_en: Where do I submit this, online or at the office?
+        answer_tl: Saan ko po ito ipapasa, online o sa opisina?
+        extra_words:
+          - kailan
+          - bukas
+          - malayo
+      - audio: isang_bagay_na_lang_po_ang_kulang
+        type: listen
+        answer_tl: Isang bagay na lang po ang kulang
+        extra_words:
+          - malinaw
+          - ipapasa
+      - audio: sabihin_muna_ang_naintindihan
+        audio_text: Sabihin muna ang naintindihan.
+        type: choice
+        prompt: Why start with what you already understood?
+        answer: it narrows the question to the one gap
+        distractors:
+          - it flatters the speaker
+          - it hides your confusion
+          - it makes the reply longer
+      - audio: malinaw_na_po_sa_akin_ang_unang_tatlong_hakbang
+        type: fill_blank
+        sentence: ___ na po sa akin ang unang tatlong hakbang.
+        translation: The first three steps are clear to me now.
+        answer: Malinaw
+        options:
+          - Malinaw
+          - Malabo
+          - Mahirap
+      - audio: malinaw_po_ang_una_at_pangalawa
+        audio_text: Malinaw po ang una at pangalawa — ang kulang lang po ay kung saan ito ipapasa.
+        type: choice
+        prompt: Instructions arrived incomplete. Which reply gets the missing piece?
+        answer: Malinaw po ang una at pangalawa — ang kulang lang po ay kung saan ito ipapasa.
+        distractors:
+          - Hindi ko po naintindihan lahat.
+          - Gulo po ng instruction ninyo.
+          - Hindi ko na po gagawin.
+      - type: match
+        pairs:
+          - tl: ang kulang lang
+            en: the only thing missing
+          - tl: malinaw na sa akin
+            en: that part is clear to me
+          - tl: isang bagay lang
+            en: just one thing
+          - tl: saan ito ipapasa
+            en: where do I submit this
+  - id: clarifying-1-review-05
+    title: Pakiulit po - Production
+    xp: 10
+    exercises:
+      - audio: pakiulit_po_hindi_ko_narinig
+        type: listen
+        answer_tl: Pakiulit po, hindi ko narinig
+        accept:
+          - Pakiulit po hindi ko narinig
+        extra_words:
+          - pabagal
+          - linya
+      - audio: pakiulit_at_paki_bigay
+        audio_text: pakiulit at pakibigay
+        type: choice
+        prompt: What does the prefix 'paki-' add to a verb?
+        answer: it turns it into a polite request
+        distractors:
+          - it makes it past tense
+          - it makes it a negative
+          - it makes it plural
+      - audio: ano_po_ulit_iyon_hindi_ko_nasundan
+        type: fill_blank
+        sentence: Ano po ___ iyon, hindi ko po nasundan.
+        translation: What was that again, I couldn't follow it.
+        answer: ulit
+        options:
+          - ulit
+          - uwi
+          - upo
+      - type: match
+        pairs:
+          - tl: pakiulit po
+            en: please repeat that
+          - tl: ano po ulit iyon
+            en: what was that again
+          - tl: hindi ko po masyadong narinig
+            en: I didn't quite hear it
+          - tl: pabagal po nang kaunti
+            en: please slow down a little
+      - audio: pasensiya_na_po_hindi_ko_po_masyadong_narinig
+        audio_text: Pasensiya na po, hindi ko po masyadong narinig — pakiulit po.
+        type: choice
+        prompt: Which is the politest way to ask someone to repeat themselves?
+        answer: Pasensiya na po, hindi ko po masyadong narinig — pakiulit po.
+        distractors:
+          - Ano daw?
+          - Ulitin mo.
+          - Hindi kita naintindihan, ang bilis mo kasi.
+      - audio: pabagal_po_nang_kaunti
+        type: translate
+        prompt_tl: Pabagal po nang kaunti, nahihirapan pa akong sumabay sa Tagalog.
+        answer_en: A little slower, please, I still have trouble keeping up in Tagalog.
+        accept:
+          - Please slow down a little, I still struggle to follow Tagalog
+        extra_words:
+          - faster
+          - tomorrow
+          - cheaper
+      - type: fill_blank
+        sentence: ___ po iyon, hindi ko po nakuha ang huling bahagi.
+        translation: Please repeat that, I didn't catch the last part.
+        answer: Pakiulit
+        options:
+          - Pakiulit
+          - Pakikain
+          - Pakisara
+      - type: translate
+        prompt_en: What was that again? The line cut out for a second.
+        answer_tl: Ano po ulit iyon? Naputol po ang linya sandali.
+        extra_words:
+          - malinaw
+          - bukas
+          - malayo
+  - id: clarifying-2-review-05
+    title: Ibig mong sabihin - Production
+    xp: 10
+    exercises:
+      - audio: ganoon_ba
+        audio_text: Ganoon ba?
+        type: choice
+        prompt: "'Ganoon ba?' in the middle of an explanation means..."
+        answer: is that how it is? — a mild check
+        distractors:
+          - that's completely wrong
+          - I already knew that
+          - please stop talking
+      - audio: tama_ba_ako_na_sa_lunes_pa_ang_bayad
+        type: fill_blank
+        sentence: ___ ba ako na sa lunes pa ang bayad?
+        translation: Am I right that the payment isn't until Monday?
+        answer: Tama
+        options:
+          - Tama
+          - Mali
+          - Sigurado
+      - audio: ibig_mong_sabihin_sa_martes_na_ang_deadline
+        audio_text: Ibig mong sabihin, sa Martes na ang deadline, hindi sa Lunes?
+        type: choice
+        prompt: Which line checks your understanding without sounding like a challenge?
+        answer: Ibig mong sabihin, sa Martes na ang deadline, hindi sa Lunes?
+        distractors:
+          - Mali ka ba o ako?
+          - Bakit ang gulo mo magsalita?
+          - Hindi ko na iintindihin iyan.
+      - type: match
+        pairs:
+          - tl: ibig mong sabihin
+            en: you mean to say
+          - tl: kung tama ang pagkakaintindi ko
+            en: if I understood correctly
+          - tl: ganoon ba
+            en: is that so
+          - tl: tama ba ako
+            en: am I right
+      - type: translate
+        prompt_en: If I understood correctly, we're paying half now and half in June.
+        answer_tl: Kung tama ang pagkakaintindi ko, kalahati ngayon at kalahati sa Hunyo ang bayad.
+        extra_words:
+          - lahat
+          - bukas
+          - malayo
+      - type: fill_blank
+        sentence: ___ mong sabihin, hindi na tayo tutuloy sa Sabado?
+        translation: You mean to say we're no longer pushing through on Saturday?
+        answer: Ibig
+        options:
+          - Ibig
+          - Alam
+          - Gusto
+      - audio: tama_ba_ako_na_ikaw_ang_magaasikaso_ng_permit
+        type: translate
+        prompt_tl: Tama ba ako na ikaw ang mag-aasikaso ng permit, hindi si Marco?
+        answer_en: Am I right that you're handling the permit, not Marco?
+        accept:
+          - Do I have it right that you'll take care of the permit, not Marco?
+        extra_words:
+          - wrong
+          - cheaper
+          - tomorrow
+      - audio: kung_tama_ang_pagkakaintindi_ko
+        type: listen
+        answer_tl: Kung tama ang pagkakaintindi ko
+        extra_words:
+          - sabihin
+          - ganoon
+  - id: clarifying-3-review-05
+    title: Paglilinaw ng sarili - Production
+    xp: 10
+    exercises:
+      - audio: nakuha_mo_ba_o_uulitin_ko
+        type: fill_blank
+        sentence: ___ mo ba, o uulitin ko sa mas simpleng paraan?
+        translation: Did that come across, or shall I say it more simply?
+        answer: Nakuha
+        options:
+          - Nakuha
+          - Nakain
+          - Nabili
+      - type: match
+        pairs:
+          - tl: ang ibig kong sabihin
+            en: what I mean is
+          - tl: mali ang pagkakasabi ko
+            en: I put that badly
+          - tl: sa madaling salita
+            en: to put it simply
+          - tl: nakuha mo ba
+            en: did that come across
+      - audio: mali_ang_pagkakasabi_ko_ang_ibig_kong_sabihin
+        audio_text: Mali ang pagkakasabi ko — ang ibig kong sabihin, hindi ngayon kundi sa susunod na buwan.
+        type: choice
+        prompt: You were misunderstood. Which restart is best?
+        answer: Mali ang pagkakasabi ko — ang ibig kong sabihin, hindi ngayon kundi sa susunod na buwan.
+        distractors:
+          - Hindi ka nakikinig.
+          - Sinabi ko na iyan kanina.
+          - Kalimutan mo na lang.
+      - audio: sa_madaling_salita_hindi_natin_kailangang_bilhin_lahat
+        type: translate
+        prompt_tl: Sa madaling salita, hindi natin kailangang bilhin ang lahat ngayong taon.
+        answer_en: To put it simply, we don't need to buy everything this year.
+        accept:
+          - Simply put, we don't have to buy it all this year
+        extra_words:
+          - must
+          - cheaper
+          - louder
+      - type: fill_blank
+        sentence: Ang ___ kong sabihin, hindi ako galit, nadismaya lang ako.
+        translation: What I mean is, I'm not angry, only disappointed.
+        answer: ibig
+        options:
+          - ibig
+          - alam
+          - gawa
+      - type: translate
+        prompt_en: Did that come across, or should I explain it another way?
+        answer_tl: Nakuha mo ba, o ipapaliwanag ko sa ibang paraan?
+        extra_words:
+          - hindi
+          - bukas
+          - malayo
+      - audio: ang_ibig_kong_sabihin_ay_ganito
+        type: listen
+        answer_tl: Ang ibig kong sabihin ay ganito
+        extra_words:
+          - madaling
+          - nakuha
+      - audio: mali_ang_pagkakasabi_ko
+        audio_text: Mali ang pagkakasabi ko.
+        type: choice
+        prompt: Why say 'mali ang pagkakasabi ko' rather than 'hindi ka nakikinig'?
+        answer: it takes responsibility for the confusion
+        distractors:
+          - it blames the listener politely
+          - it ends the conversation
+          - it asks for a repeat
+  - id: clarifying-4-review-05
+    title: Anong ibig sabihin nito - Production
+    xp: 10
+    exercises:
+      - audio: ano_po_ang_ibig_sabihin_ng_kabuuan
+        audio_text: Ano po ang ibig sabihin ng kabuuan?
+        type: choice
+        prompt: You hit an unfamiliar word. Which question asks for its meaning?
+        answer: Ano po ang ibig sabihin ng "kabuuan"?
+        distractors:
+          - Saan po galing ang salitang iyan?
+          - Sino po ang nagsabi niyan?
+          - Kailan po iyan nangyari?
+      - type: match
+        pairs:
+          - tl: anong ibig sabihin
+            en: what does it mean
+          - tl: paano ba iyon binabaybay
+            en: how is that spelled
+          - tl: may halimbawa ba kayo
+            en: do you have an example
+          - tl: sa Tagalog po, paano
+            en: in Tagalog, how do you say it
+      - type: translate
+        prompt_en: Do you have an example? It would help me a lot.
+        answer_tl: May halimbawa ba kayo? Malaking tulong po iyon sa akin.
+        extra_words:
+          - wala
+          - bukas
+          - malayo
+      - type: fill_blank
+        sentence: Paano po ba ___ ang salitang iyon?
+        translation: How is that word spelled?
+        answer: binabaybay
+        options:
+          - binabaybay
+          - kinakain
+          - tinatapon
+      - audio: ano_po_sa_tagalog_ang_salitang_deadline
+        type: translate
+        prompt_tl: Ano po sa Tagalog ang salitang deadline, o wala pong katumbas?
+        answer_en: What's the Tagalog for the word deadline, or is there no equivalent?
+        accept:
+          - How do you say deadline in Tagalog, or is there no equivalent?
+        extra_words:
+          - never
+          - cheaper
+          - tomorrow
+      - audio: ano_po_ang_ibig_sabihin_niyan
+        type: listen
+        answer_tl: Ano po ang ibig sabihin niyan
+        extra_words:
+          - halimbawa
+          - binabaybay
+      - audio: humingi_ng_halimbawa
+        audio_text: Humingi ng halimbawa.
+        type: choice
+        prompt: Asking for 'halimbawa' is useful because...
+        answer: an example shows how the word is actually used
+        distractors:
+          - it changes the topic
+          - it avoids the question
+          - it makes the speaker slow down
+      - audio: may_halimbawa_po_ba_kayo
+        type: fill_blank
+        sentence: May ___ po ba kayo para mas maintindihan ko?
+        translation: Do you have an example so I can understand better?
+        answer: halimbawa
+        options:
+          - halimbawa
+          - hapunan
+          - hagdan

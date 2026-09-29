@@ -1,0 +1,419 @@
+# Generated from 013-introductions-names.yaml. Review pass 9 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: introductions-names-review-09
+title: Introducing yourself - Review 9
+section: foundations
+description: "Review introducing yourself. Recommended interval: at the mastery checkpoint."
+tip: Answer from memory before using choices or hints. This mastery check pass changes the exercise order
+  between reviews.
+lessons:
+  - id: introductions-names-2-review-09
+    title: Taga-saan ka? - Mastery check
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Taga-Maynila ako.
+        answer_en: I am from Manila.
+        extra_words:
+          - Cebu
+          - you
+          - going
+      - type: fill_blank
+        sentence: Taga-___ ka ba?
+        translation: Are you from Cebu?
+        answer: Cebu
+        options:
+          - Cebu
+          - ako
+          - mo
+      - audio: taga_saan_ka
+        type: listen
+        answer_tl: Taga-saan ka
+        extra_words:
+          - ako
+          - pangalan
+      - audio: pilipino_ako
+        audio_text: Pilipino ako.
+        type: choice
+        prompt: How do you say 'I am Filipino'?
+        answer: Pilipino ako
+        distractors:
+          - Ako si Pilipino
+          - Pilipino ka
+          - Taga-Pilipino ako
+      - type: translate
+        prompt_en: I am from America.
+        answer_tl: Taga-Amerika ako.
+        extra_words:
+          - Maynila
+          - ikaw
+          - pangalan
+      - type: translate
+        prompt_tl: Amerikano siya.
+        answer_en: He is American.
+        accept:
+          - She is American
+        extra_words:
+          - Filipino
+          - from
+          - we
+      - audio: taga_saan_ka
+        audio_text: Taga-saan ka?
+        type: choice
+        prompt: "'Taga-saan ka?' means..."
+        answer: Where are you from?
+        distractors:
+          - What is your name?
+          - Where are you going?
+          - How old are you?
+      - type: match
+        pairs:
+          - tl: taga-saan
+            en: where from
+          - tl: Maynila
+            en: Manila
+          - tl: Pilipino
+            en: Filipino
+          - tl: Amerikano
+            en: American
+  - id: introductions-names-1-review-09
+    title: Ako si... - Mastery check
+    xp: 10
+    exercises:
+      - audio: ano_ang_pangalan_mo
+        audio_text: Ano ang pangalan mo?
+        type: choice
+        prompt: "'Ano ang pangalan mo?' means..."
+        answer: What is your name?
+        distractors:
+          - Where are you from?
+          - How are you?
+          - Who is he?
+      - type: translate
+        prompt_tl: Ako si Ana.
+        answer_en: I am Ana.
+        extra_words:
+          - you
+          - name
+          - friend
+      - type: fill_blank
+        sentence: ___ si Marco.
+        translation: I am Marco.
+        answer: Ako
+        options:
+          - Ako
+          - Ikaw
+          - Siya
+      - audio: ano_ang_pangalan_mo
+        type: listen
+        answer_tl: Ano ang pangalan mo
+        extra_words:
+          - siya
+          - saan
+      - audio: ako_si_lisa
+        audio_text: Ako si Lisa.
+        type: choice
+        prompt: How do you say 'My name is Lisa'?
+        answer: Ako si Lisa
+        distractors:
+          - Ikaw si Lisa
+          - Siya si Lisa
+          - Si Lisa ka
+      - type: translate
+        prompt_en: What is your name?
+        answer_tl: Ano ang pangalan mo?
+        extra_words:
+          - saan
+          - siya
+          - kumusta
+      - type: translate
+        prompt_tl: Ang pangalan ko ay Ben.
+        answer_en: My name is Ben.
+        extra_words:
+          - your
+          - his
+          - friend
+      - type: match
+        pairs:
+          - tl: pangalan
+            en: name
+          - tl: ako
+            en: I
+          - tl: ikaw
+            en: you
+          - tl: ano
+            en: what
+  - id: introductions-names-6-review-09
+    title: A first conversation - Mastery check
+    xp: 10
+    exercises:
+      - audio: salamat_po_paalam
+        audio_text: Salamat po, paalam.
+        type: choice
+        prompt: How do you end a first meeting politely?
+        answer: Salamat po, paalam
+        distractors:
+          - Ano po ang pangalan ninyo?
+          - Taga-saan po kayo?
+          - Ilang taon na po kayo?
+      - type: translate
+        prompt_tl: Sige, magkita tayo bukas.
+        answer_en: Okay, see you tomorrow.
+        accept:
+          - Sure, see you tomorrow
+        extra_words:
+          - today
+          - friend
+          - name
+      - audio: mabuti_naman_ikaw
+        audio_text: Mabuti naman, ikaw?
+        type: choice
+        prompt: Someone says 'Kumusta ka?'. What is a natural reply?
+        answer: Mabuti naman, ikaw?
+        distractors:
+          - Taga-Maynila ako
+          - Ano ang pangalan mo?
+          - Ilang taon ka na?
+      - type: match
+        pairs:
+          - tl: kumusta
+            en: how are you
+          - tl: mabuti
+            en: fine
+          - tl: naman
+            en: too
+          - tl: paalam
+            en: goodbye
+      - type: translate
+        prompt_tl: Ako si Ben, taga-Davao.
+        answer_en: I am Ben, from Davao.
+        extra_words:
+          - name
+          - friend
+          - twenty
+      - type: fill_blank
+        sentence: Ikinagagalak kong ___ ka.
+        translation: Nice to meet you.
+        answer: makilala
+        options:
+          - makilala
+          - kumain
+          - pumunta
+      - audio: ikinagagalak_kong_makilala_ka
+        type: listen
+        answer_tl: Ikinagagalak kong makilala ka
+        extra_words:
+          - salamat
+          - siya
+      - type: translate
+        prompt_en: Nice to meet you too.
+        answer_tl: Ikinagagalak din kitang makilala.
+        extra_words:
+          - ako
+          - siya
+          - pangalan
+  - id: introductions-names-5-review-09
+    title: Putting it together - Mastery check
+    xp: 10
+    exercises:
+      - audio: sino_ang_kasama_mo
+        audio_text: Sino ang kasama mo?
+        type: choice
+        prompt: "'Sino ang kasama mo?' means..."
+        answer: Who is with you?
+        distractors:
+          - Where are you going?
+          - What are you eating?
+          - How old is he?
+      - type: translate
+        prompt_en: I am from Manila and I am a student.
+        answer_tl: Taga-Maynila ako at estudyante ako.
+        extra_words:
+          - guro
+          - Cebu
+          - siya
+      - type: translate
+        prompt_tl: Hindi ako taga-rito.
+        answer_en: I am not from here.
+        extra_words:
+          - there
+          - you
+          - friend
+      - type: match
+        pairs:
+          - tl: ano
+            en: what
+          - tl: sino
+            en: who
+          - tl: saan
+            en: where
+          - tl: ilan
+            en: how many
+      - audio: ano_ang_pangalan_mo
+        audio_text: Ano ang pangalan mo?
+        type: choice
+        prompt: Which question asks for a person's name?
+        answer: Ano ang pangalan mo?
+        distractors:
+          - Ilang taon ka na?
+          - Taga-saan ka?
+          - Kumusta ka?
+      - type: translate
+        prompt_tl: Kaibigan ko si Marco.
+        answer_en: Marco is my friend.
+        extra_words:
+          - brother
+          - name
+          - from
+      - type: fill_blank
+        sentence: ___ si Ana? Kaibigan ko siya.
+        translation: Who is Ana? She is my friend.
+        answer: Sino
+        options:
+          - Sino
+          - Ano
+          - Ilan
+      - audio: taga_cebu_ako
+        type: listen
+        answer_tl: Taga-Cebu ako
+        extra_words:
+          - Maynila
+          - siya
+  - id: introductions-names-4-review-09
+    title: Age and other people - Mastery check
+    xp: 10
+    exercises:
+      - audio: sino_siya
+        type: listen
+        answer_tl: Sino siya
+        extra_words:
+          - ano
+          - pangalan
+      - audio: siya_si_ana_kaibigan_ko
+        audio_text: Siya si Ana, kaibigan ko.
+        type: choice
+        prompt: How do you introduce a friend beside you?
+        answer: Siya si Ana, kaibigan ko
+        distractors:
+          - Ako si Ana, kaibigan ko
+          - Ikaw si Ana, kaibigan ko
+          - Si Ana ako, kaibigan ko
+      - type: translate
+        prompt_en: He is my friend.
+        answer_tl: Siya ang kaibigan ko.
+        extra_words:
+          - ako
+          - ikaw
+          - pangalan
+      - type: translate
+        prompt_tl: Ano ang pangalan niya?
+        answer_en: What is his name?
+        accept:
+          - What is her name?
+        extra_words:
+          - your
+          - where
+          - friend
+      - type: match
+        pairs:
+          - tl: edad
+            en: age
+          - tl: taon
+            en: year
+          - tl: sino
+            en: who
+          - tl: kaibigan
+            en: friend
+      - audio: ilang_taon_ka_na
+        audio_text: Ilang taon ka na?
+        type: choice
+        prompt: "'Ilang taon ka na?' means..."
+        answer: How old are you?
+        distractors:
+          - What time is it?
+          - How many are you?
+          - Where do you live?
+      - type: translate
+        prompt_tl: Beinte anyos na ako.
+        answer_en: I am twenty years old.
+        accept:
+          - I'm twenty
+        extra_words:
+          - ten
+          - you
+          - name
+      - type: fill_blank
+        sentence: ___ taon ka na?
+        translation: How old are you?
+        answer: Ilang
+        options:
+          - Ilang
+          - Ano
+          - Saan
+  - id: introductions-names-3-review-09
+    title: Polite introductions - Mastery check
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Ako ___ si Ana.
+        translation: I am Ana.
+        answer: po
+        options:
+          - po
+          - ba
+          - na
+      - audio: ikinagagalak_ko_po
+        type: listen
+        answer_tl: Ikinagagalak ko po
+        extra_words:
+          - salamat
+          - kayo
+      - type: choice
+        prompt: "'Ninyo' is the polite form of..."
+        answer: mo
+        distractors:
+          - ko
+          - niya
+          - natin
+      - type: translate
+        prompt_tl: Taga-saan po kayo?
+        answer_en: Where are you from?
+        extra_words:
+          - name
+          - going
+          - who
+      - audio: magandang_umaga_po
+        audio_text: Magandang umaga po.
+        type: choice
+        prompt: Which greeting fits a first meeting at work?
+        answer: Magandang umaga po
+        distractors:
+          - Paalam na po
+          - Salamat po sa pagkain
+          - Ingat ka
+      - type: match
+        pairs:
+          - tl: po
+            en: polite particle
+          - tl: kayo
+            en: you (polite)
+          - tl: ninyo
+            en: your (polite)
+          - tl: makilala
+            en: to meet
+      - audio: ikinagagalak_kong_makilala_ka
+        audio_text: Ikinagagalak kong makilala ka.
+        type: choice
+        prompt: "'Ikinagagalak kong makilala ka' means..."
+        answer: Nice to meet you.
+        distractors:
+          - See you tomorrow.
+          - Thank you very much.
+          - How are you today?
+      - type: translate
+        prompt_en: What is your name? (to an elder)
+        answer_tl: Ano po ang pangalan ninyo?
+        extra_words:
+          - mo
+          - siya
+          - taga

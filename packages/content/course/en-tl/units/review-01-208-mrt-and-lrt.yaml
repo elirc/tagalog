@@ -1,0 +1,409 @@
+# Generated from 208-mrt-and-lrt.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: mrt-and-lrt-review-01
+title: The MRT and LRT - Review 1
+section: out-and-about
+description: "Review the mrt and lrt. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: mrt-and-lrt-1-review-01
+    title: Train words - Recognition
+    xp: 10
+    exercises:
+      - audio: tren
+        audio_text: Tren.
+        type: choice
+        prompt: "'Tren' means..."
+        answer: Train
+        distractors:
+          - Bus
+          - Station
+          - Ticket
+      - audio: mahaba_ang_pila
+        audio_text: Mahaba ang pila.
+        type: choice
+        prompt: "'Mahaba ang pila' means..."
+        answer: The queue is long
+        distractors:
+          - The train is late
+          - The line is closed
+          - The station is far
+      - type: translate
+        prompt_tl: Malapit ang istasyon dito.
+        answer_en: The station is near here.
+        extra_words:
+          - far
+          - train
+          - queue
+      - type: fill_blank
+        sentence: Sumakay tayo ng ___ , mas mabilis.
+        translation: Let us take the train, it is faster.
+        answer: tren
+        options:
+          - tren
+          - bus
+          - taksi
+      - audio: nasaan_ang_istasyon
+        type: listen
+        answer_tl: Nasaan ang istasyon
+        extra_words:
+          - tren
+          - pila
+      - audio: linya
+        audio_text: Linya.
+        type: choice
+        prompt: "'Linya' on a train map means..."
+        answer: Line
+        distractors:
+          - Fare
+          - Exit
+          - Platform
+      - type: translate
+        prompt_en: The train is full.
+        answer_tl: Puno ang tren.
+        extra_words:
+          - bakante
+          - istasyon
+          - pila
+      - type: match
+        pairs:
+          - tl: tren
+            en: train
+          - tl: istasyon
+            en: station
+          - tl: pila
+            en: queue
+          - tl: linya
+            en: line
+  - id: mrt-and-lrt-2-review-01
+    title: The beep card - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: How much is left on my card?
+        answer_tl: Magkano pa ang laman ng card ko?
+        extra_words:
+          - ubos
+          - pila
+          - tren
+      - type: fill_blank
+        sentence: ___ na ang load ko.
+        translation: My load is used up.
+        answer: Ubos
+        options:
+          - Ubos
+          - Marami
+          - Bago
+      - type: translate
+        prompt_tl: Saan po ako bibili ng beep card?
+        answer_en: Where do I buy a beep card?
+        extra_words:
+          - sell
+          - train
+          - station
+      - audio: ubos_na_ang_load_ko
+        type: listen
+        answer_tl: Ubos na ang load ko
+        extra_words:
+          - laman
+          - card
+      - audio: sa_machine_po_kayo_mag_load
+        audio_text: Sa machine po kayo mag-load.
+        type: choice
+        prompt: The guard says 'Sa machine po kayo mag-load.' He means...
+        answer: Load your card at the machine
+        distractors:
+          - Buy a ticket at the window
+          - Queue on the left
+          - Take the next train
+      - type: translate
+        prompt_en: Please load one hundred pesos.
+        answer_tl: Pakilagyan po ng isang daang piso.
+        extra_words:
+          - ubos
+          - card
+          - laman
+      - type: match
+        pairs:
+          - tl: mag-load
+            en: to load credit
+          - tl: laman
+            en: balance
+          - tl: bilhin
+            en: to buy it
+          - tl: ubos
+            en: used up
+      - audio: mag_load_ka_muna
+        audio_text: Mag-load ka muna.
+        type: choice
+        prompt: "'Mag-load ka muna' means..."
+        answer: Load your card first
+        distractors:
+          - Line up first
+          - Get off first
+          - Pay in cash
+  - id: mrt-and-lrt-3-review-01
+    title: Which station - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Nasaan po ang ___ papuntang kalye?
+        translation: Where is the exit to the street?
+        answer: labasan
+        options:
+          - labasan
+          - pasukan
+          - pila
+      - type: translate
+        prompt_en: I will get off at the next station.
+        answer_tl: Bababa ako sa susunod na istasyon.
+        extra_words:
+          - sasakay
+          - dulo
+          - tren
+      - audio: bababa_ako_sa_susunod_na_istasyon
+        type: listen
+        answer_tl: Bababa ako sa susunod na istasyon
+        extra_words:
+          - sasakay
+          - labasan
+      - audio: dulo_na_ito_ng_linya
+        audio_text: Dulo na ito ng linya.
+        type: choice
+        prompt: "'Dulo na ito ng linya' means..."
+        answer: This is the end of the line
+        distractors:
+          - This is the first station
+          - The line is closed
+          - The train is delayed
+      - type: translate
+        prompt_tl: Sa Araneta ang palipat sa LRT.
+        answer_en: The transfer to the LRT is at Araneta.
+        extra_words:
+          - exit
+          - station
+          - queue
+      - type: match
+        pairs:
+          - tl: susunod na istasyon
+            en: next station
+          - tl: dulo
+            en: end of the line
+          - tl: palipat
+            en: transfer point
+          - tl: labasan
+            en: exit
+      - audio: ilang_istasyon_pa
+        audio_text: Ilang istasyon pa?
+        type: choice
+        prompt: "'Ilang istasyon pa?' means..."
+        answer: How many stations more?
+        distractors:
+          - Which station is this?
+          - Where is the exit?
+          - Is this the last train?
+      - type: translate
+        prompt_tl: Tatlong istasyon pa bago ang Cubao.
+        answer_en: Three more stations before Cubao.
+        extra_words:
+          - two
+          - after
+          - exit
+  - id: mrt-and-lrt-4-review-01
+    title: Rush hour - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: May hiwalay na pila para sa babae.
+        answer_en: There is a separate queue for women.
+        extra_words:
+          - men
+          - exit
+          - ticket
+      - audio: ang_dami_ng_tao
+        type: listen
+        answer_tl: Ang dami ng tao
+        extra_words:
+          - konti
+          - tren
+      - type: choice
+        prompt: You cannot squeeze in. You say...
+        answer: Hindi na ako kasya.
+        distractors:
+          - Ubos na ang load ko.
+          - Dulo na ito.
+          - Mahaba ang pila.
+      - type: translate
+        prompt_en: The train arrives every five minutes.
+        answer_tl: Kada limang minuto ang tren.
+        extra_words:
+          - oras
+          - istasyon
+          - mabagal
+      - type: match
+        pairs:
+          - tl: rush hour
+            en: rush hour
+          - tl: dagsa
+            en: crowd
+          - tl: maghintay
+            en: to wait
+          - tl: sumunod
+            en: to follow
+      - audio: ang_dami_ng_tao_sa_rush_hour
+        audio_text: Ang dami ng tao sa rush hour.
+        type: choice
+        prompt: "'Ang dami ng tao sa rush hour' means..."
+        answer: There are so many people at rush hour
+        distractors:
+          - The train is empty at rush hour
+          - Rush hour ends early
+          - The fare rises at rush hour
+      - type: translate
+        prompt_en: Let us wait for the next train.
+        answer_tl: Hintayin na lang natin ang susunod na tren.
+        extra_words:
+          - istasyon
+          - bababa
+          - pila
+      - type: fill_blank
+        sentence: Hindi na ako kasya, ___ na lang ako.
+        translation: I will not fit, I will just wait.
+        answer: maghihintay
+        options:
+          - maghihintay
+          - sasakay
+          - bababa
+  - id: mrt-and-lrt-5-review-01
+    title: Putting it together - Recognition
+    xp: 10
+    exercises:
+      - audio: sarado_ang_istasyon
+        type: listen
+        answer_tl: Sarado ang istasyon
+        extra_words:
+          - bukas
+          - tren
+      - audio: tapat_lang_ng_mall_ang_labasan
+        audio_text: Tapat lang ng mall ang labasan.
+        type: choice
+        prompt: "'Tapat lang ng mall ang labasan' means..."
+        answer: The exit is right across from the mall
+        distractors:
+          - The mall exit is closed
+          - The exit is far from the mall
+          - The mall is inside the station
+      - type: translate
+        prompt_tl: Bawal pumasok na may inumin.
+        answer_en: You are not allowed to enter with a drink.
+        extra_words:
+          - food
+          - exit
+          - ticket
+      - type: match
+        pairs:
+          - tl: bag inspection
+            en: bag check
+          - tl: guwardiya
+            en: guard
+          - tl: hagdan
+            en: stairs
+          - tl: elevator
+            en: elevator
+      - audio: bukas_po_ang_bag
+        audio_text: Bukas po ang bag.
+        type: choice
+        prompt: The guard says 'Bukas po ang bag.' He means...
+        answer: Open your bag
+        distractors:
+          - Leave your bag here
+          - Your bag is too big
+          - The counter is open
+      - type: translate
+        prompt_tl: Sa taas ang platform, akyat kayo sa hagdan.
+        answer_en: The platform is upstairs, take the stairs.
+        extra_words:
+          - downstairs
+          - exit
+          - train
+      - type: fill_blank
+        sentence: Sarado ang ___ , hagdan na lang tayo.
+        translation: The elevator is closed, let us just take the stairs.
+        answer: elevator
+        options:
+          - elevator
+          - labasan
+          - tren
+      - type: translate
+        prompt_en: Which line goes to Taft?
+        answer_tl: Anong linya ang papuntang Taft?
+        extra_words:
+          - istasyon
+          - bababa
+          - dulo
+  - id: mrt-and-lrt-6-review-01
+    title: Asking a stranger - Recognition
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: Someone answers 'Kasunod na po.' It means...
+        answer: It is the very next one
+        distractors:
+          - It is the last one
+          - You passed it already
+          - You need to transfer
+      - type: translate
+        prompt_en: Thank you very much, that helped a lot.
+        answer_tl: Maraming salamat po, malaking tulong iyon.
+        extra_words:
+          - tren
+          - istasyon
+          - wala
+      - type: match
+        pairs:
+          - tl: Ito po ba ang papuntang Ayala?
+            en: Does this go to Ayala?
+          - tl: Opo, tatlong istasyon pa.
+            en: Yes, three more stations.
+          - tl: Saan po ang palipat?
+            en: Where is the transfer?
+          - tl: Maraming salamat po.
+            en: Thank you very much.
+      - audio: ito_po_ba_ang_papuntang_ayala
+        audio_text: Ito po ba ang papuntang Ayala?
+        type: choice
+        prompt: You are unsure this train goes your way. You ask...
+        answer: Ito po ba ang papuntang Ayala?
+        distractors:
+          - Puno po ba ang tren?
+          - Ubos na po ang load?
+          - Mahaba po ba ang pila?
+      - type: translate
+        prompt_en: Excuse me, where do I transfer?
+        answer_tl: Excuse po, saan po ako lilipat?
+        extra_words:
+          - bababa
+          - istasyon
+          - tren
+      - type: fill_blank
+        sentence: ___ po ba ako sa Cubao para sa LRT?
+        translation: Do I get off at Cubao for the LRT?
+        answer: Bababa
+        options:
+          - Bababa
+          - Sasakay
+          - Maghihintay
+      - type: translate
+        prompt_tl: Sabihan mo ako kapag malapit na.
+        answer_en: Tell me when we are close.
+        extra_words:
+          - later
+          - station
+          - exit
+      - audio: saan_po_ako_lilipat
+        type: listen
+        answer_tl: Saan po ako lilipat
+        extra_words:
+          - bababa
+          - istasyon

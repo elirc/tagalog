@@ -1,0 +1,413 @@
+# Generated from 140-comparing-prices.yaml. Review pass 5 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: comparing-prices-review-05
+title: Comparing prices - Review 5
+section: everyday
+description: "Review comparing prices. Recommended interval: two weeks later."
+tip: Answer from memory before using choices or hints. This production pass changes the exercise order between
+  reviews.
+lessons:
+  - id: comparing-prices-5-review-05
+    title: Sales and discounts - Production
+    xp: 15
+    exercises:
+      - type: match
+        pairs:
+          - tl: bawas
+            en: markdown
+          - tl: promo
+            en: promotion
+          - tl: libre
+            en: free
+          - tl: kasama
+            en: included
+      - type: translate
+        prompt_tl: Bente porsiyento ang bawas.
+        answer_en: There's twenty percent off.
+        extra_words:
+          - added
+          - store
+          - buy
+      - type: translate
+        prompt_en: Buy one, get one free.
+        answer_tl: Bumili ng isa, libre ang isa.
+        extra_words:
+          - dalawa
+          - mahal
+          - bukas
+      - type: fill_blank
+        sentence: ___ na ang delivery kapag umabot sa limang daan.
+        translation: Delivery is free when it reaches five hundred.
+        answer: Libre
+        options:
+          - Libre
+          - Mahal
+          - Bawal
+      - audio: hanggang_kailan_po_ang_sale
+        audio_text: Hanggang kailan po ang sale?
+        type: choice
+        prompt: How do you ask until when the sale runs?
+        answer: Hanggang kailan po ang sale
+        distractors:
+          - Magkano po ang sale
+          - Saan po ang sale
+          - Sino po ang may sale
+      - audio: may_promo_pa_po_ba
+        type: listen
+        answer_tl: May promo pa po ba
+        extra_words:
+          - sale
+          - mura
+      - type: translate
+        prompt_tl: Mag-antay ka na lang ng sale bago bumili.
+        answer_en: Just wait for a sale before you buy.
+        extra_words:
+          - never
+          - store
+          - expensive
+      - audio: may_sale_ngayon
+        audio_text: May sale ngayon.
+        type: choice
+        prompt: "'May sale ngayon' means..."
+        answer: There's a sale right now
+        distractors:
+          - The store is closed
+          - Prices went up
+          - There's no stock
+  - id: comparing-prices-6-review-05
+    title: Deciding what to buy - Production
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_en: I'll take the cheaper one for now.
+        answer_tl: Ang mas mura muna ang kukunin ko.
+        extra_words:
+          - mahal
+          - bukas
+          - tindahan
+      - type: fill_blank
+        sentence: Sa huli, ___ pa rin ang mas matibay.
+        translation: In the end, the sturdier one is still worth it.
+        answer: sulit
+        options:
+          - sulit
+          - mahal
+          - sira
+      - type: match
+        pairs:
+          - tl: piliin
+            en: to choose
+          - tl: magtipid
+            en: to save money
+          - tl: magbudget
+            en: to budget
+          - tl: sa huli
+            en: in the end
+      - audio: ito_na_lang_ang_kukunin_ko
+        type: listen
+        answer_tl: Ito na lang ang kukunin ko
+        extra_words:
+          - iyon
+          - mahal
+      - audio: iisipin_ko_muna
+        audio_text: Iisipin ko muna.
+        type: choice
+        prompt: How do you say you'll think about it first?
+        answer: Iisipin ko muna
+        distractors:
+          - Kukunin ko na
+          - Ayaw ko na
+          - Binili ko na
+      - type: translate
+        prompt_tl: Magtipid tayo pero huwag naman masyadong pilit.
+        answer_en: Let's save money, but let's not force it too much.
+        extra_words:
+          - spend
+          - store
+          - price
+      - type: translate
+        prompt_tl: Alin ang mas sulit sa dalawa?
+        answer_en: Which of the two is more worth it?
+        extra_words:
+          - where
+          - three
+          - cheap
+      - audio: kunin_mo_na_ang_mas_matibay
+        audio_text: Sa tingin ko, kunin mo na ang mas matibay.
+        type: choice
+        prompt: A friend says "Sa tingin ko, kunin mo na ang mas matibay." She is...
+        answer: Advising you to pick the sturdier one
+        distractors:
+          - Telling you not to buy
+          - Saying both are the same
+          - Asking you the price
+  - id: comparing-prices-1-review-05
+    title: Cheaper and more expensive - Production
+    xp: 10
+    exercises:
+      - audio: mas_mura_sa_palengke
+        type: listen
+        answer_tl: Mas mura sa palengke
+        extra_words:
+          - mahal
+          - mall
+      - audio: pareho_lang_ang_presyo
+        audio_text: Pareho lang ang presyo.
+        type: choice
+        prompt: "'Pareho lang ang presyo' means..."
+        answer: The price is just the same
+        distractors:
+          - The price went up
+          - The price is lower
+          - There is no price
+      - type: translate
+        prompt_en: Fish is cheaper than meat.
+        answer_tl: Mas mura ang isda kaysa sa karne.
+        extra_words:
+          - gulay
+          - mahal
+          - bigas
+      - type: match
+        pairs:
+          - tl: mas mura
+            en: cheaper
+          - tl: mas mahal
+            en: more expensive
+          - tl: kaysa
+            en: than
+          - tl: pareho
+            en: the same
+      - audio: mas_mura_ito
+        audio_text: Mas mura ito.
+        type: choice
+        prompt: "'Mas mura ito' means..."
+        answer: This one is cheaper
+        distractors:
+          - This one is better
+          - This one is the same
+          - This one is newer
+      - audio: kaysa
+        audio_text: Kaysa.
+        type: choice
+        prompt: "'Kaysa' means..."
+        answer: Than
+        distractors:
+          - Also
+          - Because
+          - Until
+      - type: translate
+        prompt_tl: Mas mahal ang bigas sa mall.
+        answer_en: Rice is more expensive at the mall.
+        extra_words:
+          - cheaper
+          - market
+          - fish
+      - type: fill_blank
+        sentence: ___ mura ang gulay sa palengke.
+        translation: Vegetables are cheaper at the market.
+        answer: Mas
+        options:
+          - Mas
+          - Pinaka
+          - Hindi
+  - id: comparing-prices-2-review-05
+    title: Comparing two shops - Production
+    xp: 10
+    exercises:
+      - audio: mas_mahal_doon
+        type: listen
+        answer_tl: Mas mahal doon
+        extra_words:
+          - mura
+          - dito
+      - type: translate
+        prompt_tl: Konti lang ang pagkakaiba ng presyo.
+        answer_en: The price difference is small.
+        accept:
+          - There's only a small difference in price
+        extra_words:
+          - big
+          - store
+          - buy
+      - type: match
+        pairs:
+          - tl: tindahan
+            en: store
+          - tl: sa kabila
+            en: on the other side
+          - tl: doon
+            en: over there
+          - tl: dito
+            en: here
+      - audio: sa_kabilang_tindahan_mas_mura
+        audio_text: Sa kabilang tindahan mas mura.
+        type: choice
+        prompt: "'Sa kabilang tindahan mas mura' means..."
+        answer: It's cheaper at the store across
+        distractors:
+          - It's sold out at the other store
+          - The other store is closed
+          - Both stores are the same
+      - type: translate
+        prompt_tl: Tingnan muna natin sa kabila.
+        answer_en: Let's check the other one first.
+        extra_words:
+          - buy
+          - later
+          - price
+      - type: translate
+        prompt_en: The price there is twenty pesos higher.
+        answer_tl: Mas mataas doon nang dalawampung piso.
+        extra_words:
+          - mababa
+          - dito
+          - mura
+      - type: fill_blank
+        sentence: Sa ___ ako bumibili kasi mas mura.
+        translation: I buy at the market because it's cheaper.
+        answer: palengke
+        options:
+          - palengke
+          - mall
+          - restawran
+      - type: choice
+        prompt: How do you say you compared three stores?
+        answer: Tinignan ko ang presyo sa tatlong tindahan
+        distractors:
+          - Bumili ako sa tatlong tindahan
+          - Isang tindahan lang ang pinuntahan ko
+          - Wala akong pinuntahan na tindahan
+  - id: comparing-prices-3-review-05
+    title: Quality, not just price - Production
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Piliin mo ang matibay kaysa sa mura.
+        answer_en: Choose the durable one over the cheap one.
+        extra_words:
+          - store
+          - buy
+          - price
+      - type: match
+        pairs:
+          - tl: kalidad
+            en: quality
+          - tl: matibay
+            en: durable
+          - tl: sulit
+            en: worth it
+          - tl: mura pero
+            en: cheap but
+      - audio: sulit_ito
+        audio_text: Sulit ito.
+        type: choice
+        prompt: "'Sulit ito' means..."
+        answer: This is worth the money
+        distractors:
+          - This is a waste
+          - This is broken
+          - This is free
+      - type: translate
+        prompt_tl: Mahal nga pero matibay.
+        answer_en: It is expensive, but it's durable.
+        extra_words:
+          - cheap
+          - broken
+          - small
+      - type: translate
+        prompt_en: It's cheap but it breaks fast.
+        answer_tl: Mura nga pero mabilis masira.
+        extra_words:
+          - matibay
+          - mahal
+          - bago
+      - type: fill_blank
+        sentence: Mas maganda ang ___ ng mas mahal.
+        translation: The quality of the more expensive one is better.
+        answer: kalidad
+        options:
+          - kalidad
+          - presyo
+          - tindahan
+      - audio: hindi_sulit
+        audio_text: Hindi sulit.
+        type: choice
+        prompt: "'Hindi sulit' means..."
+        answer: Not worth it
+        distractors:
+          - Very cheap
+          - Well made
+          - Out of stock
+      - audio: sulit_naman_ang_presyo
+        type: listen
+        answer_tl: Sulit naman ang presyo
+        extra_words:
+          - mahal
+          - tindahan
+  - id: comparing-prices-4-review-05
+    title: The most and the least - Production
+    xp: 15
+    exercises:
+      - type: match
+        pairs:
+          - tl: pinakamura
+            en: cheapest
+          - tl: pinakamahal
+            en: most expensive
+          - tl: pinakamaganda
+            en: nicest
+          - tl: pinakamalapit
+            en: nearest
+      - audio: pinakamura
+        audio_text: Pinakamura.
+        type: choice
+        prompt: "'Pinakamura' means..."
+        answer: The cheapest
+        distractors:
+          - Cheaper
+          - Not cheap
+          - Half price
+      - type: translate
+        prompt_tl: Alin ang pinakamura dito?
+        answer_en: Which is the cheapest here?
+        extra_words:
+          - where
+          - buy
+          - expensive
+      - type: translate
+        prompt_en: This is the most expensive one in the store.
+        answer_tl: Ito ang pinakamahal sa tindahan.
+        extra_words:
+          - mura
+          - bahay
+          - bago
+      - type: fill_blank
+        sentence: ___ ang tindahan sa kanto.
+        translation: The store at the corner is the nearest.
+        answer: Pinakamalapit
+        options:
+          - Pinakamalapit
+          - Pinakamalayo
+          - Pinakamahal
+      - audio: ano_po_ang_pinakamura_ninyo
+        audio_text: Ano po ang pinakamura ninyo?
+        type: choice
+        prompt: How do you ask for the cheapest option?
+        answer: Ano po ang pinakamura ninyo
+        distractors:
+          - Ano po ang pinakamahal ninyo
+          - Saan po kayo nakatira
+          - Bukas po ba kayo
+      - audio: ito_ang_pinakamura
+        type: listen
+        answer_tl: Ito ang pinakamura
+        extra_words:
+          - pinakamahal
+          - tindahan
+      - type: translate
+        prompt_tl: Hindi laging pinakamaganda ang pinakamahal.
+        answer_en: The most expensive isn't always the best.
+        extra_words:
+          - cheapest
+          - store
+          - price

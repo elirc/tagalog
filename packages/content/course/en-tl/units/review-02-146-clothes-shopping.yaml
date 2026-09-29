@@ -1,0 +1,409 @@
+# Generated from 146-clothes-shopping.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: clothes-shopping-review-02
+title: Shopping for clothes - Review 2
+section: everyday
+description: "Review shopping for clothes. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: clothes-shopping-2-review-02
+    title: Sizes and fit - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Masikip po ang medium sa akin.
+        answer_en: The medium is too tight on me.
+        extra_words:
+          - loose
+          - cheap
+          - large
+      - audio: kasya_ba_ito_sa_akin
+        audio_text: Kasya ba ito sa akin?
+        type: choice
+        prompt: "'Kasya ba ito sa akin?' means..."
+        answer: Will this fit me?
+        distractors:
+          - Is this expensive?
+          - Is this new?
+          - Is this on sale?
+      - type: match
+        pairs:
+          - tl: kasya
+            en: it fits
+          - tl: masikip
+            en: too tight
+          - tl: maluwag
+            en: loose
+          - tl: sukat
+            en: size
+      - type: translate
+        prompt_tl: Tama lang ang sukat, kukunin ko na.
+        answer_en: The size is just right, I'll take it.
+        extra_words:
+          - wrong
+          - tomorrow
+          - cheap
+      - audio: kasya_po_sa_akin
+        type: listen
+        answer_tl: Kasya po sa akin
+        extra_words:
+          - masikip
+          - sukat
+      - audio: may_mas_malaki_po_ba
+        audio_text: May mas malaki po ba?
+        type: choice
+        prompt: How do you ask for a bigger size?
+        answer: May mas malaki po ba
+        distractors:
+          - May mas mura po ba
+          - May bago po ba
+          - May kulay po ba
+      - type: fill_blank
+        sentence: Masyadong ___ ang pantalon, palitan natin.
+        translation: The pants are too loose, let's change them.
+        answer: maluwag
+        options:
+          - maluwag
+          - masikip
+          - mahal
+      - type: translate
+        prompt_en: Do you have a large size?
+        answer_tl: Meron po ba kayong large?
+        extra_words:
+          - small
+          - wala
+          - mahal
+  - id: clothes-shopping-3-review-02
+    title: Colors and style - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: The white one looks better on you.
+        answer_tl: Mas bagay sa iyo ang puti.
+        extra_words:
+          - itim
+          - mahal
+          - luma
+      - type: translate
+        prompt_tl: Gusto ko ng itim na pantalon.
+        answer_en: I want black pants.
+        extra_words:
+          - white
+          - skirt
+          - cheap
+      - audio: may_ibang_kulay_po_ba
+        audio_text: May ibang kulay po ba?
+        type: choice
+        prompt: "'May ibang kulay po ba?' means..."
+        answer: Do you have another color?
+        distractors:
+          - Is there a bigger size?
+          - How much is this?
+          - Can I return this?
+      - type: match
+        pairs:
+          - tl: kulay
+            en: color
+          - tl: itim
+            en: black
+          - tl: puti
+            en: white
+          - tl: asul
+            en: blue
+      - type: translate
+        prompt_tl: Simple lang sana ang disenyo.
+        answer_en: I'd prefer a simple design.
+        extra_words:
+          - loud
+          - color
+          - expensive
+      - audio: ano_pong_kulay_meron_kayo
+        type: listen
+        answer_tl: Ano pong kulay meron kayo
+        extra_words:
+          - sukat
+          - presyo
+      - audio: hindi_bagay_sa_akin
+        audio_text: Hindi bagay sa akin.
+        type: choice
+        prompt: "'Hindi bagay sa akin' means..."
+        answer: It doesn't suit me
+        distractors:
+          - It doesn't fit me
+          - It's not mine
+          - It's not for sale
+      - type: fill_blank
+        sentence: Bagay sa balat mo ang kulay ___.
+        translation: Blue suits your skin tone.
+        answer: asul
+        options:
+          - asul
+          - itim
+          - dilaw
+  - id: clothes-shopping-4-review-02
+    title: Trying things on - Guided recall
+    xp: 15
+    exercises:
+      - type: fill_blank
+        sentence: Tingnan mo muna sa ___.
+        translation: Look in the mirror first.
+        answer: salamin
+        options:
+          - salamin
+          - bag
+          - hanger
+      - type: translate
+        prompt_en: I'll try the other one too.
+        answer_tl: Isusukat ko rin po ang isa.
+        extra_words:
+          - bibilhin
+          - bukas
+          - wala
+      - type: translate
+        prompt_tl: Nasaan po ang fitting room?
+        answer_en: Where is the fitting room?
+        extra_words:
+          - cashier
+          - price
+          - mirror
+      - audio: puwede_ko_po_bang_isukat
+        audio_text: Puwede ko po bang isukat?
+        type: choice
+        prompt: "'Puwede ko po bang isukat?' means..."
+        answer: May I try this on?
+        distractors:
+          - May I return this?
+          - May I pay later?
+          - May I have a discount?
+      - type: match
+        pairs:
+          - tl: isukat
+            en: to try on
+          - tl: fitting room
+            en: fitting room
+          - tl: salamin
+            en: mirror
+          - tl: hanger
+            en: hanger
+      - type: translate
+        prompt_tl: Ayos naman, pero medyo mahaba.
+        answer_en: It's okay, but a bit long.
+        extra_words:
+          - short
+          - cheap
+          - tight
+      - audio: isusukat_ko_po_ito
+        type: listen
+        answer_tl: Isusukat ko po ito
+        extra_words:
+          - bibilhin
+          - salamin
+      - audio: dalawang_piraso_lang_po_sa_loob
+        audio_text: Dalawang piraso lang po sa loob.
+        type: choice
+        prompt: The staff says "Dalawang piraso lang po sa loob." She means...
+        answer: Only two pieces inside the fitting room
+        distractors:
+          - Only two pieces are left
+          - The price is for two pieces
+          - Two people may enter
+  - id: clothes-shopping-5-review-02
+    title: Price and payment - Guided recall
+    xp: 15
+    exercises:
+      - type: choice
+        prompt: How do you ask if there's a discount on the shirt?
+        answer: May bawas po ba sa kamiseta
+        distractors:
+          - May kulay po ba ang kamiseta
+          - May bago po bang kamiseta
+          - Saan po ang kamiseta
+      - type: fill_blank
+        sentence: Sa ___ po ang bayad.
+        translation: Payment is at the cashier.
+        answer: kahera
+        options:
+          - kahera
+          - fitting room
+          - salamin
+      - type: translate
+        prompt_en: Keep the receipt for the exchange.
+        answer_tl: Itago mo ang resibo para sa palitan.
+        extra_words:
+          - itapon
+          - bayad
+          - bukas
+      - type: translate
+        prompt_tl: Puwede po bang palitan kung hindi kasya?
+        answer_en: Can I exchange it if it doesn't fit?
+        extra_words:
+          - buy
+          - cheaper
+          - tomorrow
+      - type: match
+        pairs:
+          - tl: kahera
+            en: cashier
+          - tl: resibo
+            en: receipt
+          - tl: palitan
+            en: to exchange
+          - tl: isauli
+            en: to return
+      - audio: magkano_po_ang_kamisetang_ito
+        audio_text: Magkano po ang kamisetang ito?
+        type: choice
+        prompt: "'Magkano po ang kamisetang ito?' asks..."
+        answer: How much is this shirt?
+        distractors:
+          - What size is this shirt?
+          - Is this shirt new?
+          - Where is this shirt from?
+      - type: translate
+        prompt_tl: Pitong araw lang ang palugit sa pagpapalit.
+        answer_en: You only get seven days to exchange it.
+        extra_words:
+          - months
+          - receipt
+          - price
+      - audio: itago_mo_ang_resibo
+        type: listen
+        answer_tl: Itago mo ang resibo
+        extra_words:
+          - bayad
+          - palitan
+  - id: clothes-shopping-6-review-02
+    title: A shopping trip - Guided recall
+    xp: 15
+    exercises:
+      - type: choice
+        prompt: How do you say you'll come back after thinking about it?
+        answer: Babalik na lang po ako mamaya
+        distractors:
+          - Hindi na po ako babalik kailanman
+          - Kukunin ko na po lahat ngayon
+          - Wala po akong hinahanap
+      - audio: kukunin_ko_na_po_ito
+        type: listen
+        answer_tl: Kukunin ko na po ito
+        extra_words:
+          - isusukat
+          - bukas
+      - type: match
+        pairs:
+          - tl: kasal
+            en: wedding
+          - tl: pang-araw-araw
+            en: for everyday
+          - tl: pormal
+            en: formal
+          - tl: kaswal
+            en: casual
+      - type: fill_blank
+        sentence: Ito na lang, ___ na sa akin ang iba.
+        translation: Just this one, the others are too expensive for me.
+        answer: mahal
+        options:
+          - mahal
+          - mura
+          - maliit
+      - type: translate
+        prompt_en: I'm looking for a shirt for a wedding.
+        answer_tl: Naghahanap ako ng damit para sa kasal.
+        extra_words:
+          - trabaho
+          - sapatos
+          - luma
+      - audio: ang_ganda_niyan_sa_iyo
+        audio_text: Ang ganda niyan sa iyo.
+        type: choice
+        prompt: A friend says "Ang ganda niyan sa iyo." She is...
+        answer: Saying it looks good on you
+        distractors:
+          - Asking the price
+          - Saying it's too small
+          - Telling you to put it back
+      - type: translate
+        prompt_tl: Ano ang hinahanap mo sa tindahan?
+        answer_en: What are you looking for in the store?
+        extra_words:
+          - when
+          - buy
+          - price
+      - type: translate
+        prompt_tl: Isang damit lang, huwag kang magpadala sa sale.
+        answer_en: Just one piece, don't get carried away by the sale.
+        extra_words:
+          - many
+          - store
+          - cheap
+  - id: clothes-shopping-1-review-02
+    title: Clothes words - Guided recall
+    xp: 10
+    exercises:
+      - audio: damit
+        audio_text: Damit.
+        type: choice
+        prompt: "'Damit' means..."
+        answer: Clothes
+        distractors:
+          - Shoes
+          - Bag
+          - Hat
+      - type: match
+        pairs:
+          - tl: damit
+            en: clothes
+          - tl: pantalon
+            en: pants
+          - tl: palda
+            en: skirt
+          - tl: kamiseta
+            en: t-shirt
+      - type: translate
+        prompt_en: I need a shirt for work.
+        answer_tl: Kailangan ko ng kamiseta para sa trabaho.
+        extra_words:
+          - palda
+          - bahay
+          - luma
+      - audio: jacket
+        audio_text: Jacket.
+        type: choice
+        prompt: "'Jacket' in Tagalog everyday speech is..."
+        answer: Jacket
+        distractors:
+          - Palda
+          - Sapatos
+          - Kamiseta
+      - audio: bagong_damit_ito
+        type: listen
+        answer_tl: Bagong damit ito
+        extra_words:
+          - luma
+          - pantalon
+      - type: fill_blank
+        sentence: Maganda ang ___ na suot mo.
+        translation: The skirt you're wearing is nice.
+        answer: palda
+        options:
+          - palda
+          - sapatos
+          - bag
+      - type: translate
+        prompt_tl: Bumibili ako ng bagong damit.
+        answer_en: I'm buying new clothes.
+        extra_words:
+          - selling
+          - old
+          - shoes
+      - audio: pantalon
+        audio_text: Pantalon.
+        type: choice
+        prompt: "'Pantalon' means..."
+        answer: Pants
+        distractors:
+          - Shirt
+          - Skirt
+          - Jacket

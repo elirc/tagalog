@@ -1,0 +1,260 @@
+id: small-talk
+title: Small talk
+section: everyday
+description: Open a casual conversation, keep it going, and close it without awkwardness.
+tip: >-
+  The standard opener is "Kumusta ka?" but among neighbors you will hear
+  "Saan ka galing?" or "Kain ka na?" — these are greetings, not real questions,
+  and a short answer is enough. To keep a chat going, echo with "Ganoon ba?"
+  = Is that so? Close with "Sige, mauna na ako."
+lessons:
+  - id: small-talk-1
+    title: Openers
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: kumusta ka, en: how are you }
+          - { tl: saan ka galing, en: where have you been }
+          - { tl: kain ka na, en: have you eaten }
+          - { tl: kanina pa, en: for a while now }
+      - type: choice
+        prompt: "'Saan ka galing?' as a greeting means..."
+        answer: Where are you coming from?
+        distractors: [Where are you going?, Who are you with?, What did you buy?]
+        audio: saan_ka_galing
+        audio_text: "Saan ka galing?"
+      - type: choice
+        prompt: "'Kain ka na?' from a neighbor usually means..."
+        answer: A friendly greeting
+        distractors: [A dinner invitation, A complaint, A goodbye]
+        audio: kain_ka_na
+        audio_text: "Kain ka na?"
+      - type: translate
+        prompt_tl: Galing lang ako sa palengke.
+        answer_en: I just came from the market.
+        extra_words: [school, tomorrow, home]
+      - type: fill_blank
+        sentence: "___ ka na? Kanina pa kita hinihintay."
+        translation: "Are you here already? I've been waiting a while."
+        answer: Nandiyan
+        options: [Nandiyan, Umalis, Natulog]
+      - type: listen
+        audio: kumusta_ka_kanina_pa_ako
+        answer_tl: Kumusta ka kanina pa ako
+        extra_words: [saan, galing]
+      - type: choice
+        prompt: "Which is a natural reply to 'Kumusta ka?'"
+        answer: Ayos lang, ikaw?
+        distractors: ["Wala akong sasabihin", "Bakit mo tinatanong", "Hindi kita kilala"]
+        audio: ayos_lang_ikaw
+        audio_text: "Ayos lang, ikaw?"
+      - type: translate
+        prompt_en: I'm fine, just busy.
+        answer_tl: Ayos lang, busy lang.
+        extra_words: [pagod, bukas, saan]
+  - id: small-talk-2
+    title: Weather and traffic
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: ang init, en: so hot }
+          - { tl: ang lakas ng ulan, en: heavy rain }
+          - { tl: matrapik, en: heavy traffic }
+          - { tl: baha, en: flood }
+      - type: choice
+        prompt: "'Ang trapik kanina' means..."
+        answer: Traffic was bad earlier
+        distractors: [It rained earlier, It was hot earlier, It was quiet earlier]
+        audio: ang_trapik_kanina
+        audio_text: Ang trapik kanina.
+      - type: translate
+        prompt_en: It's so hot today.
+        answer_tl: Ang init ngayon.
+        extra_words: [lamig, bukas, ulan]
+      - type: translate
+        prompt_tl: Baha na naman sa kanto.
+        answer_en: The corner is flooded again.
+        extra_words: [dry, tomorrow, quiet]
+      - type: fill_blank
+        sentence: "Grabe ang ___ kanina, dalawang oras ako sa daan."
+        translation: "The traffic was terrible earlier, I was on the road two hours."
+        answer: trapik
+        options: [trapik, ulan, init]
+      - type: listen
+        audio: ang_lakas_ng_ulan_kagabi
+        answer_tl: Ang lakas ng ulan kagabi
+        extra_words: [init, baha]
+      - type: choice
+        prompt: "Which keeps the small talk going?"
+        answer: Ganoon ba? Dito rin naman
+        distractors: ["Wala akong pakialam", "Tama na ang usapan", "Hindi ko alam"]
+      - type: translate
+        prompt_en: Take care on the road.
+        answer_tl: Ingat ka sa daan.
+        extra_words: [bukas, trapik, uwi]
+  - id: small-talk-3
+    title: Asking about someone
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: kumusta na sila, en: how are they }
+          - { tl: matagal na, en: it's been a while }
+          - { tl: nagkita, en: met up }
+          - { tl: balita, en: news of someone }
+      - type: choice
+        prompt: "'Matagal na tayong hindi nagkikita' means..."
+        answer: We haven't seen each other in a long time
+        distractors: [We see each other often, We just met, We live far apart]
+        audio: matagal_na_tayong_hindi_nagkikita
+        audio_text: Matagal na tayong hindi nagkikita.
+      - type: translate
+        prompt_tl: Kumusta na ang pamilya niyo?
+        answer_en: How is your family?
+        extra_words: [work, tomorrow, house]
+      - type: translate
+        prompt_en: How's your work these days?
+        answer_tl: Kumusta ang trabaho mo ngayon?
+        extra_words: [kahapon, pamilya, bahay]
+      - type: fill_blank
+        sentence: "May ___ ka ba kay Ana?"
+        translation: "Do you have any news about Ana?"
+        answer: balita
+        options: [balita, bahay, bolpen]
+      - type: listen
+        audio: matagal_na_tayong_hindi_nagkita
+        answer_tl: Matagal na tayong hindi nagkita
+        extra_words: [kumusta, balita]
+      - type: choice
+        prompt: "Which asks politely about someone's health?"
+        answer: Kumusta na po ang kalusugan ninyo?
+        distractors: ["May sakit po ba kayo talaga?", "Matanda na po kayo ano?", "Kailan po kayo mamamatay?"]
+      - type: translate
+        prompt_en: Say hi to your mom for me.
+        answer_tl: Pakikamusta na lang ako kay Nanay mo.
+        extra_words: [Tatay, bukas, salamat]
+  - id: small-talk-4
+    title: Reacting
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: ganoon ba, en: is that so }
+          - { tl: talaga, en: really }
+          - { tl: naku, en: oh dear }
+          - { tl: buti naman, en: that's good }
+      - type: choice
+        prompt: "'Buti naman' means..."
+        answer: That's a relief
+        distractors: [That's too bad, That's strange, That's expensive]
+        audio: buti_naman
+        audio_text: Buti naman.
+      - type: translate
+        prompt_tl: Naku, sayang naman.
+        answer_en: Oh no, what a shame.
+        extra_words: [great, again, later]
+      - type: translate
+        prompt_en: Really? I didn't know that.
+        answer_tl: Talaga? Hindi ko alam 'yan.
+        extra_words: [alam, bukas, ganoon]
+      - type: fill_blank
+        sentence: "___ ba? Akala ko sa Lunes pa."
+        translation: "Is that so? I thought it was on Monday."
+        answer: Ganoon
+        options: [Ganoon, Talaga, Sino]
+      - type: listen
+        audio: buti_naman_at_ayos_ka_na
+        answer_tl: Buti naman at ayos ka na
+        extra_words: [naku, ganoon]
+      - type: choice
+        prompt: "Which responds warmly to bad news?"
+        answer: Naku, sana gumaling agad
+        distractors: ["Wala akong magagawa", "Kasalanan mo yan", "Bakit mo sinasabi sa akin"]
+      - type: translate
+        prompt_en: Good for you, congratulations.
+        answer_tl: Buti naman, congrats.
+        extra_words: [sayang, bukas, talaga]
+  - id: small-talk-5
+    title: Small talk mix
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: bago, en: new }
+          - { tl: pumayat, en: got thinner }
+          - { tl: tumaba, en: gained weight }
+          - { tl: mukhang, en: looks like }
+      - type: translate
+        prompt_en: You look good.
+        answer_tl: Mukha kang maganda ngayon.
+        extra_words: [pangit, bukas, bago]
+      - type: choice
+        prompt: "Comments like 'Pumayat ka' in casual Tagalog are..."
+        answer: Common small talk, not usually meant as criticism
+        distractors: [Always an insult, A formal greeting, A way to ask for food]
+        audio: pumayat_ka
+        audio_text: Pumayat ka.
+      - type: fill_blank
+        sentence: "Bago ang ___ mo, ang ganda."
+        translation: "Your haircut is new, it looks nice."
+        answer: gupit
+        options: [gupit, bahay, bag]
+      - type: translate
+        prompt_tl: Ang tagal nating hindi nagkita, kumusta na?
+        answer_en: It's been so long, how have you been?
+        extra_words: [yesterday, short, goodbye]
+      - type: listen
+        audio: mukha_kang_masaya_ngayon
+        answer_tl: Mukha kang masaya ngayon
+        extra_words: [malungkot, bago]
+      - type: choice
+        prompt: "Which changes the subject smoothly?"
+        answer: Siya nga pala, may itatanong ako
+        distractors: ["Tumigil ka na", "Ayaw kong pag-usapan yan", "Hindi kita naiintindihan"]
+      - type: translate
+        prompt_en: Anyway, how's your new place?
+        answer_tl: Siya nga pala, kumusta ang bago mong bahay?
+        extra_words: [luma, bukas, trabaho]
+  - id: small-talk-6
+    title: Ending a chat
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Sige, mauna na ako' means..."
+        answer: Okay, I'll go ahead
+        distractors: ["Okay, you go first", Wait for me, Come with me]
+        audio: sige_mauna_na_ako
+        audio_text: Sige, mauna na ako.
+      - type: translate
+        prompt_en: Let's talk again soon.
+        answer_tl: Mag-usap ulit tayo sa lalong madaling panahon.
+        extra_words: [kahapon, tapos, bukas]
+      - type: match
+        pairs:
+          - { tl: mauna na ako, en: I'll head off }
+          - { tl: sa uulitin, en: till next time }
+          - { tl: ingat ka, en: take care }
+          - { tl: kita tayo, en: see you }
+      - type: translate
+        prompt_tl: Sige, ingat ka, kita tayo sa Linggo.
+        answer_en: Okay, take care, see you on Sunday.
+        extra_words: [Saturday, never, yesterday]
+      - type: fill_blank
+        sentence: "Sige, ___ na ako, nagmamadali ako."
+        translation: "Okay, I'll head off, I'm in a hurry."
+        answer: mauna
+        options: [mauna, matulog, magluto]
+      - type: listen
+        audio: sige_ingat_ka_kita_tayo
+        answer_tl: Sige ingat ka kita tayo
+        extra_words: [mauna, uulitin]
+      - type: choice
+        prompt: "Which ends a chat without seeming abrupt?"
+        answer: Sige, huwag na kitang istorbohin
+        distractors: ["Tapos na tayo", "Ayaw na kitang kausap", "Umalis ka na"]
+      - type: translate
+        prompt_tl: Salamat sa kuwentuhan, mauna na ako.
+        answer_en: Thanks for the chat, I'll head off.
+        extra_words: [tomorrow, boring, hello]

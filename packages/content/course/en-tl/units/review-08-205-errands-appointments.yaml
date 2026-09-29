@@ -1,0 +1,600 @@
+# Generated from 205-errands-appointments.yaml. Review pass 8 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: errands-appointments-review-08
+title: Errands & appointments - Review 8
+section: out-and-about
+description: "Review errands & appointments. Recommended interval: three months later."
+tip: Answer from memory before using choices or hints. This long-term retention pass changes the exercise
+  order between reviews.
+lessons:
+  - id: errands-appointments-8-review-08
+    title: Getting it done - Long-term retention
+    xp: 15
+    exercises:
+      - audio: salamat_po_sa_pasensya_ninyo
+        audio_text: Salamat po sa pasensya ninyo.
+        type: choice
+        prompt: "'Salamat po sa pasensya ninyo' thanks someone for..."
+        answer: Their patience
+        distractors:
+          - Their money
+          - Their help carrying things
+          - Their advice
+      - audio: tapos_na_po_ang_lahat
+        type: listen
+        answer_tl: Tapos na po ang lahat
+        accept:
+          - Tapos na po ang lahat.
+        extra_words:
+          - simula
+          - bukas
+      - type: translate
+        prompt_en: When can I pick it up?
+        answer_tl: Kailan ko po ito pwedeng kunin?
+        extra_words:
+          - saan
+          - bukas
+          - magkano
+      - type: fill_blank
+        sentence: Ilang araw po ang ___ ng proseso?
+        translation: How many days does the process take?
+        answer: tagal
+        options:
+          - tagal
+          - bayad
+          - kopya
+        grading:
+          ng_nang: true
+      - audio: aprubado_na_po_ang_aplikasyon_ninyo
+        type: translate
+        prompt_tl: Aprubado na po ang aplikasyon ninyo.
+        answer_en: Your application is already approved.
+        accept:
+          - Your application has been approved
+        extra_words:
+          - rejected
+          - tomorrow
+          - form
+      - type: match
+        pairs:
+          - tl: proseso
+            en: process
+          - tl: aprubado
+            en: approved
+          - tl: tanggapin
+            en: to accept / receive
+      - audio: ayos_na_po_ba_ang_lahat
+        audio_text: Ayos na po ba ang lahat?
+        type: choice
+        prompt: "'Ayos na po ba ang lahat?' asks..."
+        answer: Is everything in order now?
+        distractors:
+          - Is it expensive?
+          - Where do I go next?
+          - Are you finished eating?
+      - type: translate
+        prompt_tl: Balik na lang po ako sa Lunes.
+        answer_en: I'll just come back on Monday.
+        accept:
+          - I will just return on Monday
+        extra_words:
+          - leave
+          - Friday
+          - never
+        grading:
+          ng_nang: true
+  - id: errands-appointments-1-review-08
+    title: Running errands - Long-term retention
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ na ang lahat ng lakad ko.
+        translation: All my errands are finished.
+        answer: Tapos
+        options:
+          - Tapos
+          - Simula
+          - Marami
+      - audio: dumaan_muna_ako_sa_bangko
+        audio_text: Dumaan muna ako sa bangko.
+        type: choice
+        prompt: "'Dumaan muna ako sa bangko' means..."
+        answer: I stopped by the bank first
+        distractors:
+          - I skipped the bank
+          - The bank came to me
+          - I work at the bank
+      - audio: may_lakad_ako_bukas
+        type: listen
+        answer_tl: May lakad ako bukas
+        accept:
+          - May lakad ako bukas.
+        extra_words:
+          - wala
+          - ngayon
+      - type: translate
+        prompt_en: I have three errands today.
+        answer_tl: May tatlong lakad ako ngayon.
+        extra_words:
+          - wala
+          - bukas
+          - isa
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Tapusin natin ito bago mag-___.
+        translation: Let's finish this before noon.
+        answer: tanghali
+        options:
+          - tanghali
+          - gabi
+          - umaga
+      - audio: marami_akong_aasikasuhin_ngayon
+        type: translate
+        prompt_tl: Marami akong aasikasuhin ngayon.
+        answer_en: I have a lot to attend to today.
+        accept:
+          - I have many things to take care of today
+        extra_words:
+          - nothing
+          - tomorrow
+          - sleep
+      - audio: may_lakad_ako_mamaya
+        audio_text: May lakad ako mamaya.
+        type: choice
+        prompt: "'May lakad ako mamaya' means..."
+        answer: I have an errand later
+        distractors:
+          - I will walk later
+          - I am tired later
+          - I have no plans later
+      - type: match
+        pairs:
+          - tl: lakad
+            en: errand
+          - tl: asikasuhin
+            en: to attend to
+          - tl: tapusin
+            en: to finish
+  - id: errands-appointments-2-review-08
+    title: Queues - Long-term retention
+    xp: 10
+    exercises:
+      - audio: sino_po_ang_huli
+        audio_text: Sino po ang huli?
+        type: choice
+        prompt: "'Sino po ang huli?' is asked in order to..."
+        answer: Find out who is last in line
+        distractors:
+          - Ask who is first
+          - Ask who is in charge
+          - Ask who left
+      - type: fill_blank
+        sentence: Kumuha ka ng ___ sa entrance.
+        translation: Take a number at the entrance.
+        answer: numero
+        options:
+          - numero
+          - pera
+          - upuan
+        grading:
+          ng_nang: true
+      - audio: kayo_na_po_ang_susunod
+        audio_text: Kayo na po ang susunod.
+        type: choice
+        prompt: "'Kayo na po ang susunod' means..."
+        answer: You're next
+        distractors:
+          - You're last
+          - You may go home
+          - Please wait outside
+      - audio: nakapila_pa_ako
+        type: listen
+        answer_tl: Nakapila pa ako
+        accept:
+          - Nakapila pa ako.
+        extra_words:
+          - tapos
+          - siya
+      - type: translate
+        prompt_en: Please don't cut the line.
+        answer_tl: Huwag po kayong sumingit sa pila.
+        extra_words:
+          - pumunta
+          - salamat
+          - bukas
+      - type: fill_blank
+        sentence: ___ po ako sa inyo.
+        translation: I'm after you (in line).
+        answer: Kasunod
+        options:
+          - Kasunod
+          - Kasama
+          - Kaibigan
+      - audio: ang_haba_ng_pila_dalawang_oras_na_ako_dito
+        type: translate
+        prompt_tl: Ang haba ng pila, dalawang oras na ako dito.
+        answer_en: The line is so long, I've been here two hours.
+        accept:
+          - The queue is long, I've been here for two hours
+        extra_words:
+          - short
+          - minute
+          - tomorrow
+      - type: match
+        pairs:
+          - tl: pila
+            en: line / queue
+          - tl: huli
+            en: last
+          - tl: una
+            en: first
+  - id: errands-appointments-3-review-08
+    title: At the government office - Long-term retention
+    xp: 10
+    exercises:
+      - audio: saang_bintanilya_po_ako_pipila
+        audio_text: Saang bintanilya po ako pipila?
+        type: choice
+        prompt: "'Saang bintanilya po ako pipila?' asks..."
+        answer: Which window should I queue at?
+        distractors:
+          - What time do you open?
+          - How much does it cost?
+          - Who is in charge?
+      - type: match
+        pairs:
+          - tl: opisina
+            en: office
+          - tl: kawani
+            en: staff / clerk
+          - tl: bintanilya
+            en: window / counter
+      - type: fill_blank
+        sentence: Nasa ikatlong ___ ang tanggapan.
+        translation: The office is on the third floor.
+        answer: palapag
+        options:
+          - palapag
+          - pinto
+          - kalye
+      - audio: lunch_break_po_kami_balik_kayo_ng_ala_una
+        audio_text: Lunch break po kami, balik kayo ng ala-una.
+        type: choice
+        prompt: "'Lunch break po kami, balik kayo ng ala-una' means..."
+        answer: They're on lunch until one o'clock
+        distractors:
+          - They are closed for the day
+          - Come back tomorrow
+          - Lunch is free
+      - audio: sarado_na_po_kami
+        type: listen
+        answer_tl: Sarado na po kami
+        accept:
+          - Sarado na po kami.
+        extra_words:
+          - bukas
+          - sila
+      - type: translate
+        prompt_en: What time does the office close?
+        answer_tl: Anong oras nagsasara ang opisina?
+        extra_words:
+          - bumubukas
+          - bukas
+          - saan
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Tanungin mo ang ___ sa loob.
+        translation: Ask the clerk inside.
+        answer: kawani
+        options:
+          - kawani
+          - bisita
+          - pulis
+      - audio: kailangan_po_ninyong_pumunta_sa_kabilang_gusali
+        type: translate
+        prompt_tl: Kailangan po ninyong pumunta sa kabilang gusali.
+        answer_en: You need to go to the other building.
+        accept:
+          - You have to go to the other building
+        extra_words:
+          - stay
+          - window
+          - tomorrow
+  - id: errands-appointments-4-review-08
+    title: Requirements - Long-term retention
+    xp: 10
+    exercises:
+      - audio: kailangan_po_ng_birth_certificate_at_dalawang_id
+        type: translate
+        prompt_tl: Kailangan po ng birth certificate at dalawang ID.
+        answer_en: A birth certificate and two IDs are needed.
+        accept:
+          - You need a birth certificate and two IDs
+        extra_words:
+          - passport
+          - one
+          - later
+        grading:
+          ng_nang: true
+      - type: match
+        pairs:
+          - tl: kailangan
+            en: needed
+          - tl: dokumento
+            en: document
+          - tl: kopya
+            en: copy
+      - audio: ano_po_ang_mga_requirements
+        audio_text: Ano po ang mga requirements?
+        type: choice
+        prompt: "'Ano po ang mga requirements?' asks about..."
+        answer: What documents you need to bring
+        distractors:
+          - How much it costs
+          - How long it takes
+          - Who to talk to
+      - type: fill_blank
+        sentence: ___ pa ang isang dokumento ko.
+        translation: One of my documents is still missing.
+        answer: Kulang
+        options:
+          - Kulang
+          - Sobra
+          - Tapos
+      - audio: kumpleto_na_po_ba_ako
+        audio_text: Kumpleto na po ba ako?
+        type: choice
+        prompt: "'Kumpleto na po ba ako?' means..."
+        answer: Do I have everything now?
+        distractors:
+          - Am I finished already?
+          - Am I in the right line?
+          - Is it free?
+      - audio: kulang_po_ang_dokumento_ninyo
+        type: listen
+        answer_tl: Kulang po ang dokumento ninyo
+        accept:
+          - Kulang po ang dokumento ninyo.
+        extra_words:
+          - sobra
+          - bukas
+      - type: translate
+        prompt_en: I don't have that document.
+        answer_tl: Wala po akong ganoong dokumento.
+        extra_words:
+          - mayroon
+          - kopya
+          - bukas
+      - type: fill_blank
+        sentence: Magdala ka ng ___ ng iyong ID.
+        translation: Bring a copy of your ID.
+        answer: kopya
+        options:
+          - kopya
+          - pera
+          - sulat
+        grading:
+          ng_nang: true
+  - id: errands-appointments-5-review-08
+    title: Making an appointment - Long-term retention
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Nagpa-___ ako sa dentista sa Martes.
+        translation: I made an appointment with the dentist on Tuesday.
+        answer: schedule
+        options:
+          - schedule
+          - bayad
+          - luto
+      - audio: anong_petsa_po_ang_bakante_ninyo
+        type: translate
+        prompt_tl: Anong petsa po ang bakante ninyo?
+        answer_en: What date do you have free?
+        accept:
+          - Which date is available?
+        extra_words:
+          - time
+          - price
+          - name
+      - audio: may_appointment_po_ako_ng_alas_diyes
+        audio_text: May appointment po ako ng alas-diyes.
+        type: choice
+        prompt: "'May appointment po ako ng alas-diyes' means..."
+        answer: I have a ten o'clock appointment
+        distractors:
+          - I want an appointment at ten
+          - I missed my appointment
+          - I cancelled at ten
+      - type: match
+        pairs:
+          - tl: appointment
+            en: appointment
+          - tl: iskedyul
+            en: schedule
+          - tl: petsa
+            en: date
+      - type: fill_blank
+        sentence: Anong ___ ang appointment ko?
+        translation: What time is my appointment?
+        answer: oras
+        options:
+          - oras
+          - araw
+          - presyo
+      - audio: walk_in_po_ba_kayo
+        audio_text: Walk-in po ba kayo?
+        type: choice
+        prompt: "'Walk-in po ba kayo?' asks whether you..."
+        answer: Came without an appointment
+        distractors:
+          - Walked here
+          - Are leaving soon
+          - Paid already
+      - audio: may_appointment_po_ako
+        type: listen
+        answer_tl: May appointment po ako
+        accept:
+          - May appointment po ako.
+        extra_words:
+          - wala
+          - bukas
+      - type: translate
+        prompt_en: Can I book for next week?
+        answer_tl: Pwede po bang sa isang linggo?
+        extra_words:
+          - ngayon
+          - hindi
+          - kahapon
+        grading:
+          ng_nang: true
+  - id: errands-appointments-6-review-08
+    title: Rescheduling - Long-term retention
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Sorry, I will be late.
+        answer_tl: Pasensya na po, mahuhuli ako.
+        extra_words:
+          - maaga
+          - bukas
+          - oo
+      - type: fill_blank
+        sentence: ___ na lang po natin sa susunod na linggo.
+        translation: Let's just postpone it to next week.
+        answer: Ipagpaliban
+        options:
+          - Ipagpaliban
+          - Kanselahin
+          - Tapusin
+      - audio: kinansela_ko_ang_appointment_ko_kahapon
+        type: translate
+        prompt_tl: Kinansela ko ang appointment ko kahapon.
+        answer_en: I cancelled my appointment yesterday.
+        accept:
+          - I canceled my appointment yesterday
+        extra_words:
+          - moved
+          - tomorrow
+          - dentist
+      - type: match
+        pairs:
+          - tl: kanselahin
+            en: to cancel
+          - tl: ipagpaliban
+            en: to postpone
+          - tl: maaga
+            en: early
+      - audio: pwede_po_bang_i_move_sa_huwebes
+        audio_text: Pwede po bang i-move sa Huwebes?
+        type: choice
+        prompt: "'Pwede po bang i-move sa Huwebes?' asks to..."
+        answer: Move the appointment to Thursday
+        distractors:
+          - Cancel completely
+          - Come earlier today
+          - Pay on Thursday
+      - type: fill_blank
+        sentence: Gusto ko pong mag-___ ng schedule.
+        translation: I would like to change the schedule.
+        answer: palit
+        options:
+          - palit
+          - bayad
+          - luto
+        grading:
+          ng_nang: true
+      - audio: bukas_na_lang_po
+        audio_text: Bukas na lang po.
+        type: choice
+        prompt: "'Bukas na lang po' from a clerk means..."
+        answer: Just come back tomorrow
+        distractors:
+          - We are open tomorrow only
+          - You are early
+          - Tomorrow is a holiday
+      - audio: mahuhuli_ako_nang_kaunti
+        type: listen
+        answer_tl: Mahuhuli ako nang kaunti
+        accept:
+          - Mahuhuli ako nang kaunti.
+        extra_words:
+          - maaga
+          - bukas
+        grading:
+          ng_nang: true
+  - id: errands-appointments-7-review-08
+    title: Waiting - Long-term retention
+    xp: 10
+    exercises:
+      - audio: sandali_lang_po_kayo
+        type: listen
+        answer_tl: Sandali lang po kayo
+        accept:
+          - Sandali lang po kayo.
+        extra_words:
+          - bukas
+          - umalis
+      - type: translate
+        prompt_en: We waited for one hour.
+        answer_tl: Naghintay kami nang isang oras.
+        extra_words:
+          - minuto
+          - umalis
+          - bukas
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: ___ lang po, tinatawag ko siya.
+        translation: Just a moment, I'm calling him.
+        answer: Sandali
+        options:
+          - Sandali
+          - Bukas
+          - Tapos
+      - audio: matagal_pa_po_ba_ang_hintay
+        type: translate
+        prompt_tl: Matagal pa po ba ang hintay?
+        answer_en: Is the wait still long?
+        accept:
+          - Will the wait be much longer?
+        extra_words:
+          - short
+          - price
+          - tomorrow
+      - audio: maghintay_po_kayo_sa_labas
+        audio_text: Maghintay po kayo sa labas.
+        type: choice
+        prompt: "'Maghintay po kayo sa labas' means..."
+        answer: Please wait outside
+        distractors:
+          - Please come inside
+          - Please come back later
+          - Please sign here
+      - type: match
+        pairs:
+          - tl: maghintay
+            en: to wait
+          - tl: sandali
+            en: a moment
+          - tl: matagal
+            en: long (in time)
+      - type: fill_blank
+        sentence: Umupo ka muna sa ___.
+        translation: Sit down on the chair for now.
+        answer: upuan
+        options:
+          - upuan
+          - mesa
+          - sahig
+      - audio: tawagin_po_namin_kayo
+        audio_text: Tawagin po namin kayo.
+        type: choice
+        prompt: "'Tawagin po namin kayo' means..."
+        answer: We will call you
+        distractors:
+          - Call us please
+          - You called us
+          - Don't call us

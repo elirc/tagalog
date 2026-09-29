@@ -1,0 +1,272 @@
+id: pronunciation-vowels
+title: Vowels and stress
+section: foundations
+description: Pronounce the five Tagalog vowels and hear how stress changes meaning.
+tip: >-
+  Tagalog has five clean vowels — a, e, i, o, u — each pronounced the same way
+  every time, with no long or short versions. Stress matters: "baga" with stress
+  on the first syllable is an ember, "bagá" with stress on the last is a lung.
+  Say each vowel fully, even in unstressed syllables.
+lessons:
+  - id: pronunciation-vowels-1
+    title: The five vowels
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: ama, en: father }
+          - { tl: ina, en: mother }
+          - { tl: uso, en: in fashion }
+          - { tl: oo, en: "yes" }
+      - type: choice
+        prompt: "How many vowel sounds does Tagalog have?"
+        answer: Five
+        distractors: [Three, Seven, Ten]
+        audio: limang_patinig
+        audio_text: Limang patinig.
+      - type: choice
+        prompt: "The vowel A in 'ama' is pronounced..."
+        answer: The same in both syllables
+        distractors: [Longer in the first syllable, Silent in the second syllable, As a schwa sound]
+        audio: ama
+        audio_text: Ama.
+      - type: translate
+        prompt_tl: Malinaw ang bawat patinig.
+        answer_en: Each vowel is clear.
+        extra_words: [unclear, consonant, word]
+      - type: fill_blank
+        sentence: "Ang ___ ay ama sa Ingles."
+        translation: "Ama is father in English."
+        answer: ama
+        options: [ama, ina, oo]
+      - type: listen
+        audio: ama
+        answer_tl: Ama
+        extra_words: [ina, oo]
+      - type: choice
+        prompt: "Which word has only the vowel O?"
+        answer: Oo
+        distractors: [Ama, Ina, Uso]
+        audio: oo
+        audio_text: Oo.
+      - type: translate
+        prompt_en: The mother is kind.
+        answer_tl: Mabait ang ina.
+        extra_words: [ama, masipag, bata]
+  - id: pronunciation-vowels-2
+    title: E and I, O and U
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: mesa, en: table }
+          - { tl: misa, en: mass }
+          - { tl: bola, en: ball }
+          - { tl: bula, en: bubble }
+      - type: choice
+        prompt: "'Misa' means..."
+        answer: A church mass
+        distractors: [A table, A bubble, A ball]
+        audio: misa
+        audio_text: Misa.
+      - type: translate
+        prompt_en: The table is big.
+        answer_tl: Malaki ang mesa.
+        extra_words: [misa, maliit, bola]
+      - type: translate
+        prompt_tl: Pumunta kami sa misa kahapon.
+        answer_en: We went to mass yesterday.
+        extra_words: [table, tomorrow, church]
+      - type: fill_blank
+        sentence: "Naglalaro sila ng ___ sa labas."
+        translation: "They are playing ball outside."
+        answer: bola
+        options: [bola, bula, mesa]
+      - type: choice
+        prompt: "Changing O to U in 'bola' gives you..."
+        answer: Bula, which means bubble
+        distractors: ["Bala, which means bullet", "Bala, which means table", "Bila, which means mass"]
+        audio: bula
+        audio_text: Bula.
+      - type: listen
+        audio: malaki_ang_mesa
+        answer_tl: Malaki ang mesa
+        extra_words: [misa, maliit]
+      - type: translate
+        prompt_tl: Maraming bula ang sabon.
+        answer_en: The soap has a lot of bubbles.
+        extra_words: [ball, table, water]
+  - id: pronunciation-vowels-3
+    title: Where the stress falls
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: diin, en: stress }
+          - { tl: pantig, en: syllable }
+          - { tl: unang pantig, en: first syllable }
+          - { tl: huling pantig, en: last syllable }
+      - type: choice
+        prompt: "'Diin' in pronunciation means..."
+        answer: Stress or emphasis
+        distractors: [Speed, Volume, Silence]
+        audio: diin
+        audio_text: Diin.
+      - type: translate
+        prompt_en: The stress is on the last syllable.
+        answer_tl: Nasa huling pantig ang diin.
+        extra_words: [una, letra, wala]
+      - type: translate
+        prompt_tl: Nagbabago ang kahulugan kapag lumipat ang diin.
+        answer_en: The meaning changes when the stress moves.
+        extra_words: [spelling, letter, sound]
+      - type: fill_blank
+        sentence: "Nasa unang ___ ang diin ng salitang ito."
+        translation: "The stress of this word is on the first syllable."
+        answer: pantig
+        options: [pantig, letra, tunog]
+      - type: choice
+        prompt: "Why does stress matter in Tagalog?"
+        answer: It can change the meaning of a word
+        distractors: [It changes the spelling, It marks the plural, It marks politeness]
+        audio: mahalaga_ang_diin
+        audio_text: Mahalaga ang diin.
+      - type: listen
+        audio: nasa_huling_pantig_ang_diin
+        answer_tl: Nasa huling pantig ang diin
+        extra_words: [una, letra]
+      - type: translate
+        prompt_tl: Pakinggan mo ang diin ng salita.
+        answer_en: Listen to the stress of the word.
+        extra_words: [spelling, read, write]
+  - id: pronunciation-vowels-4
+    title: Word pairs
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: buhay, en: life or alive }
+          - { tl: kaibigan, en: friend }
+          - { tl: paso, en: burn }
+          - { tl: baso, en: drinking glass }
+      - type: choice
+        prompt: "'Baso' means..."
+        answer: A drinking glass
+        distractors: [A burn, A flower pot, A bag]
+        audio: baso
+        audio_text: Baso.
+      - type: translate
+        prompt_en: Give me a glass of water.
+        answer_tl: Bigyan mo ako ng isang baso ng tubig.
+        extra_words: [paso, kape, wala]
+      - type: translate
+        prompt_tl: Mahaba ang buhay niya.
+        answer_en: Her life is long.
+        accept: ["His life is long"]
+        extra_words: [glass, friend, short]
+      - type: fill_blank
+        sentence: "Nabasag ang ___ ng tubig."
+        translation: "The glass of water broke."
+        answer: baso
+        options: [baso, paso, buhay]
+      - type: choice
+        prompt: "Which pair differs only by one consonant?"
+        answer: Paso and baso
+        distractors: [Buhay and baso, Mesa and bola, Ama and oo]
+        audio: paso_at_baso
+        audio_text: Paso at baso.
+      - type: listen
+        audio: isang_baso_ng_tubig
+        answer_tl: Isang baso ng tubig
+        extra_words: [paso, kape]
+      - type: translate
+        prompt_tl: Kaibigan ko siya mula pagkabata.
+        answer_en: She has been my friend since childhood.
+        accept: ["He has been my friend since childhood"]
+        extra_words: [glass, life, tomorrow]
+  - id: pronunciation-vowels-5
+    title: Saying it clearly
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: bigkas, en: pronunciation }
+          - { tl: malinaw, en: clear }
+          - { tl: malabo, en: unclear }
+          - { tl: ulitin, en: to repeat }
+      - type: choice
+        prompt: "'Malinaw ang bigkas mo' means..."
+        answer: Your pronunciation is clear
+        distractors: [Your pronunciation is unclear, You speak too fast, You speak too softly]
+        audio: malinaw_ang_bigkas_mo
+        audio_text: Malinaw ang bigkas mo.
+      - type: translate
+        prompt_en: My pronunciation is still unclear.
+        answer_tl: Malabo pa ang bigkas ko.
+        extra_words: [malinaw, mabilis, bukas]
+      - type: translate
+        prompt_tl: Ulitin mo ang bawat pantig.
+        answer_en: Repeat each syllable.
+        extra_words: [word, letter, write]
+      - type: fill_blank
+        sentence: "___ mo nang malinaw ang bawat patinig."
+        translation: "Pronounce each vowel clearly."
+        answer: Bigkasin
+        options: [Bigkasin, Isulat, Basahin]
+      - type: choice
+        prompt: "How do you ask someone to check your pronunciation?"
+        answer: Tama po ba ang bigkas ko?
+        distractors: [Magkano po ang bigkas ko?, Nasaan po ang bigkas ko?, Sino po ang bigkas ko?]
+        audio: tama_po_ba_ang_bigkas_ko
+        audio_text: Tama po ba ang bigkas ko?
+      - type: listen
+        audio: malinaw_ang_bigkas_mo
+        answer_tl: Malinaw ang bigkas mo
+        extra_words: [malabo, mabilis]
+      - type: translate
+        prompt_tl: Nagsasanay ako araw-araw sa bigkas.
+        answer_en: I practice pronunciation every day.
+        extra_words: [sometimes, writing, teacher]
+  - id: pronunciation-vowels-6
+    title: Practising aloud
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "A teacher corrects your vowel. A good response is..."
+        answer: Salamat po, uulitin ko
+        distractors: [Tama na po ako, Ayoko na pong mag-aral, Hindi po ako nagkamali]
+        audio: salamat_po_uulitin_ko
+        audio_text: Salamat po, uulitin ko.
+      - type: translate
+        prompt_en: Please listen to my pronunciation.
+        answer_tl: Pakinggan po ninyo ang bigkas ko.
+        extra_words: [isulat, bukas, wala]
+      - type: match
+        pairs:
+          - { tl: Ulitin mo nga., en: Say it again. }
+          - { tl: "Mas mabagal po.", en: "Slower, please." }
+          - { tl: Tama na ba?, en: Is that right now? }
+          - { tl: Halos tama na., en: Almost right. }
+      - type: translate
+        prompt_tl: Halos tama na ang bigkas mo.
+        answer_en: Your pronunciation is almost right.
+        extra_words: [wrong, slow, writing]
+      - type: fill_blank
+        sentence: "Mahirap para sa akin ang ___ ng NG."
+        translation: "The pronunciation of NG is hard for me."
+        answer: bigkas
+        options: [bigkas, presyo, kulay]
+      - type: listen
+        audio: pakinggan_po_ninyo_ang_bigkas_ko
+        answer_tl: Pakinggan po ninyo ang bigkas ko
+        extra_words: [isulat, ulitin]
+      - type: choice
+        prompt: "'Sanayin mo ang dila mo' means..."
+        answer: Train your tongue
+        distractors: [Rest your voice, Write it down, Read it silently]
+        audio: sanayin_mo_ang_dila_mo
+        audio_text: Sanayin mo ang dila mo.
+      - type: translate
+        prompt_en: I practice every morning.
+        answer_tl: Nagsasanay ako tuwing umaga.
+        extra_words: [gabi, minsan, hindi]

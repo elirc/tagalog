@@ -1,0 +1,406 @@
+# Generated from 067-jeepney-tricycle.yaml. Review pass 8 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: jeepney-tricycle-review-08
+title: Jeepney and tricycle - Review 8
+section: foundations
+description: "Review jeepney and tricycle. Recommended interval: three months later."
+tip: Answer from memory before using choices or hints. This long-term retention pass changes the exercise
+  order between reviews.
+lessons:
+  - id: jeepney-tricycle-2-review-08
+    title: Paying the fare - Long-term retention
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: Bayad po.
+            en: Here is my fare.
+          - tl: Pakiabot po.
+            en: Please pass this along.
+          - tl: sukli
+            en: change
+          - tl: barya
+            en: coins
+      - type: choice
+        prompt: The prefix 'paki-' turns a verb into...
+        answer: A polite request
+        distractors:
+          - A past action
+          - A question
+          - A negative
+      - audio: pakiabot_po_ng_bayad
+        type: listen
+        answer_tl: Pakiabot po ng bayad
+        extra_words:
+          - sukli
+          - salamat
+      - type: choice
+        prompt: "'Saan po kayo?' from a jeepney driver means..."
+        answer: Where are you getting off?
+        distractors:
+          - Where are you from?
+          - Where do you live?
+          - Where is your money?
+      - type: fill_blank
+        sentence: Wala po akong ___, pang-lima lang.
+        translation: I have no coins, only a fifty.
+        answer: barya
+        options:
+          - barya
+          - sukli
+          - bayad
+          - pamasahe
+      - type: translate
+        prompt_tl: Isa lang po, walang sukli.
+        answer_en: Just one fare, no change needed.
+        extra_words:
+          - two
+          - coins
+          - driver
+      - type: translate
+        prompt_en: Please pass my fare along.
+        answer_tl: Pakiabot po ng bayad ko.
+        extra_words:
+          - sukli
+          - barya
+          - salamat
+      - audio: bayad_po
+        audio_text: Bayad po.
+        type: choice
+        prompt: You hand your fare forward and say...
+        answer: Bayad po
+        distractors:
+          - Para po
+          - Tabi po
+          - Sukli po
+  - id: jeepney-tricycle-3-review-08
+    title: Getting off - Long-term retention
+    xp: 10
+    exercises:
+      - audio: para_po_sa_tabi_lang
+        audio_text: Para po, sa tabi lang.
+        type: choice
+        prompt: To ask the driver to stop, you say...
+        answer: Para po
+        distractors:
+          - Bayad po
+          - Sakay po
+          - Tabi po ako
+      - type: match
+        pairs:
+          - tl: Para po!
+            en: Stop please!
+          - tl: Sa tabi lang po.
+            en: Just at the side.
+          - tl: Sa kanto po.
+            en: At the corner.
+          - tl: Sa susunod na kanto.
+            en: At the next corner.
+      - type: choice
+        prompt: "'Lugar lang po' is another way to say..."
+        answer: Stop right here
+        distractors:
+          - Take me farther
+          - Wait a moment
+          - Keep the change
+      - audio: sa_kanto_na_lang_po
+        type: listen
+        answer_tl: Sa kanto na lang po
+        extra_words:
+          - tulay
+          - bayad
+      - type: choice
+        prompt: Which does NOT mean 'stop here'?
+        answer: Bayad po
+        distractors:
+          - Para po
+          - Sa tabi lang po
+          - Dito lang po
+      - type: fill_blank
+        sentence: ___ po, sa tapat ng bangko.
+        translation: Stop please, across from the bank.
+        answer: Para
+        options:
+          - Para
+          - Bayad
+          - Sakay
+          - Sukli
+      - type: translate
+        prompt_tl: Sa tabi lang po ng simbahan.
+        answer_en: Just by the side of the church, please.
+        extra_words:
+          - corner
+          - front
+          - market
+      - type: translate
+        prompt_en: I will get off at the next corner.
+        answer_tl: Bababa ako sa susunod na kanto.
+        extra_words:
+          - sasakay
+          - tulay
+          - bahay
+  - id: jeepney-tricycle-4-review-08
+    title: Tricycle talk - Long-term retention
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: How much to the market?
+        answer_tl: Magkano po papuntang palengke?
+        extra_words:
+          - bahay
+          - sukli
+          - mahal
+      - audio: espesyal
+        audio_text: Espesyal.
+        type: choice
+        prompt: "'Espesyal' when hiring a tricycle means..."
+        answer: You take it alone for a higher fare
+        distractors:
+          - You share with others
+          - You pay later
+          - You ride for free
+      - type: match
+        pairs:
+          - tl: espesyal
+            en: private ride
+          - tl: sabit
+            en: hanging on the side
+          - tl: pila
+            en: queue
+          - tl: hintayan
+            en: waiting spot
+      - type: choice
+        prompt: "'Nagmamadali ako' means..."
+        answer: I am in a hurry
+        distractors:
+          - I am tired
+          - I am late already
+          - I am waiting
+      - audio: mahaba_ang_pila_ngayon
+        type: listen
+        answer_tl: Mahaba ang pila ngayon
+        extra_words:
+          - maikli
+          - bukas
+      - audio: pakibilisan_po
+        audio_text: Pakibilisan po.
+        type: choice
+        prompt: How do you politely ask a tricycle driver to hurry?
+        answer: Pakibilisan po
+        distractors:
+          - Pakibagalan po
+          - Pakihinto po
+          - Pakisara po
+      - type: fill_blank
+        sentence: Mag-___ na lang po tayo, nagmamadali ako.
+        translation: Let us just make it a private ride, I am in a hurry.
+        answer: espesyal
+        options:
+          - espesyal
+          - sabit
+          - pila
+          - hintayan
+      - type: translate
+        prompt_tl: Mahaba ang pila sa hintayan.
+        answer_en: The queue at the waiting spot is long.
+        extra_words:
+          - short
+          - fare
+          - driver
+  - id: jeepney-tricycle-5-review-08
+    title: Mixed ride - Long-term retention
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: This jeepney does not pass by our street.
+        answer_tl: Hindi dumadaan ang dyip na ito sa kalye namin.
+        extra_words:
+          - traysikel
+          - malapit
+          - bukas
+      - type: translate
+        prompt_tl: Masikip sa loob ng dyip.
+        answer_en: It is cramped inside the jeepney.
+        extra_words:
+          - roomy
+          - outside
+          - fare
+      - audio: karatula
+        audio_text: Karatula.
+        type: choice
+        prompt: "'Karatula' on a jeepney tells you..."
+        answer: The route it takes
+        distractors:
+          - The fare it charges
+          - The driver's name
+          - The number of seats
+      - type: match
+        pairs:
+          - tl: ruta
+            en: route
+          - tl: karatula
+            en: signboard
+          - tl: sakay
+            en: to take on a passenger
+          - tl: masikip
+            en: cramped
+      - type: choice
+        prompt: Which sentence asks if a jeepney passes a place?
+        answer: Dumadaan po ba kayo sa Quiapo?
+        distractors:
+          - Malapit po ba ang Quiapo?
+          - Magkano po sa Quiapo?
+          - Taga-Quiapo po ba kayo?
+      - audio: masikip_po_dito_sa_likod
+        type: listen
+        answer_tl: Masikip po dito sa likod
+        extra_words:
+          - maluwag
+          - harap
+      - type: choice
+        prompt: A driver shouts 'Sakay na!' He means...
+        answer: Get on board
+        distractors:
+          - Get off now
+          - We are full
+          - Pay your fare
+      - type: fill_blank
+        sentence: Ano pong ___ ang dyip na ito?
+        translation: What route does this jeepney take?
+        answer: ruta
+        options:
+          - ruta
+          - karatula
+          - pila
+          - upuan
+  - id: jeepney-tricycle-6-review-08
+    title: A full ride - Long-term retention
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ na po ako dito sa tabi.
+        translation: I will get off right here at the side.
+        answer: Bababa
+        options:
+          - Bababa
+          - Sasakay
+          - Dadaan
+          - Maghihintay
+      - type: translate
+        prompt_tl: Pakisukli na lang po, salamat.
+        answer_en: My change, please, thank you.
+        extra_words:
+          - fare
+          - driver
+          - corner
+      - type: translate
+        prompt_en: One fare to the church, please.
+        answer_tl: Isa po papuntang simbahan.
+        extra_words:
+          - dalawa
+          - bayad
+          - kanto
+      - type: match
+        pairs:
+          - tl: Isa po.
+            en: One passenger please.
+          - tl: Pakisukli po.
+            en: My change please.
+          - tl: Salamat po.
+            en: Thank you.
+          - tl: Dito na po.
+            en: Right here please.
+      - type: choice
+        prompt: You board, sit, and hand your money forward. In order you say...
+        answer: Bayad po, then Para po
+        distractors:
+          - Para po, then Bayad po
+          - Sukli po, then Sakay po
+          - Tabi po, then Sukli po
+      - type: translate
+        prompt_en: Thank you, driver.
+        answer_tl: Salamat po, manong.
+        extra_words:
+          - drayber
+          - sukli
+          - bayad
+      - audio: bayad_po_isa_lang
+        type: listen
+        answer_tl: Bayad po, isa lang
+        extra_words:
+          - dalawa
+          - sukli
+      - type: choice
+        prompt: The driver says 'Wala akong sukli.' You reply...
+        answer: May barya po ako
+        distractors:
+          - Wala rin po akong bayad
+          - Sarado na po
+          - Para na po sa akin
+  - id: jeepney-tricycle-1-review-08
+    title: The ride - Long-term retention
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I will ride a tricycle.
+        answer_tl: Sasakay ako ng traysikel.
+        extra_words:
+          - dyip
+          - bukas
+          - bahay
+      - type: choice
+        prompt: Who drives a jeepney?
+        answer: drayber
+        distractors:
+          - pasahero
+          - tindera
+          - guwardiya
+      - audio: puno_na_po_ang_dyip
+        type: listen
+        answer_tl: Puno na po ang dyip
+        extra_words:
+          - traysikel
+          - wala
+      - type: fill_blank
+        sentence: Wala nang bakanteng ___ sa likod.
+        translation: There is no more empty seat at the back.
+        answer: upuan
+        options:
+          - upuan
+          - pasahero
+          - dyip
+      - type: translate
+        prompt_tl: Puno na ang dyip.
+        answer_en: The jeepney is full.
+        extra_words:
+          - empty
+          - slow
+          - tricycle
+      - audio: pasahero
+        audio_text: Pasahero.
+        type: choice
+        prompt: "'Pasahero' means..."
+        answer: Passenger
+        distractors:
+          - Driver
+          - Conductor
+          - Ticket
+      - audio: traysikel
+        audio_text: Traysikel.
+        type: choice
+        prompt: "'Traysikel' means..."
+        answer: A motorcycle with a sidecar
+        distractors:
+          - A three-wheeled bicycle
+          - A small van
+          - A pedicab
+      - type: match
+        pairs:
+          - tl: dyip
+            en: jeepney
+          - tl: traysikel
+            en: tricycle
+          - tl: pasahero
+            en: passenger
+          - tl: upuan
+            en: seat

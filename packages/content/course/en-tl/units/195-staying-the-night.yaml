@@ -1,0 +1,292 @@
+id: staying-the-night
+title: Staying the night
+section: everyday
+description: Invite someone to sleep over, get the bedding ready, and see them off in the morning.
+tip: >-
+  To stay the night at someone's house is "matulog dito" or "magpalipas ng
+  gabi". The usual offer is "Dito ka na matulog, gabi na." A sleeping mat is
+  "banig", a blanket is "kumot" and a pillow is "unan". A guest who does not
+  want to put the household out says "Huwag na kayong mag-abala."
+lessons:
+  - id: staying-the-night-1
+    title: Offering to stay
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: bisita, en: guest }
+          - { tl: matulog, en: to sleep }
+          - { tl: magpalipas ng gabi, en: to stay the night }
+          - { tl: malayo, en: far }
+      - type: choice
+        prompt: "'Dito ka na matulog, gabi na' means..."
+        answer: Sleep here, it is late
+        distractors:
+          - "Go home, it is late"
+          - "Eat here, it is late"
+          - "Wake up, it is late"
+        audio: dito_ka_na_matulog_gabi_na
+        audio_text: Dito ka na matulog, gabi na.
+      - type: translate
+        prompt_en: You can sleep here tonight.
+        answer_tl: Pwede kang matulog dito mamayang gabi.
+        extra_words: [umaga, bukas, bahay]
+      - type: fill_blank
+        sentence: "Malayo ang byahe mo kaya ___ ka na dito."
+        translation: "Your trip is far so just sleep here."
+        answer: matulog
+        options: [matulog, kumain, maligo]
+      - type: translate
+        prompt_tl: Huwag na kayong mag-abala, ayos lang ako.
+        answer_en: Do not trouble yourselves, I am fine.
+        extra_words: [worry, tomorrow, tired]
+      - type: listen
+        audio: pwede_kang_matulog_dito_mamayang_gabi
+        answer_tl: Pwede kang matulog dito mamayang gabi
+        extra_words: [bukas, bahay]
+      - type: choice
+        prompt: "Which asks if the guest will stay the night?"
+        answer: Dito ka na ba matutulog?
+        distractors:
+          - "Uuwi ka na ba mamaya?"
+          - "Kakain ka na ba ngayon?"
+          - "Babalik ka pa ba bukas?"
+      - type: translate
+        prompt_en: The rain outside is strong.
+        answer_tl: Malakas ang ulan sa labas.
+        extra_words: [hangin, umaga, bahay]
+  - id: staying-the-night-2
+    title: Getting the bed ready
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: kumot, en: blanket }
+          - { tl: unan, en: pillow }
+          - { tl: banig, en: sleeping mat }
+          - { tl: kutson, en: mattress }
+      - type: choice
+        prompt: "'Maglalatag ako ng banig sa sala' means..."
+        answer: I will lay out a mat in the living room
+        distractors:
+          - "I will fold the mat in the living room"
+          - "I will wash the mat in the living room"
+          - "I will put away the mat in the living room"
+        audio: maglalatag_ako_ng_banig_sa_sala
+        audio_text: Maglalatag ako ng banig sa sala.
+      - type: translate
+        prompt_en: I will get you a pillow and a blanket.
+        answer_tl: Ikukuha kita ng unan at kumot.
+        extra_words: [banig, bukas, tubig]
+      - type: fill_blank
+        sentence: "Malamig ngayong gabi kaya kailangan mo ng makapal na ___."
+        translation: "It is cold tonight so you need a thick blanket."
+        answer: kumot
+        options: [kumot, unan, banig]
+      - type: translate
+        prompt_tl: Bago ang mga punda ng unan.
+        answer_en: The pillowcases are new.
+        extra_words: [blanket, old, thick]
+      - type: listen
+        audio: ikukuha_kita_ng_unan_at_kumot
+        answer_tl: Ikukuha kita ng unan at kumot
+        extra_words: [banig, tubig]
+      - type: choice
+        prompt: "Which offers the bed to the guest?"
+        answer: Sa kama ka na matulog
+        distractors:
+          - "Sa sala ka na maghintay"
+          - "Sa kusina ka na kumain"
+          - "Sa labas ka na maghintay"
+      - type: translate
+        prompt_en: The electric fan is beside the bed.
+        answer_tl: Nasa tabi ng kama ang bentilador.
+        extra_words: [unan, bukas, kwarto]
+  - id: staying-the-night-3
+    title: The bathroom and the towel
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: tuwalya, en: towel }
+          - { tl: sipilyo, en: toothbrush }
+          - { tl: banyo, en: bathroom }
+          - { tl: sabon, en: soap }
+      - type: choice
+        prompt: "'May ekstrang tuwalya sa banyo' means..."
+        answer: There is an extra towel in the bathroom
+        distractors:
+          - "There is an extra soap in the bathroom"
+          - "There is an extra toothbrush in the bathroom"
+          - "There is an extra blanket in the bathroom"
+        audio: may_ekstrang_tuwalya_sa_banyo
+        audio_text: May ekstrang tuwalya sa banyo.
+      - type: translate
+        prompt_en: You can take a bath in the morning.
+        answer_tl: Pwede kang maligo sa umaga.
+        extra_words: [gabi, banyo, bukas]
+      - type: fill_blank
+        sentence: "Bago ang ___ na ito, gamitin mo na."
+        translation: "This toothbrush is new, go ahead and use it."
+        answer: sipilyo
+        options: [sipilyo, tuwalya, unan]
+      - type: translate
+        prompt_tl: Nasa itaas ang banyo, sa kanan.
+        answer_en: The bathroom is upstairs, on the right.
+        extra_words: [left, downstairs, kitchen]
+      - type: listen
+        audio: pwede_kang_maligo_sa_umaga
+        answer_tl: Pwede kang maligo sa umaga
+        extra_words: [gabi, banyo]
+      - type: choice
+        prompt: "Which asks where to hang the towel?"
+        answer: Saan ko isasabit ang tuwalya?
+        distractors:
+          - "Kailan ko isasabit ang tuwalya?"
+          - "Bakit ko isasabit ang tuwalya?"
+          - "Sino ang magsasabit ng tuwalya?"
+      - type: translate
+        prompt_en: Switch off the light when you go to sleep.
+        answer_tl: Patayin mo ang ilaw kapag matutulog ka na.
+        extra_words: [buksan, umaga, banyo]
+  - id: staying-the-night-4
+    title: Who sleeps where
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: sahig, en: floor }
+          - { tl: sala, en: living room }
+          - { tl: kwarto, en: bedroom }
+          - { tl: katabi, en: next to someone }
+      - type: choice
+        prompt: "'Sa sala kami matutulog ng mga bata' means..."
+        answer: The children and I will sleep in the living room
+        distractors:
+          - "The children and I will eat in the living room"
+          - "The children and I will wait in the living room"
+          - "The children and I will play in the living room"
+        audio: sa_sala_kami_matutulog_ng_mga_bata
+        audio_text: Sa sala kami matutulog ng mga bata.
+      - type: translate
+        prompt_en: The room upstairs is yours.
+        answer_tl: Sa iyo ang kwarto sa itaas.
+        extra_words: [sala, bukas, kama]
+      - type: fill_blank
+        sentence: "Sa ___ na lang ako matutulog, ayos lang."
+        translation: "I will just sleep in the living room, it is fine."
+        answer: sala
+        options: [sala, banyo, kusina]
+      - type: translate
+        prompt_tl: Huwag kang mahiya, marami kaming unan.
+        answer_en: Do not be shy, we have many pillows.
+        extra_words: [blankets, few, tired]
+      - type: listen
+        audio: sa_iyo_ang_kwarto_sa_itaas
+        answer_tl: Sa iyo ang kwarto sa itaas
+        extra_words: [sala, kama]
+      - type: choice
+        prompt: "Which says there is enough room for everyone?"
+        answer: Kasya tayong lahat dito
+        distractors:
+          - "Kulang ang lugar para sa lahat"
+          - "Masikip dito para sa lahat"
+          - "Wala nang lugar para sa iba"
+      - type: translate
+        prompt_en: The children sleep early.
+        answer_tl: Maagang natutulog ang mga bata.
+        extra_words: [gabi, kwarto, bukas]
+  - id: staying-the-night-5
+    title: The morning after
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: almusal, en: breakfast }
+          - { tl: gumising, en: to wake up }
+          - { tl: kape, en: coffee }
+          - { tl: tiklupin, en: to fold }
+      - type: choice
+        prompt: "'Gising ka na pala, may kape sa kusina' means..."
+        answer: You are awake, there is coffee in the kitchen
+        distractors:
+          - "You are awake, there is rice in the kitchen"
+          - "You are awake, there is water in the kitchen"
+          - "You are awake, there is bread in the kitchen"
+        audio: gising_ka_na_pala_may_kape_sa_kusina
+        audio_text: Gising ka na pala, may kape sa kusina.
+      - type: translate
+        prompt_en: Did you sleep well?
+        answer_tl: Nakatulog ka ba nang maayos?
+        extra_words: [maaga, gabi, kape]
+      - type: fill_blank
+        sentence: "___ mo na lang ang kumot sa kama."
+        translation: "Just fold the blanket on the bed."
+        answer: Tiklupin
+        options: [Tiklupin, Labhan, Itapon]
+      - type: translate
+        prompt_tl: Kumain ka muna bago ka umalis.
+        answer_en: Eat first before you leave.
+        extra_words: [sleep, after, coffee]
+      - type: listen
+        audio: nakatulog_ka_ba_nang_maayos
+        answer_tl: Nakatulog ka ba nang maayos
+        extra_words: [maaga, kape]
+      - type: choice
+        prompt: "Which says you slept soundly?"
+        answer: Mahimbing ang tulog ko kagabi
+        distractors:
+          - "Hindi ako nakatulog kagabi"
+          - "Puyat ako mula kagabi"
+          - "Gising pa ako nang alas dos"
+      - type: translate
+        prompt_en: Thank you for the coffee.
+        answer_tl: Salamat po sa kape.
+        extra_words: [almusal, bukas, tulog]
+  - id: staying-the-night-6
+    title: Seeing them off
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "Which invites the guest to come again?"
+        answer: Bumalik ka ulit kapag may oras ka
+        distractors:
+          - "Tumawag ka na lang kapag may oras ka"
+          - "Magpahinga ka muna kapag may oras ka"
+          - "Kumain ka muna kapag may oras ka"
+        audio: bumalik_ka_ulit_kapag_may_oras_ka
+        audio_text: Bumalik ka ulit kapag may oras ka.
+      - type: match
+        pairs:
+          - { tl: umuwi, en: to go home }
+          - { tl: ihatid, en: to see someone off }
+          - { tl: sundo, en: the person fetching someone }
+          - { tl: daan, en: the way }
+      - type: translate
+        prompt_en: I will see you out to the gate.
+        answer_tl: Ihahatid kita sa gate.
+        extra_words: [bukas, bahay, sundo]
+      - type: fill_blank
+        sentence: "___ ka sa daan, madulas dahil sa ulan."
+        translation: "Be careful on the road, it is slippery because of the rain."
+        answer: Ingat
+        options: [Ingat, Tulog, Kain]
+      - type: translate
+        prompt_tl: Salamat sa lahat, aalis na kami.
+        answer_en: Thank you for everything, we are leaving now.
+        extra_words: [tomorrow, sleeping, coffee]
+      - type: listen
+        audio: ihahatid_kita_sa_gate
+        answer_tl: Ihahatid kita sa gate
+        extra_words: [bukas, bahay]
+      - type: choice
+        prompt: "Which says the guest's ride is here?"
+        answer: Nandito na ang sundo mo
+        distractors:
+          - "Nandito na ang bisita mo"
+          - "Nandito na ang kumot mo"
+          - "Nandito na ang kape mo"
+      - type: translate
+        prompt_en: Visit us again next month.
+        answer_tl: Dumalaw ka ulit sa amin sa susunod na buwan.
+        extra_words: [bukas, umaga, bahay]

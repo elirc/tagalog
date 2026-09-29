@@ -1,0 +1,365 @@
+# Generated from 163-social-media.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: social-media-review-01
+title: Social media - Review 1
+section: everyday
+description: "Review social media. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: social-media-1-review-01
+    title: Posts and feeds - Recognition
+    xp: 10
+    exercises:
+      - audio: litrato
+        audio_text: Litrato.
+        type: choice
+        prompt: "'Litrato' means..."
+        answer: Photo
+        distractors:
+          - Video
+          - Message
+          - Profile
+      - audio: nag_post_siya
+        audio_text: Nag-post siya.
+        type: choice
+        prompt: "'Nag-post siya' means..."
+        answer: He posted
+        distractors:
+          - He liked it
+          - He shared it
+          - He deleted it
+      - type: translate
+        prompt_tl: Nakita ko ang post mo.
+        answer_en: I saw your post.
+        extra_words:
+          - liked, photo, tomorrow
+      - type: fill_blank
+        sentence: Nag-post siya ng bagong ___.
+        translation: She posted a new photo.
+        answer: litrato
+        options:
+          - litrato
+          - kanta
+          - tiket
+      - audio: nakita_ko_sa_feed
+        type: listen
+        answer_tl: Nakita ko sa feed
+        extra_words:
+          - litrato, post
+      - audio: nag_post_ako_kahapon
+        audio_text: Nag-post ako kahapon.
+        type: choice
+        prompt: How do you say you posted yesterday?
+        answer: Nag-post ako kahapon
+        distractors:
+          - Mag-po-post ako kahapon
+          - Nag-post ako bukas
+          - Wala akong post kahapon
+      - type: translate
+        prompt_en: Your photo is beautiful.
+        answer_tl: Maganda ang litrato mo.
+        extra_words:
+          - pangit, post, bago
+      - type: match
+        pairs:
+          - tl: post
+            en: post
+          - tl: litrato
+            en: photo
+          - tl: kuwento
+            en: story
+          - tl: nakita
+            en: saw
+  - id: social-media-2-review-01
+    title: Likes and comments - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Please like my photo.
+        answer_tl: Pakilike naman ang litrato ko.
+        extra_words:
+          - share, post, bukas
+      - type: translate
+        prompt_tl: Ang dami mong like sa post na 'yan.
+        answer_en: You got a lot of likes on that post.
+        extra_words:
+          - few, comment, photo
+      - type: fill_blank
+        sentence: ___ ko ang video kasi nakakatawa.
+        translation: I shared the video because it's funny.
+        answer: Nag-share
+        options:
+          - Nag-share
+          - Nag-delete
+          - Nag-block
+      - audio: nag_like_ako_sa_litrato_mo
+        type: listen
+        answer_tl: Nag-like ako sa litrato mo
+        extra_words:
+          - comment, share
+      - type: choice
+        prompt: Which asks who commented?
+        answer: Sino ang nag-comment?
+        distractors:
+          - Ano ang nag-comment?
+          - Saan nag-comment?
+          - Kailan nag-comment?
+      - type: translate
+        prompt_tl: Hindi ko pa nababasa ang mga comment.
+        answer_en: I haven't read the comments yet.
+        extra_words:
+          - already, posts, photos
+      - type: match
+        pairs:
+          - tl: nag-like
+            en: liked it
+          - tl: nag-comment
+            en: commented
+          - tl: nag-share
+            en: shared
+          - tl: sumundot
+            en: to poke
+      - audio: nag_comment_ako_sa_post_mo
+        audio_text: Nag-comment ako sa post mo.
+        type: choice
+        prompt: "'Nag-comment ako sa post mo' means..."
+        answer: I commented on your post
+        distractors:
+          - I shared your post
+          - I deleted your post
+          - I saved your post
+  - id: social-media-3-review-01
+    title: Following people - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Ang dami niyang tagasunod.
+        answer_en: She has a lot of followers.
+        extra_words:
+          - few, photos, comments
+      - type: fill_blank
+        sentence: Ano ang ___ mo sa Instagram?
+        translation: What's your username on Instagram?
+        answer: username
+        options:
+          - username
+          - litrato
+          - numero
+      - audio: pribado_lang_ang_account_ko
+        type: listen
+        answer_tl: Pribado lang ang account ko
+        extra_words:
+          - profile, tagasunod
+      - type: choice
+        prompt: Which asks to be added?
+        answer: Pwede mo ba akong i-add?
+        distractors:
+          - Pwede mo ba akong i-block?
+          - Pwede mo bang burahin?
+          - Pwede ba tayong umuwi?
+      - type: translate
+        prompt_en: I don't know that account.
+        answer_tl: Hindi ko kilala ang account na 'yan.
+        extra_words:
+          - kilala, litrato, bago
+      - type: match
+        pairs:
+          - tl: sumusunod
+            en: following
+          - tl: tagasunod
+            en: follower
+          - tl: profile
+            en: profile
+          - tl: pribado
+            en: private
+      - audio: pribado_ang_account_ko
+        audio_text: Pribado ang account ko.
+        type: choice
+        prompt: "'Pribado ang account ko' means..."
+        answer: My account is private
+        distractors:
+          - My account is new
+          - My account is popular
+          - My account is gone
+      - type: translate
+        prompt_en: I'll follow you back.
+        answer_tl: Ifo-follow din kita.
+        extra_words:
+          - hindi, post, bukas
+  - id: social-media-4-review-01
+    title: What I saw online - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Huwag mong paniwalaan, ___ 'yan.
+        translation: Don't believe it, that's fake.
+        answer: peke
+        options:
+          - peke
+          - totoo
+          - bago
+      - audio: chismis_lang_iyan
+        type: listen
+        answer_tl: Chismis lang iyan
+        extra_words:
+          - totoo, peke
+      - type: choice
+        prompt: Which asks where someone read it?
+        answer: Saan mo nabasa 'yan?
+        distractors:
+          - Sino ang nagbasa niyan?
+          - Bakit ka nagbasa?
+          - Kailan ka babasa?
+      - type: translate
+        prompt_tl: Tingnan mo muna kung totoo bago mo i-share.
+        answer_en: Check whether it's true before you share it.
+        extra_words:
+          - after, delete, comment
+      - type: match
+        pairs:
+          - tl: kumakalat
+            en: spreading
+          - tl: totoo
+            en: "true"
+          - tl: peke
+            en: fake
+          - tl: chismis
+            en: gossip
+      - audio: peke_ang_balitang_iyan
+        audio_text: Peke ang balitang 'yan.
+        type: choice
+        prompt: "'Peke ang balitang 'yan' means..."
+        answer: That news is fake
+        distractors:
+          - That news is old
+          - That news is sad
+          - That news is important
+      - type: translate
+        prompt_tl: Kumakalat ang video sa Facebook.
+        answer_en: The video is spreading on Facebook.
+        extra_words:
+          - photo, deleted, yesterday
+      - type: translate
+        prompt_en: Is that true?
+        answer_tl: Totoo ba 'yan?
+        extra_words:
+          - peke, saan, bukas
+  - id: social-media-5-review-01
+    title: Online mix - Recognition
+    xp: 10
+    exercises:
+      - audio: burahin_mo_na_ang_post
+        type: listen
+        answer_tl: Burahin mo na ang post
+        extra_words:
+          - i-save, litrato
+      - audio: lowbat_na_ang_cellphone_ko
+        audio_text: Lowbat na ang cellphone ko.
+        type: choice
+        prompt: Which says your phone battery is low?
+        answer: Lowbat na ang cellphone ko
+        distractors:
+          - Bago ang cellphone ko
+          - Nawala ang cellphone ko
+          - Mahal ang cellphone ko
+      - type: translate
+        prompt_en: I'll reply to your comment later.
+        answer_tl: Sasagutin ko mamaya ang comment mo.
+        extra_words:
+          - ngayon, post, litrato
+      - type: match
+        pairs:
+          - tl: bumaba
+            en: to scroll down
+          - tl: burahin
+            en: to delete
+          - tl: i-save
+            en: to save
+          - tl: online
+            en: online
+      - type: translate
+        prompt_en: I deleted the post.
+        answer_tl: Binura ko ang post.
+        extra_words:
+          - ni-like, litrato, bukas
+      - audio: buong_araw_akong_naka_scroll
+        audio_text: Buong araw akong naka-scroll.
+        type: choice
+        prompt: "'Buong araw akong naka-scroll' means..."
+        answer: I scrolled all day
+        distractors:
+          - I posted all day
+          - I slept all day
+          - I worked all day
+      - type: fill_blank
+        sentence: Ni-___ ko ang litrato para hindi mawala.
+        translation: I saved the photo so it wouldn't get lost.
+        answer: save
+        options:
+          - save
+          - share
+          - delete
+      - type: translate
+        prompt_tl: Online ka pa ba?
+        answer_en: Are you still online?
+        extra_words:
+          - offline, tomorrow, who
+  - id: social-media-6-review-01
+    title: Talking about a post - Recognition
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: Which is a kind comment to leave?
+        answer: Ang ganda ng litrato, congrats
+        distractors:
+          - Pangit ng litrato mo
+          - Sino ka ba talaga
+          - Wala akong pakialam
+      - type: translate
+        prompt_tl: Mag-comment ka na rin para makita nila.
+        answer_en: Leave a comment too so they'll see it.
+        extra_words:
+          - delete, later, photo
+      - audio: nakita_mo_ba_ang_post_ni_ate
+        audio_text: Nakita mo ba ang post ni Ate?
+        type: choice
+        prompt: Someone asks 'Nakita mo ba ang post ni Ate?' What do they want to know?
+        answer: Whether you saw your sister's post
+        distractors:
+          - Whether you liked it
+          - Who posted it
+          - When it was posted
+      - type: translate
+        prompt_en: Yes, I saw it this morning.
+        answer_tl: Oo, nakita ko kaninang umaga.
+        extra_words:
+          - gabi, post, bukas
+      - type: match
+        pairs:
+          - tl: kanina
+            en: earlier today
+          - tl: kaninang umaga
+            en: this morning
+          - tl: nakakatuwa
+            en: heartwarming
+          - tl: nakakainis
+            en: annoying
+      - type: translate
+        prompt_tl: Nakakatuwa ang mga litrato nila.
+        answer_en: Their photos are heartwarming.
+        extra_words:
+          - annoying, old, mine
+      - type: fill_blank
+        sentence: Nag-post sila ___ litrato ng anak nila.
+        translation: They posted a photo of their child.
+        answer: ng
+        options:
+          - ng
+          - nang
+          - sa
+      - audio: sobrang_ganda_ng_post_nila
+        type: listen
+        answer_tl: Sobrang ganda ng post nila
+        extra_words:
+          - litrato, kanina

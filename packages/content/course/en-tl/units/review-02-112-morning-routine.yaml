@@ -1,0 +1,422 @@
+# Generated from 112-morning-routine.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: morning-routine-review-02
+title: Morning routine - Review 2
+section: everyday
+description: "Review morning routine. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: morning-routine-2-review-02
+    title: Washing up - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Naliligo ako tuwing umaga.
+        answer_en: I take a bath every morning.
+        accept:
+          - I shower every morning
+        extra_words:
+          - night
+          - sleep
+          - eat
+      - audio: nagsisipilyo_ako
+        audio_text: Nagsisipilyo ako.
+        type: choice
+        prompt: "'Nagsisipilyo ako' means..."
+        answer: I'm brushing my teeth
+        distractors:
+          - I'm washing my face
+          - I'm taking a bath
+          - I'm combing my hair
+      - type: match
+        pairs:
+          - tl: maligo
+            en: to take a bath
+          - tl: magsipilyo
+            en: to brush your teeth
+          - tl: maghilamos
+            en: to wash your face
+          - tl: sabon
+            en: soap
+      - type: translate
+        prompt_tl: Ubos na ang sabon.
+        answer_en: The soap is all gone.
+        accept:
+          - We're out of soap
+        extra_words:
+          - towel
+          - water
+          - cold
+      - audio: tuwalya
+        audio_text: Tuwalya.
+        type: choice
+        prompt: "'Tuwalya' means..."
+        answer: Towel
+        distractors:
+          - Soap
+          - Toothbrush
+          - Comb
+      - audio: naghihilamos_ako
+        type: listen
+        answer_tl: Naghihilamos ako
+        extra_words:
+          - nagsisipilyo
+          - naliligo
+      - type: fill_blank
+        sentence: Malamig ang ___ sa umaga.
+        translation: The water is cold in the morning.
+        answer: tubig
+        options:
+          - tubig
+          - sabon
+          - tuwalya
+      - type: translate
+        prompt_en: Where is the soap?
+        answer_tl: Nasaan ang sabon?
+        extra_words:
+          - tuwalya
+          - banyo
+          - tubig
+  - id: morning-routine-3-review-02
+    title: Getting dressed - Guided recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Suot ko ang ___ ko.
+        translation: I'm wearing my uniform.
+        answer: uniporme
+        options:
+          - uniporme
+          - sabon
+          - alarm
+      - type: translate
+        prompt_en: I am combing my hair.
+        answer_tl: Nagsusuklay ako.
+        extra_words:
+          - nagbibihis
+          - naliligo
+          - siya
+      - audio: nagbibihis_na_siya
+        audio_text: Nagbibihis na siya.
+        type: choice
+        prompt: "'Nagbibihis na siya' means..."
+        answer: She is getting dressed now
+        distractors:
+          - She is bathing now
+          - She is leaving now
+          - She is eating now
+      - type: match
+        pairs:
+          - tl: magbihis
+            en: to get dressed
+          - tl: magsuklay
+            en: to comb your hair
+          - tl: uniporme
+            en: uniform
+          - tl: sapatos
+            en: shoes
+      - type: translate
+        prompt_en: My uniform is clean.
+        answer_tl: Malinis ang uniporme ko.
+        extra_words:
+          - marumi
+          - sapatos
+          - luma
+      - type: translate
+        prompt_tl: Nasaan ang sapatos ko?
+        answer_en: Where are my shoes?
+        extra_words:
+          - uniform
+          - comb
+          - towel
+      - audio: nagbibihis_ako_agad
+        type: listen
+        answer_tl: Nagbibihis ako agad
+        extra_words:
+          - nagsusuklay
+          - mabagal
+      - audio: ano_ang_isusuot_mo
+        audio_text: Ano ang isusuot mo?
+        type: choice
+        prompt: How do you ask 'What will you wear?'
+        answer: Ano ang isusuot mo?
+        distractors:
+          - Saan ka pupunta?
+          - Ano ang kinain mo?
+          - Sino ang kasama mo?
+  - id: morning-routine-4-review-02
+    title: Breakfast and leaving - Guided recall
+    xp: 10
+    exercises:
+      - audio: anong_oras_ka_umaalis
+        audio_text: Anong oras ka umaalis?
+        type: choice
+        prompt: Which asks 'What time do you leave?'
+        answer: Anong oras ka umaalis?
+        distractors:
+          - Anong oras ka natutulog?
+          - Saan ka nag-aalmusal?
+          - Sino ang kasama mo?
+      - type: fill_blank
+        sentence: ___ na ako, papasok pa ako.
+        translation: I'm leaving now, I still have to go to work.
+        answer: Aalis
+        options:
+          - Aalis
+          - Gigising
+          - Maliligo
+      - type: translate
+        prompt_tl: Pagkatapos maligo, nag-aalmusal ako.
+        answer_en: After bathing, I eat breakfast.
+        extra_words:
+          - before
+          - sleep
+          - leave
+      - audio: nag_aalmusal_kami_nang_alas_siyete
+        audio_text: Nag-aalmusal kami nang alas-siyete.
+        type: choice
+        prompt: "'Nag-aalmusal kami nang alas-siyete' means..."
+        answer: We eat breakfast at seven
+        distractors:
+          - We leave at seven
+          - We wake up at seven
+          - We cook at seven
+      - type: match
+        pairs:
+          - tl: mag-almusal
+            en: to eat breakfast
+          - tl: almusal
+            en: breakfast
+          - tl: umalis
+            en: to leave
+          - tl: pagkatapos
+            en: after
+      - type: translate
+        prompt_tl: Nagmamadali ako.
+        answer_en: I'm in a hurry.
+        accept:
+          - I'm rushing
+        extra_words:
+          - tired
+          - late
+          - slow
+      - hint: '"Tuwing" marks a repeated habit.'
+        type: translate
+        prompt_en: I drink coffee every morning.
+        answer_tl: Umiinom ako ng kape tuwing umaga.
+        extra_words:
+          - gatas
+          - gabi
+          - kumakain
+      - audio: aalis_na_ako
+        type: listen
+        answer_tl: Aalis na ako
+        extra_words:
+          - gigising
+          - mamaya
+  - id: morning-routine-5-review-02
+    title: The whole morning - Guided recall
+    xp: 10
+    exercises:
+      - audio: nagmamadali_ako_tuwing_umaga
+        type: listen
+        answer_tl: Nagmamadali ako tuwing umaga
+        extra_words:
+          - tahimik
+          - gabi
+      - audio: lagi_akong_abala_sa_umaga
+        audio_text: Lagi akong abala sa umaga.
+        type: choice
+        prompt: How do you say your morning is always busy?
+        answer: Lagi akong abala sa umaga
+        distractors:
+          - Lagi akong tulog sa umaga
+          - Wala akong ginagawa sa umaga
+          - Maaga akong umuuwi
+      - type: fill_blank
+        sentence: Pagkatapos mag-almusal, ___ na ako.
+        translation: After eating breakfast, I leave.
+        answer: umaalis
+        options:
+          - umaalis
+          - natutulog
+          - naliligo
+      - type: translate
+        prompt_tl: Gumigising ako nang alas-singko tuwing Lunes.
+        answer_en: I wake up at five every Monday.
+        extra_words:
+          - Sunday
+          - sleep
+          - late
+      - audio: huli_na_ako
+        audio_text: Huli na ako.
+        type: choice
+        prompt: "'Huli na ako' means..."
+        answer: I'm late
+        distractors:
+          - I'm early
+          - I'm ready
+          - I'm tired
+      - type: match
+        pairs:
+          - tl: agad
+            en: right away
+          - tl: tuwing
+            en: every time
+          - tl: nagmamadali
+            en: in a hurry
+          - tl: huli
+            en: late
+      - type: translate
+        prompt_tl: Maaga akong bumangon kaninang umaga.
+        answer_en: I got out of bed early this morning.
+        accept:
+          - I got up early this morning
+        extra_words:
+          - tonight
+          - slowly
+          - late
+      - type: translate
+        prompt_en: I don't have time for breakfast.
+        answer_tl: Walang oras para sa almusal.
+        extra_words:
+          - marami
+          - gabi
+          - kape
+  - id: morning-routine-6-review-02
+    title: Talking about mornings - Guided recall
+    xp: 10
+    exercises:
+      - audio: sige_mag_ingat_ka
+        audio_text: Sige, mag-ingat ka.
+        type: choice
+        prompt: Someone says 'Huli na ako.' What is a kind reply?
+        answer: Sige, mag-ingat ka
+        distractors:
+          - Masarap ba?
+          - Magkano po?
+          - Tulog pa siya
+      - audio: ano_ang_ginagawa_mo_sa_umaga
+        type: listen
+        answer_tl: Ano ang ginagawa mo sa umaga
+        extra_words:
+          - gabi
+          - kanina
+      - type: fill_blank
+        sentence: ___ ka ba gumigising nang maaga?
+        translation: Do you usually wake up early?
+        answer: Lagi
+        options:
+          - Lagi
+          - Wala
+          - Saan
+      - type: translate
+        prompt_tl: Tahimik ang bahay tuwing umaga.
+        answer_en: The house is quiet every morning.
+        extra_words:
+          - noisy
+          - night
+          - small
+      - type: translate
+        prompt_en: What do you do in the morning?
+        answer_tl: Ano ang ginagawa mo sa umaga?
+        extra_words:
+          - gabi
+          - saan
+          - kanina
+      - type: match
+        pairs:
+          - tl: kaninang umaga
+            en: this morning
+          - tl: mamaya
+            en: later
+          - tl: abala
+            en: busy
+          - tl: tahimik
+            en: quiet
+      - audio: mga_alas_sais_ng_umaga
+        audio_text: Mga alas-sais ng umaga.
+        type: choice
+        prompt: A friend asks 'Anong oras ka gumigising?' Answer naturally.
+        answer: Mga alas-sais ng umaga
+        distractors:
+          - Sa bahay lang
+          - Kasama ko sila
+          - Mamaya na lang
+      - type: translate
+        prompt_en: I woke up late this morning.
+        answer_tl: Huli akong gumising kaninang umaga.
+        extra_words:
+          - maaga
+          - bukas
+          - natulog
+  - id: morning-routine-1-review-02
+    title: Waking up - Guided recall
+    xp: 10
+    exercises:
+      - audio: gumising
+        audio_text: Gumising.
+        type: choice
+        prompt: "'Gumising' means..."
+        answer: To wake up
+        distractors:
+          - To sleep
+          - To get dressed
+          - To eat
+      - type: match
+        pairs:
+          - tl: gumising
+            en: to wake up
+          - tl: bumangon
+            en: to get out of bed
+          - tl: maaga
+            en: early
+          - tl: alarm
+            en: alarm
+      - type: translate
+        prompt_en: My alarm is loud.
+        answer_tl: Malakas ang alarm ko.
+        extra_words:
+          - mahina
+          - gabi
+          - gumising
+      - audio: bumabangon_agad_ako
+        audio_text: Bumabangon agad ako.
+        type: choice
+        prompt: Which one means 'I get out of bed right away'?
+        answer: Bumabangon agad ako
+        distractors:
+          - Natutulog pa ako
+          - Maaga ang alarm ko
+          - Naliligo ako agad
+      - audio: gumigising_ako_nang_maaga
+        type: listen
+        answer_tl: Gumigising ako nang maaga
+        extra_words:
+          - gabi
+          - natutulog
+      - type: fill_blank
+        sentence: ___ ako nang alas-sais.
+        translation: I wake up at six.
+        answer: Gumigising
+        options:
+          - Gumigising
+          - Natutulog
+          - Kumakain
+      - type: translate
+        prompt_tl: Gumigising ako nang maaga.
+        answer_en: I wake up early.
+        extra_words:
+          - late
+          - sleep
+          - night
+      - audio: maaga
+        audio_text: Maaga.
+        type: choice
+        prompt: "'Maaga' means..."
+        answer: Early
+        distractors:
+          - Late
+          - Slowly
+          - Tired

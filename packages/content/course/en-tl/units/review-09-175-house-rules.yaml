@@ -1,0 +1,403 @@
+# Generated from 175-house-rules.yaml. Review pass 9 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: house-rules-review-09
+title: House rules - Review 9
+section: everyday
+description: "Review house rules. Recommended interval: at the mastery checkpoint."
+tip: Answer from memory before using choices or hints. This mastery check pass changes the exercise order
+  between reviews.
+lessons:
+  - id: house-rules-2-review-09
+    title: Chores - Mastery check
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Whose turn is it to sweep?
+        answer_tl: Sino ang turno sa pagwawalis?
+        extra_words:
+          - maglaba
+          - bukas
+          - kusina
+      - type: translate
+        prompt_tl: Maglalaba ako mamayang hapon.
+        answer_en: I'll do the laundry this afternoon.
+        extra_words:
+          - morning
+          - cook
+          - yesterday
+      - type: fill_blank
+        sentence: Hatiin natin ang mga ___ sa bahay.
+        translation: Let's split up the household chores.
+        answer: gawain
+        options:
+          - gawain
+          - laruan
+          - patakaran
+      - audio: sino_ang_maghuhugas_ng_pinggan
+        type: listen
+        answer_tl: Sino ang maghuhugas ng pinggan
+        extra_words:
+          - maglalaba
+          - magwawalis
+      - audio: ako_na_ang_magwawalis
+        audio_text: Ako na ang magwawalis.
+        type: choice
+        prompt: Which volunteers for a chore?
+        answer: Ako na ang magwawalis
+        distractors:
+          - Ayaw kong magwalis
+          - Wala akong gagawin
+          - Bukas na lang lahat
+      - type: translate
+        prompt_en: Please take out the trash.
+        answer_tl: Pakilabas ang basura.
+        extra_words:
+          - pasok
+          - pinggan
+          - bukas
+      - type: match
+        pairs:
+          - tl: gawaing bahay
+            en: household chores
+          - tl: maghugas ng pinggan
+            en: to wash dishes
+          - tl: maglaba
+            en: to do laundry
+          - tl: magwalis
+            en: to sweep
+      - audio: ikaw_ang_maghuhugas_ngayon
+        audio_text: Ikaw ang maghuhugas ngayon.
+        type: choice
+        prompt: "'Ikaw ang maghuhugas ngayon' means..."
+        answer: You're washing the dishes today
+        distractors:
+          - You're cooking today
+          - You're sweeping today
+          - You're resting today
+  - id: house-rules-1-review-09
+    title: Allowed and not allowed - Mastery check
+    xp: 10
+    exercises:
+      - audio: bawal_ang_sapatos_sa_loob
+        audio_text: Bawal ang sapatos sa loob.
+        type: choice
+        prompt: "'Bawal ang sapatos sa loob' means..."
+        answer: No shoes inside
+        distractors:
+          - Shoes are by the door
+          - Wear shoes inside
+          - Buy new shoes
+      - audio: pwede_ba_akong_pumasok
+        audio_text: Pwede ba akong pumasok?
+        type: choice
+        prompt: "'Pwede ba akong pumasok?' means..."
+        answer: May I come in?
+        distractors:
+          - Should I leave?
+          - Can I eat?
+          - Are you home?
+      - type: translate
+        prompt_tl: Bawal manigarilyo sa loob ng bahay.
+        answer_en: No smoking inside the house.
+        extra_words:
+          - outside
+          - allowed
+          - tomorrow
+      - type: fill_blank
+        sentence: ___ kumain sa kwarto.
+        translation: Eating in the bedroom is not allowed.
+        answer: Bawal
+        options:
+          - Bawal
+          - Pwede
+          - Gusto
+      - audio: bawal_ang_sapatos_sa_loob
+        type: listen
+        answer_tl: Bawal ang sapatos sa loob
+        extra_words:
+          - pwede
+          - kwarto
+      - type: choice
+        prompt: Which asks permission to use something?
+        answer: Pwede ko bang gamitin ito?
+        distractors:
+          - Akin na ito
+          - Bawal ito
+          - Sira na ito
+      - type: translate
+        prompt_en: You can use the kitchen anytime.
+        answer_tl: Pwede mong gamitin ang kusina kahit kailan.
+        extra_words:
+          - bawal
+          - kwarto
+          - bukas
+      - type: match
+        pairs:
+          - tl: bawal
+            en: not allowed
+          - tl: pwede
+            en: allowed
+          - tl: patakaran
+            en: rule
+          - tl: paalala
+            en: reminder
+  - id: house-rules-6-review-09
+    title: Setting the rules together - Mastery check
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: Which raises a problem without blaming?
+        answer: May napansin lang ako, pwede tayong mag-usap?
+        distractors:
+          - Ikaw na naman ang may kasalanan
+          - Wala kang alam
+          - Umalis ka na sa bahay
+      - type: translate
+        prompt_tl: Salamat sa pag-unawa, mas madali na ngayon.
+        answer_en: Thanks for understanding, it's easier now.
+        extra_words:
+          - harder
+          - yesterday
+          - rule
+      - audio: pag_usapan_natin_ang_bahay
+        audio_text: Pag-usapan natin ang bahay.
+        type: choice
+        prompt: Someone says 'Pag-usapan natin ang bahay.' What are they proposing?
+        answer: Talking through the household arrangements
+        distractors:
+          - Selling the house
+          - Moving out
+          - Cleaning right now
+      - type: translate
+        prompt_en: That's fair with me.
+        answer_tl: Patas naman sa akin 'yan.
+        extra_words:
+          - mali
+          - bukas
+          - bahay
+      - type: match
+        pairs:
+          - tl: sang-ayon
+            en: in agreement
+          - tl: patas
+            en: fair
+          - tl: mag-usap
+            en: to talk it over
+          - tl: subukan muna
+            en: let's try it first
+      - type: translate
+        prompt_tl: Subukan muna natin ng isang linggo.
+        answer_en: Let's try it for a week first.
+        extra_words:
+          - month
+          - never
+          - yesterday
+      - type: fill_blank
+        sentence: Sang-___ ako sa patakaran na 'yan.
+        translation: I agree with that rule.
+        answer: ayon
+        options:
+          - ayon
+          - alis
+          - akin
+      - audio: subukan_muna_natin_ng_isang_linggo
+        type: listen
+        answer_tl: Subukan muna natin ng isang linggo
+        extra_words:
+          - patas
+          - patakaran
+  - id: house-rules-5-review-09
+    title: House mix - Mastery check
+    xp: 10
+    exercises:
+      - audio: linisin_mo_ang_kalat_mo
+        type: listen
+        answer_tl: Linisin mo ang kalat mo
+        extra_words:
+          - ayusin
+          - kwarto
+      - type: choice
+        prompt: Which thanks someone for keeping the house tidy?
+        answer: Salamat, ang linis ng bahay
+        distractors:
+          - Ang dumi pa rin dito
+          - Wala kang ginawa
+          - Ayaw ko sa bahay na ito
+      - type: translate
+        prompt_en: Everyone cleans on Saturday.
+        answer_tl: Tuwing Sabado ang linis ng lahat.
+        extra_words:
+          - Linggo
+          - kalat
+          - bukas
+      - type: match
+        pairs:
+          - tl: kalat
+            en: mess
+          - tl: linisin
+            en: to clean
+          - tl: ayusin
+            en: to tidy up
+          - tl: kwarto
+            en: bedroom
+      - type: translate
+        prompt_en: Clean up your own mess.
+        answer_tl: Linisin mo ang kalat mo.
+        extra_words:
+          - iwan
+          - bukas
+          - kwarto
+      - audio: ang_kalat_ng_kwarto_mo
+        audio_text: Ang kalat ng kwarto mo.
+        type: choice
+        prompt: "'Ang kalat ng kwarto mo' means..."
+        answer: Your room is such a mess
+        distractors:
+          - Your room is clean
+          - Your room is small
+          - Your room is locked
+      - type: fill_blank
+        sentence: ___ mo muna ang kama bago ka umalis.
+        translation: Tidy your bed before you leave.
+        answer: Ayusin
+        options:
+          - Ayusin
+          - Bilhin
+          - Ibenta
+      - type: translate
+        prompt_tl: Bawal maglaro hangga't may kalat pa.
+        answer_en: No playing while there's still a mess.
+        extra_words:
+          - allowed
+          - clean
+          - tomorrow
+  - id: house-rules-4-review-09
+    title: Noise and guests - Mastery check
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Pakitahimik naman, may natutulog na ___.
+        translation: Please keep quiet, there's a baby sleeping.
+        answer: sanggol
+        options:
+          - sanggol
+          - kapitbahay
+          - bisita
+      - audio: hinaan_niyo_naman_ang_ingay
+        type: listen
+        answer_tl: Hinaan niyo naman ang ingay
+        extra_words:
+          - tahimik
+          - gabi
+      - type: choice
+        prompt: Which welcomes a guest at the door?
+        answer: Tuloy po kayo, maupo kayo
+        distractors:
+          - Bawal po kayo dito
+          - Wala po ang may-bahay
+          - Bukas na lang po kayo
+      - type: translate
+        prompt_en: Guests are welcome, just say so beforehand.
+        answer_tl: Welcome ang bisita, magsabi lang muna.
+        extra_words:
+          - bawal
+          - ingay
+          - bukas
+      - type: match
+        pairs:
+          - tl: ingay
+            en: noise
+          - tl: tahimik
+            en: quiet
+          - tl: kapitbahay
+            en: neighbor
+          - tl: pasok
+            en: to come in
+      - audio: hinaan_mo_ang_ingay_gabi_na
+        audio_text: Hinaan mo ang ingay, gabi na.
+        type: choice
+        prompt: "'Hinaan mo ang ingay, gabi na' means..."
+        answer: Keep it down, it's late
+        distractors:
+          - Turn it up, it's early
+          - Close the door, it's cold
+          - Come inside, it's raining
+      - type: translate
+        prompt_tl: Baka magalit ang kapitbahay.
+        answer_en: The neighbors might get upset.
+        extra_words:
+          - happy
+          - tomorrow
+          - quiet
+      - type: translate
+        prompt_en: Tell me first if you're bringing a friend.
+        answer_tl: Sabihin mo muna kung may isasama kang kaibigan.
+        extra_words:
+          - bukas
+          - tahimik
+          - bawal
+  - id: house-rules-3-review-09
+    title: Reminders - Mastery check
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Paalala lang, isara mo ang gripo.
+        answer_en: Just a reminder, close the tap.
+        extra_words:
+          - open
+          - window
+          - tomorrow
+      - type: fill_blank
+        sentence: ___ mo naman ang bintana pag umuulan.
+        translation: Please close the window when it rains.
+        answer: Isara
+        options:
+          - Isara
+          - Buksan
+          - Hugasan
+      - audio: patayin_mo_ang_ilaw_bago_matulog
+        type: listen
+        answer_tl: Patayin mo ang ilaw bago matulog
+        extra_words:
+          - isara
+          - pinto
+      - type: choice
+        prompt: Which reminder sounds gentle rather than scolding?
+        answer: Paalala lang naman, ha
+        distractors:
+          - Ilang beses ko na bang sinabi
+          - Wala kang kwenta
+          - Ayaw ko na sa'yo
+      - type: translate
+        prompt_en: Lock the gate at night.
+        answer_tl: I-lock mo ang gate sa gabi.
+        extra_words:
+          - umaga
+          - ilaw
+          - bukas
+      - type: match
+        pairs:
+          - tl: paalala lang
+            en: just a reminder
+          - tl: huwag kalimutan
+            en: don't forget
+          - tl: isara
+            en: to close
+          - tl: patayin
+            en: to turn off
+      - audio: huwag_mong_kalimutang_isara_ang_pinto
+        audio_text: Huwag mong kalimutang isara ang pinto.
+        type: choice
+        prompt: "'Huwag mong kalimutang isara ang pinto' means..."
+        answer: Don't forget to close the door
+        distractors:
+          - Don't open the door
+          - Don't lock the door
+          - Don't stand by the door
+      - type: translate
+        prompt_en: Turn off the lights before you sleep.
+        answer_tl: Patayin mo ang ilaw bago ka matulog.
+        extra_words:
+          - buksan
+          - bukas
+          - pinto

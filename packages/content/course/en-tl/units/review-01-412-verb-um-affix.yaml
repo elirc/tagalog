@@ -1,0 +1,453 @@
+# Generated from 412-verb-um-affix.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: verb-um-affix-review-01
+title: The -um- affix - Review 1
+section: grammar-core
+description: "Review the -um- affix. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: verb-um-affix-1-review-01
+    title: Where -um- goes - Recognition
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: Where does -um- go in 'sulat'?
+        answer: after the first consonant — sumulat
+        distractors:
+          - at the front — umsulat
+          - at the end — sulatum
+          - it replaces the s
+      - audio: sumulat_ako_ng_liham_kahapon
+        type: translate
+        prompt_tl: Sumulat ako ng liham kahapon.
+        answer_en: I wrote a letter yesterday.
+        extra_words:
+          - read
+          - book
+          - tomorrow
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: ___ ang bata sa kalye.
+        translation: The child ran in the street.
+        answer: Tumakbo
+        options:
+          - Tumakbo
+          - Nagtakbo
+          - Takbo
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: She left early.
+        answer_tl: Umalis siya nang maaga.
+        extra_words:
+          - ang
+          - ng
+          - gabi
+        grading:
+          ng_nang: true
+      - audio: sumulat_ako_ng_liham_kahapon
+        type: listen
+        answer_tl: Sumulat ako ng liham kahapon
+        extra_words:
+          - libro
+          - bumasa
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: For a root starting with a vowel, -um- ...
+        answer: goes in front — alis becomes umalis
+        distractors:
+          - still goes inside
+          - is replaced by mag-
+          - is dropped
+      - type: fill_blank
+        sentence: ___ ako ng gatas tuwing umaga.
+        translation: I drink milk every morning.
+        answer: Umiinom
+        options:
+          - Umiinom
+          - Uminom
+          - Iinom
+        grading:
+          ng_nang: true
+      - type: match
+        pairs:
+          - tl: kain to kumain
+            en: eat
+          - tl: alis to umalis
+            en: leave
+          - tl: takbo to tumakbo
+            en: run
+          - tl: inom to uminom
+            en: drink
+  - id: verb-um-affix-2-review-01
+    title: The four forms - Recognition
+    xp: 10
+    exercises:
+      - audio: uuwi_ako_nang_maaga_mamaya
+        type: translate
+        prompt_tl: Uuwi ako nang maaga mamaya.
+        answer_en: I will go home early later.
+        extra_words:
+          - left
+          - yesterday
+          - market
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: ___ pa siya ng kape, hintayin natin.
+        translation: She is still drinking coffee, let us wait.
+        answer: Umiinom
+        options:
+          - Umiinom
+          - Uminom
+          - Iinom
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: We will walk to the church.
+        answer_tl: Lalakad kami papuntang simbahan.
+        extra_words:
+          - ang
+          - ng
+          - kahapon
+        grading:
+          ng_nang: true
+      - audio: uuwi_ako_nang_maaga_mamaya
+        type: listen
+        answer_tl: Uuwi ako nang maaga mamaya
+        extra_words:
+          - kahapon
+          - umalis
+        grading:
+          ng_nang: true
+      - hint: kumain gives kakain, not kukumain.
+        type: choice
+        prompt: In the contemplated form of an -um- verb, what happens to -um-?
+        answer: it disappears and the first syllable doubles
+        distractors:
+          - it stays and the syllable doubles
+          - it becomes mag-
+          - nothing changes
+      - type: fill_blank
+        sentence: ___ ang bisita kanina pero umalis na.
+        translation: The guest came earlier but has already left.
+        answer: Dumating
+        options:
+          - Dumating
+          - Darating
+          - Dumarating
+        grading:
+          ng_nang: true
+      - type: match
+        pairs:
+          - tl: kumain
+            en: ate
+          - tl: kumakain
+            en: is eating
+          - tl: kakain
+            en: will eat
+          - tl: kumain ka
+            en: eat (a request)
+      - type: choice
+        prompt: "'Uuwi' is which aspect?"
+        answer: contemplated
+        distractors:
+          - completed
+          - progressive
+          - none of these
+  - id: verb-um-affix-3-review-01
+    title: Common -um- roots - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ tayo sa harap ng tindahan.
+        translation: Let us get off in front of the store.
+        answer: Bumaba
+        options:
+          - Bumaba
+          - Bumababa
+          - Bababa
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: They went to the market this morning.
+        answer_tl: Pumunta sila sa palengke kaninang umaga.
+        extra_words:
+          - ang
+          - ng
+          - bukas
+        grading:
+          ng_nang: true
+      - audio: umupo_siya_sa_tabi_ko
+        type: listen
+        answer_tl: Umupo siya sa tabi ko
+        extra_words:
+          - tumayo
+          - likod
+      - type: choice
+        prompt: "'Tumawag' and 'tumatawag' differ in..."
+        answer: aspect — finished versus ongoing
+        distractors:
+          - focus
+          - politeness
+          - number
+      - type: fill_blank
+        sentence: ___ ang lahat nang pumasok ang guro.
+        translation: Everyone stood up when the teacher came in.
+        answer: Tumayo
+        options:
+          - Tumayo
+          - Tumatayo
+          - Tatayo
+        grading:
+          ng_nang: true
+      - type: match
+        pairs:
+          - tl: pumunta
+            en: went
+          - tl: umupo
+            en: sat down
+          - tl: tumayo
+            en: stood up
+          - tl: sumakay
+            en: rode
+      - type: choice
+        prompt: Which sentence uses the right verb for boarding a jeep?
+        answer: Sumakay ako ng jeep.
+        distractors:
+          - Nagsakay ako ng jeep.
+          - Sinakay ako ng jeep.
+          - Sakay ako jeep.
+      - audio: umupo_siya_sa_tabi_ko_sa_jeep
+        type: translate
+        prompt_tl: Umupo siya sa tabi ko sa jeep.
+        answer_en: She sat beside me on the jeep.
+        extra_words:
+          - stood
+          - behind
+          - tomorrow
+  - id: verb-um-affix-4-review-01
+    title: -um- versus mag- - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: He climbed the tree.
+        answer_tl: Umakyat siya sa puno.
+        extra_words:
+          - ang
+          - ng
+          - bahay
+        grading:
+          ng_nang: true
+      - audio: bumili_ako_ng_prutas_sa_tindahan
+        type: listen
+        answer_tl: Bumili ako ng prutas sa tindahan
+        extra_words:
+          - palengke
+          - gulay
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: Which root normally takes -um- rather than mag-?
+        answer: alis
+        distractors:
+          - linis
+          - luto
+          - laba
+      - type: fill_blank
+        sentence: ___ na tayo, gabi na.
+        translation: Let us go home, it is late.
+        answer: Umuwi
+        options:
+          - Umuwi
+          - Mag-uwi
+          - Uuwi
+        grading:
+          ng_nang: true
+      - hint: Some roots take both affixes with different meanings.
+        type: choice
+        prompt: "'Bumili' and 'magbili' differ how?"
+        answer: bumili is to buy, magbili is to sell
+        distractors:
+          - they are identical
+          - one is future
+          - one is polite
+      - type: match
+        pairs:
+          - tl: bumili
+            en: to buy
+          - tl: magbili
+            en: to sell
+          - tl: umakyat
+            en: to climb up
+          - tl: mag-akyat
+            en: to carry something up
+      - audio: bumili_ako_ng_prutas_sa_tindahan
+        type: translate
+        prompt_tl: Bumili ako ng prutas sa tindahan.
+        answer_en: I bought fruit at the store.
+        extra_words:
+          - sold
+          - market
+          - tomorrow
+        grading:
+          ng_nang: true
+      - hint: '"luto" prefers mag- when you are the one doing the cooking.'
+        type: fill_blank
+        sentence: ___ ako ng bigas para sa hapunan.
+        translation: I cooked rice for dinner.
+        answer: Nagluto
+        options:
+          - Nagluto
+          - Lumuto
+          - Niluto
+        grading:
+          ng_nang: true
+  - id: verb-um-affix-5-review-01
+    title: Mixed practice - Recognition
+    xp: 10
+    exercises:
+      - audio: kumanta_at_sumayaw_ang_mga_bata
+        type: listen
+        answer_tl: Kumanta at sumayaw ang mga bata
+        extra_words:
+          - natulog
+          - guro
+      - type: choice
+        prompt: "'Lumangoy' in the progressive is..."
+        answer: lumalangoy
+        distractors:
+          - lulangoy
+          - nanlangoy
+          - langoy
+      - type: fill_blank
+        sentence: ___ na ba kayo o hihintayin pa natin sila?
+        translation: Have you eaten already or shall we still wait for them?
+        answer: Kumain
+        options:
+          - Kumain
+          - Kakain
+          - Kumakain
+        grading:
+          ng_nang: true
+      - type: match
+        pairs:
+          - tl: kumanta
+            en: sang
+          - tl: sumayaw
+            en: danced
+          - tl: tumulong
+            en: helped
+          - tl: lumangoy
+            en: swam
+      - type: choice
+        prompt: Which form is wrong?
+        answer: umkain
+        distractors:
+          - kumain
+          - umalis
+          - uminom
+      - audio: kumanta_at_sumayaw_ang_mga_bata_sa_entablado
+        type: translate
+        prompt_tl: Kumanta at sumayaw ang mga bata sa entablado.
+        answer_en: The children sang and danced on the stage.
+        extra_words:
+          - slept
+          - kitchen
+          - tomorrow
+      - type: fill_blank
+        sentence: ___ siya sa akin nang wala akong pera.
+        translation: He helped me when I had no money.
+        answer: Tumulong
+        options:
+          - Tumulong
+          - Tinulungan
+          - Tutulong
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: We swam at the beach yesterday.
+        answer_tl: Lumangoy kami sa dagat kahapon.
+        extra_words:
+          - ang
+          - ng
+          - bukas
+        grading:
+          ng_nang: true
+  - id: verb-um-affix-6-review-01
+    title: Everyday -um- sentences - Recognition
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: Which is the polite request form?
+        answer: Tumabi po kayo nang kaunti.
+        distractors:
+          - Tumabi kayo po nang.
+          - Po tumabi kayo nang kaunti.
+          - Tumabi nang po kayo.
+      - type: fill_blank
+        sentence: ___ ako ng tubig, uhaw na uhaw ako.
+        translation: I will drink water, I am very thirsty.
+        answer: Iinom
+        options:
+          - Iinom
+          - Uminom
+          - Umiinom
+        grading:
+          ng_nang: true
+      - hint: '"Para" here is the standard call to stop the jeep.'
+        type: choice
+        prompt: You are getting off a jeep. You call out...
+        answer: Para po sa tabi.
+        distractors:
+          - Umalis po ako.
+          - Bumaba mo po.
+          - Sakay po ako.
+      - type: translate
+        prompt_en: I will get off at the corner.
+        answer_tl: Bababa ako sa kanto.
+        extra_words:
+          - ang
+          - ng
+          - bukas
+        grading:
+          ng_nang: true
+      - type: match
+        pairs:
+          - tl: Sumakay ka na.
+            en: Get on already.
+          - tl: Bumaba ka dito.
+            en: Get off here.
+          - tl: Umupo ka muna.
+            en: Have a seat first.
+          - tl: Tumabi ka nga.
+            en: Move over, please.
+      - type: fill_blank
+        sentence: ___ po kayo, may bakante pa dito.
+        translation: Please sit down, there is still a free seat here.
+        answer: Umupo
+        options:
+          - Umupo
+          - Uupo
+          - Umuupo
+        grading:
+          ng_nang: true
+      - audio: umalis_na_ako_sa_opisina
+        type: translate
+        prompt_tl: Umalis na ako sa opisina pero traffic pa rin.
+        answer_en: I have already left the office but it is still traffic.
+        extra_words:
+          - arrived
+          - market
+          - tomorrow
+        grading:
+          ng_nang: true
+      - audio: bababa_ako_sa_kanto
+        type: listen
+        answer_tl: Bababa ako sa kanto
+        extra_words:
+          - sasakay
+          - tindahan

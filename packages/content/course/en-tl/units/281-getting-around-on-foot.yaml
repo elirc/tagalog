@@ -1,0 +1,268 @@
+id: getting-around-on-foot
+title: Getting around on foot
+section: out-and-about
+description: Walk around town, cross the street safely, and judge how far a place is on foot.
+tip: >-
+  "Maglakad" is to walk; "lakarin" is to cover a distance on foot, as in
+  "Lakarin na lang natin." The sidewalk is the "bangketa", a marked crossing is
+  a "tawiran" or "pedestrian lane", and a footbridge over the road is called an
+  "overpass". Distance is often given in corners: "Dalawang kanto na lang."
+lessons:
+  - id: getting-around-on-foot-1
+    title: Walking words
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: maglakad, en: to walk }
+          - { tl: bangketa, en: sidewalk }
+          - { tl: tumawid, en: to cross }
+          - { tl: tawiran, en: crossing }
+      - type: choice
+        prompt: "'Lakad lang, malapit lang' means..."
+        answer: "Just walk, it is near"
+        distractors: ["Just wait, it is near", "Take a ride, it is far", "Walk fast, it is far"]
+        audio: lakad_lang_malapit_lang
+        audio_text: Lakad lang, malapit lang.
+      - type: translate
+        prompt_tl: Maglakad tayo papuntang plaza.
+        answer_en: Let us walk to the plaza.
+        extra_words: [ride, market, tomorrow]
+      - type: fill_blank
+        sentence: "Sa ___ kayo maglakad, delikado sa kalsada."
+        translation: "Walk on the sidewalk, the road is dangerous."
+        answer: bangketa
+        options: [bangketa, kalsada, tawiran]
+      - type: translate
+        prompt_en: Is it far if we walk?
+        answer_tl: Malayo po ba kung maglalakad kami?
+        extra_words: [malapit, magkano, bukas]
+      - type: choice
+        prompt: "'Sampung minutong lakad lang' means..."
+        answer: It is just a ten minute walk
+        distractors: [It is just a ten minute ride, It is just a ten minute wait, It is ten stops from here]
+        audio: sampung_minutong_lakad_lang
+        audio_text: Sampung minutong lakad lang.
+      - type: listen
+        audio: maglakad_tayo_papuntang_plaza
+        answer_tl: Maglakad tayo papuntang plaza
+        extra_words: [sumakay, palengke]
+      - type: translate
+        prompt_en: I prefer to walk.
+        answer_tl: Mas gusto ko pong maglakad.
+        extra_words: [sumakay, mamaya, malayo]
+  - id: getting-around-on-foot-2
+    title: Crossing the street
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: pedestrian lane, en: pedestrian crossing }
+          - { tl: overpass, en: footbridge }
+          - { tl: stoplight, en: traffic light }
+          - { tl: ligtas, en: safe }
+      - type: choice
+        prompt: "'Bawal tumawid dito' means..."
+        answer: Crossing is not allowed here
+        distractors: [Parking is not allowed here, Stopping is not allowed here, Vendors are not allowed here]
+        audio: bawal_tumawid_dito
+        audio_text: Bawal tumawid dito.
+      - type: translate
+        prompt_en: Let us cross at the footbridge instead.
+        answer_tl: Sa overpass na lang tayo tumawid.
+        extra_words: [tawiran, bukas, mabilis]
+      - type: fill_blank
+        sentence: "Sa ___ tayo tumawid, mas ligtas doon."
+        translation: "Let us cross at the pedestrian lane, it is safer there."
+        answer: pedestrian lane
+        options: [pedestrian lane, bangketa, kalsada]
+      - type: translate
+        prompt_tl: Tumingin ka muna sa kaliwa at kanan.
+        answer_en: Look left and right first.
+        extra_words: [behind, walk, slowly]
+      - type: choice
+        prompt: "'Mabilis ang mga sasakyan, mag-ingat ka' warns you that..."
+        answer: "The vehicles are fast, be careful"
+        distractors: ["The vehicles are slow, be patient", "The road is closed, turn back", "The light is red, do not go"]
+        audio: mabilis_ang_mga_sasakyan_mag_ingat_ka
+        audio_text: Mabilis ang mga sasakyan, mag-ingat ka.
+      - type: listen
+        audio: bawal_tumawid_dito
+        answer_tl: Bawal tumawid dito
+        extra_words: [pwede, tumakbo]
+      - type: translate
+        prompt_en: Where can we cross?
+        answer_tl: Saan po kami pwedeng tumawid?
+        extra_words: [maglakad, magkano, mamaya]
+  - id: getting-around-on-foot-3
+    title: Sidewalks and obstacles
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: nakaharang, en: blocking }
+          - { tl: masikip, en: cramped }
+          - { tl: tindahan sa bangketa, en: stall on the sidewalk }
+          - { tl: butas, en: hole }
+      - type: choice
+        prompt: "'Nakaharang ang traysikel sa bangketa' means..."
+        answer: A tricycle is blocking the sidewalk
+        distractors: [A tricycle is parked on the road, A tricycle is waiting for passengers, A tricycle is crossing the sidewalk]
+        audio: nakaharang_ang_traysikel_sa_bangketa
+        audio_text: Nakaharang ang traysikel sa bangketa.
+      - type: translate
+        prompt_tl: Masikip ang bangketa dito.
+        answer_en: The sidewalk here is cramped.
+        extra_words: [wide, road, clean]
+      - type: fill_blank
+        sentence: "Mag-ingat, may ___ sa daan."
+        translation: "Be careful, there is a hole in the road."
+        answer: butas
+        options: [butas, tubig, ilaw]
+      - type: translate
+        prompt_en: We have to walk on the road.
+        answer_tl: Kailangan naming maglakad sa kalsada.
+        extra_words: [bangketa, bukas, mabilis]
+      - type: choice
+        prompt: "'Dumaan tayo sa kabilang bangketa' suggests..."
+        answer: Let us use the sidewalk on the other side
+        distractors: [Let us wait at the corner over there, Let us cross at the light over there, Let us walk on the road instead]
+        audio: dumaan_tayo_sa_kabilang_bangketa
+        audio_text: Dumaan tayo sa kabilang bangketa.
+      - type: listen
+        audio: masikip_ang_bangketa_dito
+        answer_tl: Masikip ang bangketa dito
+        extra_words: [maluwang, kalsada]
+      - type: translate
+        prompt_tl: Basa pa ang bangketa dahil sa ulan.
+        answer_en: The sidewalk is still wet from the rain.
+        extra_words: [dry, road, sun]
+  - id: getting-around-on-foot-4
+    title: How far on foot
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: ilang minuto, en: how many minutes }
+          - { tl: kanto, en: corner }
+          - { tl: dalawang kanto, en: two corners }
+          - { tl: kabila, en: the other side }
+      - type: choice
+        prompt: "'Dalawang kanto na lang' means..."
+        answer: It is two corners away
+        distractors: [It is two streets back, It is two hours away, It is two rides away]
+        audio: dalawang_kanto_na_lang
+        audio_text: Dalawang kanto na lang.
+      - type: translate
+        prompt_tl: Kaya mo bang lakarin iyon?
+        answer_en: Can you walk that far?
+        extra_words: [ride, tomorrow, alone]
+      - type: fill_blank
+        sentence: "Mga ___ minuto lang ang lakad mula dito."
+        translation: "It is only about five minutes on foot from here."
+        answer: limang
+        options: [limang, isang, dalawampung]
+      - type: translate
+        prompt_en: It is too far to walk.
+        answer_tl: Masyadong malayo para lakarin.
+        extra_words: [malapit, mamaya, sasakyan]
+      - type: choice
+        prompt: "'Malapit lang, hindi na kailangang sumakay' means..."
+        answer: "It is near, there is no need to ride"
+        distractors: ["It is far, so you need to ride", "It is near, but it is better to ride", "It is far, so you should walk fast"]
+        audio: malapit_lang_hindi_na_kailangang_sumakay
+        audio_text: Malapit lang, hindi na kailangang sumakay.
+      - type: listen
+        audio: dalawang_kanto_na_lang
+        answer_tl: Dalawang kanto na lang
+        extra_words: [tatlong, malayo]
+      - type: translate
+        prompt_en: How many minutes is the walk?
+        answer_tl: Ilang minuto po ang lakad?
+        extra_words: [magkano, kanto, bukas]
+  - id: getting-around-on-foot-5
+    title: Sun, rain and shade
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: payong, en: umbrella }
+          - { tl: lilim, en: shade }
+          - { tl: sumilong, en: to take shelter }
+          - { tl: pawis, en: sweat }
+      - type: choice
+        prompt: "'Sumilong muna tayo' means..."
+        answer: Let us take shelter first
+        distractors: [Let us keep walking first, Let us turn back first, Let us rest here first]
+        audio: sumilong_muna_tayo
+        audio_text: Sumilong muna tayo.
+      - type: translate
+        prompt_en: Let us walk in the shade.
+        answer_tl: Sa lilim na lang tayo maglakad.
+        extra_words: [araw, mamaya, mabilis]
+      - type: fill_blank
+        sentence: "May dala akong ___, umuulan pa."
+        translation: "I brought an umbrella, it is still raining."
+        answer: payong
+        options: [payong, tubig, sumbrero]
+      - type: translate
+        prompt_tl: Ang init ng araw, pawis na pawis ako.
+        answer_en: The sun is hot, I am soaked in sweat.
+        extra_words: [cold, rain, tired]
+      - type: choice
+        prompt: "'Huwag tayong maglakad sa tanghaling tapat' suggests avoiding a walk..."
+        answer: At high noon
+        distractors: [In the early morning, In the late afternoon, In the evening]
+        audio: huwag_tayong_maglakad_sa_tanghaling_tapat
+        audio_text: Huwag tayong maglakad sa tanghaling tapat.
+      - type: listen
+        audio: sumilong_muna_tayo
+        answer_tl: Sumilong muna tayo
+        extra_words: [maglakad, lilim]
+      - type: translate
+        prompt_en: Let us rest for a while.
+        answer_tl: Magpahinga muna tayo sandali.
+        extra_words: [maglakad, bukas, mainit]
+  - id: getting-around-on-foot-6
+    title: Walking directions
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Diretso lang, tapos kanan sa kanto' means..."
+        answer: "Go straight, then right at the corner"
+        distractors: ["Go straight, then left at the corner", "Turn right, then straight to the corner", "Go back, then right at the corner"]
+        audio: diretso_lang_tapos_kanan_sa_kanto
+        audio_text: Diretso lang, tapos kanan sa kanto.
+      - type: translate
+        prompt_en: Walk straight to the corner.
+        answer_tl: Maglakad kayo nang diretso hanggang kanto.
+        extra_words: [kaliwa, mamaya, bangketa]
+      - type: match
+        pairs:
+          - { tl: diretso, en: straight }
+          - { tl: kaliwa, en: left }
+          - { tl: kanan, en: right }
+          - { tl: lumiko, en: to turn }
+      - type: translate
+        prompt_tl: Lumiko kayo sa kaliwa pagkatapos ng simbahan.
+        answer_en: Turn left after the church.
+        extra_words: [right, before, school]
+      - type: fill_blank
+        sentence: "___ tayo sa overpass, bawal tumawid dito."
+        translation: "Let us go up the footbridge, crossing here is not allowed."
+        answer: Umakyat
+        options: [Umakyat, Bumaba, Tumakbo]
+      - type: choice
+        prompt: "'Nasa kaliwa iyon pagkatapos ng dalawang kanto' means..."
+        answer: It is on the left after two corners
+        distractors: [It is on the right after two corners, It is on the left after two hours, It is on the left before the corner]
+        audio: nasa_kaliwa_iyon_pagkatapos_ng_dalawang_kanto
+        audio_text: Nasa kaliwa iyon pagkatapos ng dalawang kanto.
+      - type: listen
+        audio: diretso_lang_tapos_kanan_sa_kanto
+        answer_tl: Diretso lang tapos kanan sa kanto
+        extra_words: [kaliwa, tumawid]
+      - type: translate
+        prompt_en: Thank you, I will walk from here.
+        answer_tl: Salamat po, maglalakad na lang ako mula dito.
+        extra_words: [sasakay, bukas, malayo]

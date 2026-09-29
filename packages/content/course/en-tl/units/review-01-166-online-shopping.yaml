@@ -1,0 +1,406 @@
+# Generated from 166-online-shopping.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: online-shopping-review-01
+title: Online shopping - Review 1
+section: everyday
+description: "Review online shopping. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: online-shopping-1-review-01
+    title: Ordering - Recognition
+    xp: 10
+    exercises:
+      - audio: may_stock_pa_po_ba
+        audio_text: May stock pa po ba?
+        type: choice
+        prompt: "'May stock pa po ba?' means..."
+        answer: Is it still in stock?
+        distractors:
+          - Is it on sale?
+          - Is it new?
+          - Is it heavy?
+      - audio: bilhin
+        audio_text: Bilhin.
+        type: choice
+        prompt: "'Bilhin' means..."
+        answer: To buy
+        distractors:
+          - To sell
+          - To return
+          - To send
+      - type: translate
+        prompt_tl: Nag-order ako online kahapon.
+        answer_en: I ordered online yesterday.
+        extra_words:
+          - tomorrow
+          - market
+          - sold
+      - type: fill_blank
+        sentence: Wala na pong ___ ang kulay na 'yan.
+        translation: That color is out of stock.
+        answer: stock
+        options:
+          - stock
+          - presyo
+          - order
+      - audio: nag_order_ako_ng_damit
+        type: listen
+        answer_tl: Nag-order ako ng damit
+        extra_words:
+          - sapatos
+          - kahapon
+      - audio: magkano_po_ito
+        audio_text: Magkano po ito?
+        type: choice
+        prompt: How do you ask the price?
+        answer: Magkano po ito?
+        distractors:
+          - Nasaan po ito?
+          - Kailan po ito?
+          - Sino po ito?
+      - type: translate
+        prompt_en: I'll buy two.
+        answer_tl: Bibili ako ng dalawa.
+        extra_words:
+          - isa
+          - order
+          - bukas
+      - type: match
+        pairs:
+          - tl: order
+            en: order
+          - tl: bilhin
+            en: to buy
+          - tl: cart
+            en: cart
+          - tl: stock
+            en: stock
+  - id: online-shopping-2-review-01
+    title: Shipping and payment - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: How much is the shipping fee?
+        answer_tl: Magkano po ang shipping fee?
+        extra_words:
+          - presyo
+          - bukas
+          - saan
+      - type: translate
+        prompt_tl: Magbabayad po ako sa GCash.
+        answer_en: I'll pay through GCash.
+        extra_words:
+          - cash
+          - tomorrow
+          - bank
+      - type: fill_blank
+        sentence: Padala niyo po ang ___ pagkatapos magbayad.
+        translation: Please send the receipt after paying.
+        answer: resibo
+        options:
+          - resibo
+          - order
+          - bayad
+      - audio: kailan_po_ang_hatid
+        type: listen
+        answer_tl: Kailan po ang hatid
+        extra_words:
+          - bayad
+          - resibo
+      - type: choice
+        prompt: Which asks when the order arrives?
+        answer: Kailan po darating ang order ko?
+        distractors:
+          - Saan po galing ang order ko?
+          - Sino po ang bumili?
+          - Bakit po mahal?
+      - type: translate
+        prompt_en: Free shipping until Sunday.
+        answer_tl: Libre ang shipping hanggang Linggo.
+        extra_words:
+          - mahal
+          - Sabado
+          - bayad
+      - type: match
+        pairs:
+          - tl: bayad
+            en: payment
+          - tl: hatid
+            en: delivery
+          - tl: resibo
+            en: receipt
+          - tl: bangko
+            en: bank
+      - audio: cod_po_ba
+        audio_text: COD po ba?
+        type: choice
+        prompt: "'COD po ba?' asks about..."
+        answer: Paying cash on delivery
+        distractors:
+          - Free shipping
+          - Same-day delivery
+          - A discount code
+  - id: online-shopping-3-review-01
+    title: Waiting for the parcel - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: The courier is downstairs.
+        answer_tl: Nasa baba ang kurier.
+        extra_words:
+          - taas
+          - parcel
+          - bukas
+      - hint: With "hindi pa rin" use the ongoing form.
+        type: fill_blank
+        sentence: Isang linggo na, hindi pa rin ___ ang parcel.
+        translation: It's been a week and the parcel still hasn't arrived.
+        answer: dumarating
+        options:
+          - dumarating
+          - dumating
+          - darating
+      - audio: nandito_na_po_ang_parcel_ninyo
+        type: listen
+        answer_tl: Nandito na po ang parcel ninyo
+        extra_words:
+          - kurier
+          - bukas
+      - audio: pakiiwan_po_sa_guard
+        audio_text: Pakiiwan po sa guard.
+        type: choice
+        prompt: Which asks the courier to leave it with the guard?
+        answer: Pakiiwan po sa guard
+        distractors:
+          - Pakibalik po bukas
+          - Pakibuksan po ninyo
+          - Pakibayaran po ninyo
+      - type: translate
+        prompt_tl: Nasa labas po ako, sandali lang.
+        answer_en: I'm outside, just a moment.
+        extra_words:
+          - inside
+          - tomorrow
+          - gone
+      - type: match
+        pairs:
+          - tl: parcel
+            en: parcel
+          - tl: kurier
+            en: courier
+          - tl: dumating
+            en: arrived
+          - tl: naantala
+            en: delayed
+      - audio: naantala_ang_parcel
+        audio_text: Naantala ang parcel.
+        type: choice
+        prompt: "'Naantala ang parcel' means..."
+        answer: The parcel is delayed
+        distractors:
+          - The parcel arrived
+          - The parcel is lost
+          - The parcel is heavy
+      - type: translate
+        prompt_tl: Dumating na ang order ko kanina.
+        answer_en: My order arrived earlier today.
+        extra_words:
+          - tomorrow
+          - delayed
+          - lost
+  - id: online-shopping-4-review-01
+    title: Something is wrong - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Gusto ko po sanang ___ ang order.
+        translation: I'd like to return the order.
+        answer: ibalik
+        options:
+          - ibalik
+          - bilhin
+          - ipadala
+      - audio: sira_po_ang_natanggap_ko
+        type: listen
+        answer_tl: Sira po ang natanggap ko
+        extra_words:
+          - mali
+          - palitan
+      - type: choice
+        prompt: Which asks for a refund politely?
+        answer: Pwede po bang mag-refund?
+        distractors:
+          - Ibalik niyo agad ang pera ko
+          - Ayaw ko na sa inyo
+          - Wala akong resibo, bahala kayo
+      - type: translate
+        prompt_en: I already sent a photo of the item.
+        answer_tl: Nagpadala na po ako ng litrato ng item.
+        extra_words:
+          - resibo
+          - bukas
+          - wala
+      - type: match
+        pairs:
+          - tl: mali
+            en: wrong
+          - tl: sira
+            en: damaged
+          - tl: ibalik
+            en: to return
+          - tl: palitan
+            en: to replace
+      - audio: mali_po_ang_size_na_natanggap_ko
+        audio_text: Mali po ang size na natanggap ko.
+        type: choice
+        prompt: "'Mali po ang size na natanggap ko' means..."
+        answer: I received the wrong size
+        distractors:
+          - I lost the item
+          - I paid the wrong amount
+          - I ordered too late
+      - type: translate
+        prompt_en: The item arrived damaged.
+        answer_tl: Sira po ang dumating na item.
+        extra_words:
+          - maganda
+          - bukas
+          - presyo
+      - type: translate
+        prompt_tl: Pwede po bang ipalit sa tamang kulay?
+        answer_en: Can it be exchanged for the right color?
+        extra_words:
+          - size
+          - refund
+          - tomorrow
+  - id: online-shopping-5-review-01
+    title: Shopping mix - Recognition
+    xp: 10
+    exercises:
+      - audio: mura_lang_po_ito_ngayon
+        type: listen
+        answer_tl: Mura lang po ito ngayon
+        extra_words:
+          - mahal
+          - diskwento
+      - type: choice
+        prompt: Which warns a friend about a bad seller?
+        answer: Huwag ka na bumili doon, ang bagal
+        distractors:
+          - Bumili ka doon, ang bilis
+          - Mahal doon pero maganda
+          - Wala akong alam
+      - type: translate
+        prompt_en: I'll wait for the next sale.
+        answer_tl: Hihintayin ko ang susunod na sale.
+        extra_words:
+          - ngayon
+          - order
+          - kurier
+      - type: match
+        pairs:
+          - tl: diskwento
+            en: discount
+          - tl: sale
+            en: sale
+          - tl: review
+            en: review
+          - tl: tindero
+            en: seller
+      - type: translate
+        prompt_en: The reviews are good.
+        answer_tl: Maganda ang mga review.
+        extra_words:
+          - pangit
+          - presyo
+          - bukas
+      - audio: may_diskwento_ba
+        audio_text: May diskwento ba?
+        type: choice
+        prompt: "'May diskwento ba?' means..."
+        answer: Is there a discount?
+        distractors:
+          - Is there stock?
+          - Is it free?
+          - Is it delivered?
+      - type: fill_blank
+        sentence: Naghihintay ako ng ___ bago bumili.
+        translation: I'm waiting for a sale before buying.
+        answer: sale
+        options:
+          - sale
+          - resibo
+          - kurier
+      - type: translate
+        prompt_tl: Mabait ang tindero, mabilis sumagot.
+        answer_en: The seller is nice and replies quickly.
+        extra_words:
+          - slow
+          - rude
+          - expensive
+  - id: online-shopping-6-review-01
+    title: Messaging a seller - Recognition
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: Which is the polite way to close the chat?
+        answer: Salamat po, aabangan ko
+        distractors:
+          - Bilisan niyo
+          - Wala akong tiwala
+          - Huwag na kayong sumagot
+      - type: translate
+        prompt_tl: Salamat po, aabangan ko ang parcel.
+        answer_en: Thank you, I'll watch out for the parcel.
+        extra_words:
+          - receipt
+          - seller
+          - yesterday
+      - audio: available_po_ilan_po
+        audio_text: Available po, ilan po?
+        type: choice
+        prompt: A seller replies 'Available po, ilan po?' What do they want?
+        answer: How many you want
+        distractors:
+          - Your address
+          - Your payment method
+          - Your phone number
+      - type: translate
+        prompt_en: Two, please, and cash on delivery.
+        answer_tl: Dalawa po, saka COD po.
+        extra_words:
+          - isa
+          - GCash
+          - bukas
+      - type: match
+        pairs:
+          - tl: sige po
+            en: alright
+          - tl: paki-confirm
+            en: please confirm
+          - tl: address
+            en: address
+          - tl: pangalan
+            en: name
+      - type: translate
+        prompt_tl: Ipapadala ko po ang address at pangalan ko.
+        answer_en: I'll send my address and name.
+        extra_words:
+          - number
+          - tomorrow
+          - receipt
+      - type: fill_blank
+        sentence: Paki___ po ang order bago ipadala.
+        translation: Please confirm the order before sending it.
+        answer: confirm
+        options:
+          - confirm
+          - bayad
+          - balik
+      - audio: salamat_po_sa_mabilis_na_sagot
+        type: listen
+        answer_tl: Salamat po sa mabilis na sagot
+        extra_words:
+          - bagal
+          - order

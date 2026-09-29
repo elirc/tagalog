@@ -1,0 +1,367 @@
+# Generated from 228-at-the-resort.yaml. Review pass 9 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: at-the-resort-review-09
+title: At the resort - Review 9
+section: out-and-about
+description: "Review at the resort. Recommended interval: at the mastery checkpoint."
+tip: Answer from memory before using choices or hints. This mastery check pass changes the exercise order
+  between reviews.
+lessons:
+  - id: at-the-resort-2-review-09
+    title: Fees and cottages - Mastery check
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: How much is the entrance fee per person?
+        answer_tl: Magkano po ang entrance fee kada tao?
+        extra_words:
+          - kubo, corkage, gabi
+      - type: fill_blank
+        sentence: Buong ___ po ba ang bayad sa kubo?
+        translation: Is the cottage fee for the whole day?
+        answer: araw
+        options:
+          - araw
+          - gabi
+          - oras
+      - type: translate
+        prompt_tl: Magdamag po kami, hanggang bukas ng umaga.
+        answer_en: We are staying overnight, until tomorrow morning.
+        extra_words:
+          - afternoon, cottage, entrance
+      - audio: magkano_po_ang_entrance_fee
+        type: listen
+        answer_tl: Magkano po ang entrance fee
+        extra_words:
+          - corkage, kubo
+      - type: choice
+        prompt: You want a cottage for eight people. You say...
+        answer: Kubo po para sa walong tao.
+        distractors:
+          - Entrance fee po para sa walo.
+          - Magdamag po kami sa hotel.
+          - Wala po kaming dalang pagkain.
+      - type: translate
+        prompt_en: We brought our own food.
+        answer_tl: May dala po kaming sariling pagkain.
+        extra_words:
+          - corkage, kubo, bumili
+      - type: match
+        pairs:
+          - tl: entrance fee
+            en: entrance fee
+          - tl: corkage
+            en: corkage charge
+          - tl: buong araw
+            en: for the whole day
+          - tl: magdamag
+            en: overnight
+      - audio: may_corkage_po_ba
+        audio_text: May corkage po ba?
+        type: choice
+        prompt: "'May corkage po ba?' asks whether..."
+        answer: There is a charge for bringing your own food
+        distractors:
+          - There is a cottage available
+          - There is parking on site
+          - The pool is open at night
+  - id: at-the-resort-1-review-09
+    title: Resort words - Mastery check
+    xp: 10
+    exercises:
+      - audio: kubo
+        audio_text: Kubo.
+        type: choice
+        prompt: "'Kubo' at a resort means..."
+        answer: A rented cottage or hut
+        distractors:
+          - The reception desk
+          - The restaurant
+          - The parking area
+      - audio: puti_ang_buhangin_dito
+        audio_text: Puti ang buhangin dito.
+        type: choice
+        prompt: "'Puti ang buhangin dito' means..."
+        answer: The sand here is white
+        distractors:
+          - The water here is clear
+          - The beach here is long
+          - The huts here are new
+      - type: translate
+        prompt_tl: Malapit ang kubo sa dagat.
+        answer_en: The cottage is close to the sea.
+        extra_words:
+          - far, pool, sand
+      - type: fill_blank
+        sentence: Maglalangoy kami sa ___ .
+        translation: We will swim in the pool.
+        answer: palanguyan
+        options:
+          - palanguyan
+          - buhangin
+          - kubo
+      - audio: puti_ang_buhangin_dito
+        type: listen
+        answer_tl: Puti ang buhangin dito
+        extra_words:
+          - itim, dagat
+      - audio: dalampasigan
+        audio_text: Dalampasigan.
+        type: choice
+        prompt: "'Dalampasigan' means..."
+        answer: Beach
+        distractors:
+          - Pool
+          - Pier
+          - Island
+      - type: translate
+        prompt_en: The water is very clear.
+        answer_tl: Napakalinaw ng tubig.
+        extra_words:
+          - madilim, buhangin, kubo
+      - type: match
+        pairs:
+          - tl: dalampasigan
+            en: beach
+          - tl: kubo
+            en: cottage
+          - tl: palanguyan
+            en: swimming pool
+          - tl: buhangin
+            en: sand
+  - id: at-the-resort-6-review-09
+    title: A day at the beach - Mastery check
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: You are leaving and want your deposit back. You say...
+        answer: Aalis na po kami, pakibalik po ang deposito.
+        distractors:
+          - Magrerenta pa po kami ng kayak.
+          - Malalim po ba doon?
+          - May ihawan po ba?
+      - type: translate
+        prompt_en: Thank you, we enjoyed the day.
+        answer_tl: Salamat po, nag-enjoy kami ngayon.
+        extra_words:
+          - kubo, dagat, bukas
+      - type: match
+        pairs:
+          - tl: Magkano po lahat?
+            en: How much for everything?
+          - tl: Kubo at entrance.
+            en: Cottage and entrance.
+          - tl: Hanggang alas-singko po.
+            en: Until five o'clock.
+          - tl: Salamat po.
+            en: Thank you.
+      - audio: magkano_po_ang_entrance_at_kubo
+        audio_text: Magkano po ang entrance at kubo para sa lima?
+        type: choice
+        prompt: You arrive with four friends. Your first question is...
+        answer: Magkano po ang entrance at kubo para sa lima?
+        distractors:
+          - Malalim po ba ang tubig?
+          - May corkage po ba sa hotel?
+          - Anong oras ang check-out?
+      - type: translate
+        prompt_en: We will stay until five in the afternoon.
+        answer_tl: Hanggang alas-singko po kami ng hapon.
+        extra_words:
+          - umaga, magdamag, kubo
+      - type: fill_blank
+        sentence: May dala po kaming pagkain, may ___ po ba?
+        translation: We brought food, is there a corkage charge?
+        answer: corkage
+        options:
+          - corkage
+          - entrance
+          - deposito
+      - type: translate
+        prompt_tl: Doon po ang kubo ninyo, sa may puno.
+        answer_en: Your cottage is over there, by the tree.
+        extra_words:
+          - pool, later, closed
+      - audio: hanggang_alas_singko_po_kami
+        type: listen
+        answer_tl: Hanggang alas-singko po kami
+        extra_words:
+          - magdamag, umaga
+  - id: at-the-resort-5-review-09
+    title: Food and comfort - Mastery check
+    xp: 10
+    exercises:
+      - audio: may_ihawan_po_ba
+        type: listen
+        answer_tl: May ihawan po ba
+        extra_words:
+          - uling, yelo
+      - type: choice
+        prompt: You want somewhere to shower off the salt. You ask...
+        answer: Saan po kami pwedeng magbanlaw?
+        distractors:
+          - Saan po kami pwedeng maglangoy?
+          - Saan po kami pwedeng magrenta?
+          - Saan po kami pwedeng magbayad?
+      - type: translate
+        prompt_en: The cottage has no fan.
+        answer_tl: Walang bentilador ang kubo.
+        extra_words:
+          - ihawan, yelo, malamig
+      - type: match
+        pairs:
+          - tl: ihawan
+            en: grill
+          - tl: uling
+            en: charcoal
+          - tl: yelo
+            en: ice
+          - tl: banyo sa resort
+            en: resort washroom
+      - audio: may_ihawan_po_ba_sa_kubo
+        audio_text: May ihawan po ba sa kubo?
+        type: choice
+        prompt: "'May ihawan po ba sa kubo?' means..."
+        answer: Is there a grill at the cottage?
+        distractors:
+          - Is there a fridge at the cottage?
+          - Is there a fan at the cottage?
+          - Is the cottage covered?
+      - type: translate
+        prompt_en: Where can we buy charcoal and ice?
+        answer_tl: Saan po kami pwedeng bumili ng uling at yelo?
+        extra_words:
+          - ihawan, kubo, dagat
+      - type: fill_blank
+        sentence: Pahingi po ng isang balde ng ___ .
+        translation: May I have a bucket of ice.
+        answer: yelo
+        options:
+          - yelo
+          - uling
+          - tubig
+      - type: translate
+        prompt_tl: Nasa likod po ng kantina ang banyo.
+        answer_en: The washroom is behind the canteen.
+        extra_words:
+          - front, beach, cottage
+  - id: at-the-resort-4-review-09
+    title: Swimming and safety - Mastery check
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I do not know how to swim.
+        answer_tl: Hindi ako marunong lumangoy.
+        extra_words:
+          - malalim, dagat, oo
+      - audio: malalim_po_doon
+        type: listen
+        answer_tl: Malalim po doon
+        extra_words:
+          - mababaw, agos
+      - audio: bawal_maligo_pagkatapos_ng_alas_sais
+        audio_text: Bawal maligo pagkatapos ng alas-sais.
+        type: choice
+        prompt: "'Bawal maligo pagkatapos ng alas-sais' means..."
+        answer: Swimming is not allowed after six
+        distractors:
+          - Swimming is free after six
+          - The beach closes at six
+          - Showers open at six
+      - type: translate
+        prompt_tl: Bantayan mo ang mga bata sa tubig.
+        answer_en: Watch the children in the water.
+        extra_words:
+          - sand, cottage, later
+      - type: match
+        pairs:
+          - tl: lumangoy
+            en: to swim
+          - tl: malalim
+            en: deep
+          - tl: mababaw
+            en: shallow
+          - tl: agos
+            en: current
+      - audio: malalim_po_doon_mag_ingat_kayo
+        audio_text: Malalim po doon, mag-ingat kayo.
+        type: choice
+        prompt: "'Malalim po doon, mag-ingat kayo' means..."
+        answer: It is deep there, be careful
+        distractors:
+          - It is shallow there, go ahead
+          - The pool is closed there
+          - The sand is hot there
+      - type: translate
+        prompt_tl: Mababaw dito, pwede ang mga bata.
+        answer_en: It is shallow here, children can go in.
+        extra_words:
+          - deep, closed, dangerous
+      - type: fill_blank
+        sentence: Malakas ang ___ ngayon, huwag lumayo.
+        translation: The current is strong now, do not go far.
+        answer: agos
+        options:
+          - agos
+          - buhangin
+          - kubo
+  - id: at-the-resort-3-review-09
+    title: Renting gear - Mastery check
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Kada ___ po ang bayad sa kayak.
+        translation: The kayak is charged per hour.
+        answer: oras
+        options:
+          - oras
+          - araw
+          - tao
+      - type: translate
+        prompt_tl: May snorkel po ba kayong pwedeng hiramin?
+        answer_en: Do you have a snorkel we can borrow?
+        extra_words:
+          - buy, kayak, cottage
+      - audio: magkano_po_ang_renta
+        type: listen
+        answer_tl: Magkano po ang renta
+        extra_words:
+          - kayak, salvavida
+      - audio: may_deposito_po_para_sa_gamit
+        audio_text: May deposito po para sa gamit.
+        type: choice
+        prompt: The staff says 'May deposito po para sa gamit.' It means...
+        answer: There is a deposit for the equipment
+        distractors:
+          - The equipment is free
+          - The equipment is broken
+          - The equipment is for members only
+      - type: translate
+        prompt_en: We will return it before five.
+        answer_tl: Ibabalik po namin bago mag-alas-singko.
+        extra_words:
+          - renta, kayak, bukas
+      - type: match
+        pairs:
+          - tl: magrenta
+            en: to rent
+          - tl: salaming pang-snorkel
+            en: snorkel mask
+          - tl: kayak
+            en: kayak
+          - tl: salvavida sa dagat
+            en: life vest
+      - audio: magkano_po_ang_renta_ng_kayak
+        audio_text: Magkano po ang renta ng kayak?
+        type: choice
+        prompt: "'Magkano po ang renta ng kayak?' means..."
+        answer: How much is the kayak rental?
+        distractors:
+          - Where do I rent a kayak?
+          - Can I keep the kayak?
+          - Is the kayak safe?
+      - type: translate
+        prompt_en: We would like to rent two life vests.
+        answer_tl: Magrerenta po kami ng dalawang salvavida.
+        extra_words:
+          - kayak, kubo, isa

@@ -1,0 +1,419 @@
+# Generated from 138-morning-market.yaml. Review pass 9 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: morning-market-review-09
+title: The morning market - Review 9
+section: everyday
+description: "Review the morning market. Recommended interval: at the mastery checkpoint."
+tip: Answer from memory before using choices or hints. This mastery check pass changes the exercise order
+  between reviews.
+lessons:
+  - id: morning-market-2-review-09
+    title: Asking for produce - Mastery check
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Do you have garlic?
+        answer_tl: Mayroon po ba kayong bawang?
+        extra_words:
+          - sibuyas
+          - wala
+          - mahal
+      - type: translate
+        prompt_tl: Kalahating kilo lang po.
+        answer_en: Just half a kilo, please.
+        extra_words:
+          - two
+          - tomatoes
+          - expensive
+      - type: fill_blank
+        sentence: Pabili po ng ___ na sibuyas.
+        translation: I'd like to buy two onions.
+        answer: dalawang
+        options:
+          - dalawang
+          - tatlong
+          - isang
+      - audio: pabili_po
+        audio_text: Pabili po.
+        type: choice
+        prompt: "'Pabili po' means..."
+        answer: I'd like to buy some
+        distractors:
+          - Please give it free
+          - I'm selling
+          - Where is it
+      - audio: sariwa_po_ba_ang_isda
+        type: listen
+        answer_tl: Sariwa po ba ang isda
+        extra_words:
+          - mahal
+          - gulay
+      - type: translate
+        prompt_tl: Wala na po kaming talong.
+        answer_en: We don't have eggplant anymore.
+        accept:
+          - We're out of eggplant
+        extra_words:
+          - tomato
+          - cheap
+          - tomorrow
+      - type: match
+        pairs:
+          - tl: kamatis
+            en: tomato
+          - tl: sibuyas
+            en: onion
+          - tl: bawang
+            en: garlic
+          - tl: talong
+            en: eggplant
+      - audio: isang_kilo_po_ng_kamatis
+        audio_text: Isang kilo po ng kamatis.
+        type: choice
+        prompt: How do you politely ask for a kilo of tomatoes?
+        answer: Isang kilo po ng kamatis
+        distractors:
+          - Magkano po ang kamatis
+          - Wala po ba kayong kamatis
+          - Saan po ang kamatis
+  - id: morning-market-1-review-09
+    title: At the palengke - Mastery check
+    xp: 10
+    exercises:
+      - audio: palengke
+        audio_text: Palengke.
+        type: choice
+        prompt: "'Palengke' means..."
+        answer: Wet market
+        distractors:
+          - Mall
+          - Restaurant
+          - Bakery
+      - audio: tindera
+        audio_text: Tindera.
+        type: choice
+        prompt: "'Tindera' means..."
+        answer: A woman selling
+        distractors:
+          - A buyer
+          - A cashier
+          - A delivery rider
+      - type: translate
+        prompt_tl: Sa palengke ako pumupunta tuwing Sabado.
+        answer_en: I go to the market every Saturday.
+        extra_words:
+          - Sunday
+          - mall
+          - buy
+      - type: fill_blank
+        sentence: Maaga ang ___ sa palengke.
+        translation: The market is busy early.
+        answer: tao
+        options:
+          - tao
+          - gabi
+          - tubig
+      - audio: pupunta_ako_sa_palengke
+        type: listen
+        answer_tl: Pupunta ako sa palengke
+        extra_words:
+          - bahay
+          - kahapon
+      - audio: isda
+        audio_text: Isda.
+        type: choice
+        prompt: "'Isda' is sold at which section?"
+        answer: The fish section
+        distractors:
+          - The rice section
+          - The fruit section
+          - The meat section
+      - type: translate
+        prompt_en: The vegetables here are fresh.
+        answer_tl: Sariwa ang mga gulay dito.
+        extra_words:
+          - isda
+          - mahal
+          - doon
+      - type: match
+        pairs:
+          - tl: palengke
+            en: market
+          - tl: tindera
+            en: vendor
+          - tl: puwesto
+            en: stall
+          - tl: gulay
+            en: vegetables
+  - id: morning-market-6-review-09
+    title: A market conversation - Mastery check
+    xp: 15
+    exercises:
+      - type: choice
+        prompt: How do you say you'll come back next week?
+        answer: Babalik po ako sa susunod na linggo
+        distractors:
+          - Hindi na po ako babalik
+          - Babalik po ako mamayang gabi
+          - Bumalik po ako kahapon
+      - type: translate
+        prompt_tl: Salamat po, hanggang sa muli.
+        answer_en: Thank you, see you again.
+        extra_words:
+          - goodbye
+          - cheap
+          - sorry
+      - type: translate
+        prompt_tl: Suki, ano ang mura ngayon?
+        answer_en: What's cheap today, my usual seller?
+        accept:
+          - What's cheap today?
+        extra_words:
+          - expensive
+          - tomorrow
+          - market
+      - audio: mura_ang_kalabasa_ngayon
+        audio_text: Mura ang kalabasa ngayon.
+        type: choice
+        prompt: The vendor answers "Mura ang kalabasa ngayon." She means...
+        answer: Squash is cheap today
+        distractors:
+          - Squash is expensive today
+          - She has no squash
+          - Squash arrives tomorrow
+      - type: translate
+        prompt_en: Then give me one kilo of squash.
+        answer_tl: Isang kilo po ng kalabasa.
+        extra_words:
+          - kamatis
+          - dalawa
+          - mahal
+      - type: fill_blank
+        sentence: Pakibalot po sa ___.
+        translation: Please wrap it in a bag.
+        answer: supot
+        options:
+          - supot
+          - paso
+          - mangkok
+      - type: match
+        pairs:
+          - tl: suki
+            en: regular customer
+          - tl: supot
+            en: plastic bag
+          - tl: bayong
+            en: woven basket
+          - tl: mura
+            en: cheap
+      - audio: salamat_po_suki
+        type: listen
+        answer_tl: Salamat po suki
+        extra_words:
+          - bukas
+          - ulit
+  - id: morning-market-5-review-09
+    title: Choosing well - Mastery check
+    xp: 15
+    exercises:
+      - audio: pakipili_na_lang_po_ng_maganda
+        audio_text: Pakipili na lang po ng maganda.
+        type: choice
+        prompt: How do you ask the vendor to choose good ones for you?
+        answer: Pakipili na lang po ng maganda
+        distractors:
+          - Pakibalot na lang po
+          - Pakibayad na lang po
+          - Pakitawag na lang po
+      - audio: sariwa_po_ito
+        type: listen
+        answer_tl: Sariwa po ito
+        extra_words:
+          - bilasa
+          - isda
+      - type: translate
+        prompt_tl: Amoy sariwa naman, kunin ko na po.
+        answer_en: It smells fresh, I'll take it.
+        extra_words:
+          - looks
+          - later
+          - price
+      - audio: bilihan_mo_ng_sariwa
+        audio_text: Bilihan mo ng sariwa.
+        type: choice
+        prompt: "'Bilihan mo ng sariwa' means..."
+        answer: Buy the fresh one
+        distractors:
+          - Buy the cheap one
+          - Sell the fresh one
+          - Don't buy it
+      - type: match
+        pairs:
+          - tl: sariwa
+            en: fresh
+          - tl: bilasa
+            en: not fresh
+          - tl: hinog
+            en: ripe
+          - tl: bulok
+            en: rotten
+      - type: translate
+        prompt_tl: Bilasa na po ang isdang ito.
+        answer_en: This fish isn't fresh anymore.
+        extra_words:
+          - cheap
+          - big
+          - tomorrow
+      - type: translate
+        prompt_en: Pick the ripe ones, please.
+        answer_tl: Pakipili po ng hinog.
+        extra_words:
+          - hilaw
+          - mahal
+          - bukas
+      - type: fill_blank
+        sentence: Huwag po iyan, ___ na.
+        translation: Not that one, it's rotten.
+        answer: bulok
+        options:
+          - bulok
+          - sariwa
+          - hinog
+  - id: morning-market-4-review-09
+    title: Prices and paying - Mastery check
+    xp: 15
+    exercises:
+      - type: fill_blank
+        sentence: Kulang po ang ___ ninyo.
+        translation: Your change is short.
+        answer: sukli
+        options:
+          - sukli
+          - bayad
+          - gulay
+      - audio: dalawang_daan_po_lahat
+        audio_text: Dalawang daan po lahat.
+        type: choice
+        prompt: The vendor says "Dalawang daan po lahat." What does she mean?
+        answer: It's two hundred pesos in total
+        distractors:
+          - She has two hundred pieces
+          - She opens at two
+          - She will come back at two
+      - audio: heto_po_ang_sukli_ninyo
+        type: listen
+        answer_tl: Heto po ang sukli ninyo
+        extra_words:
+          - bayad
+          - salamat
+      - type: translate
+        prompt_tl: Pasensiya na po, malaki ang pera ko.
+        answer_en: Sorry, I only have a big bill.
+        accept:
+          - Sorry, my money is a large bill
+        extra_words:
+          - coins
+          - cheap
+          - tomorrow
+      - type: match
+        pairs:
+          - tl: magkano
+            en: how much
+          - tl: bayad
+            en: payment
+          - tl: sukli
+            en: change
+          - tl: barya
+            en: coins
+      - audio: wala_po_akong_barya
+        audio_text: Wala po akong barya.
+        type: choice
+        prompt: "'Wala po akong barya' means..."
+        answer: I don't have coins
+        distractors:
+          - I don't have a bag
+          - I don't have time
+          - I don't want change
+      - type: translate
+        prompt_tl: Magkano po lahat?
+        answer_en: How much is everything?
+        extra_words:
+          - where
+          - change
+          - fresh
+      - type: translate
+        prompt_en: Here's my payment, a hundred pesos.
+        answer_tl: Heto po ang bayad, isang daan.
+        extra_words:
+          - sukli
+          - lima
+          - bukas
+  - id: morning-market-3-review-09
+    title: Quantities and units - Mastery check
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Tatlong piraso na lang po ang natira.
+        answer_en: Only three pieces are left.
+        extra_words:
+          - kilos
+          - sold
+          - tomorrow
+      - type: fill_blank
+        sentence: Magkano po ang isang ___ ng bigas?
+        translation: How much is one sack of rice?
+        answer: sako
+        options:
+          - sako
+          - tali
+          - dosena
+      - audio: tig_magkano_po
+        audio_text: Tig-magkano po?
+        type: choice
+        prompt: How do you ask for the price per piece?
+        answer: Tig-magkano po
+        distractors:
+          - Magkano lahat po
+          - Saan po ito
+          - Sariwa po ba ito
+      - audio: kalahating_kilo_lang_po
+        type: listen
+        answer_tl: Kalahating kilo lang po
+        extra_words:
+          - dalawa
+          - dosena
+      - type: translate
+        prompt_tl: Dagdagan mo pa po nang kaunti.
+        answer_en: Please add a little more.
+        accept:
+          - Add a bit more please
+        extra_words:
+          - less
+          - price
+          - bag
+      - type: match
+        pairs:
+          - tl: kilo
+            en: kilogram
+          - tl: tali
+            en: bundle
+          - tl: piraso
+            en: piece
+          - tl: dosena
+            en: dozen
+      - audio: isang_tali_ng_kangkong
+        audio_text: Isang tali ng kangkong.
+        type: choice
+        prompt: "'Isang tali ng kangkong' means..."
+        answer: One bundle of water spinach
+        distractors:
+          - One kilo of water spinach
+          - One piece of water spinach
+          - A dozen water spinach
+      - type: translate
+        prompt_en: I'll take a dozen eggs.
+        answer_tl: Isang dosenang itlog po.
+        extra_words:
+          - kilo
+          - kalahati
+          - gatas

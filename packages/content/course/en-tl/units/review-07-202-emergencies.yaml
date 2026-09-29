@@ -1,0 +1,603 @@
+# Generated from 202-emergencies.yaml. Review pass 7 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: emergencies-review-07
+title: Emergencies - Review 7
+section: out-and-about
+description: "Review emergencies. Recommended interval: six weeks later."
+tip: Answer from memory before using choices or hints. This interleaved practice pass changes the exercise
+  order between reviews.
+lessons:
+  - id: emergencies-6-review-07
+    title: Police and theft - Interleaved practice
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I want to report an incident.
+        answer_tl: Gusto ko pong mag-report ng insidente.
+        extra_words:
+          - bumili
+          - bukas
+          - wala
+        grading:
+          ng_nang: true
+      - audio: nawala_ang_telepono_ko
+        type: listen
+        answer_tl: Nawala ang telepono ko
+        accept:
+          - Nawala ang telepono ko.
+        extra_words:
+          - pitaka
+          - bago
+      - audio: anong_oras_po_nangyari
+        audio_text: Anong oras po nangyari?
+        type: choice
+        prompt: The officer says 'Anong oras po nangyari?' He is asking...
+        answer: What time it happened
+        distractors:
+          - Where it happened
+          - Who did it
+          - How much was taken
+      - type: fill_blank
+        sentence: May ___ sa loob ng jeep kanina.
+        translation: There was a thief inside the jeepney earlier.
+        answer: magnanakaw
+        options:
+          - magnanakaw
+          - pulis
+          - bumbero
+        grading:
+          ng_nang: true
+      - audio: nanakawan_ako
+        audio_text: Nanakawan ako.
+        type: choice
+        prompt: "'Nanakawan ako' means..."
+        answer: I got robbed
+        distractors:
+          - I stole something
+          - I lost my way
+          - I got scolded
+      - type: match
+        pairs:
+          - tl: magnanakaw
+            en: thief
+          - tl: pitaka
+            en: wallet
+          - tl: reklamo
+            en: complaint
+      - audio: ninakaw_ang_pitaka_ko_sa_jeep
+        type: translate
+        prompt_tl: Ninakaw ang pitaka ko sa jeep.
+        answer_en: My wallet was stolen on the jeepney.
+        accept:
+          - Someone stole my wallet on the jeep
+        extra_words:
+          - bought
+          - phone
+          - market
+      - type: fill_blank
+        sentence: Gusto ko pong mag-___ sa presinto.
+        translation: I would like to file a complaint at the station.
+        answer: reklamo
+        options:
+          - reklamo
+          - luto
+          - laro
+  - id: emergencies-5-review-07
+    title: Fire - Interleaved practice
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Dumating agad ang mga ___.
+        translation: The firefighters arrived immediately.
+        answer: bumbero
+        options:
+          - bumbero
+          - guro
+          - bisita
+      - type: translate
+        prompt_en: Don't use the elevator.
+        answer_tl: Huwag ninyong gamitin ang elevator.
+        extra_words:
+          - hagdan
+          - oo
+          - bukas
+        grading:
+          ng_nang: true
+      - audio: sunog_lumabas_na_kayo
+        type: listen
+        answer_tl: Sunog, lumabas na kayo
+        accept:
+          - Sunog! Lumabas na kayo.
+          - Sunog lumabas na kayo
+        extra_words:
+          - pumasok
+          - bukas
+      - audio: napatay_na_nila_ang_apoy
+        audio_text: Napatay na nila ang apoy.
+        type: choice
+        prompt: "'Napatay na nila ang apoy' means..."
+        answer: They already put out the fire
+        distractors:
+          - They started the fire
+          - The fire is spreading
+          - They ran from the fire
+      - type: fill_blank
+        sentence: Gamitin mo ang ___, hindi ang elevator.
+        translation: Use the stairs, not the elevator.
+        answer: hagdan
+        options:
+          - hagdan
+          - pinto
+          - bintana
+      - type: match
+        pairs:
+          - tl: sunog
+            en: fire (blaze)
+          - tl: usok
+            en: smoke
+          - tl: apoy
+            en: flame
+      - audio: may_sunog_sa_kabilang_kalye
+        audio_text: May sunog sa kabilang kalye!
+        type: choice
+        prompt: "'May sunog sa kabilang kalye!' means..."
+        answer: There's a fire on the next street!
+        distractors:
+          - There's a party on the next street
+          - The street is closed
+          - There is smoke in the kitchen
+      - audio: lumabas_kayo_may_usok_sa_loob
+        type: translate
+        prompt_tl: Lumabas kayo, may usok sa loob!
+        answer_en: Get out, there is smoke inside!
+        accept:
+          - Come out, there's smoke inside
+        extra_words:
+          - water
+          - quiet
+          - upstairs
+  - id: emergencies-4-review-07
+    title: At the hospital - Interleaved practice
+    xp: 10
+    exercises:
+      - audio: hinimatay_siya_kanina_sa_trabaho
+        type: translate
+        prompt_tl: Hinimatay siya kanina sa trabaho.
+        answer_en: She fainted earlier at work.
+        accept:
+          - He fainted earlier at work
+        extra_words:
+          - slept
+          - tomorrow
+          - school
+      - type: fill_blank
+        sentence: Maraming ___ sa kaniyang braso.
+        translation: There is a lot of blood on his arm.
+        answer: dugo
+        options:
+          - dugo
+          - tubig
+          - gamot
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: He can't breathe.
+        answer_tl: Hindi siya makahinga.
+        extra_words:
+          - kumain
+          - ako
+          - oo
+      - audio: dalhin_natin_sa_ospital
+        type: listen
+        answer_tl: Dalhin natin sa ospital
+        accept:
+          - Dalhin natin sa ospital.
+        extra_words:
+          - bahay
+          - bukas
+      - audio: may_allergy_ba_siya_sa_gamot
+        audio_text: May allergy ba siya sa gamot?
+        type: choice
+        prompt: The nurse asks 'May allergy ba siya sa gamot?' She wants to know...
+        answer: If he is allergic to any medicine
+        distractors:
+          - If he took medicine already
+          - Where the medicine is
+          - If he wants medicine
+      - type: fill_blank
+        sentence: Dalhin mo siya sa ___ room.
+        translation: Take him to the emergency room.
+        answer: emergency
+        options:
+          - emergency
+          - waiting
+          - dining
+      - audio: dalhin_natin_siya_sa_ospital
+        audio_text: Dalhin natin siya sa ospital.
+        type: choice
+        prompt: "'Dalhin natin siya sa ospital' means..."
+        answer: Let's take him to the hospital
+        distractors:
+          - Let's call the hospital
+          - He came from the hospital
+          - The hospital is closed
+      - type: match
+        pairs:
+          - tl: emergency room
+            en: emergency room
+          - tl: dugo
+            en: blood
+          - tl: hinimatay
+            en: fainted
+  - id: emergencies-3-review-07
+    title: What happened? - Interleaved practice
+    xp: 10
+    exercises:
+      - audio: nahulog_siya_sa_hagdan
+        audio_text: Nahulog siya sa hagdan.
+        type: choice
+        prompt: "'Nahulog siya sa hagdan' means..."
+        answer: He fell down the stairs
+        distractors:
+          - He climbed the stairs
+          - He slept on the stairs
+          - He fixed the stairs
+      - audio: nabangga_ang_motor_ng_jeepney
+        type: translate
+        prompt_tl: Nabangga ang motor ng jeepney.
+        answer_en: The motorcycle was hit by the jeepney.
+        accept:
+          - The jeepney hit the motorcycle
+        extra_words:
+          - bus
+          - bought
+          - driver
+      - type: fill_blank
+        sentence: ___ ako sa basang sahig.
+        translation: I slipped on the wet floor.
+        answer: Nadulas
+        options:
+          - Nadulas
+          - Natulog
+          - Kumain
+      - type: translate
+        prompt_en: What happened to him?
+        answer_tl: Ano ang nangyari sa kaniya?
+        extra_words:
+          - saan
+          - bukas
+          - tulong
+        grading:
+          ng_nang: true
+      - audio: ano_ang_nangyari
+        type: listen
+        answer_tl: Ano ang nangyari
+        accept:
+          - Ano ang nangyari?
+        extra_words:
+          - sino
+          - saan
+        grading:
+          ng_nang: true
+      - audio: walang_nasaktan_salamat_naman
+        audio_text: Walang nasaktan, salamat naman.
+        type: choice
+        prompt: "'Walang nasaktan, salamat naman' means..."
+        answer: Nobody got hurt, thank goodness
+        distractors:
+          - Everyone got hurt
+          - Nobody came
+          - Thanks for the help
+      - type: fill_blank
+        sentence: ___ ang bata sa bisikleta.
+        translation: The child fell off the bicycle.
+        answer: Nahulog
+        options:
+          - Nahulog
+          - Nagluto
+          - Bumili
+      - type: match
+        pairs:
+          - tl: nabangga
+            en: got hit / crashed into
+          - tl: nahulog
+            en: fell
+          - tl: nadulas
+            en: slipped
+  - id: emergencies-2-review-07
+    title: Calling for help - Interleaved practice
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: The national emergency hotline in the Philippines is...
+        answer: "911"
+        distractors:
+          - "117"
+          - "999"
+          - "112"
+      - type: match
+        pairs:
+          - tl: ambulansya
+            en: ambulance
+          - tl: bumbero
+            en: firefighter
+          - tl: pulis
+            en: police
+      - audio: tumawag_ka_ng_ambulansya_bilis
+        type: translate
+        prompt_tl: Tumawag ka ng ambulansya, bilis!
+        answer_en: Call an ambulance, quick!
+        accept:
+          - Call an ambulance, hurry
+        extra_words:
+          - police
+          - later
+          - doctor
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Tawagan mo ang ___, may sunog!
+        translation: Call the firefighters, there's a fire!
+        answer: bumbero
+        options:
+          - bumbero
+          - pulis
+          - doktor
+      - type: translate
+        prompt_en: I already called the police.
+        answer_tl: Tumawag na ako ng pulis.
+        extra_words:
+          - bumbero
+          - hindi
+          - bukas
+        grading:
+          ng_nang: true
+      - audio: papunta_na_ang_ambulansya
+        type: listen
+        answer_tl: Papunta na ang ambulansya
+        accept:
+          - Papunta na ang ambulansya.
+        extra_words:
+          - pulis
+          - wala
+      - audio: nasaan_kayo_ngayon
+        audio_text: Nasaan kayo ngayon?
+        type: choice
+        prompt: "'Nasaan kayo ngayon?' is what the operator asks to find out..."
+        answer: Your location
+        distractors:
+          - Your name
+          - Your age
+          - Your phone number
+      - type: fill_blank
+        sentence: Nasa ___ Rizal kami, malapit sa simbahan.
+        translation: We are on Rizal Street, near the church.
+        answer: Kalye
+        options:
+          - Kalye
+          - Bahay
+          - Bundok
+  - id: emergencies-1-review-07
+    title: Help! - Interleaved practice
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: May ___ sa harap ng tindahan.
+        translation: There is an accident in front of the store.
+        answer: aksidente
+        options:
+          - aksidente
+          - handaan
+          - pista
+        grading:
+          ng_nang: true
+      - type: match
+        pairs:
+          - tl: tulong
+            en: help
+          - tl: aksidente
+            en: accident
+          - tl: emergency
+            en: emergency
+      - audio: saklolo
+        audio_text: Saklolo!
+        type: choice
+        prompt: Someone shouts 'Saklolo!' They are...
+        answer: Crying out for help
+        distractors:
+          - Saying hello
+          - Calling a taxi
+          - Apologising
+      - audio: may_aksidente_sa_kanto
+        type: translate
+        prompt_tl: May aksidente sa kanto!
+        answer_en: There is an accident at the corner!
+        accept:
+          - There's an accident at the corner
+        extra_words:
+          - fire
+          - market
+          - tomorrow
+      - type: fill_blank
+        sentence: ___ po! May nasugatan dito!
+        translation: Help! Someone is injured here!
+        answer: Tulong
+        options:
+          - Tulong
+          - Salamat
+          - Paalam
+      - type: translate
+        prompt_en: Please help us!
+        answer_tl: Tulungan niyo po kami!
+        extra_words:
+          - siya
+          - huwag
+          - salamat
+      - audio: may_nasugatan
+        type: listen
+        answer_tl: May nasugatan
+        accept:
+          - May nasugatan.
+        extra_words:
+          - wala
+          - tao
+      - audio: nasugatan_siya
+        audio_text: Nasugatan siya.
+        type: choice
+        prompt: "'Nasugatan siya' means..."
+        answer: He got injured
+        distractors:
+          - He got lost
+          - He got angry
+          - He got tired
+  - id: emergencies-8-review-07
+    title: Explaining afterwards - Interleaved practice
+    xp: 15
+    exercises:
+      - audio: buti_na_lang_maaga_kaming_nakalabas
+        audio_text: Buti na lang maaga kaming nakalabas.
+        type: choice
+        prompt: "'Buti na lang maaga kaming nakalabas' means..."
+        answer: It's a good thing we got out early
+        distractors:
+          - Too bad we left early
+          - We got out late
+          - We never got out
+      - type: translate
+        prompt_tl: Salamat po sa mabilis na tulong ninyo.
+        answer_en: Thank you for your quick help.
+        accept:
+          - Thanks for your fast help
+        extra_words:
+          - sorry
+          - slow
+          - tomorrow
+        grading:
+          ng_nang: true
+      - type: match
+        pairs:
+          - tl: testigo
+            en: witness
+          - tl: insidente
+            en: incident
+          - tl: seguro
+            en: insurance
+      - audio: testigo_ako_sa_nangyari
+        audio_text: Testigo ako sa nangyari.
+        type: choice
+        prompt: "'Testigo ako sa nangyari' means..."
+        answer: I was a witness to what happened
+        distractors:
+          - I caused what happened
+          - I heard about it later
+          - I was not there
+      - audio: nakita_ko_ang_lahat_mula_sa_bintana
+        type: translate
+        prompt_tl: Nakita ko ang lahat mula sa bintana.
+        answer_en: I saw everything from the window.
+        accept:
+          - I saw it all from the window
+        extra_words:
+          - heard
+          - door
+          - nothing
+      - type: fill_blank
+        sentence: May ___ ba ang sasakyan mo?
+        translation: Does your car have insurance?
+        answer: seguro
+        options:
+          - seguro
+          - gasolina
+          - pintura
+      - type: translate
+        prompt_en: I will explain what happened.
+        answer_tl: Ipapaliwanag ko ang nangyari.
+        extra_words:
+          - itatanong
+          - bukas
+          - hindi
+        grading:
+          ng_nang: true
+      - audio: ayos_na_po_ang_lahat
+        type: listen
+        answer_tl: Ayos na po ang lahat
+        accept:
+          - Ayos na po ang lahat.
+        extra_words:
+          - hindi
+          - bukas
+  - id: emergencies-7-review-07
+    title: Urgent requests - Interleaved practice
+    xp: 10
+    exercises:
+      - audio: sandali_lang_po
+        type: listen
+        answer_tl: Sandali lang po
+        accept:
+          - Sandali lang po.
+        extra_words:
+          - bilisan
+          - salamat
+      - audio: kalma_lang_nandito_na_ang_tulong
+        audio_text: Kalma lang, nandito na ang tulong.
+        type: choice
+        prompt: "'Kalma lang, nandito na ang tulong' means..."
+        answer: Stay calm, help is here now
+        distractors:
+          - Run, help is coming
+          - Nobody is coming
+          - Call again later
+      - type: fill_blank
+        sentence: ___ po ng tubig, nauuhaw siya.
+        translation: Please bring water, he is thirsty.
+        answer: Pakidala
+        options:
+          - Pakidala
+          - Pakikain
+          - Pakisara
+        grading:
+          ng_nang: true
+      - type: match
+        pairs:
+          - tl: bilisan mo
+            en: hurry up
+          - tl: dali
+            en: quick
+          - tl: sandali lang
+            en: just a moment
+      - audio: pakibilisan_po
+        audio_text: Pakibilisan po.
+        type: choice
+        prompt: "'Pakibilisan po' is a request to..."
+        answer: Please hurry
+        distractors:
+          - Please wait
+          - Please stop
+          - Please repeat
+      - audio: pakitawag_po_ng_doktor_mabilis
+        type: translate
+        prompt_tl: Pakitawag po ng doktor, mabilis.
+        answer_en: Please call a doctor, quickly.
+        accept:
+          - Please call the doctor quickly
+        extra_words:
+          - nurse
+          - later
+          - slowly
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: ___ mo, papunta na ang bagyo.
+        translation: Hurry up, the typhoon is coming.
+        answer: Bilisan
+        options:
+          - Bilisan
+          - Bagalan
+          - Tapusin
+      - type: translate
+        prompt_en: Please stay here, don't move.
+        answer_tl: Dito ka lang, huwag kang gumalaw.
+        extra_words:
+          - doon
+          - tumakbo
+          - oo

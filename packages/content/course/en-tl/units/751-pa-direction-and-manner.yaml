@@ -1,0 +1,316 @@
+id: pa-direction-and-manner
+title: Pa- for direction and manner
+section: mastery
+description: >-
+  Say which way someone is headed with pauwi, pabalik and papunta, and describe
+  how something is done with patakbo, pabulong and pahiga.
+tip: >-
+  "Pa-" on a root of motion says which way someone is headed, without being a
+  full verb: "Pauwi na ako." (I am on my way home.) "Paakyat siya nang tawagin
+  ko siya." (He was on his way up when I called him.) The same shape works with
+  directions and, in everyday speech, with place names: "pakaliwa" (to the
+  left), "pababa" (downward), "Pa-Maynila ba kayo?" (Are you headed for
+  Manila?) With a root of manner or posture, "pa-" describes how something is
+  done: "patakbo" (at a run), "pabulong" (in a whisper), "pahiga" (lying down),
+  "paupo" (in a sitting position). These forms carry no aspect of their own, so
+  the time comes from the rest of the sentence. Compare "Pauwi na ako." (I am
+  on my way home.) with "Uuwi na ako." (I am going to go home.)
+lessons:
+  - id: pa-direction-and-manner-1
+    title: On the way
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Pauwi na ako.", en: I am on my way home. }
+          - { tl: "Palabas siya nang dumating ako.", en: He was on his way out when I arrived. }
+          - { tl: "Papasok pa lang sila.", en: They are only just going in. }
+          - { tl: "Paalis na ang bus.", en: The bus is about to leave. }
+      - type: choice
+        prompt: "'Pauwi na ako, nasa jeep na ako ngayon' means..."
+        answer: I am on my way home, I am on the jeep now
+        distractors:
+          - "I will go home later, I am at work now"
+          - "I just got home, I left the jeep outside"
+          - "I am going out now, I will take a jeep"
+        audio: pauwi_na_ako_nasa_jeep_na_ako_ngayon
+        audio_text: Pauwi na ako, nasa jeep na ako ngayon.
+      - type: translate
+        prompt_tl: Palabas na kami ng bahay nang magsimula ang ulan.
+        answer_en: We were on our way out of the house when the rain started.
+        accept: ["We were just leaving the house when it started raining"]
+        extra_words: ["inside", "stopped", "office", "sun"]
+        audio: palabas_na_kami_ng_bahay_nang_magsimula_ang_ulan
+      - type: fill_blank
+        sentence: "___ na ang tren, hindi na tayo aabot."
+        translation: "The train is about to leave, we will not make it."
+        answer: "Paalis"
+        options: ["Paalis", "Padating", "Pabalik"]
+      - type: translate
+        prompt_en: They are only just going in to the office.
+        answer_tl: Papasok pa lang sila sa opisina.
+        extra_words: ["palabas", "bahay", "kami"]
+      - type: listen
+        audio: pauwi_na_ako_nasa_jeep_na_ako_ngayon
+        answer_tl: "Pauwi na ako, nasa jeep na ako ngayon"
+        extra_words: ["palabas", "kotse", "siya"]
+      - type: fill_blank
+        sentence: "___ na ang mga bisita, narinig ko ang sasakyan nila."
+        translation: "The guests are arriving, I heard their car."
+        answer: "Padating"
+        options: ["Padating", "Paalis", "Palabas"]
+      - type: choice
+        prompt: "'Pauwi ako' differs from 'Uuwi ako' because..."
+        answer: It says I am already on the way
+        distractors:
+          - "It says I go home every day"
+          - "It says I am already at home"
+          - "It says I went home last night"
+  - id: pa-direction-and-manner-2
+    title: Which way
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: paakyat, en: on the way up }
+          - { tl: pababa, en: on the way down }
+          - { tl: pakaliwa, en: toward the left }
+          - { tl: pakanan, en: toward the right }
+      - type: choice
+        prompt: "'Pakanan ka sa kanto, tapos diretso ka na' means..."
+        answer: Go right at the corner, then keep straight
+        distractors:
+          - "Go left at the corner, then keep straight"
+          - "Turn back at the corner, then go straight"
+          - "Stop at the corner, then wait for me there"
+        audio: pakanan_ka_sa_kanto_tapos_diretso_ka_na
+        audio_text: Pakanan ka sa kanto, tapos diretso ka na.
+      - type: translate
+        prompt_tl: Paakyat kami sa hagdan nang marinig namin ang sigaw.
+        answer_en: We were going up the stairs when we heard the shout.
+        accept: ["We were on our way up the stairs when we heard the shouting"]
+        extra_words: ["down", "saw", "street", "music"]
+        audio: paakyat_kami_sa_hagdan_nang_marinig_namin_ang_sigaw
+      - type: fill_blank
+        sentence: "___ na kami nang makasalubong namin siya sa hagdan."
+        translation: "We were already on our way down when we ran into him on the stairs."
+        answer: "Pababa"
+        options: ["Pababa", "Paakyat", "Pakaliwa"]
+      - type: translate
+        prompt_en: Turn left after the church.
+        answer_tl: Pakaliwa ka pagkatapos ng simbahan.
+        extra_words: ["pakanan", "bago", "tayo"]
+      - type: listen
+        audio: pakanan_ka_sa_kanto_tapos_diretso_ka_na
+        answer_tl: "Pakanan ka sa kanto, tapos diretso ka na"
+        extra_words: ["pakaliwa", "bahay", "kami"]
+      - type: fill_blank
+        sentence: "Tumingin siya ___ nang tawagin ko siya mula sa ibaba."
+        translation: "He looked down when I called him from below."
+        answer: "pababa"
+        options: ["pababa", "pakanan", "pauwi"]
+      - type: choice
+        prompt: "In 'pakaliwa' and 'pababa', the prefix pa- marks..."
+        answer: The direction of the movement
+        distractors:
+          - "The speed of the movement"
+          - "The reason for the movement"
+          - "The one who caused the movement"
+  - id: pa-direction-and-manner-3
+    title: Heading for a place
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Papunta ako sa bangko.", en: I am heading to the bank. }
+          - { tl: "Patungo sila sa paaralan.", en: They are headed for the school. }
+          - { tl: "Pa-Maynila ang bus na ito.", en: This bus is bound for Manila. }
+          - { tl: "Pauwi siya ng probinsiya.", en: He is on his way home to the province. }
+      - type: choice
+        prompt: "'Pa-Baguio ba ang bus na ito?' asks..."
+        answer: Whether this bus goes to Baguio
+        distractors:
+          - "Whether this bus comes from Baguio"
+          - "Whether this bus stops in Baguio"
+          - "Whether this bus left Baguio early"
+        audio: pa_baguio_ba_ang_bus_na_ito
+        audio_text: Pa-Baguio ba ang bus na ito?
+      - type: translate
+        prompt_tl: Papunta pa lang ako sa opisina nang tumawag ang amo ko.
+        answer_en: I was still on my way to the office when my boss called.
+        accept: ["I was just heading to the office when my boss rang"]
+        extra_words: ["home", "wrote", "friend", "yesterday"]
+        audio: papunta_pa_lang_ako_sa_opisina_nang_tumawag_ang_amo_ko
+      - type: fill_blank
+        sentence: "___ kami sa simbahan nang magkasalubong kami sa daan."
+        translation: "We were both heading to church when we ran into each other on the road."
+        answer: "Papunta"
+        options: ["Papunta", "Pauwi", "Pabalik"]
+      - type: translate
+        prompt_en: This jeep is bound for Cubao.
+        answer_tl: Pa-Cubao ang jeep na ito.
+        extra_words: ["papunta", "bus", "hindi"]
+      - type: listen
+        audio: pa_baguio_ba_ang_bus_na_ito
+        answer_tl: Pa-Baguio ba ang bus na ito
+        extra_words: ["papunta", "jeep", "hindi"]
+      - type: fill_blank
+        sentence: "___ na sila sa bahay ng lola nila para sa handaan."
+        translation: "They are on their way to their grandmother's house for the gathering."
+        answer: "Patungo"
+        options: ["Patungo", "Palabas", "Paakyat"]
+      - type: choice
+        prompt: "'Pa-' before a place name as in 'pa-Maynila' is..."
+        answer: Common in everyday spoken Tagalog
+        distractors:
+          - "Used only in formal writing"
+          - "Used only inside questions"
+          - "Used only for faraway places"
+  - id: pa-direction-and-manner-4
+    title: Manner and posture
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: patakbo, en: at a run }
+          - { tl: pabulong, en: in a whisper }
+          - { tl: pahiga, en: lying down }
+          - { tl: paupo, en: in a sitting position }
+      - type: choice
+        prompt: "'Pabulong niyang sinabi ang sagot' means..."
+        answer: He said the answer in a whisper
+        distractors:
+          - "He said the answer out loud"
+          - "He wrote the answer on paper"
+          - "He repeated the answer twice"
+        audio: pabulong_niyang_sinabi_ang_sagot
+        audio_text: Pabulong niyang sinabi ang sagot.
+      - type: translate
+        prompt_tl: Patakbo siyang umalis nang marinig ang sirena.
+        answer_en: He left at a run when he heard the siren.
+        accept: ["She ran off when she heard the siren"]
+        extra_words: ["slowly", "arrived", "bell", "later"]
+        audio: patakbo_siyang_umalis_nang_marinig_ang_sirena
+      - type: fill_blank
+        sentence: "___ kong sinabi sa kanya para walang makarinig."
+        translation: "I told him in a whisper so nobody would hear."
+        answer: "Pabulong"
+        options: ["Pabulong", "Patakbo", "Pahiga"]
+      - type: translate
+        prompt_en: Do not read lying down.
+        answer_tl: Huwag kang magbasa nang pahiga.
+        extra_words: ["paupo", "kumain", "sila"]
+      - type: listen
+        audio: pabulong_niyang_sinabi_ang_sagot
+        answer_tl: Pabulong niyang sinabi ang sagot
+        extra_words: ["patakbo", "tanong", "ako"]
+      - type: fill_blank
+        sentence: "Mas komportable siyang magtrabaho nang ___ kaysa nakatayo."
+        translation: "He is more comfortable working sitting down than standing."
+        answer: "paupo"
+        options: ["paupo", "pahiga", "patakbo"]
+      - type: choice
+        prompt: "With a root of manner, 'pa-' tells you..."
+        answer: How the action is carried out
+        distractors:
+          - "Who carried out the action"
+          - "When the action was done"
+          - "Why the action was needed"
+  - id: pa-direction-and-manner-5
+    title: Not a verb
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Uuwi ako mamaya.", en: I will go home later. }
+          - { tl: "Umuwi ako kahapon.", en: I went home yesterday. }
+          - { tl: "Pauwi ako ngayon.", en: I am on my way home now. }
+          - { tl: "Umuuwi ako tuwing Biyernes.", en: I go home every Friday. }
+      - type: choice
+        prompt: Which sentence says the speaker is on the way home right now?
+        answer: "Pauwi na ako."
+        distractors:
+          - "Uuwi ako mamaya."
+          - "Umuwi na ako."
+          - "Umuuwi ako tuwing Biyernes."
+      - type: translate
+        prompt_tl: Paalis na sana ako nang biglang umulan nang malakas.
+        answer_en: I was about to leave when it suddenly rained hard.
+        accept: ["I was just about to go when it suddenly poured"]
+        extra_words: ["arrived", "slowly", "yesterday", "sun"]
+        audio: paalis_na_sana_ako_nang_biglang_umulan_nang_malakas
+      - type: fill_blank
+        sentence: "___ na ba siya o nandiyan pa?"
+        translation: "Is he on his way out already or is he still there?"
+        answer: "Paalis"
+        options: ["Paalis", "Umalis", "Nakaalis"]
+      - type: translate
+        prompt_en: She is on her way to school right now.
+        answer_tl: Papunta siya sa eskuwela ngayon.
+        extra_words: ["pauwi", "bukas", "kami"]
+      - type: listen
+        audio: paalis_na_sana_ako_nang_biglang_umulan_nang_malakas
+        answer_tl: Paalis na sana ako nang biglang umulan nang malakas
+        extra_words: ["padating", "araw", "siya"]
+      - type: fill_blank
+        sentence: "Hindi pa siya nakakauwi, ___ pa lang siya."
+        translation: "He has not gotten home yet, he is only on his way home."
+        answer: "pauwi"
+        options: ["pauwi", "umuwi", "uuwi"]
+      - type: choice
+        prompt: "Pa- forms such as 'pauwi' and 'paalis'..."
+        answer: Carry no aspect of their own
+        distractors:
+          - "Always refer to the past"
+          - "Always need the marker ay"
+          - "Only appear inside questions"
+  - id: pa-direction-and-manner-6
+    title: On the road
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Papunta o pabalik?", en: Going there or coming back? }
+          - { tl: "Pababa ako sa susunod.", en: I am getting off at the next stop. }
+          - { tl: "Pakaliwa pagkatapos ng ilaw.", en: Turn left after the traffic light. }
+          - { tl: "Paakyat pa kami ng bundok.", en: We are still climbing the mountain. }
+      - type: choice
+        prompt: "'Pababa na ako, para po sa kanto' means..."
+        answer: I am getting off, please stop at the corner
+        distractors:
+          - "I am getting on, please wait at the corner"
+          - "I am going up, please stop at the corner"
+          - "I am getting off, please stop at the mall"
+        audio: pababa_na_ako_para_po_sa_kanto
+        audio_text: Pababa na ako, para po sa kanto.
+      - type: translate
+        prompt_tl: Pabalik na kami sa bahay nang bumigat ang trapiko sa tulay.
+        answer_en: We were heading back home when traffic got heavy on the bridge.
+        accept: ["We were on our way home when the traffic got heavy on the bridge"]
+        extra_words: ["office", "light", "morning", "cleared"]
+        audio: pabalik_na_kami_sa_bahay_nang_bumigat_ang_trapiko_sa_tulay
+      - type: fill_blank
+        sentence: "___ ka sa may tulay, tapos kanan sa ikalawang kanto."
+        translation: "Go left near the bridge, then right at the second corner."
+        answer: "Pakaliwa"
+        options: ["Pakaliwa", "Pakanan", "Pababa"]
+      - type: translate
+        prompt_en: I am on my way to the market now.
+        answer_tl: Papunta na ako sa palengke ngayon.
+        extra_words: ["pauwi", "bukas", "kami"]
+      - type: listen
+        audio: pababa_na_ako_para_po_sa_kanto
+        answer_tl: "Pababa na ako, para po sa kanto"
+        extra_words: ["paakyat", "bahay", "kami"]
+      - type: fill_blank
+        sentence: "___ siyang lumabas nang marinig ang alarma."
+        translation: "He went out at a run when he heard the alarm."
+        answer: "Patakbo"
+        options: ["Patakbo", "Pabulong", "Paupo"]
+      - type: choice
+        prompt: Which sentence describes the manner of an action rather than a direction?
+        answer: "Pabulong siyang nagsalita."
+        distractors:
+          - "Pauwi na siya ng bahay."
+          - "Pababa siya ng hagdan."
+          - "Papunta siya sa palengke."

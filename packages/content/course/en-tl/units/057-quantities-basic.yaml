@@ -1,0 +1,270 @@
+id: quantities-basic
+title: How much and how many
+section: foundations
+description: Ask about and describe amounts, from a little to a lot.
+tip: >-
+  "Ilan" asks how many countable things; "gaano karami" asks how much of
+  something uncountable; "magkano" asks a price. Common amount words are
+  "kaunti" (a little), "marami" (a lot), "sapat" (enough) and "sobra" (too
+  much): "Kaunti lang ang tubig." = There is only a little water.
+lessons:
+  - id: quantities-basic-1
+    title: A little and a lot
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: kaunti, en: a little }
+          - { tl: marami, en: a lot }
+          - { tl: sapat, en: enough }
+          - { tl: sobra, en: too much }
+      - type: choice
+        prompt: "'Kaunti lang' means..."
+        answer: Just a little
+        distractors: [A whole lot, More than enough, Nothing at all]
+        audio: kaunti_lang
+        audio_text: Kaunti lang.
+      - type: choice
+        prompt: "'Sobra' means..."
+        answer: Too much
+        distractors: [Just enough, Not enough, Half]
+        audio: sobra
+        audio_text: Sobra.
+      - type: translate
+        prompt_tl: Marami akong trabaho ngayon.
+        answer_en: I have a lot of work today.
+        extra_words: [little, tomorrow, none]
+      - type: fill_blank
+        sentence: "___ lang ang asukal sa kape ko."
+        translation: "There is only a little sugar in my coffee."
+        answer: Kaunti
+        options: [Kaunti, Marami, Sobra]
+      - type: listen
+        audio: marami_akong_trabaho
+        answer_tl: Marami akong trabaho
+        extra_words: [kaunti, ngayon]
+      - type: choice
+        prompt: "'Sapat na ito' means..."
+        answer: This is enough
+        distractors: [This is too much, This is not enough, This is expensive]
+        audio: sapat_na_ito
+        audio_text: Sapat na ito.
+      - type: translate
+        prompt_en: There is a lot of food.
+        answer_tl: Maraming pagkain.
+        extra_words: [kaunti, wala, tubig]
+  - id: quantities-basic-2
+    title: Asking how many
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: Ilan?, en: How many? }
+          - { tl: Gaano karami?, en: How much? }
+          - { tl: Magkano?, en: How much money? }
+          - { tl: Ilang beses?, en: How many times? }
+      - type: choice
+        prompt: "Which question asks about a price?"
+        answer: Magkano?
+        distractors: ["Ilan?", "Gaano karami?", "Ilang beses?"]
+        audio: magkano
+        audio_text: Magkano?
+      - type: translate
+        prompt_en: How many people are there?
+        answer_tl: Ilang tao ang nandiyan?
+        extra_words: [magkano, saan, wala]
+      - type: translate
+        prompt_tl: Gaano karaming tubig ang kailangan?
+        answer_en: How much water is needed?
+        extra_words: [people, price, tomorrow]
+      - type: fill_blank
+        sentence: "___ beses ka nang pumunta doon?"
+        translation: "How many times have you gone there?"
+        answer: Ilang
+        options: [Ilang, Magkano, Saan]
+      - type: choice
+        prompt: "'Ilang taon ka na?' asks..."
+        answer: How old are you?
+        distractors: [How tall are you?, How many siblings do you have?, How long have you worked?]
+        audio: ilang_taon_ka_na
+        audio_text: Ilang taon ka na?
+      - type: listen
+        audio: ilang_tao_ang_nandiyan
+        answer_tl: Ilang tao ang nandiyan
+        extra_words: [magkano, saan]
+      - type: translate
+        prompt_tl: Ilan po ang gusto ninyo?
+        answer_en: How many would you like?
+        extra_words: [where, when, price]
+  - id: quantities-basic-3
+    title: Counting words
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: piraso, en: piece }
+          - { tl: kilo, en: kilogram }
+          - { tl: dosena, en: dozen }
+          - { tl: pakete, en: pack }
+      - type: choice
+        prompt: "'Isang dosena' means..."
+        answer: One dozen
+        distractors: [One piece, One kilo, One pack]
+        audio: isang_dosena
+        audio_text: Isang dosena.
+      - type: translate
+        prompt_en: One kilo of rice, please.
+        answer_tl: Isang kilo po ng bigas.
+        extra_words: [dosena, dalawa, wala]
+      - type: translate
+        prompt_tl: Tatlong piraso po ng tinapay.
+        answer_en: Three pieces of bread, please.
+        extra_words: [kilo, water, cheap]
+      - type: fill_blank
+        sentence: "Bumili ako ng isang ___ ng itlog."
+        translation: "I bought one dozen eggs."
+        answer: dosena
+        options: [dosena, kilo, baso]
+      - type: choice
+        prompt: "Which word measures weight?"
+        answer: Kilo
+        distractors: [Piraso, Dosena, Pakete]
+        audio: kilo
+        audio_text: Kilo.
+      - type: listen
+        audio: isang_kilo_po_ng_bigas
+        answer_tl: Isang kilo po ng bigas
+        extra_words: [dosena, piraso]
+      - type: translate
+        prompt_tl: Dalawang pakete ng biskwit po.
+        answer_en: Two packs of biscuits, please.
+        extra_words: [kilo, rice, expensive]
+  - id: quantities-basic-4
+    title: Some, all, none
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: lahat, en: all }
+          - { tl: ilan-ilan, en: a few }
+          - { tl: wala, en: none }
+          - { tl: kalahati, en: half }
+      - type: choice
+        prompt: "'Kalahati' means..."
+        answer: Half
+        distractors: [All, A quarter, Double]
+        audio: kalahati
+        audio_text: Kalahati.
+      - type: translate
+        prompt_en: All of us will go.
+        answer_tl: Lahat kami ay pupunta.
+        extra_words: [wala, ilan, bukas]
+      - type: translate
+        prompt_tl: Wala nang natira.
+        answer_en: There is nothing left.
+        extra_words: [everything, half, many]
+      - type: fill_blank
+        sentence: "___ lang ang kinain ko."
+        translation: "I only ate half."
+        answer: Kalahati
+        options: [Kalahati, Lahat, Marami]
+      - type: choice
+        prompt: "'Ilan-ilan lang ang dumating' means..."
+        answer: Only a few came
+        distractors: [Everyone came, No one came, Many came]
+        audio: ilan_ilan_lang_ang_dumating
+        audio_text: Ilan-ilan lang ang dumating.
+      - type: listen
+        audio: wala_nang_natira
+        answer_tl: Wala nang natira
+        extra_words: [lahat, kalahati]
+      - type: translate
+        prompt_tl: Lahat ng gulay ay sariwa.
+        answer_en: All the vegetables are fresh.
+        extra_words: [half, none, expensive]
+  - id: quantities-basic-5
+    title: Enough and more
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: dagdag pa, en: more }
+          - { tl: bawas, en: less }
+          - { tl: tama na, en: that's enough }
+          - { tl: kulang pa, en: still not enough }
+      - type: choice
+        prompt: "'Tama na po' means..."
+        answer: That's enough
+        distractors: [Add more, That's wrong, That's expensive]
+        audio: tama_na_po
+        audio_text: Tama na po.
+      - type: translate
+        prompt_en: Add a little more, please.
+        answer_tl: Dagdagan mo pa nang kaunti.
+        extra_words: [bawasan, marami, bukas]
+      - type: translate
+        prompt_tl: Kulang pa ang pera ko.
+        answer_en: My money is still not enough.
+        extra_words: [enough, "too much", tomorrow]
+      - type: fill_blank
+        sentence: "___ na po, salamat."
+        translation: "That's enough, thank you."
+        answer: Tama
+        options: [Tama, Kulang, Dagdag]
+      - type: choice
+        prompt: "How do you ask for a smaller portion?"
+        answer: Pakibawasan po
+        distractors: [Pakidagdagan po, Pakiulit po, Pakibili po]
+        audio: pakibawasan_po
+        audio_text: Pakibawasan po.
+      - type: listen
+        audio: kulang_pa_ang_pera_ko
+        answer_tl: Kulang pa ang pera ko
+        extra_words: [sapat, dagdag]
+      - type: translate
+        prompt_tl: Sapat na ang pagkain para sa lahat.
+        answer_en: There is enough food for everyone.
+        extra_words: ["not enough", money, tomorrow]
+  - id: quantities-basic-6
+    title: Amounts in conversation
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "A host is serving you rice. To say a small portion, you say..."
+        answer: Kaunti lang po, salamat
+        distractors: ["Marami po, sige pa", "Wala po akong gusto", "Lahat po ay akin"]
+        audio: kaunti_lang_po_salamat
+        audio_text: Kaunti lang po, salamat.
+      - type: translate
+        prompt_en: How much rice do you want?
+        answer_tl: Gaano karaming kanin ang gusto mo?
+        extra_words: [magkano, saan, bukas]
+      - type: match
+        pairs:
+          - { tl: Konti lang po., en: Just a little. }
+          - { tl: "Dagdag pa po.", en: "A bit more, please." }
+          - { tl: Tama na po., en: That's enough. }
+          - { tl: Sobra na po., en: That's too much. }
+      - type: translate
+        prompt_tl: Sobra na po, hindi ko kakayanin.
+        answer_en: That's too much, I can't finish it.
+        extra_words: [little, cook, tomorrow]
+      - type: fill_blank
+        sentence: "___ pa po ng kanin, kulang pa."
+        translation: "More rice, please, it isn't enough yet."
+        answer: Dagdag
+        options: [Dagdag, Bawas, Tama]
+      - type: listen
+        audio: kaunti_lang_po_salamat
+        answer_tl: Kaunti lang po salamat
+        extra_words: [marami, dagdag]
+      - type: choice
+        prompt: "'Ilan ang bibilhin natin?' means..."
+        answer: How many shall we buy?
+        distractors: [How much will we pay?, Where shall we buy?, When shall we buy?]
+        audio: ilan_ang_bibilhin_natin
+        audio_text: Ilan ang bibilhin natin?
+      - type: translate
+        prompt_en: We need two kilos.
+        answer_tl: Kailangan natin ng dalawang kilo.
+        extra_words: [isang, dosena, wala]

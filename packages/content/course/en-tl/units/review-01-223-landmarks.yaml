@@ -1,0 +1,405 @@
+# Generated from 223-landmarks.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: landmarks-review-01
+title: Landmarks - Review 1
+section: out-and-about
+description: "Review landmarks. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: landmarks-1-review-01
+    title: Places in town - Recognition
+    xp: 10
+    exercises:
+      - audio: munisipyo
+        audio_text: Munisipyo.
+        type: choice
+        prompt: "'Munisipyo' means..."
+        answer: Town hall
+        distractors:
+          - Town square
+          - Market
+          - Church
+      - audio: nasa_plaza_ang_mga_tao
+        audio_text: Nasa plaza ang mga tao.
+        type: choice
+        prompt: "'Nasa plaza ang mga tao' means..."
+        answer: The people are at the town square
+        distractors:
+          - The people are at the bank
+          - The people are on the bridge
+          - The people are at church
+      - type: translate
+        prompt_tl: May bangko sa tabi ng munisipyo.
+        answer_en: There is a bank next to the town hall.
+        extra_words:
+          - bridge
+          - market
+          - behind
+      - type: fill_blank
+        sentence: Tumawid tayo sa ___ .
+        translation: Let us cross the bridge.
+        answer: tulay
+        options:
+          - tulay
+          - plaza
+          - bangko
+      - audio: nasa_plaza_ang_mga_tao
+        type: listen
+        answer_tl: Nasa plaza ang mga tao
+        extra_words:
+          - bangko
+          - munisipyo
+      - audio: tulay
+        audio_text: Tulay.
+        type: choice
+        prompt: "'Tulay' means..."
+        answer: Bridge
+        distractors:
+          - Road
+          - Gate
+          - Tunnel
+      - type: translate
+        prompt_en: The town hall is beside the plaza.
+        answer_tl: Katabi ng plaza ang munisipyo.
+        extra_words:
+          - bangko
+          - tulay
+          - malayo
+      - type: match
+        pairs:
+          - tl: bangko
+            en: bank
+          - tl: plaza
+            en: town square
+          - tl: munisipyo
+            en: town hall
+          - tl: tulay
+            en: bridge
+  - id: landmarks-2-review-01
+    title: Across and beside - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: The shop is at the corner.
+        answer_tl: Nasa sulok ang tindahan.
+        extra_words:
+          - gitna
+          - tapat
+          - malayo
+      - type: fill_blank
+        sentence: Nasa ___ ng plaza ang bandstand.
+        translation: The bandstand is in the middle of the plaza.
+        answer: gitna
+        options:
+          - gitna
+          - sulok
+          - tabi
+      - type: translate
+        prompt_tl: Katabi ng bangko ang botika.
+        answer_en: The pharmacy is next to the bank.
+        extra_words:
+          - across
+          - corner
+          - behind
+      - audio: sa_tapat_ng_simbahan
+        type: listen
+        answer_tl: Sa tapat ng simbahan
+        extra_words:
+          - tabi
+          - sulok
+      - audio: nasa_pagitan_ng_bangko_at_botika
+        audio_text: Nasa pagitan ng bangko at botika.
+        type: choice
+        prompt: "'Nasa pagitan ng bangko at botika' means..."
+        answer: Between the bank and the pharmacy
+        distractors:
+          - Behind the bank and the pharmacy
+          - Across from both
+          - Next to neither
+      - type: translate
+        prompt_en: It is right across from the school.
+        answer_tl: Nasa tapat lang ito ng paaralan.
+        extra_words:
+          - sulok
+          - gitna
+          - malayo
+      - type: match
+        pairs:
+          - tl: tapat
+            en: across from
+          - tl: tabi
+            en: beside
+          - tl: sulok
+            en: corner
+          - tl: gitna
+            en: middle
+      - audio: sa_tapat_ng_simbahan
+        audio_text: Sa tapat ng simbahan.
+        type: choice
+        prompt: "'Sa tapat ng simbahan' means..."
+        answer: Across from the church
+        distractors:
+          - Beside the church
+          - Behind the church
+          - Inside the church
+  - id: landmarks-3-review-01
+    title: Big and obvious - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Iyong ___ na bahay sa dulo.
+        translation: That old house at the end.
+        answer: matandang
+        options:
+          - matandang
+          - bagong
+          - malaking
+      - type: translate
+        prompt_en: It is the two-storey building.
+        answer_tl: Iyong gusaling dalawang palapag.
+        extra_words:
+          - puno
+          - gate
+          - sulok
+      - audio: sa_may_malaking_puno
+        type: listen
+        answer_tl: Sa may malaking puno
+        extra_words:
+          - pulang
+          - gate
+      - type: choice
+        prompt: You describe a shop by its sign. You say...
+        answer: Iyong may dilaw na karatula.
+        distractors:
+          - Iyong walang pinto.
+          - Iyong sarado na.
+          - Iyong malayo pa.
+      - type: translate
+        prompt_tl: Hindi mo mapapalampas, malaki iyon.
+        answer_en: You cannot miss it, it is big.
+        extra_words:
+          - small
+          - closed
+          - old
+      - type: match
+        pairs:
+          - tl: malaking puno
+            en: big tree
+          - tl: pulang gate
+            en: red gate
+          - tl: matandang bahay
+            en: old house
+          - tl: dalawang palapag
+            en: two storeys
+      - audio: sa_may_malaking_puno
+        audio_text: Sa may malaking puno.
+        type: choice
+        prompt: "'Sa may malaking puno' means..."
+        answer: Around the big tree
+        distractors:
+          - Beyond the small park
+          - In front of the old house
+          - Behind the tall building
+      - type: translate
+        prompt_tl: Ang bahay na may pulang gate.
+        answer_en: The house with the red gate.
+        extra_words:
+          - blue
+          - tree
+          - corner
+  - id: landmarks-4-review-01
+    title: How far - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Sakay lang po ng jeep, dalawang kanto.
+        answer_en: Just a short jeep ride, two blocks.
+        extra_words:
+          - walk
+          - expensive
+          - far
+      - audio: limang_minutong_lakad_lang
+        type: listen
+        answer_tl: Limang minutong lakad lang
+        extra_words:
+          - malayo
+          - sakay
+      - type: choice
+        prompt: Someone asks 'Malayo pa ba?' You reassure them with...
+        answer: Malapit na, konti na lang.
+        distractors:
+          - Malayo pa talaga.
+          - Naligaw na tayo.
+          - Wala akong alam.
+      - type: translate
+        prompt_en: Walking there takes about ten minutes.
+        answer_tl: Mga sampung minuto ang lakad papunta doon.
+        extra_words:
+          - sakay
+          - kalapit
+          - mahal
+      - type: match
+        pairs:
+          - tl: ilang metro
+            en: a few metres
+          - tl: limang minutong lakad
+            en: a five-minute walk
+          - tl: sakay lang
+            en: a short ride
+          - tl: kalapit lang
+            en: just nearby
+      - audio: limang_minutong_lakad_lang
+        audio_text: Limang minutong lakad lang.
+        type: choice
+        prompt: "'Limang minutong lakad lang' means..."
+        answer: It is a five-minute walk
+        distractors:
+          - It is five kilometres
+          - It is a five-peso ride
+          - It opens in five minutes
+      - type: translate
+        prompt_en: It is only a few metres from here.
+        answer_tl: Ilang metro lang mula dito.
+        extra_words:
+          - malayo
+          - lakad
+          - sakay
+      - type: fill_blank
+        sentence: ___ lang po, hindi na kailangan ng traysikel.
+        translation: It is just nearby, you do not need a tricycle.
+        answer: Kalapit
+        options:
+          - Kalapit
+          - Malayo
+          - Mahal
+  - id: landmarks-5-review-01
+    title: Guiding someone - Recognition
+    xp: 10
+    exercises:
+      - audio: hanapin_mo_ang_pulang_gate
+        type: listen
+        answer_tl: Hanapin mo ang pulang gate
+        extra_words:
+          - asul
+          - sulok
+      - type: choice
+        prompt: You give a final check. You say...
+        answer: Kapag nakita mo ang simbahan, tama ka na.
+        distractors:
+          - Kapag naligaw ka, bumalik ka.
+          - Kapag sarado, umuwi ka na.
+          - Kapag mahal, huwag mo nang bilhin.
+      - type: translate
+        prompt_en: If you reach the market, you have gone too far.
+        answer_tl: Kapag nakarating ka sa palengke, sobra ka na.
+        extra_words:
+          - tama
+          - malapit
+          - sulok
+      - type: match
+        pairs:
+          - tl: dumaan ka sa
+            en: go past
+          - tl: hanapin mo ang
+            en: look for the
+          - tl: bago mo marating
+            en: before you reach
+          - tl: kasunod nito
+            en: right after this
+      - audio: bago_mo_marating_ang_tulay
+        audio_text: Bago mo marating ang tulay.
+        type: choice
+        prompt: "'Bago mo marating ang tulay' means..."
+        answer: Before you reach the bridge
+        distractors:
+          - After you cross the bridge
+          - Right at the bridge
+          - Instead of the bridge
+      - type: translate
+        prompt_en: Look for the red gate on the left.
+        answer_tl: Hanapin mo ang pulang gate sa kaliwa.
+        extra_words:
+          - kanan
+          - tulay
+          - sulok
+      - type: fill_blank
+        sentence: ___ ka sa munisipyo, tapos kumanan.
+        translation: Go past the town hall, then turn right.
+        answer: Dumaan
+        options:
+          - Dumaan
+          - Huminto
+          - Bumalik
+      - type: translate
+        prompt_tl: Kasunod nito ang botika.
+        answer_en: The pharmacy is right after this one.
+        extra_words:
+          - before
+          - behind
+          - across
+  - id: landmarks-6-review-01
+    title: Meeting up - Recognition
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: You cannot find your friend. You call and say...
+        answer: Nasaan ka na? Nasa sulok na ako.
+        distractors:
+          - Sarado na ang bangko.
+          - Malayo pa ang tulay.
+          - Wala akong pera.
+      - type: translate
+        prompt_en: I can see you, I am waving.
+        answer_tl: Nakikita na kita, kumakaway ako.
+        extra_words:
+          - malayo
+          - sulok
+          - bangko
+      - type: match
+        pairs:
+          - tl: Saan tayo magkita?
+            en: Where shall we meet?
+          - tl: Sa tapat ng bangko.
+            en: Across from the bank.
+          - tl: Alas-tres ba?
+            en: At three?
+          - tl: Sige, doon na lang.
+            en: All right, there then.
+      - audio: sa_tapat_ng_bangko_tabi_ng_botika
+        audio_text: Sa tapat ng bangko, tabi ng botika.
+        type: choice
+        prompt: A friend asks 'Saan tayo magkita?' A clear answer is...
+        answer: Sa tapat ng bangko, tabi ng botika.
+        distractors:
+          - Malayo pa ako.
+          - Naligaw ako kanina.
+          - Limang minuto ang lakad.
+      - type: translate
+        prompt_en: Let us meet at the plaza at three.
+        answer_tl: Magkita tayo sa plaza nang alas-tres.
+        extra_words:
+          - bangko
+          - tulay
+          - apat
+      - type: fill_blank
+        sentence: Nasa ___ ako ng munisipyo, naghihintay.
+        translation: I am in front of the town hall, waiting.
+        answer: harap
+        options:
+          - harap
+          - likod
+          - gitna
+      - type: translate
+        prompt_tl: Nakita mo ba ang malaking puno? Nandito ako.
+        answer_en: Did you see the big tree? I am here.
+        extra_words:
+          - bridge
+          - corner
+          - later
+      - audio: saan_tayo_magkita
+        type: listen
+        answer_tl: Saan tayo magkita
+        extra_words:
+          - alas-tres
+          - plaza

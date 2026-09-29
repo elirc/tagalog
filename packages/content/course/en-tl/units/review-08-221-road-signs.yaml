@@ -1,0 +1,413 @@
+# Generated from 221-road-signs.yaml. Review pass 8 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: road-signs-review-08
+title: Road signs - Review 8
+section: out-and-about
+description: "Review road signs. Recommended interval: three months later."
+tip: Answer from memory before using choices or hints. This long-term retention pass changes the exercise
+  order between reviews.
+lessons:
+  - id: road-signs-2-review-08
+    title: Speed and slowing down - Long-term retention
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: dahan-dahan
+            en: slow down
+          - tl: humina ka
+            en: reduce speed
+          - tl: paliku-liko
+            en: winding
+          - tl: matarik
+            en: steep
+      - type: translate
+        prompt_tl: Humina ka, basa ang kalsada.
+        answer_en: Slow down, the road is wet.
+        extra_words:
+          - dry
+          - fast
+          - wide
+      - audio: bawal_tumakbo_nang_mabilis
+        audio_text: Bawal tumakbo nang mabilis.
+        type: choice
+        prompt: "'Bawal tumakbo nang mabilis' means..."
+        answer: Speeding is not allowed
+        distractors:
+          - Running is good exercise
+          - Fast lane on the left
+          - Overtaking is allowed
+      - audio: dahan_dahan_may_liko
+        type: listen
+        answer_tl: Dahan-dahan may liko
+        extra_words:
+          - bilis
+          - matarik
+      - type: translate
+        prompt_en: Slow down, there is a curve ahead.
+        answer_tl: Dahan-dahan, may liko sa unahan.
+        extra_words:
+          - bilis
+          - patag
+          - kalsada
+      - type: fill_blank
+        sentence: ___ ang daan, mag-ingat sa preno.
+        translation: The road is steep, be careful with the brakes.
+        answer: Matarik
+        options:
+          - Matarik
+          - Patag
+          - Malapad
+      - type: translate
+        prompt_tl: Paliku-liko ang daan sa bundok.
+        answer_en: The mountain road is winding.
+        extra_words:
+          - straight
+          - flat
+          - wide
+      - audio: dahan_dahan_may_eskuwelahan
+        audio_text: Dahan-dahan, may eskuwelahan.
+        type: choice
+        prompt: "'Dahan-dahan, may eskuwelahan' means..."
+        answer: Slow down, there is a school
+        distractors:
+          - Stop, there is a school
+          - No parking near the school
+          - School zone ends here
+  - id: road-signs-3-review-08
+    title: Turning and lanes - Long-term retention
+    xp: 10
+    exercises:
+      - audio: bawal_umikot_dito
+        audio_text: Bawal umikot dito.
+        type: choice
+        prompt: "'Bawal umikot dito' means..."
+        answer: No U-turn here
+        distractors:
+          - No right turn here
+          - No overtaking here
+          - No stopping here
+      - type: match
+        pairs:
+          - tl: bawal kumanan
+            en: no right turn
+          - tl: bawal kumaliwa
+            en: no left turn
+          - tl: bawal umikot
+            en: no U-turn
+          - tl: lagusan
+            en: underpass
+      - type: translate
+        prompt_en: Keep to the right lane.
+        answer_tl: Manatili ka sa kanang linya.
+        extra_words:
+          - kaliwa
+          - umikot
+          - bawal
+      - audio: ikutan_sa_unahan
+        audio_text: Ikutan sa unahan.
+        type: choice
+        prompt: A sign reads 'Ikutan sa unahan'. It tells you...
+        answer: There is a U-turn slot ahead
+        distractors:
+          - The road ends ahead
+          - There is a toll ahead
+          - There is a school ahead
+      - audio: bawal_kumaliwa
+        type: listen
+        answer_tl: Bawal kumaliwa
+        extra_words:
+          - kumanan
+          - umikot
+      - type: translate
+        prompt_tl: Bawal kumanan kapag pula ang ilaw.
+        answer_en: No right turn on a red light.
+        extra_words:
+          - green
+          - left
+          - stop
+      - type: fill_blank
+        sentence: Dumaan tayo sa ___ , mas mabilis.
+        translation: Let us go through the underpass, it is faster.
+        answer: lagusan
+        options:
+          - lagusan
+          - kanto
+          - tulay
+      - type: translate
+        prompt_en: No left turn at this corner.
+        answer_tl: Bawal kumaliwa sa kantong ito.
+        extra_words:
+          - kumanan
+          - pwede
+          - umikot
+  - id: road-signs-4-review-08
+    title: Warnings - Long-term retention
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Delikado ang daan kapag umuulan.
+        answer_en: The road is dangerous when it rains.
+        extra_words:
+          - safe
+          - dry
+          - wide
+      - audio: may_ginagawa_sa_daan
+        audio_text: May ginagawa sa daan.
+        type: choice
+        prompt: "'May ginagawa sa daan' means..."
+        answer: There is roadwork ahead
+        distractors:
+          - There is a market ahead
+          - The road is new
+          - The road is closed for good
+      - type: match
+        pairs:
+          - tl: may ginagawa
+            en: work in progress
+          - tl: tawiran
+            en: pedestrian crossing
+          - tl: mabatong daan
+            en: rough road
+          - tl: delikado
+            en: dangerous
+      - type: translate
+        prompt_tl: Mag-ingat sa mga bata.
+        answer_en: Watch out for children.
+        extra_words:
+          - animals
+          - trucks
+          - workers
+      - audio: iwas_aksidente_magdahan_dahan
+        audio_text: Iwas aksidente, magdahan-dahan.
+        type: choice
+        prompt: A sign says 'Iwas aksidente, magdahan-dahan'. It means...
+        answer: Slow down to avoid accidents
+        distractors:
+          - Report accidents here
+          - Accidents are common on Sundays
+          - Emergency exit ahead
+      - audio: may_ginagawa_sa_daan
+        type: listen
+        answer_tl: May ginagawa sa daan
+        extra_words:
+          - delikado
+          - tawiran
+      - type: translate
+        prompt_en: The road is rough for two kilometres.
+        answer_tl: Mabato ang daan sa dalawang kilometro.
+        extra_words:
+          - makinis
+          - delikado
+          - tawiran
+      - type: fill_blank
+        sentence: ___ ng tao sa unahan.
+        translation: Pedestrian crossing ahead.
+        answer: Tawiran
+        options:
+          - Tawiran
+          - Lagusan
+          - Paradahan
+  - id: road-signs-5-review-08
+    title: Local notices - Long-term retention
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ na daan po ito.
+        translation: This is a private road.
+        answer: Pribadong
+        options:
+          - Pribadong
+          - Sarado
+          - Bagong
+      - type: translate
+        prompt_en: The road is closed until Friday.
+        answer_tl: Sarado ang daan hanggang Biyernes.
+        extra_words:
+          - bukas
+          - bawal
+          - pribado
+      - audio: bawal_magtapon_ng_basura_dito
+        audio_text: Bawal magtapon ng basura dito.
+        type: choice
+        prompt: "'Bawal magtapon ng basura dito' means..."
+        answer: No littering here
+        distractors:
+          - Bin located here
+          - Rubbish collected daily
+          - Recycling point here
+      - type: match
+        pairs:
+          - tl: bawal magtapon ng basura
+            en: no littering
+          - tl: sarado ang daan
+            en: road closed
+          - tl: pribadong daan
+            en: private road
+          - tl: dito ang pasukan
+            en: entrance here
+      - type: translate
+        prompt_en: Please use the other entrance.
+        answer_tl: Sa kabilang pasukan po kayo.
+        extra_words:
+          - labasan
+          - sarado
+          - bawal
+      - audio: bawal_tumambay
+        audio_text: Bawal tumambay.
+        type: choice
+        prompt: "'Bawal tumambay' on a wall means..."
+        answer: No loitering
+        distractors:
+          - No parking
+          - No entry
+          - No vendors
+      - audio: sarado_ang_daan
+        type: listen
+        answer_tl: Sarado ang daan
+        extra_words:
+          - bukas
+          - pribado
+      - type: translate
+        prompt_tl: Dito ang pasukan, doon ang labasan.
+        answer_en: The entrance is here, the exit is there.
+        extra_words:
+          - closed
+          - forbidden
+          - private
+  - id: road-signs-6-review-08
+    title: Reading signs aloud - Long-term retention
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Hindi ko mabasa ang karatula, malayo pa.
+        answer_en: I cannot read the sign, it is still far.
+        extra_words:
+          - close
+          - clear
+          - new
+      - type: fill_blank
+        sentence: Nakasulat doon na ___ dumaan ang trak.
+        translation: It says there that trucks are not allowed through.
+        answer: bawal
+        options:
+          - bawal
+          - pwede
+          - ingat
+      - type: translate
+        prompt_en: What does that sign say?
+        answer_tl: Ano ang nakasulat sa karatula?
+        extra_words:
+          - bawal
+          - daan
+          - ingat
+      - audio: bawal_umikot_ikutan_sa_dalawang_daang_metro
+        audio_text: Bawal umikot, ikutan sa 200 metro.
+        type: choice
+        prompt: You see 'Bawal umikot, ikutan sa 200 metro'. You should...
+        answer: Drive on and turn around later
+        distractors:
+          - Turn around right away
+          - Stop and wait
+          - Take the left lane now
+      - type: match
+        pairs:
+          - tl: Bawal pumasok.
+            en: No entry.
+          - tl: Dahan-dahan.
+            en: Slow down.
+          - tl: May ginagawa.
+            en: Roadwork.
+          - tl: Ingat po.
+            en: Take care.
+      - type: translate
+        prompt_en: Take care, the road is dangerous there.
+        answer_tl: Ingat kayo, delikado ang daan doon.
+        extra_words:
+          - ligtas
+          - bawal
+          - karatula
+      - type: choice
+        prompt: A friend asks what 'Dahan-dahan' means. You say...
+        answer: Bagalan mo raw.
+        distractors:
+          - Bawal daw dumaan.
+          - Sarado daw ang daan.
+          - May tawiran daw doon.
+      - audio: ano_ang_nakasulat_sa_karatula
+        type: listen
+        answer_tl: Ano ang nakasulat sa karatula
+        extra_words:
+          - bawal
+          - ingat
+  - id: road-signs-1-review-08
+    title: Bawal and pwede - Long-term retention
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: No smoking here.
+        answer_tl: Bawal manigarilyo dito.
+        extra_words:
+          - pwede
+          - ingat
+          - kalsada
+      - audio: ingat_sa_daan
+        audio_text: Ingat sa daan.
+        type: choice
+        prompt: "'Ingat sa daan' means..."
+        answer: Take care on the road
+        distractors:
+          - Turn back on the road
+          - Road closed ahead
+          - Toll road ahead
+      - audio: bawal_pumasok
+        type: listen
+        answer_tl: Bawal pumasok
+        extra_words:
+          - pwede
+          - ingat
+      - type: fill_blank
+        sentence: ___ dumaan ang mga trak.
+        translation: Trucks are allowed through.
+        answer: Pwede
+        options:
+          - Pwede
+          - Bawal
+          - Ingat
+      - type: translate
+        prompt_tl: Bawal pumasok.
+        answer_en: No entry.
+        accept:
+          - Entry is forbidden
+        extra_words:
+          - allowed
+          - exit
+          - caution
+      - audio: babala
+        audio_text: Babala.
+        type: choice
+        prompt: "'Babala' means..."
+        answer: Warning
+        distractors:
+          - Welcome
+          - Exit
+          - Detour
+      - audio: bawal
+        audio_text: Bawal.
+        type: choice
+        prompt: "'Bawal' on a sign means..."
+        answer: Forbidden
+        distractors:
+          - Free
+          - Slow
+          - Open
+      - type: match
+        pairs:
+          - tl: bawal
+            en: forbidden
+          - tl: pwede
+            en: allowed
+          - tl: ingat
+            en: caution
+          - tl: babala
+            en: warning

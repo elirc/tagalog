@@ -1,0 +1,375 @@
+# Generated from 355-classroom-rules.yaml. Review pass 4 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: classroom-rules-review-04
+title: Classroom rules - Review 4
+section: people-and-work
+description: "Review classroom rules. Recommended interval: one week later."
+tip: Answer from memory before using choices or hints. This mixed retrieval pass changes the exercise order
+  between reviews.
+lessons:
+  - id: classroom-rules-4-review-04
+    title: Asking permission - Mixed retrieval
+    xp: 10
+    exercises:
+      - audio: sige_puwede
+        audio_text: Sige, puwede.
+        type: choice
+        prompt: "'Sige, puwede' is a way of saying..."
+        answer: Okay, that's allowed
+        distractors:
+          - No, that's forbidden
+          - Wait outside
+          - Ask the teacher
+      - audio: puwede_po_bang_pumasok
+        type: listen
+        answer_tl: Puwede po bang pumasok
+        extra_words:
+          - lumabas, sandali
+      - type: translate
+        prompt_en: You may come in.
+        answer_tl: Puwede ka nang pumasok.
+        extra_words:
+          - lumabas, bawal, guro
+      - type: fill_blank
+        sentence: Puwede po ba akong ___ ng tubig?
+        translation: May I drink some water?
+        answer: uminom
+        options:
+          - uminom
+          - kumain
+          - matulog
+      - type: translate
+        prompt_tl: Puwede po ba akong magtanong?
+        answer_en: May I ask a question?
+        extra_words:
+          - answer, leave, later
+      - audio: puwede_po_bang_lumabas_sandali
+        audio_text: Puwede po bang lumabas sandali?
+        type: choice
+        prompt: You need the restroom. You say...
+        answer: Puwede po bang lumabas sandali?
+        distractors:
+          - Bawal po bang lumabas?
+          - Lumabas po kayo sandali.
+          - Wala po akong lakad.
+      - type: match
+        pairs:
+          - tl: puwede
+            en: may I
+          - tl: lumabas
+            en: go out
+          - tl: pumasok
+            en: come in
+          - tl: magtanong
+            en: to ask
+      - type: translate
+        prompt_tl: Huwag kang lalabas nang walang paalam.
+        answer_en: Don't go out without permission.
+        accept:
+          - Don't leave without permission
+        extra_words:
+          - ask, teacher, water
+  - id: classroom-rules-5-review-04
+    title: Rules review - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Kailangan ng paalam bago lumabas.
+        answer_en: You need permission before going out.
+        extra_words:
+          - after, rule, teacher
+      - audio: pasensiya_na_po_nahuli_ako
+        audio_text: Pasensiya na po, nahuli ako.
+        type: choice
+        prompt: Which is polite when you arrive late?
+        answer: Pasensiya na po, nahuli ako
+        distractors:
+          - Nahuli ka po
+          - Bawal po ang huli
+          - Huwag po kayong mahuli
+      - audio: sumusunod_ako_sa_patakaran
+        type: listen
+        answer_tl: Sumusunod ako sa patakaran
+        extra_words:
+          - hindi, lagi
+      - type: translate
+        prompt_en: I always follow the rules.
+        answer_tl: Lagi akong sumusunod sa patakaran.
+        extra_words:
+          - hindi, parusa, guro
+      - type: fill_blank
+        sentence: Marami pong ___ sa paaralan namin.
+        translation: There are many rules at our school.
+        answer: patakaran
+        options:
+          - patakaran
+          - parusa
+          - upuan
+      - type: translate
+        prompt_tl: May parusa kapag hindi ka sumunod.
+        answer_en: There's a punishment if you don't obey.
+        extra_words:
+          - reward, teacher, always
+      - audio: sumunod_kayo_sa_patakaran
+        audio_text: Sumunod kayo sa patakaran.
+        type: choice
+        prompt: "'Sumunod kayo sa patakaran' means..."
+        answer: Follow the rules
+        distractors:
+          - Write the rules
+          - Change the rules
+          - Read the rules aloud
+      - type: match
+        pairs:
+          - tl: patakaran
+            en: rule
+          - tl: sumunod
+            en: to obey
+          - tl: parusa
+            en: punishment
+          - tl: paalam
+            en: permission
+  - id: classroom-rules-6-review-04
+    title: A classroom exchange - Mixed retrieval
+    xp: 10
+    exercises:
+      - audio: pasensiya_po_na_traffic_ako
+        audio_text: Pasensiya po, na-traffic ako.
+        type: choice
+        prompt: "Teacher: 'Bakit ka nahuli?' Best reply..."
+        answer: Pasensiya po, na-traffic ako
+        distractors:
+          - Salamat po sa klase
+          - Bawal po ang huli
+          - Puwede po bang lumabas
+      - type: translate
+        prompt_tl: Naiintindihan ko na po ang aralin.
+        answer_en: I understand the lesson now.
+        extra_words:
+          - question, teacher, still
+      - audio: hindi_ko_po_maintindihan
+        audio_text: Hindi ko po maintindihan.
+        type: choice
+        prompt: How do you say you don't understand?
+        answer: Hindi ko po maintindihan
+        distractors:
+          - Naiintindihan ko po
+          - Alam ko na po
+          - Tapos na po ako
+      - type: translate
+        prompt_en: Please repeat the question.
+        answer_tl: Pakiulit po ang tanong.
+        extra_words:
+          - sagot, huwag, bukas
+      - audio: may_tanong_po_ako
+        type: listen
+        answer_tl: May tanong po ako
+        extra_words:
+          - sagot, wala
+      - type: fill_blank
+        sentence: May ___ po ako tungkol sa aralin.
+        translation: I have a question about the lesson.
+        answer: tanong
+        options:
+          - tanong
+          - sagot
+          - upuan
+      - type: match
+        pairs:
+          - tl: aralin
+            en: lesson
+          - tl: kuwaderno
+            en: notebook
+          - tl: sagot
+            en: answer
+          - tl: tanong
+            en: question
+      - type: translate
+        prompt_tl: Sige, umupo ka na at makinig sa aralin.
+        answer_en: All right, sit down now and listen to the lesson.
+        extra_words:
+          - stand, write, later
+  - id: classroom-rules-1-review-04
+    title: In the classroom - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Nasa silid-aralan ang guro namin.
+        answer_en: Our teacher is in the classroom.
+        extra_words:
+          - library, student, was
+      - audio: pisara
+        audio_text: Pisara.
+        type: choice
+        prompt: "'Pisara' means..."
+        answer: Blackboard
+        distractors:
+          - Chair
+          - Notebook
+          - Door
+      - audio: silid_aralan
+        audio_text: Silid-aralan.
+        type: choice
+        prompt: "'Silid-aralan' means..."
+        answer: Classroom
+        distractors:
+          - Library
+          - Office
+          - Canteen
+      - type: match
+        pairs:
+          - tl: silid-aralan
+            en: classroom
+          - tl: pisara
+            en: blackboard
+          - tl: upuan
+            en: chair
+          - tl: guro
+            en: teacher
+      - type: translate
+        prompt_en: The classroom is clean.
+        answer_tl: Malinis ang silid-aralan.
+        extra_words:
+          - madumi, upuan, guro
+      - audio: guro
+        audio_text: Guro.
+        type: choice
+        prompt: "'Guro' means..."
+        answer: Teacher
+        distractors:
+          - Student
+          - Principal
+          - Janitor
+      - audio: nasa_pisara_ang_sagot
+        type: listen
+        answer_tl: Nasa pisara ang sagot
+        extra_words:
+          - libro, guro
+      - type: fill_blank
+        sentence: Maupo ka sa ___ mo.
+        translation: Sit on your chair.
+        answer: upuan
+        options:
+          - upuan
+          - pisara
+          - pinto
+  - id: classroom-rules-2-review-04
+    title: Following instructions - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Open your books.
+        answer_tl: Buksan ninyo ang mga libro ninyo.
+        extra_words:
+          - isara, upuan, guro
+      - type: fill_blank
+        sentence: ___ kayo sa inyong kuwaderno.
+        translation: Write in your notebooks.
+        answer: Magsulat
+        options:
+          - Magsulat
+          - Umupo
+          - Makinig
+      - type: translate
+        prompt_tl: Makinig kayong mabuti sa akin.
+        answer_en: Listen to me carefully.
+        extra_words:
+          - write, quickly, him
+      - audio: tumayo_kayo
+        audio_text: Tumayo kayo.
+        type: choice
+        prompt: The teacher says 'Tumayo kayo.' You should...
+        answer: Stand up
+        distractors:
+          - Sit down
+          - Go out
+          - Write
+      - type: match
+        pairs:
+          - tl: umupo
+            en: sit down
+          - tl: tumayo
+            en: stand up
+          - tl: makinig
+            en: listen
+          - tl: magsulat
+            en: write
+      - type: translate
+        prompt_tl: Basahin ninyo ang pahina lima.
+        answer_en: Read page five.
+        extra_words:
+          - write, six, book
+      - audio: isara_ninyo_ang_pinto
+        audio_text: Isara ninyo ang pinto.
+        type: choice
+        prompt: "'Isara ninyo ang pinto' means..."
+        answer: Close the door
+        distractors:
+          - Open the door
+          - Stand by the door
+          - Knock on the door
+      - audio: umupo_kayo_lahat
+        type: listen
+        answer_tl: Umupo kayo lahat
+        extra_words:
+          - tumayo, ngayon
+  - id: classroom-rules-3-review-04
+    title: What you must not do - Mixed retrieval
+    xp: 10
+    exercises:
+      - audio: huwag_kang_matulog_sa_klase
+        type: listen
+        answer_tl: Huwag kang matulog sa klase
+        extra_words:
+          - kumain, bukas
+      - type: translate
+        prompt_en: Eating is not allowed in the classroom.
+        answer_tl: Bawal kumain sa silid-aralan.
+        extra_words:
+          - puwede, matulog, guro
+      - type: fill_blank
+        sentence: ___ kang mahuli bukas.
+        translation: Don't be late tomorrow.
+        answer: Huwag
+        options:
+          - Huwag
+          - Bawal
+          - Puwede
+      - type: translate
+        prompt_tl: Huwag kayong mag-ingay sa klase.
+        answer_en: Don't be noisy in class.
+        extra_words:
+          - sleep, teacher, quickly
+      - audio: bawal_ang_cellphone_dito
+        audio_text: Bawal ang cellphone dito.
+        type: choice
+        prompt: "'Bawal ang cellphone dito' means..."
+        answer: Cellphones are not allowed here
+        distractors:
+          - Cellphones are cheap here
+          - Bring your cellphone here
+          - The cellphone is here
+      - type: match
+        pairs:
+          - tl: bawal
+            en: not allowed
+          - tl: huwag
+            en: don't
+          - tl: mag-ingay
+            en: to be noisy
+          - tl: mahuli
+            en: to be late
+      - type: translate
+        prompt_tl: Lagi akong nahuhuli sa unang klase.
+        answer_en: I'm always late for the first class.
+        extra_words:
+          - never, second, teacher
+      - audio: bawal_mangopya_sa_pagsusulit
+        audio_text: Bawal mangopya sa pagsusulit.
+        type: choice
+        prompt: Which sentence forbids copying?
+        answer: Bawal mangopya sa pagsusulit
+        distractors:
+          - Puwede mangopya sa pagsusulit
+          - Mangopya ka sa pagsusulit
+          - Wala akong pagsusulit

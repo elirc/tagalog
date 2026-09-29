@@ -1,0 +1,576 @@
+# Generated from 108-time-schedules.yaml. Review pass 7 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: time-schedules-review-07
+title: Time and schedules - Review 7
+section: everyday
+description: "Review time and schedules. Recommended interval: six weeks later."
+tip: Answer from memory before using choices or hints. This interleaved practice pass changes the exercise
+  order between reviews.
+lessons:
+  - id: time-schedules-6-review-07
+    title: Early, late, on time - Interleaved practice
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Sorry, I'll be a little late.
+        answer_tl: Pasensya na, mahuhuli ako nang kaunti.
+        extra_words:
+          - maaga
+          - oras
+          - siya
+        grading:
+          ng_nang: true
+      - audio: huli_na_ako
+        type: listen
+        answer_tl: Huli na ako
+        extra_words:
+          - maaga
+          - oras
+      - type: choice
+        prompt: A friend texts 'On the way na ako, 10 minutes.' This is...
+        answer: Taglish — completely normal in texts
+        distractors:
+          - Incorrect Tagalog
+          - Formal written Tagalog
+          - A Spanish phrase
+      - type: fill_blank
+        sentence: Umalis ako nang ___ para hindi mahuli.
+        translation: I left early so I wouldn't be late.
+        answer: maaga
+        options:
+          - maaga
+          - huli
+          - mabagal
+        grading:
+          ng_nang: true
+      - audio: huli_na_ako
+        audio_text: Huli na ako.
+        type: choice
+        prompt: "'Huli na ako' means..."
+        answer: I'm late
+        distractors:
+          - I'm early
+          - I'm on time
+          - I'm leaving now
+      - type: translate
+        prompt_tl: Lagi siyang nahuhuli sa klase.
+        answer_en: He is always late for class.
+        accept:
+          - She is always late for class
+        extra_words:
+          - early
+          - work
+          - never
+      - type: match
+        pairs:
+          - tl: maaga
+            en: early
+          - tl: huli
+            en: late
+          - tl: nasa oras
+            en: on time
+      - type: fill_blank
+        sentence: Dumating ako ___ oras.
+        translation: I arrived on time.
+        answer: sa
+        options:
+          - sa
+          - nasa
+          - ng
+  - id: time-schedules-5-review-07
+    title: Days and dates - Interleaved practice
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Walang pasok tuwing ___.
+        translation: There are no classes on Sundays.
+        answer: Linggo
+        options:
+          - Linggo
+          - Martes
+          - Huwebes
+      - audio: sa_huwebes_ang_pagsusulit
+        type: translate
+        prompt_tl: Sa Huwebes ang pagsusulit.
+        answer_en: The exam is on Thursday.
+        extra_words:
+          - Monday
+          - party
+          - was
+      - audio: sa_huwebes_ang_pagsusulit
+        type: listen
+        answer_tl: Sa Huwebes ang pagsusulit
+        extra_words:
+          - Lunes
+          - klase
+      - type: choice
+        prompt: "'Sa susunod na linggo' means..."
+        answer: Next week
+        distractors:
+          - Last week
+          - This Sunday
+          - Every week
+      - type: fill_blank
+        sentence: ___ na araw ang bakasyon.
+        translation: The vacation is five days.
+        answer: Limang
+        options:
+          - Limang
+          - Lima
+          - Ikalima
+      - type: match
+        pairs:
+          - tl: Lunes
+            en: Monday
+          - tl: Miyerkules
+            en: Wednesday
+          - tl: Sabado
+            en: Saturday
+      - type: choice
+        prompt: "'Tuwing Linggo' means..."
+        answer: Every Sunday
+        distractors:
+          - Last Sunday
+          - Next week
+          - Every week day
+      - type: translate
+        prompt_en: I work from Monday to Friday.
+        answer_tl: Nagtatrabaho ako mula Lunes hanggang Biyernes.
+        extra_words:
+          - Sabado
+          - tuwing
+          - siya
+  - id: time-schedules-4-review-07
+    title: The formal ika- clock - Interleaved practice
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Magsisimula ang programa sa ___ ng hapon.
+        translation: The program will start at two in the afternoon.
+        answer: ikalawa
+        options:
+          - ikalawa
+          - ikaanim
+          - ikasampu
+      - type: match
+        pairs:
+          - tl: ikaisa
+            en: first / one o'clock (formal)
+          - tl: ikalima
+            en: fifth / five o'clock (formal)
+          - tl: ikawalo
+            en: eighth / eight o'clock (formal)
+      - type: translate
+        prompt_en: The ceremony is at four in the afternoon.
+        answer_tl: Ikaapat ng hapon ang seremonya.
+        extra_words:
+          - umaga
+          - alas-dos
+          - klase
+        grading:
+          ng_nang: true
+      - audio: ikaanim_ng_umaga
+        type: listen
+        answer_tl: Ikaanim ng umaga
+        extra_words:
+          - ikalima
+          - hapon
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: The everyday spoken version of 'ikapito ng gabi' is...
+        answer: Alas-siyete ng gabi
+        distractors:
+          - Ala-una ng gabi
+          - Alas-dose ng tanghali
+          - Ikapito ng umaga
+      - type: fill_blank
+        sentence: Ang pulong ay sa ___ ng umaga.
+        translation: The meeting is at nine in the morning.
+        answer: ikasiyam
+        options:
+          - ikasiyam
+          - ikatlo
+          - ikalabing-isa
+      - type: translate
+        prompt_tl: Ikaanim ng umaga ang simula.
+        answer_en: The start is six in the morning.
+        accept:
+          - It starts at six in the morning
+        extra_words:
+          - evening
+          - eight
+          - end
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: Where would you most likely hear 'ikatlo ng hapon'?
+        answer: A news broadcast or official notice
+        distractors:
+          - A joke among friends
+          - A text to your cousin
+          - A market vendor
+  - id: time-schedules-3-review-07
+    title: Halves and quarters - Interleaved practice
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: y medya
+            en: half past
+          - tl: kinse
+            en: fifteen
+          - tl: trenta
+            en: thirty
+      - type: translate
+        prompt_tl: Alas-otso y medya na.
+        answer_en: It's half past eight.
+        accept:
+          - It is eight thirty
+          - It's eight thirty
+        extra_words:
+          - quarter
+          - nine
+          - noon
+      - type: fill_blank
+        sentence: Alas-nuwebe ___ kinse.
+        translation: Nine fifteen.
+        answer: y
+        options:
+          - y
+          - na
+          - ng
+      - type: translate
+        prompt_en: The meeting is at ten thirty.
+        answer_tl: Alas-diyes y medya ang miting.
+        extra_words:
+          - alas-dos
+          - klase
+          - oras
+        grading:
+          hyphens: true
+      - type: choice
+        prompt: "'Alas-sais kinse' is closest to..."
+        answer: 6:15
+        distractors:
+          - 6:50
+          - 5:15
+          - 6:30
+      - audio: alas_singko_y_medya
+        type: listen
+        answer_tl: Alas-singko y medya
+        extra_words:
+          - alas-otso
+          - kinse
+        grading:
+          hyphens: true
+      - type: fill_blank
+        sentence: Aalis ang bus nang alas-siyete ___ medya.
+        translation: The bus leaves at seven thirty.
+        answer: y
+        options:
+          - y
+          - at
+          - na
+        grading:
+          ng_nang: true
+      - audio: alas_singko_y_medya
+        audio_text: Alas-singko y medya.
+        type: choice
+        prompt: "'Alas-singko y medya' means..."
+        answer: Half past five
+        distractors:
+          - Five fifteen
+          - A quarter to five
+          - Five o'clock sharp
+  - id: time-schedules-2-review-07
+    title: Counting the hours - Interleaved practice
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: alas-kuwatro
+            en: four o'clock
+          - tl: alas-siyete
+            en: seven o'clock
+          - tl: alas-diyes
+            en: ten o'clock
+      - audio: alas_otso
+        audio_text: alas-otso
+        type: choice
+        prompt: Which one is 8:00?
+        answer: Alas-otso
+        distractors:
+          - Alas-sais
+          - Alas-nuwebe
+          - Alas-kuwatro
+      - type: translate
+        prompt_en: The class starts at nine.
+        answer_tl: Nagsisimula ang klase nang alas-nuwebe.
+        extra_words:
+          - alas-dos
+          - natatapos
+          - siya
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Natatapos ang trabaho nang ___.
+        translation: Work ends at six.
+        answer: alas-sais
+        options:
+          - alas-sais
+          - alas-dos
+          - ala-una
+        grading:
+          hyphens: true
+      - type: translate
+        prompt_tl: Alas-onse na ng gabi.
+        answer_en: It's eleven at night.
+        accept:
+          - It is eleven in the evening
+          - It's eleven in the evening
+        extra_words:
+          - morning
+          - nine
+          - noon
+        grading:
+          ng_nang: true
+      - audio: alas_otso
+        type: listen
+        answer_tl: Alas-otso
+        extra_words:
+          - alas-dose
+          - oras
+        grading:
+          hyphens: true
+      - type: choice
+        prompt: "'Nagsisimula' means..."
+        answer: Starts / is starting
+        distractors:
+          - Ends
+          - Waits
+          - Is late
+      - type: fill_blank
+        sentence: ___ ang pelikula nang alas-dos.
+        translation: The movie starts at two.
+        answer: Nagsisimula
+        options:
+          - Nagsisimula
+          - Natatapos
+          - Umuuwi
+  - id: time-schedules-1-review-07
+    title: What time is it? - Interleaved practice
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ na — tanghali na!
+        translation: It's twelve — it's noon!
+        answer: Alas-dose
+        options:
+          - Alas-dose
+          - Ala-una
+          - Alas-sais
+        grading:
+          hyphens: true
+      - audio: anong_oras_na
+        audio_text: Anong oras na?
+        type: choice
+        prompt: "'Anong oras na?' means..."
+        answer: What time is it?
+        distractors:
+          - What day is it?
+          - How much is it?
+          - Where are you?
+      - type: match
+        pairs:
+          - tl: oras
+            en: time / hour
+          - tl: minuto
+            en: minute
+          - tl: orasan
+            en: clock
+      - audio: alas_tres_na
+        type: translate
+        prompt_tl: Alas-tres na.
+        answer_en: It's three o'clock.
+        accept:
+          - It is three o'clock
+          - It's three
+        extra_words:
+          - four
+          - minute
+          - morning
+      - audio: anong_oras_na
+        type: fill_blank
+        sentence: Anong ___ na?
+        translation: What time is it?
+        answer: oras
+        options:
+          - oras
+          - araw
+          - presyo
+      - type: choice
+        prompt: One o'clock in Tagalog is...
+        answer: Ala-una
+        distractors:
+          - Alas-una
+          - Alas-uno
+          - Ika-una po
+      - type: translate
+        prompt_en: It's five o'clock.
+        answer_tl: Alas-singko na.
+        extra_words:
+          - alas-otso
+          - oras
+          - ala-una
+        grading:
+          hyphens: true
+      - audio: alas_tres_na
+        type: listen
+        answer_tl: Alas-tres na
+        extra_words:
+          - alas-singko
+          - oras
+        grading:
+          hyphens: true
+  - id: time-schedules-8-review-07
+    title: A full schedule - Interleaved practice
+    xp: 15
+    exercises:
+      - type: choice
+        prompt: Your boss says 'Deadline natin ay Biyernes ng hapon.' When is it due?
+        answer: Friday afternoon
+        distractors:
+          - Friday morning
+          - Thursday evening
+          - Monday noon
+      - type: fill_blank
+        sentence: Wala akong oras — ___ ang schedule ko.
+        translation: I have no time — my schedule is full.
+        answer: puno
+        options:
+          - puno
+          - libre
+          - maluwag
+      - type: translate
+        prompt_tl: Mula alas-otso hanggang alas-singko ang trabaho ko.
+        answer_en: My work is from eight until five.
+        accept:
+          - I work from eight to five
+        extra_words:
+          - class
+          - nine
+          - home
+        grading:
+          hyphens: true
+      - type: choice
+        prompt: "'Sabay-sabay tayong kumain nang alas-dose' means..."
+        answer: Let's all eat together at twelve
+        distractors:
+          - Let's eat separately
+          - Let's eat at two
+          - Let's skip lunch
+      - type: fill_blank
+        sentence: Ang klase ko ay tuwing Martes at ___.
+        translation: My class is every Tuesday and Thursday.
+        answer: Huwebes
+        options:
+          - Huwebes
+          - Linggo
+          - Sabado
+      - type: match
+        pairs:
+          - tl: mula
+            en: from
+          - tl: hanggang
+            en: until
+          - tl: tuwing
+            en: every
+          - tl: mamaya
+            en: later
+      - type: translate
+        prompt_en: I'll call you at seven tonight.
+        answer_tl: Tatawagan kita mamayang alas-siyete ng gabi.
+        extra_words:
+          - bukas
+          - umaga
+          - siya
+        grading:
+          ng_nang: true
+      - audio: magkita_tayo_nang_alas_tres
+        type: listen
+        answer_tl: Magkita tayo nang alas-tres
+        extra_words:
+          - bukas
+          - libre
+        grading:
+          ng_nang: true
+  - id: time-schedules-7-review-07
+    title: Making plans - Interleaved practice
+    xp: 10
+    exercises:
+      - audio: anong_oras_tayo_magkikita
+        type: listen
+        answer_tl: Anong oras tayo magkikita
+        accept:
+          - Anong oras tayo magkikita?
+        extra_words:
+          - saan
+          - bukas
+      - type: choice
+        prompt: "'Sige, kita tayo mamaya' means..."
+        answer: Okay, see you later
+        distractors:
+          - Sorry, I can't come
+          - Let's eat now
+          - What time is it?
+      - type: fill_blank
+        sentence: ___ na lang tayo magkita, busy ako ngayon.
+        translation: Let's just meet tomorrow, I'm busy today.
+        answer: Bukas
+        options:
+          - Bukas
+          - Kahapon
+          - Ngayon
+      - audio: anong_oras_tayo_magkikita
+        type: translate
+        prompt_tl: Anong oras tayo magkikita?
+        answer_en: What time will we meet?
+        accept:
+          - What time are we meeting?
+        extra_words:
+          - where
+          - eat
+          - yesterday
+      - audio: magkita_tayo_nang_alas_tres
+        audio_text: Magkita tayo nang alas-tres.
+        type: choice
+        prompt: "You want to say 'let's meet at three'. Choose:"
+        answer: Magkita tayo nang alas-tres
+        distractors:
+          - Kumain tayo ng alas-tres
+          - Umuwi na tayo
+          - Anong oras na?
+      - type: fill_blank
+        sentence: May ___ ako bukas ng umaga.
+        translation: I have an appointment tomorrow morning.
+        answer: appointment
+        options:
+          - appointment
+          - orasan
+          - minuto
+      - type: match
+        pairs:
+          - tl: magkita
+            en: to meet up
+          - tl: iskedyul
+            en: schedule
+          - tl: libre
+            en: free / available
+      - type: translate
+        prompt_en: Are you free on Saturday?
+        answer_tl: Libre ka ba sa Sabado?
+        extra_words:
+          - Lunes
+          - oras
+          - siya

@@ -1,0 +1,267 @@
+id: teasing-and-compliments
+title: Teasing and compliments
+section: people-and-work
+description: Give a compliment, take one gracefully, and handle the affectionate teasing that runs through Filipino conversation.
+tip: >-
+  Compliments often use the exclamatory "ang" + adjective: "Ang galing mo!" =
+  You're so good. The usual reply is not a flat thank you but a deflection —
+  "Naku, hindi naman." = Oh, not really. Teasing is "asar" or "trip", and
+  "biro lang" = just kidding, closes a joke that landed too hard.
+lessons:
+  - id: teasing-and-compliments-1
+    title: Giving a compliment
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: galing, en: skill }
+          - { tl: ganda, en: beauty }
+          - { tl: bilis, en: speed }
+          - { tl: bait, en: kindness }
+      - type: choice
+        prompt: "'Ang galing mo!' means..."
+        answer: You're so good at this
+        distractors: [You're so late, You're so loud, You're so tired]
+        audio: ang_galing_mo
+        audio_text: Ang galing mo!
+      - type: translate
+        prompt_tl: Ang ganda ng ngiti mo.
+        answer_en: Your smile is lovely.
+        extra_words: [voice, house, expensive]
+      - type: fill_blank
+        sentence: "Ang ___ mo magluto."
+        translation: "You cook so well."
+        answer: galing
+        options: [galing, layo, tagal]
+      - type: translate
+        prompt_en: You look great today.
+        answer_tl: Ang ganda mo ngayon.
+        extra_words: [pangit, bukas, siya]
+      - type: listen
+        audio: ang_husay_mo_talaga
+        answer_tl: Ang husay mo talaga
+        extra_words: [bagal, siya]
+      - type: choice
+        prompt: "'Ang husay mo' and 'Ang galing mo' are..."
+        answer: Both praise for skill
+        distractors: [Both about looks, Both complaints, Both questions]
+        hint: '"Husay" leans toward mastery.'
+      - type: translate
+        prompt_tl: Bagay sa iyo ang bagong gupit mo.
+        answer_en: Your new haircut suits you.
+        extra_words: [shirt, house, yesterday]
+  - id: teasing-and-compliments-2
+    title: Taking a compliment
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "Someone says 'Ang galing mo!' A very Filipino reply is..."
+        answer: Naku hindi naman, swerte lang
+        distractors: [Oo alam ko, Bakit mo sinabi iyan?, Wala akong pakialam]
+        audio: naku_hindi_naman_swerte_lang
+        audio_text: Naku hindi naman, swerte lang.
+      - type: match
+        pairs:
+          - { tl: swerte, en: luck }
+          - { tl: salamat, en: thanks }
+          - { tl: nahihiya, en: embarrassed }
+          - { tl: sobra, en: too much }
+      - type: translate
+        prompt_tl: Salamat, nahihiya naman ako.
+        answer_en: Thanks, now I'm embarrassed.
+        extra_words: [angry, hungry, tomorrow]
+      - type: fill_blank
+        sentence: "___ naman ang papuri mo."
+        translation: "Your praise is too much."
+        answer: Sobra
+        options: [Sobra, Kulang, Mura]
+      - type: translate
+        prompt_en: Thanks, I practiced a lot.
+        answer_tl: Salamat, marami akong practice.
+        extra_words: [wala, bukas, siya]
+      - type: listen
+        audio: ikaw_talaga_marunong_mambola
+        answer_tl: Ikaw talaga marunong mambola
+        extra_words: [hindi, siya]
+      - type: choice
+        prompt: "'Mambola' means..."
+        answer: To flatter
+        distractors: [To scold, To pay, To hurry]
+        audio: mambola
+        audio_text: Mambola.
+      - type: translate
+        prompt_tl: Ikaw rin naman, ang galing mo rin.
+        answer_en: You too, you're great as well.
+        extra_words: [never, only, tomorrow]
+  - id: teasing-and-compliments-3
+    title: Teasing
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: asar, en: to tease }
+          - { tl: biro, en: joke }
+          - { tl: tukso, en: teasing about a crush }
+          - { tl: pikon, en: bad sport }
+      - type: choice
+        prompt: "'Biro lang' means..."
+        answer: Just kidding
+        distractors: [I'm serious, I'm sorry, I'm leaving]
+        audio: biro_lang
+        audio_text: Biro lang.
+      - type: translate
+        prompt_tl: Inaasar nila ako.
+        answer_en: They're teasing me.
+        extra_words: [helping, calling, tomorrow]
+      - type: fill_blank
+        sentence: "Huwag kang ___, biro lang naman."
+        translation: "Don't be a bad sport, it was only a joke."
+        answer: pikon
+        options: [pikon, gutom, tamad]
+      - type: translate
+        prompt_en: Stop teasing them.
+        answer_tl: Tigilan mo na ang pangungulit sa kanila.
+        extra_words: [simulan, bukas, ako]
+      - type: listen
+        answer_tl: Tinutukso nila kami
+        audio: tinutukso_nila_kami
+        extra_words: [tinutulungan, sila]
+      - type: choice
+        prompt: "'Tinutukso nila kami' usually means they suggest..."
+        answer: There's something romantic between us
+        distractors: [We are in trouble, We are related, We owe them money]
+        hint: '"Tukso" is the crush-pairing kind of teasing.'
+      - type: translate
+        prompt_tl: Nakakatawa ka talaga.
+        answer_en: You're really funny.
+        extra_words: [boring, tall, tomorrow]
+  - id: teasing-and-compliments-4
+    title: When it goes too far
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "Which asks someone to stop a joke that hurt?"
+        answer: Tama na, hindi na nakakatuwa
+        distractors: [Ulitin mo pa, Sabihin mo sa lahat, Tawa ka pa]
+        audio: tama_na_hindi_na_nakakatuwa
+        audio_text: Tama na, hindi na nakakatuwa.
+      - type: match
+        pairs:
+          - { tl: tama na, en: that's enough }
+          - { tl: nasaktan, en: got hurt }
+          - { tl: pasensya, en: sorry }
+          - { tl: seryoso, en: serious }
+      - type: translate
+        prompt_tl: Nasaktan ako sa sinabi mo.
+        answer_en: What you said hurt me.
+        extra_words: [helped, tomorrow, money]
+      - type: fill_blank
+        sentence: "___ na po ako, hindi ito biro."
+        translation: "I'm serious now, this is not a joke."
+        answer: Seryoso
+        options: [Seryoso, Masaya, Pagod]
+      - type: translate
+        prompt_en: Sorry, I went too far.
+        answer_tl: Pasensya na, sumobra ako.
+        extra_words: [salamat, bukas, siya]
+      - type: listen
+        audio: hindi_ko_sinasadya
+        answer_tl: Hindi ko sinasadya
+        extra_words: [ginusto, siya]
+      - type: choice
+        prompt: "'Hindi ko sinasadya' means..."
+        answer: I didn't mean it
+        distractors: [I planned it, I forgot it, I paid for it]
+        audio: hindi_ko_sinasadya_2
+        audio_text: Hindi ko sinasadya.
+      - type: translate
+        prompt_tl: Sensitibo siya sa ganyang biro.
+        answer_en: He's sensitive about jokes like that.
+        extra_words: [happy, loud, yesterday]
+  - id: teasing-and-compliments-5
+    title: Praise at work
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: magaling, en: excellent }
+          - { tl: maayos, en: well done }
+          - { tl: pagsisikap, en: effort }
+          - { tl: papuri, en: praise }
+      - type: choice
+        prompt: "'Maayos ang ginawa mo' means..."
+        answer: You did a good job
+        distractors: [You arrived on time, You made a mistake, You worked overtime]
+        audio: maayos_ang_ginawa_mo
+        audio_text: Maayos ang ginawa mo.
+      - type: translate
+        prompt_en: Thank you for your hard work.
+        answer_tl: Salamat sa pagsisikap mo.
+        extra_words: [pera, bukas, sila]
+      - type: fill_blank
+        sentence: "___ ang report mo, walang mali."
+        translation: "Your report is excellent, no errors."
+        answer: Magaling
+        options: [Magaling, Mabagal, Maliit]
+      - type: translate
+        prompt_tl: Napansin ng boss ang trabaho mo.
+        answer_en: The boss noticed your work.
+        extra_words: [forgot, paid, tomorrow]
+      - type: listen
+        audio: proud_ako_sa_iyo
+        answer_tl: Proud ako sa iyo
+        extra_words: [galit, siya]
+      - type: choice
+        prompt: "A modest reply to praise from a manager is..."
+        answer: Salamat po, team effort naman
+        distractors: [Alam ko po, Ako lang po ang gumawa, Wala po akong ginawa]
+        audio: salamat_po_team_effort_naman
+        audio_text: Salamat po, team effort naman.
+      - type: translate
+        prompt_en: Keep it up.
+        answer_tl: Ituloy mo lang iyan.
+        extra_words: [itigil, bukas, sila]
+  - id: teasing-and-compliments-6
+    title: Banter with friends
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: "Uy, ang bango mo ngayon, may date ka ba?"
+        answer_en: Hey, you smell great today, do you have a date?
+        extra_words: [work, tired, money]
+      - type: choice
+        prompt: "A friend teases 'May date ka ba?' A playful reply is..."
+        answer: Wala, ganito lang talaga ako araw-araw
+        distractors: [Bakit mo ako tinatanong?, Wala akong pera, Umalis ka na]
+        audio: wala_ganito_lang_talaga_ako_araw_araw
+        audio_text: Wala, ganito lang talaga ako araw-araw.
+      - type: fill_blank
+        sentence: "Ang ___ mo naman, tigilan mo ako."
+        translation: "You're such a pest, leave me alone."
+        answer: kulit
+        options: [kulit, bagal, layo]
+      - type: translate
+        prompt_en: You're the funniest in the group.
+        answer_tl: Ikaw ang pinakanakakatawa sa barkada.
+        extra_words: [tahimik, bahay, hindi]
+      - type: match
+        pairs:
+          - { tl: kulit, en: pestering }
+          - { tl: trip, en: to mess with }
+          - { tl: tawa, en: laughter }
+          - { tl: bola, en: flattery }
+      - type: listen
+        audio: tinitripan_mo_lang_ako
+        answer_tl: Tinitripan mo lang ako
+        extra_words: [tinutulungan, siya]
+      - type: choice
+        prompt: "'Tinitripan mo lang ako' means..."
+        answer: You're just messing with me
+        distractors: [You're helping me out, You're avoiding me, You're paying for me]
+        audio: tinitripan_mo_lang_ako_2
+        audio_text: Tinitripan mo lang ako.
+      - type: translate
+        prompt_tl: Asaran lang ito, hindi ako nagagalit.
+        answer_en: This is just banter, I'm not angry.
+        accept: ["It's just teasing, I'm not mad"]
+        extra_words: [serious, tomorrow, money]

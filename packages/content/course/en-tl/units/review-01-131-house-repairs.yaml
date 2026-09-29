@@ -1,0 +1,413 @@
+# Generated from 131-house-repairs.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: house-repairs-review-01
+title: Household repairs - Review 1
+section: everyday
+description: "Review household repairs. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: house-repairs-1-review-01
+    title: Something is broken - Recognition
+    xp: 10
+    exercises:
+      - audio: sira_ang_gripo
+        audio_text: Sira ang gripo.
+        type: choice
+        prompt: "'Sira ang gripo' means..."
+        answer: The tap is broken
+        distractors:
+          - The tap is new
+          - The tap is open
+          - The tap is clean
+      - audio: tumatagas
+        audio_text: Tumatagas.
+        type: choice
+        prompt: "'Tumatagas' means..."
+        answer: It's leaking
+        distractors:
+          - It's boiling
+          - It's blocked
+          - It's dry
+      - type: translate
+        prompt_tl: Nasira ang pinto kagabi.
+        answer_en: The door broke last night.
+        extra_words:
+          - window
+          - fixed
+          - tomorrow
+      - type: fill_blank
+        sentence: May ___ ang bubong kapag umuulan.
+        translation: The roof has a leak when it rains.
+        answer: tagas
+        options:
+          - tagas
+          - ilaw
+          - pinto
+      - audio: sira_ang_gripo
+        type: listen
+        answer_tl: Sira ang gripo
+        extra_words:
+          - ayos
+          - pinto
+      - audio: ayos_pa_naman_ito
+        audio_text: Ayos pa naman ito.
+        type: choice
+        prompt: How do you say something still works?
+        answer: Ayos pa naman ito
+        distractors:
+          - Sira na ito
+          - Bago pa ito
+          - Mahal pa ito
+      - type: translate
+        prompt_en: The light in the kitchen is broken.
+        answer_tl: Sira ang ilaw sa kusina.
+        extra_words:
+          - banyo
+          - bago
+          - maliwanag
+      - type: match
+        pairs:
+          - tl: sira
+            en: broken
+          - tl: ayusin
+            en: to fix
+          - tl: tagas
+            en: leak
+          - tl: gripo
+            en: tap
+  - id: house-repairs-2-review-01
+    title: Describing the problem - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: There's a hole in the wall.
+        answer_tl: May butas sa dingding.
+        extra_words:
+          - bubong
+          - wala
+          - malinis
+      - type: fill_blank
+        sentence: ___ ang hawakan ng pinto.
+        translation: The door handle is loose.
+        answer: Maluwag
+        options:
+          - Maluwag
+          - Malinis
+          - Maganda
+      - audio: patak_nang_patak_ang_gripo
+        audio_text: Patak nang patak ang gripo.
+        type: choice
+        prompt: How do you describe a slow drip from the tap?
+        answer: Patak nang patak ang gripo
+        distractors:
+          - Barado ang gripo
+          - Sarado ang gripo
+          - Bago ang gripo
+      - audio: barado_ang_lababo
+        type: listen
+        answer_tl: Barado ang lababo
+        extra_words:
+          - malinis
+          - gripo
+      - type: translate
+        prompt_tl: May kalawang na ang bakal.
+        answer_en: The metal has rusted.
+        extra_words:
+          - wood
+          - new
+          - painted
+      - type: translate
+        prompt_en: It's been broken for a week.
+        answer_tl: Isang linggo nang sira.
+        extra_words:
+          - buwan
+          - ayos
+          - bukas
+      - type: match
+        pairs:
+          - tl: baradong kanal
+            en: blocked drain
+          - tl: butas
+            en: hole
+          - tl: luwag
+            en: loose
+          - tl: kalawang
+            en: rust
+      - audio: barado_ang_lababo
+        audio_text: Barado ang lababo.
+        type: choice
+        prompt: "'Barado ang lababo' means..."
+        answer: The sink is clogged
+        distractors:
+          - The sink is leaking
+          - The sink is clean
+          - The sink is new
+  - id: house-repairs-3-review-01
+    title: Calling a repairman - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Tatawag ako ng ___ para sa ilaw.
+        translation: I'll call an electrician for the light.
+        answer: elektrisyan
+        options:
+          - elektrisyan
+          - tubero
+          - karpintero
+      - audio: magkano_po_ang_aayusin
+        audio_text: Magkano po ang aayusin?
+        type: choice
+        prompt: How do you ask how much the repair will cost?
+        answer: Magkano po ang aayusin?
+        distractors:
+          - Kailan po kayo darating?
+          - Sino po ang tutulong?
+          - Saan po kayo nakatira?
+      - audio: tatawag_ako_ng_elektrisyan
+        type: listen
+        answer_tl: Tatawag ako ng elektrisyan
+        extra_words:
+          - tubero
+          - bukas
+      - type: translate
+        prompt_tl: Bukas na po siya makakapunta.
+        answer_en: He can only come tomorrow.
+        extra_words:
+          - today
+          - called
+          - fixed
+      - type: translate
+        prompt_en: How long will the repair take?
+        answer_tl: Gaano po katagal ang pag-aayos?
+        extra_words:
+          - magkano
+          - saan
+          - bukas
+      - type: match
+        pairs:
+          - tl: karpintero
+            en: carpenter
+          - tl: tubero
+            en: plumber
+          - tl: elektrisyan
+            en: electrician
+          - tl: tumawag
+            en: to call
+      - audio: tubero
+        audio_text: Tubero.
+        type: choice
+        prompt: Who do you call for a leaking pipe?
+        answer: Tubero
+        distractors:
+          - Karpintero
+          - Elektrisyan
+          - Labandera
+      - type: translate
+        prompt_en: Can you come this afternoon?
+        answer_tl: Pwede po ba kayong pumunta mamayang hapon?
+        extra_words:
+          - bukas
+          - umaga
+          - hindi
+  - id: house-repairs-4-review-01
+    title: Tools and fixing - Recognition
+    xp: 10
+    exercises:
+      - audio: balutan_mo_muna_ng_tape
+        audio_text: Balutan mo muna ng tape.
+        type: choice
+        prompt: Which is a quick temporary fix?
+        answer: Balutan mo muna ng tape
+        distractors:
+          - Palitan mo ang buong tubo
+          - Tumawag ka ng karpintero
+          - Ipagawa mo sa tindahan
+      - audio: kunin_mo_ang_martilyo
+        type: listen
+        answer_tl: Kunin mo ang martilyo
+        extra_words:
+          - pako
+          - mamaya
+      - type: translate
+        prompt_en: I fixed it myself.
+        answer_tl: Ako mismo ang nag-ayos.
+        extra_words:
+          - tubero
+          - bukas
+          - sira
+      - type: translate
+        prompt_tl: Higpitan mo ang turnilyo.
+        answer_en: Tighten the screw.
+        extra_words:
+          - loosen
+          - hammer
+          - nail
+      - type: match
+        pairs:
+          - tl: martilyo
+            en: hammer
+          - tl: pako
+            en: nail
+          - tl: distornilyador
+            en: screwdriver
+          - tl: tape
+            en: tape
+      - audio: martilyo
+        audio_text: Martilyo.
+        type: choice
+        prompt: "'Martilyo' means..."
+        answer: Hammer
+        distractors:
+          - Screwdriver
+          - Saw
+          - Pliers
+      - type: translate
+        prompt_tl: Pakuan mo ang tabla.
+        answer_en: Nail the board down.
+        extra_words:
+          - saw
+          - paint
+          - tomorrow
+      - type: fill_blank
+        sentence: Kunin mo ang ___ sa kahon ng gamit.
+        translation: Get the screwdriver from the toolbox.
+        answer: distornilyador
+        options:
+          - distornilyador
+          - kutsara
+          - tuwalya
+  - id: house-repairs-5-review-01
+    title: Mixed practice - Recognition
+    xp: 10
+    exercises:
+      - audio: kailangan_nang_palitan_ang_tubo
+        type: listen
+        answer_tl: Kailangan nang palitan ang tubo
+        extra_words:
+          - ayos
+          - bukas
+      - type: translate
+        prompt_en: It's working again now.
+        answer_tl: Gumagana na ulit.
+        extra_words:
+          - sira
+          - bukas
+          - mamaya
+      - type: translate
+        prompt_tl: Huwag mo munang gamitin hangga't hindi ayos.
+        answer_en: Don't use it until it's fixed.
+        extra_words:
+          - always
+          - buy
+          - broken
+      - type: match
+        pairs:
+          - tl: palitan
+            en: to replace
+          - tl: pansamantala
+            en: temporary
+          - tl: permanente
+            en: permanent
+          - tl: gastos
+            en: expense
+      - audio: pansamantala_lang_ito
+        audio_text: Pansamantala lang ito.
+        type: choice
+        prompt: "'Pansamantala lang ito' means..."
+        answer: This is only temporary
+        distractors:
+          - This is permanent
+          - This is expensive
+          - This is new
+      - type: translate
+        prompt_tl: Kailangan nang palitan ang tubo.
+        answer_en: The pipe needs to be replaced.
+        extra_words:
+          - painted
+          - cleaned
+          - tomorrow
+      - type: fill_blank
+        sentence: Malaki ang ___ sa pag-aayos ng bubong.
+        translation: Fixing the roof is a big expense.
+        answer: gastos
+        options:
+          - gastos
+          - tulog
+          - ingay
+      - audio: mas_mura_pang_bumili_ng_bago
+        audio_text: Mas mura pang bumili ng bago kaysa ipaayos.
+        type: choice
+        prompt: Which sentence weighs cost against repair?
+        answer: Mas mura pang bumili ng bago kaysa ipaayos
+        distractors:
+          - Mas mahal ang bago kaysa sira
+          - Wala nang aayos nito
+          - Bukas na lang ang bayad
+  - id: house-repairs-6-review-01
+    title: Getting it sorted - Recognition
+    xp: 10
+    exercises:
+      - audio: salamat_po_mabilis_kayong_gumawa
+        audio_text: Salamat po, mabilis kayong gumawa.
+        type: choice
+        prompt: The repairman finishes. What's a good thing to say?
+        answer: Salamat po, mabilis kayong gumawa
+        distractors:
+          - Ang tagal po ninyo
+          - Mali po ang ginawa ninyo
+          - Hindi po ako magbabayad
+      - type: translate
+        prompt_en: If it breaks again, call me.
+        answer_tl: Kung masira ulit, tawagan mo ako.
+        extra_words:
+          - huwag
+          - bukas
+          - ayusin
+      - audio: may_tumatagas_po_sa_banyo_namin
+        audio_text: May tumatagas po sa banyo namin.
+        type: choice
+        prompt: You call the landlord about a leak. What do you say first?
+        answer: May tumatagas po sa banyo namin
+        distractors:
+          - Malinis po ang banyo namin
+          - Bago po ang gripo namin
+          - Wala po kaming problema
+      - type: match
+        pairs:
+          - tl: kasero
+            en: landlord
+          - tl: umupa
+            en: to rent
+          - tl: sagutin
+            en: to shoulder a cost
+          - tl: agad-agad
+            en: right away
+      - type: translate
+        prompt_en: Who shoulders the cost, us or the landlord?
+        answer_tl: Sino ang sasagot sa gastos, kami o ang kasero?
+        extra_words:
+          - magkano
+          - bukas
+          - wala
+      - type: translate
+        prompt_tl: Inayos nila agad-agad kahapon.
+        answer_en: They fixed it right away yesterday.
+        extra_words:
+          - tomorrow
+          - slowly
+          - broke
+      - type: fill_blank
+        sentence: ___ ang kasero na aayusin bukas.
+        translation: The landlord promised to fix it tomorrow.
+        answer: Nangako
+        options:
+          - Nangako
+          - Tumawag
+          - Umalis
+      - audio: inayos_nila_agad_agad
+        type: listen
+        answer_tl: Inayos nila agad-agad
+        extra_words:
+          - bukas
+          - mabagal

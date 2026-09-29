@@ -1,0 +1,450 @@
+# Generated from 605-giving-advice.yaml. Review pass 8 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: giving-advice-review-08
+title: Giving advice - Review 8
+section: fluency
+description: "Review giving advice. Recommended interval: three months later."
+tip: Answer from memory before using choices or hints. This long-term retention pass changes the exercise
+  order between reviews.
+lessons:
+  - id: giving-advice-2-review-08
+    title: Kung ako sa iyo - Long-term retention
+    xp: 10
+    exercises:
+      - audio: kung_ako_sa_iyo
+        audio_text: Kung ako sa iyo...
+        type: choice
+        prompt: "'Kung ako sa iyo' introduces advice that is..."
+        answer: framed as what the speaker would do in your place
+        distractors:
+          - a command from a superior
+          - a question about your plans
+          - a complaint about your choices
+      - audio: baka_mas_mainam_kung_isulat_mo_muna
+        type: fill_blank
+        sentence: Baka mas ___ kung isulat mo muna ang mga tanong mo.
+        translation: It might be better if you wrote down your questions first.
+        answer: mainam
+        options:
+          - mainam
+          - mahal
+          - mabagal
+      - audio: nasa_iyo_pa_rin_ang_huling_desisyon
+        audio_text: Iyan lang ang tingin ko — nasa iyo pa rin ang huling desisyon.
+        type: choice
+        prompt: Which line hands the decision back to the other person?
+        answer: Iyan lang ang tingin ko — nasa iyo pa rin ang huling desisyon.
+        distractors:
+          - Gawin mo na ang sinabi ko.
+          - Wala kang ibang pagpipilian.
+          - Mali ang plano mo.
+      - audio: kung_ako_sa_iyo_maghihintay_muna_ako
+        type: listen
+        answer_tl: Kung ako sa iyo, maghihintay muna ako
+        accept:
+          - Kung ako sa iyo maghihintay muna ako
+        extra_words:
+          - dapat
+          - mainam
+      - audio: baka_mas_mainam_na_kausapin_mo_muna_ang_hr
+        type: translate
+        prompt_tl: Baka mas mainam na kausapin mo muna ang HR bago ka magdesisyon.
+        answer_en: It might be better to talk to HR first before you decide.
+        accept:
+          - It may be wiser to speak with HR before deciding
+        extra_words:
+          - afterwards
+          - refuse
+          - louder
+      - type: fill_blank
+        sentence: Kung ako ___ iyo, hindi ko iyon pipirmahan agad.
+        translation: If I were you, I wouldn't sign that right away.
+        answer: sa
+        options:
+          - sa
+          - ng
+          - para
+      - type: translate
+        prompt_en: If I were you, I'd sleep on it before answering them.
+        answer_tl: Kung ako sa iyo, ipagpapabukas ko muna bago sila sagutin.
+        extra_words:
+          - ngayon
+          - tumakbo
+          - malaki
+      - type: match
+        pairs:
+          - tl: kung ako sa iyo
+            en: if I were you
+          - tl: sa palagay ko dapat
+            en: I think you should
+          - tl: baka mas mainam
+            en: it might be more advisable
+          - tl: nasa iyo pa rin ang huling desisyon
+            en: the final call is still yours
+  - id: giving-advice-3-review-08
+    title: Payo nang magalang - Long-term retention
+    xp: 10
+    exercises:
+      - audio: pasensiya_na_po_sa_pakikialam_pero_baka_mas
+        audio_text: Pasensiya na po sa pakikialam, pero baka mas mabuti pong magpatingin na kayo.
+        type: choice
+        prompt: You're advising someone older than you. Which opening is right?
+        answer: Pasensiya na po sa pakikialam, pero baka mas mabuti pong magpatingin na kayo.
+        distractors:
+          - Dapat magpatingin ka na.
+          - Ano ba, magpatingin ka kasi.
+          - Bahala ka sa buhay mo.
+      - type: match
+        pairs:
+          - tl: pasensiya na po sa pakikialam
+            en: sorry for butting in
+          - tl: kung papayagan po ninyo
+            en: if you'll allow me
+          - tl: may maipapayo po ako
+            en: I have a piece of advice
+          - tl: kayo pa rin po ang masusunod
+            en: it's still your decision
+      - audio: kung_papayagan_po_ninyo_magbibigay_ako_ng_mungkahi
+        type: fill_blank
+        sentence: Kung ___ po ninyo, magbibigay ako ng maikling mungkahi.
+        translation: If you'll allow me, I'll offer a short suggestion.
+        answer: papayagan
+        options:
+          - papayagan
+          - tatanungin
+          - tatawagan
+      - audio: pasensiya_na_po_sa_pakikialam
+        audio_text: Pasensiya na po sa pakikialam.
+        type: choice
+        prompt: Why does 'pasensiya na po sa pakikialam' come first?
+        answer: it acknowledges you're stepping into someone else's business
+        distractors:
+          - it apologizes for a mistake you already made
+          - it asks the listener to repeat themselves
+          - it ends the conversation politely
+      - audio: may_maipapayo_po_ako_kung_papayagan_ninyo
+        type: listen
+        answer_tl: May maipapayo po ako kung papayagan ninyo
+        extra_words:
+          - pasensiya
+          - desisyon
+      - audio: huwag_po_sana_kayong_magmadali_sa_desisyon
+        type: translate
+        prompt_tl: Huwag po sana kayong magmadali sa desisyon, marami pang oras.
+        answer_en: Please don't rush the decision, there's still plenty of time.
+        accept:
+          - Please take your time with the decision, there's still a lot of time
+        extra_words:
+          - quickly
+          - money
+          - angry
+      - type: fill_blank
+        sentence: Kayo pa rin ___ ang masusunod, payo ko lang ito.
+        translation: It's still your decision; this is only my advice.
+        answer: po
+        options:
+          - po
+          - ba
+          - na
+      - type: translate
+        prompt_en: If you'll allow me, I have one piece of advice about the contract.
+        answer_tl: Kung papayagan po ninyo, may isang maipapayo po ako tungkol sa kontrata.
+        extra_words:
+          - wala
+          - mabilis
+          - kahapon
+  - id: giving-advice-4-review-08
+    title: Babala at paalala - Long-term retention
+    xp: 10
+    exercises:
+      - audio: mag_ingat_ka_sa_daan_madulas_ang_bangketa
+        type: translate
+        prompt_tl: Mag-ingat ka sa daan, madulas ang bangketa kapag umuulan.
+        answer_en: Be careful on the way, the sidewalk gets slippery when it rains.
+        accept:
+          - Take care on the road, the sidewalk is slippery when it rains
+        extra_words:
+          - dry
+          - tomorrow
+          - cheaper
+      - type: match
+        pairs:
+          - tl: baka ma-late ka
+            en: you might be late
+          - tl: mag-ingat ka
+            en: be careful
+          - tl: paalala lang
+            en: just a reminder
+          - tl: bago pa mahuli ang lahat
+            en: before it's all too late
+      - audio: baka_ma_late_ka
+        audio_text: Baka ma-late ka.
+        type: choice
+        prompt: "'Baka ma-late ka' warns you that..."
+        answer: you might end up being late
+        distractors:
+          - you are already late
+          - you should be late on purpose
+          - someone else was late
+      - audio: baka_kang_mahulog_madulas_ang_hagdan_diyan
+        type: fill_blank
+        sentence: ___ kang mahulog, madulas ang hagdan diyan.
+        translation: You might fall, those stairs are slippery.
+        answer: Baka
+        options:
+          - Baka
+          - Dapat
+          - Kaya
+      - audio: mag_ingat_ka_lang_ha_baka_mapagod_ka
+        audio_text: Mag-ingat ka lang, ha? Baka mapagod ka masyado.
+        type: choice
+        prompt: Which warning is caring rather than scolding?
+        answer: Mag-ingat ka lang, ha? Baka mapagod ka masyado.
+        distractors:
+          - Sinabi ko na sa iyo, tignan mo tuloy.
+          - Kasalanan mo iyan.
+          - Bahala ka kung ayaw mong makinig.
+      - audio: mag_ingat_ka_madulas_ang_daan
+        type: listen
+        answer_tl: Mag-ingat ka, madulas ang daan
+        accept:
+          - Mag ingat ka madulas ang daan
+        extra_words:
+          - paalala
+          - bangketa
+        grading:
+          hyphens: true
+      - type: translate
+        prompt_en: Fix it now, before it's all too late.
+        answer_tl: Ayusin mo na ngayon, bago pa mahuli ang lahat.
+        extra_words:
+          - bukas
+          - tumawa
+          - malayo
+      - type: fill_blank
+        sentence: ___ lang, sarado ang opisina sa Lunes.
+        translation: Just a reminder, the office is closed on Monday.
+        answer: Paalala
+        options:
+          - Paalala
+          - Salamat
+          - Pasensiya
+  - id: giving-advice-5-review-08
+    title: Kapag hindi sinunod - Long-term retention
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Hindi ___ nakinig, kaya ganito ang nangyari.
+        translation: He didn't listen, which is why this happened.
+        answer: siya
+        options:
+          - siya
+          - ako
+          - tayo
+      - audio: alam_kong_hindi_mo_sinunod_ang_payo_ko
+        type: translate
+        prompt_tl: Alam kong hindi mo sinunod ang payo ko, pero nandito pa rin ako.
+        answer_en: I know you didn't take my advice, but I'm still here.
+        accept:
+          - I know you didn't follow my advice, but I'm still here for you
+        extra_words:
+          - gone
+          - angry
+          - tomorrow
+      - audio: hindi_bale_may_susunod_pa_matuto_na_lang_tayo
+        audio_text: Hindi bale, may susunod pa — matuto na lang tayo dito.
+        type: choice
+        prompt: Your advice was ignored and things went badly. Which reply is kindest?
+        answer: Hindi bale, may susunod pa — matuto na lang tayo dito.
+        distractors:
+          - Sinabi ko na sa iyo, di ba?
+          - Kasalanan mo, hindi ka kasi nakinig.
+          - Ayan, tuloy.
+      - type: match
+        pairs:
+          - tl: sinabi ko na sa iyo
+            en: I already told you
+          - tl: hindi ka kasi nakinig
+            en: because you didn't listen
+          - tl: hindi bale, may susunod pa
+            en: never mind, there'll be a next time
+          - tl: matuto tayo dito
+            en: let's learn from this
+      - audio: hindi_bale_may_susunod_pang_pagkakataon
+        type: fill_blank
+        sentence: Hindi ___, may susunod pang pagkakataon.
+        translation: Never mind, there will be another chance.
+        answer: bale
+        options:
+          - bale
+          - tama
+          - sigurado
+      - audio: ayan_tuloy
+        audio_text: Ayan, tuloy.
+        type: choice
+        prompt: "'Ayan, tuloy' said after a mishap carries what tone?"
+        answer: I told you so — mildly smug
+        distractors:
+          - warm encouragement
+          - a formal apology
+          - genuine surprise
+      - audio: matuto_na_lang_tayo_dito
+        type: listen
+        answer_tl: Matuto na lang tayo dito
+        extra_words:
+          - susunod
+          - nakinig
+      - type: translate
+        prompt_en: Let's not dwell on it, let's just fix what we can today.
+        answer_tl: Huwag na nating pag-usapan iyon, ayusin na lang natin ang kaya ngayon.
+        extra_words:
+          - bukas
+          - kanina
+          - malayo
+  - id: giving-advice-6-review-08
+    title: Payo sa kaibigan - Long-term retention
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Take your time, this isn't the kind of decision you make in one night.
+        answer_tl: Huwag kang magmadali, hindi ito desisyong gagawin sa isang gabi lang.
+        extra_words:
+          - mabilis
+          - umaga
+          - tumakbo
+      - type: fill_blank
+        sentence: Anuman ang piliin mo, ___ lang ako.
+        translation: Whatever you choose, I'm right here.
+        answer: nandito
+        options:
+          - nandito
+          - umalis
+          - tapos
+      - audio: pakinggan_mo_ang_loob_mo
+        type: translate
+        prompt_tl: Pakinggan mo ang loob mo, kadalasan alam mo na ang sagot bago ka pa magtanong.
+        answer_en: Listen to your gut, usually you already know the answer before you even ask.
+        accept:
+          - Trust your gut, you often know the answer before you ask
+        extra_words:
+          - nobody
+          - later
+          - forget
+      - type: match
+        pairs:
+          - tl: isipin mo rin
+            en: think about this too
+          - tl: pakinggan mo ang loob mo
+            en: listen to your gut
+          - tl: walang mali sa pagpili
+            en: there's no wrong choice
+          - tl: nandito lang ako
+            en: I'm right here
+      - audio: malaking_bagay_ang_sahod_pero_isipin_mo_rin
+        audio_text: Malaking bagay ang sahod, pero isipin mo rin kung kaya mong malayo sa pamilya nang matagal.
+        type: choice
+        prompt: A friend is deciding whether to take a job abroad. Which reply gives real advice?
+        answer: Malaking bagay ang sahod, pero isipin mo rin kung kaya mong malayo sa pamilya nang matagal.
+        distractors:
+          - Bahala ka, hindi ko problema iyan.
+          - Ang swerte mo naman.
+          - Basta, tanggapin mo na.
+      - audio: isipin_mo_rin_ang_pamilya_mo_bago_ka_magdesisyon
+        type: fill_blank
+        sentence: ___ mo rin ang pamilya mo bago ka magdesisyon.
+        translation: Consider your family too before you decide.
+        answer: Isipin
+        options:
+          - Isipin
+          - Kalimutan
+          - Iwasan
+      - audio: sa_tingin_ko_tanggapin_mo_at_nandito_lang_ako
+        audio_text: Sa tingin ko tanggapin mo, at anuman ang mangyari, nandito lang ako.
+        type: choice
+        prompt: Which sentence gives advice and support at the same time?
+        answer: Sa tingin ko tanggapin mo, at anuman ang mangyari, nandito lang ako.
+        distractors:
+          - Tanggapin mo na, tapos.
+          - Ewan ko sa iyo.
+          - Huwag mo akong tanungin.
+      - audio: walang_mali_sa_pagpili_basta_ikaw_ang_pumili
+        type: listen
+        answer_tl: Walang mali sa pagpili, basta ikaw ang pumili
+        accept:
+          - Walang mali sa pagpili basta ikaw ang pumili
+        extra_words:
+          - loob
+          - isipin
+  - id: giving-advice-1-review-08
+    title: Dapat at mas mabuti - Long-term retention
+    xp: 10
+    exercises:
+      - audio: subukan_mo_kayang_kausapin_siya_nang_harapan
+        type: fill_blank
+        sentence: ___ mo kayang kausapin siya nang harapan?
+        translation: Why don't you try talking to her face to face?
+        answer: Subukan
+        options:
+          - Subukan
+          - Kalimutan
+          - Tapusin
+      - audio: dapat_mo_iyang_gawin
+        audio_text: Dapat mo iyang gawin.
+        type: choice
+        prompt: "'Dapat mo iyang gawin' compared with 'Mas mabuti kung gagawin mo iyan' is..."
+        answer: firmer, closer to an obligation
+        distractors:
+          - softer and more optional
+          - a question, not advice
+          - a refusal to help
+      - audio: mas_mabuti_kung_magpahinga_ka_muna
+        type: listen
+        answer_tl: Mas mabuti kung magpahinga ka muna
+        extra_words:
+          - dapat
+          - bukas
+          - subukan
+      - type: translate
+        prompt_en: Don't forget to bring an umbrella, it rains every afternoon lately.
+        answer_tl: Huwag mong kalimutang magdala ng payong, umuulan kada hapon nitong mga nakaraan.
+        extra_words:
+          - araw
+          - malamig
+          - bukas
+      - type: fill_blank
+        sentence: ___ mong ipaalam sa kanila bago ka umalis.
+        translation: You should let them know before you leave.
+        answer: Dapat
+        options:
+          - Dapat
+          - Ayaw
+          - Baka
+      - audio: mas_mabuti_kung_magpahinga_ka_muna_ngayong_gabi
+        type: translate
+        prompt_tl: Mas mabuti kung magpahinga ka muna ngayong gabi at bukas mo na tapusin.
+        answer_en: It would be better if you rested tonight and finished it tomorrow.
+        accept:
+          - You'd be better off resting tonight and finishing it tomorrow
+        extra_words:
+          - louder
+          - forgot
+          - cheaper
+      - audio: subukan_mo_kayang_tawagan_muna_siya
+        audio_text: Subukan mo kayang tawagan muna siya bago ka pumunta.
+        type: choice
+        prompt: Which is the gentlest way to suggest a course of action?
+        answer: Subukan mo kayang tawagan muna siya bago ka pumunta.
+        distractors:
+          - Dapat mo siyang tawagan bago ka pumunta.
+          - Tawagan mo siya ngayon din.
+          - Bakit hindi mo pa siya tinatawagan?
+      - type: match
+        pairs:
+          - tl: dapat
+            en: ought to / should
+          - tl: mas mabuti kung
+            en: it would be better if
+          - tl: subukan mo kaya
+            en: why don't you try
+          - tl: huwag mong kalimutan
+            en: don't forget to

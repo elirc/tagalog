@@ -1,0 +1,403 @@
+# Generated from 717-euphemisms.yaml. Review pass 5 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: euphemisms-review-05
+title: Euphemisms - Review 5
+section: mastery
+description: "Review euphemisms. Recommended interval: two weeks later."
+tip: Answer from memory before using choices or hints. This production pass changes the exercise order between
+  reviews.
+lessons:
+  - id: euphemisms-5-review-05
+    title: Firing, failing, and bad news - Production
+    xp: 10
+    exercises:
+      - audio: hindi_po_natuloy_ang_proyekto
+        audio_text: Hindi po natuloy ang proyekto.
+        type: choice
+        prompt: "'Hindi po natuloy ang proyekto' softens which fact?"
+        answer: The project was cancelled
+        distractors:
+          - The project finished early
+          - The project won an award
+          - The project was renamed
+      - type: translate
+        prompt_en: Unfortunately, the application did not succeed.
+        answer_tl: Sa kasamaang-palad, hindi nagtagumpay ang aplikasyon.
+        extra_words:
+          - nanalo, bukas, wala
+        grading:
+          hyphens: true
+      - type: fill_blank
+        sentence: ___ siya sa ibang tungkulin simula sa Lunes.
+        translation: He has been reassigned to another post starting Monday.
+        answer: Naitalaga
+        options:
+          - Naitalaga
+          - Nakalimutan
+          - Nawala
+      - audio: ipinagpaliban_po_muna_ang_pasya
+        type: translate
+        prompt_tl: Ipinagpaliban po muna ang pasya hanggang sa susunod na pulong.
+        answer_en: The decision has been deferred until the next meeting.
+        accept:
+          - The decision was postponed to the next meeting
+        extra_words:
+          - finalised, cheap, sang, tomorrow
+      - audio: hindi_po_natuloy_ang_proyekto
+        type: listen
+        answer_tl: Hindi po natuloy ang proyekto
+        extra_words:
+          - naitalaga, ipinagpaliban, pasya
+      - type: fill_blank
+        sentence: Sa kasamaang-___, kailangan naming magbawas ng tauhan.
+        translation: Unfortunately, we need to reduce staff.
+        answer: palad
+        options:
+          - palad
+          - paa
+          - pinto
+      - type: choice
+        prompt: When is a euphemism dishonest rather than kind?
+        answer: Kapag itinatago nito ang impormasyong kailangan ng tao
+        distractors:
+          - Kapag mahaba ito
+          - Kapag Tagalog ito
+          - Kapag ginamit sa sulat
+      - type: match
+        pairs:
+          - tl: naitalaga sa ibang tungkulin
+            en: reassigned
+          - tl: hindi natuloy
+            en: it did not push through
+          - tl: hindi nagtagumpay
+            en: did not succeed
+          - tl: tinanggal sa trabaho
+            en: dismissed from work
+  - id: euphemisms-6-review-05
+    title: Hearing what is meant - Production
+    xp: 10
+    exercises:
+      - audio: huwag_ka_nang_paligoy_ligoy_sabihin_mo_na
+        type: translate
+        prompt_tl: Huwag ka nang paligoy-ligoy, sabihin mo na ang totoo.
+        answer_en: Stop beating around the bush, just tell the truth.
+        accept:
+          - Do not go around in circles, say the truth
+        extra_words:
+          - continue, cheap, sang, tomorrow
+      - type: fill_blank
+        sentence: May ___ siyang gusto nang umuwi ang mga bisita.
+        translation: She was hinting that she wanted the guests to go home.
+        answer: pahiwatig
+        options:
+          - pahiwatig
+          - pananghalian
+          - panaginip
+      - type: translate
+        prompt_en: Say it directly, we are all adults here.
+        answer_tl: Sabihin mo nang tahasan, matatanda naman tayong lahat dito.
+        extra_words:
+          - paligoy, bata, hindi
+      - audio: huwag_ka_nang_paligoy_ligoy
+        type: listen
+        answer_tl: Huwag ka nang paligoy-ligoy
+        extra_words:
+          - tahasan, pahiwatig, pasaring
+        grading:
+          hyphens: true
+      - type: fill_blank
+        sentence: Isang ___ iyon, hindi purong papuri.
+        translation: That was a veiled dig, not pure praise.
+        answer: pasaring
+        options:
+          - pasaring
+          - pasalubong
+          - pasyalan
+      - type: choice
+        prompt: You suspect a hint but are not sure. Safest response?
+        answer: 'Magtanong nang magalang: "Ano po ang ibig ninyong sabihin?"'
+        distractors:
+          - Magalit agad
+          - Balewalain
+          - Sagutin ng pasaring din
+      - audio: ang_ganda_ng_bahay_ninyo
+        audio_text: Ang ganda ng bahay ninyo, ang laki ng kuryente siguro.
+        type: choice
+        prompt: "'Ang ganda ng bahay ninyo, ang laki ng kuryente siguro' is..."
+        answer: A compliment with a needle in it
+        distractors:
+          - A pure compliment
+          - A billing question
+          - An apology
+      - type: match
+        pairs:
+          - tl: pasaring
+            en: a veiled dig
+          - tl: paligoy-ligoy
+            en: beating around the bush
+          - tl: tahasan
+            en: blunt, direct
+          - tl: pahiwatig
+            en: hint
+  - id: euphemisms-1-review-05
+    title: Death and loss - Production
+    xp: 10
+    exercises:
+      - audio: pumanaw_na_si_lolo
+        type: listen
+        answer_tl: Pumanaw na si Lolo
+        extra_words:
+          - yumao, namatay, nakikiramay
+      - type: fill_blank
+        sentence: Sa balita, ginagamit ang salitang ___ imbes na namatay.
+        translation: In the news, the word "pumanaw" is used instead of "namatay".
+        answer: pumanaw
+        options:
+          - pumanaw
+          - umuwi
+          - kumain
+      - type: choice
+        prompt: "'Wala na siya' is ambiguous because..."
+        answer: It can mean he left or that he died
+        distractors:
+          - It has no verb
+          - It is ungrammatical
+          - It is Spanish
+      - type: match
+        pairs:
+          - tl: pumanaw
+            en: passed away
+          - tl: sumakabilang-buhay
+            en: went to the next life
+          - tl: yumao
+            en: departed (formal)
+          - tl: namatay
+            en: died (plain)
+      - audio: pumanaw_na_si_lolo
+        audio_text: Pumanaw na si Lolo.
+        type: choice
+        prompt: "'Pumanaw na si Lolo' says literally that Grandfather departed, and means..."
+        answer: Grandfather has died
+        distractors:
+          - Grandfather moved house
+          - Grandfather is asleep
+          - Grandfather went abroad
+      - audio: sumakabilang_buhay_siya
+        type: translate
+        prompt_tl: Sumakabilang-buhay siya noong nakaraang taon, tahimik lang.
+        answer_en: He passed away last year, quietly.
+        accept:
+          - She died last year, peacefully
+        extra_words:
+          - married, cheap, sang, tomorrow
+      - type: fill_blank
+        sentence: ___ na po ang aking asawa, tatlong taon na ang nakalipas.
+        translation: My spouse has passed away, three years ago now.
+        answer: Yumao
+        options:
+          - Yumao
+          - Umalis
+          - Natulog
+      - type: translate
+        prompt_en: We are sorry for your loss.
+        answer_tl: Nakikiramay po kami sa inyong pagkawala.
+        extra_words:
+          - nagagalak, bukas, hindi
+  - id: euphemisms-2-review-05
+    title: Money and poverty - Production
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Hindi po sila mayaman, ___ lamang sa buhay.
+        translation: They are not rich, only comfortable in life.
+        answer: maayos
+        options:
+          - maayos
+          - magulo
+          - malungkot
+      - type: choice
+        prompt: Why does a Filipino family understate its hardship to guests?
+        answer: To avoid shaming the household and burdening the guest
+        distractors:
+          - To hide taxes
+          - To seem foreign
+          - To sound formal
+      - audio: nagkakasya_lang_kami
+        audio_text: Nagkakasya lang kami.
+        type: choice
+        prompt: "'Nagkakasya lang kami' literally means we just make do, and admits..."
+        answer: The family is short of money
+        distractors:
+          - The family is wealthy
+          - The house is small
+          - The food is bland
+      - type: match
+        pairs:
+          - tl: nagkakasya
+            en: just enough
+          - tl: naghihikahos
+            en: in hardship
+          - tl: kapos
+            en: short of funds
+          - tl: nakakaraos
+            en: getting by
+      - audio: kapos_kami_ngayong_buwan
+        type: translate
+        prompt_tl: Kapos kami ngayong buwan pero nakakaraos naman.
+        answer_en: We are short this month but we are getting by.
+        accept:
+          - Money is tight this month but we manage
+        extra_words:
+          - rich, cheap, sang, tomorrow
+      - type: fill_blank
+        sentence: ___ lang po kami, hindi naman mahirap na mahirap.
+        translation: We just get by, we are not desperately poor.
+        answer: Nakakaraos
+        options:
+          - Nakakaraos
+          - Naglalakbay
+          - Natutulog
+      - type: translate
+        prompt_en: They have been struggling since the store closed.
+        answer_tl: Naghihikahos sila mula nang magsara ang tindahan.
+        extra_words:
+          - yumaman, bukas, hindi
+        grading:
+          ng_nang: true
+      - audio: nagkakasya_lang_kami
+        type: listen
+        answer_tl: Nagkakasya lang kami
+        extra_words:
+          - kapos, nakakaraos, naghihikahos
+  - id: euphemisms-3-review-05
+    title: The soft refusal - Production
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: How do you press for a real answer without rudeness?
+        answer: Sabihin mo na okay lang kung hindi pala pwede
+        distractors:
+          - Ulit-ulitin ang tanong
+          - Tumawag nang paulit-ulit
+          - Magalit
+      - type: match
+        pairs:
+          - tl: tingnan natin
+            en: let us see
+          - tl: susubukan ko
+            en: I will try
+          - tl: sige, bahala na
+            en: fine, we'll see how it goes
+          - tl: baka sa susunod
+            en: maybe next time
+      - audio: tingnan_natin
+        audio_text: Tingnan natin.
+        type: choice
+        prompt: You invite a colleague and get 'Tingnan natin.' Most likely this means...
+        answer: A polite no
+        distractors:
+          - A firm yes
+          - A request for the address
+          - An offer to pay
+      - type: translate
+        prompt_en: Maybe next time, I have something on that day.
+        answer_tl: Baka sa susunod na lang, may lakad ako sa araw na iyon.
+        extra_words:
+          - ngayon, wala, hindi ba
+      - type: fill_blank
+        sentence: ___ ko po, pero hindi ko masisigurado.
+        translation: I will try, but I cannot promise.
+        answer: Susubukan
+        options:
+          - Susubukan
+          - Sisirain
+          - Sasabihin
+      - audio: salamat_sa_alok_pero_abala_ako
+        type: translate
+        prompt_tl: Salamat sa alok, pero medyo abala ako ngayong linggo.
+        answer_en: Thanks for the offer, but I am rather busy this week.
+        accept:
+          - Thank you for the invitation, but I am quite busy this week
+        extra_words:
+          - free, cheap, sang, tomorrow
+      - audio: tingnan_natin
+        type: listen
+        answer_tl: Tingnan natin
+        extra_words:
+          - susubukan, baka, susunod
+      - type: fill_blank
+        sentence: Kapag sinabing ___ natin, madalas ay hindi na.
+        translation: When someone says "let us see", it often means no.
+        answer: tingnan
+        options:
+          - tingnan
+          - kainin
+          - bilhin
+  - id: euphemisms-4-review-05
+    title: Bodily and delicate topics - Production
+    xp: 10
+    exercises:
+      - audio: magcecece_muna_ako
+        audio_text: Magcecece muna ako.
+        type: choice
+        prompt: "'Magcecece muna ako' is a childish euphemism for..."
+        answer: Going to the toilet
+        distractors:
+          - Going to sleep
+          - Going shopping
+          - Going to church
+      - type: match
+        pairs:
+          - tl: banyo
+            en: bathroom
+          - tl: nagdadalang-tao
+            en: pregnant (formal)
+          - tl: buntis
+            en: pregnant (plain)
+          - tl: may karamdaman
+            en: unwell
+      - audio: nagdadalang_tao_po_ang_aking_asawa_kaya_hindi
+        type: translate
+        prompt_tl: Nagdadalang-tao po ang aking asawa kaya hindi siya makakadalo.
+        answer_en: My wife is expecting so she cannot attend.
+        accept:
+          - My wife is pregnant so she will not be able to come
+        extra_words:
+          - travelling, cheap, sang, tomorrow
+      - type: fill_blank
+        sentence: May ___ po siya kaya hindi pumasok kahapon.
+        translation: He is unwell so he did not come in yesterday.
+        answer: karamdaman
+        options:
+          - karamdaman
+          - kasalanan
+          - kasiyahan
+      - type: translate
+        prompt_en: Excuse me, where is the bathroom?
+        answer_tl: Paumanhin po, saan po ang banyo?
+        extra_words:
+          - kusina, kailan, hindi
+      - audio: nagdadalang_tao_po_ang_aking_asawa
+        type: listen
+        answer_tl: Nagdadalang-tao po ang aking asawa
+        extra_words:
+          - banyo, karamdaman, buntis
+        grading:
+          hyphens: true
+      - type: fill_blank
+        sentence: Sa pormal na sulat, gamitin ang ___ imbes na buntis.
+        translation: In a formal letter, use "nagdadalang-tao" instead of "buntis".
+        answer: nagdadalang-tao
+        options:
+          - nagdadalang-tao
+          - naglalakad
+          - nagluluto
+        grading:
+          hyphens: true
+      - type: choice
+        prompt: Which register does 'may karamdaman' belong to?
+        answer: Formal and gentle, suited to a notice or a letter
+        distractors:
+          - Street slang
+          - Children's speech
+          - Legal jargon only

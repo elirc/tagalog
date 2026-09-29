@@ -1,0 +1,321 @@
+id: choosing-focus
+title: Choosing focus
+section: mastery
+description: >-
+  Decide which participant deserves the ang phrase and rebuild a sentence
+  around it without changing the facts.
+tip: >-
+  Focus is a choice about what the sentence is about, not about who did what.
+  "Bumili ako ng bahay" and "Binili ko ang bahay" report the same event, but the
+  first answers "What did you do?" and the second answers "What happened to the
+  house?" Definite things pull the focus toward them, which is why "Kinain ko
+  ang mangga" is natural for a mango we both know about, while "Kumain ako ng
+  mangga" fits a mango mentioned for the first time.
+lessons:
+  - id: choosing-focus-1
+    title: What is the sentence about
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: Bumili ako ng bahay, en: I bought a house }
+          - { tl: Binili ko ang bahay, en: I bought the house }
+          - { tl: Ibinili ko siya ng bahay, en: I bought him a house }
+          - { tl: Binilhan ko sila ng bahay, en: I bought a house from them }
+      - type: choice
+        prompt: "Someone asks 'Ano ang ginawa mo kahapon?' The best answer is..."
+        answer: Naglinis ako ng garahe.
+        distractors:
+          - "Nilinis ko ang garahe."
+          - "Nalinis ang garahe."
+          - "Linisin ang garahe."
+        hint: The question is about you, so keep the actor in focus.
+      - type: choice
+        prompt: "Someone asks 'Ano na ang nangyari sa ulat?' The best answer is..."
+        answer: Natapos ko na ito kagabi.
+        distractors:
+          - "Nagtapos ako kagabi."
+          - "Tatapusin ko ito kagabi."
+          - "Tapos ako kagabi ng ulat."
+        audio: natapos_ko_na_ito_kagabi
+        audio_text: Natapos ko na ito kagabi.
+      - type: fill_blank
+        sentence: "___ ko na ang bayarin bago mag-Biyernes."
+        translation: "I already paid the bills before Friday."
+        answer: Binayaran
+        options: [Binayaran, Nagbayad, Babayaran]
+        grading: { hyphens: true }
+      - type: translate
+        prompt_tl: Sinulat ng manunulat ang kuwento sa loob ng tatlong gabi.
+        answer_en: The writer wrote the story in three nights.
+        accept: ["The story was written by the writer over three nights"]
+        extra_words: [read, four, refused, morning]
+        audio: sinulat_ng_manunulat_ang_kuwento
+      - type: translate
+        prompt_en: My mother cooked the fish we bought yesterday.
+        answer_tl: Niluto ng nanay ko ang isdang binili namin kahapon.
+        extra_words: [nagluto, karne, bukas]
+        grading: { ng_nang: true }
+      - type: listen
+        audio: natapos_ko_na_ito_kagabi
+        answer_tl: Natapos ko na ito kagabi
+        extra_words: [tatapusin, bukas, ulat]
+      - type: fill_blank
+        sentence: "___ kami ng bagong upuan para sa opisina."
+        translation: "We bought new chairs for the office."
+        answer: Bumili
+        options: [Bumili, Binili, Ibinili]
+        grading: { ng_nang: true }
+  - id: choosing-focus-2
+    title: Definite objects pull focus
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "Which is more natural for a mango you both already know about?"
+        answer: Kinain ko ang mangga.
+        distractors:
+          - "Kumain ako ng mangga."
+          - "Kumakain ako ng mangga."
+          - "Kakain ako ng mangga."
+        audio: kinain_ko_ang_mangga
+        audio_text: Kinain ko ang mangga.
+      - type: match
+        pairs:
+          - { tl: ng libro, en: a book }
+          - { tl: ang libro, en: the book }
+          - { tl: ng mga libro, en: some books }
+          - { tl: ang mga libro, en: the books }
+      - type: fill_blank
+        sentence: "___ ko ang bag na iniwan mo sa mesa."
+        translation: "I took the bag you left on the table."
+        answer: Kinuha
+        options: [Kinuha, Kumuha, Kukunin]
+      - type: translate
+        prompt_en: I read a book last night.
+        answer_tl: Nagbasa ako ng libro kagabi.
+        extra_words: [binasa, diyaryo, bukas]
+        grading: { ng_nang: true }
+      - type: choice
+        prompt: "'Bumili ako ng bahay' rather than 'Binili ko ang bahay' suggests..."
+        answer: The house is new information
+        distractors:
+          - "The house is expensive"
+          - "I did not really buy it"
+          - "The sentence is a question"
+      - type: translate
+        prompt_tl: Kinuha niya ang susi sa mesa at umalis nang walang paalam.
+        answer_en: She took the key from the table and left without saying goodbye.
+        accept: ["He picked up the key on the table and left without a word"]
+        extra_words: [returned, chair, tomorrow, slowly]
+        audio: kinuha_niya_ang_susi_sa_mesa
+        grading: { ng_nang: true }
+      - type: listen
+        audio: kinain_ko_ang_mangga
+        answer_tl: Kinain ko ang mangga
+        extra_words: [kumain, ng, siya]
+      - type: fill_blank
+        sentence: "___ ka na ba ng pagkain para bukas?"
+        translation: "Have you bought food for tomorrow?"
+        answer: Bumili
+        options: [Bumili, Binili, Bibilhin]
+        grading: { ng_nang: true }
+  - id: choosing-focus-3
+    title: Rebuilding a sentence
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "Turn 'Nagluto si Ana ng sinigang' into object focus."
+        answer: Niluto ni Ana ang sinigang.
+        distractors:
+          - "Nagluto ni Ana ang sinigang."
+          - "Niluto si Ana ng sinigang."
+          - "Lumuto si Ana ang sinigang."
+        audio: niluto_ni_ana_ang_sinigang
+        audio_text: Niluto ni Ana ang sinigang.
+      - type: match
+        pairs:
+          - { tl: si Ana, en: Ana (in focus) }
+          - { tl: ni Ana, en: by Ana / Ana's }
+          - { tl: kay Ana, en: to Ana }
+          - { tl: kina Ana, en: to Ana and company }
+      - type: fill_blank
+        sentence: "Ibinigay ___ Ana ang regalo sa bata."
+        translation: "Ana gave the gift to the child."
+        answer: ni
+        options: [ni, si, kay]
+      - type: translate
+        prompt_en: The letter was sent by my brother.
+        answer_tl: Ipinadala ng kuya ko ang sulat.
+        extra_words: [nagpadala, ate, bukas]
+        grading: { ng_nang: true }
+      - type: choice
+        prompt: "When the focus changes, what happens to the actor?"
+        answer: It switches from si or ako to ni or ko
+        distractors:
+          - "It disappears from the sentence"
+          - "It always moves to the end"
+          - "It takes the marker sa"
+        hint: "ako with actor focus, ko elsewhere."
+      - type: translate
+        prompt_tl: Inayos ng tatay ko ang sirang bisikleta noong Linggo.
+        answer_en: My father fixed the broken bicycle on Sunday.
+        accept: ["The broken bicycle was fixed by my father on Sunday"]
+        extra_words: [sold, motorcycle, Monday, refused]
+        audio: inayos_ng_tatay_ko_ang_sirang_bisikleta
+      - type: listen
+        audio: niluto_ni_ana_ang_sinigang
+        answer_tl: Niluto ni Ana ang sinigang
+        extra_words: [nagluto, adobo, siya]
+      - type: fill_blank
+        sentence: "___ ng bata ang buong baso ng gatas."
+        translation: "The child drank the whole glass of milk."
+        answer: Ininom
+        options: [Ininom, Uminom, Iinumin]
+  - id: choosing-focus-4
+    title: When focus is forced
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "Relative clauses in Tagalog can only describe..."
+        answer: The participant that is in focus
+        distractors: [The actor only, The place only, Any noun in the sentence]
+        hint: '"Ang taong bumili ng bahay" works; a non-focus version does not.'
+      - type: match
+        pairs:
+          - { tl: ang taong bumili, en: the person who bought }
+          - { tl: ang bahay na binili, en: the house that was bought }
+          - { tl: ang tindahang binilhan, en: the store where it was bought }
+          - { tl: ang perang ipinambili, en: the money used to buy it }
+      - type: fill_blank
+        sentence: "Ito ang restawrang ___ namin ng hapunan kagabi."
+        translation: "This is the restaurant where we ate dinner last night."
+        answer: kinainan
+        options: [kinainan, kinain, kumain]
+        grading: { ng_nang: true }
+      - type: translate
+        prompt_en: The man who fixed our roof is my neighbour.
+        answer_tl: Kapitbahay ko ang lalaking nag-ayos ng bubong namin.
+        extra_words: [guro, bahay, hindi]
+        grading: { ng_nang: true, hyphens: true }
+      - type: choice
+        prompt: "Which phrase is well formed?"
+        answer: ang librong binasa ko
+        distractors:
+          - "ang librong nagbasa ako"
+          - "ang libro na bumasa ako"
+          - "ang binasa librong ko"
+      - type: translate
+        prompt_tl: Nawala ang bolpeng ibinigay sa akin ng lola ko.
+        answer_en: The pen my grandmother gave me is lost.
+        accept: ["I lost the pen that my grandmother gave me"]
+        extra_words: [found, uncle, tomorrow, bought]
+        audio: nawala_ang_bolpeng_ibinigay_sa_akin_ng_lola
+      - type: listen
+        audio: nawala_ang_bolpeng_ibinigay_sa_akin
+        answer_tl: Nawala ang bolpeng ibinigay sa akin
+        extra_words: [nakita, lola, niya]
+      - type: fill_blank
+        sentence: "Ang bata___ tumawag kanina ay anak ng kapitbahay."
+        translation: "The child who called earlier is the neighbour's kid."
+        answer: ng
+        options: [ng, na, ang]
+        hint: "A word ending in a vowel takes -ng as its linker."
+  - id: choosing-focus-5
+    title: Focus and emphasis
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: Ako ang nagluto, en: I am the one who cooked }
+          - { tl: Nagluto ako, en: I cooked }
+          - { tl: Siya ang tinawag ko, en: He is the one I called }
+          - { tl: Tinawag ko siya, en: I called him }
+      - type: choice
+        prompt: "'Ako ang nagluto nito' is used when..."
+        answer: You want to claim credit or correct someone
+        distractors:
+          - "You are asking a question"
+          - "You are being polite to elders"
+          - "You are describing a habit"
+        audio: ako_ang_nagluto_nito
+        audio_text: Ako ang nagluto nito.
+      - type: fill_blank
+        sentence: "___ ang nagsabi sa akin, hindi si Ana."
+        translation: "He is the one who told me, not Ana."
+        answer: Siya
+        options: [Siya, Niya, Kanya]
+      - type: translate
+        prompt_en: You are the one they are waiting for.
+        answer_tl: Ikaw ang hinihintay nila.
+        extra_words: [ako, tinawag, bukas]
+      - type: choice
+        prompt: "What is the difference between 'Bukas ako aalis' and 'Aalis ako bukas'?"
+        answer: The first foregrounds tomorrow as the key detail
+        distractors:
+          - "The first is ungrammatical"
+          - "The second is in the past"
+          - "They differ in politeness only"
+      - type: translate
+        prompt_tl: Sa kanila ko ibinigay ang susi, hindi sa katulong.
+        answer_en: I gave the key to them, not to the helper.
+        accept: ["It was to them that I gave the key, not the helper"]
+        extra_words: [took, neighbour, tomorrow, refused]
+        audio: sa_kanila_ko_ibinigay_ang_susi
+      - type: listen
+        audio: ako_ang_nagluto_nito
+        answer_tl: Ako ang nagluto nito
+        extra_words: [siya, kumain, hindi]
+      - type: fill_blank
+        sentence: "___ ang sumagot sa tanong, hindi ang guro."
+        translation: "The student answered the question, not the teacher."
+        answer: Ang estudyante
+        options: [Ang estudyante, Sa estudyante, Ng estudyante]
+  - id: choosing-focus-6
+    title: Answering questions well
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Sino ang kumuha ng payong ko?' The natural answer is..."
+        answer: Si Ana ang kumuha.
+        distractors:
+          - "Kinuha ni Ana ang payong."
+          - "Kumuha ng payong."
+          - "Ang payong ni Ana."
+        audio: sino_ang_kumuha_ng_payong_ko
+        audio_text: Sino ang kumuha ng payong ko?
+      - type: match
+        pairs:
+          - { tl: "Sino ang nagluto?", en: Who cooked? }
+          - { tl: "Ano ang niluto niya?", en: What did she cook? }
+          - { tl: "Kanino ibinigay?", en: Who was it given to? }
+          - { tl: "Saan binili?", en: Where was it bought? }
+      - type: translate
+        prompt_en: Where did you buy this bag?
+        answer_tl: Saan mo binili ang bag na ito?
+        extra_words: [kailan, sapatos, bukas]
+      - type: fill_blank
+        sentence: "___ mo ba ito binili o regalo lang?"
+        translation: "Who did you buy this from, or was it just a gift?"
+        answer: Kanino
+        options: [Kanino, Sino, Ano]
+        hint: "Kanino asks from or to whom."
+      - type: translate
+        prompt_tl: Sa palengke sa kanto ko binili ang isda, mura at sariwa doon.
+        answer_en: I bought the fish at the market on the corner, it is cheap and fresh there.
+        accept: ["The fish came from the corner market, where it is cheap and fresh"]
+        extra_words: [expensive, mall, refused, tomorrow]
+        audio: sa_palengke_sa_kanto_ko_binili_ang_isda
+      - type: choice
+        prompt: "A question with 'Ano ang ginawa mo?' expects an answer in..."
+        answer: Actor focus
+        distractors: [Object focus, Location focus, Benefactive focus]
+      - type: listen
+        audio: sino_ang_kumuha_ng_payong_ko
+        answer_tl: Sino ang kumuha ng payong ko
+        grading: { ng_nang: true }
+        extra_words: [saan, binili, bag]
+      - type: fill_blank
+        sentence: "___ ang tinawagan mo kanina, ang opisina o ang bahay?"
+        translation: "Which one did you call earlier, the office or the house?"
+        answer: Alin
+        options: [Alin, Sino, Kailan]

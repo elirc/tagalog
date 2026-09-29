@@ -1,0 +1,413 @@
+# Generated from 324-meetings.yaml. Review pass 4 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: meetings-review-04
+title: Meetings - Review 4
+section: people-and-work
+description: "Review meetings. Recommended interval: one week later."
+tip: Answer from memory before using choices or hints. This mixed retrieval pass changes the exercise order
+  between reviews.
+lessons:
+  - id: meetings-4-review-04
+    title: Agreeing and pushing back - Mixed retrieval
+    xp: 10
+    exercises:
+      - audio: balikan_natin_iyan_mamaya
+        audio_text: Balikan natin iyan mamaya.
+        type: choice
+        prompt: "'Balikan natin iyan mamaya' means..."
+        answer: Let's come back to that later
+        distractors:
+          - Let's decide that now
+          - Let's drop that entirely
+          - Let's ask the client
+      - audio: tama_ka_diyan
+        type: listen
+        answer_tl: Tama ka diyan
+        extra_words:
+          - mali
+          - hindi
+      - type: translate
+        prompt_en: May I add something?
+        answer_tl: Pwede po bang magdagdag?
+        extra_words:
+          - huwag
+          - bukas
+          - sila
+      - type: fill_blank
+        sentence: May ___ lang po ako sa timeline.
+        translation: I just have a concern about the timeline.
+        answer: alalahanin
+        options:
+          - alalahanin
+          - sasakyan
+          - pagkain
+      - type: translate
+        prompt_tl: Sang-ayon ako sa mungkahi mo.
+        answer_en: I agree with your suggestion.
+        extra_words:
+          - against
+          - tomorrow
+          - money
+      - type: match
+        pairs:
+          - tl: sang-ayon
+            en: in agreement
+          - tl: opsyon
+            en: option
+          - tl: alalahanin
+            en: concern
+          - tl: mungkahi
+            en: suggestion
+      - audio: baka_pwede_rin_nating_tingnan_ang_ibang_opsyon
+        audio_text: Baka pwede rin nating tingnan ang ibang opsyon.
+        type: choice
+        prompt: Which disagrees politely?
+        answer: Baka pwede rin nating tingnan ang ibang opsyon
+        distractors:
+          - Mali iyan
+          - Wala kang alam
+          - Ayoko diyan
+      - type: translate
+        prompt_tl: Naiintindihan ko ang punto mo, pero mahal ito.
+        answer_en: I see your point, but this is expensive.
+        extra_words:
+          - cheap
+          - never
+          - tomorrow
+  - id: meetings-5-review-04
+    title: Deciding - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Who is responsible for this?
+        answer_tl: Sino po ang may hawak nito?
+        extra_words:
+          - saan
+          - bukas
+          - ako
+      - audio: ako_na_ang_bahala_diyan
+        audio_text: Ako na ang bahala diyan.
+        type: choice
+        prompt: "'Ako na ang bahala diyan' in a meeting means..."
+        answer: I'll take that on
+        distractors:
+          - I'm not sure about that
+          - I'll ask about that
+          - I disagree with that
+      - audio: sino_ang_bahala_dito
+        type: listen
+        answer_tl: Sino ang bahala dito
+        extra_words:
+          - saan
+          - bukas
+      - type: translate
+        prompt_tl: Kailangan pa natin ng datos bago magpasya.
+        answer_en: We need more data before deciding.
+        extra_words:
+          - money
+          - never
+          - yesterday
+      - type: fill_blank
+        sentence: Nagkasundo na po tayo sa ___ na opsyon.
+        translation: We've agreed on the second option.
+        answer: pangalawang
+        options:
+          - pangalawang
+          - unang
+          - huling
+      - type: translate
+        prompt_en: Let's decide today.
+        answer_tl: Magpasya na tayo ngayon.
+        extra_words:
+          - bukas
+          - huwag
+          - sila
+      - audio: ano_ang_desisyon_natin
+        audio_text: Ano ang desisyon natin?
+        type: choice
+        prompt: "'Ano ang desisyon natin?' asks..."
+        answer: What's our decision?
+        distractors:
+          - What's our budget?
+          - Who is coming?
+          - Where is the file?
+      - type: match
+        pairs:
+          - tl: desisyon
+            en: decision
+          - tl: boto
+            en: vote
+          - tl: magpasya
+            en: to decide
+          - tl: pagkakasundo
+            en: consensus
+  - id: meetings-6-review-04
+    title: Wrapping up - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Balikan natin ang mga napagkasunduan.
+        answer_en: Let's go over what we agreed on.
+        extra_words:
+          - buy
+          - forget
+          - tomorrow
+      - type: translate
+        prompt_tl: Kung wala nang tanong, tapos na tayo, salamat po.
+        answer_en: If there are no more questions, we're done, thank you.
+        extra_words:
+          - never
+          - money
+          - buy
+      - audio: may_tanong_pa_ba_bago_tayo_magtapos
+        audio_text: May tanong pa ba bago tayo magtapos?
+        type: choice
+        prompt: "'May tanong pa ba bago tayo magtapos?' means..."
+        answer: Any last questions before we finish?
+        distractors:
+          - Who wants to speak first?
+          - Should we start now?
+          - Can we skip this?
+      - audio: tapos_na_tayo_salamat
+        type: listen
+        answer_tl: Tapos na tayo salamat
+        extra_words:
+          - simula
+          - bukas
+      - type: match
+        pairs:
+          - tl: napagkasunduan
+            en: what was agreed
+          - tl: aksyon
+            en: action item
+          - tl: kopya
+            en: copy
+          - tl: susunod na hakbang
+            en: next step
+      - type: translate
+        prompt_en: Thank you all for your time.
+        answer_tl: Salamat po sa oras ninyong lahat.
+        extra_words:
+          - hindi
+          - bukas
+          - pera
+      - type: fill_blank
+        sentence: Hanggang Biyernes ang ___ ng unang bahagi.
+        translation: The first part is due Friday.
+        answer: deadline
+        options:
+          - deadline
+          - sahod
+          - meeting
+      - audio: ipapadala_ko_ang_minutes_at_ang_next_steps_mamaya
+        audio_text: Ipapadala ko ang minutes at ang next steps mamaya.
+        type: choice
+        prompt: Which closes a meeting clearly?
+        answer: Ipapadala ko ang minutes at ang next steps mamaya
+        distractors:
+          - Wala tayong napagkasunduan
+          - Kalimutan na natin ito
+          - Umuwi na tayo agad
+  - id: meetings-1-review-04
+    title: Setting it up - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Nasa ikatlong palapag po ang ___.
+        translation: The meeting room is on the third floor.
+        answer: silid-pulungan
+        options:
+          - silid-pulungan
+          - kantina
+          - paradahan
+      - type: translate
+        prompt_en: What time is the meeting?
+        answer_tl: Anong oras ang pulong?
+        extra_words:
+          - saan
+          - sino
+          - bukas
+      - audio: may_meeting_tayo_bukas
+        audio_text: May meeting tayo bukas.
+        type: choice
+        prompt: "'May meeting tayo bukas' means..."
+        answer: We have a meeting tomorrow
+        distractors:
+          - We had a meeting yesterday
+          - The meeting is cancelled
+          - The meeting is long
+      - type: match
+        pairs:
+          - tl: pulong
+            en: meeting
+          - tl: agenda
+            en: agenda
+          - tl: oras
+            en: time
+          - tl: silid-pulungan
+            en: meeting room
+      - type: translate
+        prompt_en: The meeting is online.
+        answer_tl: Online ang meeting.
+        extra_words:
+          - opisina
+          - hindi
+          - sila
+      - audio: pwede_po_bang_ilipat_sa_hapon
+        audio_text: Pwede po bang ilipat sa hapon?
+        type: choice
+        prompt: How do you ask to move a meeting?
+        answer: Pwede po bang ilipat sa hapon?
+        distractors:
+          - Pwede po bang kanselahin ang lahat?
+          - Bakit po may meeting?
+          - Sino po ang boss?
+      - audio: pwede_ba_tayong_mag_usap_ng_alas_dos
+        type: listen
+        answer_tl: Pwede ba tayong mag-usap ng alas-dos
+        extra_words:
+          - alas-tres
+          - hindi
+      - type: translate
+        prompt_tl: Ipapadala ko ang agenda mamaya.
+        answer_en: I'll send the agenda later.
+        extra_words:
+          - yesterday
+          - cancel
+          - buy
+  - id: meetings-2-review-04
+    title: Opening - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Sorry, I'll be a few minutes late.
+        answer_tl: Pasensya na, mahuhuli ako ng ilang minuto.
+        extra_words:
+          - maaga
+          - hindi
+          - sila
+      - type: fill_blank
+        sentence: Tatlong bagay ang ___ natin ngayon.
+        translation: We'll discuss three things today.
+        answer: tatalakayin
+        options:
+          - tatalakayin
+          - bibilhin
+          - kakainin
+      - type: translate
+        prompt_tl: Kumpleto na ba tayo?
+        answer_en: Is everyone here?
+        accept:
+          - Are we complete?
+        extra_words:
+          - late
+          - tomorrow
+          - done
+      - audio: magsimula_na_tayo
+        audio_text: Magsimula na tayo.
+        type: choice
+        prompt: "'Magsimula na tayo' means..."
+        answer: Let's get started
+        distractors:
+          - Let's wrap up
+          - Let's take a break
+          - Let's go home
+      - type: match
+        pairs:
+          - tl: magsimula
+            en: to begin
+          - tl: dumalo
+            en: to attend
+          - tl: kumpleto
+            en: complete
+          - tl: talakayin
+            en: to discuss
+      - type: translate
+        prompt_tl: Sandali, i-o-on ko ang camera ko.
+        answer_en: One moment, I'll turn on my camera.
+        extra_words:
+          - off
+          - tomorrow
+          - buy
+      - audio: nagla_lag_ang_connection_ko
+        audio_text: Nagla-lag ang connection ko.
+        type: choice
+        prompt: On a video call, 'Nagla-lag ang connection ko' means...
+        answer: My connection is lagging
+        distractors:
+          - My camera is off
+          - My mic is muted
+          - My battery is low
+      - audio: nakikinig_ba_kayo_sa_akin
+        type: listen
+        answer_tl: Nakikinig ba kayo sa akin
+        extra_words:
+          - hindi
+          - bukas
+  - id: meetings-3-review-04
+    title: Giving an update - Mixed retrieval
+    xp: 10
+    exercises:
+      - audio: nasa_tamang_iskedyul_tayo
+        type: listen
+        answer_tl: Nasa tamang iskedyul tayo
+        extra_words:
+          - huli
+          - hindi
+      - type: translate
+        prompt_tl: Nasa kalahati na kami.
+        answer_en: We're halfway through.
+        extra_words:
+          - starting
+          - done
+          - tomorrow
+      - type: fill_blank
+        sentence: May ___ kami sa datos mula sa finance.
+        translation: We have a blocker with the data from finance.
+        answer: hadlang
+        options:
+          - hadlang
+          - pagkain
+          - sasakyan
+      - type: translate
+        prompt_en: We finished the first part.
+        answer_tl: Natapos na namin ang unang bahagi.
+        extra_words:
+          - sinimulan
+          - bukas
+          - sila
+      - audio: ano_ang_update_mo
+        audio_text: Ano ang update mo?
+        type: choice
+        prompt: "'Ano ang update mo?' asks..."
+        answer: What's your update?
+        distractors:
+          - What's your name?
+          - What's your budget?
+          - What's your plan for lunch?
+      - type: match
+        pairs:
+          - tl: ulat
+            en: report
+          - tl: progreso
+            en: progress
+          - tl: hadlang
+            en: blocker
+          - tl: susunod
+            en: next
+      - type: translate
+        prompt_en: I'll send the details after this.
+        answer_tl: Ipapadala ko ang detalye pagkatapos nito.
+        extra_words:
+          - bago
+          - kahapon
+          - sila
+      - audio: huli_tayo_ng_isang_linggo
+        audio_text: Huli tayo ng isang linggo.
+        type: choice
+        prompt: "'Huli tayo ng isang linggo' means..."
+        answer: We're a week behind
+        distractors:
+          - We're a week early
+          - We finish in a week
+          - We meet in a week

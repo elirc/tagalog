@@ -1,0 +1,420 @@
+# Generated from 450-nominalization.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: nominalization-review-01
+title: Nominalization - Review 1
+section: grammar-core
+description: "Review nominalization. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: nominalization-1-review-01
+    title: Pag- plus a verb root - Recognition
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: What does 'pag-' turn a verb root into?
+        answer: A noun naming the act
+        distractors:
+          - A past tense verb
+          - A command
+          - An adjective
+      - audio: mahalaga_ang_pag_aaral
+        type: translate
+        prompt_tl: Mahalaga ang pag-aaral.
+        answer_en: Studying is important.
+        extra_words:
+          - sleeping
+          - difficult
+          - tomorrow
+      - type: fill_blank
+        sentence: Nakakabuti ang ___ nang maaga.
+        translation: Sleeping early is good for you.
+        answer: pagtulog
+        options:
+          - pagtulog
+          - natulog
+          - matutulog
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: Walking every day is good exercise.
+        answer_tl: Magandang ehersisyo ang paglalakad araw-araw.
+        extra_words:
+          - pagtulog
+          - bukas
+          - wala
+      - audio: mahalaga_ang_pag_aaral
+        type: listen
+        answer_tl: Mahalaga ang pag-aaral
+        extra_words:
+          - pagtulog
+          - mahirap
+      - type: choice
+        prompt: Why does 'pag-aaral' have a hyphen?
+        answer: Because the root begins with a vowel
+        distractors:
+          - Because it is plural
+          - Because it is polite
+          - It is optional decoration
+      - type: fill_blank
+        sentence: Masakit sa lalamunan ang ___ ng malamig na tubig.
+        translation: Drinking cold water hurts the throat.
+        answer: pag-inom
+        options:
+          - pag-inom
+          - uminom
+          - iinom
+        grading:
+          ng_nang: true
+      - type: match
+        pairs:
+          - tl: pagkain
+            en: eating, food
+          - tl: pag-inom
+            en: drinking
+          - tl: pagtulog
+            en: sleeping
+          - tl: pag-aaral
+            en: studying
+  - id: nominalization-2-review-01
+    title: Ka- for abstract qualities - Recognition
+    xp: 10
+    exercises:
+      - audio: ang_kaligayahan_ng_pamilya_ang_mahalaga
+        type: translate
+        prompt_tl: Ang kaligayahan ng pamilya ang mahalaga.
+        answer_en: The family's happiness is what matters.
+        extra_words:
+          - sadness
+          - tomorrow
+          - house
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Hindi ko makakalimutan ang ___ mo sa akin.
+        translation: I will not forget your kindness to me.
+        answer: kabaitan
+        options:
+          - kabaitan
+          - mabait
+          - bait
+      - type: translate
+        prompt_en: The beauty of the place surprised us.
+        answer_tl: Nagulat kami sa kagandahan ng lugar.
+        extra_words:
+          - pangit
+          - bukas
+          - wala
+        grading:
+          ng_nang: true
+      - audio: ang_kaligayahan_ng_pamilya_ang_mahalaga
+        type: listen
+        answer_tl: Ang kaligayahan ng pamilya ang mahalaga
+        extra_words:
+          - kalungkutan
+          - bahay
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: Which pattern do most of these follow?
+        answer: ka- plus root plus -an
+        distractors:
+          - ma- plus root
+          - pag- plus root
+          - root plus -in
+      - type: fill_blank
+        sentence: Nadama ko ang ___ noong umalis siya.
+        translation: I felt the sadness when she left.
+        answer: kalungkutan
+        options:
+          - kalungkutan
+          - malungkot
+          - lungkot
+      - type: choice
+        prompt: "'Kaligayahan' comes from which root?"
+        answer: ligaya — joy
+        distractors:
+          - kain — eat
+          - lakad — walk
+          - tulog — sleep
+      - type: match
+        pairs:
+          - tl: kaligayahan
+            en: happiness
+          - tl: kalungkutan
+            en: sadness
+          - tl: kagandahan
+            en: beauty
+          - tl: kabaitan
+            en: kindness
+  - id: nominalization-3-review-01
+    title: Ang plus a verb - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Si Nanay ang ___ ng pansit.
+        translation: Mom is the one who cooked the pancit.
+        answer: nagluto
+        options:
+          - nagluto
+          - niluto
+          - magluluto
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: The one who arrived first was Ben.
+        answer_tl: Si Ben ang unang dumating.
+        extra_words:
+          - huli
+          - bahay
+          - wala
+      - audio: sino_ang_nagsabi_sa_iyo
+        type: listen
+        answer_tl: Sino ang nagsabi sa iyo
+        extra_words:
+          - nagtanong
+          - bukas
+      - type: choice
+        prompt: "'Ang niluto' versus 'ang nagluto' — the difference is..."
+        answer: The thing cooked versus the person who cooked
+        distractors:
+          - Past versus future
+          - Polite versus casual
+          - Singular versus plural
+      - type: fill_blank
+        sentence: Masarap ang ___ ni Lola.
+        translation: What Grandma cooked is delicious.
+        answer: niluto
+        options:
+          - niluto
+          - nagluto
+          - magluluto
+      - type: match
+        pairs:
+          - tl: ang nagluto
+            en: the one who cooked
+          - tl: ang kumain
+            en: the one who ate
+          - tl: ang nagsabi
+            en: the one who said it
+          - tl: ang dumating
+            en: the one who arrived
+      - type: choice
+        prompt: "'Ang nagluto nito ay si Nanay' — what is 'ang nagluto'?"
+        answer: A noun phrase meaning "the one who cooked"
+        distractors:
+          - A command
+          - A question
+          - An adjective
+      - audio: sino_ang_nagsabi_sa_iyo
+        type: translate
+        prompt_tl: Sino ang nagsabi sa iyo?
+        answer_en: Who told you?
+        extra_words:
+          - asked
+          - tomorrow
+          - house
+  - id: nominalization-4-review-01
+    title: Pagka- and other patterns - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Our friendship is important to me.
+        answer_tl: Mahalaga sa akin ang pagkakaibigan natin.
+        extra_words:
+          - pagkain
+          - bukas
+          - wala
+      - audio: pagkatapos_ng_trabaho_uuwi_na_ako
+        type: listen
+        answer_tl: Pagkatapos ng trabaho uuwi na ako
+        extra_words:
+          - bago
+          - bukas
+        grading:
+          ng_nang: true
+      - hint: "The -an suffix often makes a place: aral → paaralan."
+        type: choice
+        prompt: Which of these is a place noun, not an act?
+        answer: paaralan
+        distractors:
+          - pagkain
+          - pagtulog
+          - pag-aaral
+      - type: fill_blank
+        sentence: Nasa ___ ang mga bata ngayon.
+        translation: The children are at school now.
+        answer: paaralan
+        options:
+          - paaralan
+          - pag-aaral
+          - pagkain
+      - type: choice
+        prompt: "'Pagkatapos' means..."
+        answer: After, the finishing
+        distractors:
+          - Before
+          - During
+          - Never
+      - type: match
+        pairs:
+          - tl: pagkatapos
+            en: after, afterwards
+          - tl: pagkakataon
+            en: opportunity
+          - tl: pagkakaibigan
+            en: friendship
+          - tl: pagkamatay
+            en: the death of
+      - audio: pagkatapos_ng_trabaho_uuwi_na_ako
+        type: translate
+        prompt_tl: Pagkatapos ng trabaho, uuwi na ako.
+        answer_en: After work, I will go home.
+        extra_words:
+          - before
+          - tomorrow
+          - market
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Salamat sa ___ na ibinigay ninyo sa akin.
+        translation: Thank you for the opportunity you gave me.
+        answer: pagkakataon
+        options:
+          - pagkakataon
+          - pagkatapos
+          - pagkain
+  - id: nominalization-5-review-01
+    title: Mixed practice - Recognition
+    xp: 10
+    exercises:
+      - audio: ang_pagtulong_sa_iba_ay_magandang_ugali
+        type: listen
+        answer_tl: Ang pagtulong sa iba ay magandang ugali
+        extra_words:
+          - pagtulog
+          - bukas
+      - type: choice
+        prompt: Which is NOT a noun?
+        answer: nagluluto
+        distractors:
+          - pagluluto
+          - kaligayahan
+          - pagkakataon
+      - type: fill_blank
+        sentence: Ang ___ ng bagong wika ay hindi madali.
+        translation: Learning a new language is not easy.
+        answer: pag-aaral
+        options:
+          - pag-aaral
+          - nag-aaral
+          - mag-aaral
+        grading:
+          ng_nang: true
+      - type: match
+        pairs:
+          - tl: pagkain
+            en: food, eating
+          - tl: kagandahan
+            en: beauty
+          - tl: ang nagluto
+            en: the one who cooked
+          - tl: pagkakataon
+            en: opportunity
+      - type: choice
+        prompt: Which sentence uses a nominalized verb?
+        answer: Mahirap ang pag-aaral at pagtatrabaho nang sabay.
+        distractors:
+          - Nag-aaral ako ngayon.
+          - Mag-aaral ako bukas.
+          - Nag-aral ako kahapon.
+      - audio: ang_pagtulong_sa_iba_ay_magandang_ugali
+        type: translate
+        prompt_tl: Ang pagtulong sa iba ay magandang ugali.
+        answer_en: Helping others is a good habit.
+        extra_words:
+          - sleeping
+          - tomorrow
+          - expensive
+      - type: fill_blank
+        sentence: Ang ___ ni Nanay ang paborito ko.
+        translation: Mom's cooking is my favourite.
+        answer: luto
+        options:
+          - luto
+          - nagluto
+          - magluluto
+      - type: translate
+        prompt_en: Reading is my hobby.
+        answer_tl: Ang pagbabasa ang libangan ko.
+        extra_words:
+          - pagtulog
+          - bukas
+          - wala
+  - id: nominalization-6-review-01
+    title: Talking about ideas - Recognition
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Pasasalamat' is the noun for..."
+        answer: Giving thanks
+        distractors:
+          - Asking a favour
+          - Refusing
+          - Complaining
+      - type: fill_blank
+        sentence: Ang ___ sa pamilya ang pinakamahalaga sa kanya.
+        translation: Love for family is what matters most to her.
+        answer: pagmamahal
+        options:
+          - pagmamahal
+          - pagkain
+          - pagtulog
+      - audio: salamat_po_sa_inyong_pang_unawa
+        audio_text: Salamat po sa inyong pang-unawa.
+        type: choice
+        prompt: You want to thank someone for their patience. Which fits?
+        answer: Salamat po sa inyong pang-unawa.
+        distractors:
+          - Salamat po sa inyong pagkain.
+          - Salamat po sa inyong pagtulog.
+          - Salamat po sa inyong bawal.
+      - type: translate
+        prompt_en: Thank you for your help and your kindness.
+        answer_tl: Salamat sa tulong at sa kabaitan ninyo.
+        extra_words:
+          - pagkain
+          - bukas
+          - wala
+      - type: match
+        pairs:
+          - tl: pang-unawa
+            en: understanding
+          - tl: pasasalamat
+            en: gratitude
+          - tl: pagmamahal
+            en: love
+          - tl: pagtitiwala
+            en: trust
+      - audio: ang_pagtitiwala_ay_mahirap_ibalik
+        type: translate
+        prompt_tl: Ang pagtitiwala ay mahirap ibalik.
+        answer_en: Trust is hard to win back.
+        extra_words:
+          - easy
+          - tomorrow
+          - expensive
+      - type: fill_blank
+        sentence: Nagpapasalamat ako sa ___ ninyo sa pamilya ko.
+        translation: I am grateful for your love for my family.
+        answer: pagmamahal
+        options:
+          - pagmamahal
+          - pagkain
+          - pagtulog
+      - audio: ang_pagtitiwala_ay_mahirap_ibalik
+        type: listen
+        answer_tl: Ang pagtitiwala ay mahirap ibalik
+        extra_words:
+          - madali
+          - bukas

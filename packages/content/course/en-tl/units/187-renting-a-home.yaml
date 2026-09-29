@@ -1,0 +1,290 @@
+id: renting-a-home
+title: Renting a place
+section: everyday
+description: Look for a place to rent, ask what the rent covers, settle the deposit, and pay every month.
+tip: >-
+  "Umupa" is to rent from someone and "magpaupa" is to rent out; the payment
+  itself is "upa". A sign saying "Paupahan" means there is something for rent.
+  The owner of a small rental is often called "kasera" (a woman) or "kasero" (a
+  man). Many listings ask for an advance plus a deposit, for example "isang
+  buwang advance at dalawang buwang deposito", but the terms vary.
+lessons:
+  - id: renting-a-home-1
+    title: Looking for a place
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: paupahan, en: place for rent }
+          - { tl: upa, en: rent }
+          - { tl: kasera, en: landlady }
+          - { tl: bakante, en: vacant }
+      - type: choice
+        prompt: "A sign says 'Paupahan'. It means..."
+        answer: There is a place for rent
+        distractors:
+          - "The house is already sold"
+          - "The house is not for rent"
+          - "The owner lives here now"
+        audio: paupahan
+        audio_text: Paupahan.
+      - type: translate
+        prompt_en: We are looking for a house to rent.
+        answer_tl: Naghahanap kami ng bahay na mauupahan.
+        extra_words: [bibilhin, bukas, malaki]
+      - type: fill_blank
+        sentence: "___ pa po ba ang kwarto?"
+        translation: "Is the room still vacant?"
+        answer: Bakante
+        options: [Bakante, Malaki, Malayo]
+      - type: translate
+        prompt_tl: Malapit lang po ba ito sa palengke?
+        answer_en: Is this near the market?
+        extra_words: [school, far, cheap]
+      - type: listen
+        audio: bakante_pa_po_ba_ang_kwarto
+        answer_tl: Bakante pa po ba ang kwarto
+        extra_words: [upa, bahay]
+      - type: choice
+        prompt: "Which asks who the landlady is?"
+        answer: Sino po ang kasera dito?
+        distractors:
+          - "Sino po ang kapitbahay dito?"
+          - "Sino po ang nakatira dito?"
+          - "Sino po ang naglinis dito?"
+      - type: translate
+        prompt_en: The apartment is still vacant.
+        answer_tl: Bakante pa ang apartment.
+        extra_words: [okupado, mahal, bukas]
+  - id: renting-a-home-2
+    title: How much and what is included
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: kada buwan, en: per month }
+          - { tl: kasama, en: included }
+          - { tl: hiwalay, en: separate }
+          - { tl: metro, en: meter }
+      - type: choice
+        prompt: "'Magkano po ang upa kada buwan?' asks..."
+        answer: How much the rent is each month
+        distractors:
+          - "How much the deposit is for the room"
+          - "How much the water bill is each month"
+          - "How much the electricity is each month"
+        audio: magkano_po_ang_upa_kada_buwan
+        audio_text: Magkano po ang upa kada buwan?
+      - type: translate
+        prompt_tl: Kasama na po ba ang tubig sa upa?
+        answer_en: Is the water included in the rent?
+        extra_words: [electricity, separate, monthly]
+      - type: fill_blank
+        sentence: "___ po ang bayad sa kuryente."
+        translation: "The electricity is paid separately."
+        answer: Hiwalay
+        options: [Hiwalay, Kasama, Libre]
+      - type: translate
+        prompt_en: The rent is eight thousand a month.
+        answer_tl: Walong libo ang upa kada buwan.
+        extra_words: [limang, taon, deposito]
+      - type: listen
+        audio: kasama_na_po_ba_ang_tubig_sa_upa
+        answer_tl: Kasama na po ba ang tubig sa upa
+        extra_words: [kuryente, hiwalay]
+      - type: choice
+        prompt: "Which asks if the unit has its own meter?"
+        answer: May sarili po bang metro dito?
+        distractors:
+          - "May sarili po bang banyo dito?"
+          - "May sarili po bang pinto dito?"
+          - "May sarili po bang gripo dito?"
+      - type: translate
+        prompt_tl: Mahal na po ang upa ngayon dito.
+        answer_en: The rent here is expensive now.
+        extra_words: [cheap, water, yesterday]
+  - id: renting-a-home-3
+    title: Seeing the place
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: tingnan, en: to look at }
+          - { tl: kwarto, en: room }
+          - { tl: maluwag, en: roomy }
+          - { tl: masikip, en: cramped }
+      - type: choice
+        prompt: "'Pwede po bang tingnan ang kwarto?' means..."
+        answer: May I see the room
+        distractors: [May I rent the room now, May I clean the room first, May I pay for the room]
+        audio: pwede_po_bang_tingnan_ang_kwarto
+        audio_text: Pwede po bang tingnan ang kwarto?
+      - type: translate
+        prompt_en: The room is small but bright.
+        answer_tl: Maliit ang kwarto pero maliwanag.
+        extra_words: [malaki, madilim, mahal]
+      - type: fill_blank
+        sentence: "___ po ba ang tubig dito?"
+        translation: "Is the water pressure strong here?"
+        answer: Malakas
+        options: [Malakas, Mahaba, Mabigat]
+      - type: translate
+        prompt_tl: May sariling banyo po ba ang kwarto?
+        answer_en: Does the room have its own bathroom?
+        extra_words: [kitchen, window, big]
+      - type: listen
+        audio: pwede_po_bang_tingnan_ang_kwarto
+        answer_tl: Pwede po bang tingnan ang kwarto
+        extra_words: [upa, bahay]
+      - type: choice
+        prompt: "Which points out a problem politely?"
+        answer: Medyo masikip po para sa amin
+        distractors:
+          - "Medyo maluwag po para sa amin"
+          - "Medyo mura po para sa amin"
+          - "Medyo malinis po para sa amin"
+      - type: translate
+        prompt_en: We will think about it first.
+        answer_tl: Iisipin po muna namin.
+        extra_words: [bukas, hindi, upa]
+  - id: renting-a-home-4
+    title: Deposit and contract
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: deposito, en: deposit }
+          - { tl: advance, en: advance payment }
+          - { tl: kontrata, en: contract }
+          - { tl: pirma, en: signature }
+      - type: choice
+        prompt: "'Isang buwang advance at dalawang buwang deposito' means..."
+        answer: One month advance and two months deposit
+        distractors:
+          - "Two months advance and one month deposit"
+          - "One month advance and one month deposit"
+          - "Two months advance and two months deposit"
+        audio: isang_buwang_advance_at_dalawang_buwang_deposito
+        audio_text: Isang buwang advance at dalawang buwang deposito.
+      - type: translate
+        prompt_en: How much is the deposit?
+        answer_tl: Magkano po ang deposito?
+        extra_words: [upa, kontrata, bukas]
+      - type: fill_blank
+        sentence: "Ibabalik po ba ang ___ kapag lumipat kami?"
+        translation: "Will the deposit be returned when we move out?"
+        answer: deposito
+        options: [deposito, kontrata, kasera]
+      - type: translate
+        prompt_tl: Isang taon po ang kontrata namin.
+        answer_en: Our contract is for one year.
+        extra_words: [month, two, short]
+      - type: listen
+        audio: magkano_po_ang_deposito
+        answer_tl: Magkano po ang deposito
+        extra_words: [upa, kontrata]
+      - type: choice
+        prompt: "Which asks to read the contract first?"
+        answer: Pwede ko po bang basahin muna?
+        distractors:
+          - "Pwede ko po bang pirmahan agad?"
+          - "Pwede ko po bang bayaran bukas?"
+          - "Pwede ko po bang itapon ito?"
+      - type: translate
+        prompt_en: We will sign the contract tomorrow.
+        answer_tl: Pipirmahan namin ang kontrata bukas.
+        extra_words: [kahapon, deposito, hindi]
+  - id: renting-a-home-5
+    title: Paying the rent
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: bayad, en: payment }
+          - { tl: nahuli, en: was late }
+          - { tl: resibo, en: receipt }
+          - { tl: tinaasan, en: raised }
+      - type: choice
+        prompt: "'Tuwing ikalima ng buwan ang bayad' means..."
+        answer: Payment is on the fifth of the month
+        distractors:
+          - "Payment is on the first of the month"
+          - "Payment is on the tenth of the month"
+          - "Payment is at the end of the month"
+        audio: tuwing_ikalima_ng_buwan_ang_bayad
+        audio_text: Tuwing ikalima ng buwan ang bayad.
+      - type: translate
+        prompt_en: I will pay the rent tomorrow.
+        answer_tl: Babayaran ko ang upa bukas.
+        extra_words: [kahapon, deposito, hindi]
+      - type: fill_blank
+        sentence: "Pakihingi po ng ___ sa bayad ko."
+        translation: "Please give me a receipt for my payment."
+        answer: resibo
+        options: [resibo, tubig, susi]
+      - type: translate
+        prompt_tl: Pasensya po, nahuli ako sa bayad.
+        answer_en: Sorry, I was late with the payment.
+        extra_words: [early, again, money]
+      - type: listen
+        audio: babayaran_ko_ang_upa_bukas
+        answer_tl: Babayaran ko ang upa bukas
+        extra_words: [deposito, kahapon]
+      - type: choice
+        prompt: "Which asks for a few more days to pay?"
+        answer: Pwede po bang sa Biyernes na lang?
+        distractors:
+          - "Pwede po bang bawasan ang upa?"
+          - "Pwede po bang huwag nang magbayad?"
+          - "Pwede po bang ibalik ang deposito?"
+      - type: translate
+        prompt_en: The landlady raised the rent.
+        answer_tl: Tinaasan ng kasera ang upa.
+        extra_words: [binabaan, deposito, bukas]
+  - id: renting-a-home-6
+    title: Staying on or moving out
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "You are leaving next month. How do you tell the landlady?"
+        answer: Lilipat po kami sa susunod na buwan
+        distractors:
+          - "Titira po kami hanggang susunod na taon"
+          - "Babayaran po namin ang susunod na buwan"
+          - "Aayusin po namin ang kwarto sa susunod"
+        audio: lilipat_po_kami_sa_susunod_na_buwan
+        audio_text: Lilipat po kami sa susunod na buwan.
+      - type: match
+        pairs:
+          - { tl: lilipat, en: will move out }
+          - { tl: titira, en: will live }
+          - { tl: abiso, en: notice }
+          - { tl: ipaalam, en: to let someone know }
+      - type: translate
+        prompt_en: We will give notice early.
+        answer_tl: Magbibigay po kami ng abiso nang maaga.
+        extra_words: [huli, upa, bukas]
+      - type: fill_blank
+        sentence: "Ibabalik po namin ang ___ ng kwarto."
+        translation: "We will return the key to the room."
+        answer: susi
+        options: [susi, resibo, kontrata]
+      - type: translate
+        prompt_tl: Nilinis po namin ang kwarto bago umalis.
+        answer_en: We cleaned the room before leaving.
+        extra_words: [after, paid, tomorrow]
+      - type: listen
+        audio: lilipat_po_kami_sa_susunod_na_buwan
+        answer_tl: Lilipat po kami sa susunod na buwan
+        extra_words: [upa, kontrata]
+      - type: choice
+        prompt: "Which asks to renew the contract?"
+        answer: Pwede po bang i-renew ang kontrata?
+        distractors:
+          - "Pwede po bang itigil ang kontrata?"
+          - "Pwede po bang basahin ang kontrata?"
+          - "Pwede po bang ibalik ang kontrata?"
+      - type: translate
+        prompt_tl: Salamat po sa dalawang taon dito.
+        answer_en: Thank you for the two years here.
+        extra_words: [month, sorry, rent]

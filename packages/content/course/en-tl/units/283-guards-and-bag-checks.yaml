@@ -1,0 +1,267 @@
+id: guards-and-bag-checks
+title: Guards and bag checks
+section: out-and-about
+description: Get past the guard at an entrance, open your bag, sign the logbook and find your way inside.
+tip: >-
+  A security guard is a "guwardiya", usually addressed as "kuya", "ate", "ma'am"
+  or "sir". The lines you hear at mall and office doors are short: "Pa-check po
+  ng bag", "Buksan po ninyo ang bag", "Dito po ang pasukan". In many office
+  buildings you also sign a logbook ("Mag-log po kayo") and leave an ID in
+  exchange for a visitor pass.
+lessons:
+  - id: guards-and-bag-checks-1
+    title: At the entrance
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: guwardiya, en: security guard }
+          - { tl: pasukan, en: entrance }
+          - { tl: labasan, en: exit }
+          - { tl: pintuan, en: door }
+      - type: choice
+        prompt: "'Dito po ang pasukan' means..."
+        answer: The entrance is here
+        distractors: [The exit is over there, The entrance is closed, The queue starts here]
+        audio: dito_po_ang_pasukan
+        audio_text: Dito po ang pasukan.
+      - type: translate
+        prompt_tl: Sa kabilang pinto po ang labasan.
+        answer_en: The exit is at the other door.
+        extra_words: [entrance, upstairs, closed]
+      - type: fill_blank
+        sentence: "___ po ang pasukan, sarado ang isa."
+        translation: "This is the entrance, the other one is closed."
+        answer: Dito
+        options: [Dito, Doon, Bukas]
+      - type: translate
+        prompt_en: Good morning, may I go inside?
+        answer_tl: Magandang umaga po, pwede po bang pumasok?
+        extra_words: [hapon, lumabas, mamaya]
+      - type: choice
+        prompt: "The guard says 'Sandali po, may check muna.' He means..."
+        answer: "Wait a moment, there is a check first"
+        distractors: ["Wait a moment, the door is locked", "Come in, there is no check today", "Wait outside, the office is closed"]
+        audio: sandali_po_may_check_muna
+        audio_text: Sandali po, may check muna.
+      - type: listen
+        audio: dito_po_ang_pasukan
+        answer_tl: Dito po ang pasukan
+        extra_words: [labasan, sarado]
+      - type: translate
+        prompt_en: Where is the entrance for visitors?
+        answer_tl: Nasaan po ang pasukan para sa bisita?
+        extra_words: [labasan, magkano, bukas]
+  - id: guards-and-bag-checks-2
+    title: The bag check
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: bag, en: bag }
+          - { tl: buksan, en: to open }
+          - { tl: ipakita, en: to show }
+          - { tl: laman, en: contents }
+      - type: choice
+        prompt: "'Pa-check po ng bag' means..."
+        answer: Let me check your bag
+        distractors: [Leave your bag here, Open your bag later, Carry your bag yourself]
+        audio: pa_check_po_ng_bag
+        audio_text: Pa-check po ng bag.
+      - type: translate
+        prompt_tl: Buksan po ninyo ang bag.
+        answer_en: Please open your bag.
+        extra_words: [close, carry, leave]
+      - type: fill_blank
+        sentence: "___ po ninyo ang laman ng bag."
+        translation: "Please show the contents of the bag."
+        answer: Ipakita
+        options: [Ipakita, Isara, Iwanan]
+      - type: translate
+        prompt_en: There is only a laptop inside.
+        answer_tl: Laptop lang po ang laman.
+        extra_words: [bag, pera, bukas]
+      - type: choice
+        prompt: "'Payong lang po ito' means..."
+        answer: This is just an umbrella
+        distractors: [This is just a bottle, This is just a wallet, This is just a notebook]
+        audio: payong_lang_po_ito
+        audio_text: Payong lang po ito.
+      - type: listen
+        audio: buksan_po_ninyo_ang_bag
+        answer_tl: Buksan po ninyo ang bag
+        extra_words: [isara, laman]
+      - type: translate
+        prompt_en: Thank you, you may go in.
+        answer_tl: Salamat po, pwede na po kayong pumasok.
+        extra_words: [lumabas, mamaya, bag]
+  - id: guards-and-bag-checks-3
+    title: Signing in
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: logbook, en: logbook }
+          - { tl: pirma, en: signature }
+          - { tl: visitor pass, en: visitor pass }
+          - { tl: pangalan at oras, en: name and time }
+      - type: choice
+        prompt: "'Mag-log po kayo dito' means..."
+        answer: Please sign in here
+        distractors: [Please wait here, Please pay here, Please line up here]
+        audio: mag_log_po_kayo_dito
+        audio_text: Mag-log po kayo dito.
+      - type: translate
+        prompt_en: Where do I write my name?
+        answer_tl: Saan po ako magsusulat ng pangalan?
+        extra_words: [oras, magkano, bukas]
+      - type: fill_blank
+        sentence: "Iwan po ninyo ang ___ ninyo sa guwardiya."
+        translation: "Leave your ID with the guard."
+        answer: ID
+        options: [ID, bag, payong]
+      - type: translate
+        prompt_tl: Eto po ang visitor pass ninyo.
+        answer_en: Here is your visitor pass.
+        extra_words: [receipt, ticket, tomorrow]
+      - type: choice
+        prompt: "'Sino po ang pupuntahan ninyo?' asks..."
+        answer: Who are you going to see?
+        distractors: [Where are you going?, What time will you leave?, Which floor are you going to?]
+        audio: sino_po_ang_pupuntahan_ninyo
+        audio_text: Sino po ang pupuntahan ninyo?
+      - type: listen
+        audio: eto_po_ang_visitor_pass_ninyo
+        answer_tl: Eto po ang visitor pass ninyo
+        extra_words: [logbook, pangalan]
+      - type: translate
+        prompt_en: I have an appointment upstairs.
+        answer_tl: May appointment po ako sa itaas.
+        extra_words: [bukas, baba, guwardiya]
+  - id: guards-and-bag-checks-4
+    title: What stays outside
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: bawal pumasok, en: not allowed inside }
+          - { tl: pagkain at inumin, en: food and drinks }
+          - { tl: iwan sa labas, en: leave outside }
+          - { tl: baggage counter, en: baggage counter }
+      - type: choice
+        prompt: "'Bawal po ang pagkain sa loob' means..."
+        answer: Food is not allowed inside
+        distractors: [Drinks are not allowed inside, Food is sold inside only, Food is allowed upstairs only]
+        audio: bawal_po_ang_pagkain_sa_loob
+        audio_text: Bawal po ang pagkain sa loob.
+      - type: translate
+        prompt_en: Where can I leave my bag?
+        answer_tl: Saan ko po pwedeng iwan ang bag ko?
+        extra_words: [dalhin, magkano, bukas]
+      - type: fill_blank
+        sentence: "___ po ang inumin sa loob ng museo."
+        translation: "Drinks are not allowed inside the museum."
+        answer: Bawal
+        options: [Bawal, Pwede, Libre]
+      - type: translate
+        prompt_tl: Iwan po muna ninyo ito sa counter.
+        answer_en: Please leave this at the counter for now.
+        extra_words: [take, tomorrow, upstairs]
+      - type: choice
+        prompt: "'Kukunin ko po ito paglabas' means..."
+        answer: I will get this when I leave
+        distractors: [I will get this tomorrow morning, I will bring this inside with me, I will leave this at the counter]
+        audio: kukunin_ko_po_ito_paglabas
+        audio_text: Kukunin ko po ito paglabas.
+      - type: listen
+        audio: bawal_po_ang_pagkain_sa_loob
+        answer_tl: Bawal po ang pagkain sa loob
+        extra_words: [pwede, inumin]
+      - type: translate
+        prompt_en: I will leave my umbrella outside.
+        answer_tl: Iiwan ko po sa labas ang payong ko.
+        extra_words: [loob, bag, bukas]
+  - id: guards-and-bag-checks-5
+    title: Asking the guard
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: ikalawang palapag, en: second floor }
+          - { tl: elevator, en: elevator }
+          - { tl: hagdan, en: stairs }
+          - { tl: sa dulo, en: at the end }
+      - type: choice
+        prompt: "'Sa ikatlong palapag po iyon' means..."
+        answer: That is on the third floor
+        distractors: [That is on the second floor, That is at the end of the hall, That is beside the elevator]
+        audio: sa_ikatlong_palapag_po_iyon
+        audio_text: Sa ikatlong palapag po iyon.
+      - type: translate
+        prompt_en: Where is the elevator?
+        answer_tl: Nasaan po ang elevator?
+        extra_words: [hagdan, magkano, bukas]
+      - type: fill_blank
+        sentence: "Sa ___ po kayo umakyat, sira ang elevator."
+        translation: "Take the stairs, the elevator is broken."
+        answer: hagdan
+        options: [hagdan, elevator, pintuan]
+      - type: translate
+        prompt_tl: Diretso lang po, nasa dulo ang opisina.
+        answer_en: Just go straight, the office is at the end.
+        extra_words: [left, upstairs, closed]
+      - type: choice
+        prompt: "You need the restroom. Ask the guard:"
+        answer: Nasaan po ang banyo?
+        distractors: [Nasaan po ang hagdan?, Nasaan po ang elevator?, Nasaan po ang labasan?]
+      - type: listen
+        audio: nasaan_po_ang_elevator
+        answer_tl: Nasaan po ang elevator
+        extra_words: [hagdan, banyo]
+      - type: translate
+        prompt_en: Thank you, I will go up now.
+        answer_tl: Salamat po, aakyat na po ako.
+        extra_words: [bababa, mamaya, hagdan]
+  - id: guards-and-bag-checks-6
+    title: On the way out
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Pakibalik po ang visitor pass' means..."
+        answer: Please return the visitor pass
+        distractors: [Please keep the visitor pass, Please sign the logbook again, Please show your ID again]
+        audio: pakibalik_po_ang_visitor_pass
+        audio_text: Pakibalik po ang visitor pass.
+      - type: translate
+        prompt_en: Here is the pass, may I have my ID?
+        answer_tl: Eto po ang pass, pahingi po ng ID ko.
+        extra_words: [bag, bukas, mamaya]
+      - type: match
+        pairs:
+          - { tl: paglabas, en: on the way out }
+          - { tl: isauli, en: to return something }
+          - { tl: oras ng labas, en: time out }
+          - { tl: ingat po, en: take care }
+      - type: translate
+        prompt_tl: Isulat po ninyo ang oras ng labas.
+        answer_en: Please write the time you left.
+        extra_words: [name, entrance, tomorrow]
+      - type: fill_blank
+        sentence: "___ po, salamat sa tulong."
+        translation: "Take care, thank you for the help."
+        answer: Ingat
+        options: [Ingat, Tara, Sandali]
+      - type: choice
+        prompt: "'Nakalimutan ko po ang ID ko sa guwardiya' means..."
+        answer: I forgot my ID with the guard
+        distractors: [I forgot my bag at the counter, I lost my ID at the entrance, I left my pass in the office]
+        audio: nakalimutan_ko_po_ang_id_ko_sa_guwardiya
+        audio_text: Nakalimutan ko po ang ID ko sa guwardiya.
+      - type: listen
+        audio: pakibalik_po_ang_visitor_pass
+        answer_tl: Pakibalik po ang visitor pass
+        extra_words: [logbook, pasukan]
+      - type: translate
+        prompt_en: Thank you, we are going out now.
+        answer_tl: Salamat po, lalabas na kami.
+        extra_words: [papasok, mamaya, bukas]

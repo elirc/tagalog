@@ -1,0 +1,409 @@
+# Generated from 453-reciprocal-actions.yaml. Review pass 4 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: reciprocal-actions-review-04
+title: Doing things to each other - Review 4
+section: grammar-core
+description: "Review doing things to each other. Recommended interval: one week later."
+tip: Answer from memory before using choices or hints. This mixed retrieval pass changes the exercise order
+  between reviews.
+lessons:
+  - id: reciprocal-actions-4-review-04
+    title: Aspect with two-way verbs - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: Which one says they are talking right now?
+        answer: Nag-uusap sila.
+        distractors:
+          - Nag-usap sila.
+          - Mag-uusap sila.
+          - Mag-usap tayo.
+      - audio: nag_uusap_pa_sila_sa_labas
+        type: listen
+        answer_tl: Nag-uusap pa sila sa labas
+        extra_words:
+          - tapos
+          - loob
+      - type: translate
+        prompt_en: The neighbours help each other every fiesta.
+        answer_tl: Nagtutulungan ang mga kapitbahay tuwing pista.
+        extra_words:
+          - nagtulungan
+          - kahapon
+          - bahay
+      - type: fill_blank
+        sentence: ___ kami ng boss ko bukas ng umaga.
+        translation: My boss and I will talk tomorrow morning.
+        answer: Mag-uusap
+        options:
+          - Mag-uusap
+          - Nag-uusap
+          - Nag-usap
+      - audio: nag_uusap_pa_sila_sa_labas
+        type: translate
+        prompt_tl: Nag-uusap pa sila sa labas.
+        answer_en: They are still talking outside.
+        extra_words:
+          - finished
+          - tomorrow
+          - inside
+      - type: choice
+        prompt: "'Mag-uusap kami bukas' describes..."
+        answer: Something that has not happened yet
+        distractors:
+          - Something happening right now
+          - Something already finished
+          - An order
+      - type: match
+        pairs:
+          - tl: nag-uusap kami
+            en: we are talking
+          - tl: mag-uusap kami
+            en: we will talk
+          - tl: nag-usap kami
+            en: we talked
+          - tl: nagtutulungan kami
+            en: we help each other
+      - type: fill_blank
+        sentence: ___ kami kagabi hanggang alas-dose.
+        translation: We talked last night until twelve.
+        answer: Nag-usap
+        options:
+          - Nag-usap
+          - Mag-uusap
+          - Nag-uusap
+  - id: reciprocal-actions-5-review-04
+    title: Mixed practice - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Hindi sila ___ mula noong nag-away sila.
+        translation: They have not been talking since they fought.
+        answer: nag-uusap
+        options:
+          - nag-uusap
+          - nagkamayan
+          - nagtulungan
+      - type: choice
+        prompt: Which reply fits the question 'Nag-away ba kayo?'
+        answer: Hindi, nagbiruan lang kami.
+        distractors:
+          - Oo, nagkamayan kami.
+          - Hindi, naghiwalay kami.
+          - Oo, nagtulungan kami.
+      - audio: nagbibiruan_lang_kami_huwag_kang_magalit
+        type: listen
+        answer_tl: Nagbibiruan lang kami huwag kang magalit
+        extra_words:
+          - nag-aaway
+          - pagod
+      - type: translate
+        prompt_en: We talked for an hour and came to an agreement.
+        answer_tl: Nag-usap kami nang isang oras at nagkasundo.
+        extra_words:
+          - nag-away
+          - bukas
+          - bahay
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: ___ na sila noong isang taon.
+        translation: They broke up last year.
+        answer: Naghiwalay
+        options:
+          - Naghiwalay
+          - Nagkita
+          - Nagkasundo
+      - audio: nagbibiruan_lang_kami_huwag_kang_magalit
+        type: translate
+        prompt_tl: Nagbibiruan lang kami, huwag kang magalit.
+        answer_en: We are just joking with each other, do not be angry.
+        extra_words:
+          - fighting
+          - tired
+          - tomorrow
+      - type: choice
+        prompt: "'Nagkuwentuhan kami buong gabi' means..."
+        answer: We swapped stories all night
+        distractors:
+          - I told them a story all night
+          - They listened to me all night
+          - We argued all night
+      - type: match
+        pairs:
+          - tl: nagkuwentuhan
+            en: swapped stories
+          - tl: nagbiruan
+            en: joked around together
+          - tl: naghiwalay
+            en: broke up
+          - tl: nagkasundo
+            en: came to an agreement
+  - id: reciprocal-actions-6-review-04
+    title: Plans and patching things up - Mixed retrieval
+    xp: 10
+    exercises:
+      - audio: sige_anong_oras
+        audio_text: Sige, anong oras?
+        type: choice
+        prompt: A friend texts 'Magkita tayo mamaya?' A natural reply is...
+        answer: Sige, anong oras?
+        distractors:
+          - Nagkita kami kahapon.
+          - Huwag kang magkita.
+          - Magkita ako mamaya.
+      - type: fill_blank
+        sentence: Hindi pa kami ___ tungkol sa presyo.
+        translation: We have not come to an agreement about the price yet.
+        answer: nagkakasundo
+        options:
+          - nagkakasundo
+          - nagkasundo
+          - magkakasundo
+      - type: choice
+        prompt: After a fight, 'Ayos na kami' means...
+        answer: We are on good terms again
+        distractors:
+          - We are still angry
+          - We have never met
+          - We are leaving now
+      - audio: pinag_usapan_namin_ang_problema_kagabi
+        type: listen
+        answer_tl: Pinag-usapan namin ang problema kagabi
+        extra_words:
+          - bukas
+          - pera
+      - type: fill_blank
+        sentence: Sige, ___ na lang tayo sa Sabado.
+        translation: Okay, let's just meet on Saturday instead.
+        answer: magkita
+        options:
+          - magkita
+          - nagkita
+          - nagkikita
+      - audio: pinag_usapan_namin_ang_problema_kagabi
+        type: translate
+        prompt_tl: Pinag-usapan namin ang problema kagabi.
+        answer_en: We talked about the problem last night.
+        extra_words:
+          - tomorrow
+          - money
+          - forgot
+      - type: match
+        pairs:
+          - tl: Mag-usap muna tayo.
+            en: Let's talk first.
+          - tl: Nagkasundo na kami.
+            en: We have come to an agreement.
+          - tl: Ayos na kami.
+            en: We are fine again.
+          - tl: Wala kaming pinag-usapan.
+            en: We did not discuss anything.
+      - type: translate
+        prompt_en: Let's talk about it when we meet.
+        answer_tl: Pag-usapan natin iyon pag nagkita tayo.
+        extra_words:
+          - nag-usap
+          - bukas
+          - bahay
+  - id: reciprocal-actions-1-review-04
+    title: Talking and meeting - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ tayo mamaya, may sasabihin ako sa iyo.
+        translation: Let's talk later, I have something to tell you.
+        answer: Mag-usap
+        options:
+          - Mag-usap
+          - Magkita
+          - Sabihin
+      - audio: nagkita_kami_sa_kanto_kaninang_umaga
+        type: translate
+        prompt_tl: Nagkita kami sa kanto kaninang umaga.
+        answer_en: We met at the corner this morning.
+        extra_words:
+          - tomorrow
+          - waited
+          - market
+      - type: choice
+        prompt: "'Nag-usap kami kahapon' means..."
+        answer: We talked with each other yesterday
+        distractors:
+          - I spoke to them yesterday
+          - They told me yesterday
+          - We will talk tomorrow
+      - type: match
+        pairs:
+          - tl: nag-usap kami
+            en: we talked to each other
+          - tl: nagkita kami
+            en: we met
+          - tl: mag-usap tayo
+            en: let's talk
+          - tl: magkita tayo
+            en: let's meet
+      - type: fill_blank
+        sentence: ___ sila sa harap ng simbahan noong Linggo.
+        translation: They met in front of the church on Sunday.
+        answer: Nagkita
+        options:
+          - Nagkita
+          - Nag-usap
+          - Magkikita
+      - type: choice
+        prompt: Which sentence says the talking went both ways?
+        answer: Nag-usap kami ni Ana.
+        distractors:
+          - Kinausap ko si Ana.
+          - Sinabi ko kay Ana.
+          - Nagsalita ako kay Ana.
+      - audio: nagkita_kami_sa_kanto_kaninang_umaga
+        type: listen
+        answer_tl: Nagkita kami sa kanto kaninang umaga
+        extra_words:
+          - bukas
+          - naghintay
+      - type: translate
+        prompt_en: Let's meet tomorrow at the coffee shop.
+        answer_tl: Magkita tayo bukas sa kapehan.
+        extra_words:
+          - kahapon
+          - nag-usap
+          - bahay
+  - id: reciprocal-actions-2-review-04
+    title: mag- ... -an - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: The teachers shook hands after the meeting.
+        answer_tl: Nagkamayan ang mga guro pagkatapos ng pulong.
+        extra_words:
+          - nagtulungan
+          - bukas
+          - bahay
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: ___ ang dalawang bata nang magkita sila.
+        translation: The two children hugged each other when they met.
+        answer: Nagyakapan
+        options:
+          - Nagyakapan
+          - Yumakap
+          - Niyakap
+      - audio: nagtulungan_kami_sa_paglilinis_ng_bahay
+        type: translate
+        prompt_tl: Nagtulungan kami sa paglilinis ng bahay.
+        answer_en: We helped each other clean the house.
+        extra_words:
+          - alone
+          - tomorrow
+          - cooked
+        grading:
+          ng_nang: true
+      - type: match
+        pairs:
+          - tl: nagtulungan
+            en: helped each other
+          - tl: nagyakapan
+            en: hugged each other
+          - tl: nagkamayan
+            en: shook hands
+          - tl: nagtinginan
+            en: looked at each other
+      - type: choice
+        prompt: What does the mag- ... -an pattern add to a root?
+        answer: The action goes both ways
+        distractors:
+          - The action is finished
+          - The action is polite
+          - The action is done for someone else
+      - type: fill_blank
+        sentence: ___ ang magkapatid dahil sa isang laruan.
+        translation: The siblings fought over a toy.
+        answer: Nag-away
+        options:
+          - Nag-away
+          - Nagyakapan
+          - Naglaro
+      - type: choice
+        prompt: "'Nagtinginan sila' means..."
+        answer: They looked at each other
+        distractors:
+          - They looked for each other
+          - He looked at them
+          - They were seen
+      - audio: nagtulungan_kami_sa_paglilinis_ng_bahay
+        type: listen
+        answer_tl: Nagtulungan kami sa paglilinis ng bahay
+        extra_words:
+          - mag-isa
+          - nagluto
+  - id: reciprocal-actions-3-review-04
+    title: One way or both ways - Mixed retrieval
+    xp: 10
+    exercises:
+      - audio: kinausap_ko_siya_kahapon_tungkol_sa_trabaho
+        type: listen
+        answer_tl: Kinausap ko siya kahapon tungkol sa trabaho
+        extra_words:
+          - bukas
+          - tinulungan
+      - type: translate
+        prompt_en: They came to an agreement after a week.
+        answer_tl: Nagkasundo sila pagkatapos ng isang linggo.
+        extra_words:
+          - nag-away
+          - bukas
+          - bahay
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: ___ ko si Ben bago siya umalis.
+        translation: I talked to Ben before he left.
+        answer: Kinausap
+        options:
+          - Kinausap
+          - Nag-usap
+          - Nagkita
+      - audio: kinausap_ko_siya_kahapon_tungkol_sa_trabaho
+        type: translate
+        prompt_tl: Kinausap ko siya kahapon tungkol sa trabaho.
+        answer_en: I talked to her yesterday about the job.
+        extra_words:
+          - tomorrow
+          - met
+          - house
+      - type: choice
+        prompt: How is 'Nagtulungan kami' different from 'Tinulungan ko siya'?
+        answer: Both sides helped, not just one
+        distractors:
+          - It is more polite
+          - It has not happened yet
+          - It means nobody helped
+      - type: match
+        pairs:
+          - tl: Tinulungan niya ako.
+            en: He helped me.
+          - tl: Nagtulungan kami.
+            en: We helped each other.
+          - tl: Hinalikan niya ako.
+            en: She kissed me.
+          - tl: Naghalikan sila.
+            en: They kissed each other.
+      - type: fill_blank
+        sentence: ___ kami ng kapatid ko sa kusina.
+        translation: My sibling and I helped each other in the kitchen.
+        answer: Nagtulungan
+        options:
+          - Nagtulungan
+          - Tinulungan
+          - Tumulong
+      - type: choice
+        prompt: Which one is one-sided?
+        answer: Sinundo niya ako sa paliparan.
+        distractors:
+          - Nagkita kami sa paliparan.
+          - Nagkamayan sila.
+          - Nag-usap sila sa telepono.

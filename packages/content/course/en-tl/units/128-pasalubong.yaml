@@ -1,0 +1,298 @@
+id: pasalubong
+title: Pasalubong
+section: everyday
+description: Give and receive pasalubong, ask what someone wants, and thank them properly.
+tip: >-
+  "Pasalubong" is what you bring back for people after a trip; "regalo" is a
+  gift for an occasion. The verb is "magpasalubong": "Nagpasalubong siya ng
+  mangga." Asking "Ano ang pasalubong mo sa akin?" is teasing and normal among
+  friends and family, not rude.
+lessons:
+  - id: pasalubong-1
+    title: What is pasalubong
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: pasalubong, en: a gift brought back from a trip }
+          - { tl: regalo, en: present }
+          - { tl: biyahe, en: trip }
+          - { tl: dala, en: something carried }
+      - type: choice
+        prompt: "'Pasalubong' is given..."
+        answer: When you come back from a trip
+        distractors:
+          - "Only on birthdays"
+          - "Only at Christmas"
+          - "When you first meet someone"
+        audio: pasalubong
+        audio_text: Pasalubong.
+      - type: choice
+        prompt: "'Nagpasalubong siya ng mangga' means..."
+        answer: He brought back mangoes
+        distractors: [He bought mangoes for himself, He sold mangoes, He ate mangoes]
+        audio: nagpasalubong_siya_ng_mangga
+        audio_text: Nagpasalubong siya ng mangga.
+      - type: translate
+        prompt_tl: May pasalubong ako para sa iyo.
+        answer_en: I have a pasalubong for you.
+        accept: ["I brought you something from my trip"]
+        extra_words: [none, later, bought]
+      - type: fill_blank
+        sentence: "Ano ang ___ mo galing Baguio?"
+        translation: "What did you bring back from Baguio?"
+        answer: pasalubong
+        options: [pasalubong, listahan, sukli]
+      - type: listen
+        audio: may_pasalubong_ako_para_sa_iyo
+        answer_tl: May pasalubong ako para sa iyo
+        extra_words: [wala, bukas]
+      - type: choice
+        prompt: "Which is a common pasalubong from a province?"
+        answer: Mga tuyong prutas at kakanin
+        distractors:
+          - "Mga lumang damit"
+          - "Mga basang tuwalya"
+          - "Mga gamit sa banyo"
+        audio: mga_tuyong_prutas_at_kakanin
+        audio_text: Mga tuyong prutas at kakanin.
+      - type: translate
+        prompt_en: This is a present for your birthday.
+        answer_tl: Regalo ito para sa kaarawan mo.
+        extra_words: [pasalubong, bukas, wala]
+  - id: pasalubong-2
+    title: Asking and requesting
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: bilhan, en: to buy for someone }
+          - { tl: pakibili, en: please buy }
+          - { tl: kung pwede, en: if possible }
+          - { tl: huwag na, en: never mind }
+      - type: choice
+        prompt: "'Ano ang pasalubong mo sa akin?' is..."
+        answer: A playful way to ask what you brought
+        distractors:
+          - "A formal complaint"
+          - "A way to refuse a gift"
+          - "A question about the price"
+        audio: ano_ang_pasalubong_mo_sa_akin
+        audio_text: Ano ang pasalubong mo sa akin?
+      - type: translate
+        prompt_en: Please buy me some dried mangoes.
+        answer_tl: Pakibili mo ako ng dried mangoes.
+        extra_words: [huwag, bukas, kakanin]
+      - type: fill_blank
+        sentence: "___ na, huwag ka nang mag-abala."
+        translation: "Never mind, don't go to any trouble."
+        answer: Huwag
+        options: [Huwag, Sige, Bumili]
+      - type: choice
+        prompt: "How do you ask politely for a small favor while they travel?"
+        answer: Kung pwede po, pabili ng kape diyan
+        distractors:
+          - "Dapat bilhan ninyo ako"
+          - "Bakit wala kayong dala"
+          - "Mahal ang pasalubong ninyo"
+        audio: kung_pwede_po_pabili_ng_kape_diyan
+        audio_text: Kung pwede po, pabili ng kape diyan.
+      - type: listen
+        audio: pakibili_mo_ako_ng_kape
+        answer_tl: Pakibili mo ako ng kape
+        extra_words: [huwag, bukas]
+      - type: translate
+        prompt_tl: Bilhan mo si Ate ng tsokolate.
+        answer_en: Buy some chocolate for Ate.
+        extra_words: [sold, tomorrow, bread]
+      - type: translate
+        prompt_en: I'll pay you back when you get here.
+        answer_tl: Babayaran kita pagdating mo.
+        extra_words: [libre, bukas, bumili]
+  - id: pasalubong-3
+    title: Giving it
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: ibigay, en: to give }
+          - { tl: buksan, en: to open }
+          - { tl: nakabalot, en: wrapped }
+          - { tl: para sa iyo, en: for you }
+      - type: choice
+        prompt: "'Para sa inyo po ito' means..."
+        answer: This is for you
+        distractors: [This is mine, This is from the market, This is expensive]
+        audio: para_sa_inyo_po_ito
+        audio_text: Para sa inyo po ito.
+      - type: translate
+        prompt_en: Open it now.
+        answer_tl: Buksan mo na.
+        extra_words: [isara, mamaya, ibigay]
+      - type: fill_blank
+        sentence: "___ pa ang regalo, huwag mo munang buksan."
+        translation: "The gift is still wrapped, don't open it yet."
+        answer: Nakabalot
+        options: [Nakabalot, Bukas, Marumi]
+      - type: choice
+        prompt: "How do you hand over a small pasalubong modestly?"
+        answer: Kaunti lang po ito, sana magustuhan ninyo
+        distractors:
+          - "Mahal po ito kaya ingatan ninyo"
+          - "Bigay ko lang kasi wala akong pera"
+          - "Ibalik ninyo kung ayaw ninyo"
+        audio: kaunti_lang_po_ito_sana_magustuhan_ninyo
+        audio_text: Kaunti lang po ito, sana magustuhan ninyo.
+      - type: listen
+        audio: para_sa_inyo_po_ito
+        answer_tl: Para sa inyo po ito
+        extra_words: [akin, mamaya]
+      - type: translate
+        prompt_tl: Hatiin ninyo ang kakanin.
+        answer_en: Share the rice cakes among you.
+        extra_words: [buy, throw, cook]
+      - type: translate
+        prompt_en: I brought something for everyone.
+        answer_tl: May dala akong pasalubong para sa lahat.
+        extra_words: [wala, iisa, bukas]
+  - id: pasalubong-4
+    title: Receiving and thanking
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: maraming salamat, en: thank you very much }
+          - { tl: hindi na sana, en: you shouldn't have }
+          - { tl: nagustuhan, en: liked it }
+          - { tl: naaalala, en: remembered }
+      - type: choice
+        prompt: "A friend hands you a pasalubong. What's the natural reply?"
+        answer: Naku, hindi na sana, salamat
+        distractors:
+          - "Kulang naman ito"
+          - "Bakit ngayon lang"
+          - "Ayaw ko niyan"
+        audio: naku_hindi_na_sana_salamat
+        audio_text: Naku, hindi na sana, salamat.
+      - type: translate
+        prompt_en: Thank you for remembering me.
+        answer_tl: Salamat sa pag-alala mo sa akin.
+        extra_words: [pagbili, bukas, wala]
+      - type: fill_blank
+        sentence: "___ ko po ang pasalubong ninyo."
+        translation: "I liked your pasalubong."
+        answer: Nagustuhan
+        options: [Nagustuhan, Itinapon, Nakalimutan]
+      - type: choice
+        prompt: "'Naalala mo pa pala ako' means..."
+        answer: You still remembered me
+        distractors: [You forgot me again, You called me earlier, You visited me yesterday]
+        audio: naalala_mo_pa_pala_ako
+        audio_text: Naalala mo pa pala ako.
+      - type: listen
+        audio: maraming_salamat_po
+        answer_tl: Maraming salamat po
+        extra_words: [paalam, mamaya]
+      - type: translate
+        prompt_tl: Masarap ang dala mong kakanin.
+        answer_en: The rice cakes you brought are delicious.
+        extra_words: [bought, cooked, salty]
+      - type: translate
+        prompt_en: You didn't have to bring anything.
+        answer_tl: Hindi na po sana kayo nagdala ng kahit ano.
+        extra_words: [dapat, bukas, salamat]
+  - id: pasalubong-5
+    title: Mixed practice
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: kakanin, en: rice cakes }
+          - { tl: tsokolate, en: chocolate }
+          - { tl: dried mangoes, en: dried mangoes }
+          - { tl: souvenir, en: souvenir }
+      - type: choice
+        prompt: "Which is NOT usually given as pasalubong?"
+        answer: Lumang sapatos
+        distractors: [Kakanin, Tsokolate, Dried mangoes]
+        audio: lumang_sapatos
+        audio_text: Lumang sapatos.
+      - type: translate
+        prompt_tl: Bumili ako ng souvenir para kay Lola.
+        answer_en: I bought a souvenir for Grandma.
+        extra_words: [sold, tomorrow, ate]
+      - type: fill_blank
+        sentence: "Mahal ang pamasahe kaya ___ lang ang dala ko."
+        translation: "The fare was expensive so I only brought a little."
+        answer: kaunti
+        options: [kaunti, marami, sobra]
+      - type: choice
+        prompt: "Which sentence explains a small pasalubong kindly?"
+        answer: Konti lang kasi mabigat sa bagahe
+        distractors:
+          - "Ayaw kong bumili para sa inyo"
+          - "Wala akong pakialam sa inyo"
+          - "Mahal kayo kaya wala ako dala"
+        audio: konti_lang_kasi_mabigat_sa_bagahe
+        audio_text: Konti lang kasi mabigat sa bagahe.
+      - type: listen
+        audio: bumili_ako_ng_souvenir
+        answer_tl: Bumili ako ng souvenir
+        extra_words: [nagbenta, bukas]
+      - type: translate
+        prompt_en: Everyone gets a share.
+        answer_tl: May parte ang lahat.
+        extra_words: [wala, iisa, bukas]
+      - type: translate
+        prompt_tl: Nakalimutan kong bumili ng pasalubong.
+        answer_en: I forgot to buy pasalubong.
+        extra_words: [remembered, sold, tomorrow]
+  - id: pasalubong-6
+    title: Coming home from a trip
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "You just got home from a trip. What do you say handing out gifts?"
+        answer: Heto ang pasalubong ko sa inyo
+        distractors:
+          - "Wala akong dala sa inyo"
+          - "Bumili kayo ng sarili ninyo"
+          - "Mamaya na lang natin pag-usapan"
+        audio: heto_ang_pasalubong_ko_sa_inyo
+        audio_text: Heto ang pasalubong ko sa inyo.
+      - type: match
+        pairs:
+          - { tl: galing sa, en: from }
+          - { tl: bagahe, en: luggage }
+          - { tl: pauwi, en: on the way home }
+          - { tl: pagdating, en: upon arriving }
+      - type: translate
+        prompt_en: This is from Cebu.
+        answer_tl: Galing ito sa Cebu.
+        extra_words: [dito, bukas, bumili]
+      - type: translate
+        prompt_tl: Pagdating ko, ibinigay ko agad ang pasalubong.
+        answer_en: When I arrived, I handed out the pasalubong right away.
+        extra_words: [later, forgot, bought]
+      - type: fill_blank
+        sentence: "Puno ang ___ ko ng pasalubong."
+        translation: "My luggage is full of pasalubong."
+        answer: bagahe
+        options: [bagahe, banyo, mesa]
+      - type: listen
+        audio: galing_ito_sa_cebu
+        answer_tl: Galing ito sa Cebu
+        extra_words: [dito, bukas]
+      - type: choice
+        prompt: "A neighbor got pasalubong too. What do you say?"
+        answer: May para sa inyo rin po
+        distractors:
+          - "Para sa amin lang ito"
+          - "Wala na pong natira"
+          - "Bumili na lang po kayo"
+        audio: may_para_sa_inyo_rin_po
+        audio_text: May para sa inyo rin po.
+      - type: translate
+        prompt_en: Bringing pasalubong is a way of showing you thought of someone.
+        answer_tl: Ang pagdadala ng pasalubong ay paraan ng pag-alala sa isang tao.
+        extra_words: [pagbili, pagkain, bukas]

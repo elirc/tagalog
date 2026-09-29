@@ -1,0 +1,280 @@
+id: household-pests
+title: Pests at home
+section: everyday
+description: Talk about mosquitoes, cockroaches, ants, and rats at home, and about keeping them away.
+tip: >-
+  "May ipis sa kusina." = There is a cockroach in the kitchen. Use "may" for
+  something being there and "maraming" for a lot of them: "Maraming langgam sa
+  asukal." The verb is "patayin" for killing one ("Patayin mo ang lamok") and
+  "iwasan" for keeping something away. "Peste" covers pests in general, and is
+  also used as a mild insult for an annoying person.
+lessons:
+  - id: household-pests-1
+    title: Naming the pests
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: lamok, en: mosquito }
+          - { tl: ipis, en: cockroach }
+          - { tl: daga, en: rat }
+          - { tl: langgam, en: ant }
+      - type: choice
+        prompt: "'May ipis sa kusina' means..."
+        answer: There is a cockroach in the kitchen
+        distractors:
+          - "There is a rat in the kitchen"
+          - "There is an ant in the kitchen"
+          - "There is a lizard in the kitchen"
+        audio: may_ipis_sa_kusina
+        audio_text: May ipis sa kusina.
+      - type: choice
+        prompt: "Which one can carry dengue?"
+        answer: Lamok
+        distractors: [Langgam, Ipis, Daga]
+      - type: translate
+        prompt_tl: Maraming langgam sa asukal.
+        answer_en: There are many ants in the sugar.
+        extra_words: [rats, none, water]
+      - type: fill_blank
+        sentence: "May ___ sa ilalim ng lababo."
+        translation: "There is a rat under the sink."
+        answer: daga
+        options: [daga, plato, sabon]
+      - type: listen
+        audio: may_ipis_sa_kusina
+        answer_tl: May ipis sa kusina
+        extra_words: [daga, banyo]
+      - type: translate
+        prompt_en: I saw a cockroach last night.
+        answer_tl: May nakita akong ipis kagabi.
+        extra_words: [daga, bukas, wala]
+      - type: choice
+        prompt: "'Peste' is a general word for..."
+        answer: Pests like rats and roaches
+        distractors:
+          - "Pets like dogs and cats"
+          - "Plants like herbs and ferns"
+          - "Tools like brooms and mops"
+  - id: household-pests-2
+    title: Mosquitoes
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: katol, en: mosquito coil }
+          - { tl: kulambo, en: mosquito net }
+          - { tl: kagat, en: bite }
+          - { tl: nangangati, en: itchy }
+      - type: choice
+        prompt: "'Kinagat ako ng lamok' means..."
+        answer: A mosquito bit me
+        distractors: [A mosquito flew past me, I killed a mosquito, I saw a mosquito]
+        audio: kinagat_ako_ng_lamok
+        audio_text: Kinagat ako ng lamok.
+      - type: translate
+        prompt_en: There are a lot of mosquitoes tonight.
+        answer_tl: Ang dami ng lamok ngayong gabi.
+        extra_words: [kaunti, ipis, kahapon]
+      - type: fill_blank
+        sentence: "Nagsisindi kami ng ___ tuwing gabi."
+        translation: "We light a mosquito coil every night."
+        answer: katol
+        options: [katol, kandila, gripo]
+      - type: translate
+        prompt_tl: Nangangati ang kagat ng lamok.
+        answer_en: The mosquito bite is itchy.
+        extra_words: [painful, small, gone]
+      - type: listen
+        audio: ang_dami_ng_lamok_ngayong_gabi
+        answer_tl: Ang dami ng lamok ngayong gabi
+        extra_words: [ipis, kaunti]
+      - type: choice
+        prompt: "Which one helps keep mosquitoes from breeding at home?"
+        answer: Alisin ang naiipong tubig
+        distractors:
+          - "Magtabi ng tubig sa lata"
+          - "Magsindi ng ilaw sa gabi"
+          - "Maligo nang dalawang beses"
+      - type: translate
+        prompt_en: Use the mosquito net when you sleep.
+        answer_tl: Gamitin mo ang kulambo kapag matutulog ka.
+        extra_words: [katol, umaga, bintana]
+  - id: household-pests-3
+    title: In the kitchen
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: takpan, en: to cover }
+          - { tl: punasan, en: to wipe }
+          - { tl: mumo, en: crumbs }
+          - { tl: madilim, en: dark }
+      - type: choice
+        prompt: "Why do ants come to the table?"
+        answer: May mumo sa mesa
+        distractors: [Malinis ang buong mesa, Bago ang mga plato, Malamig ang tubig]
+      - type: translate
+        prompt_en: Cover the food so it will not get ants.
+        answer_tl: Takpan mo ang pagkain para hindi langgamin.
+        extra_words: [ipis, bukas, itapon]
+      - type: fill_blank
+        sentence: "___ mo ang mesa pagkatapos kumain."
+        translation: "Wipe the table after eating."
+        answer: Punasan
+        options: [Punasan, Takpan, Buksan]
+      - type: translate
+        prompt_tl: Lumalabas ang ipis kapag madilim.
+        answer_en: Cockroaches come out when it is dark.
+        extra_words: [ants, morning, sleep]
+      - type: listen
+        audio: takpan_mo_ang_pagkain
+        answer_tl: Takpan mo ang pagkain
+        extra_words: [mesa, langgam]
+      - type: choice
+        prompt: "Which keeps roaches away from the sink?"
+        answer: Huwag mag-iwan ng pinggan
+        distractors:
+          - "Huwag magbukas ng gripo"
+          - "Huwag maglinis ng lababo"
+          - "Huwag magsindi ng ilaw"
+      - type: translate
+        prompt_en: There are a lot of ants in the trash can.
+        answer_tl: Maraming langgam sa basurahan.
+        extra_words: [ipis, malinis, wala]
+  - id: household-pests-4
+    title: Rats and traps
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: patibong, en: trap }
+          - { tl: pain, en: bait }
+          - { tl: butas, en: hole }
+          - { tl: nginatngat, en: gnawed }
+      - type: choice
+        prompt: "'May patibong sa likod ng aparador' means..."
+        answer: There is a trap behind the cabinet
+        distractors:
+          - "There is a rat behind the cabinet"
+          - "There is a hole behind the cabinet"
+          - "There is a broom behind the cabinet"
+        audio: may_patibong_sa_likod_ng_aparador
+        audio_text: May patibong sa likod ng aparador.
+      - type: translate
+        prompt_tl: Nginatngat ng daga ang tinapay.
+        answer_en: The rat gnawed the bread.
+        extra_words: [cat, bought, tomorrow]
+      - type: fill_blank
+        sentence: "Naglagay kami ng ___ sa patibong."
+        translation: "We put bait in the trap."
+        answer: pain
+        options: [pain, sabon, tubig]
+      - type: translate
+        prompt_en: Cover the hole in the wall.
+        answer_tl: Takpan mo ang butas sa dingding.
+        extra_words: [bintana, bukas, malaki]
+      - type: listen
+        audio: may_daga_sa_kusina_namin
+        answer_tl: May daga sa kusina namin
+        extra_words: [ipis, banyo]
+      - type: choice
+        prompt: "Which says the trap worked?"
+        answer: Nahuli ang daga sa patibong
+        distractors:
+          - "Nakatakas ang daga sa patibong"
+          - "Nawala ang pain sa patibong"
+          - "Nasira ang patibong sa kusina"
+      - type: translate
+        prompt_tl: Ilang daga ang nahuli ninyo?
+        answer_en: How many rats did you catch?
+        extra_words: [when, where, cats]
+  - id: household-pests-5
+    title: Keeping them away
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: peste, en: pest }
+          - { tl: kalat, en: mess }
+          - { tl: iwasan, en: to avoid }
+          - { tl: pamatay ng insekto, en: insect spray }
+      - type: choice
+        prompt: "'Pamatay ng insekto' is..."
+        answer: Insect spray
+        distractors: [Floor wax, Dish soap, Hand lotion]
+      - type: fill_blank
+        sentence: "Isara mo ang ___ para hindi pumasok ang lamok."
+        translation: "Close the window so the mosquitoes will not come in."
+        answer: bintana
+        options: [bintana, ilaw, gripo]
+      - type: translate
+        prompt_en: Do not leave food on the table.
+        answer_tl: Huwag mong iwan ang pagkain sa mesa.
+        extra_words: [basura, bukas, kusina]
+      - type: translate
+        prompt_tl: Mas kaunti ang peste kapag malinis ang bahay.
+        answer_en: There are fewer pests when the house is clean.
+        extra_words: [more, dirty, always]
+      - type: listen
+        audio: huwag_mong_iwan_ang_pagkain_sa_mesa
+        answer_tl: Huwag mong iwan ang pagkain sa mesa
+        extra_words: [basura, kusina]
+      - type: choice
+        prompt: "Which is the first step against pests at home?"
+        answer: Panatilihing malinis ang bahay
+        distractors:
+          - "Magbukas ng pinto sa gabi"
+          - "Magtabi ng basura sa kwarto"
+          - "Maglagay ng pagkain sa sahig"
+      - type: translate
+        prompt_en: The kitchen should be cleaned every night.
+        answer_tl: Dapat linisin ang kusina tuwing gabi.
+        extra_words: [umaga, banyo, bukas]
+  - id: household-pests-6
+    title: Calling for help
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "You call about a rat problem. What do you say first?"
+        answer: May daga po sa bahay namin
+        distractors:
+          - "May bisita po sa bahay namin"
+          - "Malinis po ang bahay namin"
+          - "Bago po ang bahay namin"
+        audio: may_daga_po_sa_bahay_namin
+        audio_text: May daga po sa bahay namin.
+      - type: match
+        pairs:
+          - { tl: singil, en: charge }
+          - { tl: buwanan, en: monthly }
+          - { tl: babalik, en: will come back }
+          - { tl: susunod na linggo, en: next week }
+      - type: translate
+        prompt_en: We want to call pest control.
+        answer_tl: Gusto po naming tumawag ng pest control.
+        extra_words: [bukas, tubero, hindi]
+      - type: fill_blank
+        sentence: "Babalik po sila sa ___ na linggo."
+        translation: "They will come back next week."
+        answer: susunod
+        options: [susunod, nakaraan, huling]
+      - type: translate
+        prompt_tl: Umalis muna kami habang may pest control sa bahay.
+        answer_en: We went out while pest control was in the house.
+        extra_words: [stayed, arrived, tomorrow]
+      - type: listen
+        audio: may_daga_po_sa_bahay_namin
+        answer_tl: May daga po sa bahay namin
+        extra_words: [ipis, kusina]
+      - type: choice
+        prompt: "Which tells them where the problem is worst?"
+        answer: Sa kusina po ang pinakamarami
+        distractors:
+          - "Sa kusina po ako natutulog"
+          - "Sa kusina po walang problema"
+          - "Sa kusina po kami kumakain"
+      - type: translate
+        prompt_en: There are fewer cockroaches now.
+        answer_tl: Kaunti na lang ang ipis ngayon.
+        extra_words: [marami, daga, kahapon]

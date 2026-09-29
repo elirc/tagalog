@@ -1,0 +1,412 @@
+# Generated from 712-salawikain.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: salawikain-review-02
+title: Salawikain - Review 2
+section: mastery
+description: "Review salawikain. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: salawikain-2-review-02
+    title: Attention and carelessness - Guided recall
+    xp: 10
+    exercises:
+      - audio: huwag_kang_maging_hipong_tulog
+        type: translate
+        prompt_tl: Huwag kang maging hipong tulog sa iyong sariling negosyo.
+        answer_en: Don't be an inattentive shrimp in your own business.
+        accept:
+          - Do not be asleep in your own business
+        extra_words:
+          - awake, cheap, sang, tomorrow
+      - type: match
+        pairs:
+          - tl: hipon
+            en: shrimp
+          - tl: agos
+            en: current
+          - tl: tulog
+            en: asleep
+          - tl: maingat
+            en: careful
+      - audio: ang_hipong_tulog
+        audio_text: Ang hipong tulog ay tinatangay ng agos.
+        hint: Literally "the sleeping shrimp is carried off by the current".
+        type: choice
+        prompt: "'Ang hipong tulog ay tinatangay ng agos' means..."
+        answer: The inattentive person gets swept aside
+        distractors:
+          - Shrimp sleep in the current
+          - Rivers are dangerous at night
+          - Sleep is healthy
+      - type: choice
+        prompt: A colleague misses a deadline they were warned about. Which fits?
+        answer: Ang hipong tulog ay tinatangay ng agos.
+        distractors:
+          - Nasa Diyos ang awa.
+          - Ang kahoy na liko, hutukin mo.
+          - Habang may buhay, may pag-asa.
+      - type: fill_blank
+        sentence: Ang taong nagigipit, sa ___ kumakapit.
+        translation: A desperate person clings even to a blade.
+        answer: patalim
+        options:
+          - patalim
+          - papel
+          - palad
+      - audio: ang_hipong_tulog
+        type: listen
+        answer_tl: Ang hipong tulog ay tinatangay ng agos
+        extra_words:
+          - hipon, maingat, pagkakataon
+      - type: translate
+        prompt_en: Be careful, opportunity does not wait.
+        answer_tl: Mag-ingat ka, hindi naghihintay ang pagkakataon.
+        extra_words:
+          - pabaya, palagi, wala
+      - audio: ang_hipong_tulog
+        type: fill_blank
+        sentence: Ang hipong tulog ay tinatangay ng ___.
+        translation: The sleeping shrimp is carried off by the current.
+        answer: agos
+        options:
+          - agos
+          - apoy
+          - araw
+  - id: salawikain-3-review-02
+    title: Raising children - Guided recall
+    xp: 10
+    exercises:
+      - audio: ang_kahoy_na_liko_ay_hutukin_habang_malambot
+        type: fill_blank
+        sentence: Ang kahoy na ___ ay hutukin habang malambot.
+        translation: The crooked wood should be bent while it is still soft.
+        answer: liko
+        options:
+          - liko
+          - tuwid
+          - mahal
+      - audio: hutukin_ang_kahoy_habang_malambot
+        type: translate
+        prompt_tl: Hutukin ang kahoy habang malambot, mahirap na kapag matigas na.
+        answer_en: Bend the wood while it is soft, it is hard once it has hardened.
+        accept:
+          - Shape the wood while soft, it is difficult when it is already hard
+        extra_words:
+          - easy, cheap, sang, tomorrow
+      - audio: ang_kahoy_na_liko
+        audio_text: Ang kahoy na liko, hutukin habang malambot.
+        hint: Literally "the crooked wood, bend it while it is soft".
+        type: choice
+        prompt: "'Ang kahoy na liko, hutukin habang malambot' teaches..."
+        answer: Correct a child while they are still young
+        distractors:
+          - Cut down crooked trees
+          - Wood is cheaper when soft
+          - Never bend anything
+      - type: match
+        pairs:
+          - tl: kahoy
+            en: wood, tree
+          - tl: liko
+            en: crooked
+          - tl: hutukin
+            en: to bend into shape
+          - tl: murang edad
+            en: young age
+      - type: choice
+        prompt: A parent quotes 'Ang kahoy na liko' about a teenager. What is implied?
+        answer: Na dapat sana ay mas maaga ang pagtutuwid
+        distractors:
+          - Na huli na ang lahat
+          - Na mabuti ang bata
+          - Na kailangan ng bagong bahay
+      - hint: The Filipino "like father, like son".
+        type: fill_blank
+        sentence: Kung ano ang puno, siya rin ang ___.
+        translation: Whatever the tree is, so is the fruit.
+        answer: bunga
+        options:
+          - bunga
+          - dahon
+          - ugat
+      - audio: ang_kahoy_na_liko
+        type: listen
+        answer_tl: Ang kahoy na liko, hutukin habang malambot
+        accept:
+          - Ang kahoy na liko hutukin habang malambot
+        extra_words:
+          - tahanan, disiplina, bata
+      - type: translate
+        prompt_en: Discipline begins at home, not at school.
+        answer_tl: Nagsisimula ang disiplina sa tahanan, hindi sa paaralan.
+        extra_words:
+          - nagtatapos, palengke, wala
+  - id: salawikain-4-review-02
+    title: Words and honour - Guided recall
+    xp: 10
+    exercises:
+      - audio: sa_taong_may_dangal
+        type: translate
+        prompt_tl: Sa taong may dangal, ang pangako ay parang kasulatan.
+        answer_en: To a person of honour, a promise is like a written deed.
+        accept:
+          - For an honourable person, a promise is as binding as a document
+        extra_words:
+          - cheap, forgotten, sang, tomorrow
+      - audio: ang_salita_ay_parang_itlog_kapag_nabitawan_ay
+        type: fill_blank
+        sentence: Ang salita ay parang itlog, kapag nabitawan ay ___.
+        translation: A word is like an egg, once dropped it is broken.
+        answer: basag
+        options:
+          - basag
+          - buo
+          - bago
+      - type: translate
+        prompt_en: Think first, because a spoken word cannot be recalled.
+        answer_tl: Mag-isip ka muna, dahil hindi na mababawi ang nasabi na.
+        extra_words:
+          - pagkatapos, kanin, hindi ba
+      - type: match
+        pairs:
+          - tl: itlog
+            en: egg
+          - tl: nabitawan
+            en: let go of
+          - tl: basag
+            en: broken, cracked
+          - tl: pangako
+            en: promise
+      - audio: ang_salita_ay_parang_itlog_kapag_nabitawan_ay
+        audio_text: Ang salita ay parang itlog, kapag nabitawan ay basag.
+        hint: Literally "a word is like an egg — dropped, it breaks".
+        type: choice
+        prompt: "'Ang salita ay parang itlog, kapag nabitawan ay basag' means..."
+        answer: A word once released cannot be taken back
+        distractors:
+          - Eggs are expensive
+          - Cook before you speak
+          - Words are worthless
+      - hint: Literally "your mouth is your enemy".
+        type: choice
+        prompt: Which proverb warns about gossip rather than promises?
+        answer: Ang bibig mo ang kaaway mo.
+        distractors:
+          - Ang salita ay parang itlog.
+          - Kung may tiyaga, may nilaga.
+          - Nasa Diyos ang awa.
+      - type: fill_blank
+        sentence: Huwag kang mangako kung alam mong hindi mo ___.
+        translation: Don't promise if you know you cannot keep it.
+        answer: matutupad
+        options:
+          - matutupad
+          - makakain
+          - mabibili
+      - audio: ang_salita_ay_parang_itlog
+        type: listen
+        answer_tl: Ang salita ay parang itlog
+        extra_words:
+          - basag, pangako, dangal
+  - id: salawikain-5-review-02
+    title: Community and gratitude - Guided recall
+    xp: 10
+    exercises:
+      - audio: malaki_ang_utang_na_loob_ko
+        type: listen
+        answer_tl: Malaki ang utang na loob ko
+        extra_words:
+          - bayanihan, kapwa, damayan
+      - type: translate
+        prompt_en: Treat your fellow human as you treat yourself.
+        answer_tl: Ituring mo ang iyong kapwa gaya ng pagturing mo sa sarili mo.
+        extra_words:
+          - kaaway, bahay, hindi
+      - type: fill_blank
+        sentence: Ang ___ ang tunay na yaman ng isang baryo.
+        translation: Communal help is the true wealth of a village.
+        answer: bayanihan
+        options:
+          - bayanihan
+          - bayaran
+          - bakuran
+      - audio: malaki_ang_utang_na_loob_ko_sa_mga
+        type: translate
+        prompt_tl: Malaki ang utang na loob ko sa mga kapitbahay naming tumulong.
+        answer_en: I owe a great debt of gratitude to our neighbours who helped.
+        accept:
+          - I am deeply indebted to the neighbours who helped us
+        extra_words:
+          - ignored, cheap, sang, tomorrow
+      - audio: ang_hindi_marunong_lumingon
+        audio_text: Ang hindi marunong lumingon sa pinanggalingan ay hindi makararating sa paroroonan.
+        hint: Literally "one who cannot look back at his origin will not reach his destination".
+        type: choice
+        prompt: "'Ang hindi marunong lumingon sa pinanggalingan...' finishes with..."
+        answer: ...ay hindi makararating sa paroroonan
+        distractors:
+          - ...ay mabilis maglakad
+          - ...ay laging masaya
+          - ...ay may maraming pera
+      - type: match
+        pairs:
+          - tl: bayanihan
+            en: communal help
+          - tl: utang na loob
+            en: debt of gratitude
+          - tl: kapwa
+            en: fellow human being
+          - tl: damayan
+            en: mutual support
+      - type: choice
+        prompt: Why is 'utang na loob' hard to translate as simply 'debt'?
+        answer: It is a lasting moral bond, not a sum to repay
+        distractors:
+          - It means a bank loan
+          - It is only used in proverbs
+          - It has no plural
+      - type: fill_blank
+        sentence: Sa oras ng ___, nagkakaisa ang buong barangay.
+        translation: In times of calamity, the whole barangay unites.
+        answer: sakuna
+        options:
+          - sakuna
+          - salamin
+          - sapatos
+  - id: salawikain-6-review-02
+    title: Quoting well - Guided recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: May ___ tayong Pilipino tungkol sa pasensya.
+        translation: We Filipinos have a saying about patience.
+        answer: kasabihan
+        options:
+          - kasabihan
+          - kaklase
+          - kalabasa
+      - audio: gaya_nga_ng_sabi_ng_matatanda
+        type: listen
+        answer_tl: Gaya nga ng sabi ng matatanda
+        extra_words:
+          - kasabihan, salawikain, tiyaga
+      - audio: sa_madaling_salita_ang_tiyaga
+        type: translate
+        prompt_tl: Sa madaling salita, ang tiyaga ang susi sa lahat ng ito.
+        answer_en: In short, perseverance is the key to all of this.
+        accept:
+          - Simply put, perseverance is the key to all this
+        extra_words:
+          - money, cheap, sang, tomorrow
+      - type: fill_blank
+        sentence: Kaya nga ___ ng lola ko, huwag magmadali sa buhay.
+        translation: That is why my grandmother says not to rush through life.
+        answer: sinasabi
+        options:
+          - sinasabi
+          - kinakain
+          - binibili
+      - type: translate
+        prompt_en: We have a Filipino saying that fits this exactly.
+        answer_tl: May kasabihan tayong Pilipino na akmang-akma rito.
+        extra_words:
+          - malayo, wala, bukas
+        grading:
+          hyphens: true
+      - type: match
+        pairs:
+          - tl: kasabihan
+            en: saying
+          - tl: may kasabihan tayo
+            en: we have a saying
+          - tl: kaya nga sinasabi
+            en: that is why they say
+          - tl: sa madaling salita
+            en: in short
+      - audio: gaya_nga_ng_sabi_ng_matatanda
+        audio_text: Gaya nga ng sabi ng matatanda...
+        type: choice
+        prompt: "'Gaya nga ng sabi ng matatanda' is used to..."
+        answer: Introduce the proverb you are about to quote
+        distractors:
+          - End a conversation
+          - Apologise
+          - Ask a question
+      - hint: Proverbs console from a distance; up close they can sound dismissive.
+        type: choice
+        prompt: When does a salawikain land badly?
+        answer: Sa gitna ng sariwang dalamhati ng kausap
+        distractors:
+          - Sa isang talumpati
+          - Sa isang klase
+          - Sa isang payo sa bagong empleyado
+  - id: salawikain-1-review-02
+    title: Effort and reward - Guided recall
+    xp: 10
+    exercises:
+      - audio: nasa_diyos_ang_awa
+        audio_text: Nasa Diyos ang awa, nasa tao ang gawa.
+        hint: Literally "the mercy is with God, the deed is with man".
+        type: choice
+        prompt: "'Nasa Diyos ang awa, nasa tao ang gawa' teaches..."
+        answer: God gives mercy, but the doing is ours
+        distractors:
+          - Prayer replaces work
+          - Work is useless
+          - Mercy is earned by paying
+      - type: match
+        pairs:
+          - tl: sipag
+            en: diligence
+          - tl: tiyaga
+            en: perseverance
+          - tl: pagod
+            en: fatigue
+          - tl: gantimpala
+            en: reward
+      - type: choice
+        prompt: Which proverb would you quote to a discouraged apprentice?
+        answer: Kung may tiyaga, may nilaga.
+        distractors:
+          - Ang hipong tulog ay tinatangay ng agos.
+          - Ang kahoy na liko, hutukin mo.
+          - Aanhin pa ang damo?
+      - hint: An old proverb about persistence; today it is quoted mostly in jest.
+        type: fill_blank
+        sentence: Walang matimtimang birhen sa matiyagang ___.
+        translation: No maiden holds out against a persistent suitor.
+        answer: manalangin
+        options:
+          - manalangin
+          - matulog
+          - magalit
+      - audio: nasa_diyos_ang_awa
+        type: listen
+        answer_tl: Nasa Diyos ang awa, nasa tao ang gawa
+        accept:
+          - Nasa Diyos ang awa nasa tao ang gawa
+        extra_words:
+          - sipag, tiyaga, gantimpala
+      - type: translate
+        prompt_en: Diligence is the beginning of every fortune.
+        answer_tl: Ang sipag ang simula ng bawat kapalaran.
+        extra_words:
+          - katamaran, wakas, hindi
+      - audio: nasa_diyos_ang_awa
+        type: fill_blank
+        sentence: Nasa Diyos ang awa, nasa tao ang ___.
+        translation: Mercy is with God, the deed is with man.
+        answer: gawa
+        options:
+          - gawa
+          - tulog
+          - gutom
+      - audio: nasa_diyos_ang_awa_ngunit_tayo
+        type: translate
+        prompt_tl: Nasa Diyos ang awa, ngunit tayo ang kailangang kumilos.
+        answer_en: Mercy is with God, but we are the ones who must act.
+        accept:
+          - The mercy belongs to God, but we have to act
+        extra_words:
+          - sleep, cheap, sang, tomorrow

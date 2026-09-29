@@ -1,0 +1,441 @@
+# Generated from 612-complaining-politely.yaml. Review pass 9 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: complaining-politely-review-09
+title: Complaining politely - Review 9
+section: fluency
+description: "Review complaining politely. Recommended interval: at the mastery checkpoint."
+tip: Answer from memory before using choices or hints. This mastery check pass changes the exercise order
+  between reviews.
+lessons:
+  - id: complaining-politely-2-review-09
+    title: Sa may-ari ng bahay - Mastery check
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: The aircon has been broken since Monday, could someone look at it?
+        answer_tl: Sira po ang aircon mula pa noong Lunes, pwede po bang may tumingin?
+        extra_words:
+          - maayos
+          - bukas
+          - malayo
+      - type: fill_blank
+        sentence: ___ po ang gripo sa kusina mula kagabi.
+        translation: The kitchen faucet has been leaking since last night.
+        answer: Tumutulo
+        options:
+          - Tumutulo
+          - Tumatawa
+          - Tumatakbo
+      - audio: kailan_po_kaya_pwedeng_dumating_ang_tagakumpuni
+        type: translate
+        prompt_tl: Kailan po kaya pwedeng dumating ang tagakumpuni, para makapaghanda ako?
+        answer_en: When might the repairman come, so I can be ready?
+        accept:
+          - When could the repair person come, so I can prepare?
+        extra_words:
+          - never
+          - cheaper
+          - angrily
+      - audio: sira_po_ang_aircon_mula_noong_lunes
+        type: listen
+        answer_tl: Sira po ang aircon mula noong Lunes
+        extra_words:
+          - tumutulo
+          - gripo
+      - audio: pwede_po_bang_ipatingin
+        audio_text: Pwede po bang ipatingin?
+        type: choice
+        prompt: "'Pwede po bang ipatingin' asks the landlord to..."
+        answer: arrange for someone to inspect it
+        distractors:
+          - look at it personally right now
+          - lower the rent
+          - end the lease
+      - audio: kailan_po_kaya_pwede_ang_tagakumpuni
+        type: fill_blank
+        sentence: ___ po kaya pwede ang tagakumpuni, Sabado o Linggo?
+        translation: When might the repairman be available, Saturday or Sunday?
+        answer: Kailan
+        options:
+          - Kailan
+          - Sino
+          - Bakit
+      - audio: tumutulo_po_ang_gripo_sa_banyo
+        audio_text: Magandang umaga po, tumutulo po ang gripo sa banyo — pwede po bang ipatingin ngayong linggo?
+        type: choice
+        prompt: You're reporting a leak to your landlord. Which message is best?
+        answer: Magandang umaga po, tumutulo po ang gripo sa banyo — pwede po bang ipatingin ngayong linggo?
+        distractors:
+          - Ayusin ninyo na ang gripo.
+          - Sira na naman ang bahay ninyo.
+          - Aalis na lang ako.
+      - type: match
+        pairs:
+          - tl: tumutulo
+            en: leaking
+          - tl: sira ang aircon
+            en: the aircon is broken
+          - tl: ipatingin po sana
+            en: could you have it looked at
+          - tl: kailan po kaya pwede
+            en: when might it be possible
+  - id: complaining-politely-1-review-09
+    title: May problema po - Mastery check
+    xp: 10
+    exercises:
+      - audio: kuya_pasensiya_na_po_may_problema_lang_sa_order
+        audio_text: Kuya, pasensiya na po — may problema lang po sa order namin.
+        type: choice
+        prompt: Which opening is most likely to get help quickly?
+        answer: Kuya, pasensiya na po — may problema lang po sa order namin.
+        distractors:
+          - Ang bagal ninyo dito.
+          - Bakit ganito ang serbisyo ninyo?
+          - Palitan ninyo ito ngayon din.
+      - audio: mali_po_ang_naibigay_sa_amin
+        type: translate
+        prompt_tl: Mali po ang naibigay sa amin, adobo po ang inorder namin.
+        answer_en: We were given the wrong one, we ordered adobo.
+        accept:
+          - The wrong dish was given to us, we ordered adobo
+        extra_words:
+          - correct
+          - tomorrow
+          - louder
+      - type: fill_blank
+        sentence: Pwede po bang ___ ito, mali po kasi ang size.
+        translation: Could this be exchanged, the size is wrong.
+        answer: ipapalit
+        options:
+          - ipapalit
+          - itapon
+          - ipagbili
+      - type: translate
+        prompt_en: Sorry for the trouble, but our order hasn't arrived yet.
+        answer_tl: Pasensiya na po sa abala, pero hindi pa po dumarating ang order namin.
+        extra_words:
+          - salamat
+          - mabilis
+          - malayo
+      - audio: may_problema_lang_po_sa_order_namin
+        type: listen
+        answer_tl: May problema lang po sa order namin
+        extra_words:
+          - abala
+          - ipapalit
+      - audio: mali_po_ang_naibigay
+        audio_text: Mali po ang naibigay.
+        type: choice
+        prompt: Why say 'Mali po ang naibigay' rather than 'Nagkamali kayo'?
+        answer: it names the fact without assigning blame to the person
+        distractors:
+          - it is grammatically required
+          - it makes the complaint stronger
+          - it hides what went wrong
+      - audio: may_problema_po_sa_bill_namin
+        type: fill_blank
+        sentence: May ___ po sa bill namin, doble ang isang item.
+        translation: There's a problem with our bill, one item is doubled.
+        answer: problema
+        options:
+          - problema
+          - pasalubong
+          - pangalan
+      - type: match
+        pairs:
+          - tl: may problema po
+            en: there's a problem
+          - tl: mali po ang naibigay
+            en: the wrong one was given
+          - tl: pwede po bang ipapalit
+            en: could it be replaced
+          - tl: pasensiya na sa abala
+            en: sorry for the trouble
+  - id: complaining-politely-6-review-09
+    title: Paghingi ng solusyon - Mastery check
+    xp: 10
+    exercises:
+      - audio: sabihin_ang_solusyong_gusto
+        audio_text: Sabihin ang solusyong gusto.
+        type: choice
+        prompt: Why name the remedy you want in a complaint?
+        answer: it gives staff a concrete action instead of an argument
+        distractors:
+          - it makes the complaint longer
+          - it hides the problem
+          - it is required for a receipt
+      - audio: kailan_po_ito_matatapos
+        type: fill_blank
+        sentence: ___ po ito matatapos, para maiplano ko ang susunod ko?
+        translation: When will this be resolved, so I can plan my next step?
+        answer: Kailan
+        options:
+          - Kailan
+          - Sino
+          - Ano
+      - audio: hindi_po_gumagana_ang_unit_gusto_kong_mapalitan
+        audio_text: Hindi po gumagana ang unit — gusto ko po sanang mapalitan o ma-refund.
+        type: choice
+        prompt: Which complaint clearly states the fix you want?
+        answer: Hindi po gumagana ang unit — gusto ko po sanang mapalitan o ma-refund.
+        distractors:
+          - Sobrang pangit po ng produkto ninyo.
+          - Nabili ko po ito noong Martes.
+          - Wala po akong resibo.
+      - type: match
+        pairs:
+          - tl: gusto ko sanang mapalitan
+            en: I'd like it replaced
+          - tl: pwede po bang ma-refund
+            en: could it be refunded
+          - tl: nandito po ang resibo
+            en: here's the receipt
+          - tl: kailan po ito matatapos
+            en: when will this be resolved
+      - audio: nandito_po_ang_resibo_at_ang_larawan_ng_sira
+        type: translate
+        prompt_tl: Nandito po ang resibo at ang larawan ng sira, ipapadala ko rin sa email.
+        answer_en: Here's the receipt and a photo of the damage, I'll send them by email too.
+        accept:
+          - Here is the receipt and a picture of the damage, I'll email them as well
+        extra_words:
+          - nothing
+          - tomorrow
+          - refuse
+      - type: fill_blank
+        sentence: Gusto ko po sanang ___ ang unit, isang linggo pa lang ito.
+        translation: I'd like the unit replaced, it's only a week old.
+        answer: mapalitan
+        options:
+          - mapalitan
+          - matulog
+          - matapon
+      - type: translate
+        prompt_en: When will this be resolved, so I know what to expect?
+        answer_tl: Kailan po ito matatapos, para alam ko ang aasahan?
+        extra_words:
+          - bukas
+          - mabagal
+          - hindi
+      - audio: nandito_po_ang_resibo
+        type: listen
+        answer_tl: Nandito po ang resibo
+        extra_words:
+          - mapalitan
+          - refund
+  - id: complaining-politely-5-review-09
+    title: Reklamo sa serbisyo - Mastery check
+    xp: 10
+    exercises:
+      - audio: pwede_po_bang_pabilisan
+        type: listen
+        answer_tl: Pwede po bang pabilisan
+        extra_words:
+          - naghihintay
+          - inorder
+      - audio: salamat_po_sa_pang_unawa
+        audio_text: Salamat po sa pang-unawa.
+        type: choice
+        prompt: Ending a complaint with 'salamat po sa pang-unawa' does what?
+        answer: leaves the staff feeling respected rather than attacked
+        distractors:
+          - withdraws the complaint
+          - demands a refund
+          - asks for a manager
+      - audio: hindi_po_ito_ang_inorder_namin_chicken_po
+        type: fill_blank
+        sentence: Hindi po ito ang ___ namin, chicken po ang hiningi ko.
+        translation: This isn't what we ordered, I asked for chicken.
+        answer: inorder
+        options:
+          - inorder
+          - ininom
+          - itinapon
+      - type: match
+        pairs:
+          - tl: matagal po kaming naghihintay
+            en: we've been waiting a long time
+          - tl: hindi po ito ang inorder namin
+            en: this isn't what we ordered
+          - tl: pwede po bang pabilisan
+            en: could you please hurry it a bit
+          - tl: salamat po sa pang-unawa
+            en: thank you for understanding
+      - audio: mahigit_isang_oras_na_po_kami_naghihintay
+        audio_text: Kuya, mahigit isang oras na po kami naghihintay — pwede po bang pabilisan?
+        type: choice
+        prompt: Which complaint about slow service is firm but not rude?
+        answer: Kuya, mahigit isang oras na po kami naghihintay — pwede po bang pabilisan?
+        distractors:
+          - Ang bagal ninyo talaga.
+          - Kanina pa kami dito, gising kayo?
+          - Wala na akong tiwala sa restaurant na ito.
+      - audio: hindi_po_ito_ang_inorder_namin
+        type: translate
+        prompt_tl: Hindi po ito ang inorder namin, pero pwede na rin kung mabilis lang.
+        answer_en: This isn't what we ordered, but it'll do if it comes quickly.
+        accept:
+          - This isn't our order, but we'll take it if it's fast
+        extra_words:
+          - never
+          - slower
+          - cheaper
+      - type: fill_blank
+        sentence: Matagal na po kaming ___, mahigit isang oras na.
+        translation: We've been waiting a long time, more than an hour now.
+        answer: naghihintay
+        options:
+          - naghihintay
+          - natutulog
+          - naglalakad
+      - type: translate
+        prompt_en: Thank you for understanding, we know it's busy tonight.
+        answer_tl: Salamat po sa pang-unawa, alam po naming maraming tao ngayong gabi.
+        extra_words:
+          - galit
+          - bukas
+          - malayo
+  - id: complaining-politely-4-review-09
+    title: Reklamo sa katrabaho - Mastery check
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: How can I help so we don't get squeezed again next week?
+        answer_tl: Paano kita matutulungan para hindi tayo maipit ulit sa susunod na linggo?
+        extra_words:
+          - wala
+          - mabilis
+          - kahapon
+      - audio: napansin_ko_lang_na_naiipit_tayo
+        type: listen
+        answer_tl: Napansin ko lang na naiipit tayo
+        extra_words:
+          - nangyayari
+          - matutulungan
+      - audio: napansin_ko_lang
+        audio_text: Napansin ko lang.
+        type: choice
+        prompt: Why open with 'napansin ko lang' instead of 'lagi kang late'?
+        answer: it reports an observation instead of labelling the person
+        distractors:
+          - it hides the problem entirely
+          - it is more formal Tagalog
+          - it moves the deadline
+      - audio: paano_kita_matutulungan_para_gumaan_ang_trabaho
+        type: fill_blank
+        sentence: Paano kita ___ para gumaan ang trabaho mo?
+        translation: How can I help you so your work gets lighter?
+        answer: matutulungan
+        options:
+          - matutulungan
+          - makakalimutan
+          - maiiwasan
+      - audio: pwede_tayong_mag_usap_sandali_napansin_ko_lang
+        audio_text: Pwede tayong mag-usap sandali? Napansin ko lang na medyo naiipit tayo sa timeline.
+        type: choice
+        prompt: A colleague keeps missing deadlines. Which approach is best first?
+        answer: Pwede tayong mag-usap sandali? Napansin ko lang na medyo naiipit tayo sa timeline.
+        distractors:
+          - Lagi kang late, ano ba?
+          - Isusumbong kita sa boss.
+          - Wala akong tiwala sa iyo.
+      - type: match
+        pairs:
+          - tl: napansin ko lang
+            en: I just noticed
+          - tl: naiipit tayo
+            en: we're getting squeezed
+          - tl: may nangyayari ba
+            en: is something going on
+          - tl: paano kita matutulungan
+            en: how can I help you
+      - audio: may_nangyayari_ba_sa_iyo
+        type: translate
+        prompt_tl: May nangyayari ba sa iyo? Baka may maitutulong ako kahit paano.
+        answer_en: Is something going on with you? Maybe I can help somehow.
+        accept:
+          - Is anything the matter? Perhaps I can help in some way
+        extra_words:
+          - nothing
+          - louder
+          - tomorrow
+      - type: fill_blank
+        sentence: ___ ko lang na paulit-ulit na tayong nahuhuli sa deadline.
+        translation: I just noticed that we keep falling behind on the deadline.
+        answer: Napansin
+        options:
+          - Napansin
+          - Nakalimutan
+          - Naitapon
+  - id: complaining-politely-3-review-09
+    title: Paglala ng usapan - Mastery check
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Hindi pa po ___ ang problema mula noong isang linggo.
+        translation: The problem still hasn't been fixed since last week.
+        answer: naaayos
+        options:
+          - naaayos
+          - nakakain
+          - natutulog
+      - type: translate
+        prompt_en: May I speak with the supervisor, please?
+        answer_tl: Pwede po bang makausap ang supervisor?
+        extra_words:
+          - hindi
+          - bukas
+          - malayo
+      - audio: hindi_pa_po_naaayos_hanggang_ngayon
+        type: listen
+        answer_tl: Hindi pa po naaayos hanggang ngayon
+        extra_words:
+          - supervisor
+          - tumatawag
+      - audio: hindi_po_ako_nagagalit
+        audio_text: Hindi po ako nagagalit.
+        type: choice
+        prompt: Adding 'hindi po ako nagagalit' to a complaint does what?
+        answer: keeps the staff from becoming defensive
+        distractors:
+          - makes the complaint less credible
+          - cancels the complaint
+          - asks for a refund
+      - audio: pangatlong_beses_ko_na_po_itong_isinusumbong
+        type: fill_blank
+        sentence: ___ beses ko na po itong isinusumbong, wala pa ring sagot.
+        translation: This is the third time I've reported this, still no answer.
+        answer: Pangatlong
+        options:
+          - Pangatlong
+          - Unang
+          - Huling
+      - type: match
+        pairs:
+          - tl: pangatlong beses ko na pong tumatawag
+            en: this is my third call
+          - tl: pwede po bang makausap ang supervisor
+            en: may I speak with the supervisor
+          - tl: hindi pa po naaayos
+            en: it still hasn't been fixed
+          - tl: gusto ko lang pong malaman
+            en: I'd just like to know
+      - audio: pangatlong_beses_ko_na_po_itong_tinatawagan
+        audio_text: Pangatlong beses ko na po itong tinatawagan — pwede po bang makausap ang supervisor?
+        type: choice
+        prompt: Which escalation stays polite while showing you mean it?
+        answer: Pangatlong beses ko na po itong tinatawagan — pwede po bang makausap ang supervisor?
+        distractors:
+          - Wala kayong silbi.
+          - Isusumbong ko kayo.
+          - Ayoko nang makipag-usap sa inyo.
+      - audio: gusto_ko_lang_pong_malaman_kung_kailan_maaayos
+        type: translate
+        prompt_tl: Gusto ko lang pong malaman kung kailan ito maaayos, hindi po ako nagagalit.
+        answer_en: I'd just like to know when this will be fixed, I'm not angry.
+        accept:
+          - I only want to know when this gets fixed, I'm not upset
+        extra_words:
+          - never
+          - louder
+          - cheaper

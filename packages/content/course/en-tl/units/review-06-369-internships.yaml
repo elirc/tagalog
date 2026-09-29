@@ -1,0 +1,413 @@
+# Generated from 369-internships.yaml. Review pass 6 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: internships-review-06
+title: Internships - Review 6
+section: people-and-work
+description: "Review internships. Recommended interval: one month later."
+tip: Answer from memory before using choices or hints. This durable recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: internships-6-review-06
+    title: The last day - Durable recall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: sertipiko
+            en: certificate
+          - tl: ebalwasyon
+            en: evaluation
+          - tl: karanasan
+            en: experience
+          - tl: magpasalamat
+            en: to give thanks
+      - type: translate
+        prompt_tl: Natapos ko na ang kailangan kong oras.
+        answer_en: I've completed my required hours.
+        extra_words:
+          - started
+          - task
+          - tomorrow
+      - audio: salamat_po_sa_lahat_ng_natutunan_ko
+        audio_text: Salamat po sa lahat ng natutunan ko.
+        type: choice
+        prompt: "Supervisor: 'Huling araw mo na ngayon, ano?' Best reply..."
+        answer: Opo, salamat po sa lahat ng natutunan ko dito
+        distractors:
+          - Hindi po ako OJT
+          - Bukas po ang unang araw ko
+          - Wala po akong oras
+      - type: translate
+        prompt_tl: Sana magkita-kita pa tayo ulit balang-araw.
+        answer_en: I hope we see each other again someday.
+        extra_words:
+          - never
+          - office
+          - hours
+      - audio: may_pagkakataon_po_kaya_akong_makabalik
+        audio_text: May pagkakataon po kaya akong makabalik?
+        type: choice
+        prompt: Which asks about a possible job offer politely?
+        answer: May pagkakataon po kaya akong makabalik dito pagkatapos kong magtapos?
+        distractors:
+          - Bigyan po ninyo ako ng trabaho ngayon
+          - Ayaw ko na po dito
+          - Bakit po ako umalis
+      - type: translate
+        prompt_en: This experience helped me a lot.
+        answer_tl: Malaki ang naitulong ng karanasang ito sa akin.
+        extra_words:
+          - maliit
+          - sertipiko
+          - bukas
+      - audio: natapos_ko_na_ang_oras_ko
+        type: listen
+        answer_tl: Natapos ko na ang oras ko
+        extra_words:
+          - kulang
+          - bukas
+      - type: fill_blank
+        sentence: Kailangan ko po ng ___ para sa paaralan.
+        translation: I need a certificate for the school.
+        answer: sertipiko
+        options:
+          - sertipiko
+          - ebalwasyon
+          - karanasan
+  - id: internships-1-review-06
+    title: Applying - Durable recall
+    xp: 10
+    exercises:
+      - audio: nag_apply_ako_sa_kompanya
+        type: listen
+        answer_tl: Nag-apply ako sa kompanya
+        extra_words:
+          - paaralan
+          - bukas
+      - type: fill_blank
+        sentence: Ipinadala ko na ang ___ ko sa email.
+        translation: I already sent my resume by email.
+        answer: resume
+        options:
+          - resume
+          - kompanya
+          - oras
+      - type: translate
+        prompt_tl: Nag-apply ako sa tatlong kompanya.
+        answer_en: I applied to three companies.
+        extra_words:
+          - two
+          - schools
+          - tomorrow
+      - audio: kompanya
+        audio_text: Kompanya.
+        type: choice
+        prompt: "'Kompanya' means..."
+        answer: Company
+        distractors:
+          - Companion
+          - Campus
+          - Committee
+      - audio: nag_ojt_ako
+        audio_text: Nag-OJT ako.
+        type: choice
+        prompt: "'Nag-OJT ako' means..."
+        answer: I did an internship
+        distractors:
+          - I taught a class
+          - I resigned
+          - I graduated
+      - type: match
+        pairs:
+          - tl: praktikum
+            en: internship
+          - tl: kompanya
+            en: company
+          - tl: resume
+            en: resume
+          - tl: tanggapin
+            en: to accept
+      - type: translate
+        prompt_en: I need five hundred hours.
+        answer_tl: Limang daang oras ang kailangan ko.
+        extra_words:
+          - tatlong
+          - kompanya
+          - sila
+      - audio: tinanggap_ako_sa_praktikum
+        audio_text: Tinanggap ako sa praktikum.
+        type: choice
+        prompt: "'Tinanggap ako sa praktikum' means..."
+        answer: I was accepted for the internship
+        distractors:
+          - I was rejected
+          - I finished my internship
+          - I applied for the internship
+  - id: internships-2-review-06
+    title: First day - Durable recall
+    xp: 10
+    exercises:
+      - audio: alas_otso_ang_pasok_alas_singko_ang_uwi
+        audio_text: Alas-otso ang pasok, alas-singko ang uwi.
+        type: choice
+        prompt: "'Alas-otso ang pasok, alas-singko ang uwi' means..."
+        answer: Work starts at eight and ends at five
+        distractors:
+          - Work starts at five
+          - Lunch is at eight
+          - The office closes at eight
+      - audio: unang_araw_ko_ngayon
+        type: listen
+        answer_tl: Unang araw ko ngayon
+        extra_words:
+          - huling
+          - bukas
+      - type: translate
+        prompt_en: What time do I start?
+        answer_tl: Anong oras po ako magsisimula?
+        extra_words:
+          - saan
+          - matatapos
+          - sila
+      - type: fill_blank
+        sentence: Si Ate Lisa po ang ___ ko.
+        translation: Ate Lisa is my supervisor.
+        answer: supervisor
+        options:
+          - supervisor
+          - katrabaho
+          - guro
+      - type: translate
+        prompt_tl: Nasa ikaapat na palapag ang opisina namin.
+        answer_en: Our office is on the fourth floor.
+        extra_words:
+          - second
+          - company
+          - tomorrow
+      - audio: ako_po_si_mark_ojt_po_ako_dito
+        audio_text: Ako po si Mark, OJT po ako dito.
+        type: choice
+        prompt: How do you introduce yourself on day one?
+        answer: Magandang umaga po, ako po si Mark, OJT po ako dito
+        distractors:
+          - Uwi na po ako
+          - Bayad na po ba ako
+          - Bakit po kayo nandito
+      - type: match
+        pairs:
+          - tl: opisina
+            en: office
+          - tl: supervisor
+            en: supervisor
+          - tl: katrabaho
+            en: co-worker
+          - tl: magpakilala
+            en: to introduce oneself
+      - type: translate
+        prompt_tl: Mabait ang mga katrabaho ko dito.
+        answer_en: My co-workers here are kind.
+        extra_words:
+          - strict
+          - supervisor
+          - tomorrow
+  - id: internships-3-review-06
+    title: Tasks - Durable recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Napakadaming papel na kailangang i-file.
+        answer_en: There are so many papers that need filing.
+        extra_words:
+          - few
+          - encode
+          - tomorrow
+      - audio: puwede_po_bang_ituro_kung_paano
+        audio_text: Puwede po bang ituro kung paano?
+        type: choice
+        prompt: You don't know how to do a task. You say...
+        answer: Pasensiya po, puwede po bang ituro kung paano?
+        distractors:
+          - Ayaw ko po nito
+          - Gawin na lang po ninyo
+          - Tapos na po ako
+      - audio: tatapusin_ko_ito_bago_uwian
+        type: listen
+        answer_tl: Tatapusin ko ito bago uwian
+        extra_words:
+          - bukas
+          - gawain
+      - type: translate
+        prompt_en: I'll finish it before lunch.
+        answer_tl: Tatapusin ko ito bago mananghalian.
+        extra_words:
+          - pagkatapos
+          - gawain
+          - sila
+      - type: fill_blank
+        sentence: Marami pong ___ ang naghihintay sa mesa ko.
+        translation: There are many tasks waiting on my desk.
+        answer: gawain
+        options:
+          - gawain
+          - utos
+          - oras
+      - type: translate
+        prompt_tl: Nag-e-encode ako ng datos buong umaga.
+        answer_en: I encode data all morning.
+        extra_words:
+          - afternoon
+          - file
+          - tomorrow
+      - audio: ano_po_ang_gagawin_ko_ngayon
+        audio_text: Ano po ang gagawin ko ngayon?
+        type: choice
+        prompt: "'Ano po ang gagawin ko ngayon?' asks..."
+        answer: What should I do now?
+        distractors:
+          - Where do I sit?
+          - When do I leave?
+          - Who is my supervisor?
+      - type: match
+        pairs:
+          - tl: gawain
+            en: task
+          - tl: utos
+            en: instruction
+          - tl: mag-encode
+            en: to encode data
+          - tl: mag-file
+            en: to file documents
+  - id: internships-4-review-06
+    title: Feedback - Durable recall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: puna
+            en: feedback
+          - tl: mali
+            en: mistake
+          - tl: itama
+            en: to correct
+          - tl: purihin
+            en: to praise
+      - type: translate
+        prompt_tl: Marami akong natutunan sa mga pagkakamali ko.
+        answer_en: I learned a lot from my mistakes.
+        extra_words:
+          - little
+          - praise
+          - office
+      - audio: naiintindihan_ko_po_aayusin_ko_agad
+        audio_text: Naiintindihan ko po, aayusin ko agad.
+        type: choice
+        prompt: Which accepts criticism well?
+        answer: Naiintindihan ko po, aayusin ko agad
+        distractors:
+          - Hindi po ako mali kailanman
+          - Kayo po ang mali
+          - Wala po akong ginawa
+      - audio: salamat_po_sa_puna_ninyo
+        type: listen
+        answer_tl: Salamat po sa puna ninyo
+        extra_words:
+          - pasensiya
+          - bukas
+      - type: translate
+        prompt_en: Thank you for the feedback.
+        answer_tl: Salamat po sa puna ninyo.
+        extra_words:
+          - pasensiya
+          - gawain
+          - sila
+      - type: fill_blank
+        sentence: ___ ako ng supervisor ko sa ulat ko.
+        translation: My supervisor praised me for my report.
+        answer: Pinuri
+        options:
+          - Pinuri
+          - Pinagalitan
+          - Pinauwi
+      - type: translate
+        prompt_tl: Itinama ko agad ang mali ko.
+        answer_en: I corrected my mistake right away.
+        extra_words:
+          - hid
+          - later
+          - task
+      - audio: may_puna_ang_supervisor_ko
+        audio_text: May puna ang supervisor ko.
+        type: choice
+        prompt: "'May puna ang supervisor ko' means..."
+        answer: My supervisor has feedback
+        distractors:
+          - My supervisor is absent
+          - My supervisor is new
+          - My supervisor resigned
+  - id: internships-5-review-06
+    title: Mixed practice - Durable recall
+    xp: 10
+    exercises:
+      - audio: mag_o_overtime_ako_mamaya
+        audio_text: Mag-o-overtime ako mamaya.
+        type: choice
+        prompt: "'Mag-o-overtime ako mamaya' means..."
+        answer: I'll work overtime later
+        distractors:
+          - I'll go home early
+          - I'll take a break
+          - I'll be absent
+      - type: match
+        pairs:
+          - tl: pasok
+            en: attendance
+          - tl: overtime
+            en: overtime
+          - tl: pahinga
+            en: break
+          - tl: uwian
+            en: going-home time
+      - type: translate
+        prompt_tl: Hindi ako nakapasok kahapon dahil may lagnat ako.
+        answer_en: I couldn't come to work yesterday because I had a fever.
+        extra_words:
+          - tomorrow
+          - task
+          - praise
+      - audio: maaga_siyang_pumapasok
+        audio_text: Maaga siyang pumapasok.
+        type: choice
+        prompt: Which describes a good intern honestly?
+        answer: Maaga siyang pumapasok at tinatapos ang lahat ng gawain
+        distractors:
+          - Lagi siyang wala
+          - Wala siyang ginagawa
+          - Ayaw niyang matuto
+      - audio: kulang_pa_ang_oras_ko
+        type: listen
+        answer_tl: Kulang pa ang oras ko
+        extra_words:
+          - sapat
+          - bukas
+      - type: translate
+        prompt_en: I have two hundred hours left.
+        answer_tl: Dalawang daang oras pa ang kulang ko.
+        extra_words:
+          - sobra
+          - uwian
+          - sila
+      - type: fill_blank
+        sentence: Alas-singko ang ___ namin araw-araw.
+        translation: Our going-home time is five every day.
+        answer: uwian
+        options:
+          - uwian
+          - pasok
+          - pahinga
+      - type: translate
+        prompt_tl: Isang oras ang pahinga namin sa tanghali.
+        answer_en: Our break at noon is one hour.
+        extra_words:
+          - two
+          - morning
+          - office

@@ -1,0 +1,409 @@
+# Generated from 159-weekend-plans.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: weekend-plans-review-02
+title: Weekend plans - Review 2
+section: everyday
+description: "Review weekend plans. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: weekend-plans-2-review-02
+    title: Making a suggestion - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Do you want to watch a movie on Saturday?
+        answer_tl: Gusto mo bang manood ng sine sa Sabado?
+        extra_words:
+          - Linggo
+          - kumain
+          - ayaw
+      - audio: tara_kain_tayo_sa_labas
+        audio_text: Tara, kain tayo sa labas.
+        type: choice
+        prompt: "'Tara, kain tayo sa labas' means..."
+        answer: Come on, let's eat out
+        distractors:
+          - Let's cook at home
+          - Let's go to work
+          - Let's stay in
+      - type: match
+        pairs:
+          - tl: tara
+            en: let's go
+          - tl: gusto mo ba
+            en: do you want
+          - tl: sige
+            en: alright
+          - tl: game
+            en: I'm in
+      - type: translate
+        prompt_tl: Ikaw ang bahala sa lugar, ako sa oras.
+        answer_en: You decide the place, I'll handle the time.
+        extra_words:
+          - nobody
+          - food
+          - week
+      - audio: tara_lakad_tayo
+        type: listen
+        answer_tl: Tara lakad tayo
+        extra_words:
+          - ayaw
+          - bukas
+      - audio: alas_diyes_tayo_magkita
+        audio_text: Alas-diyes tayo magkita.
+        type: choice
+        prompt: How do you suggest meeting at ten?
+        answer: Alas-diyes tayo magkita
+        distractors:
+          - Alas-diyes na ako natulog
+          - Wala akong oras
+          - Hindi ako pupunta
+      - type: fill_blank
+        sentence: ___, game ako diyan.
+        translation: Alright, I'm in for that.
+        answer: Sige
+        options:
+          - Sige
+          - Ayaw
+          - Hindi
+      - type: translate
+        prompt_tl: Punta tayo sa beach kung maganda ang panahon.
+        answer_en: Let's go to the beach if the weather is good.
+        extra_words:
+          - bad
+          - mountain
+          - tomorrow
+  - id: weekend-plans-3-review-02
+    title: Saying yes or no - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Sorry, I can't make it this Sunday.
+        answer_tl: Pasensiya na, hindi ako makakapunta ngayong Linggo.
+        extra_words:
+          - Sabado
+          - sasama
+          - bukas
+      - type: translate
+        prompt_tl: Sige, sasama ako.
+        answer_en: Alright, I'll come along.
+        extra_words:
+          - sorry
+          - tomorrow
+          - alone
+      - audio: may_lakad_na_ako_sa_sabado
+        audio_text: May lakad na ako sa Sabado.
+        type: choice
+        prompt: "'May lakad na ako sa Sabado' means..."
+        answer: I already have plans on Saturday
+        distractors:
+          - I'm free on Saturday
+          - I walk on Saturdays
+          - I work on Saturday
+      - type: match
+        pairs:
+          - tl: sasama ako
+            en: I'll come
+          - tl: hindi ako makakapunta
+            en: I can't come
+          - tl: may lakad ako
+            en: I have plans
+          - tl: sa susunod na lang
+            en: next time instead
+      - type: translate
+        prompt_tl: Sana sa susunod makasama ako sa inyo.
+        answer_en: I hope I can join you next time.
+        extra_words:
+          - never
+          - today
+          - alone
+      - audio: sige_sasama_ako
+        type: listen
+        answer_tl: Sige sasama ako
+        extra_words:
+          - pasensiya
+          - bukas
+      - audio: sasabihin_ko_sa_iyo_mamaya
+        audio_text: Sasabihin ko sa iyo mamaya.
+        type: choice
+        prompt: How do you say you'll confirm later?
+        answer: Sasabihin ko sa iyo mamaya
+        distractors:
+          - Hindi na ako sasagot
+          - Sabihin mo na lang kay iba
+          - Tapos na ang lahat
+      - type: fill_blank
+        sentence: ___ na lang, may gagawin ako.
+        translation: Next time instead, I have something to do.
+        answer: Sa susunod
+        options:
+          - Sa susunod
+          - Ngayon din
+          - Kahapon
+  - id: weekend-plans-4-review-02
+    title: Where to go - Guided recall
+    xp: 15
+    exercises:
+      - type: fill_blank
+        sentence: Tatlong oras ang biyahe papuntang ___.
+        translation: The trip to the beach takes three hours.
+        answer: dagat
+        options:
+          - dagat
+          - kusina
+          - sine
+      - type: translate
+        prompt_en: Let's have a picnic in the park.
+        answer_tl: Mag-picnic tayo sa parke.
+        extra_words:
+          - dagat
+          - bahay
+          - bukas
+      - type: translate
+        prompt_tl: Malapit lang ang parke, lakarin na lang natin.
+        answer_en: The park is close, let's just walk there.
+        extra_words:
+          - far
+          - drive
+          - tomorrow
+      - audio: mag_hiking_tayo_sa_bundok
+        audio_text: Mag-hiking tayo sa bundok.
+        type: choice
+        prompt: "'Mag-hiking tayo sa bundok' means..."
+        answer: Let's go hiking in the mountains
+        distractors:
+          - Let's swim at the beach
+          - Let's watch a movie
+          - Let's stay home
+      - type: match
+        pairs:
+          - tl: sine
+            en: movies
+          - tl: parke
+            en: park
+          - tl: dagat
+            en: beach
+          - tl: bundok
+            en: mountain
+      - type: translate
+        prompt_tl: Umalis tayo nang maaga para maiwasan ang trapik.
+        answer_en: Let's leave early to avoid the traffic.
+        extra_words:
+          - late
+          - beach
+          - tomorrow
+      - audio: punta_tayo_sa_dagat
+        type: listen
+        answer_tl: Punta tayo sa dagat
+        extra_words:
+          - bundok
+          - parke
+      - type: choice
+        prompt: How do you say it's cheaper to stay in?
+        answer: Mas mura kung sa bahay na lang tayo
+        distractors:
+          - Mas mahal kung sa bahay na lang tayo
+          - Wala tayong pupuntahan kahit kailan
+          - Mas malayo ang bahay kaysa dagat
+  - id: weekend-plans-5-review-02
+    title: Changing plans - Guided recall
+    xp: 15
+    exercises:
+      - audio: pasensiya_na_sa_huling_minutong_pagkansela
+        audio_text: Pasensiya na sa huling minutong pagkansela.
+        type: choice
+        prompt: How do you apologize for cancelling late?
+        answer: Pasensiya na sa huling minutong pagkansela
+        distractors:
+          - Wala akong pakialam sa plano
+          - Ako ang may sabi kaya sundin mo
+          - Bakit ka pa nagplano
+      - type: fill_blank
+        sentence: Kung uulan, ___ na lang tayo sa bahay.
+        translation: If it rains, let's just stay at the house.
+        answer: manatili
+        options:
+          - manatili
+          - umalis
+          - tumakbo
+      - type: translate
+        prompt_en: Are we still pushing through?
+        answer_tl: Tuloy pa ba tayo?
+        extra_words:
+          - kanselado
+          - bukas
+          - saan
+      - type: translate
+        prompt_tl: Ilipat na lang natin sa Linggo.
+        answer_en: Let's just move it to Sunday.
+        extra_words:
+          - cancel
+          - Saturday
+          - tomorrow
+      - type: match
+        pairs:
+          - tl: kanselado
+            en: cancelled
+          - tl: ilipat
+            en: to move
+          - tl: maantala
+            en: to be delayed
+          - tl: tuloy
+            en: pushing through
+      - audio: kanselado_ang_lakad_natin
+        audio_text: Kanselado ang lakad natin.
+        type: choice
+        prompt: "'Kanselado ang lakad natin' means..."
+        answer: Our outing is cancelled
+        distractors:
+          - Our outing is confirmed
+          - We're leaving early
+          - We changed the place
+      - type: translate
+        prompt_tl: Basta may balita ako, sasabihan kita agad.
+        answer_en: As soon as I hear anything, I'll tell you right away.
+        extra_words:
+          - never
+          - later
+          - place
+      - audio: tuloy_pa_ba_tayo
+        type: listen
+        answer_tl: Tuloy pa ba tayo
+        extra_words:
+          - kanselado
+          - bukas
+  - id: weekend-plans-6-review-02
+    title: After the weekend - Guided recall
+    xp: 15
+    exercises:
+      - type: choice
+        prompt: How do you say you'd like to do it again?
+        answer: Ulitin natin sa susunod
+        distractors:
+          - Huwag na nating ulitin
+          - Hindi ko na gustong lumabas
+          - Tapos na ang lahat
+      - audio: masaya_ang_weekend_ko
+        type: listen
+        answer_tl: Masaya ang weekend ko
+        extra_words:
+          - pagod
+          - trabaho
+      - type: match
+        pairs:
+          - tl: masaya
+            en: fun
+          - tl: mabilis
+            en: fast
+          - tl: nakapagpahinga
+            en: got to rest
+          - tl: sana
+            en: hopefully
+      - type: fill_blank
+        sentence: Ang bilis ng ___, gusto ko pa sana ng isang araw.
+        translation: The weekend went so fast, I'd have liked one more day.
+        answer: weekend
+        options:
+          - weekend
+          - trabaho
+          - gabi
+      - type: translate
+        prompt_en: We went to the beach and it was fun.
+        answer_tl: Pumunta kami sa dagat at masaya.
+        extra_words:
+          - bundok
+          - malungkot
+          - bukas
+      - audio: nakapagpahinga_ako_nang_husto
+        audio_text: Nakapagpahinga ako nang husto.
+        type: choice
+        prompt: A friend answers "Nakapagpahinga ako nang husto." He means...
+        answer: He rested a lot
+        distractors:
+          - He worked all weekend
+          - He travelled far
+          - He got sick
+      - type: translate
+        prompt_tl: Kumusta ang weekend mo?
+        answer_en: How was your weekend?
+        extra_words:
+          - where
+          - work
+          - plan
+      - type: translate
+        prompt_tl: Salamat sa pag-aya, ang saya kahapon.
+        answer_en: Thanks for inviting me, yesterday was great.
+        extra_words:
+          - sorry
+          - work
+          - never
+  - id: weekend-plans-1-review-02
+    title: Weekend words - Guided recall
+    xp: 10
+    exercises:
+      - audio: katapusan_ng_linggo
+        audio_text: Katapusan ng linggo.
+        type: choice
+        prompt: "'Katapusan ng linggo' means..."
+        answer: The weekend
+        distractors:
+          - The end of the month
+          - A holiday
+          - Next year
+      - type: match
+        pairs:
+          - tl: katapusan ng linggo
+            en: weekend
+          - tl: Sabado
+            en: Saturday
+          - tl: Linggo
+            en: Sunday
+          - tl: bakasyon
+            en: vacation
+      - type: translate
+        prompt_en: What are your plans this weekend?
+        answer_tl: Ano ang plano mo ngayong katapusan ng linggo?
+        extra_words:
+          - kahapon
+          - trabaho
+          - wala
+      - audio: libre_ako_sa_sabado
+        audio_text: Libre ako sa Sabado.
+        type: choice
+        prompt: "'Libre ako sa Sabado' means..."
+        answer: I'm free on Saturday
+        distractors:
+          - I work on Saturday
+          - Saturday is free of charge
+          - I'm busy Saturday
+      - audio: walang_pasok_bukas
+        type: listen
+        answer_tl: Walang pasok bukas
+        extra_words:
+          - trabaho
+          - Linggo
+      - type: fill_blank
+        sentence: Tuwing ___ ako nagpapahinga.
+        translation: I rest every Sunday.
+        answer: Linggo
+        options:
+          - Linggo
+          - Lunes
+          - Martes
+      - type: translate
+        prompt_tl: Walang pasok bukas.
+        answer_en: There's no work tomorrow.
+        extra_words:
+          - today
+          - school
+          - always
+      - audio: day_off
+        audio_text: Day off.
+        type: choice
+        prompt: "'Day off' in everyday Tagalog is..."
+        answer: Day off
+        distractors:
+          - Trabaho
+          - Pasok
+          - Umaga

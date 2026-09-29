@@ -1,0 +1,325 @@
+# Generated from 011-health-body.yaml. Review pass 6 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: health-body-review-06
+title: Health & body - Review 6
+section: foundations
+description: "Review health & body. Recommended interval: one month later."
+tip: Answer from memory before using choices or hints. This durable recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: health-2-review-06
+    title: It hurts - Durable recall
+    xp: 10
+    exercises:
+      - audio: masakit_ang_katawan_ko
+        audio_text: Masakit ang katawan ko.
+        type: choice
+        prompt: "'Masakit ang katawan ko' means..."
+        answer: My body aches
+        distractors:
+          - My body is strong
+          - I am tired
+          - My head hurts
+      - audio: masakit_ang_ulo_ko
+        type: listen
+        answer_tl: Masakit ang ulo ko
+        extra_words:
+          - tiyan
+          - ngipin
+      - type: fill_blank
+        sentence: ___ ang likod ko.
+        translation: My back hurts.
+        answer: Masakit
+        options:
+          - Masakit
+          - Maganda
+          - Malaki
+      - type: translate
+        prompt_en: My tooth hurts.
+        answer_tl: Masakit ang ngipin ko.
+        extra_words:
+          - tiyan
+          - likod
+          - mata
+      - audio: masakit_ang_tiyan_ko
+        type: translate
+        prompt_tl: Masakit ang tiyan ko.
+        answer_en: My stomach hurts.
+        extra_words:
+          - head
+          - tooth
+          - back
+      - audio: masakit_ang_ulo_ko
+        audio_text: Masakit ang ulo ko.
+        type: choice
+        prompt: "'Masakit ang ulo ko' means..."
+        answer: My head hurts
+        distractors:
+          - My head is big
+          - Where is my head?
+          - My head is beautiful
+      - type: match
+        pairs:
+          - tl: masakit
+            en: it hurts
+          - tl: tiyan
+            en: stomach
+          - tl: ngipin
+            en: tooth
+          - tl: likod
+            en: back
+      - type: fill_blank
+        sentence: Masakit ang ___ niya.
+        translation: Her stomach hurts.
+        answer: tiyan
+        options:
+          - tiyan
+          - ulo
+          - ngipin
+      - type: translate
+        prompt_tl: Masakit ba ang ulo mo?
+        answer_en: Does your head hurt?
+        accept:
+          - Is your head hurting?
+        extra_words:
+          - my
+          - stomach
+          - where
+  - id: health-3-review-06
+    title: Feeling sick - Durable recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: May sipon at ubo ang bunso.
+        answer_en: The youngest has a cold and a cough.
+        accept:
+          - The youngest child has a cold and a cough
+        extra_words:
+          - fever
+          - tired
+          - sick
+      - audio: pagod_ako
+        audio_text: Pagod ako.
+        type: choice
+        prompt: "You feel weak and want to sleep. You say:"
+        answer: Pagod ako
+        distractors:
+          - Mabuti ako
+          - Malakas ako
+          - Masarap ito
+      - audio: may_sakit_ako
+        type: listen
+        answer_tl: May sakit ako
+        extra_words:
+          - lagnat
+          - ubo
+      - type: fill_blank
+        sentence: May ___ ako, mainit ang katawan ko.
+        translation: I have a fever, my body is hot.
+        answer: lagnat
+        options:
+          - lagnat
+          - ubo
+          - sipon
+      - type: translate
+        prompt_en: I have a cough.
+        answer_tl: May ubo ako.
+        extra_words:
+          - sipon
+          - lagnat
+          - wala
+      - audio: may_lagnat_ang_anak_ko
+        type: translate
+        prompt_tl: May lagnat ang anak ko.
+        answer_en: My child has a fever.
+        extra_words:
+          - cough
+          - cold
+          - tired
+      - audio: may_sakit_ako
+        audio_text: May sakit ako.
+        type: choice
+        prompt: "'May sakit ako' means..."
+        answer: I am sick
+        distractors:
+          - I am fine
+          - My head hurts
+          - I have medicine
+      - type: match
+        pairs:
+          - tl: lagnat
+            en: fever
+          - tl: ubo
+            en: cough
+          - tl: sipon
+            en: a cold
+          - tl: pagod
+            en: tired
+      - type: translate
+        prompt_en: Do you have a fever?
+        answer_tl: May lagnat ka ba?
+        accept:
+          - May lagnat ka?
+        extra_words:
+          - ubo
+          - sipon
+          - ako
+  - id: health-4-review-06
+    title: At the doctor - Durable recall
+    xp: 15
+    exercises:
+      - audio: uminom_ka_ng_gamot_araw_araw
+        audio_text: Uminom ka ng gamot araw-araw.
+        type: choice
+        prompt: The doctor says 'Uminom ka ng gamot araw-araw.' You should...
+        answer: Take the medicine every day
+        distractors:
+          - Buy medicine tomorrow
+          - Drink water every day
+          - Go to the hospital
+      - type: translate
+        prompt_tl: Magpahinga ka at uminom ng maraming tubig.
+        answer_en: Rest and drink a lot of water.
+        accept:
+          - Rest and drink lots of water
+        extra_words:
+          - medicine
+          - sleep
+          - food
+      - type: choice
+        prompt: You have a fever. Where do you buy medicine?
+        answer: Sa botika
+        distractors:
+          - Sa palengke
+          - Sa paaralan
+          - Sa simbahan
+      - audio: pupunta_ako_sa_doktor
+        type: listen
+        answer_tl: Pupunta ako sa doktor
+        extra_words:
+          - botika
+          - gamot
+      - type: fill_blank
+        sentence: Uminom ka ng ___.
+        translation: Take your medicine.
+        answer: gamot
+        options:
+          - gamot
+          - tubig
+          - kape
+      - type: translate
+        prompt_en: I am buying medicine at the pharmacy.
+        answer_tl: Bumibili ako ng gamot sa botika.
+        extra_words:
+          - doktor
+          - ospital
+          - ito
+      - audio: pupunta_ako_sa_doktor
+        type: translate
+        prompt_tl: Pupunta ako sa doktor.
+        answer_en: I am going to the doctor.
+        accept:
+          - I'm going to the doctor
+          - I will go to the doctor
+        extra_words:
+          - pharmacy
+          - medicine
+          - hospital
+      - audio: botika
+        audio_text: Botika
+        type: choice
+        prompt: "'Botika' means..."
+        answer: Pharmacy
+        distractors:
+          - Hospital
+          - Doctor
+          - Market
+      - type: match
+        pairs:
+          - tl: doktor
+            en: doctor
+          - tl: gamot
+            en: medicine
+          - tl: botika
+            en: pharmacy
+          - tl: ospital
+            en: hospital
+  - id: health-1-review-06
+    title: Parts of the body - Durable recall
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: You hear with your...
+        answer: tainga
+        distractors:
+          - ilong
+          - bibig
+          - ngipin
+      - type: match
+        pairs:
+          - tl: ilong
+            en: nose
+          - tl: bibig
+            en: mouth
+          - tl: tainga
+            en: ear
+          - tl: ngipin
+            en: tooth
+      - type: fill_blank
+        sentence: Dalawa ang ___ ko.
+        translation: I have two eyes.
+        answer: mata
+        options:
+          - mata
+          - ulo
+          - ilong
+      - audio: ito_ang_kamay_ko
+        type: translate
+        prompt_tl: Ito ang kamay ko.
+        answer_en: This is my hand.
+        extra_words:
+          - foot
+          - head
+          - eye
+      - audio: ulo
+        audio_text: Ulo
+        type: choice
+        prompt: "'Ulo' means..."
+        answer: Head
+        distractors:
+          - Hand
+          - Eye
+          - Foot
+      - type: match
+        pairs:
+          - tl: ulo
+            en: head
+          - tl: mata
+            en: eye
+          - tl: kamay
+            en: hand
+          - tl: paa
+            en: foot
+      - type: translate
+        prompt_tl: Maganda ang mata mo.
+        answer_en: Your eyes are beautiful.
+        accept:
+          - You have beautiful eyes
+          - Your eye is beautiful
+        extra_words:
+          - my
+          - hand
+          - small
+      - type: translate
+        prompt_en: My hand is small.
+        answer_tl: Maliit ang kamay ko.
+        extra_words:
+          - malaki
+          - paa
+          - siya
+      - audio: ulo
+        type: listen
+        answer_tl: Ulo
+        extra_words:
+          - mata
+          - paa

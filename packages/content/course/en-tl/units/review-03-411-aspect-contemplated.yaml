@@ -1,0 +1,444 @@
+# Generated from 411-aspect-contemplated.yaml. Review pass 3 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: aspect-contemplated-review-03
+title: Contemplated aspect - Review 3
+section: grammar-core
+description: "Review contemplated aspect. Recommended interval: three days later."
+tip: Answer from memory before using choices or hints. This active recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: aspect-contemplated-3-review-03
+    title: Time words for the future - Active recall
+    xp: 10
+    exercises:
+      - audio: aalis_kami_sa_makalawa
+        type: listen
+        answer_tl: Aalis kami sa makalawa
+        extra_words:
+          - bukas
+          - darating
+      - type: choice
+        prompt: For future days you use 'sa'; for past days you use...
+        answer: noong
+        distractors:
+          - kay
+          - ng
+          - para
+      - type: fill_blank
+        sentence: Magbabakasyon kami ___ Disyembre.
+        translation: We will go on vacation in December.
+        answer: sa
+        options:
+          - sa
+          - noong
+          - kung
+        grading:
+          ng_nang: true
+      - type: match
+        pairs:
+          - tl: mamaya
+            en: later today
+          - tl: bukas
+            en: tomorrow
+          - tl: sa makalawa
+            en: the day after tomorrow
+          - tl: sa susunod na linggo
+            en: next week
+      - type: choice
+        prompt: Which time word does NOT fit a contemplated verb?
+        answer: kagabi
+        distractors:
+          - bukas
+          - mamaya
+          - sa Lunes
+      - audio: aalis_kami_sa_makalawa_nang_umaga
+        type: translate
+        prompt_tl: Aalis kami sa makalawa nang umaga.
+        answer_en: We will leave the day after tomorrow in the morning.
+        extra_words:
+          - arrived
+          - night
+          - yesterday
+      - type: fill_blank
+        sentence: Magkikita tayo ___ susunod na linggo.
+        translation: We will meet next week.
+        answer: sa
+        options:
+          - sa
+          - noong
+          - kay
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: I will call you tonight.
+        answer_tl: Tatawagan kita mamayang gabi.
+        extra_words:
+          - ako
+          - ng
+          - kahapon
+        grading:
+          ng_nang: true
+  - id: aspect-contemplated-4-review-03
+    title: Plans and intentions - Active recall
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: Which is correct after 'gusto ko'?
+        answer: Gusto kong matulog.
+        distractors:
+          - Gusto kong natutulog.
+          - Gusto kong natulog.
+          - Gusto kong matutulog.
+      - type: fill_blank
+        sentence: Balak kong ___ ng bago kong trabaho sa Lunes.
+        translation: I plan to start my new job on Monday.
+        answer: simulan
+        options:
+          - simulan
+          - sinimulan
+          - sinisimulan
+        grading:
+          ng_nang: true
+      - audio: balak_kong_mag_aral_ng_tagalog
+        audio_text: Balak kong mag-aral ng Tagalog.
+        type: choice
+        prompt: "'Balak kong mag-aral ng Tagalog' means..."
+        answer: I plan to study Tagalog.
+        distractors:
+          - I studied Tagalog.
+          - I am studying Tagalog.
+          - I stopped studying Tagalog.
+      - type: match
+        pairs:
+          - tl: balak ko
+            en: I plan to
+          - tl: gusto ko
+            en: I want to
+          - tl: kailangan ko
+            en: I need to
+          - tl: pupunta ako
+            en: I am going to
+      - audio: balak_naming_pumunta_sa_baguio_sa_susunod_na
+        type: translate
+        prompt_tl: Balak naming pumunta sa Baguio sa susunod na buwan.
+        answer_en: We plan to go to Baguio next month.
+        extra_words:
+          - went
+          - yesterday
+          - market
+        grading:
+          ng_nang: true
+      - hint: After gusto, balak, and kailangan the verb stays in the plain -um- or mag- form.
+        type: fill_blank
+        sentence: Gusto kong ___ ng bagong sapatos.
+        translation: I want to buy new shoes.
+        answer: bumili
+        options:
+          - bumili
+          - binili
+          - bibili
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: I need to go home early.
+        answer_tl: Kailangan kong umuwi nang maaga.
+        extra_words:
+          - ako
+          - ng
+          - gabi
+        grading:
+          ng_nang: true
+      - audio: balak_naming_pumunta_sa_baguio
+        type: listen
+        answer_tl: Balak naming pumunta sa Baguio
+        extra_words:
+          - Maynila
+          - gusto
+  - id: aspect-contemplated-5-review-03
+    title: Mixed practice - Active recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Hindi ako ___ kung wala ka.
+        translation: I will not go if you are not there.
+        answer: pupunta
+        options:
+          - pupunta
+          - pumunta
+          - pumupunta
+        grading:
+          ng_nang: true
+      - type: match
+        pairs:
+          - tl: Nagluto ako.
+            en: I cooked.
+          - tl: Nagluluto ako.
+            en: I am cooking.
+          - tl: Magluluto ako.
+            en: I will cook.
+          - tl: Magluto ka.
+            en: Cook, please.
+      - type: choice
+        prompt: Which sentence is consistent?
+        answer: Bukas, bibili ako ng gulay sa palengke.
+        distractors:
+          - Bukas, bumili ako ng gulay.
+          - Kahapon, bibili ako ng gulay.
+          - Ngayon, bumili ako bukas.
+      - audio: kung_uulan_bukas_hindi_kami_aalis
+        type: translate
+        prompt_tl: Kung uulan bukas, hindi kami aalis.
+        answer_en: If it rains tomorrow, we will not leave.
+        extra_words:
+          - rained
+          - yesterday
+          - arrived
+      - type: fill_blank
+        sentence: ___ ka ba sa party sa Sabado?
+        translation: Will you come to the party on Saturday?
+        answer: Pupunta
+        options:
+          - Pupunta
+          - Pumunta
+          - Pumupunta
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: They will arrive next week.
+        answer_tl: Darating sila sa susunod na linggo.
+        extra_words:
+          - ang
+          - noong
+          - kahapon
+        grading:
+          ng_nang: true
+      - audio: kung_uulan_bukas_hindi_kami_aalis
+        type: listen
+        answer_tl: Kung uulan bukas hindi kami aalis
+        extra_words:
+          - darating
+          - kahapon
+      - type: choice
+        prompt: After 'kung' in a future condition, the verb is...
+        answer: contemplated — uulan, aalis
+        distractors:
+          - completed — umulan, umalis
+          - progressive — umuulan
+          - the bare root
+  - id: aspect-contemplated-6-review-03
+    title: Making plans with someone - Active recall
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: A friend asks 'Anong gagawin mo bukas?' A natural reply is...
+        answer: Wala pa, baka magpahinga lang ako sa bahay.
+        distractors:
+          - Wala pa, nagpahinga ako kahapon.
+          - Bukas ako kahapon.
+          - Ginawa ko bukas.
+      - type: translate
+        prompt_en: Let us eat out on Friday.
+        answer_tl: Kumain tayo sa labas sa Biyernes.
+        extra_words:
+          - ako
+          - ng
+          - kahapon
+        grading:
+          ng_nang: true
+      - type: match
+        pairs:
+          - tl: Anong oras tayo magkikita?
+            en: What time will we meet?
+          - tl: Sunduin kita.
+            en: I will pick you up.
+          - tl: Sige, kita tayo doon.
+            en: Sure, see you there.
+          - tl: Baka male-late ako.
+            en: I might be late.
+      - type: fill_blank
+        sentence: ___ kita sa bahay nang alas-sais.
+        translation: I will pick you up at your house at six.
+        answer: Susunduin
+        options:
+          - Susunduin
+          - Sinundo
+          - Sinusundo
+        grading:
+          ng_nang: true
+      - audio: magkikita_tayo_sa_harap_ng_mall
+        type: translate
+        prompt_tl: Magkikita tayo sa harap ng mall mamayang alas-tres.
+        answer_en: We will meet in front of the mall at three later.
+        extra_words:
+          - met
+          - behind
+          - yesterday
+        grading:
+          ng_nang: true
+      - audio: anong_oras_tayo_magkikita
+        type: listen
+        answer_tl: Anong oras tayo magkikita
+        extra_words:
+          - saan
+          - bukas
+      - type: choice
+        prompt: Which is the softest way to decline?
+        answer: Pasensya na, hindi ako makakapunta bukas.
+        distractors:
+          - Ayoko.
+          - Hindi ako pumunta bukas.
+          - Wala akong bukas.
+      - type: fill_blank
+        sentence: Sige, ___ na lang tayo mamaya.
+        translation: Okay, let us just talk later.
+        answer: mag-usap
+        options:
+          - mag-usap
+          - nag-usap
+          - nag-uusap
+        grading:
+          ng_nang: true
+  - id: aspect-contemplated-1-review-03
+    title: Building the future form - Active recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ ako ng adobo bukas.
+        translation: I will cook adobo tomorrow.
+        answer: Magluluto
+        options:
+          - Magluluto
+          - Nagluluto
+          - Nagluto
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: The teacher will arrive at eight.
+        answer_tl: Darating ang guro nang alas-otso.
+        extra_words:
+          - ng
+          - sa
+          - bata
+        grading:
+          ng_nang: true
+      - audio: kakain_kami_sa_labas_mamaya
+        type: listen
+        answer_tl: Kakain kami sa labas mamaya
+        extra_words:
+          - bahay
+          - kumain
+      - type: choice
+        prompt: Which one is contemplated?
+        answer: Uuwi ako mamaya.
+        distractors:
+          - Umuwi ako kanina.
+          - Umuuwi ako ngayon.
+          - Uwi ako.
+      - type: fill_blank
+        sentence: ___ kami ng pelikula sa Sabado.
+        translation: We will watch a movie on Saturday.
+        answer: Manonood
+        options:
+          - Manonood
+          - Nanonood
+          - Nanood
+        grading:
+          ng_nang: true
+      - type: match
+        pairs:
+          - tl: kakain
+            en: will eat
+          - tl: iinom
+            en: will drink
+          - tl: magluluto
+            en: will cook
+          - tl: maglalaba
+            en: will do laundry
+      - hint: Drop the -um- and double the first syllable.
+        type: choice
+        prompt: The contemplated form of 'bumili' is...
+        answer: bibili
+        distractors:
+          - bumibili
+          - binili
+          - magbibili
+      - audio: kakain_kami_sa_labas_mamaya
+        type: translate
+        prompt_tl: Kakain kami sa labas mamaya.
+        answer_en: We will eat out later.
+        extra_words:
+          - ate
+          - yesterday
+          - house
+  - id: aspect-contemplated-2-review-03
+    title: Object focus futures - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I will wash the dishes later.
+        answer_tl: Huhugasan ko ang mga plato mamaya.
+        extra_words:
+          - ako
+          - ng
+          - kahapon
+        grading:
+          ng_nang: true
+      - audio: bibilhin_ko_ang_bagong_telepono_bukas
+        type: listen
+        answer_tl: Bibilhin ko ang bagong telepono bukas
+        extra_words:
+          - libro
+          - kahapon
+      - type: choice
+        prompt: Which sentence is object focus and contemplated?
+        answer: Lulutuin ko ang isda.
+        distractors:
+          - Magluluto ako ng isda.
+          - Niluto ko ang isda.
+          - Nagluluto ako ng isda.
+      - type: fill_blank
+        sentence: ___ ko sa iyo ang libro bukas.
+        translation: I will give you the book tomorrow.
+        answer: Ibibigay
+        options:
+          - Ibibigay
+          - Ibinigay
+          - Ibinibigay
+        grading:
+          ng_nang: true
+      - hint: Object focus futures end in -in, -an, or start with i-.
+        type: choice
+        prompt: The contemplated object-focus form of 'bili' is...
+        answer: bibilhin
+        distractors:
+          - binili
+          - bumibili
+          - bibili
+      - type: match
+        pairs:
+          - tl: kakainin
+            en: will be eaten
+          - tl: bibilhin
+            en: will be bought
+          - tl: susulatin
+            en: will be written
+          - tl: lilinisin
+            en: will be cleaned
+      - audio: bibilhin_ko_ang_bagong_telepono_bukas
+        type: translate
+        prompt_tl: Bibilhin ko ang bagong telepono bukas.
+        answer_en: I will buy the new phone tomorrow.
+        extra_words:
+          - sold
+          - yesterday
+          - book
+      - type: fill_blank
+        sentence: ___ namin ang bahay sa Sabado.
+        translation: We will clean the house on Saturday.
+        answer: Lilinisin
+        options:
+          - Lilinisin
+          - Nilinis
+          - Naglilinis
+        grading:
+          ng_nang: true

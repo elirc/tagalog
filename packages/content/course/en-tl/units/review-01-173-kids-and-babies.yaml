@@ -1,0 +1,405 @@
+# Generated from 173-kids-and-babies.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: kids-and-babies-review-01
+title: Kids and babies - Review 1
+section: everyday
+description: "Review kids and babies. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: kids-and-babies-1-review-01
+    title: The baby - Recognition
+    xp: 10
+    exercises:
+      - audio: sanggol
+        audio_text: Sanggol.
+        type: choice
+        prompt: "'Sanggol' means..."
+        answer: Baby
+        distractors:
+          - Toddler
+          - Teenager
+          - Cousin
+      - audio: lampin
+        audio_text: Lampin.
+        type: choice
+        prompt: "'Lampin' means..."
+        answer: Diaper
+        distractors:
+          - Blanket
+          - Bottle
+          - Bib
+      - type: translate
+        prompt_tl: Natutulog pa ang sanggol.
+        answer_en: The baby is still sleeping.
+        extra_words:
+          - awake
+          - crying
+          - tomorrow
+      - type: fill_blank
+        sentence: Palitan mo na ang ___ niya.
+        translation: Change his diaper now.
+        answer: lampin
+        options:
+          - lampin
+          - gatas
+          - damit
+      - audio: natutulog_pa_ang_sanggol
+        type: listen
+        answer_tl: Natutulog pa ang sanggol
+        extra_words:
+          - gising
+          - lampin
+      - audio: gutom_na_ang_sanggol
+        audio_text: Gutom na ang sanggol.
+        type: choice
+        prompt: How do you say the baby is hungry?
+        answer: Gutom na ang sanggol
+        distractors:
+          - Antok na ang sanggol
+          - Basa na ang sanggol
+          - Malaki na ang sanggol
+      - type: translate
+        prompt_en: Give her milk.
+        answer_tl: Bigyan mo siya ng gatas.
+        extra_words:
+          - tubig
+          - lampin
+          - bukas
+      - type: match
+        pairs:
+          - tl: sanggol
+            en: baby
+          - tl: bata
+            en: child
+          - tl: gatas
+            en: milk
+          - tl: lampin
+            en: diaper
+  - id: kids-and-babies-2-review-01
+    title: Crying and comfort - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Why is she crying?
+        answer_tl: Bakit siya umiiyak?
+        extra_words:
+          - saan
+          - natutulog
+          - bukas
+      - type: translate
+        prompt_tl: Kargahin mo muna siya.
+        answer_en: Carry her for a bit.
+        extra_words:
+          - feed
+          - later
+          - sleep
+      - type: fill_blank
+        sentence: ___ mo na siya, antok na antok na.
+        translation: Put her to sleep, she's very sleepy.
+        answer: Patulugin
+        options:
+          - Patulugin
+          - Gisingin
+          - Paliguan
+      - audio: tahan_na_nandito_lang_ako
+        type: listen
+        answer_tl: Tahan na nandito lang ako
+        extra_words:
+          - umiiyak
+          - karga
+      - type: choice
+        prompt: Which comforts a scared child?
+        answer: Huwag kang matakot, kasama mo ako
+        distractors:
+          - Umiyak ka na lang
+          - Wala akong magagawa
+          - Bahala ka diyan
+      - type: translate
+        prompt_en: She fell asleep in my arms.
+        answer_tl: Nakatulog siya sa bisig ko.
+        extra_words:
+          - gising
+          - gatas
+          - bukas
+      - type: match
+        pairs:
+          - tl: umiiyak
+            en: crying
+          - tl: karga
+            en: to carry
+          - tl: patulugin
+            en: to put to sleep
+          - tl: tahan na
+            en: hush now
+      - audio: tahan_na_anak
+        audio_text: Tahan na, anak.
+        type: choice
+        prompt: "'Tahan na, anak' means..."
+        answer: Hush now, sweetie
+        distractors:
+          - Wake up, sweetie
+          - Eat now, sweetie
+          - Come here, sweetie
+  - id: kids-and-babies-3-review-01
+    title: Gentle instructions - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Halika na, anak, kain na tayo.
+        answer_en: Come on, sweetie, let's eat.
+        extra_words:
+          - sleep
+          - later
+          - outside
+      - type: fill_blank
+        sentence: ___ ka muna, sandali lang.
+        translation: Sit down first, just a moment.
+        answer: Umupo
+        options:
+          - Umupo
+          - Tumakbo
+          - Tumayo
+      - audio: maghugas_ka_muna_ng_kamay
+        type: listen
+        answer_tl: Maghugas ka muna ng kamay
+        extra_words:
+          - halika
+          - umupo
+      - audio: ang_bait_mo_salamat_anak
+        audio_text: Ang bait mo, salamat anak.
+        type: choice
+        prompt: Which praises a child for helping?
+        answer: Ang bait mo, salamat anak
+        distractors:
+          - Mali ka na naman
+          - Wala kang silbi
+          - Umalis ka na nga
+      - type: translate
+        prompt_en: Please pick up your toys.
+        answer_tl: Pakiligpit ang mga laruan mo.
+        extra_words:
+          - bilhin
+          - bukas
+          - kamay
+      - type: match
+        pairs:
+          - tl: halika
+            en: come here
+          - tl: umupo
+            en: sit down
+          - tl: maghugas
+            en: to wash
+          - tl: huwag
+            en: don't
+      - audio: huwag_kang_tumakbo_sa_loob
+        audio_text: Huwag kang tumakbo sa loob.
+        type: choice
+        prompt: "'Huwag kang tumakbo sa loob' means..."
+        answer: Don't run inside
+        distractors:
+          - Don't shout inside
+          - Don't eat inside
+          - Don't sleep inside
+      - type: translate
+        prompt_en: Wash your hands before eating.
+        answer_tl: Maghugas ka ng kamay bago kumain.
+        extra_words:
+          - pagkatapos
+          - matulog
+          - bukas
+  - id: kids-and-babies-4-review-01
+    title: Play and rest - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Mag___ ka muna ng isang oras.
+        translation: Take a nap for an hour.
+        answer: idlip
+        options:
+          - idlip
+          - laro
+          - luto
+      - audio: ligpitin_mo_ang_mga_laruan
+        type: listen
+        answer_tl: Ligpitin mo ang mga laruan
+        extra_words:
+          - idlip
+          - makulit
+      - type: choice
+        prompt: Which sets a gentle limit?
+        answer: Sampung minuto na lang, tapos tulog
+        distractors:
+          - Maglaro ka buong gabi
+          - Wala nang laro kailanman
+          - Ayaw ko sa'yo
+      - type: translate
+        prompt_en: He fell but he's fine.
+        answer_tl: Nadapa siya pero ayos lang siya.
+        extra_words:
+          - umiyak
+          - bukas
+          - laruan
+      - type: match
+        pairs:
+          - tl: laruan
+            en: toy
+          - tl: siesta
+            en: afternoon nap
+          - tl: idlip
+            en: short nap
+          - tl: makulit
+            en: rowdy
+      - audio: makulit_siya_ngayon
+        audio_text: Makulit siya ngayon.
+        type: choice
+        prompt: "'Makulit siya ngayon' means..."
+        answer: He's being rowdy today
+        distractors:
+          - He's quiet today
+          - He's sick today
+          - He's away today
+      - type: translate
+        prompt_tl: Siesta muna bago maglaro ulit.
+        answer_en: Nap first before playing again.
+        extra_words:
+          - after
+          - eat
+          - tomorrow
+      - type: translate
+        prompt_en: Share the toys with your brother.
+        answer_tl: Hatiin niyo ang laruan ng kapatid mo.
+        extra_words:
+          - itago
+          - bukas
+          - laro
+  - id: kids-and-babies-5-review-01
+    title: Kids mix - Recognition
+    xp: 10
+    exercises:
+      - audio: ang_bilis_niyang_lumaki
+        type: listen
+        answer_tl: Ang bilis niyang lumaki
+        extra_words:
+          - sanggol
+          - ngipin
+      - type: choice
+        prompt: Which asks a parent how the baby is?
+        answer: Kumusta na ang baby?
+        distractors:
+          - Magkano ang baby?
+          - Saan ang baby mo?
+          - Bakit may baby ka?
+      - type: translate
+        prompt_en: He already knows how to walk.
+        answer_tl: Marunong na siyang maglakad.
+        extra_words:
+          - tumakbo
+          - hindi
+          - bukas
+      - type: match
+        pairs:
+          - tl: bakuna
+            en: vaccine
+          - tl: timbang
+            en: weight
+          - tl: ngipin
+            en: tooth
+          - tl: lumalaki
+            en: growing
+      - type: translate
+        prompt_en: She's growing so fast.
+        answer_tl: Ang bilis niyang lumaki.
+        extra_words:
+          - mabagal
+          - sanggol
+          - bukas
+      - audio: kailan_ang_bakuna_niya
+        audio_text: Kailan ang bakuna niya?
+        type: choice
+        prompt: "'Kailan ang bakuna niya?' means..."
+        answer: When is her vaccination?
+        distractors:
+          - When is her birthday?
+          - When does she sleep?
+          - Where is her clinic?
+      - type: fill_blank
+        sentence: May bago siyang ___, kaya siya iyakin.
+        translation: She has a new tooth, that's why she's fussy.
+        answer: ngipin
+        options:
+          - ngipin
+          - laruan
+          - lampin
+      - type: translate
+        prompt_tl: Tumaas ang timbang niya nitong buwan.
+        answer_en: His weight went up this month.
+        extra_words:
+          - down
+          - week
+          - yesterday
+  - id: kids-and-babies-6-review-01
+    title: Bedtime - Recognition
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: Which is a warm goodnight to a child?
+        answer: Matulog ka na, mahal kita
+        distractors:
+          - Tumahimik ka na
+          - Wala akong pakialam
+          - Gising ka pa rin
+      - type: translate
+        prompt_tl: Magandang gabi, anak, mahal kita.
+        answer_en: Good night, sweetie, I love you.
+        extra_words:
+          - morning
+          - tomorrow
+          - story
+      - audio: ayoko_pang_matulog
+        audio_text: Ayoko pang matulog.
+        type: choice
+        prompt: A child says 'Ayoko pang matulog.' What is she saying?
+        answer: I don't want to sleep yet
+        distractors:
+          - I'm already asleep
+          - I want to eat
+          - I'm scared
+      - type: translate
+        prompt_en: One story, then bed.
+        answer_tl: Isang kuwento, tapos tulog na.
+        extra_words:
+          - dalawa
+          - laro
+          - bukas
+      - type: match
+        pairs:
+          - tl: kuwento
+            en: bedtime story
+          - tl: yakap
+            en: hug
+          - tl: ilaw sa gabi
+            en: night light
+          - tl: mahimbing
+            en: sound asleep
+      - type: translate
+        prompt_tl: Yakap muna bago matulog.
+        answer_en: A hug first before sleeping.
+        extra_words:
+          - after
+          - story
+          - morning
+      - type: fill_blank
+        sentence: Mahimbing ang ___ niya kagabi.
+        translation: She slept soundly last night.
+        answer: tulog
+        options:
+          - tulog
+          - kain
+          - laro
+      - audio: isang_kuwento_lang_tapos_tulog
+        type: listen
+        answer_tl: Isang kuwento lang tapos tulog
+        extra_words:
+          - yakap
+          - gabi

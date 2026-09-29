@@ -1,0 +1,401 @@
+# Generated from 546-literature.yaml. Review pass 4 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: literature-review-04
+title: Literature - Review 4
+section: culture-and-media
+description: "Review literature. Recommended interval: one week later."
+tip: Answer from memory before using choices or hints. This mixed retrieval pass changes the exercise order
+  between reviews.
+lessons:
+  - id: literature-4-review-04
+    title: Modern Filipino writing - Mixed retrieval
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_en: Many young writers publish online.
+        answer_tl: Maraming batang manunulat ang naglalathala online.
+        extra_words:
+          - matanda
+          - hindi
+          - bukas
+      - audio: nagsusulat_siya_sa_filipino
+        type: listen
+        answer_tl: Nagsusulat siya sa Filipino
+        extra_words:
+          - Ingles
+          - hindi
+      - type: fill_blank
+        sentence: Marami siyang ___ tungkol sa buhay ng manggagawa.
+        translation: He has many works about the life of workers.
+        answer: akda
+        options:
+          - akda
+          - sapatos
+          - kanta
+      - type: translate
+        prompt_tl: Nagsusulat siya sa Filipino at sa Ingles.
+        answer_en: He writes in Filipino and in English.
+        accept:
+          - She writes in Filipino and in English
+        extra_words:
+          - reads
+          - Spanish
+          - never
+      - type: choice
+        prompt: Filipino literature today is written mainly in...
+        answer: Filipino, English and regional languages
+        distractors:
+          - Only Filipino
+          - Only Spanish
+          - Only English
+      - audio: sanaysay
+        audio_text: Sanaysay.
+        type: choice
+        prompt: A "sanaysay" is...
+        answer: An essay
+        distractors:
+          - A novel
+          - A poem
+          - A play
+      - type: match
+        pairs:
+          - tl: Bob Ong
+            en: popular pen name essayist
+          - tl: Amado V. Hernandez
+            en: writer and labor leader
+          - tl: Nick Joaquin
+            en: National Artist in English
+          - tl: sanaysay
+            en: essay
+      - type: choice
+        prompt: "'Pambansang Alagad ng Sining' names a..."
+        answer: National Artist
+        distractors:
+          - Bookstore owner
+          - Newspaper editor
+          - Radio host
+  - id: literature-5-review-04
+    title: Discussing a book - Mixed retrieval
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_tl: Ipahiram mo naman sa akin pagkatapos mo.
+        answer_en: Lend it to me after you finish.
+        extra_words:
+          - sell
+          - before
+          - never
+      - type: translate
+        prompt_en: Which chapter are you on?
+        answer_tl: Anong kabanata ka na?
+        extra_words:
+          - saan
+          - magkano
+          - bukas
+      - audio: hindi_ko_pa_tapos_basahin
+        type: listen
+        answer_tl: Hindi ko pa tapos basahin
+        extra_words:
+          - tapos
+          - hindi
+      - type: choice
+        prompt: How do you say you have not finished it yet?
+        answer: Hindi ko pa tapos basahin
+        distractors:
+          - Tapos ko na kahapon
+          - Hindi ko binili
+          - Wala akong libro
+      - type: fill_blank
+        sentence: ___ ang huling pahina, umiyak ako.
+        translation: The last page was moving, I cried.
+        answer: Nakakaantig
+        options:
+          - Nakakaantig
+          - Nakakatawa
+          - Nakakagutom
+      - type: translate
+        prompt_tl: Mabigat ang unang kabanata pero sulit.
+        answer_en: The first chapter is heavy going but worth it.
+        extra_words:
+          - light
+          - last
+          - cheap
+      - audio: sa_tingin_ko_magugustuhan_mo
+        audio_text: Sa tingin ko magugustuhan mo ito.
+        type: choice
+        prompt: Which sentence recommends a book gently?
+        answer: Sa tingin ko magugustuhan mo ito
+        distractors:
+          - Basta basahin mo
+          - Wala kang alam sa libro
+          - Hindi ka makakaintindi
+      - type: match
+        pairs:
+          - tl: nakakaantig
+            en: moving
+          - tl: mabigat
+            en: heavy going
+          - tl: nakakabitin
+            en: leaves you hanging
+          - tl: nakakainspire
+            en: inspiring
+  - id: literature-6-review-04
+    title: At the bookstore - Mixed retrieval
+    xp: 15
+    exercises:
+      - audio: nasaan_po_ang_mga_aklat
+        audio_text: Nasaan po ang mga aklat sa Filipino?
+        type: choice
+        prompt: Asking for a Filipino-language section, you say...
+        answer: Nasaan po ang mga aklat sa Filipino?
+        distractors:
+          - Magkano po ang kape?
+          - Sarado na po ba kayo?
+          - Sino po ang may-ari?
+      - type: translate
+        prompt_en: I will take this one.
+        answer_tl: Ito na lang po ang kukunin ko.
+        extra_words:
+          - iyan
+          - hindi
+          - bukas
+      - type: translate
+        prompt_tl: Mas mura ang lumang edisyon.
+        answer_en: The old edition is cheaper.
+        extra_words:
+          - newer
+          - thicker
+          - free
+      - type: choice
+        prompt: Which asks for a recommendation?
+        answer: Ano po ang mairerekomenda ninyo?
+        distractors:
+          - Bakit po ang mahal?
+          - Sarado na po?
+          - Saan po kayo nakatira?
+      - audio: meron_po_ba_kayo_nito
+        type: listen
+        answer_tl: Meron po ba kayo nito
+        extra_words:
+          - wala
+          - aklat
+      - type: fill_blank
+        sentence: Hiniram ko ito sa ___.
+        translation: I borrowed this from the library.
+        answer: aklatan
+        options:
+          - aklatan
+          - palengke
+          - simbahan
+      - type: match
+        pairs:
+          - tl: aklatan
+            en: library
+          - tl: tindahan ng libro
+            en: bookstore
+          - tl: pabalat
+            en: book cover
+          - tl: pahina
+            en: page
+      - type: translate
+        prompt_en: Do you have this in Filipino?
+        answer_tl: Meron po ba kayo nito sa Filipino?
+        extra_words:
+          - Ingles
+          - wala
+          - bukas
+  - id: literature-1-review-04
+    title: Books and writers - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Binasa ko ang buong nobela.
+        answer_en: I read the whole novel.
+        extra_words:
+          - wrote
+          - half
+          - tomorrow
+      - type: choice
+        prompt: A "maikling kuwento" is...
+        answer: A short story
+        distractors:
+          - A long novel
+          - A poem
+          - A play
+      - audio: akda
+        audio_text: Akda.
+        type: choice
+        prompt: "'Akda' means..."
+        answer: A written work
+        distractors:
+          - A bookshelf
+          - A publisher
+          - A library card
+      - type: match
+        pairs:
+          - tl: akda
+            en: literary work
+          - tl: manunulat
+            en: writer
+          - tl: nobela
+            en: novel
+          - tl: maikling kuwento
+            en: short story
+      - type: translate
+        prompt_en: I want to read a Filipino novel.
+        answer_tl: Gusto kong magbasa ng nobelang Filipino.
+        extra_words:
+          - ayaw
+          - kanta
+          - siya
+      - type: choice
+        prompt: Which is a work by Lualhati Bautista?
+        answer: Dekada '70
+        distractors:
+          - Ibong Adarna
+          - Florante at Laura
+          - Noli Me Tangere
+      - audio: binasa_ko_ang_buong_nobela
+        type: listen
+        answer_tl: Binasa ko ang buong nobela
+        extra_words:
+          - akda
+          - hindi
+      - type: fill_blank
+        sentence: Sikat na ___ si Lualhati Bautista.
+        translation: Lualhati Bautista is a famous writer.
+        answer: manunulat
+        options:
+          - manunulat
+          - doktor
+          - drayber
+  - id: literature-2-review-04
+    title: Rizal's novels - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Salin sa Filipino ang ___ na binabasa namin.
+        translation: The copy we read is a Filipino translation.
+        answer: kopya
+        options:
+          - kopya
+          - kanta
+          - mapa
+      - type: translate
+        prompt_tl: Isinulat ni Rizal ang Noli sa Europa.
+        answer_en: Rizal wrote the Noli in Europe.
+        extra_words:
+          - Manila
+          - read
+          - later
+      - audio: itinuturo_sa_hayskul
+        audio_text: Itinuturo sa hayskul.
+        type: choice
+        prompt: The novels are read in every Philippine high school because...
+        answer: A law requires them in the curriculum
+        distractors:
+          - They are short
+          - They are in Tagalog
+          - They are optional favorites
+      - type: choice
+        prompt: Rizal wrote the two novels in which language?
+        answer: Spanish
+        distractors:
+          - Tagalog
+          - English
+          - Latin
+      - type: match
+        pairs:
+          - tl: Noli Me Tangere
+            en: Rizal's first novel
+          - tl: El Filibusterismo
+            en: Rizal's second novel
+          - tl: Crisostomo Ibarra
+            en: hero of the Noli
+          - tl: Sisa
+            en: mother who loses her sons
+      - type: choice
+        prompt: "'Salin' means..."
+        answer: Translation
+        distractors:
+          - Summary
+          - Sequel
+          - Preface
+      - type: translate
+        prompt_en: The novel criticized the abuses of the time.
+        answer_tl: Pinuna ng nobela ang mga pang-aabuso noon.
+        extra_words:
+          - pinuri
+          - hindi
+          - bukas
+      - audio: isinulat_ni_rizal_ang_noli
+        type: listen
+        answer_tl: Isinulat ni Rizal ang Noli
+        extra_words:
+          - binasa
+          - hindi
+  - id: literature-3-review-04
+    title: Plot and character - Mixed retrieval
+    xp: 10
+    exercises:
+      - audio: ano_ang_tema_ng_akda
+        type: listen
+        answer_tl: Ano ang tema ng akda
+        extra_words:
+          - banghay
+          - sino
+      - type: fill_blank
+        sentence: Sa probinsya ang ___ ng kuwento.
+        translation: The setting of the story is in the province.
+        answer: tagpuan
+        options:
+          - tagpuan
+          - presyo
+          - pabalat
+      - type: translate
+        prompt_tl: Mahina ang banghay pero malakas ang tauhan.
+        answer_en: The plot is weak but the character is strong.
+        extra_words:
+          - setting
+          - cheap
+          - funny
+      - type: choice
+        prompt: Which question asks about the theme?
+        answer: Ano ang mensahe ng akda?
+        distractors:
+          - Sino ang may-ari ng libro?
+          - Magkano ang libro?
+          - Kailan ito binili?
+      - audio: tagpuan
+        audio_text: Tagpuan.
+        type: choice
+        prompt: "'Tagpuan' refers to..."
+        answer: Where and when the story happens
+        distractors:
+          - The main character
+          - The last page
+          - The author's name
+      - type: match
+        pairs:
+          - tl: banghay
+            en: plot
+          - tl: tauhan
+            en: character
+          - tl: tagpuan
+            en: setting
+          - tl: tema
+            en: theme
+      - type: choice
+        prompt: "'Suliranin' in a story analysis means..."
+        answer: The central conflict
+        distractors:
+          - The cover art
+          - The page count
+          - The publisher
+      - type: translate
+        prompt_en: The main character changes at the end.
+        answer_tl: Nagbabago ang pangunahing tauhan sa dulo.
+        extra_words:
+          - simula
+          - hindi
+          - bukas

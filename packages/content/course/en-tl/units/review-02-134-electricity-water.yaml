@@ -1,0 +1,413 @@
+# Generated from 134-electricity-water.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: electricity-water-review-02
+title: Electricity and water - Review 2
+section: everyday
+description: "Review electricity and water. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: electricity-water-2-review-02
+    title: During an outage - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Don't open the fridge during the outage.
+        answer_tl: Huwag mong buksan ang ref habang walang kuryente.
+        extra_words:
+          - patayin
+          - bukas
+          - mamaya
+      - audio: madilim_kunin_mo_ang_kandila
+        audio_text: Madilim, kunin mo ang kandila.
+        type: choice
+        prompt: "'Madilim, kunin mo ang kandila' means..."
+        answer: It's dark, get the candle
+        distractors:
+          - It's bright, put out the candle
+          - It's hot, open the window
+          - It's late, go to sleep
+      - type: match
+        pairs:
+          - tl: kandila
+            en: candle
+          - tl: flashlight
+            en: flashlight
+          - tl: madilim
+            en: dark
+          - tl: mainit
+            en: hot
+      - type: translate
+        prompt_en: The power is back.
+        answer_tl: Bumalik na ang kuryente.
+        extra_words:
+          - nawala
+          - tubig
+          - bukas
+      - type: translate
+        prompt_tl: Tatlong oras nang walang kuryente.
+        answer_en: The power has been out for three hours.
+        extra_words:
+          - minutes
+          - water
+          - back
+      - audio: kunin_mo_ang_flashlight
+        type: listen
+        answer_tl: Kunin mo ang flashlight
+        extra_words:
+          - kandila
+          - mamaya
+      - audio: tanggalin_ang_mga_nakasaksak
+        audio_text: Tanggalin ang mga nakasaksak.
+        type: choice
+        prompt: Which is a safe thing to do during a brownout?
+        answer: Tanggalin ang mga nakasaksak
+        distractors:
+          - Isaksak ang lahat ng gamit
+          - Buksan ang lahat ng ilaw
+          - Iwan ang kandila mag-isa
+      - type: fill_blank
+        sentence: Wala ang ___, mainit sa loob.
+        translation: The fan is off, it's hot inside.
+        answer: bentilador
+        options:
+          - bentilador
+          - kandila
+          - gripo
+  - id: electricity-water-3-review-02
+    title: Storing and saving water - Guided recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ tayo sa tubig, mahaba ang tag-init.
+        translation: Let's save water, the dry season is long.
+        answer: Tipid
+        options:
+          - Tipid
+          - Sayang
+          - Dagdag
+      - type: translate
+        prompt_en: Fill the drum before the water is cut.
+        answer_tl: Punuin mo ang drum bago mawalan ng tubig.
+        extra_words:
+          - bukas
+          - alisin
+          - kuryente
+      - audio: mag_igib_ka_ng_tubig
+        audio_text: Mag-igib ka ng tubig.
+        type: choice
+        prompt: "'Mag-igib ka ng tubig' means..."
+        answer: Go fetch some water
+        distractors:
+          - Boil some water
+          - Drink some water
+          - Waste some water
+      - type: match
+        pairs:
+          - tl: mag-igib
+            en: to fetch water
+          - tl: drum
+            en: water drum
+          - tl: timbahan
+            en: to fill by the bucket
+          - tl: tipid sa tubig
+            en: to save water
+      - type: translate
+        prompt_en: We fetch water from the neighbor when ours is out.
+        answer_tl: Nag-iigib kami sa kapitbahay kapag wala kaming tubig.
+        extra_words:
+          - kuryente
+          - bukas
+          - bumibili
+      - type: translate
+        prompt_tl: Mahina ang tubig sa itaas.
+        answer_en: The water pressure is weak upstairs.
+        extra_words:
+          - strong
+          - downstairs
+          - cold
+      - audio: punuin_mo_ang_drum
+        type: listen
+        answer_tl: Punuin mo ang drum
+        extra_words:
+          - bukas
+          - alisin
+      - audio: iwang_bukas_ang_gripo
+        audio_text: Iwang bukas ang gripo habang nagsisipilyo.
+        type: choice
+        prompt: Which wastes water?
+        answer: Iwang bukas ang gripo habang nagsisipilyo
+        distractors:
+          - Isarang mabuti ang gripo
+          - Gamitin ulit ang tubig sa paglalaba
+          - Punuin ang drum bago mawalan
+  - id: electricity-water-4-review-02
+    title: Bills - Guided recall
+    xp: 10
+    exercises:
+      - audio: bayad_na_po_ako_kahapon
+        audio_text: Bayad na po ako kahapon.
+        type: choice
+        prompt: How do you say you already paid?
+        answer: Bayad na po ako kahapon
+        distractors:
+          - Hindi pa po ako nagbabayad
+          - Bukas na po ako magbabayad
+          - Wala po akong bayarin
+      - type: fill_blank
+        sentence: May ___ kapag lumagpas sa takdang petsa.
+        translation: There's a penalty if you go past the due date.
+        answer: multa
+        options:
+          - multa
+          - sukli
+          - resibo
+      - type: translate
+        prompt_tl: Mataas ang bayarin sa kuryente ngayong buwan.
+        answer_en: The electricity bill is high this month.
+        extra_words:
+          - low
+          - water
+          - yesterday
+      - audio: kailan_ang_takdang_petsa
+        audio_text: Kailan ang takdang petsa?
+        type: choice
+        prompt: "'Kailan ang takdang petsa?' means..."
+        answer: When is the due date?
+        distractors:
+          - How much is the bill?
+          - Where do I pay?
+          - Who pays the bill?
+      - type: match
+        pairs:
+          - tl: bayarin
+            en: bill
+          - tl: takdang petsa
+            en: due date
+          - tl: bayad na
+            en: already paid
+          - tl: multa
+            en: penalty
+      - type: translate
+        prompt_tl: Itago mo ang resibo bilang patunay.
+        answer_en: Keep the receipt as proof.
+        extra_words:
+          - throw
+          - pay
+          - tomorrow
+      - type: translate
+        prompt_en: Where can I pay the water bill?
+        answer_tl: Saan po pwedeng magbayad ng tubig?
+        extra_words:
+          - kailan
+          - magkano
+          - kuryente
+      - audio: mataas_ang_bayarin_sa_kuryente
+        type: listen
+        answer_tl: Mataas ang bayarin sa kuryente
+        extra_words:
+          - mababa
+          - tubig
+  - id: electricity-water-5-review-02
+    title: Mixed practice - Guided recall
+    xp: 10
+    exercises:
+      - audio: naputol_ang_tubig_namin
+        type: listen
+        answer_tl: Naputol ang tubig namin
+        extra_words:
+          - kuryente
+          - bumalik
+      - audio: malakas_sa_kuryente_ang_lumang_ref
+        audio_text: Malakas sa kuryente ang lumang ref.
+        type: choice
+        prompt: Which explains a high bill?
+        answer: Malakas sa kuryente ang lumang ref
+        distractors:
+          - Matipid sa kuryente ang lumang ref
+          - Wala kaming ref sa bahay
+          - Bumaba ang presyo ng kuryente
+      - type: fill_blank
+        sentence: Tumaas ang bill kasi buong araw bukas ang ___.
+        translation: The bill went up because the air conditioner was on all day.
+        answer: aircon
+        options:
+          - aircon
+          - gripo
+          - kandila
+      - type: translate
+        prompt_tl: Mababa ang konsumo namin ngayong buwan.
+        answer_en: Our consumption is low this month.
+        extra_words:
+          - high
+          - week
+          - paid
+      - audio: naputol_ang_tubig_namin
+        audio_text: Naputol ang tubig namin.
+        type: choice
+        prompt: "'Naputol ang tubig namin' means..."
+        answer: Our water got cut off
+        distractors:
+          - Our water bill arrived
+          - Our water is back
+          - Our water is dirty
+      - type: match
+        pairs:
+          - tl: konsumo
+            en: consumption
+          - tl: mababa
+            en: low
+          - tl: mataas
+            en: high
+          - tl: naputol
+            en: got cut off
+      - type: translate
+        prompt_tl: Sinuri nila ang metro kanina.
+        answer_en: They read the meter earlier.
+        extra_words:
+          - tomorrow
+          - paid
+          - cut
+      - type: translate
+        prompt_en: They will cut the power if we don't pay.
+        answer_tl: Puputulin nila ang kuryente kung hindi tayo magbabayad.
+        extra_words:
+          - tubig
+          - bukas
+          - bumalik
+  - id: electricity-water-6-review-02
+    title: Dealing with the utility - Guided recall
+    xp: 10
+    exercises:
+      - audio: salamat_po_aabangan_namin
+        audio_text: Salamat po, aabangan namin.
+        type: choice
+        prompt: The agent says it will be fixed tonight. Reply politely.
+        answer: Salamat po, aabangan namin
+        distractors:
+          - Hindi ko po kayo pinaniniwalaan
+          - Ayaw ko pong maghintay
+          - Bayaran ninyo po kami
+      - audio: apektado_po_ba_ang_buong_lugar
+        type: listen
+        answer_tl: Apektado po ba ang buong lugar
+        extra_words:
+          - kami
+          - bukas
+      - type: fill_blank
+        sentence: Ano po ang ___ ninyo para matignan ko?
+        translation: What's your account number so I can check?
+        answer: account number
+        options:
+          - account number
+          - takdang petsa
+          - multa
+      - type: translate
+        prompt_tl: Iulat mo sa opisina ang problema.
+        answer_en: Report the problem to the office.
+        extra_words:
+          - pay
+          - tomorrow
+          - forget
+      - type: translate
+        prompt_en: Is the whole area affected?
+        answer_tl: Apektado po ba ang buong lugar?
+        extra_words:
+          - kami
+          - bukas
+          - wala
+      - type: match
+        pairs:
+          - tl: account number
+            en: account number
+          - tl: iulat
+            en: to report
+          - tl: aayusin
+            en: will be fixed
+          - tl: buong lugar
+            en: the whole area
+      - audio: magandang_umaga_po_wala_pong_tubig_sa_amin
+        audio_text: Magandang umaga po, wala pong tubig sa amin mula kagabi.
+        type: choice
+        prompt: You call the water company. How do you open?
+        answer: Magandang umaga po, wala pong tubig sa amin mula kagabi
+        distractors:
+          - Bakit ganyan po kayo
+          - Bayad na po ako kaya tumigil kayo
+          - Wala po akong kailangan
+      - type: translate
+        prompt_en: The power came back after six hours.
+        answer_tl: Bumalik ang kuryente pagkatapos ng anim na oras.
+        extra_words:
+          - tubig
+          - minuto
+          - nawala
+  - id: electricity-water-1-review-02
+    title: Power and water words - Guided recall
+    xp: 10
+    exercises:
+      - audio: may_brownout_ngayon
+        audio_text: May brownout ngayon.
+        type: choice
+        prompt: "'May brownout ngayon' means..."
+        answer: There's a power cut right now
+        distractors:
+          - The power bill arrived
+          - The water is out
+          - The meter is broken
+      - type: match
+        pairs:
+          - tl: kuryente
+            en: electricity
+          - tl: tubig
+            en: water
+          - tl: brownout
+            en: power cut
+          - tl: metro
+            en: meter
+      - type: translate
+        prompt_en: There's no water since this morning.
+        answer_tl: Walang tubig mula kaninang umaga.
+        extra_words:
+          - kuryente
+          - gabi
+          - marami
+      - audio: kailan_po_babalik_ang_kuryente
+        audio_text: Kailan po babalik ang kuryente?
+        type: choice
+        prompt: How do you ask when the power will come back?
+        answer: Kailan po babalik ang kuryente?
+        distractors:
+          - Magkano po ang kuryente?
+          - Sino po ang may kuryente?
+          - Saan po ang metro?
+      - audio: may_brownout_ngayon
+        type: listen
+        answer_tl: May brownout ngayon
+        extra_words:
+          - tubig
+          - bukas
+      - type: fill_blank
+        sentence: Tignan mo ang ___ ng kuryente.
+        translation: Check the electricity meter.
+        answer: metro
+        options:
+          - metro
+          - gripo
+          - ilaw
+      - type: translate
+        prompt_tl: Nawalan kami ng kuryente kagabi.
+        answer_en: We lost power last night.
+        extra_words:
+          - water
+          - tomorrow
+          - paid
+      - audio: walang_tubig
+        audio_text: Walang tubig.
+        type: choice
+        prompt: "'Walang tubig' means..."
+        answer: There's no water
+        distractors:
+          - There's no power
+          - The water is cold
+          - The tap is broken

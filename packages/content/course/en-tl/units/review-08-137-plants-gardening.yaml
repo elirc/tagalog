@@ -1,0 +1,415 @@
+# Generated from 137-plants-gardening.yaml. Review pass 8 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: plants-gardening-review-08
+title: Plants and gardening - Review 8
+section: everyday
+description: "Review plants and gardening. Recommended interval: three months later."
+tip: Answer from memory before using choices or hints. This long-term retention pass changes the exercise
+  order between reviews.
+lessons:
+  - id: plants-gardening-2-review-08
+    title: Planting - Long-term retention
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: magtanim
+            en: to plant
+          - tl: lupa
+            en: soil
+          - tl: paso
+            en: pot
+          - tl: pala
+            en: shovel
+      - type: translate
+        prompt_tl: Kailangan ng maluwag na paso ang halamang ito.
+        answer_en: This plant needs a bigger pot.
+        accept:
+          - This plant needs a roomier pot
+        extra_words:
+          - smaller
+          - leaf
+          - soil
+      - audio: magtanim_tayo_ng_bulaklak
+        type: listen
+        answer_tl: Magtanim tayo ng bulaklak
+        extra_words:
+          - halaman
+          - bukas
+      - audio: nagtatanim_ako_sa_bakuran
+        audio_text: Nagtatanim ako sa bakuran.
+        type: choice
+        prompt: How do you say you're planting in the yard?
+        answer: Nagtatanim ako sa bakuran
+        distractors:
+          - Naglilinis ako sa bakuran
+          - Natutulog ako sa bakuran
+          - Nagtatanim ako sa kusina
+      - type: fill_blank
+        sentence: Ilagay mo ang ___ sa lupa.
+        translation: Put the seed in the soil.
+        answer: buto
+        options:
+          - buto
+          - paso
+          - pala
+      - type: translate
+        prompt_tl: Malambot ang lupa ngayon.
+        answer_en: The soil is soft now.
+        extra_words:
+          - hard
+          - water
+          - pot
+      - type: translate
+        prompt_en: I want to plant flowers in a pot.
+        answer_tl: Gusto kong magtanim ng bulaklak sa paso.
+        extra_words:
+          - dahon
+          - bahay
+          - kumain
+      - audio: nagtanim_ako_ng_kamatis
+        audio_text: Nagtanim ako ng kamatis.
+        type: choice
+        prompt: "'Nagtanim ako ng kamatis' means..."
+        answer: I planted tomatoes
+        distractors:
+          - I picked tomatoes
+          - I sold tomatoes
+          - I cooked tomatoes
+  - id: plants-gardening-3-review-08
+    title: Watering and sunlight - Long-term retention
+    xp: 10
+    exercises:
+      - audio: dinilig_ko_na_ang_mga_halaman
+        audio_text: Dinilig ko na ang mga halaman.
+        type: choice
+        prompt: "'Dinilig ko na ang mga halaman' means..."
+        answer: I already watered the plants
+        distractors:
+          - I will water the plants
+          - I moved the plants
+          - I cut the plants
+      - type: match
+        pairs:
+          - tl: magdilig
+            en: to water plants
+          - tl: araw
+            en: sun
+          - tl: lilim
+            en: shade
+          - tl: ulan
+            en: rain
+      - type: translate
+        prompt_tl: Sobrang init kaya nalanta ang halaman.
+        answer_en: It was too hot so the plant wilted.
+        extra_words:
+          - cold
+          - grew
+          - flower
+      - audio: dinidilig_ko_araw_araw
+        type: listen
+        answer_tl: Dinidilig ko araw-araw
+        extra_words:
+          - linggo
+          - halaman
+      - audio: ilagay_mo_sa_lilim
+        audio_text: Ilagay mo sa lilim.
+        type: choice
+        prompt: "'Ilagay mo sa lilim' means..."
+        answer: Put it in the shade
+        distractors:
+          - Put it in the sun
+          - Put it in water
+          - Put it inside the pot
+      - type: fill_blank
+        sentence: Kailangan ng ___ ang mga bulaklak.
+        translation: The flowers need sunlight.
+        answer: araw
+        options:
+          - araw
+          - lilim
+          - lupa
+      - type: translate
+        prompt_tl: Huwag mong diligan kapag umuulan.
+        answer_en: Don't water them when it's raining.
+        extra_words:
+          - sunny
+          - plant
+          - always
+      - type: translate
+        prompt_en: Water the plants every morning.
+        answer_tl: Diligan mo ang mga halaman tuwing umaga.
+        extra_words:
+          - gabi
+          - putulin
+          - paso
+  - id: plants-gardening-4-review-08
+    title: Growing and harvesting - Long-term retention
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_tl: Mabilis tumubo ang kamatis.
+        answer_en: Tomatoes grow fast.
+        extra_words:
+          - slowly
+          - flowers
+          - fall
+      - audio: namumunga_na_ang_puno
+        audio_text: Namumunga na ang puno.
+        type: choice
+        prompt: "'Namumunga na ang puno' means..."
+        answer: The tree is bearing fruit now
+        distractors:
+          - The tree is dying
+          - The tree was cut down
+          - The tree is flowering only
+      - type: match
+        pairs:
+          - tl: tumubo
+            en: to grow
+          - tl: mamunga
+            en: to bear fruit
+          - tl: mag-ani
+            en: to harvest
+          - tl: hinog
+            en: ripe
+      - type: translate
+        prompt_tl: Anim na buwan bago mamunga ang puno.
+        answer_en: It takes six months before the tree bears fruit.
+        accept:
+          - Six months before the tree bears fruit
+        extra_words:
+          - weeks
+          - plant
+          - water
+      - audio: tumubo_na_ang_buto
+        type: listen
+        answer_tl: Tumubo na ang buto
+        extra_words:
+          - namatay
+          - halaman
+      - audio: hilaw_pa
+        audio_text: Hilaw pa.
+        type: choice
+        prompt: "'Hilaw pa' means..."
+        answer: It's still unripe
+        distractors:
+          - It's already ripe
+          - It's rotten
+          - It's cooked
+      - type: fill_blank
+        sentence: ___ na tayo ng sili bukas.
+        translation: Let's harvest chilies tomorrow.
+        answer: Mag-ani
+        options:
+          - Mag-ani
+          - Magtanim
+          - Magdilig
+      - type: translate
+        prompt_en: The mangoes are ripe already.
+        answer_tl: Hinog na ang mga mangga.
+        extra_words:
+          - hilaw
+          - saging
+          - malaki
+  - id: plants-gardening-5-review-08
+    title: Garden problems - Long-term retention
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_en: Pull out the weeds first.
+        answer_tl: Bunutin mo muna ang damo.
+        extra_words:
+          - diligan
+          - bulaklak
+          - mamaya
+      - type: translate
+        prompt_tl: Marami nang damo sa bakuran.
+        answer_en: There are a lot of weeds in the yard now.
+        extra_words:
+          - flowers
+          - few
+          - kitchen
+      - type: match
+        pairs:
+          - tl: peste
+            en: pest
+          - tl: damo
+            en: weeds
+          - tl: tuyo
+            en: dry
+          - tl: basa
+            en: wet
+      - audio: nalalanta_ang_halaman
+        audio_text: Nalalanta ang halaman.
+        type: choice
+        prompt: "'Nalalanta ang halaman' means..."
+        answer: The plant is wilting
+        distractors:
+          - The plant is flowering
+          - The plant is growing fast
+          - The plant was moved
+      - type: translate
+        prompt_tl: Baka sobra ang tubig kaya nabulok ang ugat.
+        answer_en: Maybe there was too much water so the root rotted.
+        extra_words:
+          - sunlight
+          - leaf
+          - grew
+      - audio: namatay_ang_halaman
+        type: listen
+        answer_tl: Namatay ang halaman
+        extra_words:
+          - tumubo
+          - bulaklak
+      - type: choice
+        prompt: How do you say the soil is too dry?
+        answer: Masyadong tuyo ang lupa
+        distractors:
+          - Masyadong basa ang lupa
+          - Masyadong malamig ang tubig
+          - Masyadong maliit ang paso
+      - type: fill_blank
+        sentence: Kinakain ng ___ ang mga dahon.
+        translation: Pests are eating the leaves.
+        answer: peste
+        options:
+          - peste
+          - ulan
+          - araw
+  - id: plants-gardening-6-review-08
+    title: Talking about your garden - Long-term retention
+    xp: 15
+    exercises:
+      - type: match
+        pairs:
+          - tl: bakuran
+            en: yard
+          - tl: hardin
+            en: garden
+          - tl: puno
+            en: tree
+          - tl: halamang gamot
+            en: herb
+      - type: fill_blank
+        sentence: Pahingi naman ako ng ___ ng halaman mo.
+        translation: Can I have a cutting of your plant?
+        answer: sanga
+        options:
+          - sanga
+          - paso
+          - lupa
+      - type: translate
+        prompt_en: I have herbs in the kitchen window.
+        answer_tl: May mga halamang gamot ako sa bintana ng kusina.
+        extra_words:
+          - bakuran
+          - bulaklak
+          - puno
+      - audio: ang_ganda_ng_halaman_mo
+        audio_text: Ang ganda ng halaman mo.
+        type: choice
+        prompt: Someone says "Ang ganda ng halaman mo." They are...
+        answer: Complimenting your plant
+        distractors:
+          - Asking for a cutting
+          - Saying it looks dead
+          - Asking where you bought it
+      - type: translate
+        prompt_tl: Ano ang tinatanim mo ngayon?
+        answer_en: What are you planting these days?
+        accept:
+          - What are you growing now
+        extra_words:
+          - cooking
+          - buying
+          - yard
+      - type: translate
+        prompt_tl: Simulan mo sa isang paso lang, madali lang naman.
+        answer_en: Start with just one pot, it's easy anyway.
+        extra_words:
+          - hard
+          - tree
+          - later
+      - type: choice
+        prompt: How do you say gardening relaxes you?
+        answer: Nakakarelaks ang pagtatanim para sa akin
+        distractors:
+          - Nakakapagod ang pagtatanim para sa akin
+          - Walang oras ako sa pagtatanim
+          - Ayaw ko sa mga halaman
+      - audio: mahilig_ako_sa_halaman
+        type: listen
+        answer_tl: Mahilig ako sa halaman
+        extra_words:
+          - ayaw
+          - bulaklak
+  - id: plants-gardening-1-review-08
+    title: Plants and parts - Long-term retention
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: The leaves are green.
+        answer_tl: Berde ang mga dahon.
+        extra_words:
+          - bulaklak
+          - dilaw
+          - ugat
+      - audio: sanga
+        audio_text: Sanga.
+        type: choice
+        prompt: "'Sanga' means..."
+        answer: Branch
+        distractors:
+          - Root
+          - Seed
+          - Pot
+      - audio: maganda_ang_bulaklak
+        type: listen
+        answer_tl: Maganda ang bulaklak
+        extra_words:
+          - dahon
+          - malaki
+      - type: fill_blank
+        sentence: Namumulaklak na ang ___ sa harap.
+        translation: The plant in front is flowering now.
+        answer: halaman
+        options:
+          - halaman
+          - bato
+          - pinto
+      - type: translate
+        prompt_tl: Maraming halaman sa bakuran namin.
+        answer_en: There are many plants in our yard.
+        extra_words:
+          - few
+          - house
+          - flowers
+      - audio: buto
+        audio_text: Buto.
+        type: choice
+        prompt: "'Buto' in a garden means..."
+        answer: Seed
+        distractors:
+          - Leaf
+          - Branch
+          - Fruit
+      - audio: halaman
+        audio_text: Halaman.
+        type: choice
+        prompt: "'Halaman' means..."
+        answer: Plant
+        distractors:
+          - Soil
+          - Pot
+          - Seed
+      - type: match
+        pairs:
+          - tl: halaman
+            en: plant
+          - tl: bulaklak
+            en: flower
+          - tl: dahon
+            en: leaf
+          - tl: ugat
+            en: root

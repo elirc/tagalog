@@ -1,0 +1,447 @@
+# Generated from 635-hypotheticals.yaml. Review pass 5 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: hypotheticals-review-05
+title: Hypotheticals - Review 5
+section: fluency
+description: "Review hypotheticals. Recommended interval: two weeks later."
+tip: Answer from memory before using choices or hints. This production pass changes the exercise order between
+  reviews.
+lessons:
+  - id: hypotheticals-5-review-05
+    title: Kung ako ikaw - Production
+    xp: 10
+    exercises:
+      - audio: kung_ako_sa_iyo_kakausapin_ko_muna_siya
+        type: translate
+        prompt_tl: Kung ako sa iyo, kakausapin ko muna siya bago magdesisyon.
+        answer_en: If I were you, I'd talk to her first before deciding.
+        accept:
+          - In your place I'd speak with him before making a decision
+        extra_words:
+          - after
+          - refuse
+          - cheaper
+      - audio: mas_mabuti_sigurong_hintayin_mo_muna_ang_sagot_nila
+        audio_text: Mas mabuti sigurong hintayin mo muna ang sagot nila.
+        type: choice
+        prompt: Which advice is gentle rather than bossy?
+        answer: Mas mabuti sigurong hintayin mo muna ang sagot nila.
+        distractors:
+          - Hintayin mo, wala kang choice.
+          - Bakit ka pa nagtatanong?
+          - Ako ang masusunod dito.
+      - type: fill_blank
+        sentence: Huwag mo ___ ipagsabi ito sa kanila.
+        translation: Please don't tell them about this.
+        answer: sanang
+        options:
+          - sanang
+          - kaya
+          - dahil
+      - type: translate
+        prompt_en: In the end it's up to you — I'm just giving my opinion.
+        answer_tl: Sa huli, bahala ka pa rin — nagbibigay lang ako ng opinyon.
+        extra_words:
+          - ako
+          - mahal
+          - bukas
+      - audio: mas_mabuti_sigurong_hintayin_mo_muna_ang_sagot_nila
+        type: listen
+        answer_tl: Mas mabuti sigurong hintayin mo muna ang sagot nila
+        extra_words:
+          - payo
+          - bahala
+      - audio: bahala_ka
+        audio_text: Bahala ka.
+        type: choice
+        prompt: "'Bahala ka' said warmly means..."
+        answer: It's your call
+        distractors:
+          - I'm angry with you
+          - I'll do it for you
+          - I don't understand
+      - audio: payo_ko_lang_huwag_kang_magmadali
+        type: fill_blank
+        sentence: Payo ko lang, huwag kang magmadali sa ganitong ___.
+        translation: Just my advice, don't rush a decision like this.
+        answer: desisyon
+        options:
+          - desisyon
+          - pagkain
+          - panahon
+      - type: match
+        pairs:
+          - tl: payo
+            en: advice
+          - tl: mas mabuti sigurong
+            en: it'd probably be better to
+          - tl: huwag mo sanang
+            en: please don't
+          - tl: bahala ka
+            en: it's up to you
+  - id: hypotheticals-6-review-05
+    title: Usapang kung - Production
+    xp: 10
+    exercises:
+      - audio: kung_bibigyan_ako_ng_pagkakataon_hindi_ko_iyon
+        type: translate
+        prompt_tl: Kung bibigyan ako ng pagkakataon, hindi ko iyon papalampasin.
+        answer_en: If I were given the chance, I wouldn't let it pass.
+        accept:
+          - Given the opportunity, I wouldn't pass it up
+        extra_words:
+          - refuse
+          - cheaper
+          - yesterday
+      - type: fill_blank
+        sentence: ___ ko pa iyan, hindi madaling desisyon.
+        translation: I'd still have to think about it, it's not an easy decision.
+        answer: Iisipin
+        options:
+          - Iisipin
+          - Kakalimutan
+          - Ibebenta
+      - type: translate
+        prompt_en: Honestly, I'd probably say no.
+        answer_tl: Sa totoo lang, siguro tatanggi ako.
+        extra_words:
+          - oo
+          - bukas
+          - mahal
+      - audio: kung_bibigyan_ako_ng_pagkakataon
+        type: listen
+        answer_tl: Kung bibigyan ako ng pagkakataon
+        extra_words:
+          - papalampasin
+          - iisipin
+      - audio: ikaw_ano_naman_ang_gagawin_mo
+        audio_text: Ikaw, ano naman ang gagawin mo kung ikaw ang nasa ganoong sitwasyon?
+        type: choice
+        prompt: Which line turns the hypothetical back to the other person?
+        answer: Ikaw, ano naman ang gagawin mo kung ikaw ang nasa ganoong sitwasyon?
+        distractors:
+          - Tapos na.
+          - Hindi ko na sasagutin iyan.
+          - Wala akong sasabihin sa iyo.
+      - audio: siguro_nga_hindi_ko_rin_siguro_kakayanin_iyon
+        type: fill_blank
+        sentence: ___ nga, hindi ko rin siguro kakayanin iyon.
+        translation: Maybe so, I probably couldn't handle that either.
+        answer: Siguro
+        options:
+          - Siguro
+          - Tiyak
+          - Hinding
+      - audio: kung_may_isang_taon_ako_maglalakbay_muna_ako_sa_timog
+        audio_text: Kung may isang taon ako, maglalakbay muna ako sa timog tapos mag-aaral ng luto.
+        type: choice
+        prompt: A friend asks what you'd do with a year off. Which reply is fullest?
+        answer: Kung may isang taon ako, maglalakbay muna ako sa timog tapos mag-aaral ng luto.
+        distractors:
+          - Matutulog ako.
+          - Wala.
+          - Hindi ko alam, ikaw?
+      - type: match
+        pairs:
+          - tl: kung bibigyan ako ng pagkakataon
+            en: if I were given the chance
+          - tl: hindi ko iyon papalampasin
+            en: I wouldn't let it pass
+          - tl: iisipin ko pa
+            en: I'd still think about it
+          - tl: siguro nga
+            en: maybe so
+  - id: hypotheticals-1-review-05
+    title: Kung ganito - Production
+    xp: 10
+    exercises:
+      - audio: kunwari_nanalo_ka_sa_lotto
+        type: listen
+        answer_tl: Kunwari nanalo ka sa lotto
+        extra_words:
+          - sana
+          - kung
+      - audio: baka_sakali
+        audio_text: Baka sakali
+        type: choice
+        prompt: "'Baka sakali' before a plan means..."
+        answer: On the off chance it works out
+        distractors:
+          - Definitely
+          - Never again
+          - As usual
+      - audio: susubukan_ko_pa_rin_baka_sakaling_magbago_ang_isip_nila
+        type: fill_blank
+        sentence: Susubukan ko pa rin, ___ sakaling magbago ang isip nila.
+        translation: I'll still try, just in case they change their minds.
+        answer: baka
+        options:
+          - baka
+          - dahil
+          - habang
+      - type: match
+        pairs:
+          - tl: kung
+            en: if
+          - tl: sana
+            en: would have / I wish
+          - tl: kunwari
+            en: suppose / pretend
+          - tl: baka sakali
+            en: just in case it works out
+      - audio: kunwari_nanalo_ka_sa_lotto_ano_ang_unang
+        audio_text: Kunwari nanalo ka sa lotto, ano ang unang bibilhin mo?
+        type: choice
+        prompt: Which sets up an imaginary situation?
+        answer: Kunwari nanalo ka sa lotto, ano ang unang bibilhin mo?
+        distractors:
+          - Nanalo ako sa lotto kahapon.
+          - Wala akong pera.
+          - Bumili ako ng tiket.
+      - audio: kung_mayaman_ako_magtatayo_ako_ng_paaralan
+        type: translate
+        prompt_tl: Kung mayaman ako, magtatayo ako ng paaralan sa probinsya.
+        answer_en: If I were rich, I'd build a school in the province.
+        accept:
+          - If I had money I would put up a school in the province
+        extra_words:
+          - poor
+          - yesterday
+          - refused
+      - type: fill_blank
+        sentence: ___ ako sa iyo, hindi ko iyon papayagan.
+        translation: If I were you, I wouldn't allow that.
+        answer: Kung
+        options:
+          - Kung
+          - Kaya
+          - Habang
+      - type: translate
+        prompt_en: If it rains tomorrow, we'll just stay home.
+        answer_tl: Kung uulan bukas, sa bahay na lang tayo.
+        extra_words:
+          - kahapon
+          - mahal
+          - mainit
+  - id: hypotheticals-2-review-05
+    title: Sana noon - Production
+    xp: 10
+    exercises:
+      - audio: naging_aral_ko_na_iyon
+        audio_text: Naging aral ko na iyon.
+        type: choice
+        prompt: "'Naging aral ko na iyon' means..."
+        answer: That became a lesson for me
+        distractors:
+          - I forgot about it
+          - I did it again
+          - I never knew
+      - audio: sana_hindi_na_lang_ako_sumama_noon
+        type: fill_blank
+        sentence: ___ hindi na lang ako sumama noon.
+        translation: I wish I just hadn't gone along back then.
+        answer: Sana
+        options:
+          - Sana
+          - Kaya
+          - Dahil
+      - audio: kung_nakinig_sana_ako_hindi_ito_nangyari
+        audio_text: Kung nakinig sana ako, hindi ito nangyari.
+        type: choice
+        prompt: Which sentence regrets something that cannot be changed?
+        answer: Kung nakinig sana ako, hindi ito nangyari.
+        distractors:
+          - Makikinig ako bukas.
+          - Nakikinig ako ngayon.
+          - Ayoko makinig.
+      - type: match
+        pairs:
+          - tl: kung nakinig sana ako
+            en: if only I had listened
+          - tl: hindi na maibabalik
+            en: it can't be undone
+          - tl: nakaraan
+            en: the past
+          - tl: aral
+            en: lesson learned
+      - type: translate
+        prompt_en: If we had left earlier, we wouldn't have missed the flight.
+        answer_tl: Kung umalis sana tayo nang maaga, hindi natin naabutan ang eroplano.
+        accept:
+          - Kung mas maaga tayong umalis, hindi tayo na-late sa eroplano
+        extra_words:
+          - huli
+          - mahal
+          - bukas
+      - type: fill_blank
+        sentence: ___ na ang nakaraan, hindi na iyon maibabalik.
+        translation: The past is done, it can't be brought back.
+        answer: Tapos
+        options:
+          - Tapos
+          - Bukas
+          - Bago
+      - audio: sana_noon_pa_ako_nagsimula
+        type: translate
+        prompt_tl: Sana noon pa ako nagsimula, pero mabuti nang huli kaysa hindi.
+        answer_en: I wish I had started sooner, but better late than never.
+        accept:
+          - I should have begun earlier, still, late is better than never
+        extra_words:
+          - earlier
+          - refused
+          - cheaper
+      - audio: kung_nakinig_sana_ako_hindi_ito_nangyari
+        type: listen
+        answer_tl: Kung nakinig sana ako, hindi ito nangyari
+        accept:
+          - Kung nakinig sana ako hindi ito nangyari
+        extra_words:
+          - nakaraan
+          - aral
+  - id: hypotheticals-3-review-05
+    title: Ano ang gagawin mo - Production
+    xp: 10
+    exercises:
+      - audio: gagawin_ko_siguro_ganito
+        type: fill_blank
+        sentence: ___ ko siguro ganito, pero baka mali rin ako.
+        translation: I'd probably do it this way, but I could be wrong too.
+        answer: Gagawin
+        options:
+          - Gagawin
+          - Ginawa
+          - Gagawa
+      - type: match
+        pairs:
+          - tl: ano ang gagawin mo
+            en: what would you do
+          - tl: siguro ganito
+            en: probably something like this
+          - tl: hindi ko kaya
+            en: I couldn't do it
+          - tl: mahirap sagutin
+            en: hard to answer
+      - audio: kung_ako_iyon_aalis_na_ako_at_maghahanap_ng_bago
+        audio_text: Kung ako iyon, aalis na ako at maghahanap ng bago.
+        type: choice
+        prompt: Which answer to a hypothetical actually commits to something?
+        answer: Kung ako iyon, aalis na ako at maghahanap ng bago.
+        distractors:
+          - Ewan ko.
+          - Hindi ko iyon iisipin.
+          - Bakit mo ako tinatanong?
+      - audio: mahirap_sagutin_iyan_dahil_hindi_ko_pa_naranasan
+        type: translate
+        prompt_tl: Mahirap sagutin iyan dahil hindi ko pa naranasan.
+        answer_en: That's hard to answer because I haven't experienced it.
+        accept:
+          - It's a hard question since I've never been through it
+        extra_words:
+          - easy
+          - cheaper
+          - tomorrow
+      - type: fill_blank
+        sentence: Ano ang ___ mo kung ikaw ang nasa lugar ko?
+        translation: What would you do if you were in my place?
+        answer: gagawin
+        options:
+          - gagawin
+          - ginawa
+          - ginagawa
+      - type: translate
+        prompt_en: I honestly don't think I could do that.
+        answer_tl: Sa totoo lang, hindi ko yata kayang gawin iyon.
+        extra_words:
+          - madali
+          - bukas
+          - mura
+      - audio: kung_ako_iyon_aalis_na_ako_at_maghahanap_ng_bago
+        type: listen
+        answer_tl: Kung ako iyon, aalis na ako at maghahanap ng bago
+        accept:
+          - Kung ako iyon aalis na ako at maghahanap ng bago
+        extra_words:
+          - gagawin
+          - kaya
+      - audio: sa_lugar_ko
+        audio_text: Sa lugar ko
+        type: choice
+        prompt: "'Sa lugar ko' in a hypothetical means..."
+        answer: In my position
+        distractors:
+          - At my house
+          - In my hometown
+          - On my street
+  - id: hypotheticals-4-review-05
+    title: Mga posibleng bunga - Production
+    xp: 10
+    exercises:
+      - audio: kung_tataas_ang_pamasahe_mas_marami_ang_maglalakad
+        audio_text: Kung tataas ang pamasahe, mas marami ang maglalakad.
+        type: choice
+        prompt: Which sentence traces a consequence of a hypothetical?
+        answer: Kung tataas ang pamasahe, mas marami ang maglalakad.
+        distractors:
+          - Mahal ang pamasahe.
+          - Naglakad ako kahapon.
+          - Ayoko sa pamasahe.
+      - type: match
+        pairs:
+          - tl: bunga
+            en: consequence
+          - tl: mangyayari
+            en: will happen
+          - tl: maaapektuhan
+            en: will be affected
+          - tl: sa huli
+            en: ultimately
+      - audio: kung_isasara_nila_ang_tulay_maaapektuhan_ang_libo
+        type: translate
+        prompt_tl: Kung isasara nila ang tulay, maaapektuhan ang libo-libong tao.
+        answer_en: If they close the bridge, thousands of people will be affected.
+        accept:
+          - Closing the bridge would affect thousands of people
+        extra_words:
+          - nobody
+          - cheaper
+          - yesterday
+      - type: fill_blank
+        sentence: Malaki ang magiging ___ nito sa maliliit na negosyo.
+        translation: This will have a big consequence for small businesses.
+        answer: bunga
+        options:
+          - bunga
+          - gabi
+          - gutom
+      - type: translate
+        prompt_en: In that case, we'd have to change the whole plan.
+        answer_tl: Kung ganoon, kailangan nating baguhin ang buong plano.
+        extra_words:
+          - tapos
+          - mahal
+          - kahapon
+      - audio: kung_isasara_nila_ang_tulay
+        type: listen
+        answer_tl: Kung isasara nila ang tulay
+        extra_words:
+          - bunga
+          - mangyayari
+      - audio: kung_ganoon
+        audio_text: Kung ganoon
+        type: choice
+        prompt: "'Kung ganoon' links to..."
+        answer: What follows from what was just said
+        distractors:
+          - A change of topic
+          - A greeting
+          - An apology
+      - audio: ano_kaya_ang_mangyayari_kung_wala_tayong_ginawa
+        type: fill_blank
+        sentence: Ano kaya ang ___ kung wala tayong ginawa?
+        translation: What would happen if we did nothing?
+        answer: mangyayari
+        options:
+          - mangyayari
+          - nangyari
+          - nangyayari

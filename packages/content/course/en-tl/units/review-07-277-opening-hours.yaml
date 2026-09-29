@@ -1,0 +1,413 @@
+# Generated from 277-opening-hours.yaml. Review pass 7 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: opening-hours-review-07
+title: Opening hours - Review 7
+section: out-and-about
+description: "Review opening hours. Recommended interval: six weeks later."
+tip: Answer from memory before using choices or hints. This interleaved practice pass changes the exercise
+  order between reviews.
+lessons:
+  - id: opening-hours-6-review-07
+    title: Planning errands - Interleaved practice
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Ano po ang ___ ninyo bukas?
+        translation: What is your plan tomorrow?
+        answer: plano
+        options:
+          - plano
+          - bayad
+          - oras
+      - audio: tawagan_po_muna_natin_bago_pumunta
+        audio_text: Tawagan po muna natin bago pumunta.
+        type: choice
+        prompt: "'Tawagan po muna natin bago pumunta' means..."
+        answer: Let's call first before going
+        distractors:
+          - Let's go now and call later
+          - Let's cancel the trip
+          - Let's wait until tomorrow
+      - audio: marami_pong_tao_tuwing_tanghali
+        type: listen
+        answer_tl: Marami pong tao tuwing tanghali
+        extra_words:
+          - umaga
+          - iwas
+      - type: translate
+        prompt_en: We will go early tomorrow.
+        answer_tl: Maaga po tayong pupunta bukas.
+        extra_words:
+          - gabi
+          - sarado
+          - mamaya
+      - audio: anong_oras_po_kayo_bukas_at_sarado
+        audio_text: Anong oras po kayo bukas at sarado?
+        type: choice
+        prompt: "You want to plan a trip to the office. Ask about their hours:"
+        answer: Anong oras po kayo bukas at sarado?
+        distractors:
+          - Magkano po ang bayad ninyo?
+          - Sino po ang kausap ko?
+          - Nasaan po ang resibo ko?
+      - type: translate
+        prompt_en: I will go in the morning to avoid the crowd.
+        answer_tl: Pupunta po ako sa umaga para iwas sa dami ng tao.
+        extra_words:
+          - gabi
+          - sarado
+          - mamaya
+      - type: match
+        pairs:
+          - tl: iwas
+            en: to avoid
+          - tl: dami ng tao
+            en: crowd
+          - tl: tanghali
+            en: noon
+          - tl: plano
+            en: plan
+      - type: translate
+        prompt_tl: Marami pong tao tuwing tanghali.
+        answer_en: There are many people at noon.
+        extra_words:
+          - morning
+          - few
+          - closed
+  - id: opening-hours-5-review-07
+    title: Cutting it close - Interleaved practice
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ na lang po kayo bumalik.
+        translation: Just come back tomorrow.
+        answer: Bukas
+        options:
+          - Bukas
+          - Kahapon
+          - Kanina
+      - type: translate
+        prompt_tl: Huling customer na po kayo.
+        answer_en: You are the last customer.
+        extra_words:
+          - first
+          - next
+          - only
+      - audio: pwede_pa_po_ba_akong_pumasok_bago_magsara
+        audio_text: Pwede pa po ba akong pumasok bago magsara?
+        type: choice
+        prompt: How do you ask them to squeeze you in before closing?
+        answer: Pwede pa po ba akong pumasok bago magsara?
+        distractors:
+          - Pwede po bang magbayad bukas?
+          - Pwede po bang mag-book ng slot?
+          - Pwede po bang mag-iwan ng gamit?
+      - audio: malapit_na_po_kaming_magsara
+        type: listen
+        answer_tl: Malapit na po kaming magsara
+        extra_words:
+          - bukas
+          - abutan
+      - type: translate
+        prompt_en: I did not make it in time.
+        answer_tl: Hindi ko po naabutan.
+        extra_words:
+          - sarado
+          - bukas
+          - mamaya
+      - type: match
+        pairs:
+          - tl: huling customer
+            en: last customer
+          - tl: malapit nang magsara
+            en: about to close
+          - tl: abutan
+            en: to make it in time
+          - tl: bukas na lang
+            en: tomorrow instead
+      - audio: malapit_na_po_kaming_magsara
+        audio_text: Malapit na po kaming magsara.
+        type: choice
+        prompt: "'Malapit na po kaming magsara' means..."
+        answer: We are about to close
+        distractors:
+          - We just opened
+          - We are moving location
+          - We are fully booked
+      - type: translate
+        prompt_en: Will I still make it if I leave now?
+        answer_tl: Maaabutan ko pa po ba kung aalis ako ngayon?
+        extra_words:
+          - sarado
+          - bukas
+          - mamaya
+  - id: opening-hours-4-review-07
+    title: Holidays - Interleaved practice
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Are you open on the holiday?
+        answer_tl: Bukas po ba kayo sa piyesta opisyal?
+        extra_words:
+          - sarado
+          - Linggo
+          - mamaya
+      - type: fill_blank
+        sentence: Balik po sa ___ na oras sa Lunes.
+        translation: We go back to regular hours on Monday.
+        answer: normal
+        options:
+          - normal
+          - sarado
+          - huli
+      - type: translate
+        prompt_tl: Sarado po ang mga opisina ng gobyerno sa holiday.
+        answer_en: Government offices are closed on the holiday.
+        extra_words:
+          - malls
+          - open
+          - busy
+      - audio: bukas_pa_rin_po_ang_mall_sa_holiday
+        audio_text: Bukas pa rin po ang mall sa holiday.
+        type: choice
+        prompt: "'Bukas pa rin po ang mall sa holiday' means..."
+        answer: The mall is still open on the holiday
+        distractors:
+          - The mall closes on holidays
+          - The mall opens later on holidays
+          - The mall is full on holidays
+      - audio: walang_pasok_bukas
+        type: listen
+        answer_tl: Walang pasok bukas
+        extra_words:
+          - holiday
+          - sarado
+      - type: translate
+        prompt_en: I will go before the holiday.
+        answer_tl: Pupunta po ako bago ang holiday.
+        extra_words:
+          - pagkatapos
+          - sarado
+          - mamaya
+      - type: match
+        pairs:
+          - tl: piyesta opisyal
+            en: public holiday
+          - tl: walang pasok
+            en: no work or school
+          - tl: bakasyon
+            en: vacation
+          - tl: normal na oras
+            en: regular hours
+      - audio: walang_pasok_bukas
+        audio_text: Walang pasok bukas.
+        type: choice
+        prompt: "'Walang pasok bukas' means..."
+        answer: There is no work or school tomorrow
+        distractors:
+          - There is no entrance fee tomorrow
+          - The office moves tomorrow
+          - The road is closed tomorrow
+  - id: opening-hours-3-review-07
+    title: Days of the week - Interleaved practice
+    xp: 10
+    exercises:
+      - audio: tuwing_martes_po_kami_sarado
+        audio_text: Tuwing Martes po kami sarado.
+        type: choice
+        prompt: "'Tuwing Martes po kami sarado' means..."
+        answer: We are closed every Tuesday
+        distractors:
+          - We open every Tuesday
+          - We are closed this Tuesday only
+          - We are busy on Tuesdays
+      - type: translate
+        prompt_en: We are open Monday to Friday.
+        answer_tl: Bukas po kami mula Lunes hanggang Biyernes.
+        extra_words:
+          - Sabado
+          - sarado
+          - gabi
+      - type: fill_blank
+        sentence: Sarado po kami tuwing ___ ng linggo.
+        translation: We are closed on weekends.
+        answer: katapusan
+        options:
+          - katapusan
+          - simula
+          - gitna
+      - type: translate
+        prompt_tl: Mas maaga po kaming magsasara sa Sabado.
+        answer_en: We close earlier on Saturday.
+        extra_words:
+          - later
+          - Monday
+          - never
+      - audio: anong_mga_araw_po_kayo_bukas
+        audio_text: Anong mga araw po kayo bukas?
+        type: choice
+        prompt: How do you ask which days they are open?
+        answer: Anong mga araw po kayo bukas?
+        distractors:
+          - Anong oras po kayo bukas?
+          - Magkano po ang bukas?
+          - Saan po kayo bukas?
+      - audio: bukas_po_kami_mula_lunes_hanggang_biyernes
+        type: listen
+        answer_tl: Bukas po kami mula Lunes hanggang Biyernes
+        extra_words:
+          - Sabado
+          - sarado
+      - type: translate
+        prompt_en: Wednesday is a good day to go.
+        answer_tl: Maganda pong pumunta sa Miyerkules.
+        extra_words:
+          - Lunes
+          - sarado
+          - mamaya
+      - type: match
+        pairs:
+          - tl: Lunes
+            en: Monday
+          - tl: Miyerkules
+            en: Wednesday
+          - tl: Biyernes
+            en: Friday
+          - tl: katapusan ng linggo
+            en: weekend
+  - id: opening-hours-2-review-07
+    title: From when to when - Interleaved practice
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: mula
+            en: from
+          - tl: hanggang
+            en: until
+          - tl: umaga
+            en: morning
+          - tl: gabi
+            en: evening
+      - audio: mula_alas_otso_hanggang_alas_singko
+        audio_text: Mula alas-otso hanggang alas-singko.
+        type: choice
+        prompt: "'Mula alas-otso hanggang alas-singko' means..."
+        answer: From eight until five
+        distractors:
+          - From five until eight
+          - Only at eight
+          - Between eight and nine
+      - type: translate
+        prompt_en: We are open from nine in the morning.
+        answer_tl: Bukas po kami mula alas-nuwebe ng umaga.
+        extra_words:
+          - gabi
+          - sarado
+          - hanggang
+      - type: fill_blank
+        sentence: Bukas po kami ___ alas-diyes ng gabi.
+        translation: We are open until ten in the evening.
+        answer: hanggang
+        options:
+          - hanggang
+          - mula
+          - tuwing
+      - type: translate
+        prompt_tl: Bukas po kami buong araw.
+        answer_en: We are open all day.
+        extra_words:
+          - night
+          - closed
+          - half
+      - audio: may_break_po_ba_kayo_sa_tanghali
+        audio_text: May break po ba kayo sa tanghali?
+        type: choice
+        prompt: How do you ask about lunch break hours?
+        answer: May break po ba kayo sa tanghali?
+        distractors:
+          - Magkano po ang tanghali?
+          - Saan po ang tanghali?
+          - Sino po ang nasa tanghali?
+      - audio: mula_alas_otso_hanggang_alas_singko
+        type: listen
+        answer_tl: Mula alas-otso hanggang alas-singko
+        extra_words:
+          - gabi
+          - umaga
+      - type: translate
+        prompt_en: Until what time are you open?
+        answer_tl: Hanggang anong oras po kayo bukas?
+        extra_words:
+          - mula
+          - sarado
+          - magkano
+  - id: opening-hours-1-review-07
+    title: Open and closed - Interleaved practice
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Are you open on Saturday?
+        answer_tl: Bukas po ba kayo sa Sabado?
+        extra_words:
+          - Linggo
+          - sarado
+          - mamaya
+      - type: match
+        pairs:
+          - tl: bukas
+            en: open
+          - tl: sarado
+            en: closed
+          - tl: oras
+            en: hours
+          - tl: araw
+            en: day
+      - audio: bukas_po_ba_kayo
+        audio_text: Bukas po ba kayo?
+        type: choice
+        prompt: "'Bukas po ba kayo?' means..."
+        answer: Are you open?
+        distractors:
+          - Are you closing?
+          - Are you here tomorrow?
+          - Are you busy?
+      - audio: bukas_ba_kayo_bukas
+        audio_text: Bukas ba kayo bukas?
+        type: choice
+        prompt: In 'Bukas ba kayo bukas?' the second 'bukas' means...
+        answer: Tomorrow
+        distractors:
+          - Open
+          - Early
+          - Late
+      - type: translate
+        prompt_tl: Sarado po kami tuwing Linggo.
+        answer_en: We are closed on Sundays.
+        extra_words:
+          - open
+          - Monday
+          - holiday
+      - type: fill_blank
+        sentence: Anong ___ po kayo nagbubukas?
+        translation: What time do you open?
+        answer: oras
+        options:
+          - oras
+          - araw
+          - buwan
+      - audio: sarado_po_kami_tuwing_linggo
+        type: listen
+        answer_tl: Sarado po kami tuwing Linggo
+        extra_words:
+          - bukas
+          - Sabado
+      - audio: nagsasara_po_kami_ng_alas_nuwebe
+        audio_text: Nagsasara po kami ng alas-nuwebe.
+        type: choice
+        prompt: "'Nagsasara po kami ng alas-nuwebe' means..."
+        answer: We close at nine
+        distractors:
+          - We open at nine
+          - We are closed for nine days
+          - We close in nine minutes

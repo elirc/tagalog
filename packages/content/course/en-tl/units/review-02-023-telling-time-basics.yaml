@@ -1,0 +1,417 @@
+# Generated from 023-telling-time-basics.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: telling-time-basics-review-02
+title: Telling the time - Review 2
+section: foundations
+description: "Review telling the time. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: telling-time-basics-2-review-02
+    title: The hours - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Alas-sais ako gumigising.
+        answer_en: I wake up at six.
+        extra_words:
+          - seven
+          - sleep
+          - night
+      - audio: alas_otso
+        audio_text: Alas-otso.
+        type: choice
+        prompt: "'Alas-otso' is..."
+        answer: Eight o'clock
+        distractors:
+          - Ten o'clock
+          - Two o'clock
+          - Eighteen minutes
+      - type: match
+        pairs:
+          - tl: alas-tres
+            en: three o'clock
+          - tl: alas-kwatro
+            en: four o'clock
+          - tl: alas-sais
+            en: six o'clock
+          - tl: alas-dose
+            en: twelve o'clock
+      - type: translate
+        prompt_tl: Alas-dose ng tanghali ang pahinga namin.
+        answer_en: Our break is at twelve noon.
+        extra_words:
+          - night
+          - dinner
+          - six
+      - type: translate
+        prompt_en: The store opens at nine.
+        answer_tl: Nagbubukas ang tindahan nang alas-nuwebe.
+        extra_words:
+          - sarado
+          - alas-dose
+          - bahay
+      - audio: alas_onse
+        audio_text: Alas-onse.
+        type: choice
+        prompt: Which is eleven o'clock?
+        answer: alas-onse
+        distractors:
+          - alas-dose
+          - alas-diyes
+          - alas-nuwebe
+      - audio: alas_diyes_ng_gabi
+        type: listen
+        answer_tl: Alas-diyes ng gabi
+        extra_words:
+          - umaga
+          - alas-otso
+      - type: fill_blank
+        sentence: Nagsisimula ang klase nang ___.
+        translation: Class starts at seven.
+        answer: alas-siyete
+        options:
+          - alas-siyete
+          - alas-dose
+          - ala-una
+  - id: telling-time-basics-3-review-02
+    title: Halves and quarters - Guided recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Alas-tres ___ ang meeting.
+        translation: The meeting is at half past three.
+        answer: y medya
+        options:
+          - y medya
+          - kinse
+          - eksakto
+      - type: translate
+        prompt_tl: Alas-singko y medya ng hapon.
+        answer_en: Half past five in the afternoon.
+        extra_words:
+          - morning
+          - six
+          - sharp
+      - audio: alas_otso_y_medya
+        audio_text: Alas-otso y medya.
+        type: choice
+        prompt: "'Alas-otso y medya' is..."
+        answer: 8:30
+        distractors:
+          - 8:15
+          - 7:30
+          - 8:45
+      - type: match
+        pairs:
+          - tl: y medya
+            en: half past
+          - tl: kinse
+            en: fifteen
+          - tl: kalahating oras
+            en: half an hour
+          - tl: eksakto
+            en: exactly
+      - type: translate
+        prompt_tl: Kinse minutos na lang.
+        answer_en: Only fifteen minutes left.
+        accept:
+          - Just fifteen more minutes
+        extra_words:
+          - thirty
+          - hours
+          - early
+      - type: translate
+        prompt_en: Wait half an hour.
+        answer_tl: Maghintay ka ng kalahating oras.
+        extra_words:
+          - minuto
+          - alas-dos
+          - umalis
+      - audio: alas_dos_eksakto
+        audio_text: Alas-dos eksakto.
+        type: choice
+        prompt: How do you say 'exactly two o'clock'?
+        answer: alas-dos eksakto
+        distractors:
+          - alas-dos y medya
+          - alas-dos kinse
+          - ala-una eksakto
+      - audio: alas_kwatro_y_medya
+        type: listen
+        answer_tl: Alas-kwatro y medya
+        extra_words:
+          - alas-tres
+          - kinse
+  - id: telling-time-basics-4-review-02
+    title: Parts of the day - Guided recall
+    xp: 10
+    exercises:
+      - audio: alas_dose_ng_tanghali
+        type: listen
+        answer_tl: Alas-dose ng tanghali
+        extra_words:
+          - gabi
+          - alas-otso
+      - type: fill_blank
+        sentence: Alas-otso ng ___ ang hapunan namin.
+        translation: Our dinner is at eight in the evening.
+        answer: gabi
+        options:
+          - gabi
+          - umaga
+          - tanghali
+      - type: translate
+        prompt_tl: Alas-sais ng umaga ako umaalis.
+        answer_en: I leave at six in the morning.
+        extra_words:
+          - evening
+          - arrive
+          - seven
+      - audio: alas_tres_ng_madaling_araw
+        audio_text: Alas-tres ng madaling araw.
+        type: choice
+        prompt: "'Alas-tres ng madaling araw' is..."
+        answer: 3 a.m.
+        distractors:
+          - 3 p.m.
+          - Noon
+          - Midnight
+      - type: match
+        pairs:
+          - tl: madaling araw
+            en: very early morning
+          - tl: umaga
+            en: morning
+          - tl: tanghali
+            en: noon
+          - tl: gabi
+            en: night
+      - type: translate
+        prompt_tl: Tanghali na, kumain na tayo.
+        answer_en: It is noon, let's eat.
+        extra_words:
+          - night
+          - sleep
+          - early
+      - type: translate
+        prompt_en: I sleep at ten at night.
+        answer_tl: Natutulog ako nang alas-diyes ng gabi.
+        extra_words:
+          - umaga
+          - gumigising
+          - alas-sais
+      - audio: hapon
+        audio_text: Hapon.
+        type: choice
+        prompt: Which part of the day is 'hapon'?
+        answer: Afternoon
+        distractors:
+          - Morning
+          - Midnight
+          - Dawn
+  - id: telling-time-basics-5-review-02
+    title: Early and late - Guided recall
+    xp: 10
+    exercises:
+      - audio: kanina
+        audio_text: Kanina.
+        type: choice
+        prompt: Which word points to a time already past today?
+        answer: kanina
+        distractors:
+          - mamaya
+          - bukas
+          - maya-maya
+      - audio: mamaya_na_lang
+        type: listen
+        answer_tl: Mamaya na lang
+        extra_words:
+          - kanina
+          - ngayon
+      - type: fill_blank
+        sentence: ___ na lang tayo mag-usap.
+        translation: Let's talk later.
+        answer: Mamaya
+        options:
+          - Mamaya
+          - Kanina
+          - Maaga
+      - type: translate
+        prompt_tl: Maaga akong gumising kanina.
+        answer_en: I woke up early a while ago.
+        accept:
+          - I got up early this morning
+        extra_words:
+          - late
+          - tomorrow
+          - slept
+      - audio: nahuli_ako_sa_trabaho
+        audio_text: Nahuli ako sa trabaho.
+        type: choice
+        prompt: "'Nahuli ako sa trabaho' means..."
+        answer: I was late for work
+        distractors:
+          - I left work early
+          - I was caught at work
+          - I finished work
+      - type: match
+        pairs:
+          - tl: maaga
+            en: early
+          - tl: huli
+            en: late
+          - tl: mamaya
+            en: later
+          - tl: kanina
+            en: earlier
+      - type: translate
+        prompt_tl: Sandali lang, maya-maya lang siya.
+        answer_en: Just a moment, he will be here shortly.
+        extra_words:
+          - tomorrow
+          - never
+          - early
+      - type: translate
+        prompt_en: Please come early.
+        answer_tl: Maaga ka sanang dumating.
+        accept:
+          - Sana maaga ka dumating
+        extra_words:
+          - huli
+          - mamaya
+          - salamat
+  - id: telling-time-basics-6-review-02
+    title: Setting a time - Guided recall
+    xp: 10
+    exercises:
+      - audio: maya_maya_lang_papunta_na_ako
+        audio_text: Maya-maya lang, papunta na ako.
+        type: choice
+        prompt: A friend says 'Maya-maya lang, papunta na ako.' They are...
+        answer: On the way and arriving soon
+        distractors:
+          - Not coming at all
+          - Already at home
+          - Waiting for you to arrive
+      - type: translate
+        prompt_en: I will arrive at six thirty.
+        answer_tl: Darating ako nang alas-sais y medya.
+        extra_words:
+          - aalis
+          - umaga
+          - alas-otso
+      - audio: anong_oras_ka_darating
+        type: listen
+        answer_tl: Anong oras ka darating
+        extra_words:
+          - aalis
+          - saan
+      - type: fill_blank
+        sentence: Anong oras ang ___ ng pelikula?
+        translation: What time does the movie start?
+        answer: simula
+        options:
+          - simula
+          - tapos
+          - dating
+      - type: translate
+        prompt_tl: Anong oras ka darating?
+        answer_en: What time will you arrive?
+        extra_words:
+          - leave
+          - where
+          - who
+      - type: match
+        pairs:
+          - tl: magkita
+            en: to meet
+          - tl: dating
+            en: arrival
+          - tl: simula
+            en: start
+          - tl: tapos
+            en: finished
+      - audio: alas_tres_ng_hapon_tayo_magkita
+        audio_text: Alas-tres ng hapon tayo magkita.
+        type: choice
+        prompt: You want to meet at 3 p.m. You say...
+        answer: Alas-tres ng hapon tayo magkita
+        distractors:
+          - Alas-tres ng umaga tayo magkita
+          - Alas-tres ng gabi tayo magkita
+          - Alas-tres ng madaling araw tayo magkita
+      - type: translate
+        prompt_tl: Sige, hihintayin kita nang alas-kwatro.
+        answer_en: Okay, I will wait for you at four.
+        extra_words:
+          - five
+          - leave
+          - tomorrow
+  - id: telling-time-basics-1-review-02
+    title: Anong oras na? - Guided recall
+    xp: 10
+    exercises:
+      - audio: anong_oras_na
+        audio_text: Anong oras na?
+        type: choice
+        prompt: "'Anong oras na?' means..."
+        answer: What time is it?
+        distractors:
+          - What day is it?
+          - How long is it?
+          - When are you leaving?
+      - type: match
+        pairs:
+          - tl: oras
+            en: hour
+          - tl: minuto
+            en: minute
+          - tl: anong oras
+            en: what time
+          - tl: relo
+            en: clock
+      - type: translate
+        prompt_tl: Alas-nuwebe pa lang.
+        answer_en: It is only nine o'clock.
+        extra_words:
+          - ten
+          - already
+          - late
+      - type: translate
+        prompt_en: It is five o'clock.
+        answer_tl: Alas-singko na.
+        extra_words:
+          - ala-una
+          - oras
+          - hindi
+      - audio: ala_una
+        audio_text: Ala-una.
+        type: choice
+        prompt: How do you say one o'clock?
+        answer: ala-una
+        distractors:
+          - alas-una
+          - alas-uno
+          - ala-uno
+      - audio: anong_oras_na_po
+        type: listen
+        answer_tl: Anong oras na po
+        extra_words:
+          - alas
+          - kailan
+      - type: fill_blank
+        sentence: ___ oras na po?
+        translation: What time is it?
+        answer: Anong
+        options:
+          - Anong
+          - Ilang
+          - Saan
+      - type: translate
+        prompt_tl: Alas-dos na.
+        answer_en: It is two o'clock.
+        extra_words:
+          - three
+          - minutes
+          - early

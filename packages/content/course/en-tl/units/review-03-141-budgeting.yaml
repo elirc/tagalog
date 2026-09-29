@@ -1,0 +1,408 @@
+# Generated from 141-budgeting.yaml. Review pass 3 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: budgeting-review-03
+title: Budgeting - Review 3
+section: everyday
+description: "Review budgeting. Recommended interval: three days later."
+tip: Answer from memory before using choices or hints. This active recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: budgeting-3-review-03
+    title: Enough or not enough - Active recall
+    xp: 10
+    exercises:
+      - audio: sobra_pa_nga
+        audio_text: Sobra pa nga.
+        type: choice
+        prompt: "'Sobra pa nga' means..."
+        answer: There's even extra
+        distractors:
+          - It's short
+          - It's exactly right
+          - It's all gone
+      - audio: sapat_na_po_ito
+        type: listen
+        answer_tl: Sapat na po ito
+        extra_words:
+          - kulang
+          - pera
+      - type: translate
+        prompt_tl: Kung titipid tayo, kakasyahin natin.
+        answer_en: If we're careful, we'll make it fit.
+        accept:
+          - If we save
+          - we can make it fit
+        extra_words:
+          - spend
+          - week
+          - budget
+      - type: match
+        pairs:
+          - tl: sapat
+            en: enough
+          - tl: kulang
+            en: not enough
+          - tl: sobra
+            en: more than enough
+          - tl: kasya
+            en: it fits
+      - audio: kasya_ba_ito
+        audio_text: Kasya ba ito?
+        type: choice
+        prompt: "'Kasya ba ito?' means..."
+        answer: Is this enough to cover it?
+        distractors:
+          - Is this expensive?
+          - Is this yours?
+          - Is this new?
+      - type: translate
+        prompt_tl: Kulang pa ng limang daan.
+        answer_en: It's still five hundred short.
+        extra_words:
+          - extra
+          - month
+          - salary
+      - type: translate
+        prompt_en: A thousand is enough for the week.
+        answer_tl: Sapat na ang isang libo sa isang linggo.
+        extra_words:
+          - kulang
+          - buwan
+          - sobra
+      - type: fill_blank
+        sentence: ___ na ang natira para sa pamasahe.
+        translation: What's left isn't enough for fare.
+        answer: Kulang
+        options:
+          - Kulang
+          - Sobra
+          - Sapat
+  - id: budgeting-4-review-03
+    title: Cutting expenses - Active recall
+    xp: 15
+    exercises:
+      - audio: magtipid_tayo_ngayong_buwan
+        type: listen
+        answer_tl: Magtipid tayo ngayong buwan
+        extra_words:
+          - gumastos
+          - linggo
+      - type: translate
+        prompt_tl: Kaunti-kaunting tipid, malaki rin sa huli.
+        answer_en: Small savings add up in the end.
+        extra_words:
+          - spend
+          - week
+          - nothing
+      - type: match
+        pairs:
+          - tl: magtipid
+            en: to economize
+          - tl: bawasan
+            en: to cut down
+          - tl: luho
+            en: luxury
+          - tl: kailangan
+            en: necessity
+      - audio: luho_lang_iyan
+        audio_text: Luho lang iyan.
+        type: choice
+        prompt: "'Luho lang iyan' means..."
+        answer: That's just a luxury
+        distractors:
+          - That's a necessity
+          - That's cheap
+          - That's broken
+      - type: translate
+        prompt_tl: Bawasan natin ang pag-order ng pagkain.
+        answer_en: Let's cut down on ordering food.
+        extra_words:
+          - increase
+          - fare
+          - month
+      - type: translate
+        prompt_en: I bring food from home to save money.
+        answer_tl: Nagbabaon ako ng pagkain para makatipid.
+        extra_words:
+          - bumibili
+          - mahal
+          - kotse
+      - type: fill_blank
+        sentence: Hindi kailangan iyan, ___ lang.
+        translation: That's not needed, it's just a want.
+        answer: gusto
+        options:
+          - gusto
+          - kailangan
+          - sapat
+      - type: choice
+        prompt: How do you say you stopped buying coffee outside?
+        answer: Tumigil ako sa pagbili ng kape sa labas
+        distractors:
+          - Bumibili pa rin ako ng kape araw-araw
+          - Nagtitinda ako ng kape sa labas
+          - Ayaw ko ng kape kahit kailan
+  - id: budgeting-5-review-03
+    title: Tracking spending - Active recall
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_tl: Nagulat ako sa laki ng nagastos ko.
+        answer_en: I was surprised at how much I spent.
+        extra_words:
+          - saved
+          - small
+          - month
+      - audio: isinusulat_ko_ang_gastos_ko
+        audio_text: Isinusulat ko ang gastos ko.
+        type: choice
+        prompt: "'Isinusulat ko ang gastos ko' means..."
+        answer: I write down my expenses
+        distractors:
+          - I forget my expenses
+          - I share my expenses
+          - I pay my expenses late
+      - type: match
+        pairs:
+          - tl: listahan
+            en: list
+          - tl: resibo
+            en: receipt
+          - tl: talaan
+            en: record
+          - tl: bilang
+            en: count
+      - type: translate
+        prompt_tl: Itago mo ang resibo para may talaan.
+        answer_en: Keep the receipt so there's a record.
+        extra_words:
+          - throw
+          - money
+          - list
+      - type: translate
+        prompt_en: Where did all my money go?
+        answer_tl: Saan napunta ang pera ko?
+        extra_words:
+          - kailan
+          - sino
+          - gastos
+      - type: fill_blank
+        sentence: Gumawa ka ng ___ bago mamalengke.
+        translation: Make a list before going to the market.
+        answer: listahan
+        options:
+          - listahan
+          - resibo
+          - badyet
+      - type: choice
+        prompt: How do you say you check your expenses every night?
+        answer: Tinitingnan ko ang gastos ko tuwing gabi
+        distractors:
+          - Hindi ko na tinitingnan ang gastos ko
+          - Tinitingnan ko ang gastos ko isang beses sa isang taon
+          - Wala akong gastos tuwing gabi
+      - audio: nasaan_ang_resibo
+        type: listen
+        answer_tl: Nasaan ang resibo
+        extra_words:
+          - listahan
+          - pera
+  - id: budgeting-6-review-03
+    title: Talking about money plans - Active recall
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_tl: Paano mo hinahati ang sahod mo?
+        answer_en: How do you divide your salary?
+        extra_words:
+          - when
+          - spend
+          - money
+      - audio: ipon_muna_bago_luho
+        audio_text: Ipon muna bago luho.
+        type: choice
+        prompt: A friend says "Ipon muna bago luho." She means...
+        answer: Save first before splurging
+        distractors:
+          - Spend now, save later
+          - Never save anything
+          - Buy the luxury item today
+      - type: translate
+        prompt_en: I put aside a fifth for savings.
+        answer_tl: Nagtatabi ako ng ikalimang bahagi para sa ipon.
+        extra_words:
+          - gastos
+          - lahat
+          - wala
+      - type: fill_blank
+        sentence: Ang natira ay ___ ko sa bangko.
+        translation: I deposit the rest at the bank.
+        answer: nilalagay
+        options:
+          - nilalagay
+          - ginagastos
+          - hinihiram
+      - type: match
+        pairs:
+          - tl: ipon
+            en: savings
+          - tl: bayarin
+            en: bills
+          - tl: pamasahe
+            en: fare
+          - tl: baon
+            en: pocket money
+      - audio: may_badyet_ako_sa_lahat
+        type: listen
+        answer_tl: May badyet ako sa lahat
+        extra_words:
+          - wala
+          - gastos
+      - type: choice
+        prompt: How do you say budgeting got easier for you?
+        answer: Naging madali na sa akin ang pagbabadyet
+        distractors:
+          - Naging mahirap pa rin sa akin ang pagbabadyet
+          - Hindi ako nagbabadyet kahit kailan
+          - Wala akong sahod ngayong buwan
+      - type: translate
+        prompt_tl: Kapag may plano, hindi ka nauubusan bago sahod.
+        answer_en: When you have a plan, you don't run out before payday.
+        extra_words:
+          - always
+          - market
+          - expensive
+  - id: budgeting-1-review-03
+    title: Money words - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Malaki ang gastos ngayong buwan.
+        answer_en: Expenses are big this month.
+        extra_words:
+          - small
+          - week
+          - income
+      - type: fill_blank
+        sentence: Kulang ang ___ ko para sa lahat.
+        translation: My money isn't enough for everything.
+        answer: pera
+        options:
+          - pera
+          - oras
+          - bahay
+      - audio: wala_na_akong_pera
+        type: listen
+        answer_tl: Wala na akong pera
+        extra_words:
+          - marami
+          - gastos
+      - audio: sahod
+        audio_text: Sahod.
+        type: choice
+        prompt: "'Sahod' means..."
+        answer: Salary
+        distractors:
+          - Bill
+          - Receipt
+          - Coin
+      - type: translate
+        prompt_en: My salary comes every fifteenth.
+        answer_tl: Tuwing kinsenas ang sahod ko.
+        extra_words:
+          - buwan
+          - gastos
+          - wala
+      - type: match
+        pairs:
+          - tl: pera
+            en: money
+          - tl: gastos
+            en: expense
+          - tl: kita
+            en: income
+          - tl: badyet
+            en: budget
+      - audio: gastos
+        audio_text: Gastos.
+        type: choice
+        prompt: "'Gastos' means..."
+        answer: Expense
+        distractors:
+          - Income
+          - Savings
+          - Loan
+      - audio: kita
+        audio_text: Kita.
+        type: choice
+        prompt: "'Kita' about money means..."
+        answer: Earnings
+        distractors:
+          - Debt
+          - Change
+          - Coins
+  - id: budgeting-2-review-03
+    title: Planning the week - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Dalawang libo lang ang badyet ko sa isang linggo.
+        answer_en: My budget is only two thousand for one week.
+        extra_words:
+          - month
+          - big
+          - salary
+      - type: choice
+        prompt: How do you say you plan the budget every payday?
+        answer: Nagpaplano ako ng badyet tuwing sahod
+        distractors:
+          - Wala akong plano sa pera
+          - Nagpaplano ako ng bakasyon tuwing sahod
+          - Ginagastos ko agad ang sahod
+      - audio: paghatiin_natin_ang_badyet
+        type: listen
+        answer_tl: Paghatiin natin ang badyet
+        extra_words:
+          - gastos
+          - linggo
+      - type: translate
+        prompt_tl: Hiwalay ang pera para sa bayarin.
+        answer_en: The money for the bills is kept separate.
+        extra_words:
+          - together
+          - food
+          - week
+      - type: match
+        pairs:
+          - tl: linggo-linggo
+            en: weekly
+          - tl: buwan-buwan
+            en: monthly
+          - tl: paghatiin
+            en: to divide
+          - tl: itabi
+            en: to set aside
+      - audio: hinahati_ko_ang_pera_sa_linggo
+        audio_text: Hinahati ko ang pera sa linggo.
+        type: choice
+        prompt: "'Hinahati ko ang pera sa linggo' means..."
+        answer: I divide the money across the week
+        distractors:
+          - I spend the money in one day
+          - I save all the money
+          - I lend the money out
+      - type: translate
+        prompt_en: I set aside money for fare every week.
+        answer_tl: Nagtatabi ako ng pera para sa pamasahe linggo-linggo.
+        extra_words:
+          - pagkain
+          - buwan
+          - gastos
+      - type: fill_blank
+        sentence: ___ sa pagkain ang malaking bahagi ng badyet.
+        translation: The biggest part of the budget goes to food.
+        answer: Para
+        options:
+          - Para
+          - Wala
+          - Hindi

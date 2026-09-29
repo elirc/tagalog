@@ -1,0 +1,373 @@
+# Generated from 244-natural-disasters.yaml. Review pass 5 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: natural-disasters-review-05
+title: Natural disasters - Review 5
+section: out-and-about
+description: "Review natural disasters. Recommended interval: two weeks later."
+tip: Answer from memory before using choices or hints. This production pass changes the exercise order between
+  reviews.
+lessons:
+  - id: natural-disasters-5-review-05
+    title: After it passes - Production
+    xp: 10
+    exercises:
+      - audio: malaki_ang_pinsala
+        audio_text: Malaki ang pinsala.
+        type: choice
+        prompt: "'Malaki ang pinsala' means..."
+        answer: The damage is heavy
+        distractors:
+          - The loss is small
+          - The repair is quick
+          - The area is safe
+      - type: translate
+        prompt_tl: Nasira ang bubong ng kapitbahay.
+        answer_en: The neighbour's roof was destroyed.
+        extra_words:
+          - fixed, tomorrow, window
+      - type: fill_blank
+        sentence: May dumating na ___ mula sa barangay.
+        translation: Aid arrived from the barangay.
+        answer: tulong
+        options:
+          - tulong
+          - pinsala
+          - kidlat
+      - type: translate
+        prompt_en: We are cleaning up the yard.
+        answer_tl: Naglilinis kami ng bakuran.
+        extra_words:
+          - bubong, bukas, sira
+      - audio: walang_nasaktan_sa_amin
+        type: listen
+        answer_tl: Walang nasaktan sa amin
+        extra_words:
+          - marami, tulong
+      - audio: ligtas_naman_kami_salamat
+        audio_text: Ligtas naman kami, salamat.
+        type: choice
+        prompt: "'Ligtas naman kami, salamat' means..."
+        answer: We're safe though, thanks
+        distractors:
+          - We're leaving, thanks
+          - We lost everything
+          - We need help
+      - type: translate
+        prompt_tl: Unti-unti kaming bumabalik sa normal.
+        answer_en: We're slowly getting back to normal.
+        extra_words:
+          - damage, storm, tomorrow
+      - type: match
+        pairs:
+          - tl: pinsala
+            en: damage
+          - tl: nasira
+            en: got destroyed
+          - tl: naglinis
+            en: cleaned up
+          - tl: tulong
+            en: aid
+  - id: natural-disasters-6-review-05
+    title: Checking on people - Production
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: kailangan
+            en: need
+          - tl: magpadala
+            en: to send
+          - tl: naka-ligtas
+            en: made it through safely
+          - tl: nag-aalala
+            en: worried
+      - type: translate
+        prompt_tl: Nag-aalala kami sa inyo.
+        answer_en: We're worried about you.
+        extra_words:
+          - happy, tomorrow, send
+      - type: fill_blank
+        sentence: Salamat sa Diyos, ___ kaming lahat.
+        translation: Thank God, we all made it through safely.
+        answer: ligtas
+        options:
+          - ligtas
+          - pagod
+          - gutom
+      - audio: wala_pa_kaming_kuryente_dito
+        type: listen
+        answer_tl: Wala pa kaming kuryente dito
+        extra_words:
+          - tubig, tulong
+      - audio: puwede_kayong_tumuloy_dito_sa_amin
+        audio_text: Puwede kayong tumuloy dito sa amin.
+        type: choice
+        prompt: Which reply offers a place to stay?
+        answer: Puwede kayong tumuloy dito sa amin
+        distractors:
+          - Wala kaming lugar dito
+          - Bukas na lang kayo
+          - Malayo kayo sa amin
+      - type: translate
+        prompt_en: Take care, message us when the signal comes back.
+        answer_tl: Ingat kayo, mag-message kayo kapag bumalik ang signal.
+        extra_words:
+          - hindi, bukas, tubig
+      - audio: kumusta_kayo_diyan_ligtas_ba_kayo
+        audio_text: Kumusta kayo diyan? Ligtas ba kayo?
+        type: choice
+        prompt: You message a friend after a typhoon. The most natural opener is...
+        answer: Kumusta kayo diyan? Ligtas ba kayo?
+        distractors:
+          - Magkano ang bahay ninyo?
+          - Bukas ba kayo bukas?
+          - Saan ang palengke diyan?
+      - type: translate
+        prompt_en: Do you need anything? We can send help.
+        answer_tl: May kailangan ba kayo? Puwede kaming magpadala ng tulong.
+        extra_words:
+          - wala, bukas, mahal
+  - id: natural-disasters-1-review-05
+    title: Kinds of trouble - Production
+    xp: 10
+    exercises:
+      - audio: may_babala_ng_bagyo
+        type: listen
+        answer_tl: May babala ng bagyo
+        extra_words:
+          - baha, lindol
+      - audio: sakuna
+        audio_text: Sakuna.
+        type: choice
+        prompt: "'Sakuna' means..."
+        answer: A calamity or serious accident
+        distractors:
+          - A weather report
+          - An evacuation centre
+          - A rescue team
+      - type: translate
+        prompt_en: The weather is bad today.
+        answer_tl: Masama ang panahon ngayon.
+        extra_words:
+          - maganda, bukas, hangin
+      - type: match
+        pairs:
+          - tl: bagyo
+            en: typhoon
+          - tl: baha
+            en: flood
+          - tl: lindol
+            en: earthquake
+          - tl: kalamidad
+            en: disaster
+      - audio: bagyo
+        audio_text: Bagyo.
+        type: choice
+        prompt: "'Bagyo' means..."
+        answer: Typhoon
+        distractors:
+          - Drought
+          - Landslide
+          - Heatwave
+      - audio: pagguho_ng_lupa
+        audio_text: Pagguho ng lupa.
+        type: choice
+        prompt: "'Pagguho ng lupa' means..."
+        answer: Landslide
+        distractors:
+          - Storm surge
+          - Sinkhole
+          - Earthquake
+      - type: translate
+        prompt_tl: May paparating na bagyo.
+        answer_en: A typhoon is coming.
+        extra_words:
+          - flood, passed, small
+      - type: fill_blank
+        sentence: Malakas ang ___ at ulan kagabi.
+        translation: The wind and rain were strong last night.
+        answer: hangin
+        options:
+          - hangin
+          - lupa
+          - araw
+  - id: natural-disasters-2-review-05
+    title: Warnings and signals - Production
+    xp: 10
+    exercises:
+      - audio: manatili_po_kayo_sa_loob_ng_bahay
+        audio_text: Manatili po kayo sa loob ng bahay.
+        type: choice
+        prompt: Which sentence tells people to stay indoors?
+        answer: Manatili po kayo sa loob ng bahay
+        distractors:
+          - Lumabas po kayo ngayon
+          - Pumunta po kayo sa dagat
+          - Magtrabaho po kayo bukas
+      - type: translate
+        prompt_en: The storm will pass tonight.
+        answer_tl: Daraan ang bagyo mamayang gabi.
+        extra_words:
+          - kahapon, umaga, malakas
+      - type: match
+        pairs:
+          - tl: babala
+            en: warning
+          - tl: signal
+            en: storm signal
+          - tl: suspendido
+            en: suspended
+          - tl: klase
+            en: classes
+      - audio: signal_number_tatlo
+        audio_text: Signal number tatlo.
+        type: choice
+        prompt: "'Signal number tatlo' means..."
+        answer: Storm signal number three
+        distractors:
+          - Three days of rain
+          - Three centimetres of flood
+          - Three warnings today
+      - type: translate
+        prompt_en: Classes are suspended tomorrow.
+        answer_tl: Suspendido ang klase bukas.
+        extra_words:
+          - kahapon, trabaho, bukas
+      - type: fill_blank
+        sentence: May ___ ang PAGASA para sa Bikol.
+        translation: PAGASA has a warning for Bicol.
+        answer: babala
+        options:
+          - babala
+          - klase
+          - hangin
+      - type: translate
+        prompt_tl: Walang pasok sa trabaho ngayon.
+        answer_en: There's no work today.
+        extra_words:
+          - school, tomorrow, storm
+      - audio: mananatili_muna_tayo_sa_bahay
+        type: listen
+        answer_tl: Mananatili muna tayo sa bahay
+        extra_words:
+          - aalis, bagyo
+  - id: natural-disasters-3-review-05
+    title: Getting ready - Production
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Ilagay mo sa plastik ang mga papeles.
+        answer_en: Put the documents in plastic.
+        extra_words:
+          - burn, tomorrow, water
+      - type: match
+        pairs:
+          - tl: maghanda
+            en: to prepare
+          - tl: de-lata
+            en: canned food
+          - tl: kandila
+            en: candle
+          - tl: baterya
+            en: battery
+      - audio: maghanda_tayo_ng_tubig
+        audio_text: Maghanda tayo ng tubig.
+        type: choice
+        prompt: "'Maghanda tayo ng tubig' means..."
+        answer: Let's store some water
+        distractors:
+          - Let's boil some water
+          - Let's sell some water
+          - Let's ask for water
+      - type: translate
+        prompt_tl: Bumili tayo ng de-lata at bigas.
+        answer_en: Let's buy canned food and rice.
+        extra_words:
+          - candles, sold, tomorrow
+      - type: fill_blank
+        sentence: Magtabi tayo ng ___ para sa flashlight.
+        translation: Let's set aside batteries for the flashlight.
+        answer: baterya
+        options:
+          - baterya
+          - kandila
+          - tubig
+      - type: translate
+        prompt_en: Charge your phone now.
+        answer_tl: I-charge mo na ang telepono mo.
+        extra_words:
+          - patayin, bukas, kandila
+      - audio: itaas_natin_ang_mga_gamit
+        type: listen
+        answer_tl: Itaas natin ang mga gamit
+        extra_words:
+          - ibaba, baha
+      - audio: mahalagang_papeles
+        audio_text: Mahalagang papeles.
+        type: choice
+        prompt: "'Mahalagang papeles' means..."
+        answer: Important documents
+        distractors:
+          - Old newspapers
+          - Grocery lists
+          - Spare clothes
+  - id: natural-disasters-4-review-05
+    title: During the storm - Production
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: kidlat
+            en: lightning
+          - tl: kulog
+            en: thunder
+          - tl: bubong
+            en: roof
+          - tl: bintana
+            en: window
+      - audio: tumagas_ang_bubong
+        audio_text: Tumagas ang bubong.
+        type: choice
+        prompt: "'Tumagas ang bubong' means..."
+        answer: The roof is leaking
+        distractors:
+          - The roof blew off
+          - The roof is new
+          - The roof is high
+      - type: translate
+        prompt_tl: Isara mo ang mga bintana.
+        answer_en: Close the windows.
+        extra_words:
+          - open, roof, later
+      - type: fill_blank
+        sentence: Malakas ang ___ at kidlat sa labas.
+        translation: The thunder and lightning outside are strong.
+        answer: kulog
+        options:
+          - kulog
+          - bubong
+          - ulan
+      - type: translate
+        prompt_en: Don't go outside yet.
+        answer_tl: Huwag ka munang lumabas.
+        extra_words:
+          - pumasok, bukas, bagyo
+      - audio: lumakas_na_naman_ang_hangin
+        type: listen
+        answer_tl: Lumakas na naman ang hangin
+        extra_words:
+          - humina, ulan
+      - audio: ligtas_ba_ang_lahat_diyan
+        audio_text: Ligtas ba ang lahat diyan?
+        type: choice
+        prompt: Which sentence asks if everyone is safe?
+        answer: Ligtas ba ang lahat diyan?
+        distractors:
+          - Malakas ba ang ulan diyan?
+          - Umuwi na ba sila?
+          - May kuryente ba diyan?
+      - type: translate
+        prompt_tl: Layo tayo sa bintana kapag may kidlat.
+        answer_en: Let's stay away from the window when there's lightning.
+        extra_words:
+          - roof, tomorrow, close

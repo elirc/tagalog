@@ -1,0 +1,411 @@
+# Generated from 207-taking-the-bus.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: taking-the-bus-review-01
+title: Taking the bus - Review 1
+section: out-and-about
+description: "Review taking the bus. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: taking-the-bus-1-review-01
+    title: Bus words - Recognition
+    xp: 10
+    exercises:
+      - audio: konduktor
+        audio_text: Konduktor.
+        type: choice
+        prompt: "'Konduktor' means..."
+        answer: Conductor
+        distractors:
+          - Driver
+          - Mechanic
+          - Guard
+      - audio: biyahe
+        audio_text: Biyahe.
+        type: choice
+        prompt: "'Biyahe' means..."
+        answer: Trip
+        distractors:
+          - Ticket
+          - Seat
+          - Luggage
+      - type: translate
+        prompt_tl: Mahaba ang biyahe.
+        answer_en: The trip is long.
+        extra_words:
+          - short
+          - cheap
+          - bus
+      - type: fill_blank
+        sentence: Nasaan po ang ___ ko?
+        translation: Where is my ticket?
+        answer: tiket
+        options:
+          - tiket
+          - biyahe
+          - bagahe
+      - audio: mahaba_ang_biyahe
+        type: listen
+        answer_tl: Mahaba ang biyahe
+        extra_words:
+          - maikli
+          - bus
+      - audio: aircon_na_bus
+        audio_text: Aircon na bus.
+        type: choice
+        prompt: "'Aircon' on a bus sign tells you..."
+        answer: It is air-conditioned
+        distractors:
+          - It is express
+          - It stops everywhere
+          - It leaves at night
+      - type: translate
+        prompt_en: The bus is late.
+        answer_tl: Late ang bus.
+        extra_words:
+          - maaga
+          - tiket
+          - biyahe
+      - type: match
+        pairs:
+          - tl: bus
+            en: bus
+          - tl: konduktor
+            en: conductor
+          - tl: tiket
+            en: ticket
+          - tl: biyahe
+            en: trip
+  - id: taking-the-bus-2-review-01
+    title: Where is this bus going - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: This bus is heading to Batangas.
+        answer_tl: Papunta sa Batangas ang bus na ito.
+        extra_words:
+          - galing
+          - tiket
+          - huli
+      - type: fill_blank
+        sentence: ___ po ako sa Baguio.
+        translation: I am coming from Baguio.
+        answer: Galing
+        options:
+          - Galing
+          - Papunta
+          - Sakay
+      - type: translate
+        prompt_tl: Anong oras ang huling biyahe?
+        answer_en: What time is the last trip?
+        extra_words:
+          - first
+          - ticket
+          - price
+      - audio: anong_oras_ang_huling_biyahe
+        type: listen
+        answer_tl: Anong oras ang huling biyahe
+        extra_words:
+          - una
+          - bus
+      - audio: alas_sais_ang_unang_biyahe
+        audio_text: Alas-sais ang unang biyahe.
+        type: choice
+        prompt: "'Alas-sais ang unang biyahe' means..."
+        answer: The first trip is at six
+        distractors:
+          - The last trip is at six
+          - The trip takes six hours
+          - Six seats are left
+      - type: translate
+        prompt_en: I am going as far as Lucena.
+        answer_tl: Hanggang Lucena po ako.
+        extra_words:
+          - galing
+          - bus
+          - biyahe
+      - type: match
+        pairs:
+          - tl: papunta
+            en: heading to
+          - tl: galing
+            en: coming from
+          - tl: huling biyahe
+            en: last trip
+          - tl: unang biyahe
+            en: first trip
+      - audio: saan_po_papunta_ang_bus_na_ito
+        audio_text: Saan po papunta ang bus na ito?
+        type: choice
+        prompt: "'Saan po papunta ang bus na ito?' means..."
+        answer: Where is this bus going?
+        distractors:
+          - When does this bus leave?
+          - How much is this bus?
+          - Is this bus full?
+  - id: taking-the-bus-3-review-01
+    title: Buying the ticket - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: May diskwento po ba para sa ___ ?
+        translation: Is there a discount for senior citizens?
+        answer: senior
+        options:
+          - senior
+          - bagahe
+          - tiket
+      - type: translate
+        prompt_tl: May bakante pa po ba sa likod?
+        answer_en: Is there still a vacant seat at the back?
+        extra_words:
+          - front
+          - ticket
+          - driver
+      - audio: dalawang_tiket_po
+        type: listen
+        answer_tl: Dalawang tiket po
+        extra_words:
+          - isa
+          - pamasahe
+      - audio: ilan_po_kayo
+        audio_text: Ilan po kayo?
+        type: choice
+        prompt: The conductor asks 'Ilan po kayo?' He wants to know...
+        answer: How many of you there are
+        distractors:
+          - Where you are going
+          - How much luggage you have
+          - What time you left
+      - type: translate
+        prompt_en: Where do I put my luggage?
+        answer_tl: Saan ko po ilalagay ang bagahe ko?
+        extra_words:
+          - tiket
+          - upuan
+          - bakante
+      - type: match
+        pairs:
+          - tl: pamasahe
+            en: fare
+          - tl: bagahe
+            en: luggage
+          - tl: bakante
+            en: vacant
+          - tl: senior
+            en: senior citizen
+      - audio: magkano_po_ang_pamasahe
+        audio_text: Magkano po ang pamasahe?
+        type: choice
+        prompt: "'Magkano po ang pamasahe?' means..."
+        answer: How much is the fare?
+        distractors:
+          - How long is the trip?
+          - Where do I sit?
+          - When do we leave?
+      - type: translate
+        prompt_en: Two tickets to Naga, please.
+        answer_tl: Dalawang tiket po papuntang Naga.
+        extra_words:
+          - isa
+          - bagahe
+          - pamasahe
+  - id: taking-the-bus-4-review-01
+    title: On the road - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Do we have a rest stop?
+        answer_tl: May pahinga po ba tayo?
+        extra_words:
+          - tiket
+          - biyahe
+          - wala
+      - audio: apat_na_oras_ang_biyahe
+        type: listen
+        answer_tl: Apat na oras ang biyahe
+        extra_words:
+          - tatlong
+          - pahinga
+      - audio: labinlimang_minuto_lang_ang_hinto
+        audio_text: Labinlimang minuto lang ang hinto.
+        type: choice
+        prompt: "'Labinlimang minuto lang ang hinto' means..."
+        answer: The stop is only fifteen minutes
+        distractors:
+          - The trip is fifteen hours
+          - We leave in fifty minutes
+          - Fifteen seats are free
+      - type: translate
+        prompt_tl: Pagod na ako sa biyahe.
+        answer_en: I am tired from the trip.
+        extra_words:
+          - hungry
+          - happy
+          - ticket
+      - type: match
+        pairs:
+          - tl: hihinto
+            en: will stop
+          - tl: pahinga
+            en: rest stop
+          - tl: oras
+            en: hour
+          - tl: pagod
+            en: tired
+      - audio: gaano_katagal_ang_biyahe
+        audio_text: Gaano katagal ang biyahe?
+        type: choice
+        prompt: "'Gaano katagal ang biyahe?' means..."
+        answer: How long is the trip?
+        distractors:
+          - How far is the city?
+          - How much is the ticket?
+          - How many stops are there?
+      - type: translate
+        prompt_tl: Apat na oras ang biyahe.
+        answer_en: The trip is four hours.
+        extra_words:
+          - three
+          - minutes
+          - ticket
+      - type: fill_blank
+        sentence: ___ tayo sa may gasolinahan.
+        translation: We will stop at the gas station.
+        answer: Hihinto
+        options:
+          - Hihinto
+          - Aalis
+          - Babalik
+  - id: taking-the-bus-5-review-01
+    title: Mixing it up - Recognition
+    xp: 10
+    exercises:
+      - audio: puno_na_ang_bus
+        type: listen
+        answer_tl: Puno na ang bus
+        extra_words:
+          - bakante
+          - tiket
+      - type: choice
+        prompt: You want the next bus instead. You say...
+        answer: Sa susunod na bus na lang po ako.
+        distractors:
+          - Umalis na po ako.
+          - Puno na po ang tiket.
+          - Galing po ako sa bus.
+      - type: translate
+        prompt_en: We will arrive at nine in the evening.
+        answer_tl: Darating tayo nang alas-nuwebe ng gabi.
+        extra_words:
+          - umaga
+          - aalis
+          - bus
+      - type: match
+        pairs:
+          - tl: malamig ang aircon
+            en: the aircon is cold
+          - tl: sarado ang bintana
+            en: the window is closed
+          - tl: puno ang bus
+            en: the bus is full
+          - tl: umalis na
+            en: it already left
+      - audio: umalis_na_po_ang_huling_bus
+        audio_text: Umalis na po ang huling bus.
+        type: choice
+        prompt: "'Umalis na po ang huling bus' means..."
+        answer: The last bus has already left
+        distractors:
+          - The last bus is arriving
+          - The bus is full
+          - The bus is delayed
+      - type: translate
+        prompt_en: The aircon is too cold.
+        answer_tl: Sobrang lamig ng aircon.
+        extra_words:
+          - mainit
+          - bintana
+          - bus
+      - type: fill_blank
+        sentence: Pakisara po ang ___ , malakas ang hangin.
+        translation: Please close the window, the wind is strong.
+        answer: bintana
+        options:
+          - bintana
+          - pinto
+          - bagahe
+      - type: translate
+        prompt_tl: Anong oras tayo darating?
+        answer_en: What time will we arrive?
+        extra_words:
+          - leave
+          - ticket
+          - driver
+  - id: taking-the-bus-6-review-01
+    title: At the ticket window - Recognition
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: You want to confirm the bus is air-conditioned. You ask...
+        answer: Aircon po ba ito?
+        distractors:
+          - Puno po ba ito?
+          - Mahaba po ba ito?
+          - Sarado po ba ito?
+      - type: translate
+        prompt_en: I will wait at gate three.
+        answer_tl: Maghihintay po ako sa gate tres.
+        extra_words:
+          - aalis
+          - tiket
+          - bus
+      - type: match
+        pairs:
+          - tl: Isa po, hanggang Naga.
+            en: One, as far as Naga.
+          - tl: Anong oras aalis?
+            en: What time does it leave?
+          - tl: Nasa gate tatlo.
+            en: It is at gate three.
+          - tl: Salamat po.
+            en: Thank you.
+      - audio: nasa_gate_tres_po
+        audio_text: Nasa gate tres po.
+        type: choice
+        prompt: The clerk says 'Nasa gate tres po.' You should...
+        answer: Go to gate three
+        distractors:
+          - Pay three hundred
+          - Wait three hours
+          - Take seat three
+      - type: translate
+        prompt_en: One ticket, as far as Naga please.
+        answer_tl: Isang tiket po, hanggang Naga.
+        extra_words:
+          - dalawa
+          - bagahe
+          - biyahe
+      - type: fill_blank
+        sentence: Anong oras po ___ ang bus?
+        translation: What time does the bus leave?
+        answer: aalis
+        options:
+          - aalis
+          - darating
+          - hihinto
+      - type: translate
+        prompt_tl: Mamayang alas-tres pa ang susunod.
+        answer_en: The next one is not until three this afternoon.
+        accept:
+          - The next one is at three later
+        extra_words:
+          - morning
+          - ticket
+          - gate
+      - audio: anong_oras_po_aalis
+        type: listen
+        answer_tl: Anong oras po aalis
+        extra_words:
+          - darating
+          - bus

@@ -1,0 +1,287 @@
+id: official-documents
+title: Official documents
+section: mastery
+description: >-
+  Read and fill out Filipino government forms, certificates, and IDs.
+tip: >-
+  Government forms mix Filipino headings with English fields. Learn the
+  headings: "Apelyido" (surname), "Pangalan" (given name), "Kasarian" (sex),
+  "Katayuan sa buhay" (civil status), "Petsa ng kapanganakan" (date of birth).
+  A clerk will ask "Ano po ang katayuan ninyo sa buhay?" and the answers are
+  "binata / dalaga / kasal / balo / hiwalay".
+lessons:
+  - id: official-documents-1
+    title: Form headings
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: apelyido, en: surname }
+          - { tl: kasarian, en: sex }
+          - { tl: tirahan, en: address }
+          - { tl: petsa ng kapanganakan, en: date of birth }
+      - type: choice
+        prompt: "'Apelyido' on a form asks for your..."
+        answer: Family name
+        distractors: [First name, Nickname, Middle initial]
+        audio: apelyido
+        audio_text: apelyido
+        hint: From Spanish "apellido".
+      - type: translate
+        prompt_tl: Isulat po ninyo ang inyong buong pangalan sa itaas.
+        answer_en: Please write your full name at the top.
+        accept: ["Please write your complete name at the top"]
+        extra_words: [bottom, erase, sell, quickly]
+        audio: isulat_po_ninyo_ang_buong_pangalan
+      - type: fill_blank
+        sentence: "Ilagay po ang inyong ___ ng kapanganakan sa kahon."
+        translation: "Please put your date of birth in the box."
+        answer: petsa
+        options: [petsa, presyo, pangarap]
+      - type: translate
+        prompt_en: My address is written on the second line.
+        answer_tl: Nakasulat ang aking tirahan sa ikalawang linya.
+        extra_words: [una, wala, bukas]
+      - type: listen
+        audio: petsa_ng_kapanganakan
+        answer_tl: petsa ng kapanganakan
+        extra_words: [apelyido, kasarian, tirahan]
+      - type: fill_blank
+        sentence: "Sa ___, isulat po ang lalaki o babae."
+        translation: "Under sex, write male or female."
+        answer: kasarian
+        options: [kasarian, kasiyahan, kasamahan]
+      - type: choice
+        prompt: "Which pair of headings can be confused by a careless applicant?"
+        answer: Apelyido and Pangalan
+        distractors: [Kasarian and Petsa, Tirahan and Lagda, Edad and Kulay]
+        hint: Filipino forms usually put the surname first.
+  - id: official-documents-2
+    title: Civil status and identity
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Katayuan sa buhay' asks for your..."
+        answer: Civil status
+        distractors: [Salary, Height, Religion]
+        audio: katayuan_sa_buhay
+        audio_text: katayuan sa buhay
+      - type: match
+        pairs:
+          - { tl: binata, en: single man }
+          - { tl: dalaga, en: single woman }
+          - { tl: kasal, en: married }
+          - { tl: balo, en: widowed }
+      - type: translate
+        prompt_tl: Ano po ang katayuan ninyo sa buhay, ginang?
+        answer_en: What is your civil status, madam?
+        accept: ["Madam, what is your civil status?"]
+        extra_words: [job, sold, tomorrow, cheap]
+        audio: ano_po_ang_katayuan_ninyo_sa_buhay
+      - type: fill_blank
+        sentence: "Kasal po ako, kaya lagyan ko ng tsek ang ___."
+        translation: "I am married, so I will check that box."
+        answer: kahon
+        options: [kahon, kalan, kalsada]
+      - type: translate
+        prompt_en: My mother has been widowed for ten years.
+        answer_tl: Sampung taon nang balo ang aking ina.
+        extra_words: [dalaga, kaibigan, bukas]
+        grading: { ng_nang: true }
+        hint: '"Nang" here marks the completed span of time.'
+      - type: listen
+        audio: katayuan_sa_buhay
+        answer_tl: katayuan sa buhay
+        extra_words: [binata, dalaga, kasal]
+      - type: fill_blank
+        sentence: "Ang ___ ay hindi pa kasal ngunit may nobyo na."
+        translation: "The young woman is not yet married but already has a boyfriend."
+        answer: dalaga
+        options: [dalaga, balo, ale]
+      - type: choice
+        prompt: "Which term would a form use for a legally separated applicant?"
+        answer: hiwalay
+        distractors: [balo, binata, kasal]
+        hint: '"Hiwalay" = separated; the Philippines has annulment, not divorce.'
+  - id: official-documents-3
+    title: Certificates
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: katibayan ng kapanganakan, en: birth certificate }
+          - { tl: katibayan ng kasal, en: marriage certificate }
+          - { tl: sertipiko ng paninirahan, en: certificate of residency }
+          - { tl: patunay, en: proof }
+      - type: choice
+        prompt: "You need to prove where you live. Ask the barangay for..."
+        answer: sertipiko ng paninirahan
+        distractors: [katibayan ng kasal, resibo ng kuryente, pasaporte ng anak]
+        audio: sertipiko_ng_paninirahan
+        audio_text: sertipiko ng paninirahan
+      - type: translate
+        prompt_en: I need a certified copy of my birth certificate.
+        answer_tl: Kailangan ko po ng sertipikadong kopya ng katibayan ng aking kapanganakan.
+        extra_words: [luma, wala, bukas]
+        grading: { ng_nang: true }
+      - type: fill_blank
+        sentence: "Kailangan ng ___ na kopya, hindi litrato ng papel."
+        translation: "A certified copy is needed, not a photo of the paper."
+        answer: sertipikado
+        options: [sertipikado, sira, luma]
+      - type: translate
+        prompt_tl: Nasunog ang aming bahay kaya wala nang orihinal na kopya.
+        answer_en: Our house burned down so there is no original copy left.
+        accept: ["Our house burned so no original copy remains"]
+        extra_words: [built, cheap, tomorrow, sold]
+        audio: nasunog_ang_aming_bahay
+      - type: listen
+        audio: katibayan_ng_kapanganakan
+        answer_tl: katibayan ng kapanganakan
+        grading: { ng_nang: true }
+        extra_words: [kasal, sertipiko, patunay]
+      - type: fill_blank
+        sentence: "Ang PSA ang naglalabas ng ___ ng kapanganakan sa Pilipinas."
+        translation: "The PSA issues birth certificates in the Philippines."
+        answer: katibayan
+        options: [katibayan, katutubo, kalakalan]
+      - type: choice
+        prompt: "'Patunay' and 'katibayan' both mean proof. What differs?"
+        answer: "\"Katibayan\" is the usual word on the document itself"
+        distractors: ["\"Patunay\" is only spoken", "They are opposites", "\"Katibayan\" means receipt"]
+  - id: official-documents-4
+    title: At the government window
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Pumila po kayo sa bintanilya bilang dalawa' tells you to..."
+        answer: Queue at window number two
+        distractors: [Come back tomorrow, Pay a fine, Fill out two forms]
+        audio: pumila_po_kayo_sa_bintanilya
+        audio_text: Pumila po kayo sa bintanilya bilang dalawa.
+      - type: match
+        pairs:
+          - { tl: bintanilya, en: service window }
+          - { tl: bayarin, en: fee }
+          - { tl: resibo, en: receipt }
+          - { tl: numero, en: queue number }
+      - type: translate
+        prompt_tl: Magkano po ang bayarin at saan po ako magbabayad?
+        answer_en: How much is the fee and where do I pay?
+        accept: ["What is the fee and where should I pay?"]
+        extra_words: [free, sold, yesterday, sang]
+        audio: magkano_po_ang_bayarin_at_saan_po_ako
+      - type: fill_blank
+        sentence: "Huwag pong itapon ang ___ dahil kailangan sa pagkuha."
+        translation: "Please don't throw away the receipt because it is needed for pickup."
+        answer: resibo
+        options: [resibo, basura, lapis]
+      - type: translate
+        prompt_en: Please come back on Thursday to claim the document.
+        answer_tl: Bumalik po kayo sa Huwebes upang kunin ang dokumento.
+        extra_words: [Lunes, itapon, hindi]
+      - type: listen
+        audio: magkano_po_ang_bayarin
+        answer_tl: Magkano po ang bayarin
+        extra_words: [resibo, numero, bintanilya]
+      - type: fill_blank
+        sentence: "Kumuha po kayo ng ___ sa pintuan bago umupo."
+        translation: "Please take a queue number at the door before sitting down."
+        answer: numero
+        options: [numero, tubig, sombrero]
+      - type: choice
+        prompt: "The clerk says 'Kulang po ang requirements ninyo.' You should..."
+        answer: Ask which document is missing
+        distractors: [Argue about the fee, Leave without asking, Sign the form again]
+  - id: official-documents-5
+    title: Affidavits and notaries
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: sinumpaang salaysay, en: sworn affidavit }
+          - { tl: notaryo publiko, en: notary public }
+          - { tl: saksi, en: witness }
+          - { tl: panunumpa, en: oath }
+      - type: choice
+        prompt: "A 'sinumpaang salaysay' is..."
+        answer: A statement sworn to be true
+        distractors: [A receipt, A wedding invitation, A land title]
+        audio: sinumpaang_salaysay
+        audio_text: sinumpaang salaysay
+        hint: From "sumpa" (oath) plus "salaysay" (narration).
+      - type: translate
+        prompt_tl: Kailangan po ng dalawang saksi bago lagdaan ang salaysay.
+        answer_en: Two witnesses are needed before the affidavit is signed.
+        accept: ["You need two witnesses before signing the affidavit"]
+        extra_words: [none, tomorrow, cheap, cooked]
+        audio: kailangan_po_ng_dalawang_saksi
+      - type: fill_blank
+        sentence: "Dalhin po ninyo ang papel sa ___ publiko para sa selyo."
+        translation: "Please bring the paper to a notary public for the seal."
+        answer: notaryo
+        options: [notaryo, doktor, karpintero]
+      - type: translate
+        prompt_en: I swear that everything written here is true.
+        answer_tl: Isinusumpa ko na totoo ang lahat ng nakasulat dito.
+        extra_words: [huwad, doon, wala]
+        grading: { ng_nang: true }
+      - type: listen
+        audio: sinumpaang_salaysay
+        answer_tl: sinumpaang salaysay
+        extra_words: [notaryo, saksi, panunumpa]
+      - type: fill_blank
+        sentence: "Ang ___ ang lumagda bilang tagapatunay ng aking pahayag."
+        translation: "The witness signed to attest to my statement."
+        answer: saksi
+        options: [saksi, sasakyan, sapatos]
+      - type: choice
+        prompt: "Why does a notary ask for an ID before stamping?"
+        answer: To confirm the signer is who the affidavit names
+        distractors: [To collect a higher fee, To keep the ID on file, To decide the wording]
+  - id: official-documents-6
+    title: Handling a problem
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "Your name is misspelled on a certificate. You ask for..."
+        answer: pagwawasto ng maling baybay
+        distractors: [pagpapaliban ng bayarin, pagkansela ng kasal, paglipat ng tirahan]
+        audio: pagwawasto_ng_maling_baybay
+        audio_text: pagwawasto ng maling baybay
+      - type: match
+        pairs:
+          - { tl: mali, en: error }
+          - { tl: pagwawasto, en: correction }
+          - { tl: reklamo, en: complaint }
+          - { tl: pagpapaliban, en: postponement }
+      - type: translate
+        prompt_en: There is an error in the spelling of my surname.
+        answer_tl: May mali po sa baybay ng aking apelyido.
+        extra_words: [tama, pangalan, bukas]
+      - type: fill_blank
+        sentence: "Nais ko pong ihain ang aking ___ hinggil sa serbisyo."
+        translation: "I wish to file my complaint regarding the service."
+        answer: reklamo
+        options: [reklamo, regalo, retrato]
+        audio: nais_ko_pong_ihain_ang_reklamo
+      - type: translate
+        prompt_tl: Ipinaliban po ang pagproseso dahil sa kulang na dokumento.
+        answer_en: The processing was postponed because of an incomplete document.
+        accept: ["Processing was deferred due to a missing document"]
+        extra_words: [finished, cheap, sang, hungry]
+        audio: ipinaliban_po_ang_pagproseso
+      - type: listen
+        audio: may_mali_po_sa_baybay
+        answer_tl: May mali po sa baybay
+        extra_words: [apelyido, pagwawasto, reklamo]
+      - type: fill_blank
+        sentence: "Sino po ang ___ na maaari kong kausapin tungkol dito?"
+        translation: "Who is the supervisor I can talk to about this?"
+        answer: superbisor
+        options: [superbisor, sundalo, sekretarya]
+      - type: choice
+        prompt: "Which opening keeps a complaint effective, not just angry?"
+        answer: Magandang umaga po. May problema po sa aking papeles, sana matulungan ninyo ako.
+        distractors: ["Ang bagal-bagal niyo dito.", "Sayang lang ang oras ko.", "Palagi na lang kayong wala."]
+        hint: Politeness buys you the clerk's help; anger buys you a queue number.

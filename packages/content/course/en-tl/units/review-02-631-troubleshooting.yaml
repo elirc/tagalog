@@ -1,0 +1,458 @@
+# Generated from 631-troubleshooting.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: troubleshooting-review-02
+title: Troubleshooting - Review 2
+section: fluency
+description: "Review troubleshooting. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: troubleshooting-2-review-02
+    title: Kung ganito, ganoon - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: If the light stays red, the battery is empty.
+        answer_tl: Kung mananatiling pula ang ilaw, ubos na ang baterya.
+        extra_words:
+          - berde
+          - mahal
+          - bukas
+      - type: match
+        pairs:
+          - tl: kung
+            en: if
+          - tl: kapag
+            en: whenever / when
+          - tl: sa halip
+            en: instead
+          - tl: kung hindi
+            en: if not / otherwise
+      - audio: kung_hindi_pa_rin_umandar_tanggalin_mo_ang_baterya
+        audio_text: Kung hindi pa rin umandar, tanggalin mo ang baterya.
+        type: choice
+        prompt: Which sentence gives a condition and the action that follows?
+        answer: Kung hindi pa rin umandar, tanggalin mo ang baterya.
+        distractors:
+          - Umaandar naman ito.
+          - Wala akong baterya.
+          - Mahal ang baterya.
+      - audio: kung_ayaw_pa_rin_subukan_na_natin_ang_ibang_paraan
+        type: fill_blank
+        sentence: Kung ayaw pa rin, ___ na natin ang ibang paraan.
+        translation: If it still won't, let's try another way.
+        answer: subukan
+        options:
+          - subukan
+          - kalimutan
+          - ibenta
+      - audio: kapag_umuulan_nawawalan_kami_ng_signal
+        audio_text: Kapag umuulan, nawawalan kami ng signal.
+        type: choice
+        prompt: "'Kapag umuulan, nawawalan kami ng signal' describes..."
+        answer: Something that happens every time it rains
+        distractors:
+          - A one-time accident
+          - Something that never happens
+          - A plan for tomorrow
+      - audio: kung_hindi_pa_rin_umandar_tanggalin_mo_ang_baterya
+        type: listen
+        answer_tl: Kung hindi pa rin umandar, tanggalin mo ang baterya
+        accept:
+          - Kung hindi pa rin umandar tanggalin mo ang baterya
+        extra_words:
+          - kapag
+          - halip
+      - audio: sa_halip_na_pindutin_hawakan_mo_nang_tatlong_segundo
+        type: translate
+        prompt_tl: Sa halip na pindutin, hawakan mo nang tatlong segundo.
+        answer_en: Instead of tapping it, hold it for three seconds.
+        accept:
+          - Rather than pressing it
+          - hold it down for three seconds
+        extra_words:
+          - release
+          - later
+          - cheaper
+      - type: fill_blank
+        sentence: ___ hindi, tawagan mo na lang ang tekniko.
+        translation: If not, just call the technician.
+        answer: Kung
+        options:
+          - Kung
+          - Kaya
+          - Pero
+  - id: troubleshooting-3-review-02
+    title: Paghahanap ng sanhi - Guided recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ ang papel sa loob ng printer.
+        translation: The paper got jammed inside the printer.
+        answer: Naipit
+        options:
+          - Naipit
+          - Nabili
+          - Natapon
+      - audio: barado_ang_tubo_kaya_hindi_umaagos_ang_tubig
+        type: translate
+        prompt_tl: Barado ang tubo, kaya hindi umaagos ang tubig.
+        answer_en: The pipe is clogged, that's why the water isn't flowing.
+        accept:
+          - The pipe is blocked so the water doesn't flow
+        extra_words:
+          - clean
+          - expensive
+          - tomorrow
+      - audio: mukhang_maluwag_lang_ang_kable_sa_likod
+        audio_text: Mukhang maluwag lang ang kable sa likod.
+        type: choice
+        prompt: Which line names a likely cause rather than just the symptom?
+        answer: Mukhang maluwag lang ang kable sa likod.
+        distractors:
+          - Ayaw talaga niyang gumana.
+          - Sira na siguro.
+          - Nakakainis talaga.
+      - type: match
+        pairs:
+          - tl: sanhi
+            en: cause
+          - tl: baradong tubo
+            en: clogged pipe
+          - tl: maluwag
+            en: loose
+          - tl: naipit
+            en: got stuck / jammed
+      - audio: hanapin_muna_natin_ang_sanhi
+        type: fill_blank
+        sentence: Hanapin muna natin ang ___ bago tayo bumili ng bago.
+        translation: Let's find the cause first before we buy a new one.
+        answer: sanhi
+        options:
+          - sanhi
+          - sabaw
+          - sapatos
+      - audio: mukhang_ganoon_nga
+        audio_text: Mukhang ganoon nga.
+        type: choice
+        prompt: "'Mukhang' at the start of a guess signals..."
+        answer: It seems / it looks like
+        distractors:
+          - Definitely
+          - Never
+          - Please
+      - audio: barado_ang_tubo_kaya_hindi_umaagos_ang_tubig
+        type: listen
+        answer_tl: Barado ang tubo, kaya hindi umaagos ang tubig
+        accept:
+          - Barado ang tubo kaya hindi umaagos ang tubig
+        extra_words:
+          - maluwag
+          - naipit
+      - type: translate
+        prompt_en: I think the problem is the setting, not the machine.
+        answer_tl: Sa tingin ko, ang setting ang problema, hindi ang makina.
+        extra_words:
+          - kable
+          - mahal
+          - bukas
+  - id: troubleshooting-4-review-02
+    title: Pagsubok ng solusyon - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Let's try the simplest solution first.
+        answer_tl: Subukan muna natin ang pinakasimpleng solusyon.
+        extra_words:
+          - mahirap
+          - mahal
+          - bukas
+      - type: fill_blank
+        sentence: ___ natin ang isa-isa para makita kung alin ang may sira.
+        translation: Let's test them one by one to see which one is faulty.
+        answer: Subukan
+        options:
+          - Subukan
+          - Itapon
+          - Ipagbili
+      - audio: sinubukan_ko_nang_i_restart_pero_ganoon_pa_rin
+        type: translate
+        prompt_tl: Sinubukan ko nang i-restart, pero ganoon pa rin.
+        answer_en: I already tried restarting it, but it's still the same.
+        accept:
+          - I've tried restarting it and nothing changed
+        extra_words:
+          - never
+          - cheaper
+          - angry
+      - type: match
+        pairs:
+          - tl: palitan
+            en: to replace
+          - tl: ayusin
+            en: to fix
+          - tl: i-restart
+            en: to restart it
+          - tl: solusyon
+            en: solution
+      - audio: palitan_muna_natin_ang_kable
+        audio_text: Palitan muna natin ang kable para malaman kung doon ang sira.
+        type: choice
+        prompt: Which sentence proposes a test, not a conclusion?
+        answer: Palitan muna natin ang kable para malaman kung doon ang sira.
+        distractors:
+          - Sira talaga ang kable.
+          - Bumili na tayo ng bago.
+          - Wala nang pag-asa iyan.
+      - audio: kung_gagana_pagkatapos_doon_nga_ang_problema
+        type: fill_blank
+        sentence: Kung gagana pagkatapos, doon nga ang ___.
+        translation: If it works afterwards, then that was the problem.
+        answer: problema
+        options:
+          - problema
+          - presyo
+          - panahon
+      - audio: isa_isa_nating_tingnan
+        audio_text: Isa-isa nating tingnan.
+        type: choice
+        prompt: "'Isa-isa nating tingnan' means..."
+        answer: Let's check them one at a time
+        distractors:
+          - Let's check them all at once
+          - Let's not check anything
+          - Let's ask someone else
+      - audio: sinubukan_ko_nang_i_restart_pero_ganoon_pa_rin
+        type: listen
+        answer_tl: Sinubukan ko nang i-restart, pero ganoon pa rin
+        accept:
+          - Sinubukan ko nang i restart pero ganoon pa rin
+        extra_words:
+          - palitan
+          - solusyon
+        grading:
+          hyphens: true
+  - id: troubleshooting-5-review-02
+    title: Ayos na ba - Guided recall
+    xp: 10
+    exercises:
+      - audio: ayos_na_sa_ngayon_pero_baka_bumalik_pag_umulan_ulit
+        type: listen
+        answer_tl: Ayos na sa ngayon, pero baka bumalik pag umulan ulit
+        accept:
+          - Ayos na sa ngayon pero baka bumalik pag umulan ulit
+        extra_words:
+          - gumagana
+          - pansamantala
+      - type: translate
+        prompt_en: The signal came back after about ten minutes.
+        answer_tl: Bumalik ang signal pagkatapos ng mga sampung minuto.
+        extra_words:
+          - nawala
+          - mahal
+          - bukas
+      - type: fill_blank
+        sentence: Kailangan natin ng ___ na solusyon, hindi tagpi-tagpi.
+        translation: We need a long-term solution, not a patch-up job.
+        answer: pangmatagalan
+        options:
+          - pangmatagalan
+          - pansamantala
+          - panandalian
+      - audio: ayos_na_sa_ngayon_pero_baka_bumalik_pag_umulan_ulit
+        audio_text: Ayos na sa ngayon, pero baka bumalik pag umulan ulit.
+        type: choice
+        prompt: Which line confirms the fix and warns it might return?
+        answer: Ayos na sa ngayon, pero baka bumalik pag umulan ulit.
+        distractors:
+          - Ayos na, tapos na ang lahat.
+          - Sira pa rin.
+          - Hindi ko alam kung ano ginawa ko.
+      - audio: gumagana_na_pero_pansamantala_lang_ito
+        type: translate
+        prompt_tl: Gumagana na, pero pansamantala lang ito — kailangan pa rin ng bagong piyesa.
+        answer_en: It works now, but this is only temporary — it still needs a new part.
+        accept:
+          - It's working
+          - but only for now; a new part is still needed
+        extra_words:
+          - permanent
+          - cheaper
+          - yesterday
+      - type: match
+        pairs:
+          - tl: gumagana na
+            en: it works now
+          - tl: bumalik
+            en: it came back
+          - tl: pansamantala
+            en: temporary
+          - tl: pangmatagalan
+            en: long-term
+      - audio: gumagana_na_ang_aircon_salamat_sa_tulong_mo
+        type: fill_blank
+        sentence: ___ na ang aircon, salamat sa tulong mo.
+        translation: The aircon works now, thanks for your help.
+        answer: Gumagana
+        options:
+          - Gumagana
+          - Nasira
+          - Nawala
+      - audio: tagpi_tagpi_lang_iyan
+        audio_text: Tagpi-tagpi lang iyan.
+        type: choice
+        prompt: "'Tagpi-tagpi lang iyan' criticises a fix for being..."
+        answer: A patch-up that won't last
+        distractors:
+          - Too expensive
+          - Too complicated
+          - Done by a professional
+  - id: troubleshooting-6-review-02
+    title: Sa tekniko - Guided recall
+    xp: 10
+    exercises:
+      - audio: pwede_po_bang_malaman_muna_ang_tantiyang_gastos
+        audio_text: Pwede po bang malaman muna ang tantiyang gastos bago kayo magsimula?
+        type: choice
+        prompt: Which reply politely asks for a cost estimate before work starts?
+        answer: Pwede po bang malaman muna ang tantiyang gastos bago kayo magsimula?
+        distractors:
+          - Basta ayusin mo na lang.
+          - Ayoko na, mahal siguro.
+          - Bahala na kung magkano.
+      - audio: kuya_ganito_po_nasira_kagabi
+        type: listen
+        answer_tl: Kuya, ganito po — nasira kagabi
+        accept:
+          - Kuya ganito po nasira kagabi
+        extra_words:
+          - tekniko
+          - piyesa
+      - type: translate
+        prompt_en: I already tried everything you mentioned.
+        answer_tl: Nasubukan ko na ang lahat ng sinabi ninyo.
+        extra_words:
+          - wala
+          - mahal
+          - bukas
+      - type: fill_blank
+        sentence: Kailan po kayo pwedeng ___ dito?
+        translation: When can you come here?
+        answer: pumunta
+        options:
+          - pumunta
+          - kumain
+          - matulog
+      - audio: magkano_po_kaya_ang_piyesa
+        type: translate
+        prompt_tl: Magkano po kaya ang piyesa at ilang araw bago dumating?
+        answer_en: How much would the part cost and how many days before it arrives?
+        accept:
+          - What's the price of the part and how long until it comes?
+        extra_words:
+          - cheaper
+          - never
+          - yesterday
+      - type: match
+        pairs:
+          - tl: tekniko
+            en: technician
+          - tl: piyesa
+            en: spare part
+          - tl: presyo ng pag-aayos
+            en: repair cost
+          - tl: kailan kayo pwede
+            en: when are you available
+      - audio: kuya_ganito_po_nasira_kagabi_sinubukan_ko_nang
+        audio_text: Kuya, ganito po — nasira kagabi, sinubukan ko nang i-restart, hindi pa rin gumagana.
+        hint: Give the symptom, the timing, and what you already tried.
+        type: choice
+        prompt: You're briefing a technician on the phone. Which opening is best?
+        answer: Kuya, ganito po — nasira kagabi, sinubukan ko nang i-restart, hindi pa rin gumagana.
+        distractors:
+          - Kuya, sira po.
+          - Kuya, punta ka na lang dito.
+          - Kuya, magkano po?
+      - audio: salamat_po_malaking_tulong_ang_naibigay_ninyo
+        type: fill_blank
+        sentence: Salamat po, malaking ___ ang naibigay ninyo.
+        translation: Thank you, you gave a great deal of help.
+        answer: tulong
+        options:
+          - tulong
+          - gastos
+          - problema
+  - id: troubleshooting-1-review-02
+    title: Mga tanong sa pagsusuri - Guided recall
+    xp: 10
+    exercises:
+      - audio: nasaksak_ba_nang_maayos_ang_kable
+        audio_text: Nasaksak ba nang maayos ang kable?
+        type: choice
+        prompt: Which is the sensible first diagnostic question?
+        answer: Nasaksak ba nang maayos ang kable?
+        distractors:
+          - Magkano ba ito?
+          - Kailan mo ito binili?
+          - Anong kulay ito?
+      - type: match
+        pairs:
+          - tl: subukan mo
+            en: try it
+          - tl: tingnan natin
+            en: let's take a look
+          - tl: nasaksak ba
+            en: is it plugged in
+          - tl: pa rin
+            en: still
+      - audio: may_naririnig_ka_bang_tunog_kapag_binubuksan_mo
+        type: fill_blank
+        sentence: May naririnig ka bang ___ kapag binubuksan mo?
+        translation: Do you hear any sound when you turn it on?
+        answer: tunog
+        options:
+          - tunog
+          - tubig
+          - tao
+      - audio: hindi_pa_rin_gumagana
+        audio_text: Hindi pa rin gumagana.
+        type: choice
+        prompt: "'Hindi pa rin gumagana' means..."
+        answer: It still isn't working
+        distractors:
+          - It's working now
+          - It never worked
+          - It's brand new
+      - audio: nasaksak_ba_nang_maayos_ang_kable
+        type: listen
+        answer_tl: Nasaksak ba nang maayos ang kable
+        extra_words:
+          - subukan
+          - kuryente
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: Did it happen right away, or after a while?
+        answer_tl: Agad ba itong nangyari, o pagkatapos ng ilang sandali?
+        extra_words:
+          - bukas
+          - mahal
+          - malamig
+      - type: fill_blank
+        sentence: ___ mo munang patayin at buksan ulit.
+        translation: Try turning it off and on again first.
+        answer: Subukan
+        options:
+          - Subukan
+          - Ibenta
+          - Itapon
+      - audio: tingnan_natin_kung_may_kuryente_muna
+        type: translate
+        prompt_tl: Tingnan natin kung may kuryente muna bago tayo mag-panic.
+        answer_en: Let's check whether there's power before we panic.
+        accept:
+          - Let's first see if there's electricity before panicking
+        extra_words:
+          - water
+          - cheaper
+          - tomorrow

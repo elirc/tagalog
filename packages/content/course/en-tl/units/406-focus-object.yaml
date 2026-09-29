@@ -1,0 +1,286 @@
+id: focus-object
+title: Object focus verbs
+section: grammar-core
+description: Flip a sentence so the thing acted on is what the verb points at.
+tip: >-
+  Object focus moves the thing acted on into the "ang" slot and pushes the doer
+  into a "ng" phrase. "Kinain ko ang mangga" is "I ate the mango" — the mango
+  is now the topic, and "ko" is the unfocused doer. Tagalog uses object focus
+  far more than English uses the passive, so it is the default whenever the
+  object is definite: a specific mango, not just some mango.
+lessons:
+  - id: focus-object-1
+    title: Turning the sentence around
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: Kumain ako ng mangga., en: I ate a mango. }
+          - { tl: Kinain ko ang mangga., en: I ate the mango. }
+          - { tl: Bumili ako ng libro., en: I bought a book. }
+          - { tl: Binili ko ang libro., en: I bought the book. }
+      - type: choice
+        prompt: "In 'Kinain ko ang mangga', what is in the focused slot?"
+        answer: ang mangga, the thing eaten
+        distractors: ["ko, the eater", "the verb itself", "nothing"]
+        hint: Object focus points at the thing acted on.
+      - type: translate
+        prompt_tl: Binili ko ang libro kahapon.
+        answer_en: I bought the book yesterday.
+        extra_words: [sold, letter, tomorrow]
+        audio: binili_ko_ang_libro_kahapon
+      - type: fill_blank
+        sentence: "Niluto ___ ang isda."
+        translation: "She cooked the fish."
+        answer: niya
+        options: [niya, siya, kaniya]
+        grading: { ng_nang: true }
+        hint: The unfocused doer uses the "ng" pronoun set — niya, not siya.
+      - type: translate
+        prompt_en: I read the book.
+        answer_tl: Binasa ko ang libro.
+        extra_words: [ako, ng, sulat]
+        grading: { ng_nang: true }
+      - type: listen
+        audio: binili_ko_ang_libro_kahapon
+        answer_tl: Binili ko ang libro kahapon
+        extra_words: [bukas, sulat]
+      - type: choice
+        prompt: "Which pair means the same thing?"
+        answer: Kumuha ako ng tubig. / Kinuha ko ang tubig.
+        distractors: ["Kumain ako. / Kinain ako.", "Bumili ako. / Binili ako.", "Umuwi ako. / Inuwi ako."]
+      - type: fill_blank
+        sentence: "Sinulat ko ___ liham kagabi."
+        translation: "I wrote the letter last night."
+        answer: ang
+        options: [ang, ng, sa]
+        grading: { ng_nang: true }
+  - id: focus-object-2
+    title: The doer moves to ng
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Kinain ___ Ana ang tinapay.' Which marker before the name?"
+        answer: ni
+        distractors: [si, kay, ang]
+        hint: An unfocused doer with a name takes "ni".
+      - type: match
+        pairs:
+          - { tl: ko, en: by me }
+          - { tl: mo, en: by you }
+          - { tl: niya, en: by him / her }
+          - { tl: namin, en: by us (not you) }
+      - type: translate
+        prompt_tl: Nilinis ni Ben ang kwarto.
+        answer_en: Ben cleaned the room.
+        extra_words: [cooked, kitchen, sister]
+        audio: nilinis_ni_ben_ang_kwarto
+      - type: fill_blank
+        sentence: "Hinugasan ___ mga bata ang mga plato."
+        translation: "The children washed the plates."
+        answer: ng
+        options: [ng, ang, sa]
+        grading: { ng_nang: true }
+      - type: translate
+        prompt_en: Mom cooked the adobo.
+        answer_tl: Niluto ni Nanay ang adobo.
+        extra_words: [si, ang, kanin]
+        grading: { ng_nang: true }
+      - type: listen
+        audio: nilinis_ni_ben_ang_kwarto
+        answer_tl: Nilinis ni Ben ang kwarto
+        extra_words: [si, bahay]
+      - type: choice
+        prompt: "Which sentence is wrong?"
+        answer: Kinain si Ana ang tinapay.
+        distractors: ["Kinain ni Ana ang tinapay.", "Kumain si Ana ng tinapay.", "Kinain ko ang tinapay."]
+      - type: fill_blank
+        sentence: "Binuksan ___ ang pinto."
+        translation: "You opened the door."
+        answer: mo
+        options: [mo, ka, iyo]
+        grading: { ng_nang: true }
+  - id: focus-object-3
+    title: Definite objects
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "You want to say 'I ate THE cake we bought'. Which focus?"
+        answer: object focus — Kinain ko ang cake
+        distractors: ["actor focus — Kumain ako ng cake", "either one, no difference", "locative focus"]
+        hint: A specific, already-known thing goes in the "ang" slot.
+      - type: translate
+        prompt_tl: Ininom ko na ang gamot.
+        answer_en: I already drank the medicine.
+        extra_words: [water, bought, later]
+        audio: ininom_ko_na_ang_gamot
+        grading: { ng_nang: true }
+      - type: match
+        pairs:
+          - { tl: Bumili ako ng damit., en: I bought some clothes. }
+          - { tl: Binili ko ang damit., en: I bought the clothes. }
+          - { tl: Uminom siya ng tubig., en: She drank some water. }
+          - { tl: Ininom niya ang tubig., en: She drank the water. }
+      - type: fill_blank
+        sentence: "Kinuha ko ___ susi sa mesa."
+        translation: "I took the key from the table."
+        answer: ang
+        options: [ang, ng, sa]
+        grading: { ng_nang: true }
+      - type: translate
+        prompt_en: We finished the food.
+        answer_tl: Inubos namin ang pagkain.
+        extra_words: [kami, ng, tubig]
+        grading: { ng_nang: true }
+      - type: listen
+        audio: ininom_ko_na_ang_gamot
+        answer_tl: Ininom ko na ang gamot
+        extra_words: [tubig, bukas]
+        grading: { ng_nang: true }
+      - type: choice
+        prompt: "'Kinain ko ang mangga' implies..."
+        answer: a particular mango both of us know about
+        distractors: [any mango at all, many mangoes, no mango]
+      - type: fill_blank
+        sentence: "Binasa ___ ang mensahe mo."
+        translation: "I read your message."
+        answer: ko
+        options: [ko, ako, akin]
+        grading: { ng_nang: true }
+  - id: focus-object-4
+    title: Adding a place or a time
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: sa mesa, en: on the table }
+          - { tl: sa kusina, en: in the kitchen }
+          - { tl: kahapon, en: yesterday }
+          - { tl: kagabi, en: last night }
+      - type: choice
+        prompt: "'Iniwan ko ang bag sa opisina.' Where is the bag?"
+        answer: at the office
+        distractors: [at home, at the market, in the car]
+        audio: iniwan_ko_ang_bag_sa_opisina
+        audio_text: Iniwan ko ang bag sa opisina.
+      - type: translate
+        prompt_tl: Inilagay ni Ana ang libro sa mesa.
+        answer_en: Ana put the book on the table.
+        extra_words: [chair, took, kitchen]
+        audio: inilagay_ni_ana_ang_libro_sa_mesa
+      - type: fill_blank
+        sentence: "Nakita ko ang pusa ___ bubong."
+        translation: "I saw the cat on the roof."
+        answer: sa
+        options: [sa, ng, ang]
+        grading: { ng_nang: true }
+      - type: translate
+        prompt_en: I bought the shoes at the mall.
+        answer_tl: Binili ko ang sapatos sa mall.
+        extra_words: [ako, ng, palengke]
+        grading: { ng_nang: true }
+      - type: listen
+        audio: inilagay_ni_ana_ang_libro_sa_mesa
+        answer_tl: Inilagay ni Ana ang libro sa mesa
+        extra_words: [silya, kinuha]
+      - type: choice
+        prompt: "Which sentence keeps the focus on the thing?"
+        answer: Hinanap ko ang susi buong umaga.
+        distractors: ["Naghanap ako ng susi buong umaga.", "Nasa umaga ang susi.", "Susi ko iyon buong umaga."]
+      - type: fill_blank
+        sentence: "Sinundo ni Tatay ang kapatid ko ___ paaralan."
+        translation: "Dad picked up my sibling from school."
+        answer: sa
+        options: [sa, ng, kay]
+        grading: { ng_nang: true }
+  - id: focus-object-5
+    title: Mixed practice
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "Rewrite 'Nagluto ako ng ulam' in object focus."
+        answer: Niluto ko ang ulam.
+        distractors: ["Nagluto ko ang ulam.", "Niluto ako ng ulam.", "Nilutuan ko ang ulam."]
+      - type: translate
+        prompt_tl: Tinawagan ko siya pero hindi siya sumagot.
+        answer_en: I called her but she did not answer.
+        extra_words: [wrote, arrived, tomorrow]
+        audio: tinawagan_ko_siya_pero_hindi_siya_sumagot
+        grading: { ng_nang: true }
+      - type: match
+        pairs:
+          - { tl: kinain, en: ate (the thing) }
+          - { tl: binili, en: bought (the thing) }
+          - { tl: ininom, en: drank (the thing) }
+          - { tl: sinulat, en: wrote (the thing) }
+      - type: fill_blank
+        sentence: "Hindi ko pa ___ ang pelikula."
+        translation: "I have not watched the movie yet."
+        answer: napanood
+        options: [napanood, nanood, manonood]
+        grading: { ng_nang: true }
+      - type: translate
+        prompt_en: She already washed the clothes.
+        answer_tl: Nilabhan na niya ang damit.
+        extra_words: [siya, ng, plato]
+        grading: { ng_nang: true }
+      - type: listen
+        audio: tinawagan_ko_siya
+        answer_tl: Tinawagan ko siya
+        extra_words: [sumagot, hindi]
+      - type: choice
+        prompt: "Which sentence has the doer in the right form?"
+        answer: Sinara ni Ben ang bintana.
+        distractors: ["Sinara si Ben ang bintana.", "Sinara ang Ben ng bintana.", "Sinara kay Ben ang bintana."]
+      - type: fill_blank
+        sentence: "Ibinalik ko ___ libro sa aklatan."
+        translation: "I returned the book to the library."
+        answer: ang
+        options: [ang, ng, sa]
+        grading: { ng_nang: true }
+  - id: focus-object-6
+    title: Reporting what got done
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "Your housemate asks 'Nailuto mo na ba ang hapunan?' A natural yes is..."
+        answer: Oo, niluto ko na.
+        distractors: ["Oo, nagluto ako ng hapunan mamaya.", "Hindi ko luto.", "Oo, luto ako."]
+      - type: translate
+        prompt_en: I already sent the message.
+        answer_tl: Naipadala ko na ang mensahe.
+        extra_words: [ako, ng, bukas]
+        grading: { ng_nang: true }
+      - type: match
+        pairs:
+          - { tl: Tapos na., en: It is done. }
+          - { tl: Hindi ko pa nagagawa., en: I have not done it yet. }
+          - { tl: Niluto ko na., en: I already cooked it. }
+          - { tl: Bukas ko gagawin., en: I will do it tomorrow. }
+      - type: fill_blank
+        sentence: "Nilinis ko na ___ banyo kanina."
+        translation: "I already cleaned the bathroom earlier."
+        answer: ang
+        options: [ang, ng, sa]
+        grading: { ng_nang: true }
+      - type: translate
+        prompt_tl: Binayaran mo na ba ang kuryente?
+        answer_en: Have you already paid the electricity?
+        extra_words: [water, bought, tomorrow]
+        audio: binayaran_mo_na_ba_ang_kuryente
+        grading: { ng_nang: true }
+      - type: listen
+        audio: niluto_ko_na_ang_hapunan
+        answer_tl: Niluto ko na ang hapunan
+        extra_words: [almusal, bukas]
+        grading: { ng_nang: true }
+      - type: choice
+        prompt: "Which answer keeps object focus?"
+        answer: Hindi ko pa nababasa ang libro.
+        distractors: ["Hindi pa ako nagbabasa ng libro.", "Wala akong libro.", "Libro ko iyan."]
+      - type: fill_blank
+        sentence: "Kinuha ___ ang susi bago kami umalis."
+        translation: "He took the key before we left."
+        answer: niya
+        options: [niya, siya, kaniya]
+        grading: { ng_nang: true }

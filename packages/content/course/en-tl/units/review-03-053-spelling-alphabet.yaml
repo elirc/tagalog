@@ -1,0 +1,373 @@
+# Generated from 053-spelling-alphabet.yaml. Review pass 3 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: spelling-alphabet-review-03
+title: The Filipino alphabet - Review 3
+section: foundations
+description: "Review the filipino alphabet. Recommended interval: three days later."
+tip: Answer from memory before using choices or hints. This active recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: spelling-alphabet-3-review-03
+    title: Vowels and consonants - Active recall
+    xp: 10
+    exercises:
+      - audio: kumusta
+        audio_text: Kumusta.
+        type: choice
+        prompt: How many syllables are in 'kumusta'?
+        answer: Three
+        distractors:
+          - Two
+          - Four
+          - Five
+      - audio: lima_ang_patinig
+        type: listen
+        answer_tl: Lima ang patinig
+        extra_words:
+          - katinig, sampu
+      - type: translate
+        prompt_tl: Malinaw ang tunog ng bawat letra.
+        answer_en: The sound of each letter is clear.
+        extra_words:
+          - unclear, word, book
+      - type: match
+        pairs:
+          - tl: patinig
+            en: vowel
+          - tl: katinig
+            en: consonant
+          - tl: pantig
+            en: syllable
+          - tl: tunog
+            en: sound
+      - audio: patinig
+        audio_text: Patinig.
+        type: choice
+        prompt: "'Patinig' means..."
+        answer: Vowel
+        distractors:
+          - Consonant
+          - Syllable
+          - Accent
+      - type: translate
+        prompt_en: There are five vowels.
+        answer_tl: Lima ang patinig.
+        extra_words:
+          - katinig, sampu, wala
+      - type: translate
+        prompt_tl: Dalawang pantig ang salitang "aso".
+        answer_en: The word "aso" has two syllables.
+        extra_words:
+          - three, letters, sounds
+      - type: fill_blank
+        sentence: Ang A, E, I, O, at U ay mga ___.
+        translation: A, E, I, O, and U are vowels.
+        answer: patinig
+        options:
+          - patinig
+          - katinig
+          - pantig
+  - id: spelling-alphabet-4-review-03
+    title: Ñ and NG - Active recall
+    xp: 10
+    exercises:
+      - audio: ngipin
+        type: listen
+        answer_tl: Ngipin
+        extra_words:
+          - ngayon, nanay
+      - type: translate
+        prompt_tl: Mahirap bigkasin ang NG sa umpisa.
+        answer_en: NG is hard to pronounce at the beginning.
+        extra_words:
+          - easy, end, letter
+      - type: match
+        pairs:
+          - tl: Niño
+            en: a name with enye
+          - tl: ngayon
+            en: now
+          - tl: ngipin
+            en: tooth
+          - tl: bahagi
+            en: part
+      - audio: ngayon
+        audio_text: Ngayon.
+        type: choice
+        prompt: Which word begins with the NG sound?
+        answer: Ngayon
+        distractors:
+          - Niño
+          - Nanay
+          - Gabi
+      - type: translate
+        prompt_en: The word "ngipin" starts with NG.
+        answer_tl: Nagsisimula sa NG ang salitang "ngipin".
+        extra_words:
+          - nagtatapos, letra, wala
+      - type: translate
+        prompt_tl: May enye ang pangalang Niño.
+        answer_en: The name Niño has an enye.
+        extra_words:
+          - without, letter, word
+      - type: fill_blank
+        sentence: Ang letrang ___ ay binabasang enye.
+        translation: The letter Ñ is read as enye.
+        answer: Ñ
+        options:
+          - Ñ
+          - N
+          - NG
+      - audio: ngayon
+        audio_text: Ngayon.
+        type: choice
+        prompt: "'Ngayon' begins with which letter of the alphabet?"
+        answer: NG
+        distractors:
+          - N
+          - G
+          - Ñ
+  - id: spelling-alphabet-5-review-03
+    title: Spelling names - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Pakisulat po ang apelyido ninyo.
+        answer_en: Please write your surname.
+        extra_words:
+          - spell, read, tomorrow
+      - type: match
+        pairs:
+          - tl: pangalan
+            en: first name
+          - tl: palayaw
+            en: nickname
+          - tl: gitnang pangalan
+            en: middle name
+          - tl: buong pangalan
+            en: full name
+      - audio: palayaw
+        audio_text: Palayaw.
+        type: choice
+        prompt: "'Palayaw' means..."
+        answer: Nickname
+        distractors:
+          - Surname
+          - Middle name
+          - Signature
+      - type: translate
+        prompt_en: My nickname is Ben.
+        answer_tl: Ben ang palayaw ko.
+        extra_words:
+          - apelyido, saan, wala
+      - type: translate
+        prompt_tl: Ano po ang buong pangalan ninyo?
+        answer_en: What is your full name?
+        extra_words:
+          - where, price, nickname
+      - type: fill_blank
+        sentence: Ano ang ___ mo sa bahay?
+        translation: What is your nickname at home?
+        answer: palayaw
+        options:
+          - palayaw
+          - apelyido
+          - trabaho
+      - audio: maria
+        audio_text: Maria.
+        type: choice
+        prompt: Someone spells 'M-A-R-I-A'. The name is...
+        answer: Maria
+        distractors:
+          - Maira
+          - Mario
+          - Marla
+      - audio: ano_po_ang_buong_pangalan_ninyo
+        type: listen
+        answer_tl: Ano po ang buong pangalan ninyo
+        extra_words:
+          - palayaw, saan
+  - id: spelling-alphabet-6-review-03
+    title: Spelling in practice - Active recall
+    xp: 10
+    exercises:
+      - audio: babaybayin_ko_po
+        audio_text: Babaybayin ko po.
+        type: choice
+        prompt: A clerk cannot catch your name. You say...
+        answer: Babaybayin ko po
+        distractors:
+          - Wala po akong pangalan
+          - Bilis po kayo
+          - Hindi ko po alam
+      - type: translate
+        prompt_en: Let me spell it for you.
+        answer_tl: Babaybayin ko po para sa inyo.
+        extra_words:
+          - bibilhin, bukas, wala
+      - type: match
+        pairs:
+          - tl: Pakiulit po ng letra.
+            en: Please repeat the letter.
+          - tl: Malaking letra po.
+            en: Capital letter, please.
+          - tl: Maliit na letra po.
+            en: Small letter, please.
+          - tl: May gitling po.
+            en: There's a hyphen.
+      - type: translate
+        prompt_tl: May gitling po sa pangalan ko.
+        answer_en: There is a hyphen in my name.
+        extra_words:
+          - space, letter, price
+      - type: fill_blank
+        sentence: ___ na letra po ang unang letra.
+        translation: The first letter is a capital letter.
+        answer: Malaking
+        options:
+          - Malaking
+          - Maliit
+          - Mahaba
+      - audio: babaybayin_ko_po
+        type: listen
+        answer_tl: Babaybayin ko po
+        extra_words:
+          - pakiulit, letra
+      - audio: dalawang_l_po
+        audio_text: Dalawang L po.
+        type: choice
+        prompt: "'Dalawang L po' means..."
+        answer: Two L's, please
+        distractors:
+          - Two lines, please
+          - Two words, please
+          - Two letters left
+      - type: translate
+        prompt_en: Please spell it slowly.
+        answer_tl: Pakibaybay po nang dahan-dahan.
+        extra_words:
+          - mabilis, pakiulit, bukas
+  - id: spelling-alphabet-1-review-03
+    title: Letters and sounds - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: May dalawampu't walong letra ang alpabeto.
+        answer_en: The alphabet has twenty-eight letters.
+        extra_words:
+          - twenty, words, book
+      - type: fill_blank
+        sentence: Ang huling ___ ng alpabeto ay Z.
+        translation: The last letter of the alphabet is Z.
+        answer: letra
+        options:
+          - letra
+          - salita
+          - aklat
+      - audio: alpabeto
+        type: listen
+        answer_tl: Alpabeto
+        extra_words:
+          - letra, titik
+      - audio: en_ji
+        audio_text: En-ji.
+        type: choice
+        prompt: The digraph NG is read as one letter called...
+        answer: En-ji
+        distractors:
+          - En-ge
+          - Nang
+          - Engo
+      - type: translate
+        prompt_en: What letter is this?
+        answer_tl: Anong letra ito?
+        extra_words:
+          - salita, saan, magkano
+      - type: match
+        pairs:
+          - tl: alpabeto
+            en: alphabet
+          - tl: letra
+            en: letter
+          - tl: titik
+            en: letter in formal usage
+          - tl: baybayin
+            en: to spell
+      - audio: dalawampu_t_walong_letra
+        audio_text: Dalawampu't walong letra.
+        type: choice
+        prompt: How many letters does the modern Filipino alphabet have?
+        answer: Twenty-eight
+        distractors:
+          - Twenty
+          - Twenty-six
+          - Thirty-two
+      - audio: enye
+        audio_text: Enye.
+        type: choice
+        prompt: The letter Ñ is called...
+        answer: Enye
+        distractors:
+          - Ene
+          - Enji
+          - Enyo
+  - id: spelling-alphabet-2-review-03
+    title: Spelling out loud - Active recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Paki___ po ng pangalan ninyo.
+        translation: Please spell your name.
+        answer: baybay
+        options:
+          - baybay
+          - bili
+          - luto
+      - audio: apelyido
+        audio_text: Apelyido.
+        type: choice
+        prompt: "'Apelyido' means..."
+        answer: Surname
+        distractors:
+          - First name
+          - Nickname
+          - Address
+      - audio: pakibaybay_po
+        type: listen
+        answer_tl: Pakibaybay po
+        extra_words:
+          - pakiulit, pangalan
+      - type: translate
+        prompt_tl: Baybayin mo nga ang salitang iyan.
+        answer_en: Spell that word, please.
+        extra_words:
+          - read, buy, remember
+      - type: match
+        pairs:
+          - tl: Pakibaybay po.
+            en: Please spell it.
+          - tl: Paano baybayin?
+            en: How do you spell it?
+          - tl: unang letra
+            en: first letter
+          - tl: huling letra
+            en: last letter
+      - audio: pakibaybay_po_ang_pangalan_ninyo
+        audio_text: Pakibaybay po ang pangalan ninyo.
+        type: choice
+        prompt: "'Pakibaybay po ang pangalan ninyo' means..."
+        answer: Please spell your name
+        distractors:
+          - Please write your name
+          - Please repeat your name
+          - Please say your name loudly
+      - type: translate
+        prompt_en: How do you spell your surname?
+        answer_tl: Paano baybayin ang apelyido mo?
+        extra_words:
+          - pangalan, saan, magkano
+      - type: translate
+        prompt_tl: Ano ang unang letra ng pangalan mo?
+        answer_en: What is the first letter of your name?
+        extra_words:
+          - last, word, price

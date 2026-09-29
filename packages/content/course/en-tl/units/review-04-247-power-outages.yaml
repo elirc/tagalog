@@ -1,0 +1,373 @@
+# Generated from 247-power-outages.yaml. Review pass 4 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: power-outages-review-04
+title: Power outages - Review 4
+section: out-and-about
+description: "Review power outages. Recommended interval: one week later."
+tip: Answer from memory before using choices or hints. This mixed retrieval pass changes the exercise order
+  between reviews.
+lessons:
+  - id: power-outages-4-review-04
+    title: Getting by - Mixed retrieval
+    xp: 10
+    exercises:
+      - audio: dito_ka_na_mag_charge_may_kuryente_kami
+        audio_text: Dito ka na mag-charge, may kuryente kami.
+        type: choice
+        prompt: Which sentence offers to charge someone's phone?
+        answer: Dito ka na mag-charge, may kuryente kami
+        distractors:
+          - Wala kaming kuryente dito
+          - Bumili ka ng powerbank
+          - Patayin mo ang telepono mo
+      - audio: huwag_buksan_ang_ref
+        type: listen
+        answer_tl: Huwag buksan ang ref
+        extra_words:
+          - isara, yelo
+      - type: translate
+        prompt_en: Do you have a generator?
+        answer_tl: May generator po ba kayo?
+        extra_words:
+          - wala, bukas, kandila
+      - type: fill_blank
+        sentence: Bumili tayo ng ___ para sa mga pagkain sa ref.
+        translation: Let's buy ice for the food in the fridge.
+        answer: yelo
+        options:
+          - yelo
+          - kandila
+          - tubig
+      - type: translate
+        prompt_tl: Ubos na ang baterya ng telepono ko.
+        answer_en: My phone battery is dead.
+        extra_words:
+          - full, later, candle
+      - audio: magsindi_ka_ng_kandila
+        audio_text: Magsindi ka ng kandila.
+        type: choice
+        prompt: "'Magsindi ka ng kandila' means..."
+        answer: Light a candle
+        distractors:
+          - Blow out the candle
+          - Buy a candle
+          - Move the candle
+      - type: match
+        pairs:
+          - tl: kandila
+            en: candle
+          - tl: generator
+            en: generator
+          - tl: powerbank
+            en: power bank
+          - tl: yelo
+            en: ice
+      - type: translate
+        prompt_tl: Mainit sa loob, buksan natin ang bintana.
+        answer_en: It's hot inside, let's open the window.
+        extra_words:
+          - close, cold, later
+  - id: power-outages-5-review-04
+    title: Water too - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: The pump doesn't work without electricity.
+        answer_tl: Hindi gumagana ang bomba kapag walang kuryente.
+        extra_words:
+          - gripo, bukas, balde
+      - audio: tipid_sa_tubig_muna_tayo
+        audio_text: Tipid sa tubig muna tayo.
+        type: choice
+        prompt: "'Tipid sa tubig muna tayo' means..."
+        answer: Let's go easy on the water for now
+        distractors:
+          - Let's buy more water
+          - Let's boil the water
+          - Let's stop drinking water
+      - audio: may_delivery_ba_ng_tubig_dito
+        type: listen
+        answer_tl: May delivery ba ng tubig dito
+        extra_words:
+          - balde, gripo
+      - type: translate
+        prompt_tl: Ubos na ang tubig sa tangke.
+        answer_en: The water in the tank is used up.
+        extra_words:
+          - full, bucket, tomorrow
+      - type: fill_blank
+        sentence: Kailangan tayong ___ sa poso.
+        translation: We need to fetch water from the pump.
+        answer: umigib
+        options:
+          - umigib
+          - magluto
+          - matulog
+      - type: translate
+        prompt_en: Fill the buckets while there's still water.
+        answer_tl: Punuin natin ang mga balde habang may tubig pa.
+        extra_words:
+          - walang, bukas, gripo
+      - audio: walang_tubig_sa_gripo
+        audio_text: Walang tubig sa gripo.
+        type: choice
+        prompt: "'Walang tubig sa gripo' means..."
+        answer: There's no water from the tap
+        distractors:
+          - The tap is broken
+          - The water is dirty
+          - The tank is full
+      - type: match
+        pairs:
+          - tl: gripo
+            en: tap
+          - tl: balde
+            en: bucket
+          - tl: tangke
+            en: tank
+          - tl: umigib
+            en: to fetch water
+  - id: power-outages-6-review-04
+    title: Calling the utility - Mixed retrieval
+    xp: 10
+    exercises:
+      - audio: wala_pong_kuryente_sa_amin
+        audio_text: Wala pong kuryente sa amin.
+        type: choice
+        prompt: Which line best opens a call to the electric company?
+        answer: Magandang gabi po, wala pong kuryente sa amin
+        distractors:
+          - Magandang gabi po, magkano po ang bill?
+          - Magandang gabi po, sarado na po ba kayo?
+          - Magandang gabi po, saan po kayo?
+      - type: translate
+        prompt_en: Thank you, we'll wait for the technician.
+        answer_tl: Salamat po, hihintayin namin ang teknisyan.
+        extra_words:
+          - hindi, bukas, kandila
+      - audio: bayad_naman_po_kami_sa_bill
+        audio_text: Bayad naman po kami sa bill.
+        type: choice
+        prompt: "'Bayad naman po kami sa bill' means..."
+        answer: We have paid our bill
+        distractors:
+          - We haven't paid the bill
+          - We lost the bill
+          - The bill is too high
+      - audio: nakatala_na_po_ang_report_ninyo
+        type: listen
+        answer_tl: Nakatala na po ang report ninyo
+        extra_words:
+          - bukas, numero
+      - type: fill_blank
+        sentence: Magpapadala po kami ng ___ mamayang hapon.
+        translation: We will send a technician this afternoon.
+        answer: teknisyan
+        options:
+          - teknisyan
+          - bill
+          - metro
+      - type: translate
+        prompt_tl: Ano po ang account number ninyo?
+        answer_en: What is your account number?
+        extra_words:
+          - address, name, later
+      - type: match
+        pairs:
+          - tl: account number
+            en: account number
+          - tl: metro
+            en: meter
+          - tl: bill
+            en: bill
+          - tl: teknisyan
+            en: technician
+      - type: translate
+        prompt_en: Our address is 14 Rizal Street, Barangay Uno.
+        answer_tl: Ang address po namin ay 14 Kalye Rizal, Barangay Uno.
+        extra_words:
+          - numero, bukas, ilaw
+  - id: power-outages-1-review-04
+    title: The power is out - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Madilim ang buong kalye.
+        answer_en: The whole street is dark.
+        extra_words:
+          - bright, house, tomorrow
+      - audio: nawalan_kami_ng_kuryente
+        audio_text: Nawalan kami ng kuryente.
+        type: choice
+        prompt: "'Nawalan kami ng kuryente' means..."
+        answer: We lost power
+        distractors:
+          - We paid the bill
+          - We got power back
+          - We have a generator
+      - audio: may_brownout_dito
+        audio_text: May brownout dito.
+        type: choice
+        prompt: "'May brownout dito' means..."
+        answer: There's a blackout here
+        distractors:
+          - There's a fire here
+          - The lights are on here
+          - There's no water here
+      - type: match
+        pairs:
+          - tl: kuryente
+            en: electricity
+          - tl: brownout
+            en: blackout
+          - tl: ilaw
+            en: light
+          - tl: madilim
+            en: dark
+      - type: translate
+        prompt_en: The lights went out at two.
+        answer_tl: Namatay ang ilaw nang alas-dos.
+        extra_words:
+          - bumukas, bukas, gabi
+      - audio: bumalik_na_ang_kuryente
+        audio_text: Bumalik na ang kuryente.
+        type: choice
+        prompt: "'Bumalik na ang kuryente' means..."
+        answer: The power is back
+        distractors:
+          - The power went out
+          - The bill arrived
+          - The lights are broken
+      - audio: patay_ang_ilaw_sa_buong_bahay
+        type: listen
+        answer_tl: Patay ang ilaw sa buong bahay
+        extra_words:
+          - bukas, kuryente
+      - type: fill_blank
+        sentence: Walang ___ mula kaninang hapon.
+        translation: There's been no electricity since this afternoon.
+        answer: kuryente
+        options:
+          - kuryente
+          - tubig
+          - ilaw
+  - id: power-outages-2-review-04
+    title: Asking when - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Buong araw daw pong walang kuryente.
+        answer_en: They say there will be no power all day.
+        extra_words:
+          - night, hour, water
+      - type: fill_blank
+        sentence: May ___ na brownout tuwing Martes.
+        translation: There's a scheduled outage every Tuesday.
+        answer: iskedyul
+        options:
+          - iskedyul
+          - tubig
+          - ilaw
+      - type: translate
+        prompt_en: How long will the outage last?
+        answer_tl: Gaano po katagal ang brownout?
+        extra_words:
+          - magkano, saan, kahapon
+      - audio: kailan_po_babalik_ang_kuryente
+        audio_text: Kailan po babalik ang kuryente?
+        type: choice
+        prompt: "'Kailan po babalik ang kuryente?' asks..."
+        answer: When will the power come back?
+        distractors:
+          - When did the power go out?
+          - Who turned off the power?
+          - Where is the power line?
+      - type: match
+        pairs:
+          - tl: kailan
+            en: when
+          - tl: gaano katagal
+            en: how long
+          - tl: iskedyul
+            en: schedule
+          - tl: buong araw
+            en: all day
+      - type: translate
+        prompt_en: Is the whole area affected?
+        answer_tl: Apektado po ba ang buong lugar?
+        extra_words:
+          - isa, bukas, ilaw
+      - audio: nirereparahan_pa_po_nila
+        audio_text: Nirereparahan pa po nila.
+        type: choice
+        prompt: "'Nirereparahan pa po nila' means..."
+        answer: They're still repairing it
+        distractors:
+          - They're still charging for it
+          - They already fixed it
+          - They haven't been told
+      - audio: mga_alas_sais_daw_po_bumalik
+        type: listen
+        answer_tl: Mga alas-sais daw po bumalik
+        extra_words:
+          - gabi, umaga
+  - id: power-outages-3-review-04
+    title: Reporting it - Mixed retrieval
+    xp: 10
+    exercises:
+      - audio: kami_lang_po_ang_walang_kuryente
+        type: listen
+        answer_tl: Kami lang po ang walang kuryente
+        extra_words:
+          - lahat, ilaw
+      - type: translate
+        prompt_tl: Huwag lumapit sa kable, delikado.
+        answer_en: Don't go near the cable, it's dangerous.
+        extra_words:
+          - safe, later, post
+      - type: fill_blank
+        sentence: Isumbong natin sa ___ ang nabuwal na poste.
+        translation: Let's report the fallen post to the barangay.
+        answer: barangay
+        options:
+          - barangay
+          - palengke
+          - ospital
+      - type: translate
+        prompt_en: There's a fallen cable on the road.
+        answer_tl: May nahulog na kable sa daan.
+        extra_words:
+          - poste, bukas, kuryente
+      - audio: may_nabuwal_na_poste
+        audio_text: May nabuwal na poste.
+        type: choice
+        prompt: "'May nabuwal na poste' means..."
+        answer: A post has fallen over
+        distractors:
+          - A post has been repainted
+          - A post is missing
+          - A post is being installed
+      - type: match
+        pairs:
+          - tl: isumbong
+            en: to report
+          - tl: poste
+            en: post or pole
+          - tl: kable
+            en: cable
+          - tl: barangay
+            en: village office
+      - type: translate
+        prompt_en: Our neighbours have power, we don't.
+        answer_tl: May kuryente ang mga kapitbahay namin, kami wala.
+        extra_words:
+          - lahat, bukas, poste
+      - audio: may_reference_number_po_ba_ang_report_ko
+        audio_text: May reference number po ba ang report ko?
+        type: choice
+        prompt: Which sentence asks for a reference number?
+        answer: May reference number po ba ang report ko?
+        distractors:
+          - May tubig po ba dito?
+          - Anong oras po kayo magsasara?
+          - Saan po ang poste?

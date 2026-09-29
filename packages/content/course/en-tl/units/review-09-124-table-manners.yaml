@@ -1,0 +1,413 @@
+# Generated from 124-table-manners.yaml. Review pass 9 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: table-manners-review-09
+title: At the table - Review 9
+section: everyday
+description: "Review at the table. Recommended interval: at the mastery checkpoint."
+tip: Answer from memory before using choices or hints. This mastery check pass changes the exercise order
+  between reviews.
+lessons:
+  - id: table-manners-2-review-09
+    title: Inviting people to eat - Mastery check
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Come on, let's eat together.
+        answer_tl: Halika, kain tayo nang sabay.
+        extra_words:
+          - mamaya
+          - umalis
+          - ayaw
+      - type: fill_blank
+        sentence: ___ po kayo sa mesa.
+        translation: Please sit down at the table.
+        answer: Umupo
+        options:
+          - Umupo
+          - Tumayo
+          - Umalis
+      - audio: kain_po_tayo
+        audio_text: Kain po tayo.
+        type: choice
+        prompt: "'Kain po tayo' is said by..."
+        answer: Someone inviting an elder to eat
+        distractors:
+          - Someone refusing food
+          - Someone leaving the table
+          - Someone asking for the bill
+      - audio: halika_kain_tayo
+        type: listen
+        answer_tl: Halika kain tayo
+        extra_words:
+          - umalis
+          - mamaya
+      - type: translate
+        prompt_tl: Hintayin muna natin si Tatay.
+        answer_en: Let's wait for Dad first.
+        extra_words:
+          - start
+          - eat
+          - later
+      - type: translate
+        prompt_en: Sit here beside me.
+        answer_tl: Umupo ka dito sa tabi ko.
+        extra_words:
+          - doon
+          - tumayo
+          - mamaya
+      - type: match
+        pairs:
+          - tl: kain tayo
+            en: let's eat
+          - tl: tuloy po kayo
+            en: come in
+          - tl: umupo
+            en: to sit down
+          - tl: maghintay
+            en: to wait
+      - audio: sige_salamat_kakain_na_rin_ako_mamaya
+        audio_text: Sige, salamat, kakain na rin ako mamaya.
+        type: choice
+        prompt: Someone passing by is offered food. What is the polite decline?
+        answer: Sige, salamat, kakain na rin ako mamaya
+        distractors:
+          - Ayaw ko ng pagkain mo
+          - Bakit ninyo ako inaaya
+          - Marumi ang mesa ninyo
+  - id: table-manners-1-review-09
+    title: Setting the table - Mastery check
+    xp: 10
+    exercises:
+      - audio: maghain_ka_na
+        audio_text: Maghain ka na.
+        type: choice
+        prompt: "'Maghain ka na' means..."
+        answer: Serve the food now
+        distractors:
+          - Clear the table now
+          - Wash the plates now
+          - Cook the food now
+      - audio: mantel
+        audio_text: Mantel.
+        type: choice
+        prompt: "'Mantel' means..."
+        answer: Tablecloth
+        distractors:
+          - Napkin
+          - Placemat
+          - Apron
+      - type: translate
+        prompt_tl: Naghahain na si Nanay.
+        answer_en: Mom is serving the food now.
+        extra_words:
+          - cooking
+          - washing
+          - buying
+      - type: fill_blank
+        sentence: Ilagay mo ang ___ sa tabi ng plato.
+        translation: Put the spoon beside the plate.
+        answer: kutsara
+        options:
+          - kutsara
+          - mantel
+          - kaldero
+      - audio: maghain_ka_na
+        type: listen
+        answer_tl: Maghain ka na
+        extra_words:
+          - magluto
+          - mamaya
+      - audio: pakiayos_ng_mesa
+        audio_text: Pakiayos ng mesa.
+        type: choice
+        prompt: How do you ask someone to help set the table?
+        answer: Pakiayos ng mesa
+        distractors:
+          - Pakihugas ng pinggan
+          - Pakiwalis ng sahig
+          - Pakitupi ng damit
+      - type: translate
+        prompt_en: We need six plates.
+        answer_tl: Kailangan natin ng anim na plato.
+        extra_words:
+          - lima
+          - baso
+          - mesa
+      - type: match
+        pairs:
+          - tl: maghain
+            en: to serve food
+          - tl: mantel
+            en: tablecloth
+          - tl: plato
+            en: plate
+          - tl: mangkok
+            en: bowl
+  - id: table-manners-6-review-09
+    title: A meal with others - Mastery check
+    xp: 10
+    exercises:
+      - audio: sige_po_kumuha_pa_kayo
+        audio_text: Sige po, kumuha pa kayo kung gusto ninyo.
+        type: choice
+        prompt: A guest says 'Busog na po ako.' What's the warm reply?
+        answer: Sige po, kumuha pa kayo kung gusto ninyo
+        distractors:
+          - Kailangan ninyong ubusin
+          - Umalis na po kayo
+          - Hugasan ninyo ang pinggan
+      - type: translate
+        prompt_en: We always eat dinner together as a family.
+        answer_tl: Lagi kaming sabay-sabay na kumakain ng hapunan bilang pamilya.
+        extra_words:
+          - almusal
+          - minsan
+          - mag-isa
+      - audio: kayo_muna_po_hindi_pa_ako_gutom
+        audio_text: Kayo muna po, hindi pa ako gutom.
+        type: choice
+        prompt: You arrive while others are eating. What do you say?
+        answer: Kayo muna po, hindi pa ako gutom
+        distractors:
+          - Bakit hindi ninyo ako hinintay
+          - Ubusin ninyo lahat
+          - Marumi ang mesa ninyo
+      - type: match
+        pairs:
+          - tl: bisita
+            en: guest
+          - tl: maybahay
+            en: host
+          - tl: pagsasalu-salo
+            en: sharing a meal
+          - tl: hain
+            en: the spread
+      - type: translate
+        prompt_en: The host serves the guests first.
+        answer_tl: Ang bisita ang unang hinahainan.
+        extra_words:
+          - huli
+          - umalis
+          - nagluluto
+      - type: translate
+        prompt_tl: Marami ang hain kahit kaunti lang kami.
+        answer_en: There's a lot of food even though there are only a few of us.
+        extra_words:
+          - little
+          - many
+          - cooked
+      - type: fill_blank
+        sentence: ___ po kayo, marami pang ulam.
+        translation: Please have more, there are still plenty of dishes.
+        answer: Kumuha
+        options:
+          - Kumuha
+          - Umalis
+          - Maghintay
+      - audio: salamat_po_sa_pagkain
+        type: listen
+        answer_tl: Salamat po sa pagkain
+        extra_words:
+          - tubig
+          - mamaya
+  - id: table-manners-5-review-09
+    title: Mixed practice - Mastery check
+    xp: 10
+    exercises:
+      - audio: sabay_sabay_tayong_kakain
+        type: listen
+        answer_tl: Sabay-sabay tayong kakain
+        extra_words:
+          - mamaya
+          - mag-isa
+      - type: translate
+        prompt_en: Thank you for the food.
+        answer_tl: Salamat po sa pagkain.
+        extra_words:
+          - tubig
+          - mamaya
+          - gutom
+      - type: translate
+        prompt_tl: Pagkatapos kumain, tumulong ka sa pagliligpit.
+        answer_en: After eating, help with clearing up.
+        extra_words:
+          - before
+          - cook
+          - sleep
+      - type: match
+        pairs:
+          - tl: kamayan
+            en: eating with the hands
+          - tl: sabay-sabay
+            en: all together
+          - tl: unahan
+            en: to go first
+          - tl: pagkatapos kumain
+            en: after eating
+      - audio: kamayan
+        audio_text: Kamayan.
+        type: choice
+        prompt: "'Kamayan' means..."
+        answer: Eating with your hands
+        distractors:
+          - Eating standing up
+          - Eating outside
+          - Eating in shifts
+      - type: translate
+        prompt_tl: Sabay-sabay tayong kakain.
+        answer_en: We'll all eat together.
+        extra_words:
+          - later
+          - alone
+          - cook
+      - type: fill_blank
+        sentence: Maghugas ka ng kamay ___ kumain.
+        translation: Wash your hands before eating.
+        answer: bago
+        options:
+          - bago
+          - pagkatapos
+          - habang
+      - audio: hintayin_muna_ang_matatanda
+        audio_text: Hintayin muna ang matatanda bago kumain.
+        type: choice
+        prompt: Which shows respect to elders at the table?
+        answer: Hintayin muna ang matatanda bago kumain
+        distractors:
+          - Kumain agad bago ang lahat
+          - Umalis bago maghain
+          - Huwag magsalita sa mesa
+  - id: table-manners-4-review-09
+    title: Likes and dislikes at the table - Mastery check
+    xp: 10
+    exercises:
+      - audio: paborito_ko_ito
+        audio_text: Paborito ko ito.
+        type: choice
+        prompt: "'Paborito ko ito' means..."
+        answer: This is my favorite
+        distractors:
+          - This is too salty
+          - This is new to me
+          - This is enough for me
+      - audio: may_allergy_ako_sa_hipon
+        type: listen
+        answer_tl: May allergy ako sa hipon
+        extra_words:
+          - isda
+          - wala
+      - type: translate
+        prompt_tl: Subukan mo, baka magustuhan mo.
+        answer_en: Try it, you might like it.
+        extra_words:
+          - refuse
+          - cook
+          - later
+      - type: translate
+        prompt_en: I like the soup best.
+        answer_tl: Ang sabaw ang pinakagusto ko.
+        extra_words:
+          - ulam
+          - ayaw
+          - kanin
+      - type: match
+        pairs:
+          - tl: paborito
+            en: favorite
+          - tl: hindi ko gusto
+            en: I don't like it
+          - tl: subukan
+            en: to try
+          - tl: allergy
+            en: allergy
+      - audio: salamat_po_pero_hindi_ako_kumakain_ng_hipon
+        audio_text: Salamat po, pero hindi ako kumakain ng hipon.
+        type: choice
+        prompt: How do you politely decline a dish?
+        answer: Salamat po, pero hindi ako kumakain ng hipon
+        distractors:
+          - Ayaw ko niyan
+          - Pangit ang luto ninyo
+          - Bakit hipon ang ulam
+      - type: translate
+        prompt_en: I have an allergy to shrimp.
+        answer_tl: May allergy ako sa hipon.
+        extra_words:
+          - isda
+          - wala
+          - gusto
+      - type: fill_blank
+        sentence: ___ mo muna bago mo sabihing ayaw mo.
+        translation: Try it first before you say you don't like it.
+        answer: Tikman
+        options:
+          - Tikman
+          - Itapon
+          - Hugasan
+  - id: table-manners-3-review-09
+    title: During the meal - Mastery check
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ po, kukunin ko lang ang sabaw.
+        translation: Excuse me, I'll just get the soup.
+        answer: Tabi
+        options:
+          - Tabi
+          - Salamat
+          - Paalam
+      - audio: pakiabot_po_ng_toyo
+        audio_text: Pakiabot po ng toyo.
+        type: choice
+        prompt: Which is polite at a Filipino table?
+        answer: Pakiabot po ng toyo
+        distractors:
+          - Ibigay mo ang toyo
+          - Kunin ko ang toyo
+          - Nasaan ba ang toyo
+      - audio: kumuha_ka_pa_marami_pa
+        type: listen
+        answer_tl: Kumuha ka pa marami pa
+        extra_words:
+          - kaunti
+          - huwag
+      - type: translate
+        prompt_tl: Masarap po ang niluto ninyo.
+        answer_en: The food you cooked is delicious.
+        extra_words:
+          - bought
+          - salty
+          - cold
+      - type: translate
+        prompt_en: I can't eat any more, I'm full.
+        answer_tl: Hindi na ako makakain, busog na ako.
+        extra_words:
+          - gutom
+          - marami
+          - mamaya
+      - type: match
+        pairs:
+          - tl: pakiabot
+            en: please pass
+          - tl: makikiraan po
+            en: coming through
+          - tl: tabi po
+            en: excuse me
+          - tl: kumuha
+            en: to take some
+      - audio: pakiabot_ng_asin
+        audio_text: Pakiabot ng asin.
+        type: choice
+        prompt: "'Pakiabot ng asin' means..."
+        answer: Please pass the salt
+        distractors:
+          - Please buy salt
+          - Please taste the salt
+          - Please put away the salt
+      - type: translate
+        prompt_en: Take some more, there's plenty.
+        answer_tl: Kumuha ka pa, marami pa.
+        extra_words:
+          - kaunti
+          - huwag
+          - mamaya

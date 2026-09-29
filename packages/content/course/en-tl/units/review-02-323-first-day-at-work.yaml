@@ -1,0 +1,411 @@
+# Generated from 323-first-day-at-work.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: first-day-at-work-review-02
+title: First day at work - Review 2
+section: people-and-work
+description: "Review first day at work. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: first-day-at-work-2-review-02
+    title: Orientation - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: May oryentasyon po ngayong umaga.
+        answer_en: There's an orientation this morning.
+        extra_words:
+          - tomorrow
+          - lunch
+          - none
+      - audio: ano_po_ang_mga_tungkulin_ko
+        audio_text: Ano po ang mga tungkulin ko?
+        type: choice
+        prompt: "'Ano po ang mga tungkulin ko?' asks about your..."
+        answer: Responsibilities
+        distractors:
+          - Salary
+          - Address
+          - Uniform
+      - type: match
+        pairs:
+          - tl: oryentasyon
+            en: orientation
+          - tl: patakaran
+            en: policy
+          - tl: pagsasanay
+            en: training
+          - tl: tungkulin
+            en: duty
+      - type: translate
+        prompt_tl: Isusulat ko po para hindi ko makalimutan.
+        answer_en: I'll write it down so I don't forget.
+        extra_words:
+          - buy
+          - sleep
+          - tomorrow
+      - audio: may_kasama_akong_buddy_sa_unang_linggo
+        audio_text: May kasama akong buddy sa unang linggo.
+        type: choice
+        prompt: "'May kasama akong buddy sa unang linggo' means..."
+        answer: I have a buddy for the first week
+        distractors:
+          - I work alone the first week
+          - I start next week
+          - I have a test next week
+      - audio: sino_po_ang_magsasanay_sa_akin
+        type: listen
+        answer_tl: Sino po ang magsasanay sa akin
+        extra_words:
+          - saan
+          - bukas
+      - type: translate
+        prompt_en: How long is the training?
+        answer_tl: Gaano po katagal ang pagsasanay?
+        extra_words:
+          - magkano
+          - saan
+          - sila
+      - type: fill_blank
+        sentence: Ipapaliwanag po nila ang mga ___ ng kompanya.
+        translation: They'll explain the company's policies.
+        answer: patakaran
+        options:
+          - patakaran
+          - sasakyan
+          - pagkain
+  - id: first-day-at-work-3-review-02
+    title: Around the office - Guided recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Nasaan po ang ___ ko?
+        translation: Where is my desk?
+        answer: mesa
+        options:
+          - mesa
+          - bahay
+          - kotse
+      - type: translate
+        prompt_tl: Nasa ikalawang palapag po ang pantry.
+        answer_en: The pantry is on the second floor.
+        extra_words:
+          - first
+          - outside
+          - tomorrow
+      - audio: saan_po_ang_banyo
+        audio_text: Saan po ang banyo?
+        type: choice
+        prompt: Which asks where the restroom is?
+        answer: Saan po ang banyo?
+        distractors:
+          - Anong oras po ang lunch?
+          - Sino po ang boss?
+          - Magkano po ito?
+      - type: match
+        pairs:
+          - tl: pantry
+            en: pantry
+          - tl: banyo
+            en: restroom
+          - tl: hagdan
+            en: stairs
+          - tl: elevator
+            en: elevator
+      - type: translate
+        prompt_tl: Pakisama nga po ako sa pantry.
+        answer_en: Please come with me to the pantry.
+        extra_words:
+          - buy
+          - wait
+          - tomorrow
+      - audio: kailangan_ng_id_para_makapasok
+        audio_text: Kailangan ng ID para makapasok.
+        type: choice
+        prompt: "'Kailangan ng ID para makapasok' means..."
+        answer: You need an ID to get in
+        distractors:
+          - You need to pay to get in
+          - You need to wait outside
+          - You need a uniform
+      - audio: dito_po_tayo_pumapasok
+        type: listen
+        answer_tl: Dito po tayo pumapasok
+        extra_words:
+          - doon
+          - bukas
+      - type: translate
+        prompt_en: Is there a place to park?
+        answer_tl: May paradahan po ba dito?
+        extra_words:
+          - wala
+          - bukas
+          - sila
+  - id: first-day-at-work-4-review-02
+    title: Asking questions - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Who should I ask about this?
+        answer_tl: Kanino po ako dapat magtanong tungkol dito?
+        extra_words:
+          - saan
+          - bukas
+          - sila
+      - type: fill_blank
+        sentence: Hindi ko po ___ ang sinabi ninyo.
+        translation: I didn't catch what you said.
+        answer: naintindihan
+        options:
+          - naintindihan
+          - binili
+          - ginawa
+      - type: translate
+        prompt_tl: Pwede po ba ninyong ipakita ulit?
+        answer_en: Could you show me again?
+        extra_words:
+          - buy
+          - tomorrow
+          - never
+      - type: match
+        pairs:
+          - tl: paano
+            en: how
+          - tl: bakit
+            en: why
+          - tl: ipakita
+            en: to show
+          - tl: ulitin
+            en: to repeat
+      - audio: pasensya_po_bago_pa_lang_ako_paano_po_ito
+        audio_text: Pasensya po, bago pa lang ako, paano po ito?
+        type: choice
+        prompt: Which is a good way to ask for help on day one?
+        answer: Pasensya po, bago pa lang ako, paano po ito?
+        distractors:
+          - Alam ko na po lahat
+          - Ayoko pong magtanong
+          - Kayo na po ang gumawa
+      - type: translate
+        prompt_tl: Salamat po sa pasensya ninyo sa akin.
+        answer_en: Thank you for your patience with me.
+        extra_words:
+          - money
+          - food
+          - tomorrow
+      - audio: tanungin_mo_lang_kung_may_hindi_ka_alam
+        audio_text: Tanungin mo lang kung may hindi ka alam.
+        type: choice
+        prompt: "'Tanungin mo lang kung may hindi ka alam' means..."
+        answer: Just ask if you don't know something
+        distractors:
+          - Don't ask anything
+          - Ask only the manager
+          - Ask again tomorrow
+      - audio: pwede_po_bang_pakiulit
+        type: listen
+        answer_tl: Pwede po bang pakiulit
+        extra_words:
+          - huwag
+          - bukas
+  - id: first-day-at-work-5-review-02
+    title: Systems and accounts - Guided recall
+    xp: 10
+    exercises:
+      - audio: bibigyan_kita_ng_access_mamaya
+        type: listen
+        answer_tl: Bibigyan kita ng access mamaya
+        extra_words:
+          - bukas
+          - hindi
+      - type: translate
+        prompt_tl: Nakalimutan ko po ang password ko.
+        answer_en: I forgot my password.
+        extra_words:
+          - changed
+          - tomorrow
+          - bought
+      - type: fill_blank
+        sentence: Pakireset po ng ___ ko.
+        translation: Please reset my password.
+        answer: password
+        options:
+          - password
+          - mesa
+          - sahod
+      - type: translate
+        prompt_en: Who sets up my email?
+        answer_tl: Sino po ang gagawa ng email ko?
+        extra_words:
+          - saan
+          - kailan
+          - sila
+      - audio: wala_pa_po_akong_access_sa_sistema
+        audio_text: Wala pa po akong access sa sistema.
+        type: choice
+        prompt: "'Wala pa po akong access sa sistema' means..."
+        answer: I don't have system access yet
+        distractors:
+          - I lost my password
+          - I finished the setup
+          - I don't need a laptop
+      - type: match
+        pairs:
+          - tl: password
+            en: password
+          - tl: account
+            en: account
+          - tl: sistema
+            en: system
+          - tl: access
+            en: access
+      - type: translate
+        prompt_en: I can log in now.
+        answer_tl: Nakakapasok na po ako sa account ko.
+        extra_words:
+          - hindi
+          - bukas
+          - sila
+      - audio: i_set_up_ko_muna_ang_laptop_mo
+        audio_text: I-set up ko muna ang laptop mo.
+        type: choice
+        prompt: "'I-set up ko muna ang laptop mo' means..."
+        answer: Let me set up your laptop first
+        distractors:
+          - Bring your own laptop
+          - Your laptop is broken
+          - Return the laptop
+  - id: first-day-at-work-6-review-02
+    title: End of day one - Guided recall
+    xp: 10
+    exercises:
+      - audio: masasanay_ka_rin
+        audio_text: Masasanay ka rin.
+        type: choice
+        prompt: "'Masasanay ka rin' means..."
+        answer: You'll get used to it
+        distractors:
+          - You'll be transferred
+          - You'll be tired
+          - You'll be late
+      - audio: salamat_sa_pagasikaso_sa_akin_ngayon
+        type: listen
+        answer_tl: Salamat sa pag-asikaso sa akin ngayon
+        extra_words:
+          - bukas
+          - hindi
+      - type: match
+        pairs:
+          - tl: natutunan
+            en: learned
+          - tl: nakakapagod
+            en: tiring
+          - tl: sanay
+            en: getting used to it
+          - tl: pasalamat
+            en: gratitude
+      - type: translate
+        prompt_en: I'll be here at eight tomorrow.
+        answer_tl: Nandito po ako ng alas-otso bukas.
+        extra_words:
+          - kahapon
+          - hindi
+          - sila
+      - type: fill_blank
+        sentence: ___ ang mga kasama ko dito.
+        translation: The people here are kind.
+        answer: Mababait
+        options:
+          - Mababait
+          - Masusungit
+          - Matatangkad
+      - audio: marami_akong_natutunan_medyo_nakakapagod_pero_okay
+        audio_text: Marami akong natutunan, medyo nakakapagod pero okay.
+        type: choice
+        prompt: A colleague asks how day one went. You say...
+        answer: Marami akong natutunan, medyo nakakapagod pero okay
+        distractors:
+          - Wala akong ginawa buong araw
+          - Ayoko na bukas
+          - Hindi ko alam kung nasaan ako
+      - type: translate
+        prompt_tl: Kumusta ang unang araw mo?
+        answer_en: How was your first day?
+        extra_words:
+          - last
+          - money
+          - tomorrow
+      - type: translate
+        prompt_tl: Salamat po sa lahat ng tulong ngayong araw.
+        answer_en: Thank you for all the help today.
+        extra_words:
+          - never
+          - money
+          - tomorrow
+  - id: first-day-at-work-1-review-02
+    title: Introductions - Guided recall
+    xp: 10
+    exercises:
+      - audio: bago_ka_ba_dito
+        audio_text: Bago ka ba dito?
+        type: choice
+        prompt: "'Bago ka ba dito?' means..."
+        answer: Are you new here?
+        distractors:
+          - Are you leaving?
+          - Are you the boss?
+          - Are you lost?
+      - type: match
+        pairs:
+          - tl: bago
+            en: new
+          - tl: pangalan
+            en: name
+          - tl: kasama
+            en: teammate
+          - tl: kilalanin
+            en: to get to know
+      - type: translate
+        prompt_en: What should I call you?
+        answer_tl: Ano po ang itatawag ko sa inyo?
+        extra_words:
+          - saan
+          - bukas
+          - ako
+      - audio: salamat_po_excited_po_ako
+        audio_text: Salamat po, excited po ako.
+        type: choice
+        prompt: A colleague says 'Welcome sa team!' You reply...
+        answer: Salamat po, excited po ako
+        distractors:
+          - Aalis na po ako
+          - Hindi po ako kasama
+          - Bakit po ako nandito?
+      - audio: unang_araw_ko_po_ngayon
+        type: listen
+        answer_tl: Unang araw ko po ngayon
+        extra_words:
+          - huling
+          - bukas
+      - type: translate
+        prompt_tl: Ikinagagalak kong makilala kayo.
+        answer_en: It's a pleasure to meet you.
+        extra_words:
+          - goodbye
+          - tomorrow
+          - sorry
+      - type: fill_blank
+        sentence: Ako nga pala si Ana, ___ po ako sa marketing.
+        translation: I'm Ana, by the way, I'm with marketing.
+        answer: kasama
+        options:
+          - kasama
+          - bisita
+          - kliyente
+      - type: translate
+        prompt_en: I'm new on the team.
+        answer_tl: Bago po ako sa team.
+        extra_words:
+          - luma
+          - hindi
+          - siya

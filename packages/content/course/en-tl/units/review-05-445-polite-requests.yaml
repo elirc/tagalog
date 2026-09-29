@@ -1,0 +1,421 @@
+# Generated from 445-polite-requests.yaml. Review pass 5 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: polite-requests-review-05
+title: Polite requests - Review 5
+section: grammar-core
+description: "Review polite requests. Recommended interval: two weeks later."
+tip: Answer from memory before using choices or hints. This production pass changes the exercise order between
+  reviews.
+lessons:
+  - id: polite-requests-5-review-05
+    title: Mixed practice - Production
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: Pick the most polite version.
+        answer: Pakiabot nga po ng tubig.
+        distractors:
+          - Abot tubig.
+          - Iabot mo ang tubig.
+          - Tubig nga.
+      - audio: pakiusap_po_kailangan_ko_ito_bukas
+        type: translate
+        prompt_tl: Pakiusap po, kailangan ko ito bukas.
+        answer_en: Please, I need this tomorrow.
+        extra_words:
+          - yesterday
+          - cheap
+          - tired
+      - type: fill_blank
+        sentence: Pwede po ___ magpalit ng upuan?
+        translation: May I change seats?
+        answer: bang
+        options:
+          - bang
+          - ba
+          - daw
+      - type: translate
+        prompt_en: Please write your name here.
+        answer_tl: Pakisulat po ng pangalan ninyo dito.
+        extra_words:
+          - huwag
+          - bukas
+          - wala
+        grading:
+          ng_nang: true
+      - audio: pakiusap_po_kailangan_ko_ito_bukas
+        type: listen
+        answer_tl: Pakiusap po kailangan ko ito bukas
+        extra_words:
+          - kahapon
+          - mura
+      - type: choice
+        prompt: Which is a request, not a command?
+        answer: Pakisara po ng pinto.
+        distractors:
+          - Isara mo ang pinto.
+          - Huwag mong isara ang pinto.
+          - Sarado ang pinto.
+      - type: fill_blank
+        sentence: ___ po ng resibo, salamat.
+        translation: Please give the receipt, thank you.
+        answer: Pakibigay
+        options:
+          - Pakibigay
+          - Pakiulit
+          - Pakisara
+      - type: match
+        pairs:
+          - tl: paki-
+            en: please (request prefix)
+          - tl: po
+            en: respect particle
+          - tl: nga
+            en: kindly, do soften it
+          - tl: pakiusap
+            en: a plea, please
+  - id: polite-requests-6-review-05
+    title: Out and about - Production
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: Para po.
+            en: Stop here please.
+          - tl: Bayad po.
+            en: Here is my fare.
+          - tl: Pakisukli po.
+            en: Change please.
+          - tl: Makikiraan po.
+            en: Excuse me, coming through.
+      - audio: makikiraan_po_pababa_na_ako
+        type: translate
+        prompt_tl: Makikiraan po, pababa na ako.
+        answer_en: Excuse me, I am getting off.
+        extra_words:
+          - tomorrow
+          - going up
+          - tired
+      - type: fill_blank
+        sentence: ___ po, may sukli pa po ako.
+        translation: Excuse me, I still have change coming.
+        answer: Pasensya
+        options:
+          - Pasensya
+          - Bawal
+          - Huwag
+      - audio: makikiraan_po_pababa_na_ako
+        type: listen
+        answer_tl: Makikiraan po pababa na ako
+        extra_words:
+          - bukas
+          - paakyat
+      - type: choice
+        prompt: "'Makikiraan po' is used when..."
+        answer: You need to squeeze past someone
+        distractors:
+          - You are paying
+          - You are ordering
+          - You are apologising for lateness
+      - type: fill_blank
+        sentence: Pakisabi po sa kanya na ___ ako.
+        translation: Please tell her that I called.
+        answer: tumawag
+        options:
+          - tumawag
+          - kumain
+          - natulog
+      - audio: para_po_sa_tabi
+        audio_text: Para po sa tabi.
+        type: choice
+        prompt: On a jeepney, how do you ask the driver to stop?
+        answer: Para po sa tabi.
+        distractors:
+          - Huwag po sa tabi.
+          - Bawal po sa tabi.
+          - Wala po sa tabi.
+      - type: translate
+        prompt_en: Please pass my fare to the driver.
+        answer_tl: Pakiabot po ng bayad ko sa driver.
+        extra_words:
+          - huwag
+          - bukas
+          - wala
+        grading:
+          ng_nang: true
+  - id: polite-requests-1-review-05
+    title: Paki- requests - Production
+    xp: 10
+    exercises:
+      - audio: pakiabot_ng_asin
+        type: listen
+        answer_tl: Pakiabot ng asin
+        extra_words:
+          - asukal
+          - isara
+      - type: choice
+        prompt: The thing requested after a paki- verb is marked with...
+        answer: ng
+        distractors:
+          - ang
+          - sa
+          - kay
+      - type: fill_blank
+        sentence: Pakiulit ___ po ng sinabi ninyo.
+        translation: Please repeat what you said.
+        answer: nga
+        options:
+          - nga
+          - ba
+          - daw
+      - type: match
+        pairs:
+          - tl: Pakiabot ng tubig.
+            en: Please pass the water.
+          - tl: Pakibukas ng bintana.
+            en: Please open the window.
+          - tl: Pakisara ng pinto.
+            en: Please close the door.
+          - tl: Pakiulit.
+            en: Please repeat that.
+      - type: choice
+        prompt: What does 'paki-' add to a verb?
+        answer: A polite request
+        distractors:
+          - The past tense
+          - A negative
+          - A question
+      - audio: pakiabot_ng_asin
+        type: translate
+        prompt_tl: Pakiabot ng asin.
+        answer_en: Please pass the salt.
+        extra_words:
+          - sugar
+          - tomorrow
+          - close
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: ___ ng pinto, malamig.
+        translation: Please close the door, it is cold.
+        answer: Pakisara
+        options:
+          - Pakisara
+          - Pakibukas
+          - Pakiabot
+      - type: translate
+        prompt_en: Please open the window.
+        answer_tl: Pakibukas ng bintana.
+        extra_words:
+          - pinto
+          - bukas
+          - wala
+        grading:
+          ng_nang: true
+  - id: polite-requests-2-review-05
+    title: Adding po and nga - Production
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: Which order is right?
+        answer: Pakiabot nga po ng tubig.
+        distractors:
+          - Pakiabot po nga ng tubig ba.
+          - Po pakiabot nga tubig ng.
+          - Nga pakiabot po tubig.
+      - type: fill_blank
+        sentence: Pakidala ___ ng payong, baka umulan.
+        translation: Please bring an umbrella, it might rain.
+        answer: mo
+        options:
+          - mo
+          - ka
+          - ako
+      - type: choice
+        prompt: "'Nga' in a request does what?"
+        answer: Softens it, like "just" or "kindly"
+        distractors:
+          - Makes it a question
+          - Makes it past
+          - Makes it a refusal
+      - type: match
+        pairs:
+          - tl: Pakiabot nga po.
+            en: Kindly pass it, please.
+          - tl: Sandali lang po.
+            en: Just a moment please.
+          - tl: Salamat po.
+            en: Thank you.
+          - tl: Walang anuman po.
+            en: You are welcome.
+      - audio: pakiabot_nga_po_ng_menu
+        type: translate
+        prompt_tl: Pakiabot nga po ng menu.
+        answer_en: Could you please pass the menu.
+        extra_words:
+          - bill
+          - tomorrow
+          - close
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Pakitawag ___ po si Ana.
+        translation: Please call Ana.
+        answer: nga
+        options:
+          - nga
+          - ba
+          - na
+      - type: translate
+        prompt_en: Please wait a moment.
+        answer_tl: Sandali lang po.
+        accept:
+          - Pakihintay po sandali
+        extra_words:
+          - bukas
+          - bahay
+          - wala
+      - audio: pakiabot_nga_po_ng_menu
+        type: listen
+        answer_tl: Pakiabot nga po ng menu
+        extra_words:
+          - bill
+          - isara
+        grading:
+          ng_nang: true
+  - id: polite-requests-3-review-05
+    title: Pwede and maaari - Production
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Pwede po ba kaming ___ ng litrato dito?
+        translation: May we take a photo here?
+        answer: kumuha
+        options:
+          - kumuha
+          - kumain
+          - matulog
+      - type: match
+        pairs:
+          - tl: Pwede po bang...
+            en: May I please...
+          - tl: Maaari po bang...
+            en: Would it be possible to...
+          - tl: Pwede ba tayong...
+            en: Could we...
+          - tl: Pwede po ba dito?
+            en: Is it allowed here?
+      - type: choice
+        prompt: "'Maaari' compared to 'pwede' is..."
+        answer: More formal
+        distractors:
+          - More casual
+          - A negative
+          - A question word
+      - audio: pwede_po_bang_magtanong
+        type: translate
+        prompt_tl: Pwede po bang magtanong?
+        answer_en: May I ask something?
+        extra_words:
+          - answer
+          - tomorrow
+          - close
+      - type: fill_blank
+        sentence: ___ po bang umupo dito?
+        translation: May I sit here?
+        answer: Pwede
+        options:
+          - Pwede
+          - Huwag
+          - Wala
+      - type: translate
+        prompt_en: Would it be possible to move the meeting?
+        answer_tl: Maaari po bang ilipat ang miting?
+        extra_words:
+          - huwag
+          - bukas
+          - wala
+      - audio: pwede_po_bang_magtanong
+        type: listen
+        answer_tl: Pwede po bang magtanong
+        extra_words:
+          - sumagot
+          - bukas
+      - type: choice
+        prompt: Which is the most formal request?
+        answer: Maaari po ba kayong tumulong sa amin?
+        distractors:
+          - Pwede ka bang tumulong?
+          - Tulong nga.
+          - Tulungan mo ako.
+  - id: polite-requests-4-review-05
+    title: Asking for help - Production
+    xp: 10
+    exercises:
+      - audio: pwede_po_ba_kayong_tumulong_sandali
+        audio_text: Pwede po ba kayong tumulong sandali?
+        type: choice
+        prompt: How do you ask someone for a hand?
+        answer: Pwede po ba kayong tumulong sandali?
+        distractors:
+          - Tulong wala po ba kayo?
+          - Huwag po kayong tumulong.
+          - Bawal po ang tulong.
+      - type: match
+        pairs:
+          - tl: Pakitulungan po ako.
+            en: Please help me.
+          - tl: Kailangan ko po ng tulong.
+            en: I need help.
+          - tl: Salamat sa tulong.
+            en: Thanks for the help.
+          - tl: Walang problema.
+            en: No problem.
+      - audio: kailangan_ko_po_ng_tulong_ninyo
+        type: translate
+        prompt_tl: Kailangan ko po ng tulong ninyo.
+        answer_en: I need your help.
+        extra_words:
+          - money
+          - tomorrow
+          - tired
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: ___ po ninyo ako sa bag.
+        translation: Please help me with the bag.
+        answer: Pakitulungan
+        options:
+          - Pakitulungan
+          - Pakiabot
+          - Pakiulit
+      - type: translate
+        prompt_en: Could you help me carry this?
+        answer_tl: Pwede mo ba akong tulungan na buhatin ito?
+        extra_words:
+          - huwag
+          - bukas
+          - wala
+      - audio: kailangan_ko_po_ng_tulong_ninyo
+        type: listen
+        answer_tl: Kailangan ko po ng tulong ninyo
+        extra_words:
+          - pera
+          - bukas
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: Someone helps you. What do you say?
+        answer: Maraming salamat po.
+        distractors:
+          - Walang anuman po.
+          - Huwag po.
+          - Bawal po.
+      - type: fill_blank
+        sentence: Salamat po. — ___ anuman po.
+        translation: Thank you. — You are welcome.
+        answer: Walang
+        options:
+          - Walang
+          - Huwag
+          - Hindi

@@ -1,0 +1,413 @@
+# Generated from 264-tipping-and-service.yaml. Review pass 5 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: tipping-and-service-review-05
+title: Tipping and service - Review 5
+section: out-and-about
+description: "Review tipping and service. Recommended interval: two weeks later."
+tip: Answer from memory before using choices or hints. This production pass changes the exercise order between
+  reviews.
+lessons:
+  - id: tipping-and-service-5-review-05
+    title: When service is poor - Production
+    xp: 10
+    exercises:
+      - audio: mabagal_po_ang_serbisyo_kanina
+        audio_text: Mabagal po ang serbisyo kanina.
+        type: choice
+        prompt: "'Mabagal po ang serbisyo kanina' means..."
+        answer: The service was slow earlier
+        distractors:
+          - The service will be slow later
+          - The food was cold earlier
+          - The bill was wrong earlier
+      - type: translate
+        prompt_en: I will not leave a tip this time.
+        answer_tl: Hindi na po ako mag-iiwan ng tip ngayon.
+        extra_words:
+          - bukas
+          - sukli
+          - marami
+      - type: fill_blank
+        sentence: ___ po kami kanina, walang lumapit.
+        translation: We were ignored earlier, nobody came over.
+        answer: Pinabayaan
+        options:
+          - Pinabayaan
+          - Tinulungan
+          - Binayaran
+      - type: translate
+        prompt_tl: Pwede po bang tanggalin ang service charge?
+        answer_en: Could the service charge be removed?
+        extra_words:
+          - added
+          - doubled
+          - paid
+      - audio: medyo_matagal_po_kami_naghintay
+        audio_text: Medyo matagal po kami naghintay.
+        type: choice
+        prompt: Which is a fair, non-aggressive complaint?
+        answer: Medyo matagal po kami naghintay
+        distractors:
+          - Wala kayong kwenta
+          - Ang panget ng lugar ninyo
+          - Hindi kayo marunong magtrabaho
+      - audio: walang_lumapit_sa_amin
+        type: listen
+        answer_tl: Walang lumapit sa amin
+        extra_words:
+          - mabagal
+          - serbisyo
+      - type: translate
+        prompt_en: We waited almost an hour.
+        answer_tl: Halos isang oras po kaming naghintay.
+        extra_words:
+          - minuto
+          - mabilis
+          - bayad
+      - type: match
+        pairs:
+          - tl: mabagal
+            en: slow
+          - tl: bastos
+            en: rude
+          - tl: pinabayaan
+            en: neglected
+          - tl: hindi na
+            en: no longer
+  - id: tipping-and-service-6-review-05
+    title: Settling the bill - Production
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: bill
+            en: bill
+          - tl: bayaran
+            en: to pay
+          - tl: hati
+            en: split
+          - tl: buo
+            en: whole amount
+      - type: translate
+        prompt_tl: Hati po kami sa bill.
+        answer_en: We are splitting the bill.
+        extra_words:
+          - tip
+          - later
+          - whole
+      - type: fill_blank
+        sentence: Ako na po ang magbabayad ng ___.
+        translation: I will pay the whole amount.
+        answer: buo
+        options:
+          - buo
+          - hati
+          - tip
+      - audio: pwede_po_bang_idagdag_ang_tip_sa_card
+        audio_text: Pwede po bang idagdag ang tip sa card?
+        type: choice
+        prompt: "'Pwede po bang idagdag ang tip sa card?' asks..."
+        answer: Can the tip be charged to the card?
+        distractors:
+          - Can I pay the tip tomorrow?
+          - Can I get the tip back?
+          - Can the tip be split?
+      - audio: pahingi_po_ng_bill
+        type: listen
+        answer_tl: Pahingi po ng bill
+        extra_words:
+          - resibo
+          - bayad
+      - type: translate
+        prompt_en: Thank you, we enjoyed it.
+        answer_tl: Salamat po, nag-enjoy kami.
+        extra_words:
+          - pasensya
+          - mamaya
+          - bukas
+      - audio: heto_po_ang_bayad_sa_inyo_na_ang_sukli
+        audio_text: Heto po ang bayad, sa inyo na ang sukli.
+        type: choice
+        prompt: "You want to pay and leave a tip in cash. Say:"
+        answer: Heto po ang bayad, sa inyo na ang sukli
+        distractors:
+          - Heto po ang bayad, pakisukli lahat
+          - Wala po akong dalang pera
+          - Bukas na lang po ang bayad
+      - type: translate
+        prompt_en: May I have the bill, please?
+        answer_tl: Pahingi po ng bill.
+        extra_words:
+          - resibo
+          - sukli
+          - mamaya
+  - id: tipping-and-service-1-review-05
+    title: Words for tipping - Production
+    xp: 10
+    exercises:
+      - audio: sa_inyo_na_po_ang_sukli
+        type: listen
+        answer_tl: Sa inyo na po ang sukli
+        extra_words:
+          - tip
+          - bayad
+      - audio: pabuya
+        audio_text: Pabuya.
+        type: choice
+        prompt: "'Pabuya' is an older word for..."
+        answer: A tip
+        distractors:
+          - A discount
+          - A refund
+          - A receipt
+      - type: translate
+        prompt_en: The service here is good.
+        answer_tl: Maganda po ang serbisyo dito.
+        extra_words:
+          - mabagal
+          - mahal
+          - mesa
+      - type: match
+        pairs:
+          - tl: tip
+            en: tip
+          - tl: sukli
+            en: change
+          - tl: serbisyo
+            en: service
+          - tl: waiter
+            en: waiter
+      - audio: sa_inyo_na_po_ang_sukli
+        audio_text: Sa inyo na po ang sukli.
+        type: choice
+        prompt: "'Sa inyo na po ang sukli' means..."
+        answer: Keep the change
+        distractors:
+          - Give me the change
+          - The change is wrong
+          - I have no change
+      - audio: serbisyo
+        audio_text: Serbisyo.
+        type: choice
+        prompt: "'Serbisyo' means..."
+        answer: Service
+        distractors:
+          - Server
+          - Bill
+          - Kitchen
+      - type: translate
+        prompt_tl: Mabait po ang waiter namin.
+        answer_en: Our waiter is kind.
+        extra_words:
+          - slow
+          - rude
+          - busy
+      - type: fill_blank
+        sentence: Mag-iiwan po ako ng ___.
+        translation: I will leave a tip.
+        answer: tip
+        options:
+          - tip
+          - resibo
+          - sukli
+  - id: tipping-and-service-2-review-05
+    title: Service charge - Production
+    xp: 10
+    exercises:
+      - audio: kasama_na_po_ang_service_charge
+        type: listen
+        answer_tl: Kasama na po ang service charge
+        extra_words:
+          - hiwalay
+          - bill
+      - type: translate
+        prompt_tl: Nakalagay po sa resibo ang breakdown.
+        answer_en: The breakdown is written on the receipt.
+        extra_words:
+          - menu
+          - tomorrow
+          - missing
+      - type: match
+        pairs:
+          - tl: service charge
+            en: service charge
+          - tl: porsyento
+            en: percent
+          - tl: kasama
+            en: included
+          - tl: hiwalay
+            en: separate
+      - audio: may_service_charge_na_po_ba
+        audio_text: May service charge na po ba?
+        type: choice
+        prompt: How do you ask if a service charge is already included?
+        answer: May service charge na po ba?
+        distractors:
+          - Magkano po ang service charge?
+          - Saan po ang service charge?
+          - Bakit po may service charge?
+      - type: translate
+        prompt_tl: Sampung porsyento po ang service charge.
+        answer_en: The service charge is ten percent.
+        extra_words:
+          - five
+          - discount
+          - tax
+      - type: translate
+        prompt_en: Is the tip included in the bill?
+        answer_tl: Kasama na po ba ang tip sa bill?
+        extra_words:
+          - hiwalay
+          - sukli
+          - magkano
+      - type: fill_blank
+        sentence: ___ po ang service charge sa presyo.
+        translation: The service charge is separate from the price.
+        answer: Hiwalay
+        options:
+          - Hiwalay
+          - Kasama
+          - Libre
+      - audio: wala_pong_service_charge_dito
+        audio_text: Wala pong service charge dito.
+        type: choice
+        prompt: "'Wala pong service charge dito' means..."
+        answer: There is no service charge here
+        distractors:
+          - The service charge is high here
+          - The service is slow here
+          - The service charge is optional
+  - id: tipping-and-service-3-review-05
+    title: How much to leave - Production
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I usually leave ten percent.
+        answer_tl: Karaniwan po akong nag-iiwan ng sampung porsyento.
+        extra_words:
+          - lima
+          - minsan
+          - sukli
+      - type: match
+        pairs:
+          - tl: sapat
+            en: enough
+          - tl: kaunti
+            en: a little
+          - tl: marami
+            en: a lot
+          - tl: karaniwan
+            en: usual
+      - audio: magkano_ba_ang_karaniwang_tip_dito
+        audio_text: Magkano ba ang karaniwang tip dito?
+        type: choice
+        prompt: "'Magkano ba ang karaniwang tip dito?' asks..."
+        answer: How much is the usual tip here?
+        distractors:
+          - Is a tip required here?
+          - Who gets the tip here?
+          - When do you tip here?
+      - type: translate
+        prompt_en: Fifty pesos is enough.
+        answer_tl: Sapat na po ang limampung piso.
+        extra_words:
+          - kaunti
+          - marami
+          - sukli
+      - type: fill_blank
+        sentence: ___ lang po ang naiwan kong tip.
+        translation: I only left a small tip.
+        answer: Kaunti
+        options:
+          - Kaunti
+          - Marami
+          - Sapat
+      - type: translate
+        prompt_tl: Hindi po kailangan ang tip dito.
+        answer_en: A tip is not required here.
+        extra_words:
+          - expected
+          - expensive
+          - included
+      - audio: hindi_na_po_ninyo_ibalik_ang_barya
+        audio_text: Hindi na po ninyo ibalik ang barya.
+        type: choice
+        prompt: How do you say you will round up the payment?
+        answer: Hindi na po ninyo ibalik ang barya
+        distractors:
+          - Bilangin po ninyo ang barya
+          - Palitan po ninyo ang barya
+          - Itago po ninyo ang resibo
+      - audio: sapat_na_po_yan
+        type: listen
+        answer_tl: Sapat na po yan
+        extra_words:
+          - kaunti
+          - marami
+  - id: tipping-and-service-4-review-05
+    title: Praising the service - Production
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: mabilis
+            en: fast
+          - tl: magalang
+            en: courteous
+          - tl: matulungin
+            en: helpful
+          - tl: malinis
+            en: clean
+      - audio: magalang_po_ang_mga_staff
+        audio_text: Magalang po ang mga staff.
+        type: choice
+        prompt: "'Magalang po ang mga staff' means..."
+        answer: The staff are courteous
+        distractors:
+          - The staff are busy
+          - The staff are new
+          - The staff are few
+      - type: translate
+        prompt_en: Thank you for your help.
+        answer_tl: Salamat po sa tulong ninyo.
+        extra_words:
+          - serbisyo
+          - bayad
+          - mamaya
+      - type: fill_blank
+        sentence: ___ po ang serbisyo ninyo, salamat.
+        translation: Your service is fast, thank you.
+        answer: Mabilis
+        options:
+          - Mabilis
+          - Mabagal
+          - Marumi
+      - type: translate
+        prompt_tl: Sabihin ko po sa manager na maganda ang serbisyo ninyo.
+        answer_en: I will tell the manager your service was good.
+        extra_words:
+          - complaint
+          - tomorrow
+          - bill
+      - audio: masarap_ang_pagkain_at_mabilis_ang_serbisyo
+        audio_text: Masarap ang pagkain at mabilis ang serbisyo.
+        type: choice
+        prompt: How do you compliment the food and service together?
+        answer: Masarap ang pagkain at mabilis ang serbisyo
+        distractors:
+          - Mahal ang pagkain at mabagal ang serbisyo
+          - Malamig ang pagkain pero mura
+          - Marumi ang mesa pero masarap
+      - audio: salamat_po_sa_magandang_serbisyo
+        type: listen
+        answer_tl: Salamat po sa magandang serbisyo
+        extra_words:
+          - tulong
+          - mabilis
+      - type: translate
+        prompt_en: We will recommend this place.
+        answer_tl: Irerekomenda po namin ang lugar na ito.
+        extra_words:
+          - mamaya
+          - bukas
+          - mahal

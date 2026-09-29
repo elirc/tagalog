@@ -1,0 +1,261 @@
+id: vlogs-and-podcasts
+title: Vlogs and podcasts
+section: culture-and-media
+description: Talk about online video and audio shows — subscribing, episodes, guests, and giving feedback.
+tip: >-
+  Online talk is Taglish by default: English roots keep their spelling and take
+  Tagalog affixes with a hyphen — "nag-upload", "i-subscribe", "nag-e-edit".
+  The nouns stay English too ("vlog", "channel", "episode", "podcast"), while
+  the sentence frame around them stays Tagalog: "Nag-upload siya ng bagong
+  bidyo kagabi." Filipino-language podcasts are common, and many switch
+  languages freely within one episode.
+lessons:
+  - id: vlogs-and-podcasts-1
+    title: Vlogs and channels
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: bidyo, en: video }
+          - { tl: manonood, en: viewer }
+          - { tl: mag-upload, en: to upload }
+          - { tl: i-subscribe, en: to subscribe }
+      - type: choice
+        prompt: "'Nag-upload siya ng bagong bidyo' means..."
+        answer: He uploaded a new video
+        distractors: ["He deleted a video", "He watched a new video", "He recorded a video"]
+        audio: nag_upload_siya_ng_bagong_bidyo
+        audio_text: Nag-upload siya ng bagong bidyo.
+      - type: choice
+        prompt: "Written Tagalog puts a hyphen after the affix, so 'to subscribe' is..."
+        answer: i-subscribe
+        distractors: ["isubscribe", "subscribehin", "subscribe-in"]
+      - type: translate
+        prompt_en: I subscribed to his channel yesterday.
+        answer_tl: Nag-subscribe ako sa channel niya kahapon.
+        extra_words: ["bukas", "hindi", "nila"]
+      - type: fill_blank
+        sentence: "Araw-araw siyang ___ ng bagong bidyo."
+        translation: "He uploads a new video every day."
+        answer: nag-uupload
+        options: ["nag-uupload", "nag-upload", "mag-uupload"]
+      - type: listen
+        audio: mahaba_ang_bagong_bidyo_niya
+        answer_tl: Mahaba ang bagong bidyo niya
+        extra_words: ["maikli", "kanta"]
+      - type: translate
+        prompt_tl: Mahigit isang milyon ang manonood ng bidyo na iyon.
+        answer_en: That video has more than a million viewers.
+        extra_words: ["fewer", "song", "wrote"]
+      - type: choice
+        prompt: "In Filipino speech, the word 'vlog' is..."
+        answer: "An English word used as is, with Tagalog affixes like nag-vlog"
+        distractors: ["A Tagalog word for a diary", "Short for balita", "Used in writing but never in speech"]
+  - id: vlogs-and-podcasts-2
+    title: Watching vlogs
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: laktawan, en: to skip }
+          - { tl: intro, en: the opening part }
+          - { tl: rekomendasyon, en: recommendation }
+          - { tl: paborito, en: favourite }
+      - type: choice
+        prompt: "'Laktawan mo na ang intro' means..."
+        answer: Skip the intro
+        distractors: ["Replay the intro", "Turn up the volume", "Save the video"]
+        audio: laktawan_mo_na_ang_intro
+        audio_text: Laktawan mo na ang intro.
+      - type: translate
+        prompt_tl: Panoorin mo ang bagong vlog niya, nakakatawa.
+        answer_en: Watch his new vlog, it is funny.
+        extra_words: ["boring", "read", "tomorrow"]
+      - type: fill_blank
+        sentence: "Gabi-gabi akong ___ ng vlog bago matulog."
+        translation: "I watch vlogs every night before going to sleep."
+        answer: nanonood
+        options: ["nanonood", "nagbabasa", "kumakanta"]
+      - type: listen
+        audio: napanood_mo_na_ba_ang_bagong_episode
+        answer_tl: Napanood mo na ba ang bagong episode
+        extra_words: ["narinig", "bukas"]
+      - type: translate
+        prompt_en: This channel has a new video every Sunday.
+        answer_tl: Tuwing Linggo may bagong bidyo ang channel na ito.
+        extra_words: ["Sabado", "wala", "siya"]
+      - type: choice
+        prompt: "Which recommends a channel to a friend?"
+        answer: "Subukan mong panoorin, maganda ang mga bidyo niya."
+        distractors: ["Huwag mo nang panoorin, sayang ang oras.", "Wala akong alam na channel.", "Mahal ang internet dito."]
+      - type: choice
+        prompt: "'Rekomendasyon' means..."
+        answer: Recommendation
+        distractors: ["Registration", "Repetition", "Reaction"]
+        audio: rekomendasyon
+        audio_text: Rekomendasyon.
+  - id: vlogs-and-podcasts-3
+    title: Podcasts
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: makinig, en: to listen }
+          - { tl: panauhin, en: guest }
+          - { tl: paksa, en: topic }
+          - { tl: usapan, en: conversation }
+      - type: choice
+        prompt: "'Panauhin' means..."
+        answer: Guest
+        distractors: ["Host", "Listener", "Sponsor"]
+        audio: panauhin
+        audio_text: Panauhin.
+      - type: translate
+        prompt_en: I listen to podcasts on the bus.
+        answer_tl: Nakikinig ako ng podcast sa bus.
+        extra_words: ["nanonood", "jeep", "hindi"]
+      - type: fill_blank
+        sentence: "Sino ang ___ sa episode na ito?"
+        translation: "Who is the guest on this episode?"
+        answer: panauhin
+        options: ["panauhin", "paksa", "usapan"]
+      - type: listen
+        audio: interesante_ang_paksa_nila_ngayon
+        answer_tl: Interesante ang paksa nila ngayon
+        extra_words: ["mahaba", "wala"]
+      - type: translate
+        prompt_tl: Isang oras ang haba ng bawat episode.
+        answer_en: Each episode is one hour long.
+        extra_words: ["minute", "short", "listen"]
+      - type: choice
+        prompt: "Which says you listen while doing housework?"
+        answer: "Nakikinig ako habang naglilinis."
+        distractors: ["Nakikinig ako habang natutulog.", "Nanonood ako habang naglalakad.", "Nagluluto ako habang kumakanta."]
+      - type: choice
+        prompt: "A podcast described as Taglish usually means..."
+        answer: The hosts switch between Tagalog and English
+        distractors: ["The hosts speak only in English", "The hosts read from a written script", "The hosts are all students at one school"]
+  - id: vlogs-and-podcasts-4
+    title: Making your own
+    xp: 15
+    exercises:
+      - type: match
+        pairs:
+          - { tl: kamera, en: camera }
+          - { tl: ilaw, en: lighting }
+          - { tl: mag-edit, en: to edit }
+          - { tl: mag-record, en: to record }
+      - type: choice
+        prompt: "'Nag-e-edit pa ako ng bidyo' means..."
+        answer: I am still editing the video
+        distractors: ["I already posted the video", "I am still watching the video", "I deleted the video"]
+        audio: nag_e_edit_pa_ako_ng_bidyo
+        audio_text: Nag-e-edit pa ako ng bidyo.
+      - type: translate
+        prompt_tl: Kulang ang ilaw kaya madilim ang kuha.
+        answer_en: There was not enough light so the shot is dark.
+        extra_words: ["sound", "bright", "loud"]
+      - type: fill_blank
+        sentence: "Bumili siya ng bagong ___ para sa vlog niya."
+        translation: "She bought a new camera for her vlog."
+        answer: kamera
+        options: ["kamera", "ilaw", "bidyo"]
+      - type: listen
+        audio: nag_re_record_kami_sa_kuwarto
+        answer_tl: Nag-re-record kami sa kuwarto
+        extra_words: ["nanonood", "labas"]
+      - type: translate
+        prompt_en: I will post the new video tomorrow.
+        answer_tl: Ipo-post ko ang bagong bidyo bukas.
+        accept: ["Bukas ko ipo-post ang bagong bidyo.", "Ipo-post ko bukas ang bagong bidyo."]
+        extra_words: ["kahapon", "luma", "hindi"]
+      - type: choice
+        prompt: "Which asks a friend to hold the camera?"
+        answer: "Pakihawak mo nga ang kamera."
+        distractors: ["Pakihawak mo nga ang pinto.", "Pakipatay mo nga ang ilaw.", "Pakibili mo nga ng tubig."]
+      - type: choice
+        prompt: "In 'maganda ang kuha', 'kuha' refers to..."
+        answer: The shot or footage
+        distractors: ["The title", "The comment section", "The number of subscribers"]
+  - id: vlogs-and-podcasts-5
+    title: Comments and feedback
+    xp: 15
+    exercises:
+      - type: match
+        pairs:
+          - { tl: komento, en: comment }
+          - { tl: puna, en: a critical remark }
+          - { tl: papuri, en: praise }
+          - { tl: mungkahi, en: suggestion }
+      - type: choice
+        prompt: "'Puna' means..."
+        answer: A critical remark
+        distractors: ["Praise", "A greeting", "A request"]
+        audio: puna
+        audio_text: Puna.
+      - type: translate
+        prompt_en: Please leave a comment below.
+        answer_tl: Mag-iwan po kayo ng komento sa ibaba.
+        extra_words: ["itaas", "bidyo", "hindi"]
+      - type: fill_blank
+        sentence: "Hindi ko pinapansin ang mga ___ na walang kuwenta."
+        translation: "I ignore the comments that are worthless."
+        answer: komento
+        options: ["komento", "kamera", "panauhin"]
+      - type: listen
+        audio: basahin_natin_ang_mga_komento
+        answer_tl: Basahin natin ang mga komento
+        extra_words: ["isulat", "bidyo"]
+      - type: translate
+        prompt_tl: Mabait ang karamihan pero may iilang bastos.
+        answer_en: Most of them are kind but a few are rude.
+        extra_words: ["nobody", "angry", "always"]
+      - type: choice
+        prompt: "Which answers a fair criticism well?"
+        answer: "Salamat sa puna, aayusin ko."
+        distractors: ["Wala kang alam, tigilan mo ako.", "Hindi ko babasahin ang komento mo.", "Mas magaling ako sa iyo."]
+      - type: choice
+        prompt: "'Papuri' means..."
+        answer: Praise
+        distractors: ["Payment", "Apology", "Warning"]
+        audio: papuri
+        audio_text: Papuri.
+  - id: vlogs-and-podcasts-6
+    title: What you follow
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_en: Which channel do you follow?
+        answer_tl: Anong channel ang sinusundan mo?
+        extra_words: ["kailan", "bidyo", "sila"]
+      - type: choice
+        prompt: "'Sinusundan ko siya mula noong isang taon' means..."
+        answer: I have been following him since last year
+        distractors: ["I unfollowed him last year", "I met him last year", "I will follow him next year"]
+      - type: match
+        pairs:
+          - { tl: sinusundan, en: following }
+          - { tl: hindi na sinusundan, en: not following any more }
+          - { tl: paborito kong bidyo, en: my favourite video }
+          - { tl: bagong episode, en: a new episode }
+      - type: translate
+        prompt_tl: Naka-subscribe ako sa tatlong podcast tungkol sa pagluluto.
+        answer_en: I am subscribed to three podcasts about cooking.
+        extra_words: ["two", "music", "never"]
+      - type: fill_blank
+        sentence: "Tumigil ako sa panonood kasi ___ ang paksa."
+        translation: "I stopped watching because the topics repeat."
+        answer: paulit-ulit
+        options: ["paulit-ulit", "bago", "maikli"]
+      - type: listen
+        audio: wala_akong_oras_manood_ngayong_linggo
+        answer_tl: Wala akong oras manood ngayong linggo
+        extra_words: ["marami", "bukas"]
+      - type: choice
+        prompt: "Which says you watch mainly for the language practice?"
+        answer: "Nanonood ako para masanay sa Tagalog."
+        distractors: ["Nanonood ako para matulog agad.", "Nanonood ako kasi wala akong internet.", "Nanonood ako para kumain."]
+      - type: translate
+        prompt_en: I will send you the link later.
+        answer_tl: Ipapadala ko sa iyo ang link mamaya.
+        extra_words: ["kahapon", "bidyo", "hindi"]

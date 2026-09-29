@@ -1,0 +1,293 @@
+id: storm-at-home
+title: When a storm comes
+section: everyday
+description: Get the house ready for a typhoon, follow the announcements, and check on people afterwards.
+tip: >-
+  "Bagyo" is a typhoon, and "may bagyo" means one is coming. Warnings are given
+  by signal number, and people repeat them as "Signal number tatlo dito."
+  Called-off classes are "walang pasok" or "suspendido ang klase". Flooding is
+  "baha", and a flooded street is "binaha ang kalye". "Magtabi" is to set
+  something aside: "Magtabi tayo ng tubig at pagkain."
+lessons:
+  - id: storm-at-home-1
+    title: A storm is coming
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: bagyo, en: typhoon }
+          - { tl: ulan, en: rain }
+          - { tl: hangin, en: wind }
+          - { tl: babala, en: warning }
+      - type: choice
+        prompt: "'May bagyo raw sa Sabado' means..."
+        answer: They say there is a typhoon on Saturday
+        distractors:
+          - "They say there is a holiday on Saturday"
+          - "They say there is a parade on Saturday"
+          - "They say there is a fiesta on Saturday"
+        audio: may_bagyo_raw_sa_sabado
+        audio_text: May bagyo raw sa Sabado.
+      - type: translate
+        prompt_en: The typhoon will arrive tomorrow night.
+        answer_tl: Darating ang bagyo bukas ng gabi.
+        extra_words: [umaga, ulan, kahapon]
+      - type: fill_blank
+        sentence: "Malakas ang ___ at ulan ngayong gabi."
+        translation: "The wind and the rain are strong tonight."
+        answer: hangin
+        options: [hangin, araw, baha]
+      - type: translate
+        prompt_tl: Nakikinig kami sa balita tungkol sa bagyo.
+        answer_en: We are listening to the news about the typhoon.
+        extra_words: [watching, radio, rain]
+      - type: listen
+        audio: darating_ang_bagyo_bukas_ng_gabi
+        answer_tl: Darating ang bagyo bukas ng gabi
+        extra_words: [umaga, ulan]
+      - type: choice
+        prompt: "Which asks where the typhoon will pass?"
+        answer: Saan dadaan ang bagyo?
+        distractors:
+          - "Kailan dadaan ang bagyo?"
+          - "Gaano kalakas ang bagyo?"
+          - "Ano ang pangalan ng bagyo?"
+      - type: translate
+        prompt_en: The rain has not stopped since this morning.
+        answer_tl: Hindi tumitigil ang ulan mula kaninang umaga.
+        extra_words: [hangin, gabi, bukas]
+  - id: storm-at-home-2
+    title: Getting ready
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: magtabi, en: to set aside }
+          - { tl: kandila, en: candle }
+          - { tl: baterya, en: battery }
+          - { tl: timba, en: pail }
+      - type: choice
+        prompt: "'Magtabi tayo ng tubig at pagkain' means..."
+        answer: Let us set aside water and food
+        distractors:
+          - "Let us share the water and food"
+          - "Let us finish the water and food"
+          - "Let us sell the water and food"
+        audio: magtabi_tayo_ng_tubig_at_pagkain
+        audio_text: Magtabi tayo ng tubig at pagkain.
+      - type: translate
+        prompt_en: Buy candles and batteries.
+        answer_tl: Bumili ka ng kandila at baterya.
+        extra_words: [tubig, bukas, ilaw]
+      - type: fill_blank
+        sentence: "Naghanda kami ng ___ para may ilaw kapag nawalan ng kuryente."
+        translation: "We prepared candles so we have light when the power goes out."
+        answer: kandila
+        options: [kandila, tubig, kahon]
+      - type: translate
+        prompt_tl: Punuin natin ng tubig ang mga timba.
+        answer_en: Let us fill the pails with water.
+        extra_words: [empty, food, later]
+      - type: listen
+        audio: bumili_ka_ng_kandila_at_baterya
+        answer_tl: Bumili ka ng kandila at baterya
+        extra_words: [tubig, ilaw]
+      - type: choice
+        prompt: "Which says the food is enough for two days?"
+        answer: Sapat ang pagkain para sa dalawang araw
+        distractors:
+          - "Kulang ang pagkain para sa dalawang araw"
+          - "Sapat ang tubig para sa dalawang araw"
+          - "Bibili pa tayo ng pagkain bukas"
+      - type: translate
+        prompt_en: Bring the plants inside.
+        answer_tl: Ipasok mo sa loob ang mga halaman.
+        extra_words: [labas, bukas, tubig]
+  - id: storm-at-home-3
+    title: During the storm
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: baha, en: flood }
+          - { tl: tumutulo, en: leaking }
+          - { tl: bubong, en: roof }
+          - { tl: bintana, en: window }
+      - type: choice
+        prompt: "'Tumutulo ang bubong sa kwarto' means..."
+        answer: The roof is leaking in the bedroom
+        distractors:
+          - "The window broke in the bedroom"
+          - "The light went out in the bedroom"
+          - "The wind is strong in the bedroom"
+        audio: tumutulo_ang_bubong_sa_kwarto
+        audio_text: Tumutulo ang bubong sa kwarto.
+      - type: translate
+        prompt_en: The street outside is flooded.
+        answer_tl: Binaha ang kalye sa labas.
+        extra_words: [tuyo, bahay, bukas]
+      - type: fill_blank
+        sentence: "Isara mo ang ___ dahil malakas ang hangin."
+        translation: "Close the window because the wind is strong."
+        answer: bintana
+        options: [bintana, kandila, timba]
+      - type: translate
+        prompt_tl: Nawalan kami ng kuryente kagabi.
+        answer_en: We lost power last night.
+        extra_words: [water, morning, again]
+      - type: listen
+        audio: binaha_ang_kalye_sa_labas
+        answer_tl: Binaha ang kalye sa labas
+        extra_words: [tuyo, bahay]
+      - type: choice
+        prompt: "Which says not to go outside yet?"
+        answer: Huwag ka munang lumabas
+        distractors:
+          - "Huwag ka munang matulog"
+          - "Huwag ka munang kumain"
+          - "Huwag ka munang maligo"
+      - type: translate
+        prompt_en: Move the things away from the window.
+        answer_tl: Ilayo mo sa bintana ang mga gamit.
+        extra_words: [bubong, bukas, tubig]
+  - id: storm-at-home-4
+    title: No classes today
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: walang pasok, en: no classes }
+          - { tl: suspendido, en: suspended }
+          - { tl: anunsyo, en: announcement }
+          - { tl: balita, en: the news }
+      - type: choice
+        prompt: "'Walang pasok bukas' means..."
+        answer: There are no classes tomorrow
+        distractors:
+          - "Classes start early tomorrow"
+          - "Classes end early tomorrow"
+          - "There is an exam tomorrow"
+        audio: walang_pasok_bukas
+        audio_text: Walang pasok bukas.
+      - type: translate
+        prompt_en: They announced that classes are suspended.
+        answer_tl: Inanunsyo nila na suspendido ang klase.
+        extra_words: [bukas, pasok, ulan]
+      - type: fill_blank
+        sentence: "___ po ba ang klase bukas?"
+        translation: "Are classes suspended tomorrow?"
+        answer: Suspendido
+        options: [Suspendido, Maaga, Malakas]
+      - type: translate
+        prompt_tl: Nasa bahay lang kami buong araw.
+        answer_en: We were just at home the whole day.
+        extra_words: [school, night, tomorrow]
+      - type: listen
+        audio: inanunsyo_nila_na_suspendido_ang_klase
+        answer_tl: Inanunsyo nila na suspendido ang klase
+        extra_words: [bukas, pasok]
+      - type: choice
+        prompt: "Which asks if there is work or school tomorrow?"
+        answer: May pasok ba bukas?
+        distractors:
+          - "May ulan ba bukas?"
+          - "May baha ba bukas?"
+          - "May bagyo ba bukas?"
+      - type: translate
+        prompt_en: The children stayed home because of the storm.
+        answer_tl: Nasa bahay ang mga bata dahil sa bagyo.
+        extra_words: [eskwelahan, bukas, ulan]
+  - id: storm-at-home-5
+    title: After the storm
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: humupa, en: "went down, subsided" }
+          - { tl: putik, en: mud }
+          - { tl: sira, en: damaged }
+          - { tl: ligtas, en: safe }
+      - type: choice
+        prompt: "'Ligtas naman kami dito' means..."
+        answer: We are safe here
+        distractors:
+          - "We are wet here"
+          - "We are alone here"
+          - "We are busy here"
+        audio: ligtas_naman_kami_dito
+        audio_text: Ligtas naman kami dito.
+      - type: translate
+        prompt_en: The water went down this morning.
+        answer_tl: Humupa ang tubig kaninang umaga.
+        extra_words: [gabi, baha, bukas]
+      - type: fill_blank
+        sentence: "Marami pang ___ sa sahig pagkatapos ng baha."
+        translation: "There is still a lot of mud on the floor after the flood."
+        answer: putik
+        options: [putik, tubig, kandila]
+      - type: translate
+        prompt_tl: Sira ang bakod namin dahil sa hangin.
+        answer_en: Our fence is damaged because of the wind.
+        extra_words: [roof, rain, new]
+      - type: listen
+        audio: humupa_ang_tubig_kaninang_umaga
+        answer_tl: Humupa ang tubig kaninang umaga
+        extra_words: [gabi, baha]
+      - type: choice
+        prompt: "Which asks if everyone is all right?"
+        answer: Ayos lang ba kayong lahat?
+        distractors:
+          - "Umuwi na ba kayong lahat?"
+          - "Kumain na ba kayong lahat?"
+          - "Nakatulog na ba kayong lahat?"
+      - type: translate
+        prompt_en: We are cleaning the house today.
+        answer_tl: Naglilinis kami ng bahay ngayon.
+        extra_words: [bukas, putik, kalye]
+  - id: storm-at-home-6
+    title: Checking on people
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "A relative asks 'Kumusta kayo diyan?' after the storm. Which answers that you are all right?"
+        answer: Ayos lang po kami dito
+        distractors:
+          - "Malakas po ang hangin dito"
+          - "Binaha po ang kalye dito"
+          - "Wala pa pong kuryente dito"
+        audio: ayos_lang_po_kami_dito
+        audio_text: Ayos lang po kami dito.
+      - type: match
+        pairs:
+          - { tl: tumawag, en: to call }
+          - { tl: mag-alala, en: to worry }
+          - { tl: maayos, en: "fine, in order" }
+          - { tl: tulong, en: help }
+      - type: translate
+        prompt_en: I called my mother last night.
+        answer_tl: Tinawagan ko ang nanay ko kagabi.
+        extra_words: [bukas, umaga, kapatid]
+      - type: fill_blank
+        sentence: "Huwag kang ___, ligtas kami dito."
+        translation: "Do not worry, we are safe here."
+        answer: mag-alala
+        options: [mag-alala, matulog, umalis]
+      - type: translate
+        prompt_tl: May tulong na dumating sa barangay namin.
+        answer_en: Help has arrived in our barangay.
+        extra_words: [water, yesterday, house]
+      - type: listen
+        audio: tinawagan_ko_ang_nanay_ko_kagabi
+        answer_tl: Tinawagan ko ang nanay ko kagabi
+        extra_words: [bukas, kapatid]
+      - type: choice
+        prompt: "Which offers help to a neighbor?"
+        answer: May maitutulong ba ako sa inyo?
+        distractors:
+          - "May kuryente na ba kayo diyan?"
+          - "May tubig pa ba kayo diyan?"
+          - "May bagyo pa ba diyan sa inyo?"
+      - type: translate
+        prompt_en: Thank you for calling us.
+        answer_tl: Salamat po sa pagtawag ninyo sa amin.
+        extra_words: [bukas, tulong, balita]

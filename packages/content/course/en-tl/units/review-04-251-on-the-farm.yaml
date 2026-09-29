@@ -1,0 +1,413 @@
+# Generated from 251-on-the-farm.yaml. Review pass 4 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: on-the-farm-review-04
+title: On the farm - Review 4
+section: out-and-about
+description: "Review on the farm. Recommended interval: one week later."
+tip: Answer from memory before using choices or hints. This mixed retrieval pass changes the exercise order
+  between reviews.
+lessons:
+  - id: on-the-farm-4-review-04
+    title: The harvest - Mixed retrieval
+    xp: 10
+    exercises:
+      - audio: mababa_ang_presyo_ng_palay_ngayong_taon
+        audio_text: Mababa ang presyo ng palay ngayong taon.
+        type: choice
+        prompt: Which sentence says the price of rice is low this year?
+        answer: Mababa ang presyo ng palay ngayong taon
+        distractors:
+          - Mataas ang presyo ng palay ngayong taon
+          - Walang palay ngayong taon
+          - Marami ang palay noong isang taon
+      - audio: mababa_ang_presyo_ng_palay
+        type: listen
+        answer_tl: Mababa ang presyo ng palay
+        extra_words:
+          - mataas
+          - bigas
+      - type: translate
+        prompt_tl: Ibinebenta namin ang palay sa bayan.
+        answer_en: We sell the rice in town.
+        extra_words:
+          - buy
+          - tomorrow
+          - sack
+      - type: fill_blank
+        sentence: Sinira ng bagyo ang ___ namin.
+        translation: The typhoon destroyed our harvest.
+        answer: ani
+        options:
+          - ani
+          - sako
+          - bukid
+      - type: translate
+        prompt_en: How many sacks did you harvest?
+        answer_tl: Ilang sako po ang naani ninyo?
+        extra_words:
+          - magkano
+          - saan
+          - bukas
+      - audio: maganda_ang_ani_ngayong_taon
+        audio_text: Maganda ang ani ngayong taon.
+        type: choice
+        prompt: "'Maganda ang ani ngayong taon' means..."
+        answer: The harvest is good this year
+        distractors:
+          - The harvest failed this year
+          - The harvest is early this year
+          - The harvest is late this year
+      - type: match
+        pairs:
+          - tl: anihan
+            en: harvest time
+          - tl: ani
+            en: harvest
+          - tl: sako
+            en: sack
+          - tl: kita
+            en: earnings
+      - type: translate
+        prompt_en: The earnings are small but it's enough.
+        answer_tl: Maliit ang kita pero sapat naman.
+        extra_words:
+          - malaki
+          - kulang
+          - bukas
+  - id: on-the-farm-5-review-04
+    title: Weather and the land - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Depende sa panahon ang lahat dito.
+        answer_en: Everything here depends on the weather.
+        extra_words:
+          - price
+          - market
+          - tomorrow
+      - audio: nabaha_ang_palayan
+        audio_text: Nabaha ang palayan.
+        type: choice
+        prompt: "'Nabaha ang palayan' means..."
+        answer: The rice field got flooded
+        distractors:
+          - The rice field dried out
+          - The rice field was harvested
+          - The rice field was sold
+      - audio: kailangan_namin_ng_ulan
+        type: listen
+        answer_tl: Kailangan namin ng ulan
+        extra_words:
+          - araw
+          - tubig
+      - type: translate
+        prompt_en: The soil here is good.
+        answer_tl: Maganda ang lupa dito.
+        extra_words:
+          - masama
+          - bukid
+          - bukas
+      - type: fill_blank
+        sentence: Sinira ng ___ ang mga dahon.
+        translation: Pests destroyed the leaves.
+        answer: peste
+        options:
+          - peste
+          - ulan
+          - hangin
+      - type: translate
+        prompt_tl: Walang patubig sa bukid namin.
+        answer_en: There's no irrigation in our field.
+        extra_words:
+          - plenty
+          - house
+          - tomorrow
+      - audio: tag_tuyot
+        audio_text: Tag-tuyot.
+        type: choice
+        prompt: "'Tag-tuyot' means..."
+        answer: Drought
+        distractors:
+          - Flood
+          - Harvest season
+          - Planting season
+      - type: match
+        pairs:
+          - tl: tag-tuyot
+            en: drought
+          - tl: patubig
+            en: irrigation
+          - tl: lupa
+            en: soil
+          - tl: peste
+            en: pest
+  - id: on-the-farm-6-review-04
+    title: Talking to a farmer - Mixed retrieval
+    xp: 10
+    exercises:
+      - audio: ano_po_ang_tinatanim_ninyo_dito
+        audio_text: Ano po ang tinatanim ninyo dito?
+        type: choice
+        prompt: You want to ask what they're planting. Say...
+        answer: Ano po ang tinatanim ninyo dito?
+        distractors:
+          - Magkano po ang bukid ninyo?
+          - Kailan po kayo aalis?
+          - Sino po ang may-ari ng bahay?
+      - type: translate
+        prompt_en: Thank you, now I understand where rice comes from.
+        answer_tl: Salamat po, naiintindihan ko na kung saan nanggagaling ang bigas.
+        extra_words:
+          - hindi
+          - bukas
+          - mahal
+      - audio: halika_tikman_mo_ang_bagong_ani
+        audio_text: Halika, tikman mo ang bagong ani.
+        type: choice
+        prompt: The farmer offers 'Halika, tikman mo ang bagong ani.' He is...
+        answer: Inviting you to taste the new harvest
+        distractors:
+          - Selling you the new harvest
+          - Asking you to help harvest
+          - Telling you the harvest failed
+      - audio: puwede_po_ba_akong_tumulong
+        type: listen
+        answer_tl: Puwede po ba akong tumulong
+        extra_words:
+          - manood
+          - bukid
+      - type: fill_blank
+        sentence: ___ lang po namin ang bukid na ito.
+        translation: We only rent this field.
+        answer: Inuupahan
+        options:
+          - Inuupahan
+          - Binebenta
+          - Binibili
+      - type: translate
+        prompt_tl: Mana po namin ang lupang ito.
+        answer_en: We inherited this land.
+        extra_words:
+          - bought
+          - rented
+          - tomorrow
+      - type: match
+        pairs:
+          - tl: nagsasaka
+            en: farming
+          - tl: mana
+            en: inherited
+          - tl: upa
+            en: rent
+          - tl: sarili
+            en: one's own
+      - type: translate
+        prompt_en: How long have you been farming?
+        answer_tl: Gaano na po kayo katagal nagsasaka?
+        extra_words:
+          - magkano
+          - saan
+          - bukas
+  - id: on-the-farm-1-review-04
+    title: Fields and crops - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Malawak ang palayan nila.
+        answer_en: Their rice field is wide.
+        extra_words:
+          - small
+          - corn
+          - tomorrow
+      - audio: palayan
+        audio_text: Palayan.
+        type: choice
+        prompt: "'Palayan' means..."
+        answer: A rice field
+        distractors:
+          - A rice mill
+          - A rice shop
+          - A grain store
+      - audio: palay
+        audio_text: Palay.
+        type: choice
+        prompt: "'Palay' means..."
+        answer: Rice still in the field
+        distractors:
+          - Cooked rice
+          - Milled rice
+          - Rice porridge
+      - type: match
+        pairs:
+          - tl: bukid
+            en: field
+          - tl: palayan
+            en: rice field
+          - tl: palay
+            en: unhusked rice
+          - tl: mais
+            en: corn
+      - type: translate
+        prompt_en: We grow vegetables here.
+        answer_tl: Nagtatanim kami ng gulay dito.
+        extra_words:
+          - mais
+          - bukas
+          - bumibili
+      - audio: bigas
+        audio_text: Bigas.
+        type: choice
+        prompt: "'Bigas' means..."
+        answer: Uncooked milled rice
+        distractors:
+          - Rice in the field
+          - Cooked rice
+          - Rice seedlings
+      - audio: berde_pa_ang_palay
+        type: listen
+        answer_tl: Berde pa ang palay
+        extra_words:
+          - dilaw
+          - bukid
+      - type: fill_blank
+        sentence: Nagtatanim sila ng ___ sa likod ng bahay.
+        translation: They plant corn behind the house.
+        answer: mais
+        options:
+          - mais
+          - palay
+          - gulay
+  - id: on-the-farm-2-review-04
+    title: Farm work - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Mabigat ang trabaho sa bukid.
+        answer_en: Farm work is hard.
+        extra_words:
+          - easy
+          - tomorrow
+          - market
+      - type: fill_blank
+        sentence: ___ kami ng palay sa Hunyo.
+        translation: We plant rice in June.
+        answer: Nagtatanim
+        options:
+          - Nagtatanim
+          - Nag-aani
+          - Nagbebenta
+      - type: translate
+        prompt_en: The farmers start early.
+        answer_tl: Maagang nagsisimula ang mga magsasaka.
+        extra_words:
+          - gabi
+          - tapos
+          - bukid
+      - audio: nag_aani_sila_ngayon
+        audio_text: Nag-aani sila ngayon.
+        type: choice
+        prompt: "'Nag-aani sila ngayon' means..."
+        answer: They're harvesting now
+        distractors:
+          - They're planting now
+          - They're plowing now
+          - They're resting now
+      - type: match
+        pairs:
+          - tl: magsasaka
+            en: farmer
+          - tl: magtanim
+            en: to plant
+          - tl: mag-ani
+            en: to harvest
+          - tl: magbungkal
+            en: to till
+      - type: translate
+        prompt_en: We rest at noon because of the heat.
+        answer_tl: Nagpapahinga kami sa tanghali dahil sa init.
+        extra_words:
+          - umaga
+          - trabaho
+          - bukas
+      - audio: nag_aararo_sila_gamit_ang_kalabaw
+        audio_text: Nag-aararo sila gamit ang kalabaw.
+        type: choice
+        prompt: Which sentence describes plowing with a carabao?
+        answer: Nag-aararo sila gamit ang kalabaw
+        distractors:
+          - Nag-aani sila gamit ang kalabaw
+          - Nagbebenta sila ng kalabaw
+          - Naglalakad sila kasama ang kalabaw
+      - audio: umaga_pa_lang_nasa_bukid_na_sila
+        type: listen
+        answer_tl: Umaga pa lang, nasa bukid na sila
+        extra_words:
+          - gabi
+          - bahay
+  - id: on-the-farm-3-review-04
+    title: Tools and animals - Mixed retrieval
+    xp: 10
+    exercises:
+      - audio: mag_ingat_sa_itak_matalim
+        type: listen
+        answer_tl: Mag-ingat sa itak, matalim
+        extra_words:
+          - mapurol
+          - araro
+      - type: translate
+        prompt_en: We have chickens and two pigs.
+        answer_tl: May mga manok kami at dalawang baboy.
+        extra_words:
+          - kalabaw
+          - wala
+          - bukas
+      - type: fill_blank
+        sentence: Gamitin mo ang ___ para sa damo.
+        translation: Use the bolo for the grass.
+        answer: itak
+        options:
+          - itak
+          - araro
+          - balde
+      - type: translate
+        prompt_tl: Malakas ang kalabaw sa putik.
+        answer_en: The carabao is strong in the mud.
+        extra_words:
+          - slow
+          - plow
+          - tomorrow
+      - audio: itak
+        audio_text: Itak.
+        type: choice
+        prompt: "'Itak' means..."
+        answer: A bolo knife
+        distractors:
+          - A hoe
+          - A sickle
+          - A rake
+      - type: match
+        pairs:
+          - tl: kalabaw
+            en: carabao
+          - tl: araro
+            en: plow
+          - tl: itak
+            en: bolo knife
+          - tl: bukid na hayop
+            en: farm animal
+      - type: translate
+        prompt_tl: Umuupa kami ng traktora tuwing anihan.
+        answer_en: We rent a tractor at harvest time.
+        extra_words:
+          - sell
+          - morning
+          - plow
+      - audio: traktora
+        audio_text: Traktora.
+        type: choice
+        prompt: "'Traktora' means..."
+        answer: Tractor
+        distractors:
+          - Truck
+          - Water pump
+          - Thresher

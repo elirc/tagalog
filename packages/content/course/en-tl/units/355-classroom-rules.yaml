@@ -1,0 +1,272 @@
+id: classroom-rules
+title: Classroom rules
+section: people-and-work
+description: Understand and give classroom instructions, permissions and prohibitions.
+tip: >-
+  Classroom instructions use plain command forms: "Umupo kayo." = Sit down.
+  "Huwag kayong mag-ingay." = Don't be noisy. Note that "huwag" takes "-ng" or
+  "na" plus the actor pronoun before the verb. To ask permission, use "Puwede po
+  bang...": "Puwede po bang lumabas?" = May I go out?
+lessons:
+  - id: classroom-rules-1
+    title: In the classroom
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: silid-aralan, en: classroom }
+          - { tl: pisara, en: blackboard }
+          - { tl: upuan, en: chair }
+          - { tl: guro, en: teacher }
+      - type: choice
+        prompt: "'Silid-aralan' means..."
+        answer: Classroom
+        distractors: [Library, Office, Canteen]
+        audio: silid_aralan
+        audio_text: Silid-aralan.
+      - type: choice
+        prompt: "'Pisara' means..."
+        answer: Blackboard
+        distractors: [Chair, Notebook, Door]
+        audio: pisara
+        audio_text: Pisara.
+      - type: translate
+        prompt_tl: Nasa silid-aralan ang guro namin.
+        answer_en: Our teacher is in the classroom.
+        extra_words: [library, student, was]
+      - type: fill_blank
+        sentence: "Maupo ka sa ___ mo."
+        translation: "Sit on your chair."
+        answer: upuan
+        options: [upuan, pisara, pinto]
+      - type: listen
+        audio: nasa_pisara_ang_sagot
+        answer_tl: Nasa pisara ang sagot
+        extra_words: [libro, guro]
+      - type: choice
+        prompt: "'Guro' means..."
+        answer: Teacher
+        distractors: [Student, Principal, Janitor]
+        audio: guro
+        audio_text: Guro.
+      - type: translate
+        prompt_en: The classroom is clean.
+        answer_tl: Malinis ang silid-aralan.
+        extra_words: [madumi, upuan, guro]
+  - id: classroom-rules-2
+    title: Following instructions
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: umupo, en: sit down }
+          - { tl: tumayo, en: stand up }
+          - { tl: makinig, en: listen }
+          - { tl: magsulat, en: write }
+      - type: choice
+        prompt: "The teacher says 'Tumayo kayo.' You should..."
+        answer: Stand up
+        distractors: [Sit down, Go out, Write]
+        audio: tumayo_kayo
+        audio_text: Tumayo kayo.
+      - type: translate
+        prompt_tl: Makinig kayong mabuti sa akin.
+        answer_en: Listen to me carefully.
+        extra_words: [write, quickly, him]
+      - type: fill_blank
+        sentence: "___ kayo sa inyong kuwaderno."
+        translation: "Write in your notebooks."
+        answer: Magsulat
+        options: [Magsulat, Umupo, Makinig]
+      - type: translate
+        prompt_en: Open your books.
+        answer_tl: Buksan ninyo ang mga libro ninyo.
+        extra_words: [isara, upuan, guro]
+      - type: listen
+        audio: umupo_kayo_lahat
+        answer_tl: Umupo kayo lahat
+        extra_words: [tumayo, ngayon]
+      - type: choice
+        prompt: "'Isara ninyo ang pinto' means..."
+        answer: Close the door
+        distractors: [Open the door, Stand by the door, Knock on the door]
+        audio: isara_ninyo_ang_pinto
+        audio_text: Isara ninyo ang pinto.
+      - type: translate
+        prompt_tl: Basahin ninyo ang pahina lima.
+        answer_en: Read page five.
+        extra_words: [write, six, book]
+  - id: classroom-rules-3
+    title: What you must not do
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: bawal, en: not allowed }
+          - { tl: huwag, en: don't }
+          - { tl: mag-ingay, en: to be noisy }
+          - { tl: mahuli, en: to be late }
+      - type: choice
+        prompt: "'Bawal ang cellphone dito' means..."
+        answer: Cellphones are not allowed here
+        distractors: [Cellphones are cheap here, Bring your cellphone here, The cellphone is here]
+        audio: bawal_ang_cellphone_dito
+        audio_text: Bawal ang cellphone dito.
+      - type: translate
+        prompt_tl: Huwag kayong mag-ingay sa klase.
+        answer_en: Don't be noisy in class.
+        extra_words: [sleep, teacher, quickly]
+      - type: fill_blank
+        sentence: "___ kang mahuli bukas."
+        translation: "Don't be late tomorrow."
+        answer: Huwag
+        options: [Huwag, Bawal, Puwede]
+        hint: '"Huwag" is followed by the actor: "Huwag kang..."'
+      - type: translate
+        prompt_en: Eating is not allowed in the classroom.
+        answer_tl: Bawal kumain sa silid-aralan.
+        extra_words: [puwede, matulog, guro]
+      - type: listen
+        audio: huwag_kang_matulog_sa_klase
+        answer_tl: Huwag kang matulog sa klase
+        extra_words: [kumain, bukas]
+      - type: choice
+        prompt: "Which sentence forbids copying?"
+        answer: Bawal mangopya sa pagsusulit
+        distractors: [Puwede mangopya sa pagsusulit, Mangopya ka sa pagsusulit, Wala akong pagsusulit]
+        audio: bawal_mangopya_sa_pagsusulit
+        audio_text: Bawal mangopya sa pagsusulit.
+      - type: translate
+        prompt_tl: Lagi akong nahuhuli sa unang klase.
+        answer_en: I'm always late for the first class.
+        extra_words: [never, second, teacher]
+  - id: classroom-rules-4
+    title: Asking permission
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: puwede, en: may I }
+          - { tl: lumabas, en: go out }
+          - { tl: pumasok, en: come in }
+          - { tl: magtanong, en: to ask }
+      - type: choice
+        prompt: "You need the restroom. You say..."
+        answer: Puwede po bang lumabas sandali?
+        distractors: [Bawal po bang lumabas?, Lumabas po kayo sandali., Wala po akong lakad.]
+        audio: puwede_po_bang_lumabas_sandali
+        audio_text: Puwede po bang lumabas sandali?
+      - type: translate
+        prompt_tl: Puwede po ba akong magtanong?
+        answer_en: May I ask a question?
+        extra_words: [answer, leave, later]
+      - type: fill_blank
+        sentence: "Puwede po ba akong ___ ng tubig?"
+        translation: "May I drink some water?"
+        answer: uminom
+        options: [uminom, kumain, matulog]
+      - type: translate
+        prompt_en: You may come in.
+        answer_tl: Puwede ka nang pumasok.
+        extra_words: [lumabas, bawal, guro]
+      - type: listen
+        audio: puwede_po_bang_pumasok
+        answer_tl: Puwede po bang pumasok
+        extra_words: [lumabas, sandali]
+      - type: choice
+        prompt: "'Sige, puwede' is a way of saying..."
+        answer: Okay, that's allowed
+        distractors: ["No, that's forbidden", "Wait outside", "Ask the teacher"]
+        audio: sige_puwede
+        audio_text: Sige, puwede.
+      - type: translate
+        prompt_tl: Huwag kang lalabas nang walang paalam.
+        answer_en: Don't go out without permission.
+        accept: ["Don't leave without permission"]
+        extra_words: [ask, teacher, water]
+  - id: classroom-rules-5
+    title: Rules review
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: patakaran, en: rule }
+          - { tl: sumunod, en: to obey }
+          - { tl: parusa, en: punishment }
+          - { tl: paalam, en: permission }
+      - type: choice
+        prompt: "'Sumunod kayo sa patakaran' means..."
+        answer: Follow the rules
+        distractors: [Write the rules, Change the rules, Read the rules aloud]
+        audio: sumunod_kayo_sa_patakaran
+        audio_text: Sumunod kayo sa patakaran.
+      - type: translate
+        prompt_tl: May parusa kapag hindi ka sumunod.
+        answer_en: There's a punishment if you don't obey.
+        extra_words: [reward, teacher, always]
+      - type: fill_blank
+        sentence: "Marami pong ___ sa paaralan namin."
+        translation: "There are many rules at our school."
+        answer: patakaran
+        options: [patakaran, parusa, upuan]
+      - type: translate
+        prompt_en: I always follow the rules.
+        answer_tl: Lagi akong sumusunod sa patakaran.
+        extra_words: [hindi, parusa, guro]
+      - type: listen
+        audio: sumusunod_ako_sa_patakaran
+        answer_tl: Sumusunod ako sa patakaran
+        extra_words: [hindi, lagi]
+      - type: choice
+        prompt: "Which is polite when you arrive late?"
+        answer: Pasensiya na po, nahuli ako
+        distractors: [Nahuli ka po, Bawal po ang huli, Huwag po kayong mahuli]
+        audio: pasensiya_na_po_nahuli_ako
+        audio_text: Pasensiya na po, nahuli ako.
+      - type: translate
+        prompt_tl: Kailangan ng paalam bago lumabas.
+        answer_en: You need permission before going out.
+        extra_words: [after, rule, teacher]
+  - id: classroom-rules-6
+    title: A classroom exchange
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "Teacher: 'Bakit ka nahuli?' Best reply..."
+        answer: Pasensiya po, na-traffic ako
+        distractors: [Salamat po sa klase, Bawal po ang huli, Puwede po bang lumabas]
+        audio: pasensiya_po_na_traffic_ako
+        audio_text: Pasensiya po, na-traffic ako.
+      - type: translate
+        prompt_tl: Sige, umupo ka na at makinig sa aralin.
+        answer_en: All right, sit down now and listen to the lesson.
+        extra_words: [stand, write, later]
+      - type: match
+        pairs:
+          - { tl: aralin, en: lesson }
+          - { tl: kuwaderno, en: notebook }
+          - { tl: sagot, en: answer }
+          - { tl: tanong, en: question }
+      - type: fill_blank
+        sentence: "May ___ po ako tungkol sa aralin."
+        translation: "I have a question about the lesson."
+        answer: tanong
+        options: [tanong, sagot, upuan]
+      - type: listen
+        audio: may_tanong_po_ako
+        answer_tl: May tanong po ako
+        extra_words: [sagot, wala]
+      - type: translate
+        prompt_en: Please repeat the question.
+        answer_tl: Pakiulit po ang tanong.
+        extra_words: [sagot, huwag, bukas]
+      - type: choice
+        prompt: "How do you say you don't understand?"
+        answer: Hindi ko po maintindihan
+        distractors: [Naiintindihan ko po, Alam ko na po, Tapos na po ako]
+        audio: hindi_ko_po_maintindihan
+        audio_text: Hindi ko po maintindihan.
+      - type: translate
+        prompt_tl: Naiintindihan ko na po ang aralin.
+        answer_en: I understand the lesson now.
+        extra_words: [question, teacher, still]

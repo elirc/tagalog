@@ -1,0 +1,415 @@
+# Generated from 261-carinderia.yaml. Review pass 6 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: carinderia-review-06
+title: At the carinderia - Review 6
+section: out-and-about
+description: "Review at the carinderia. Recommended interval: one month later."
+tip: Answer from memory before using choices or hints. This durable recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: carinderia-6-review-06
+    title: Paying up - Durable recall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: kabuuan
+            en: total
+          - tl: bayad
+            en: payment
+          - tl: barya
+            en: coins
+          - tl: busog
+            en: full
+      - type: translate
+        prompt_en: Two rice, one adobo, and water.
+        answer_tl: Dalawang kanin po, isang adobo, at tubig.
+        extra_words:
+          - gulay
+          - sabaw
+          - tatlo
+      - audio: magkano_po_lahat_ate
+        audio_text: Magkano po lahat, ate?
+        type: choice
+        prompt: "You are done eating and want the bill. Say:"
+        answer: Magkano po lahat, ate?
+        distractors:
+          - Saan po ang mesa?
+          - Mainit pa po ba?
+          - Ano pong ulam bukas?
+      - type: translate
+        prompt_en: We will come back tomorrow.
+        answer_tl: Babalik po kami bukas.
+        extra_words:
+          - mamaya
+          - kumain
+          - ulam
+      - audio: busog_na_busog_po_ako
+        type: listen
+        answer_tl: Busog na busog po ako
+        extra_words:
+          - gutom
+          - salamat
+      - audio: sarap_po_ng_luto_ninyo
+        audio_text: Sarap po ng luto ninyo.
+        type: choice
+        prompt: "'Sarap po ng luto ninyo' means..."
+        answer: Your cooking is delicious
+        distractors:
+          - Your prices are fair
+          - Your place is clean
+          - Your service is fast
+      - type: fill_blank
+        sentence: ___ na po ako, salamat.
+        translation: I am full now, thank you.
+        answer: Busog
+        options:
+          - Busog
+          - Gutom
+          - Pagod
+      - type: translate
+        prompt_tl: Otsenta pesos po lahat.
+        answer_en: Eighty pesos in total.
+        extra_words:
+          - ninety
+          - each
+          - change
+  - id: carinderia-1-review-06
+    title: The trays - Durable recall
+    xp: 10
+    exercises:
+      - audio: ano_pong_ulam_ngayon
+        type: listen
+        answer_tl: Ano pong ulam ngayon
+        extra_words:
+          - kanin
+          - bukas
+      - type: fill_blank
+        sentence: Isang ___ po at isang adobo.
+        translation: One rice and one adobo, please.
+        answer: kanin
+        options:
+          - kanin
+          - ulam
+          - tubig
+      - type: translate
+        prompt_tl: Ano pong ulam ngayon?
+        answer_en: What dishes do you have today?
+        accept:
+          - What is the dish today?
+        extra_words:
+          - tomorrow
+          - price
+          - rice
+      - audio: turo_turo
+        audio_text: Turo-turo.
+        type: choice
+        prompt: "'Turo-turo' describes an eatery where..."
+        answer: You point at the dishes you want
+        distractors:
+          - You cook your own food
+          - You order at a drive-through
+          - You eat with your hands
+      - audio: ulam
+        audio_text: Ulam.
+        type: choice
+        prompt: "'Ulam' means..."
+        answer: The dish you eat with rice
+        distractors:
+          - Dessert
+          - A drink
+          - The bill
+      - type: match
+        pairs:
+          - tl: carinderia
+            en: small eatery
+          - tl: ulam
+            en: main dish
+          - tl: kanin
+            en: rice
+          - tl: turo
+            en: to point
+      - type: translate
+        prompt_en: I want that one.
+        answer_tl: Yan po ang gusto ko.
+        extra_words:
+          - ito
+          - kanin
+          - mamaya
+      - audio: adobo
+        audio_text: Adobo.
+        type: choice
+        prompt: "'Adobo' is..."
+        answer: Meat stewed in vinegar and soy sauce
+        distractors:
+          - Grilled fish
+          - A noodle soup
+          - A coconut dessert
+  - id: carinderia-2-review-06
+    title: Ordering by pointing - Durable recall
+    xp: 10
+    exercises:
+      - audio: isang_kanin_at_isang_ulam
+        type: listen
+        answer_tl: Isang kanin at isang ulam
+        extra_words:
+          - sabaw
+          - gulay
+      - audio: kalahating_order_po
+        audio_text: Kalahating order po.
+        type: choice
+        prompt: "'Kalahating order po' means..."
+        answer: Half a serving, please
+        distractors:
+          - Two servings, please
+          - Extra rice, please
+          - No rice, please
+      - type: fill_blank
+        sentence: Pahingi po ng ___ ng sabaw.
+        translation: May I have a bowl of soup.
+        answer: isang mangkok
+        options:
+          - isang mangkok
+          - isang kilo
+          - isang supot
+      - type: translate
+        prompt_en: Two rice and one fish, please.
+        answer_tl: Dalawang kanin po at isang isda.
+        extra_words:
+          - tatlong
+          - ulam
+          - gulay
+      - type: translate
+        prompt_tl: Yan po, yung may gulay.
+        answer_en: That one, the one with vegetables.
+        extra_words:
+          - meat
+          - soup
+          - rice
+      - audio: isang_order_po_ng_adobo
+        audio_text: Isang order po ng adobo.
+        type: choice
+        prompt: How do you order one serving of adobo?
+        answer: Isang order po ng adobo
+        distractors:
+          - Isang kilo po ng adobo
+          - Isang bote po ng adobo
+          - Isang pakete po ng adobo
+      - type: match
+        pairs:
+          - tl: isang order
+            en: one serving
+          - tl: yan
+            en: that one
+          - tl: sabaw
+            en: soup
+          - tl: gulay
+            en: vegetable dish
+      - type: translate
+        prompt_tl: Konti lang po ang kanin.
+        answer_en: Just a little rice, please.
+        extra_words:
+          - more
+          - soup
+          - none
+  - id: carinderia-3-review-06
+    title: Asking about the food - Durable recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I would like something not spicy.
+        answer_tl: Gusto ko po ng hindi maanghang.
+        extra_words:
+          - mainit
+          - mura
+          - kanin
+      - audio: maanghang_po_yung_bicol_express
+        type: listen
+        answer_tl: Maanghang po yung bicol express
+        extra_words:
+          - adobo
+          - gulay
+      - audio: mainit_pa_po_ba_ito
+        audio_text: Mainit pa po ba ito?
+        type: choice
+        prompt: How do you ask if a dish is still warm?
+        answer: Mainit pa po ba ito?
+        distractors:
+          - Mahal pa po ba ito?
+          - Malayo pa po ba ito?
+          - Bago pa po ba ito?
+      - type: translate
+        prompt_tl: Manok po ito, hindi baboy.
+        answer_en: This is chicken, not pork.
+        extra_words:
+          - beef
+          - fish
+          - spicy
+      - type: fill_blank
+        sentence: Hindi po ako kumakain ng ___.
+        translation: I do not eat pork.
+        answer: baboy
+        options:
+          - baboy
+          - kanin
+          - gulay
+      - type: translate
+        prompt_en: What is in this dish?
+        answer_tl: Ano po ang laman nito?
+        extra_words:
+          - magkano
+          - saan
+          - baboy
+      - audio: maanghang_po_ba_ito
+        audio_text: Maanghang po ba ito?
+        type: choice
+        prompt: "'Maanghang po ba ito?' asks..."
+        answer: Is this spicy?
+        distractors:
+          - Is this hot in temperature?
+          - Is this fresh?
+          - Is this expensive?
+      - type: match
+        pairs:
+          - tl: maanghang
+            en: spicy
+          - tl: baboy
+            en: pork
+          - tl: manok
+            en: chicken
+          - tl: karne ng baka
+            en: beef
+  - id: carinderia-4-review-06
+    title: Extras and refills - Durable recall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: unlimited rice
+            en: unlimited rice
+          - tl: dagdag kanin
+            en: extra rice
+          - tl: sawsawan
+            en: dipping sauce
+          - tl: baso
+            en: glass
+      - type: translate
+        prompt_en: Is the soup free?
+        answer_tl: Libre po ba ang sabaw?
+        extra_words:
+          - kanin
+          - magkano
+          - mainit
+      - audio: dagdag_kanin_po_sana
+        type: listen
+        answer_tl: Dagdag kanin po sana
+        extra_words:
+          - ulam
+          - tubig
+      - audio: pahingi_po_ng_kutsara_at_tinidor
+        audio_text: Pahingi po ng kutsara at tinidor.
+        type: choice
+        prompt: How do you ask for a spoon and fork?
+        answer: Pahingi po ng kutsara at tinidor
+        distractors:
+          - Pahingi po ng baso at plato
+          - Pahingi po ng kanin at ulam
+          - Pahingi po ng resibo at sukli
+      - type: translate
+        prompt_tl: Meron po kaming suka at toyo sa mesa.
+        answer_en: We have vinegar and soy sauce on the table.
+        extra_words:
+          - spoon
+          - spicy
+          - free
+      - type: fill_blank
+        sentence: Pahingi po ng ___ ng tubig.
+        translation: May I have a glass of water.
+        answer: isang baso
+        options:
+          - isang baso
+          - isang kilo
+          - isang piraso
+      - type: translate
+        prompt_en: One more rice, please.
+        answer_tl: Dagdag pa po ng isang kanin.
+        extra_words:
+          - ulam
+          - sabaw
+          - bayad
+      - audio: unli_rice_po_ba_dito
+        audio_text: Unli rice po ba dito?
+        type: choice
+        prompt: "'Unli rice po ba dito?' asks..."
+        answer: Is the rice unlimited here?
+        distractors:
+          - Is the rice free here?
+          - Is the rice cold here?
+          - Is the rice expensive here?
+  - id: carinderia-5-review-06
+    title: Eating in or taking away - Durable recall
+    xp: 10
+    exercises:
+      - audio: balot_po
+        audio_text: Balot po.
+        type: choice
+        prompt: "'Balot po' at a carinderia means..."
+        answer: Pack it to go
+        distractors:
+          - Wrap it in banana leaf
+          - Serve it on a plate
+          - Heat it up
+      - type: match
+        pairs:
+          - tl: dito kakain
+            en: eating here
+          - tl: iuuwi
+            en: taking home
+          - tl: balot
+            en: to pack up
+          - tl: plato
+            en: plate
+      - type: translate
+        prompt_tl: Sa labas po kami uupo.
+        answer_en: We will sit outside.
+        extra_words:
+          - inside
+          - later
+          - standing
+      - audio: pakibalot_na_lang_po
+        type: listen
+        answer_tl: Pakibalot na lang po
+        extra_words:
+          - dito
+          - kakain
+      - audio: may_bayad_po_ang_lalagyan
+        audio_text: May bayad po ang lalagyan.
+        type: choice
+        prompt: "'May bayad po ang lalagyan' means..."
+        answer: The container costs extra
+        distractors:
+          - The container is free
+          - The container is not available
+          - The container is dirty
+      - type: translate
+        prompt_en: Please pack two orders.
+        answer_tl: Pakibalot po ng dalawang order.
+        extra_words:
+          - kanin
+          - mamaya
+          - bayad
+      - type: fill_blank
+        sentence: ___ ko na lang po ito.
+        translation: I will just take this home.
+        answer: Iuuwi
+        options:
+          - Iuuwi
+          - Kakainin
+          - Ibabalik
+      - type: translate
+        prompt_tl: Dito po kami kakain.
+        answer_en: We will eat here.
+        extra_words:
+          - home
+          - later
+          - outside

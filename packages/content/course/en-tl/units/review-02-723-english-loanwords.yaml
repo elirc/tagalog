@@ -1,0 +1,445 @@
+# Generated from 723-english-loanwords.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: english-loanwords-review-02
+title: English loanwords - Review 2
+section: mastery
+description: "Review english loanwords. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: english-loanwords-2-review-02
+    title: Office Taglish - Guided recall
+    xp: 10
+    exercises:
+      - audio: kailangan_pa_ng_approval_ng_manager
+        type: translate
+        prompt_tl: Kailangan pa ng approval ng manager bago tayo mag-proceed.
+        answer_en: We still need the manager's approval before we proceed.
+        accept:
+          - The manager still has to approve before we go ahead
+        extra_words:
+          - refused
+          - cheap
+          - sang
+          - tomorrow
+      - type: match
+        pairs:
+          - tl: deadline
+            en: deadline
+          - tl: budget
+            en: budget
+          - tl: meeting
+            en: meeting
+          - tl: approval
+            en: approval
+      - audio: pa_follow_up_na_lang_po_sa_report
+        audio_text: Pa-follow up na lang po sa report.
+        type: choice
+        prompt: "'Pa-follow up na lang po sa report' means..."
+        answer: Please follow up on the report
+        distractors:
+          - The report is finished
+          - I will write the report
+          - Cancel the report
+      - type: choice
+        prompt: Why does office Filipino keep English nouns?
+        answer: The workplace terminology arrived and stayed in English
+        distractors:
+          - Tagalog has no nouns
+          - It is required by law
+          - It is faster to type
+      - type: fill_blank
+        sentence: Hindi pa ___ ang panukala ng bagong boss.
+        translation: The proposal has not been approved by the new boss.
+        answer: na-approve
+        options:
+          - na-approve
+          - na-luto
+          - na-labhan
+        grading:
+          hyphens: true
+      - audio: pa_follow_up_na_lang_po
+        type: listen
+        answer_tl: Pa-follow up na lang po
+        extra_words:
+          - approval
+          - deadline
+          - meeting
+        grading:
+          hyphens: true
+      - type: translate
+        prompt_en: Let us discuss the budget in the meeting.
+        answer_tl: Pag-usapan natin ang budget sa meeting.
+        extra_words:
+          - kalimutan
+          - kahapon
+          - wala
+      - type: fill_blank
+        sentence: Bukas na ang ___, hindi na natin aabutan.
+        translation: The deadline is tomorrow, we will not make it.
+        answer: deadline
+        options:
+          - deadline
+          - dinner
+          - dyaryo
+  - id: english-loanwords-3-review-02
+    title: Fully naturalised loans - Guided recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Sumakay kami ng ___ papuntang Cubao.
+        translation: We rode a jeepney to Cubao.
+        answer: dyip
+        options:
+          - dyip
+          - damit
+          - daan
+      - audio: sira_ang_kompyuter_ko
+        type: translate
+        prompt_tl: Sira ang kompyuter ko kaya sa cafe ako nagtatrabaho.
+        answer_en: My computer is broken so I work at the cafe.
+        accept:
+          - My computer is not working so I am working at a cafe
+        extra_words:
+          - new
+          - cheap
+          - sang
+          - tomorrow
+      - audio: kompyuter
+        audio_text: kompyuter
+        type: choice
+        prompt: "'Kompyuter' is spelled that way because..."
+        answer: Filipino spelling follows the sound
+        distractors:
+          - It is a different device
+          - Spanish rules apply
+          - It is a typing error
+      - type: match
+        pairs:
+          - tl: dyip
+            en: jeepney
+          - tl: bus
+            en: bus
+          - tl: tsokolate
+            en: chocolate
+          - tl: kompyuter
+            en: computer
+      - type: choice
+        prompt: When should you use the Filipinised spelling?
+        answer: In Filipino textbooks and formal Filipino writing
+        distractors:
+          - In English documents
+          - In brand names
+          - Never
+      - type: fill_blank
+        sentence: Nakasulat sa Filipino ang salitang ___ sa aklat-aralin.
+        translation: The word "dyip" is written in Filipino spelling in the textbook.
+        answer: dyip
+        options:
+          - dyip
+          - jeep
+          - jip
+      - audio: kompyuter
+        type: listen
+        answer_tl: kompyuter
+        extra_words:
+          - dyip
+          - tsokolate
+          - bus
+      - type: translate
+        prompt_en: The children want hot chocolate for breakfast.
+        answer_tl: Gusto ng mga bata ng mainit na tsokolate sa almusal.
+        extra_words:
+          - malamig
+          - hapunan
+          - wala
+  - id: english-loanwords-4-review-02
+    title: Switching mid-sentence - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Really, I did not know about that meeting.
+        answer_tl: Talaga, hindi ko alam ang tungkol sa meeting na iyon.
+        extra_words:
+          - alam
+          - kahapon
+          - wala
+      - type: fill_blank
+        sentence: Okay ___ siya, hindi lang mahilig magsalita.
+        translation: He is fine actually, he just does not like to talk much.
+        answer: naman
+        options:
+          - naman
+          - bukas
+          - doon
+      - audio: busy_raw_siya_kaya_hindi_siya_makakadalo_bukas
+        type: translate
+        prompt_tl: Busy raw siya kaya hindi siya makakadalo bukas.
+        answer_en: He says he is busy so he cannot attend tomorrow.
+        accept:
+          - Apparently he is busy so he will not be able to come tomorrow
+        extra_words:
+          - free
+          - cheap
+          - sang
+          - yesterday
+      - type: match
+        pairs:
+          - tl: daw
+            en: reportedly, they say
+          - tl: naman
+            en: on the other hand, softener
+          - tl: kasi
+            en: because
+          - tl: talaga
+            en: really
+      - audio: sabi_niya_i_will_think_about_it_daw
+        audio_text: Sabi niya, I will think about it daw.
+        type: choice
+        prompt: "'Sabi niya, I will think about it daw' shows..."
+        answer: Code-switching with a Tagalog reporting particle
+        distractors:
+          - A translation error
+          - Two separate sentences
+          - Formal English
+      - type: choice
+        prompt: The Tagalog particles in Taglish carry...
+        answer: The grammar and the attitude of the sentence
+        distractors:
+          - Only decoration
+          - The English meaning
+          - Nothing at all
+      - type: fill_blank
+        sentence: Late ako ___ nag-traffic sa EDSA.
+        translation: I was late because there was traffic on EDSA.
+        answer: kasi
+        options:
+          - kasi
+          - kahit
+          - bago
+      - audio: busy_raw_siya
+        type: listen
+        answer_tl: Busy raw siya
+        extra_words:
+          - naman
+          - talaga
+          - kasi
+  - id: english-loanwords-5-review-02
+    title: When English is the wrong choice - Guided recall
+    xp: 10
+    exercises:
+      - audio: nakakahiya
+        type: listen
+        answer_tl: nakakahiya
+        extra_words:
+          - nakakaasar
+          - nakakapagod
+          - nakakatuwa
+      - type: translate
+        prompt_en: Speaking Tagalog with elders shows respect.
+        answer_tl: Tanda ng paggalang ang pagsasalita ng Tagalog sa matatanda.
+        extra_words:
+          - kabataan
+          - bukas
+          - hindi
+      - type: fill_blank
+        sentence: ___ ang biyahe pero sulit ang tanawin.
+        translation: The trip was tiring but the view was worth it.
+        answer: Nakakapagod
+        options:
+          - Nakakapagod
+          - Nakakatuwa
+          - Nakakagutom
+      - audio: nakakahiya_naman_sa_inyo
+        type: translate
+        prompt_tl: Nakakahiya naman sa inyo, ang dami ninyong inihanda.
+        answer_en: I feel embarrassed by your trouble, you prepared so much.
+        accept:
+          - It is embarrassing
+          - you prepared so much for us
+        extra_words:
+          - nothing
+          - cheap
+          - sang
+          - tomorrow
+      - audio: nakakahiya
+        audio_text: nakakahiya
+        type: choice
+        prompt: Why is 'nakakahiya' hard to replace with 'embarrassing'?
+        answer: It carries a social shame the English word does not
+        distractors:
+          - It is longer
+          - It is archaic
+          - It is a verb
+      - type: match
+        pairs:
+          - tl: nakakaasar
+            en: annoying
+          - tl: nakakahiya
+            en: embarrassing
+          - tl: nakakapagod
+            en: tiring
+          - tl: nakakatuwa
+            en: delightful
+      - hint: The effort is heard as respect long before the grammar is judged.
+        type: choice
+        prompt: With a grandparent from the province, the better choice is...
+        answer: Tagalog, even if imperfect
+        distractors:
+          - English throughout
+          - Silence
+          - Heavy office Taglish
+      - type: fill_blank
+        sentence: ___ ang ginawa ng bata para sa kanyang lola.
+        translation: What the child did for his grandmother was delightful.
+        answer: Nakakatuwa
+        options:
+          - Nakakatuwa
+          - Nakakagalit
+          - Nakakainis
+  - id: english-loanwords-6-review-02
+    title: Choosing your mix - Guided recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Ang ___ ng wika ay bahagi ng paggalang sa kausap.
+        translation: The choice of language is part of respect for the listener.
+        answer: pagpili
+        options:
+          - pagpili
+          - pagkain
+          - paglalaba
+      - audio: hindi_masama_ang_taglish
+        type: listen
+        answer_tl: Hindi masama ang Taglish
+        extra_words:
+          - timpla
+          - Ingles
+          - tagapakinig
+      - audio: hindi_masama_ang_taglish_ang_mali_ay_ang
+        type: translate
+        prompt_tl: Hindi masama ang Taglish, ang mali ay ang maling pagkakataon.
+        answer_en: Taglish is not bad, what is wrong is the wrong occasion.
+        accept:
+          - There is nothing wrong with Taglish
+          - only with the wrong setting
+        extra_words:
+          - always
+          - cheap
+          - sang
+          - tomorrow
+      - type: fill_blank
+        sentence: Sobra sa ___ ang pagsasalita niya kaya nahirapan ang lola ko.
+        translation: His speech had too much English so my grandmother struggled.
+        answer: Ingles
+        options:
+          - Ingles
+          - Tagalog
+          - Bisaya
+      - type: translate
+        prompt_en: The right mix depends on who is listening.
+        answer_tl: Nakadepende sa nakikinig ang tamang timpla ng wika.
+        extra_words:
+          - nagsasalita
+          - bukas
+          - hindi
+      - type: match
+        pairs:
+          - tl: bagay sa tagapakinig
+            en: suits the listener
+          - tl: sobra sa Ingles
+            en: too much English
+          - tl: sobrang lalim
+            en: too deep
+          - tl: tamang timpla
+            en: the right mix
+      - audio: polite_filipino_na_may_po
+        audio_text: Magandang gabi po, Ma'am.
+        type: choice
+        prompt: Texting a professor in Metro Manila, the safest mix is...
+        answer: Polite Filipino with po, English only for technical terms
+        distractors:
+          - Pure deep Tagalog
+          - Pure slang
+          - All English, no po
+      - type: choice
+        prompt: You are unsure of the register in a new group. What do you do?
+        answer: Makinig muna sa kanilang timpla bago sumabay
+        distractors:
+          - Magsalita ng puro Ingles
+          - Gumamit ng malalim na Tagalog
+          - Manahimik nang tuluyan
+  - id: english-loanwords-1-review-02
+    title: English verbs with Tagalog affixes - Guided recall
+    xp: 10
+    exercises:
+      - audio: i_download_mo_na
+        audio_text: I-download mo na.
+        type: choice
+        prompt: "'I-download mo na' means..."
+        answer: Go ahead and download it
+        distractors:
+          - I already downloaded it
+          - Do not download it
+          - Downloading is slow
+      - type: match
+        pairs:
+          - tl: nag-check
+            en: checked
+          - tl: i-download
+            en: download it
+          - tl: mag-email
+            en: to email
+          - tl: na-cancel
+            en: got cancelled
+      - hint: '"Mag-" is not yet done; "nag-" is done.'
+        type: choice
+        prompt: Which affix marks a completed action on an English root?
+        answer: nag-
+        distractors:
+          - mag-
+          - i-
+          - paki-
+      - type: fill_blank
+        sentence: Mag-___ ka muna bago ka mag-submit.
+        translation: Review first before you submit.
+        answer: review
+        options:
+          - review
+          - laba
+          - luto
+      - audio: i_download_mo_na
+        type: listen
+        answer_tl: I-download mo na
+        extra_words:
+          - nag-check
+          - mag-email
+          - na-cancel
+        grading:
+          hyphens: true
+      - type: translate
+        prompt_en: Please email me the file tonight.
+        answer_tl: Paki-email po sa akin ang file mamayang gabi.
+        extra_words:
+          - bukas
+          - tanggalin
+          - wala
+      - type: fill_blank
+        sentence: Na-___ ang meeting kaya libre ako mamaya.
+        translation: The meeting got cancelled so I am free later.
+        answer: cancel
+        options:
+          - cancel
+          - luto
+          - tulog
+      - audio: nag_check_na_ako_ng_email
+        type: translate
+        prompt_tl: Nag-check na ako ng email pero wala pang sagot.
+        answer_en: I already checked my email but there is still no reply.
+        accept:
+          - I have checked the email but there is no answer yet
+        extra_words:
+          - sent
+          - cheap
+          - sang
+          - tomorrow

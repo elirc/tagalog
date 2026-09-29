@@ -1,0 +1,417 @@
+# Generated from 051-apologies.yaml. Review pass 3 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: apologies-review-03
+title: Apologizing - Review 3
+section: foundations
+description: "Review apologizing. Recommended interval: three days later."
+tip: Answer from memory before using choices or hints. This active recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: apologies-3-review-03
+    title: Accepting an apology - Active recall
+    xp: 10
+    exercises:
+      - audio: naiintindihan_ko_naman
+        audio_text: Naiintindihan ko naman.
+        type: choice
+        prompt: "'Naiintindihan ko naman' means..."
+        answer: I understand
+        distractors:
+          - I don't understand
+          - I am angry
+          - I forgot already
+      - audio: ayos_lang_walang_problema
+        type: listen
+        answer_tl: Ayos lang walang problema
+        extra_words:
+          - kasalanan
+          - patawad
+      - type: translate
+        prompt_tl: Pinapatawad na kita.
+        answer_en: I forgive you.
+        extra_words:
+          - blame
+          - thank
+          - later
+      - type: match
+        pairs:
+          - tl: Ayos lang.
+            en: It's fine.
+          - tl: Walang problema.
+            en: No problem.
+          - tl: Okay lang iyon.
+            en: That's okay.
+          - tl: Huwag mo nang isipin.
+            en: Don't think about it.
+      - audio: ayos_lang_kadarating_ko_rin_lang
+        audio_text: Ayos lang, kadarating ko rin lang.
+        type: choice
+        prompt: Someone apologizes for being late. A gracious reply is...
+        answer: Ayos lang, kadarating ko rin lang
+        distractors:
+          - Sobrang huli mo na
+          - Ayaw ko nang maghintay
+          - Huwag ka nang pumunta
+      - type: translate
+        prompt_en: It's fine, no problem.
+        answer_tl: Ayos lang, walang problema.
+        extra_words:
+          - kasalanan
+          - bukas
+          - hindi
+      - type: translate
+        prompt_tl: Huwag mo nang isipin iyon.
+        answer_en: Don't think about it anymore.
+        extra_words:
+          - remember
+          - sorry
+          - tomorrow
+      - type: fill_blank
+        sentence: Okay lang, ___ problema.
+        translation: It's okay, no problem.
+        answer: walang
+        options:
+          - walang
+          - maraming
+          - isang
+  - id: apologies-4-review-03
+    title: Explaining what happened - Active recall
+    xp: 10
+    exercises:
+      - audio: pasensya_na_nakalimutan_ko
+        type: listen
+        answer_tl: Pasensya na nakalimutan ko
+        extra_words:
+          - naalala
+          - salamat
+      - type: translate
+        prompt_tl: Hindi ko po sinasadyang makalimutan.
+        answer_en: I didn't mean to forget.
+        extra_words:
+          - remember
+          - arrive
+          - tomorrow
+      - type: match
+        pairs:
+          - tl: nakalimutan ko
+            en: I forgot
+          - tl: naipit ako sa trapik
+            en: I got stuck in traffic
+          - tl: nagkamali ako
+            en: I made a mistake
+          - tl: hindi ko alam
+            en: I didn't know
+      - audio: naipit_ako_sa_trapik
+        audio_text: Naipit ako sa trapik.
+        type: choice
+        prompt: "'Naipit ako sa trapik' means..."
+        answer: I got stuck in traffic
+        distractors:
+          - I lost my wallet
+          - I woke up late
+          - I missed the bus
+      - type: translate
+        prompt_en: Sorry, I forgot.
+        answer_tl: Pasensya na, nakalimutan ko.
+        extra_words:
+          - naalala
+          - bukas
+          - salamat
+      - type: translate
+        prompt_tl: Nagkamali ako sa oras.
+        answer_en: I got the time wrong.
+        extra_words:
+          - place
+          - name
+          - price
+      - hint: The blank stands for a two-word phrase.
+        type: fill_blank
+        sentence: Pasensya na, ___ ko po iyon.
+        translation: Sorry, I didn't know that.
+        answer: hindi alam
+        options:
+          - hindi alam
+          - nakalimutan
+          - ginawa
+      - audio: nahuli_ako_dahil_sa_trapik
+        audio_text: Nahuli ako dahil sa trapik.
+        type: choice
+        prompt: "'Nahuli ako dahil sa trapik' means..."
+        answer: I was late because of traffic
+        distractors:
+          - I left early because of traffic
+          - I avoided the traffic
+          - There was no traffic
+  - id: apologies-5-review-03
+    title: Bigger apologies - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Papaano ko maaayos ito?
+        answer_en: How can I fix this?
+        extra_words:
+          - when
+          - who
+          - forget
+      - type: match
+        pairs:
+          - tl: Patawarin mo ako.
+            en: Please forgive me.
+          - tl: Nagsisisi ako.
+            en: I regret it.
+          - tl: Hindi na mauulit.
+            en: It won't happen again.
+          - tl: Ako ang may kasalanan.
+            en: I am the one at fault.
+      - audio: hindi_na_mauulit
+        audio_text: Hindi na mauulit.
+        type: choice
+        prompt: "'Hindi na mauulit' means..."
+        answer: It won't happen again
+        distractors:
+          - It happens often
+          - It was not my fault
+          - I will do it again
+      - type: translate
+        prompt_en: Please forgive me, it won't happen again.
+        answer_tl: Patawarin mo ako, hindi na mauulit.
+        extra_words:
+          - salamat
+          - bukas
+          - wala
+      - type: translate
+        prompt_tl: Ako po ang may kasalanan, hindi siya.
+        answer_en: I am the one at fault, not her.
+        accept:
+          - I am at fault
+          - not him
+        extra_words:
+          - we
+          - forgive
+          - tomorrow
+      - type: fill_blank
+        sentence: ___ ako sa nangyari.
+        translation: I regret what happened.
+        answer: Nagsisisi
+        options:
+          - Nagsisisi
+          - Nagagalak
+          - Nagugutom
+      - audio: patawad_po_sa_lahat_ng_nagawa_ko
+        audio_text: Patawad po sa lahat ng nagawa ko.
+        type: choice
+        prompt: Which apology is the strongest?
+        answer: Patawad po sa lahat ng nagawa ko
+        distractors:
+          - Pasensya na po
+          - Sandali lang po
+          - Makikiraan po
+      - audio: hindi_na_mauulit
+        type: listen
+        answer_tl: Hindi na mauulit
+        extra_words:
+          - patawad
+          - kasalanan
+  - id: apologies-6-review-03
+    title: Sorting things out - Active recall
+    xp: 10
+    exercises:
+      - audio: pasensya_na_papalitan_ko
+        audio_text: Pasensya na, papalitan ko.
+        type: choice
+        prompt: You broke a friend's glass. The best thing to say is...
+        answer: Pasensya na, papalitan ko
+        distractors:
+          - Hindi ko ginawa iyan
+          - Luma na naman iyan
+          - Ikaw ang may kasalanan
+      - type: translate
+        prompt_en: Sorry, I will replace it.
+        answer_tl: Pasensya na, papalitan ko ito.
+        extra_words:
+          - salamat
+          - bibilhin
+          - bukas
+      - type: match
+        pairs:
+          - tl: Nasira ko po.
+            en: I broke it.
+          - tl: Papalitan ko po.
+            en: I'll replace it.
+          - tl: Huwag na po.
+            en: No need.
+          - tl: Salamat sa pang-unawa.
+            en: Thanks for understanding.
+      - type: translate
+        prompt_tl: Salamat po sa pang-unawa ninyo.
+        answer_en: Thank you for your understanding.
+        extra_words:
+          - help
+          - money
+          - tomorrow
+      - type: fill_blank
+        sentence: ___ ko po ang baso, pasensya na.
+        translation: I broke the glass, sorry.
+        answer: Nasira
+        options:
+          - Nasira
+          - Nabili
+          - Nahugasan
+      - audio: pasensya_na_papalitan_ko
+        type: listen
+        answer_tl: Pasensya na papalitan ko
+        extra_words:
+          - bibilhin
+          - salamat
+      - audio: huwag_na_ayos_lang
+        audio_text: Huwag na, ayos lang.
+        type: choice
+        prompt: Your friend says 'Huwag na, ayos lang.' They mean...
+        answer: No need, it's fine
+        distractors:
+          - Yes, please replace it
+          - I am very angry
+          - Pay me tomorrow
+      - type: translate
+        prompt_en: I am really sorry about yesterday.
+        answer_tl: Pasensya na talaga sa kahapon.
+        extra_words:
+          - bukas
+          - salamat
+          - wala
+  - id: apologies-1-review-03
+    title: Saying sorry - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Pasensya na po, nahuli ako.
+        answer_en: Sorry, I was late.
+        extra_words:
+          - early
+          - forgot
+          - tomorrow
+      - type: fill_blank
+        sentence: ___ na po, hindi ko sinasadya.
+        translation: Sorry, I didn't mean it.
+        answer: Pasensya
+        options:
+          - Pasensya
+          - Salamat
+          - Paalam
+      - audio: pasensya_na_po
+        type: listen
+        answer_tl: Pasensya na po
+        extra_words:
+          - salamat
+          - patawad
+      - audio: hindi_ko_sinasadya
+        audio_text: Hindi ko sinasadya.
+        type: choice
+        prompt: "'Hindi ko sinasadya' means..."
+        answer: I didn't mean to
+        distractors:
+          - I did it on purpose
+          - I don't remember
+          - I don't care
+      - type: translate
+        prompt_en: It's my fault, sorry.
+        answer_tl: Kasalanan ko, pasensya na.
+        extra_words:
+          - salamat
+          - ikaw
+          - bukas
+      - type: match
+        pairs:
+          - tl: pasensya na
+            en: sorry
+          - tl: patawad
+            en: forgive me
+          - tl: sorry
+            en: sorry in Taglish
+          - tl: kasalanan
+            en: fault
+      - audio: pasensya_na
+        audio_text: Pasensya na.
+        type: choice
+        prompt: Which is the everyday, light apology?
+        answer: Pasensya na
+        distractors:
+          - Patawad po sa lahat
+          - Nagsisisi ako nang lubos
+          - Ipagpaumanhin ninyo ako
+      - audio: kasalanan_ko
+        audio_text: Kasalanan ko.
+        type: choice
+        prompt: "'Kasalanan ko' means..."
+        answer: It's my fault
+        distractors:
+          - It's your fault
+          - It's nobody's fault
+          - It's not important
+  - id: apologies-2-review-03
+    title: Excuse me - Active recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ po, pwede po bang makaraan?
+        translation: Excuse me, may I get through?
+        answer: Paumanhin
+        options:
+          - Paumanhin
+          - Salamat
+          - Paalam
+      - audio: excuse_me_po_nadaanan_ko_po_kayo
+        audio_text: Excuse me po, nadaanan ko po kayo.
+        type: choice
+        prompt: "'Excuse me po, nadaanan ko po kayo' means..."
+        answer: Excuse me, I bumped past you
+        distractors:
+          - Excuse me, I lost my seat
+          - Excuse me, where is the exit
+          - Excuse me, I need change
+      - audio: makikiraan_po
+        type: listen
+        answer_tl: Makikiraan po
+        extra_words:
+          - paumanhin
+          - salamat
+      - type: translate
+        prompt_tl: Pasensya po sa abala.
+        answer_en: Sorry for the trouble.
+        extra_words:
+          - thanks
+          - question
+          - tomorrow
+      - type: match
+        pairs:
+          - tl: makikiraan po
+            en: excuse me, coming through
+          - tl: paumanhin po
+            en: pardon me
+          - tl: sandali lang po
+            en: just a moment
+          - tl: pwede po ba
+            en: may I
+      - audio: makikiraan_po
+        audio_text: Makikiraan po.
+        type: choice
+        prompt: You need to pass through a crowded jeepney. You say...
+        answer: Makikiraan po
+        distractors:
+          - Salamat po sa lahat
+          - Magkano po ito
+          - Nasaan po kayo
+      - type: translate
+        prompt_en: Excuse me, may I ask something?
+        answer_tl: Paumanhin po, pwede po bang magtanong?
+        extra_words:
+          - salamat
+          - bukas
+          - wala
+      - type: translate
+        prompt_tl: Sandali lang po, may tanong ako.
+        answer_en: Just a moment, I have a question.
+        extra_words:
+          - answer
+          - later
+          - leaving

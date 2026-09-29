@@ -1,0 +1,409 @@
+# Generated from 154-pharmacy.yaml. Review pass 9 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: pharmacy-review-09
+title: At the pharmacy - Review 9
+section: everyday
+description: "Review at the pharmacy. Recommended interval: at the mastery checkpoint."
+tip: Answer from memory before using choices or hints. This mastery check pass changes the exercise order
+  between reviews.
+lessons:
+  - id: pharmacy-2-review-09
+    title: Asking for medicine - Mastery check
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Para po ito sa anak ko, walong taong gulang.
+        answer_en: This is for my child, eight years old.
+        extra_words:
+          - wife
+          - ten
+          - adult
+      - type: translate
+        prompt_en: Is there a cheaper generic?
+        answer_tl: May mas murang generic po ba?
+        extra_words:
+          - mahal
+          - wala
+          - bukas
+      - type: fill_blank
+        sentence: Pabili po ng ___ na tableta.
+        translation: I'd like to buy six tablets.
+        answer: anim
+        options:
+          - anim
+          - isa
+          - sampu
+      - audio: para_kanino_po
+        audio_text: Para kanino po?
+        type: choice
+        prompt: The pharmacist asks "Para kanino po?" She wants to know...
+        answer: Who the medicine is for
+        distractors:
+          - How much you'll pay
+          - When you got sick
+          - Where you live
+      - audio: may_gamot_po_ba_sa_ubo
+        type: listen
+        answer_tl: May gamot po ba sa ubo
+        extra_words:
+          - lagnat
+          - bitamina
+      - type: translate
+        prompt_tl: Ubos na po ang stock ng gamot na iyon.
+        answer_en: We're out of stock of that medicine.
+        extra_words:
+          - cheap
+          - tomorrow
+          - prescription
+      - type: match
+        pairs:
+          - tl: gamot sa lagnat
+            en: fever medicine
+          - tl: gamot sa ubo
+            en: cough medicine
+          - tl: pampatulog
+            en: sleeping aid
+          - tl: bitamina
+            en: vitamins
+      - audio: pabili_po_ng_gamot_sa_sakit_ng_ulo
+        audio_text: Pabili po ng gamot sa sakit ng ulo.
+        type: choice
+        prompt: How do you ask for headache medicine?
+        answer: Pabili po ng gamot sa sakit ng ulo
+        distractors:
+          - Pabili po ng gamot sa ubo
+          - Magkano po ang bitamina
+          - Saan po ang doktor
+  - id: pharmacy-1-review-09
+    title: Pharmacy words - Mastery check
+    xp: 10
+    exercises:
+      - audio: botika
+        audio_text: Botika.
+        type: choice
+        prompt: "'Botika' means..."
+        answer: Pharmacy
+        distractors:
+          - Clinic
+          - Hospital
+          - Laboratory
+      - audio: reseta
+        audio_text: Reseta.
+        type: choice
+        prompt: "'Reseta' means..."
+        answer: A doctor's prescription
+        distractors:
+          - A receipt
+          - A recipe
+          - A referral letter
+      - type: translate
+        prompt_tl: Bibili ako ng gamot sa botika.
+        answer_en: I'll buy medicine at the pharmacy.
+        extra_words:
+          - sell
+          - hospital
+          - tomorrow
+      - type: fill_blank
+        sentence: Kailangan po ba ng ___ para dito?
+        translation: Is a prescription needed for this?
+        answer: reseta
+        options:
+          - reseta
+          - resibo
+          - pila
+      - audio: bibili_ako_ng_gamot
+        type: listen
+        answer_tl: Bibili ako ng gamot
+        extra_words:
+          - botika
+          - bukas
+      - audio: syrup
+        audio_text: Syrup.
+        type: choice
+        prompt: "'Syrup' is usually for..."
+        answer: Children or coughs
+        distractors:
+          - Skin wounds
+          - Eye drops
+          - Blood pressure only
+      - type: translate
+        prompt_en: Do you have medicine for a cough?
+        answer_tl: May gamot po ba kayo sa ubo?
+        extra_words:
+          - lagnat
+          - wala
+          - mahal
+      - type: match
+        pairs:
+          - tl: botika
+            en: pharmacy
+          - tl: gamot
+            en: medicine
+          - tl: tableta
+            en: tablet
+          - tl: reseta
+            en: prescription
+  - id: pharmacy-6-review-09
+    title: A pharmacy visit - Mastery check
+    xp: 15
+    exercises:
+      - type: choice
+        prompt: How do you say you'd rather ask a doctor first?
+        answer: Magtatanong muna ako sa doktor
+        distractors:
+          - Kukunin ko na kahit ano
+          - Hindi ko na kailangan ng doktor
+          - Bibili ako ng lahat ng gamot
+      - type: translate
+        prompt_tl: Huwag kang basta-basta bumili ng antibiotic.
+        answer_en: Don't just buy antibiotics on your own.
+        extra_words:
+          - always
+          - cheap
+          - pharmacy
+      - type: translate
+        prompt_tl: Ano po ang inirerekomenda ninyo sa sipon?
+        answer_en: What do you recommend for colds?
+        extra_words:
+          - where
+          - price
+          - fever
+      - audio: ito_po_ang_pinakamabisa_at_mura
+        audio_text: Ito po ang pinakamabisa at mura.
+        type: choice
+        prompt: The pharmacist says "Ito po ang pinakamabisa at mura." She means...
+        answer: This is the most effective and cheap
+        distractors:
+          - This is the most expensive
+          - This one is out of stock
+          - This needs a prescription
+      - type: translate
+        prompt_en: I'll take one box, please.
+        answer_tl: Isang kahon po, salamat.
+        extra_words:
+          - dalawa
+          - wala
+          - bukas
+      - type: fill_blank
+        sentence: Kung hindi gumaling sa ___ araw, magpatingin ka na.
+        translation: If it doesn't get better in three days, see a doctor.
+        answer: tatlong
+        options:
+          - tatlong
+          - sampung
+          - tatlumpung
+      - type: match
+        pairs:
+          - tl: mabisa
+            en: effective
+          - tl: kahon
+            en: box
+          - tl: magpatingin
+            en: to see a doctor
+          - tl: inirerekomenda
+            en: recommended
+      - audio: salamat_po_sa_tulong
+        type: listen
+        answer_tl: Salamat po sa tulong
+        extra_words:
+          - gamot
+          - bukas
+  - id: pharmacy-5-review-09
+    title: Paying and other items - Mastery check
+    xp: 15
+    exercises:
+      - type: choice
+        prompt: How do you ask if they have a thermometer?
+        answer: May thermometer po ba kayo
+        distractors:
+          - May doktor po ba kayo
+          - May pila po ba kayo
+          - May reseta po ba kayo
+      - audio: pabili_rin_po_ng_alcohol
+        type: listen
+        answer_tl: Pabili rin po ng alcohol
+        extra_words:
+          - gamot
+          - benda
+      - type: translate
+        prompt_tl: Itago mo ang resibo, baka kailanganin sa reimbursement.
+        answer_en: Keep the receipt, you may need it for reimbursement.
+        extra_words:
+          - throw
+          - medicine
+          - doctor
+      - audio: magkano_po_lahat
+        audio_text: Magkano po lahat?
+        type: choice
+        prompt: "'Magkano po lahat?' at the pharmacy asks..."
+        answer: How much is everything
+        distractors:
+          - Where's the doctor
+          - Is it in stock
+          - What's the dosage
+      - type: match
+        pairs:
+          - tl: benda
+            en: bandage
+          - tl: alcohol
+            en: rubbing alcohol
+          - tl: thermometer
+            en: thermometer
+          - tl: face mask
+            en: face mask
+      - type: translate
+        prompt_tl: Pabili rin po ng alcohol at benda.
+        answer_en: I'd also like to buy alcohol and a bandage.
+        extra_words:
+          - medicine
+          - tomorrow
+          - cheap
+      - type: translate
+        prompt_en: Do you accept the senior citizen discount?
+        answer_tl: Tinatanggap po ba ninyo ang senior citizen discount?
+        extra_words:
+          - bayad
+          - wala
+          - mahal
+      - type: fill_blank
+        sentence: Pakisama na rin po ang ___.
+        translation: Please include the receipt as well.
+        answer: resibo
+        options:
+          - resibo
+          - reseta
+          - gamot
+  - id: pharmacy-4-review-09
+    title: Warnings and side effects - Mastery check
+    xp: 15
+    exercises:
+      - type: fill_blank
+        sentence: ___ po ito sa buntis.
+        translation: This is not allowed for pregnant women.
+        answer: Bawal
+        options:
+          - Bawal
+          - Mabuti
+          - Libre
+      - audio: may_side_effect_po_ba_ito
+        audio_text: May side effect po ba ito?
+        type: choice
+        prompt: How do you ask about side effects?
+        answer: May side effect po ba ito
+        distractors:
+          - Magkano po ito
+          - Kailan po ito
+          - Saan po ito gawa
+      - audio: may_allergy_po_ako
+        type: listen
+        answer_tl: May allergy po ako
+        extra_words:
+          - gamot
+          - wala
+      - type: translate
+        prompt_tl: Kung may pantal, itigil mo at magpatingin ka.
+        answer_en: If you get a rash, stop and see a doctor.
+        extra_words:
+          - continue
+          - tomorrow
+          - water
+      - type: match
+        pairs:
+          - tl: side effect
+            en: side effect
+          - tl: allergy
+            en: allergy
+          - tl: antok
+            en: drowsiness
+          - tl: bawal
+            en: not allowed
+      - audio: nakakaantok_ang_gamot_na_ito
+        audio_text: Nakakaantok ang gamot na ito.
+        type: choice
+        prompt: "'Nakakaantok ang gamot na ito' means..."
+        answer: This medicine makes you drowsy
+        distractors:
+          - This medicine keeps you awake
+          - This medicine is for sleep only
+          - This medicine has no effect
+      - type: translate
+        prompt_tl: May allergy po ako sa penicillin.
+        answer_en: I'm allergic to penicillin.
+        extra_words:
+          - none
+          - medicine
+          - doctor
+      - type: translate
+        prompt_en: Don't drive after taking it.
+        answer_tl: Huwag pong magmaneho pagkatapos uminom nito.
+        extra_words:
+          - matulog
+          - bukas
+          - kumain
+  - id: pharmacy-3-review-09
+    title: Dosage - Mastery check
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Take it every six hours.
+        answer_tl: Inumin kada anim na oras.
+        extra_words:
+          - araw
+          - isang
+          - bago
+      - type: fill_blank
+        sentence: Huwag pong inumin nang walang ___.
+        translation: Don't take it on an empty stomach.
+        answer: laman ang tiyan
+        options:
+          - laman ang tiyan
+          - tubig
+          - reseta
+      - audio: ilang_araw_po_itong_iinumin
+        audio_text: Ilang araw po itong iinumin?
+        type: choice
+        prompt: How do you ask how many days to take it?
+        answer: Ilang araw po itong iinumin
+        distractors:
+          - Magkano po ito lahat
+          - Saan po ako pipila
+          - Sino po ang doktor dito
+      - audio: inumin_po_pagkatapos_kumain
+        type: listen
+        answer_tl: Inumin po pagkatapos kumain
+        extra_words:
+          - bago
+          - tubig
+      - type: translate
+        prompt_tl: Tapusin mo ang buong reseta kahit gumaling ka na.
+        answer_en: Finish the whole prescription even if you feel better.
+        extra_words:
+          - stop
+          - half
+          - doctor
+      - type: match
+        pairs:
+          - tl: dosis
+            en: dose
+          - tl: tatlong beses
+            en: three times
+          - tl: kada anim na oras
+            en: every six hours
+          - tl: pagkatapos kumain
+            en: after eating
+      - audio: isang_tableta_tatlong_beses_sa_isang_araw
+        audio_text: Isang tableta, tatlong beses sa isang araw.
+        type: choice
+        prompt: "'Isang tableta, tatlong beses sa isang araw' means..."
+        answer: One tablet, three times a day
+        distractors:
+          - Three tablets once a day
+          - One tablet every three days
+          - Three tablets at bedtime
+      - type: translate
+        prompt_tl: Inumin po pagkatapos kumain.
+        answer_en: Take it after eating.
+        extra_words:
+          - before
+          - sleep
+          - water

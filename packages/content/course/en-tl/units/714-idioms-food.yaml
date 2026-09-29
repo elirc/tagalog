@@ -1,0 +1,284 @@
+id: idioms-food
+title: Food idioms
+section: mastery
+description: >-
+  Read and use Tagalog idioms drawn from rice, cooking, and the kitchen.
+tip: >-
+  Rice supplies the deepest metaphors in Tagalog. "Nagkanya-kanyang kanin" is
+  literally "each to his own rice" and means everyone fended for themselves.
+  "Isang kahig, isang tuka" is "one scratch, one peck" — the chicken's day —
+  and means living hand to mouth. Cooking supplies the rest: "kanin na lang
+  ang kulang" (only the rice is missing) teases someone who has done nothing
+  but eat.
+lessons:
+  - id: idioms-food-1
+    title: Rice idioms
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: kanin, en: cooked rice }
+          - { tl: bigas, en: uncooked rice }
+          - { tl: palay, en: rice in the field }
+          - { tl: tutong, en: burnt rice crust }
+      - type: choice
+        prompt: "'Nagkanya-kanyang kanin' literally means each had their own rice, and describes..."
+        answer: A group where everyone fended for themselves
+        distractors: ["A generous shared meal", "A rice shortage", "A cooking contest"]
+        audio: nagkanya_kanyang_kanin
+        audio_text: Nagkanya-kanyang kanin.
+      - type: translate
+        prompt_tl: Nagkanya-kanyang kanin kami noong nawalan ng trabaho ang lahat.
+        answer_en: We each fended for ourselves when everyone lost their jobs.
+        accept: ["Everyone was on their own when we all lost our jobs"]
+        extra_words: ["together", "cheap", "sang", "tomorrow"]
+        audio: nagkanya_kanyang_kanin_kami
+      - type: fill_blank
+        sentence: "Isang ___, isang tuka lang ang kita namin sa maghapon."
+        translation: "Our earnings for the day are hand to mouth."
+        answer: kahig
+        options: ["kahig", "kanin", "kasal"]
+        hint: '"Kahig" is the chicken scratching the ground; "tuka" is the peck.'
+      - type: translate
+        prompt_en: There is not even burnt rice left in the pot.
+        answer_tl: Wala nang kahit tutong sa kaldero.
+        extra_words: ["marami", "mesa", "hindi"]
+      - type: listen
+        audio: nagkanya_kanyang_kanin
+        answer_tl: Nagkanya-kanyang kanin
+        grading: { hyphens: true }
+        extra_words: ["kahig", "tuka", "bigas"]
+      - type: fill_blank
+        sentence: "Kapag walang ___, walang lakas ang manggagawa."
+        translation: "Without rice, the worker has no strength."
+        answer: kanin
+        options: ["kanin", "kanta", "kama"]
+      - type: choice
+        prompt: "Why do so many Tagalog idioms use rice?"
+        answer: It is the daily measure of survival and abundance
+        distractors: ["It is easy to rhyme", "It came from Spanish", "It is a modern trend"]
+  - id: idioms-food-2
+    title: Cooking idioms
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Kulang sa luto' literally means undercooked, and describes a person who is..."
+        answer: Not quite right in the head
+        distractors: ["A bad cook", "Very hungry", "Extremely clever"]
+        audio: kulang_sa_luto
+        audio_text: Kulang sa luto.
+        hint: Said teasingly among friends; it stings if said seriously.
+      - type: match
+        pairs:
+          - { tl: kulang sa luto, en: "half-baked, not all there" }
+          - { tl: sobra sa asin, en: over-salted }
+          - { tl: nilulutong plano, en: a plan being cooked up }
+          - { tl: kaldero, en: pot }
+      - type: translate
+        prompt_tl: May nilulutong plano sila para sa kaarawan ni Lola.
+        answer_en: They are cooking up a plan for Grandma's birthday.
+        accept: ["They have a plan brewing for Grandma's birthday"]
+        extra_words: ["cancelled", "cheap", "sang", "tomorrow"]
+        audio: may_nilulutong_plano_sila
+      - type: fill_blank
+        sentence: "Kulang pa sa ___ ang panukala, dagdagan pa ng detalye."
+        translation: "The proposal is still half-baked, add more detail."
+        answer: luto
+        options: ["luto", "laba", "lakad"]
+      - type: translate
+        prompt_en: Do not cook up excuses, just tell the truth.
+        answer_tl: Huwag kang maglulutong dahilan, sabihin mo na lang ang totoo.
+        extra_words: ["kasinungalingan", "bukas", "wala"]
+      - type: listen
+        audio: kulang_sa_luto
+        answer_tl: Kulang sa luto
+        extra_words: ["nilulutong", "plano", "kaldero"]
+      - type: fill_blank
+        sentence: "Sobra sa ___ ang ulam, hindi na makain."
+        translation: "The dish is over-salted, it is no longer edible."
+        answer: asin
+        options: ["asin", "asukal", "atsara"]
+      - type: choice
+        prompt: "'Kulang sa luto' said about a boss in a meeting is..."
+        answer: An insult, however lightly it is delivered
+        distractors: ["A compliment", "A recipe note", "A neutral observation"]
+  - id: idioms-food-3
+    title: Sweet, sour, bitter
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: matamis ang dila, en: sweet-talking }
+          - { tl: mapait na karanasan, en: bitter experience }
+          - { tl: maasim ang mukha, en: "sour-faced, sulking" }
+          - { tl: maanghang na salita, en: stinging words }
+      - type: choice
+        prompt: "'Matamis ang dila niya' literally means his tongue is sweet, and warns that..."
+        answer: He flatters to get what he wants
+        distractors: ["He eats too much sugar", "He sings beautifully", "He is a good cook"]
+        audio: matamis_ang_dila_niya
+        audio_text: Matamis ang dila niya.
+      - type: translate
+        prompt_tl: Matamis ang dila niya kapag may kailangan siya sa iyo.
+        answer_en: He turns sweet-tongued whenever he needs something from you.
+        accept: ["He is full of sweet talk when he wants something from you"]
+        extra_words: ["bitter", "cheap", "sang", "tomorrow"]
+        audio: matamis_ang_dila_kapag_may_kailangan
+      - type: fill_blank
+        sentence: "___ ang mukha niya mula pa kaninang umaga."
+        translation: "He has been sour-faced since this morning."
+        answer: Maasim
+        options: ["Maasim", "Matamis", "Malinis"]
+      - type: translate
+        prompt_en: It was a bitter experience but I learned from it.
+        answer_tl: Mapait na karanasan iyon ngunit natuto ako rito.
+        extra_words: ["matamis", "bukas", "hindi"]
+      - type: listen
+        audio: matamis_ang_dila_niya
+        answer_tl: Matamis ang dila niya
+        extra_words: ["mapait", "maasim", "karanasan"]
+      - type: fill_blank
+        sentence: "___ ang mga salita niya, tumagos sa loob ko."
+        translation: "His words were stinging, they cut right into me."
+        answer: Maanghang
+        options: ["Maanghang", "Malamig", "Matabang"]
+      - type: choice
+        prompt: "Which taste word describes a dull, flavourless personality?"
+        answer: matabang
+        distractors: ["maanghang", "mapait", "maalat"]
+        hint: '"Matabang" is bland; used of a person it means colourless.'
+  - id: idioms-food-4
+    title: Eating and sharing
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Salu-salo' names..."
+        answer: A shared meal, a gathering
+        distractors: ["A single portion", "A cooking pot", "A food stall"]
+        audio: salu_salo
+        audio_text: salu-salo
+      - type: match
+        pairs:
+          - { tl: salu-salo, en: shared meal }
+          - { tl: "pakikisalo", en: "joining someone's meal" }
+          - { tl: baon, en: food taken along }
+          - { tl: pasalubong, en: gift brought home }
+      - type: translate
+        prompt_en: Come, join us, there is plenty of food.
+        answer_tl: Halika, makisalo ka, marami pang pagkain.
+        extra_words: ["umalis", "kaunti", "hindi"]
+      - type: fill_blank
+        sentence: "May dala akong ___ para sa mga bata sa bahay."
+        translation: "I brought home a treat for the children."
+        answer: pasalubong
+        options: ["pasalubong", "panyo", "payong"]
+      - type: translate
+        prompt_tl: Nakikisalo lang ako, huwag na kayong mag-abala.
+        answer_en: I am just joining your meal, please don't go to any trouble.
+        accept: ["I am only sharing your food", "do not trouble yourselves"]
+        extra_words: ["cook", "cheap", "sang", "tomorrow"]
+        audio: nakikisalo_lang_ako
+      - type: listen
+        audio: salu_salo
+        answer_tl: salu-salo
+        grading: { hyphens: true }
+        extra_words: ["baon", "pasalubong", "pagkain"]
+      - type: fill_blank
+        sentence: "Nakalimutan ko ang ___ ko kaya bumili ako sa kantina."
+        translation: "I forgot my packed lunch so I bought food at the canteen."
+        answer: baon
+        options: ["baon", "bola", "buhok"]
+      - type: choice
+        prompt: "A Filipino eating says 'Kain tayo.' You are not hungry. Best reply?"
+        answer: Salamat po, busog pa ako, sige lang po kayo.
+        distractors: ["Ayoko.", "Hindi.", "Wag na."]
+        hint: '"Kain tayo" is an invitation of courtesy; the refusal must be courteous too.'
+  - id: idioms-food-5
+    title: Hunger and plenty
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: gutom sa pera, en: hungry for money }
+          - { tl: nagugutom sa pagmamahal, en: starved of affection }
+          - { tl: sagana, en: abundant }
+          - { tl: salat, en: "lacking, destitute" }
+      - type: choice
+        prompt: "'Gutom sa pera' describes someone who..."
+        answer: Chases money greedily
+        distractors: ["Has not eaten today", "Sells food", "Gives money away"]
+        audio: gutom_sa_pera
+        audio_text: gutom sa pera
+      - type: translate
+        prompt_tl: Sagana ang ani ngayong taon kaya mura ang gulay.
+        answer_en: The harvest is abundant this year so vegetables are cheap.
+        accept: ["This year's harvest is plentiful so vegetables are cheap"]
+        extra_words: ["expensive", "empty", "sang", "tomorrow"]
+        audio: sagana_ang_ani_ngayong_taon_kaya_mura_ang
+      - type: fill_blank
+        sentence: "___ kami sa pera pero sagana sa pagmamahal."
+        translation: "We were poor in money but rich in love."
+        answer: Salat
+        options: ["Salat", "Sagana", "Sabik"]
+      - type: translate
+        prompt_en: That child is starved of attention, not of food.
+        answer_tl: Nagugutom ang batang iyon sa atensyon, hindi sa pagkain.
+        extra_words: ["busog", "bukas", "wala"]
+      - type: listen
+        audio: sagana_ang_ani_ngayong_taon
+        answer_tl: Sagana ang ani ngayong taon
+        extra_words: ["salat", "gutom", "pera"]
+      - type: fill_blank
+        sentence: "Huwag kang maging ___ sa kapangyarihan."
+        translation: "Do not be hungry for power."
+        answer: gutom
+        options: ["gutom", "busog", "tulog"]
+      - type: choice
+        prompt: "Why does 'salat' hit harder than 'mahirap'?"
+        answer: It names an emptiness, not just a lack of money
+        distractors: ["It is a Spanish word", "It is more polite", "It is only for food"]
+  - id: idioms-food-6
+    title: Food idioms in conversation
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "A friend claims he did all the work but only ate. You tease..."
+        answer: Kanin na lang ang kulang sa iyo.
+        distractors: ["Halang ang bituka mo.", "Bukas ang palad mo.", "Matalas ang mata mo."]
+        audio: kanin_na_lang_ang_kulang_sa_iyo
+        audio_text: Kanin na lang ang kulang sa iyo.
+        hint: Literally "only the rice is missing" — you have done nothing but eat.
+      - type: match
+        pairs:
+          - { tl: biruan, en: teasing between friends }
+          - { tl: pikon, en: unable to take a joke }
+          - { tl: patawa, en: something said for a laugh }
+          - { tl: sablay, en: a joke that misses }
+      - type: translate
+        prompt_en: Don't take offence, that was only teasing.
+        answer_tl: Huwag kang magalit, biruan lang iyon.
+        extra_words: ["totoo", "bukas", "hindi"]
+      - type: fill_blank
+        sentence: "Sablay ang ___ ko kaya walang tumawa."
+        translation: "My joke fell flat so nobody laughed."
+        answer: patawa
+        options: ["patawa", "pagkain", "panyo"]
+      - type: translate
+        prompt_tl: Pikon ka masyado, hindi ka na mabiro.
+        answer_en: You are too touchy, one cannot even joke with you.
+        accept: ["You get offended too easily", "you can't take a joke"]
+        extra_words: ["patient", "cheap", "sang", "tomorrow"]
+        audio: pikon_ka_masyado
+      - type: listen
+        audio: kanin_na_lang_ang_kulang
+        answer_tl: Kanin na lang ang kulang
+        extra_words: ["biruan", "pikon", "patawa"]
+      - type: fill_blank
+        sentence: "Sa Pilipinas, ang ___ ay tanda ng malapit na pagkakaibigan."
+        translation: "In the Philippines, teasing is a sign of close friendship."
+        answer: biruan
+        options: ["biruan", "bayaran", "bilihan"]
+      - type: choice
+        prompt: "When does a food idiom stop being funny?"
+        answer: Kapag hindi pa magkakilala ang nagbibiruan
+        distractors: ["Kapag mahaba ito", "Kapag Tagalog ito", "Kapag sinabi sa bahay"]

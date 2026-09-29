@@ -1,0 +1,409 @@
+# Generated from 020-counting-21-100.yaml. Review pass 5 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: counting-21-100-review-05
+title: Counting 21 to 100 - Review 5
+section: foundations
+description: "Review counting 21 to 100. Recommended interval: two weeks later."
+tip: Answer from memory before using choices or hints. This production pass changes the exercise order between
+  reviews.
+lessons:
+  - id: counting-21-100-5-review-05
+    title: Prices and quantities - Production
+    xp: 10
+    exercises:
+      - audio: magkano_ang_kabuuan
+        audio_text: Magkano ang kabuuan?
+        type: choice
+        prompt: "'Magkano ang kabuuan?' asks..."
+        answer: How much is the total?
+        distractors:
+          - How many are there?
+          - How much is each one?
+          - Where do I pay?
+      - type: translate
+        prompt_tl: Bente pesos bawat piraso.
+        answer_en: Twenty pesos each piece.
+        extra_words:
+          - kilo
+          - total
+          - cheap
+      - type: fill_blank
+        sentence: ___ po ang lahat?
+        translation: How much is everything?
+        answer: Magkano
+        options:
+          - Magkano
+          - Ilan
+          - Bakit
+      - audio: magkano_po_ang_lahat
+        type: listen
+        answer_tl: Magkano po ang lahat
+        extra_words:
+          - ilan
+          - presyo
+      - audio: magkano_po_ang_isang_kilo
+        audio_text: Magkano po ang isang kilo?
+        type: choice
+        prompt: Which sentence asks the price of one kilo?
+        answer: Magkano po ang isang kilo?
+        distractors:
+          - Ilan po ang isang kilo?
+          - Saan po ang isang kilo?
+          - Bakit po ang isang kilo?
+      - type: translate
+        prompt_en: The total is ninety pesos.
+        answer_tl: Siyamnapung piso ang kabuuan.
+        extra_words:
+          - bente
+          - mura
+          - bawat
+      - type: translate
+        prompt_tl: Pwede po bang tawaran?
+        answer_en: Can I ask for a lower price?
+        accept:
+          - Can I haggle
+        extra_words:
+          - buy
+          - total
+          - expensive
+      - type: match
+        pairs:
+          - tl: magkano
+            en: how much
+          - tl: presyo
+            en: price
+          - tl: bawat
+            en: each
+          - tl: kabuuan
+            en: total
+  - id: counting-21-100-6-review-05
+    title: At the counter - Production
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Heto po ang bayad ko.
+        answer_en: Here is my payment.
+        extra_words:
+          - change
+          - receipt
+          - coins
+      - type: fill_blank
+        sentence: Wala po ba kayong ___?
+        translation: Do you have any coins?
+        answer: barya
+        options:
+          - barya
+          - resibo
+          - presyo
+      - audio: heto_po_ang_sukli_ninyo
+        type: listen
+        answer_tl: Heto po ang sukli ninyo
+        extra_words:
+          - bayad
+          - salamat
+      - type: translate
+        prompt_en: May I have a receipt?
+        answer_tl: Pahingi po ng resibo.
+        extra_words:
+          - barya
+          - sukli
+          - salamat
+      - audio: kulang_po_ng_bente
+        audio_text: Kulang po ng bente.
+        type: choice
+        prompt: The cashier says 'Kulang po ng bente.' You should...
+        answer: Add twenty pesos
+        distractors:
+          - Wait for change
+          - Take back twenty pesos
+          - Ask for a receipt
+      - type: translate
+        prompt_tl: Tama na po ang sukli, salamat.
+        answer_en: The change is correct, thank you.
+        extra_words:
+          - wrong
+          - short
+          - receipt
+      - audio: tatlumpu_t_lima
+        audio_text: Tatlumpu't lima.
+        type: choice
+        prompt: You pay 100 for something worth 65. What change should you get?
+        answer: Tatlumpu't lima
+        distractors:
+          - Dalawampu't lima
+          - Apatnapu't lima
+          - Limampu't lima
+      - type: match
+        pairs:
+          - tl: bayad
+            en: payment
+          - tl: sukli
+            en: change
+          - tl: barya
+            en: coins
+          - tl: resibo
+            en: receipt
+  - id: counting-21-100-1-review-05
+    title: The tens - Production
+    xp: 10
+    exercises:
+      - audio: siyamnapu
+        audio_text: Siyamnapu.
+        type: choice
+        prompt: Which is ninety?
+        answer: siyamnapu
+        distractors:
+          - walumpu
+          - pitumpu
+          - siyam na pu't isa
+      - type: translate
+        prompt_en: Eighty pesos, please.
+        answer_tl: Walumpung piso po.
+        extra_words:
+          - pitumpu
+          - salamat
+          - mahal
+      - type: translate
+        prompt_tl: Pitumpu ang bilang ng upuan.
+        answer_en: There are seventy seats.
+        extra_words:
+          - sixty
+          - tables
+          - empty
+      - type: match
+        pairs:
+          - tl: dalawampu
+            en: twenty
+          - tl: tatlumpu
+            en: thirty
+          - tl: apatnapu
+            en: forty
+          - tl: limampu
+            en: fifty
+      - audio: animnapu
+        audio_text: Animnapu.
+        type: choice
+        prompt: "'Animnapu' means..."
+        answer: Sixty
+        distractors:
+          - Sixteen
+          - Seventy
+          - Six hundred
+      - type: translate
+        prompt_tl: Tatlumpung minuto ang biyahe.
+        answer_en: The trip is thirty minutes.
+        extra_words:
+          - twenty
+          - hours
+          - long
+      - type: fill_blank
+        sentence: ___ na taon na ang tatay ko.
+        translation: My father is fifty years old.
+        answer: Limampu
+        options:
+          - Limampu
+          - Apatnapu
+          - Sampu
+      - audio: apatnapung_piso
+        type: listen
+        answer_tl: Apatnapung piso
+        extra_words:
+          - limampu
+          - mura
+  - id: counting-21-100-2-review-05
+    title: In between - Production
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Forty-three pesos.
+        answer_tl: Apatnapu't tatlong piso.
+        extra_words:
+          - limampu
+          - mura
+          - po
+      - type: translate
+        prompt_tl: Siyamnapu't siyam na lang po.
+        answer_en: Only ninety-nine, please.
+        accept:
+          - It's just ninety-nine
+        extra_words:
+          - hundred
+          - more
+          - change
+      - type: choice
+        prompt: What does the "'t" in "dalawampu't lima" stand for?
+        answer: at
+        distractors:
+          - ay
+          - ng
+          - na
+      - type: match
+        pairs:
+          - tl: dalawampu't isa
+            en: twenty-one
+          - tl: tatlumpu't lima
+            en: thirty-five
+          - tl: apatnapu't walo
+            en: forty-eight
+          - tl: limampu't dalawa
+            en: fifty-two
+      - type: translate
+        prompt_tl: Dalawampu't lima ang edad ko.
+        answer_en: I am twenty-five years old.
+        extra_words:
+          - thirty
+          - young
+          - birthday
+      - type: fill_blank
+        sentence: Tatlumpu't ___ ang estudyante namin.
+        translation: We have thirty-two students.
+        answer: dalawa
+        options:
+          - dalawa
+          - tatlo
+          - lima
+      - audio: dalawampu_t_lima
+        type: listen
+        answer_tl: Dalawampu't lima
+        extra_words:
+          - tatlumpu
+          - isa
+      - audio: animnapu_t_pito
+        audio_text: Animnapu't pito.
+        type: choice
+        prompt: How do you say sixty-seven?
+        answer: animnapu't pito
+        distractors:
+          - animnapu pito
+          - pitumpu't anim
+          - anim na pu pito
+  - id: counting-21-100-3-review-05
+    title: One hundred - Production
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Wala akong isang libo.
+        answer_en: I don't have a thousand.
+        extra_words:
+          - hundred
+          - change
+          - money
+      - type: match
+        pairs:
+          - tl: isang daan
+            en: one hundred
+          - tl: dalawang daan
+            en: two hundred
+          - tl: limang daan
+            en: five hundred
+          - tl: isang libo
+            en: one thousand
+      - audio: isang_daan
+        audio_text: Isang daan.
+        type: choice
+        prompt: "'Isang daan' means..."
+        answer: One hundred
+        distractors:
+          - One thousand
+          - One dozen
+          - Ten
+      - type: translate
+        prompt_tl: Isang daang piso ang bayad.
+        answer_en: The fare is one hundred pesos.
+        extra_words:
+          - fifty
+          - free
+          - ticket
+      - type: fill_blank
+        sentence: Limang ___ piso ang upa namin bawat linggo.
+        translation: Our rent is five hundred pesos a week.
+        answer: daang
+        options:
+          - daang
+          - libong
+          - kilong
+      - audio: isang_libong_piso
+        type: listen
+        answer_tl: Isang libong piso
+        extra_words:
+          - daan
+          - mahal
+      - type: choice
+        prompt: Which is bigger?
+        answer: isang libo
+        distractors:
+          - isang daan
+          - siyamnapu
+          - limampu
+      - type: translate
+        prompt_en: Two hundred pesos, please.
+        answer_tl: Dalawang daang piso po.
+        extra_words:
+          - libo
+          - salamat
+          - sukli
+  - id: counting-21-100-4-review-05
+    title: Spanish numbers - Production
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: bente
+            en: twenty
+          - tl: trenta
+            en: thirty
+          - tl: singkwenta
+            en: fifty
+          - tl: sien
+            en: one hundred
+      - audio: singkwenta_pesos
+        audio_text: Singkwenta pesos.
+        type: choice
+        prompt: A vendor says 'Singkwenta pesos.' That is...
+        answer: Fifty pesos
+        distractors:
+          - Fifteen pesos
+          - Sixty pesos
+          - Five pesos
+      - type: translate
+        prompt_tl: Bente pesos lang po ito.
+        answer_en: This is only twenty pesos.
+        extra_words:
+          - thirty
+          - expensive
+          - change
+      - type: fill_blank
+        sentence: ___ pesos po ang isang kilo.
+        translation: A kilo is one hundred pesos.
+        answer: Sien
+        options:
+          - Sien
+          - Bente
+          - Trenta
+      - audio: bente_singko
+        type: listen
+        answer_tl: Bente singko
+        extra_words:
+          - trenta
+          - pesos
+      - type: choice
+        prompt: Where are Spanish numbers most common?
+        answer: Prices, ages and clock time
+        distractors:
+          - Counting objects
+          - Formal writing
+          - School textbooks
+      - type: translate
+        prompt_en: Thirty pesos, please.
+        answer_tl: Trenta pesos po.
+        extra_words:
+          - bente
+          - salamat
+          - mura
+      - type: translate
+        prompt_tl: Kwarenta na po ang presyo ngayon.
+        answer_en: The price is forty now.
+        extra_words:
+          - fifty
+          - cheap
+          - before

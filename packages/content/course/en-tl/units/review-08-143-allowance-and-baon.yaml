@@ -1,0 +1,407 @@
+# Generated from 143-allowance-and-baon.yaml. Review pass 8 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: allowance-and-baon-review-08
+title: Allowance and baon - Review 8
+section: everyday
+description: "Review allowance and baon. Recommended interval: three months later."
+tip: Answer from memory before using choices or hints. This long-term retention pass changes the exercise
+  order between reviews.
+lessons:
+  - id: allowance-and-baon-2-review-08
+    title: How much allowance - Long-term retention
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: kada araw
+            en: per day
+          - tl: dagdag
+            en: extra
+          - tl: sobra
+            en: left over
+          - tl: kulang
+            en: short
+      - type: translate
+        prompt_tl: Ibinibigay ni Nanay ang baon tuwing umaga.
+        answer_en: Mom gives the allowance every morning.
+        extra_words:
+          - evening
+          - father
+          - week
+      - audio: kulang_ang_baon_ko
+        type: listen
+        answer_tl: Kulang ang baon ko
+        extra_words:
+          - sobra
+          - pera
+      - audio: may_natira_akong_baon
+        audio_text: May natira akong baon.
+        type: choice
+        prompt: How do you say you saved part of your allowance?
+        answer: May natira akong baon
+        distractors:
+          - Naubos ko ang baon ko
+          - Wala akong baon
+          - Hiniram ko ang baon ko
+      - type: fill_blank
+        sentence: Puwede po bang humingi ng ___ na baon?
+        translation: May I ask for extra allowance?
+        answer: dagdag
+        options:
+          - dagdag
+          - bawas
+          - huling
+      - type: translate
+        prompt_tl: Kulang ang baon ko para sa pamasahe.
+        answer_en: My allowance isn't enough for the fare.
+        extra_words:
+          - extra
+          - food
+          - month
+      - type: translate
+        prompt_en: My allowance is two hundred a day.
+        answer_tl: Dalawang daan ang baon ko kada araw.
+        extra_words:
+          - linggo
+          - kulang
+          - wala
+      - audio: magkano_ang_baon_mo_kada_araw
+        audio_text: Magkano ang baon mo kada araw?
+        type: choice
+        prompt: "'Magkano ang baon mo kada araw?' asks..."
+        answer: How much allowance you get per day
+        distractors:
+          - What you ate today
+          - Where you buy lunch
+          - Who gives you money
+  - id: allowance-and-baon-3-review-08
+    title: Packing food - Long-term retention
+    xp: 10
+    exercises:
+      - audio: anong_baon_mo
+        audio_text: Anong baon mo?
+        type: choice
+        prompt: "'Anong baon mo?' asks..."
+        answer: What food did you bring
+        distractors:
+          - Who packed your food
+          - Where did you eat
+          - How much money do you have
+      - type: match
+        pairs:
+          - tl: kanin
+            en: rice
+          - tl: itlog
+            en: egg
+          - tl: tinapay
+            en: bread
+          - tl: prutas
+            en: fruit
+      - type: translate
+        prompt_tl: Mas mura kung magbabaon ka kaysa bumili.
+        answer_en: It's cheaper to bring food than to buy.
+        extra_words:
+          - harder
+          - school
+          - water
+      - audio: nagbaon_ako_ng_kanin
+        type: listen
+        answer_tl: Nagbaon ako ng kanin
+        extra_words:
+          - tinapay
+          - ulam
+      - audio: mainit_pa_ang_baon
+        audio_text: Mainit pa ang baon.
+        type: choice
+        prompt: How do you say the food is still warm?
+        answer: Mainit pa ang baon
+        distractors:
+          - Malamig na ang baon
+          - Wala nang baon
+          - Mahal ang baon
+      - type: fill_blank
+        sentence: Magdala ka rin ng ___ na tubig.
+        translation: Bring a bottle of water too.
+        answer: bote
+        options:
+          - bote
+          - baso
+          - plato
+      - type: translate
+        prompt_en: I packed bread and a banana.
+        answer_tl: Nagbaon ako ng tinapay at saging.
+        extra_words:
+          - kanin
+          - tubig
+          - mansanas
+      - type: translate
+        prompt_tl: Adobo ang baon ko ngayon.
+        answer_en: I brought adobo today.
+        extra_words:
+          - bought
+          - bread
+          - tomorrow
+  - id: allowance-and-baon-4-review-08
+    title: Spending the allowance - Long-term retention
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_tl: Ibinukod ko ang pamasahe sa meryenda.
+        answer_en: I keep fare money separate from snack money.
+        extra_words:
+          - together
+          - school
+          - food
+      - audio: naubos_ko_agad_ang_baon_ko
+        audio_text: Naubos ko agad ang baon ko.
+        type: choice
+        prompt: "'Naubos ko agad ang baon ko' means..."
+        answer: I used up my allowance right away
+        distractors:
+          - I saved all my allowance
+          - I got extra allowance
+          - I lost my wallet
+      - type: match
+        pairs:
+          - tl: pamasahe
+            en: fare
+          - tl: meryenda
+            en: snack
+          - tl: tirahin
+            en: to leave some
+          - tl: ubusin
+            en: to use up
+      - type: translate
+        prompt_tl: Ipon ko ang natira sa baon kada araw.
+        answer_en: I save whatever is left from my allowance each day.
+        extra_words:
+          - spend
+          - week
+          - buy
+      - audio: tirahan_mo_ang_pamasahe
+        type: listen
+        answer_tl: Tirahan mo ang pamasahe
+        extra_words:
+          - ubusin
+          - meryenda
+      - type: choice
+        prompt: How do you say you walk to save fare?
+        answer: Naglalakad ako para makatipid sa pamasahe
+        distractors:
+          - Nagta-taxi ako para makatipid sa pamasahe
+          - Hindi ako pumapasok para makatipid
+          - Bumibili ako ng meryenda para makatipid
+      - type: fill_blank
+        sentence: ___ mo ang pamasahe pauwi.
+        translation: Leave enough for the fare home.
+        answer: Tirahan
+        options:
+          - Tirahan
+          - Ubusin
+          - Bilhin
+      - type: translate
+        prompt_en: I only spent fifty pesos today.
+        answer_tl: Limampung piso lang ang nagastos ko ngayon.
+        extra_words:
+          - daan
+          - bukas
+          - wala
+  - id: allowance-and-baon-5-review-08
+    title: Asking and giving - Long-term retention
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_en: I'll give it to you tomorrow morning.
+        answer_tl: Ibibigay ko sa iyo bukas ng umaga.
+        extra_words:
+          - ngayon
+          - gabi
+          - wala
+      - type: translate
+        prompt_tl: Nanay, pahingi po ng baon para bukas.
+        answer_en: Mom, may I have my allowance for tomorrow.
+        extra_words:
+          - today
+          - father
+          - money
+      - type: match
+        pairs:
+          - tl: humingi
+            en: to ask for
+          - tl: magbigay
+            en: to give
+          - tl: tanggapin
+            en: to receive
+          - tl: ipangako
+            en: to promise
+      - audio: pahingi_po_ng_baon
+        audio_text: Pahingi po ng baon.
+        type: choice
+        prompt: "'Pahingi po ng baon' is said by..."
+        answer: A child asking a parent for allowance
+        distractors:
+          - A vendor selling food
+          - A teacher checking attendance
+          - A driver asking for fare
+      - type: translate
+        prompt_tl: Huwag kang mahihiyang humingi kung kulang talaga.
+        answer_en: Don't be shy about asking if it's really not enough.
+        extra_words:
+          - always
+          - buy
+          - tomorrow
+      - audio: salamat_po_sa_baon
+        type: listen
+        answer_tl: Salamat po sa baon
+        extra_words:
+          - pahingi
+          - bukas
+      - type: choice
+        prompt: How does a parent say the allowance is only enough for fare?
+        answer: Pamasahe lang ang kasya diyan
+        distractors:
+          - Sobra pa iyan para sa lahat
+          - Bumili ka na ng kahit ano
+          - Wala kang pasok bukas
+      - type: fill_blank
+        sentence: Salamat po sa ___.
+        translation: Thank you for the allowance.
+        answer: baon
+        options:
+          - baon
+          - pila
+          - resibo
+  - id: allowance-and-baon-6-review-08
+    title: Talking about your day's money - Long-term retention
+    xp: 15
+    exercises:
+      - type: match
+        pairs:
+          - tl: eskuwela
+            en: school
+          - tl: trabaho
+            en: work
+          - tl: kaklase
+            en: classmate
+          - tl: katrabaho
+            en: workmate
+      - type: fill_blank
+        sentence: May ___ pa ako para sa meryenda mamaya.
+        translation: I still have money left for a snack later.
+        answer: natira
+        options:
+          - natira
+          - nawala
+          - naubos
+      - type: translate
+        prompt_en: I always bring my own food to work.
+        answer_tl: Palagi akong nagbabaon sa trabaho.
+        extra_words:
+          - bumibili
+          - eskuwela
+          - minsan
+      - audio: tara_share_tayo_ng_baon
+        audio_text: Tara, share tayo ng baon.
+        type: choice
+        prompt: A classmate says "Tara, share tayo ng baon." He is...
+        answer: Offering to share food with you
+        distractors:
+          - Asking to borrow money
+          - Telling you he's leaving
+          - Saying he is not hungry
+      - type: translate
+        prompt_tl: Sapat ba ang baon mo ngayong araw?
+        answer_en: Was your allowance enough today?
+        extra_words:
+          - tomorrow
+          - buy
+          - food
+      - type: translate
+        prompt_tl: Malaki ang naipon ko nang magsimula akong magbaon.
+        answer_en: I saved a lot once I started bringing my own food.
+        extra_words:
+          - spent
+          - school
+          - expensive
+      - type: choice
+        prompt: How do you say bringing baon became your habit?
+        answer: Naging ugali ko na ang magbaon
+        distractors:
+          - Hindi ko na ugali ang magbaon
+          - Bumibili ako palagi sa labas
+          - Wala akong baon kahit kailan
+      - audio: sapat_ang_baon_ko_ngayon
+        type: listen
+        answer_tl: Sapat ang baon ko ngayon
+        extra_words:
+          - kulang
+          - bukas
+  - id: allowance-and-baon-1-review-08
+    title: Baon words - Long-term retention
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Don't forget your packed lunch.
+        answer_tl: Huwag mong kalimutan ang baon mo.
+        extra_words:
+          - bag
+          - bumili
+          - gabi
+      - audio: wala_akong_baon_ngayon
+        audio_text: Wala akong baon ngayon.
+        type: choice
+        prompt: "'Wala akong baon ngayon' means..."
+        answer: I have no allowance today
+        distractors:
+          - I have extra today
+          - I ate already
+          - I forgot my bag
+      - audio: may_baon_ka_ba
+        type: listen
+        answer_tl: May baon ka ba
+        extra_words:
+          - wala
+          - pera
+      - type: fill_blank
+        sentence: Ilagay mo sa ___ ang ulam.
+        translation: Put the dish in the container.
+        answer: lalagyan
+        options:
+          - lalagyan
+          - bag
+          - mesa
+      - type: translate
+        prompt_tl: Nagbabaon ako ng kanin at ulam.
+        answer_en: I bring rice and a main dish.
+        extra_words:
+          - buy
+          - water
+          - school
+      - audio: magbaon
+        audio_text: Magbaon.
+        type: choice
+        prompt: "'Magbaon' means..."
+        answer: To bring food or money along
+        distractors:
+          - To buy food outside
+          - To skip a meal
+          - To share food
+      - audio: baon
+        audio_text: Baon.
+        type: choice
+        prompt: "'Baon' can mean..."
+        answer: Packed food or daily allowance
+        distractors:
+          - A debt
+          - A receipt
+          - A school bag
+      - type: match
+        pairs:
+          - tl: baon
+            en: packed food or allowance
+          - tl: allowance
+            en: allowance
+          - tl: lalagyan
+            en: container
+          - tl: ulam
+            en: main dish

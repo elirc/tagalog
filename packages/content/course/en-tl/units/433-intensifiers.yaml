@@ -1,0 +1,278 @@
+id: intensifiers
+title: Intensifiers
+section: grammar-core
+description: Strengthen or soften an adjective with napaka-, sobrang, medyo, and the ang- exclamation.
+tip: >-
+  "Napaka-" attaches to an adjective root to mean "very": "Napakaganda ng
+  tanawin." In everyday speech people say "sobrang ganda" just as often, and
+  "Ang ganda!" is the short exclamation. To soften, use "medyo" — "Medyo mainit
+  ngayon." Note that "napaka-" and "ang" sentences mark the thing with "ng",
+  not "ang": "Napakainit ng panahon."
+lessons:
+  - id: intensifiers-1
+    title: Napaka- for very
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: napakaganda, en: very beautiful }
+          - { tl: napakainit, en: very hot }
+          - { tl: napakalayo, en: very far }
+          - { tl: napakabait, en: very kind }
+      - type: choice
+        prompt: "'Napakaganda ng bahay' — why 'ng' and not 'ang'?"
+        answer: Napaka- sentences mark the thing with ng
+        distractors: [Because bahay is plural, Because it is past, Because it is a question]
+      - type: translate
+        prompt_tl: Napakainit ng panahon ngayon.
+        answer_en: The weather is very hot today.
+        extra_words: [cold, tomorrow, rainy]
+        audio: napakainit_ng_panahon_ngayon
+        grading: { ng_nang: true }
+      - type: fill_blank
+        sentence: "___ layo ng bahay nila."
+        translation: "Their house is very far."
+        answer: Napaka
+        options: [Napaka, Mas, Pinaka]
+      - type: translate
+        prompt_en: Your dog is very kind.
+        answer_tl: Napakabait ng aso mo.
+        extra_words: [ang, pusa, mas]
+        grading: { ng_nang: true }
+      - type: listen
+        audio: napakainit_ng_panahon_ngayon
+        answer_tl: Napakainit ng panahon ngayon
+        extra_words: [malamig, bukas]
+      - type: choice
+        prompt: "Which is correctly formed?"
+        answer: napakasarap
+        distractors: ["napaka masarap", "napakamasarap", "napakang sarap"]
+        hint: Napaka- goes on the root, so the ma- of masarap drops.
+      - type: fill_blank
+        sentence: "Napakabilis ___ oras."
+        translation: "Time goes so fast."
+        answer: ng
+        options: [ng, ang, sa]
+        grading: { ng_nang: true }
+  - id: intensifiers-2
+    title: Sobrang and grabe
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Sobrang init ngayon' is..."
+        answer: The everyday spoken equivalent of "napakainit"
+        distractors: [More formal than napakainit, A question, A comparison]
+      - type: match
+        pairs:
+          - { tl: sobrang init, en: really hot }
+          - { tl: sobrang sarap, en: really tasty }
+          - { tl: sobrang layo, en: really far }
+          - { tl: sobrang bagal, en: really slow }
+      - type: translate
+        prompt_tl: Sobrang bagal ng internet dito.
+        answer_en: The internet here is really slow.
+        extra_words: [fast, house, expensive]
+        audio: sobrang_bagal_ng_internet_dito
+        grading: { ng_nang: true }
+      - type: fill_blank
+        sentence: "___ sarap ng luto mo."
+        translation: "Your cooking is so good."
+        answer: Sobrang
+        options: [Sobrang, Medyo, Hindi]
+      - type: translate
+        prompt_en: The traffic is really bad today.
+        answer_tl: Sobrang bigat ng trapiko ngayon.
+        accept: ["Grabe ang trapiko ngayon"]
+        extra_words: [magaan, bukas, bahay]
+        grading: { ng_nang: true }
+      - type: listen
+        audio: sobrang_bagal_ng_internet_dito
+        answer_tl: Sobrang bagal ng internet dito
+        extra_words: [mabilis, bahay]
+        grading: { ng_nang: true }
+      - type: choice
+        prompt: "'Grabe!' on its own is closest to..."
+        answer: Wow / that's intense
+        distractors: [Please, Thank you, See you]
+        audio: grabe
+        audio_text: Grabe!
+      - type: fill_blank
+        sentence: "Sobrang ___ ng pila sa bangko."
+        translation: "The line at the bank is really long."
+        answer: haba
+        options: [haba, ikli, init]
+  - id: intensifiers-3
+    title: The ang exclamation
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Ang ganda ng damit mo!' means..."
+        answer: Your dress is so pretty
+        distractors: [Where is your dress, Is your dress pretty, The dress is mine]
+        audio: ang_ganda_ng_damit_mo
+        audio_text: Ang ganda ng damit mo!
+      - type: match
+        pairs:
+          - { tl: Ang ganda!, en: So pretty! }
+          - { tl: Ang sarap!, en: So tasty! }
+          - { tl: Ang init!, en: So hot! }
+          - { tl: Ang bilis!, en: So fast! }
+      - type: translate
+        prompt_tl: Ang lamig ng tubig.
+        answer_en: The water is so cold.
+        extra_words: [hot, sweet, house]
+        audio: ang_lamig_ng_tubig
+        grading: { ng_nang: true }
+      - type: fill_blank
+        sentence: "___ tagal mo!"
+        translation: "You took so long!"
+        answer: Ang
+        options: [Ang, Ng, Sa]
+        grading: { ng_nang: true }
+      - type: translate
+        prompt_en: Your house is so big.
+        answer_tl: Ang laki ng bahay mo.
+        extra_words: [maliit, kotse, mas]
+        grading: { ng_nang: true }
+      - type: listen
+        audio: ang_lamig_ng_tubig
+        answer_tl: Ang lamig ng tubig
+        extra_words: [mainit, kape]
+      - type: choice
+        prompt: "In the exclamation, the adjective appears as..."
+        answer: The bare root, without ma-
+        distractors: [With ma-, With pinaka-, With mas]
+        hint: "Maganda becomes 'Ang ganda!'"
+      - type: fill_blank
+        sentence: "Ang ___ ng anak mo!"
+        translation: "Your child is so smart!"
+        answer: talino
+        options: [talino, matalino, pinakatalino]
+  - id: intensifiers-4
+    title: Softening with medyo
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: medyo mainit, en: a bit hot }
+          - { tl: medyo pagod, en: a bit tired }
+          - { tl: medyo mahal, en: a bit expensive }
+          - { tl: medyo malayo, en: a bit far }
+      - type: choice
+        prompt: "'Medyo' does what to the adjective?"
+        answer: Softens it to "somewhat"
+        distractors: [Strengthens it, Negates it, Makes it a superlative]
+      - type: translate
+        prompt_tl: Medyo pagod ako ngayon.
+        answer_en: I am a bit tired today.
+        extra_words: [happy, tomorrow, hungry]
+        audio: medyo_pagod_ako_ngayon
+      - type: fill_blank
+        sentence: "___ malayo ang bahay ko sa opisina."
+        translation: "My house is a bit far from the office."
+        answer: Medyo
+        options: [Medyo, Sobrang, Napaka]
+      - type: translate
+        prompt_en: The soup is a bit salty.
+        answer_tl: Medyo maalat ang sabaw.
+        extra_words: [matamis, bahay, sobrang]
+      - type: listen
+        audio: medyo_pagod_ako_ngayon
+        answer_tl: Medyo pagod ako ngayon
+        extra_words: [masaya, gutom]
+      - type: choice
+        prompt: "Notice: 'Medyo mainit' keeps 'ang' for the thing. Which is right?"
+        answer: Medyo mainit ang kape.
+        distractors: ["Medyo mainit ng kape.", "Medyo ang mainit kape.", "Kape medyo ang mainit."]
+        hint: Only napaka- and the "ang" exclamation flip the marker to "ng".
+      - type: fill_blank
+        sentence: "Medyo ___ pa ang pagkain, hintayin natin."
+        translation: "The food is still a bit hot, let us wait."
+        answer: mainit
+        options: [mainit, malamig, mura]
+  - id: intensifiers-5
+    title: Mixed practice
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: napakainit, en: very hot }
+          - { tl: medyo mainit, en: a bit hot }
+          - { tl: sobrang init, en: really hot }
+          - { tl: hindi masyadong mainit, en: not that hot }
+      - type: choice
+        prompt: "'Hindi masyadong mahal' means..."
+        answer: Not that expensive
+        distractors: [Very expensive, The cheapest, Expensive than before]
+      - type: translate
+        prompt_tl: Hindi masyadong malayo ang palengke.
+        answer_en: The market is not that far.
+        extra_words: [near, house, expensive]
+        audio: hindi_masyadong_malayo_ang_palengke
+      - type: fill_blank
+        sentence: "___ ang trapiko kaya na-late ako."
+        translation: "The traffic was terrible so I was late."
+        answer: Grabe
+        options: [Grabe, Medyo, Hindi]
+      - type: translate
+        prompt_en: This coffee is a bit bitter but very good.
+        answer_tl: Medyo mapait ang kape na ito pero sobrang sarap.
+        extra_words: [matamis, bahay, bukas]
+      - type: listen
+        audio: hindi_masyadong_malayo_ang_palengke
+        answer_tl: Hindi masyadong malayo ang palengke
+        extra_words: [malapit, bahay]
+      - type: choice
+        prompt: "Which pair is closest in strength?"
+        answer: napakaganda and sobrang ganda
+        distractors: ["napakaganda and medyo maganda", "medyo maganda and ang ganda", "hindi maganda and ang ganda"]
+      - type: fill_blank
+        sentence: "Napakasarap ___ ulam na ito."
+        translation: "This dish is very tasty."
+        answer: ng
+        options: [ng, ang, sa]
+        grading: { ng_nang: true }
+  - id: intensifiers-6
+    title: Reacting like a local
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "A friend shows you a photo of a sunset. What is the natural reaction?"
+        answer: Ang ganda naman!
+        distractors: ["Napaka ang ganda!", "Medyo ganda naman!", "Ganda pinaka!"]
+        audio: ang_ganda_naman
+        audio_text: Ang ganda naman!
+      - type: translate
+        prompt_en: The food was very good, thank you.
+        answer_tl: Sobrang sarap ng pagkain, salamat.
+        extra_words: [medyo, bahay, bukas]
+        grading: { ng_nang: true }
+      - type: match
+        pairs:
+          - { tl: Ang galing mo!, en: You are so good at this! }
+          - { tl: Ang cute naman!, en: How cute! }
+          - { tl: Grabe ang init!, en: It is unbelievably hot! }
+          - { tl: Medyo okay lang., en: It is just okay. }
+      - type: translate
+        prompt_tl: Ang galing mo naman magluto.
+        answer_en: You are such a good cook.
+        extra_words: [singer, tomorrow, tired]
+        audio: ang_galing_mo_naman_magluto
+      - type: fill_blank
+        sentence: "Ang sarap ___ ng ulam mo!"
+        translation: "Your dish is really tasty!"
+        answer: naman
+        options: [naman, kaysa, wala]
+      - type: listen
+        audio: ang_galing_mo_naman_magluto
+        answer_tl: Ang galing mo naman magluto
+        extra_words: [kumanta, bukas]
+      - type: choice
+        prompt: "Someone answers 'Medyo lang.' after you praise them. They are..."
+        answer: Being modest
+        distractors: [Refusing, Agreeing strongly, Asking a question]
+      - type: fill_blank
+        sentence: "Napaka___ mo naman, salamat sa tulong."
+        translation: "You are so kind, thank you for the help."
+        answer: bait
+        options: [bait, mabait, pinakabait]

@@ -1,0 +1,287 @@
+id: pets-care
+title: Caring for pets
+section: everyday
+description: Talk about feeding, bathing, and looking after a pet, and describe its habits.
+tip: >-
+  "Alaga" is a pet, and "mag-alaga" is to look after something. Everyday care
+  verbs take the mag- pattern in the completed and imperfective aspects:
+  "Nagpapakain ako ng aso tuwing umaga." = I feed the dog every morning. Use
+  "ng" for the thing acted on and "tuwing" for a repeated time.
+lessons:
+  - id: pets-care-1
+    title: Words for pet care
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: alaga, en: pet }
+          - { tl: pagkain, en: food }
+          - { tl: tubig, en: water }
+          - { tl: mangkok, en: bowl }
+      - type: choice
+        prompt: "'Mag-alaga' means..."
+        answer: To look after
+        distractors: [To sell, To lose, To chase]
+        audio: mag_alaga
+        audio_text: Mag-alaga.
+      - type: choice
+        prompt: "'Mangkok' means..."
+        answer: Bowl
+        distractors: [Leash, Cage, Brush]
+        audio: mangkok
+        audio_text: Mangkok.
+      - type: translate
+        prompt_tl: Nasaan ang pagkain ng aso?
+        answer_en: Where is the dog's food?
+        extra_words: [water, cat, bowl]
+      - type: fill_blank
+        sentence: "Lagyan mo ng ___ ang mangkok."
+        translation: "Put water in the bowl."
+        answer: tubig
+        options: [tubig, buhok, pusa]
+      - type: listen
+        audio: may_alaga_akong_pusa
+        answer_tl: May alaga akong pusa
+        extra_words: [aso, wala]
+      - type: choice
+        prompt: "'Tali' means..."
+        answer: Leash
+        distractors: [Bowl, Cage, Collar]
+        audio: tali
+        audio_text: Tali.
+      - type: translate
+        prompt_en: The cat's bowl is empty.
+        answer_tl: Walang laman ang mangkok ng pusa.
+        extra_words: [aso, puno, tubig]
+  - id: pets-care-2
+    title: Feeding
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: magpakain, en: to feed }
+          - { tl: gutom, en: hungry }
+          - { tl: uhaw, en: thirsty }
+          - { tl: umaga, en: morning }
+      - type: choice
+        prompt: "'Gutom na ang aso' means..."
+        answer: The dog is hungry now
+        distractors: [The dog is full now, The dog is asleep, The dog ran away]
+        audio: gutom_na_ang_aso
+        audio_text: Gutom na ang aso.
+      - type: translate
+        prompt_tl: Nagpapakain ako ng pusa tuwing umaga.
+        answer_en: I feed the cat every morning.
+        extra_words: [evening, dog, wash]
+      - type: translate
+        prompt_en: Did you feed the dog?
+        answer_tl: Napakain mo na ba ang aso?
+        extra_words: [pusa, bukas, ibon]
+        hint: '"Na ba" asks whether something is already done.'
+      - type: fill_blank
+        sentence: "___ na ang pusa, bigyan mo ng tubig."
+        translation: "The cat is thirsty now, give it water."
+        answer: Uhaw
+        options: [Uhaw, Gutom, Pagod]
+      - type: choice
+        prompt: How do you say the pet eats twice a day?
+        answer: Dalawang beses kumakain ang alaga
+        distractors:
+          [
+            Dalawang beses natutulog ang alaga,
+            Isang beses kumakain ang alaga,
+            Kumakain ang alaga sa gabi,
+          ]
+      - type: listen
+        audio: gutom_na_siya
+        answer_tl: Gutom na siya
+        extra_words: [uhaw, pagod]
+      - type: translate
+        prompt_tl: Huwag mong pakainin ng tsokolate ang aso.
+        answer_en: Don't feed the dog chocolate.
+        accept: ["Do not feed chocolate to the dog"]
+        extra_words: [water, cat, bathe]
+  - id: pets-care-3
+    title: Bathing and grooming
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: maligo, en: to bathe }
+          - { tl: sabon, en: soap }
+          - { tl: sipilyo, en: brush }
+          - { tl: kuko, en: nail }
+      - type: choice
+        prompt: "'Paliguan' means..."
+        answer: To bathe something
+        distractors: [To feed it, To walk it, To brush it]
+        audio: paliguan
+        audio_text: Paliguan.
+      - type: translate
+        prompt_en: I bathe the dog every Sunday.
+        answer_tl: Pinapaliguan ko ang aso tuwing Linggo.
+        extra_words: [pusa, Sabado, kinakain]
+      - type: translate
+        prompt_tl: Mabaho na ang aso namin.
+        answer_en: Our dog smells bad now.
+        accept: ["Our dog is smelly now"]
+        extra_words: [clean, cat, small]
+      - type: fill_blank
+        sentence: "Gamitin mo ang ___ para sa balahibo."
+        translation: "Use the brush for the fur."
+        answer: sipilyo
+        options: [sipilyo, sabon, tubig]
+      - type: choice
+        prompt: "'Balahibo' means..."
+        answer: Fur
+        distractors: [Tail, Paw, Ear]
+        audio: balahibo
+        audio_text: Balahibo.
+      - type: listen
+        audio: paliguan_natin_ang_aso
+        answer_tl: Paliguan natin ang aso
+        extra_words: [pakainin, bukas]
+      - type: translate
+        prompt_tl: Ayaw maligo ng pusa.
+        answer_en: The cat doesn't want to take a bath.
+        extra_words: [dog, eat, sleep]
+  - id: pets-care-4
+    title: Walks and play
+    xp: 15
+    exercises:
+      - type: match
+        pairs:
+          - { tl: maglakad, en: to walk }
+          - { tl: maglaro, en: to play }
+          - { tl: bola, en: ball }
+          - { tl: parke, en: park }
+      - type: choice
+        prompt: "'Ilalabas ko ang aso' means..."
+        answer: I'll take the dog out
+        distractors: [I'll bathe the dog, I'll sell the dog, I'll feed the dog]
+        audio: ilalabas_ko_ang_aso
+        audio_text: Ilalabas ko ang aso.
+      - type: translate
+        prompt_en: Let's walk the dog in the park.
+        answer_tl: Ilakad natin ang aso sa parke.
+        extra_words: [pusa, bahay, kanin]
+      - type: fill_blank
+        sentence: "Naglalaro ang pusa sa ___."
+        translation: "The cat is playing with the ball."
+        answer: bola
+        options: [bola, tali, mangkok]
+      - type: translate
+        prompt_tl: Tuwang-tuwa ang aso kapag umuuwi ako.
+        answer_en: The dog is very happy when I come home.
+        extra_words: [sad, cat, leave]
+      - type: choice
+        prompt: How do you tell a dog to sit?
+        answer: Upo
+        distractors: [Takbo, Kain, Tulog]
+        audio: upo
+        audio_text: Upo.
+      - type: listen
+        audio: naglalaro_ang_aso_sa_labas
+        answer_tl: Naglalaro ang aso sa labas
+        extra_words: [natutulog, bahay]
+      - type: translate
+        prompt_tl: Itali mo muna siya bago tayo umalis.
+        answer_en: Put the leash on him first before we go.
+        accept: ["Tie him up first before we leave"]
+        extra_words: [feed, later, bowl]
+  - id: pets-care-5
+    title: A pet's day
+    xp: 15
+    exercises:
+      - type: choice
+        prompt: "'Natutulog sa paanan ko ang pusa' means..."
+        answer: The cat sleeps at my feet
+        distractors:
+          [The cat sleeps on the roof, The cat eats beside me, The cat waits by the door]
+        audio: natutulog_sa_paanan_ko_ang_pusa
+        audio_text: Natutulog sa paanan ko ang pusa.
+      - type: match
+        pairs:
+          - { tl: tumatahol, en: barking }
+          - { tl: ngumingiyaw, en: meowing }
+          - { tl: natutulog, en: sleeping }
+          - { tl: kumakain, en: eating }
+      - type: translate
+        prompt_tl: Tumatahol ang aso kapag may bisita.
+        answer_en: The dog barks when there's a visitor.
+        extra_words: [cat, sleeps, food]
+      - type: translate
+        prompt_en: The cat meows when it's hungry.
+        answer_tl: Ngumingiyaw ang pusa kapag gutom.
+        extra_words: [aso, tumatahol, busog]
+      - type: fill_blank
+        sentence: "Buong araw ___ ang alaga namin."
+        translation: "Our pet sleeps the whole day."
+        answer: natutulog
+        options: [natutulog, tumatakbo, kumakanta]
+      - type: choice
+        prompt: How do you say the dog follows me everywhere?
+        answer: Sumusunod sa akin ang aso kahit saan
+        distractors:
+          [
+            Tumatakbo palayo sa akin ang aso,
+            Natutulog ang aso sa labas,
+            Ayaw sa akin ng aso,
+          ]
+      - type: listen
+        audio: ngumingiyaw_ang_pusa
+        answer_tl: Ngumingiyaw ang pusa
+        extra_words: [tumatahol, aso]
+      - type: translate
+        prompt_tl: Mabait na alaga siya.
+        answer_en: He is a well-behaved pet.
+        accept: ["She is a well-behaved pet"]
+        extra_words: [noisy, dog, big]
+  - id: pets-care-6
+    title: Talking about your pet
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_tl: Ilang taon na ang aso mo?
+        answer_en: How old is your dog?
+        extra_words: [where, cat, name]
+      - type: choice
+        prompt: Someone asks "Ano ang pangalan ng alaga mo?" What are they asking?
+        answer: What is your pet's name?
+        distractors:
+          [How old is your pet?, Where is your pet?, What does your pet eat?]
+        audio: ano_ang_pangalan_ng_alaga_mo
+        audio_text: Ano ang pangalan ng alaga mo?
+      - type: translate
+        prompt_en: My dog is three years old.
+        answer_tl: Tatlong taon na ang aso ko.
+        extra_words: [pusa, lima, buwan]
+      - type: fill_blank
+        sentence: "___ ko na siya mula noong tuta pa."
+        translation: "I've looked after him since he was a puppy."
+        answer: Inaalagaan
+        options: [Inaalagaan, Binebenta, Hinahanap]
+      - type: match
+        pairs:
+          - { tl: tuta, en: puppy }
+          - { tl: kuting, en: kitten }
+          - { tl: matanda, en: old }
+          - { tl: pangalan, en: name }
+      - type: listen
+        audio: mabait_ang_aso_ko
+        answer_tl: Mabait ang aso ko
+        extra_words: [pusa, malaki]
+      - type: choice
+        prompt: How do you say you've had your cat for two years?
+        answer: Dalawang taon ko nang alaga ang pusa
+        distractors:
+          [
+            Dalawang araw ko nang alaga ang pusa,
+            Bibili ako ng pusa sa loob ng dalawang taon,
+            Wala akong alagang pusa,
+          ]
+      - type: translate
+        prompt_tl: Parang kapamilya na ang alaga namin.
+        answer_en: Our pet feels like family now.
+        accept: ["Our pet is like family already"]
+        extra_words: [stranger, small, food]

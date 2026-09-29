@@ -1,0 +1,407 @@
+# Generated from 216-bus-terminal.yaml. Review pass 7 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: bus-terminal-review-07
+title: At the bus terminal - Review 7
+section: out-and-about
+description: "Review at the bus terminal. Recommended interval: six weeks later."
+tip: Answer from memory before using choices or hints. This interleaved practice pass changes the exercise
+  order between reviews.
+lessons:
+  - id: bus-terminal-6-review-07
+    title: Finding your bus - Interleaved practice
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Bay tres po, alas-tres ang alis.
+        answer_en: Bay three, the departure is at three.
+        extra_words:
+          - two
+          - arrival
+          - ticket
+      - audio: sa_dulo_po_bay_tres
+        type: listen
+        answer_tl: Sa dulo po bay tres
+        extra_words:
+          - pilahan
+          - sakayan
+      - type: choice
+        prompt: You confirm before boarding. You ask...
+        answer: Ito po ba ang papuntang Vigan?
+        distractors:
+          - Nawawala po ang bag ko.
+          - Naubusan na po ba?
+          - Matagal pa po ba ang pila?
+      - type: translate
+        prompt_en: Thank you, I found it.
+        answer_tl: Salamat po, nakita ko na.
+        extra_words:
+          - nawawala
+          - bus
+          - pila
+      - type: match
+        pairs:
+          - tl: Saan po ang Vigan?
+            en: Where is the Vigan bus?
+          - tl: Sa dulo po, bay tres.
+            en: At the end, bay three.
+          - tl: Anong oras aalis?
+            en: What time does it leave?
+          - tl: Salamat po.
+            en: Thank you.
+      - audio: sa_dulo_po_bay_tres
+        audio_text: Sa dulo po, bay tres.
+        type: choice
+        prompt: A guard answers 'Sa dulo po, bay tres.' You should...
+        answer: Walk to the end, bay three
+        distractors:
+          - Buy a ticket at window three
+          - Wait three hours
+          - Take seat three
+      - type: translate
+        prompt_en: Excuse me, where is the bus to Vigan?
+        answer_tl: Excuse po, saan ang bus papuntang Vigan?
+        extra_words:
+          - Baguio
+          - sakayan
+          - tiket
+      - type: fill_blank
+        sentence: Sa ___ po ba ako pipila?
+        translation: Is this where I line up?
+        answer: pilahan
+        options:
+          - pilahan
+          - babaan
+          - hintayan
+  - id: bus-terminal-5-review-07
+    title: Terminal problems - Interleaved practice
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Anong oras ang ___ na alis?
+        translation: What time is the next departure?
+        answer: sunod
+        options:
+          - sunod
+          - huli
+          - una
+      - type: translate
+        prompt_tl: Nagpalit kami ng bus sa Tarlac.
+        answer_en: We changed buses in Tarlac.
+        extra_words:
+          - waited
+          - arrived
+          - ticket
+      - audio: naubusan_na_po_ng_tiket
+        type: listen
+        answer_tl: Naubusan na po ng tiket
+        extra_words:
+          - marami
+          - bakante
+      - type: choice
+        prompt: You missed your bus. You ask...
+        answer: Pwede po bang gamitin ang tiket ko sa sunod?
+        distractors:
+          - Nawawala po ang bag ko.
+          - Matagal pa po ba?
+          - Saan po ang babaan?
+      - type: translate
+        prompt_en: I will take the next bus instead.
+        answer_tl: Sa susunod na bus na lang po ako.
+        extra_words:
+          - una
+          - naiwan
+          - tiket
+      - type: match
+        pairs:
+          - tl: naubusan
+            en: ran out
+          - tl: sunod na alis
+            en: next departure
+          - tl: nagpalit ng bus
+            en: changed buses
+          - tl: naiwan ng bus
+            en: left behind by the bus
+      - audio: naiwan_ako_ng_bus
+        audio_text: Naiwan ako ng bus.
+        type: choice
+        prompt: "'Naiwan ako ng bus' means..."
+        answer: The bus left without me
+        distractors:
+          - I left my bag on the bus
+          - I got off the bus early
+          - I missed my stop
+      - type: translate
+        prompt_en: The tickets ran out.
+        answer_tl: Naubusan na po ng tiket.
+        extra_words:
+          - marami
+          - bus
+          - bukas
+  - id: bus-terminal-4-review-07
+    title: Bags and belongings - Interleaved practice
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Ilagay mo ang maleta sa ilalim ng bus.
+        answer_en: Put the suitcase under the bus.
+        extra_words:
+          - inside
+          - seat
+          - ticket
+      - type: fill_blank
+        sentence: ___ po ang isang bag ko.
+        translation: One of my bags is missing.
+        answer: Nawawala
+        options:
+          - Nawawala
+          - Mabigat
+          - Bago
+      - type: translate
+        prompt_en: Keep the baggage tag.
+        answer_tl: Itago mo ang tag ng bagahe.
+        extra_words:
+          - itapon
+          - maleta
+          - bus
+      - audio: nawawala_po_ang_bag_ko
+        type: listen
+        answer_tl: Nawawala po ang bag ko
+        extra_words:
+          - nandito
+          - maleta
+      - audio: ilalagay_ko_po_sa_ilalim
+        audio_text: Ilalagay ko po sa ilalim.
+        type: choice
+        prompt: The helper says 'Ilalagay ko po sa ilalim.' He will...
+        answer: Stow the bag in the luggage hold
+        distractors:
+          - Carry the bag to your seat
+          - Leave the bag at the counter
+          - Weigh the bag first
+      - type: translate
+        prompt_tl: Dala ko lang po ang maliit na bag.
+        answer_en: I am only carrying the small bag.
+        extra_words:
+          - big
+          - heavy
+          - ticket
+      - type: match
+        pairs:
+          - tl: ilagay sa ilalim
+            en: put underneath
+          - tl: bantayan
+            en: to watch over
+          - tl: nawawala
+            en: missing
+          - tl: tag ng bagahe
+            en: baggage tag
+      - audio: pakibantayan_po_ang_bag_ko
+        audio_text: Pakibantayan po ang bag ko.
+        type: choice
+        prompt: "'Pakibantayan po ang bag ko' means..."
+        answer: Please watch my bag
+        distractors:
+          - Please carry my bag
+          - Please weigh my bag
+          - Please open my bag
+  - id: bus-terminal-3-review-07
+    title: Waiting - Interleaved practice
+    xp: 10
+    exercises:
+      - audio: matagal_pa_po_ba
+        audio_text: Matagal pa po ba?
+        type: choice
+        prompt: "'Matagal pa po ba?' means..."
+        answer: Is it still a long wait?
+        distractors:
+          - Is it far?
+          - Is it expensive?
+          - Is it full?
+      - type: translate
+        prompt_en: I have been waiting an hour.
+        answer_tl: Isang oras na akong naghihintay.
+        extra_words:
+          - dalawa
+          - sakayan
+          - umalis
+      - type: fill_blank
+        sentence: ___ na lang po, paalis na.
+        translation: Any moment now, it is about to leave.
+        answer: Sandali
+        options:
+          - Sandali
+          - Matagal
+          - Bukas
+      - type: translate
+        prompt_tl: Bandang alas-dos pa ang alis.
+        answer_en: The departure is around two.
+        extra_words:
+          - three
+          - arrival
+          - morning
+      - audio: matagal_pa_po_ba
+        type: listen
+        answer_tl: Matagal pa po ba
+        extra_words:
+          - sandali
+          - umalis
+      - type: choice
+        prompt: You want to know if you have time to eat. You ask...
+        answer: Aabot pa po ba akong kumain?
+        distractors:
+          - Puno na po ba ang bus?
+          - Nasaan po ang babaan?
+          - Magkano po ang tiket?
+      - type: translate
+        prompt_en: We will wait in the waiting area.
+        answer_tl: Maghihintay po kami sa hintayan.
+        extra_words:
+          - sakayan
+          - pilahan
+          - umalis
+      - type: match
+        pairs:
+          - tl: hihintayin
+            en: will wait for
+          - tl: matagal pa
+            en: still a while
+          - tl: sandali na lang
+            en: any moment now
+          - tl: bandang alas-dos
+            en: around two
+  - id: bus-terminal-2-review-07
+    title: The barkers - Interleaved practice
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: barker
+            en: barker
+          - tl: sumisigaw
+            en: shouting
+          - tl: hindi po
+            en: no thank you
+          - tl: tama po
+            en: that is right
+      - audio: opo_doon_po_ako
+        audio_text: Opo, doon po ako.
+        type: choice
+        prompt: A barker shouts your destination. If it is right you say...
+        answer: Opo, doon po ako.
+        distractors:
+          - Hindi po, salamat.
+          - Wala po akong tiket.
+          - Puno na po ba?
+      - type: translate
+        prompt_tl: Sumisigaw ang barker ng Baguio.
+        answer_en: The barker is shouting for Baguio.
+        extra_words:
+          - whispering
+          - driver
+          - ticket
+      - type: fill_blank
+        sentence: ___ po, hindi doon ang punta ko.
+        translation: No thank you, that is not where I am going.
+        answer: Hindi
+        options:
+          - Hindi
+          - Opo
+          - Sige
+      - type: translate
+        prompt_en: Which bus goes to Vigan?
+        answer_tl: Aling bus po ang papuntang Vigan?
+        extra_words:
+          - sakayan
+          - pilahan
+          - barker
+      - audio: hindi_po_salamat
+        type: listen
+        answer_tl: Hindi po salamat
+        extra_words:
+          - opo
+          - sige
+      - audio: malapit_nang_umalis
+        audio_text: Malapit nang umalis!
+        type: choice
+        prompt: The barker says 'Malapit nang umalis!' It means...
+        answer: It is about to leave
+        distractors:
+          - It just arrived
+          - It is nearly full
+          - It is very close by
+      - type: translate
+        prompt_tl: Tama po, iyan ang bus ko.
+        answer_en: That is right, that is my bus.
+        extra_words:
+          - wrong
+          - later
+          - driver
+  - id: bus-terminal-1-review-07
+    title: Terminal words - Interleaved practice
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: The queue is over there.
+        answer_tl: Nasa banda roon ang pilahan.
+        extra_words:
+          - sakayan
+          - dito
+          - malapit
+      - type: match
+        pairs:
+          - tl: sakayan
+            en: boarding point
+          - tl: babaan
+            en: drop-off point
+          - tl: taguan ng bagahe
+            en: baggage counter
+          - tl: pilahan
+            en: queue area
+      - audio: sakayan
+        audio_text: Sakayan.
+        type: choice
+        prompt: "'Sakayan' means..."
+        answer: The place where you board
+        distractors:
+          - The place where you get off
+          - The ticket window
+          - The waiting room
+      - audio: saan_po_ang_pilahan
+        audio_text: Saan po ang pilahan?
+        type: choice
+        prompt: "'Saan po ang pilahan?' means..."
+        answer: Where is the queue?
+        distractors:
+          - Where is the toilet?
+          - Where is the bus?
+          - Where is my bag?
+      - type: translate
+        prompt_tl: Nasa dulo ang sakayan papuntang Vigan.
+        answer_en: The boarding point for Vigan is at the end.
+        extra_words:
+          - front
+          - ticket
+          - driver
+      - type: fill_blank
+        sentence: Nasaan po ang ___ papuntang Baguio?
+        translation: Where is the boarding point for Baguio?
+        answer: sakayan
+        options:
+          - sakayan
+          - babaan
+          - pilahan
+      - audio: saan_po_ang_sakayan
+        type: listen
+        answer_tl: Saan po ang sakayan
+        extra_words:
+          - babaan
+          - pilahan
+      - audio: babaan
+        audio_text: Babaan.
+        type: choice
+        prompt: "'Babaan' is where..."
+        answer: Passengers get off
+        distractors:
+          - Tickets are sold
+          - Buses are washed
+          - Bags are weighed

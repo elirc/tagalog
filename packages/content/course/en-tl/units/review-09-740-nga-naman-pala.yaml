@@ -1,0 +1,401 @@
+# Generated from 740-nga-naman-pala.yaml. Review pass 9 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: nga-naman-pala-review-09
+title: Nga, naman, pala - Review 9
+section: mastery
+description: "Review nga, naman, pala. Recommended interval: at the mastery checkpoint."
+tip: Answer from memory before using choices or hints. This mastery check pass changes the exercise order
+  between reviews.
+lessons:
+  - id: nga-naman-pala-2-review-09
+    title: Nga in requests - Mastery check
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Tingnan mo ___ kung tama ang sagot ko.
+        translation: Have a look and see if my answer is right.
+        answer: nga
+        options:
+          - nga
+          - na
+          - ba
+      - type: translate
+        prompt_en: Let me see it for a moment.
+        answer_tl: Patingin nga sandali.
+        extra_words:
+          - bigay, bukas, hindi
+      - type: choice
+        prompt: Said sharply, 'Tumahimik nga kayo' sounds...
+        answer: Impatient, close to a scolding
+        distractors:
+          - Very polite
+          - Playful
+          - Formal and neutral
+      - audio: pakisulat_nga_ang_pangalan_mo
+        type: translate
+        prompt_tl: Pakisulat nga ang pangalan mo sa listahan bago ka umalis.
+        answer_en: Please write your name on the list before you leave.
+        accept:
+          - Do write your name on the list before leaving
+        extra_words:
+          - erase, arrive, tomorrow, cooked
+      - audio: pakiabot_nga_ng_asin
+        type: listen
+        answer_tl: Pakiabot nga ng asin
+        extra_words:
+          - paminta, salamat, mo
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Sabihin mo ___ sa akin ang totoo.
+        translation: Tell me the truth, then.
+        answer: nga
+        options:
+          - nga
+          - pala
+          - lang
+      - audio: pakiabot_nga_ng_asin
+        audio_text: Pakiabot nga ng asin.
+        type: choice
+        prompt: "'Pakiabot nga ng asin' compared with 'Pakiabot ng asin' is..."
+        answer: A touch more casual and direct among familiars
+        distractors:
+          - Much more formal
+          - A question
+          - A refusal
+      - type: match
+        pairs:
+          - tl: Tingnan nga natin.
+            en: Let us have a look.
+          - tl: Subukan mo nga.
+            en: Go on, try it.
+          - tl: Sabihin mo nga.
+            en: Tell me, then.
+          - tl: Tumahimik nga kayo.
+            en: Do be quiet.
+  - id: nga-naman-pala-1-review-09
+    title: Nga for confirming - Mastery check
+    xp: 10
+    exercises:
+      - audio: oo_nga_ang_tagal_natin_dito
+        audio_text: Oo nga, ang tagal natin dito.
+        type: choice
+        prompt: "Your friend says the traffic is terrible. Agreeing, you say:"
+        answer: Oo nga, ang tagal natin dito.
+        distractors:
+          - Hindi naman, mabilis lang.
+          - Bakit ka nandito?
+          - Wala akong sasakyan.
+      - type: choice
+        prompt: "'Ano nga ulit ang pangalan mo?' is used when..."
+        answer: You forgot something you were told before
+        distractors:
+          - You never met the person
+          - You are angry
+          - You are giving a command
+      - type: fill_blank
+        sentence: Tama ___, ako ang may kasalanan.
+        translation: You are right, it is my fault.
+        answer: nga
+        options:
+          - nga
+          - naman
+          - pala
+      - type: translate
+        prompt_en: Right, I forgot to bring the key.
+        answer_tl: Oo nga, nakalimutan kong dalhin ang susi.
+        extra_words:
+          - naalala, bag, bukas
+      - audio: mahal_nga_ang_bilihin_ngayon
+        type: translate
+        prompt_tl: Mahal nga ang bilihin ngayon pero kailangan pa rin nating kumain.
+        answer_en: Goods really are expensive now, but we still have to eat.
+        accept:
+          - Prices really are high these days, yet we still need to eat
+        extra_words:
+          - cheap, refused, tomorrow, slept
+      - audio: oo_nga_ang_tagal_natin_dito
+        type: listen
+        answer_tl: Oo nga ang tagal natin dito
+        extra_words:
+          - hindi, mabilis, kanina
+      - type: fill_blank
+        sentence: Sino ___ ulit ang tumawag kanina?
+        translation: Who was it again that called earlier?
+        answer: nga
+        options:
+          - nga
+          - po
+          - pa
+      - type: match
+        pairs:
+          - tl: Oo nga.
+            en: You are right.
+          - tl: Talaga nga.
+            en: It really is so.
+          - tl: Sino nga ulit?
+            en: Who was it again?
+          - tl: Ganoon nga.
+            en: That is exactly it.
+  - id: nga-naman-pala-6-review-09
+    title: All three in play - Mastery check
+    xp: 10
+    exercises:
+      - audio: oo_nga_pala_ikaw_naman_ang_susunod
+        type: listen
+        answer_tl: Oo nga pala ikaw naman ang susunod
+        extra_words:
+          - hindi, ako, bukas
+      - type: fill_blank
+        sentence: Ganoon ___ talaga, walang magagawa.
+        translation: That is really how it is, there is nothing to be done.
+        answer: nga
+        options:
+          - nga
+          - pala
+          - po
+      - audio: oo_nga_pala_ikaw_naman_ang_susunod
+        audio_text: Oo nga pala, ikaw naman ang susunod.
+        type: choice
+        prompt: Which sentence uses all three particles naturally?
+        answer: Oo nga pala, ikaw naman ang susunod.
+        distractors:
+          - Nga pala naman oo susunod ikaw.
+          - Ikaw pala nga naman susunod ba.
+          - Naman pala nga ikaw susunod.
+      - type: match
+        pairs:
+          - tl: Kumusta na pala kayo?
+            en: How have you been, by the way?
+          - tl: Ayos naman kami.
+            en: We are doing fine.
+          - tl: Buti naman.
+            en: That is good to hear.
+          - tl: Salamat nga pala.
+            en: Thanks, by the way.
+      - type: translate
+        prompt_en: By the way, how is your mother?
+        answer_tl: Nga pala, kumusta ang nanay mo?
+        extra_words:
+          - salamat, bukas, hindi
+      - type: fill_blank
+        sentence: Buti ___ dumating ka, kulang kami sa tao.
+        translation: Good thing you came, we were short of people.
+        answer: naman
+        options:
+          - naman
+          - pala
+          - ba
+      - audio: ay_oo_nga_pala_may_birthday
+        type: translate
+        prompt_tl: Ay oo nga pala, may birthday pala si Ana bukas, wala akong regalo.
+        answer_en: Oh right, it is Ana's birthday tomorrow, and I have no gift.
+        accept:
+          - That reminds me, tomorrow is Ana's birthday and I have nothing to give
+        extra_words:
+          - yesterday, refused, cooked, bought
+      - type: choice
+        prompt: "Someone thanks you warmly. A natural reply that uses naman is:"
+        answer: Wala naman iyon.
+        distractors:
+          - Oo, mahirap iyon.
+          - Bayaran mo ako.
+          - Hindi ko ginawa.
+  - id: nga-naman-pala-5-review-09
+    title: Pala for discovery - Mastery check
+    xp: 10
+    exercises:
+      - audio: nasa_bag_pala_ang_telepono_ko
+        type: translate
+        prompt_tl: Nasa bag pala ang telepono ko, hinanap ko pa sa buong bahay.
+        answer_en: So my phone was in the bag, and I searched the whole house for it.
+        accept:
+          - My phone was in the bag all along, and I looked all over the house
+        extra_words:
+          - lost, garden, tomorrow, refused
+      - audio: ay_sarado_pala
+        type: listen
+        answer_tl: Ay sarado pala
+        extra_words:
+          - bukas, hindi, ito
+      - type: fill_blank
+        sentence: Nakalimutan ko ___, may bayad sa entrance.
+        translation: By the way, I forgot, there is an entrance fee.
+        answer: nga pala
+        options:
+          - nga pala
+          - na lang
+          - pa rin
+      - type: match
+        pairs:
+          - tl: Ikaw pala.
+            en: Oh, it is you.
+          - tl: May pasok pala bukas.
+            en: There is work tomorrow, it turns out.
+          - tl: Hindi pala siya galit.
+            en: He is not angry after all.
+          - tl: Nandito pala ang susi.
+            en: So the key was here.
+      - audio: ay_sarado_pala
+        audio_text: Ay, sarado pala.
+        type: choice
+        prompt: "'Ay, sarado pala' means..."
+        answer: Oh, it turns out it is closed
+        distractors:
+          - I knew it was closed
+          - It will close soon
+          - Please close it
+      - type: fill_blank
+        sentence: Kaklase ___ kita noong kolehiyo, ngayon ko lang naalala.
+        translation: So you were my classmate in college, I only just remembered.
+        answer: pala
+        options:
+          - pala
+          - naman
+          - nga
+      - type: translate
+        prompt_en: Oh, you already ate, I did not know.
+        answer_tl: Ay, kumain ka na pala, hindi ko alam.
+        extra_words:
+          - gutom, bukas, siya
+      - type: choice
+        prompt: Which sentence shows the speaker just found out?
+        answer: Wala pala silang klase ngayon.
+        distractors:
+          - Wala silang klase ngayon.
+          - Wala na naman silang klase.
+          - Wala sana silang klase.
+  - id: nga-naman-pala-4-review-09
+    title: Naman for appeals - Mastery check
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: With a compliment, naman adds...
+        answer: Warmth and a bit of surprise
+        distractors:
+          - Doubt
+          - Anger
+          - Distance
+      - audio: ang_sarap_naman_ng_niluto_mo
+        type: translate
+        prompt_tl: Ang sarap naman ng niluto mo, turuan mo nga ako minsan.
+        answer_en: What you cooked is delicious, teach me sometime.
+        accept:
+          - Your cooking is so good, do teach me one of these days
+        extra_words:
+          - bland, refused, yesterday, walked
+        grading:
+          ng_nang: true
+      - audio: tulungan_mo_naman_ako
+        type: listen
+        answer_tl: Tulungan mo naman ako
+        extra_words:
+          - samahan, bukas, siya
+      - type: fill_blank
+        sentence: Bilisan mo ___, mahuhuli na tayo.
+        translation: Do hurry up, we are going to be late.
+        answer: naman
+        options:
+          - naman
+          - pala
+          - daw
+      - audio: tulungan_mo_naman_ako
+        audio_text: Tulungan mo naman ako.
+        type: choice
+        prompt: "'Tulungan mo naman ako' compared with 'Tulungan mo ako' is..."
+        answer: A friendlier, more pleading request
+        distractors:
+          - Angrier
+          - More formal
+          - A statement of fact
+      - type: match
+        pairs:
+          - tl: Sige naman.
+            en: Come on, please.
+          - tl: Ayan naman, o.
+            en: There you go.
+          - tl: Bilisan mo naman.
+            en: Do hurry up.
+          - tl: Ang bait mo naman.
+            en: How kind of you.
+      - type: fill_blank
+        sentence: Pakisamahan mo ___ ako sa ospital bukas.
+        translation: Please come with me to the hospital tomorrow.
+        answer: naman
+        options:
+          - naman
+          - nga lang
+          - pala
+      - type: translate
+        prompt_en: How pretty your dress is.
+        answer_tl: Ang ganda naman ng damit mo.
+        extra_words:
+          - pangit, sapatos, hindi
+        grading:
+          ng_nang: true
+  - id: nga-naman-pala-3-review-09
+    title: Naman for contrast - Mastery check
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Not really, it is not that far.
+        answer_tl: Hindi naman, hindi naman kalayuan.
+        extra_words:
+          - oo, malapit, bukas
+      - type: choice
+        prompt: "'Hindi naman' as an answer to 'Galit ka ba?' means..."
+        answer: Not really, no
+        distractors:
+          - Yes, very
+          - I do not know
+          - Ask again later
+      - audio: mahal_naman_ang_bagong_modelo
+        type: translate
+        prompt_tl: Mahal naman ang bagong modelo kaya ito na lang ang kinuha ko.
+        answer_en: The new model is rather expensive, so I just took this one.
+        accept:
+          - The newer model costs too much, so I settled for this one
+        extra_words:
+          - cheap, refused, tomorrow, cooked
+      - audio: ngayon_naman_malamig
+        type: listen
+        answer_tl: Ngayon naman malamig
+        extra_words:
+          - kahapon, mainit, ang
+      - type: fill_blank
+        sentence: Ako ___ ang nag-ayos kagabi, kaya ikaw na ngayon.
+        translation: I was the one who tidied up last night, so it is you today.
+        answer: naman
+        options:
+          - naman
+          - pala
+          - po
+        grading:
+          hyphens: true
+      - type: match
+        pairs:
+          - tl: Ako naman
+            en: Me, on the other hand
+          - tl: Ikaw naman
+            en: Your turn
+          - tl: Ganoon naman
+            en: That is how it is anyway
+          - tl: Hindi naman
+            en: Not really
+      - audio: ngayon_naman_malamig
+        audio_text: Ngayon naman, malamig.
+        type: choice
+        prompt: "'Ang init kahapon. Ngayon naman, malamig.' Naman here..."
+        answer: Sets today against yesterday
+        distractors:
+          - Softens a request
+          - Reports gossip
+          - Marks a discovery
+      - type: fill_blank
+        sentence: Siya ang nagluto kahapon, ikaw ___ ngayon.
+        translation: He cooked yesterday, and it is your turn today.
+        answer: naman
+        options:
+          - naman
+          - pala
+          - nga

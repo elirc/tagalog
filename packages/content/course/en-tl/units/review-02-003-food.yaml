@@ -1,0 +1,217 @@
+# Generated from 003-food.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: food-review-02
+title: Food - Review 2
+section: foundations
+description: "Review food. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: food-2-review-02
+    title: I like / I don't like - Guided recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ ko ng tubig.
+        translation: I want water.
+        answer: Gusto
+        options:
+          - Gusto
+          - Ayaw
+          - Masarap
+      - audio: ayaw_ko_ng_gatas
+        audio_text: Ayaw ko ng gatas.
+        type: choice
+        prompt: "'Ayaw ko ng gatas' means..."
+        answer: I don't like milk
+        distractors:
+          - I like milk
+          - I drink milk
+          - More milk please
+      - audio: gusto_ko_ng_kape
+        type: translate
+        prompt_tl: Gusto ko ng kape.
+        answer_en: I like coffee.
+        accept:
+          - I want coffee
+        extra_words:
+          - milk
+          - water
+          - not
+      - hint: '"at" = and'
+        type: translate
+        prompt_tl: Gusto ko ng isda at kanin.
+        answer_en: I like fish and rice.
+        extra_words:
+          - bread
+          - chicken
+          - milk
+      - hint: '"ng" links the verb to its object.'
+        type: fill_blank
+        sentence: Gusto ko ___ tinapay.
+        translation: I like bread.
+        answer: ng
+        options:
+          - ng
+          - si
+          - ang
+      - type: match
+        pairs:
+          - tl: gusto
+            en: like/want
+          - tl: ayaw
+            en: don't like
+          - tl: masarap
+            en: delicious
+      - audio: gusto_ko_ng_kape
+        type: listen
+        answer_tl: Gusto ko ng kape
+        extra_words:
+          - ayaw
+          - tubig
+      - type: translate
+        prompt_en: I don't like coffee.
+        answer_tl: Ayaw ko ng kape.
+        extra_words:
+          - gusto
+          - gatas
+          - masarap
+  - id: food-3-review-02
+    title: Eating and drinking - Guided recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ ako ng itlog.
+        translation: I ate an egg.
+        answer: Kumain
+        options:
+          - Kumain
+          - Uminom
+          - Gusto
+      - audio: uminom_siya_ng_tubig
+        type: translate
+        prompt_tl: Uminom siya ng tubig.
+        answer_en: She drank water.
+        accept:
+          - He drank water
+        extra_words:
+          - ate
+          - coffee
+          - milk
+      - audio: kumain_ako_ng_kanin
+        type: translate
+        prompt_tl: Kumain ako ng kanin.
+        answer_en: I ate rice.
+        extra_words:
+          - drank
+          - water
+          - bread
+      - audio: kumain
+        type: choice
+        prompt: "'Kumain' means..."
+        answer: Ate
+        distractors:
+          - Drank
+          - Slept
+          - Went
+      - type: match
+        pairs:
+          - tl: kumain
+            en: ate
+          - tl: uminom
+            en: drank
+          - tl: manok
+            en: chicken
+          - tl: isda
+            en: fish
+      - hint: "\"nang\" (not \"ng\") links verbs to adverbs — but we'll accept both."
+        type: fill_blank
+        sentence: Kumain siya ___ mabilis.
+        translation: She ate quickly.
+        answer: nang
+        options:
+          - nang
+          - ng
+          - na
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: They ate chicken.
+        answer_tl: Kumain sila ng manok.
+        extra_words:
+          - siya
+          - isda
+          - uminom
+      - audio: kumain_ako_ng_kanin
+        type: listen
+        answer_tl: Kumain ako ng kanin
+        extra_words:
+          - uminom
+          - tubig
+  - id: food-1-review-02
+    title: At the table - Guided recall
+    xp: 10
+    exercises:
+      - audio: kape
+        type: choice
+        prompt: "'Kape' means..."
+        answer: Coffee
+        distractors:
+          - Milk
+          - Water
+          - Rice
+      - type: match
+        pairs:
+          - tl: kanin
+            en: rice
+          - tl: tubig
+            en: water
+          - tl: tinapay
+            en: bread
+          - tl: itlog
+            en: egg
+      - type: translate
+        prompt_en: The coffee is delicious.
+        answer_tl: Masarap ang kape.
+        extra_words:
+          - gatas
+          - tubig
+          - siya
+      - audio: masarap
+        type: choice
+        prompt: "You take a bite and love it. Say:"
+        answer: Masarap!
+        distractors:
+          - Paalam!
+          - Nasaan?
+          - Hindi!
+      - type: match
+        pairs:
+          - tl: gatas
+            en: milk
+          - tl: kape
+            en: coffee
+          - tl: masarap
+            en: delicious
+      - type: translate
+        prompt_tl: Masarap ang kanin.
+        answer_en: The rice is delicious.
+        extra_words:
+          - bread
+          - water
+          - egg
+      - audio: masarap_ang_tinapay
+        type: fill_blank
+        sentence: Masarap ang ___.
+        translation: The bread is delicious.
+        answer: tinapay
+        options:
+          - tinapay
+          - tubig
+          - gatas
+      - audio: tubig
+        type: listen
+        answer_tl: Tubig
+        extra_words:
+          - gatas
+          - kape

@@ -1,0 +1,399 @@
+# Generated from 718-sarcasm-and-irony.yaml. Review pass 5 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: sarcasm-and-irony-review-05
+title: Sarcasm and irony - Review 5
+section: mastery
+description: "Review sarcasm and irony. Recommended interval: two weeks later."
+tip: Answer from memory before using choices or hints. This production pass changes the exercise order between
+  reviews.
+lessons:
+  - id: sarcasm-and-irony-5-review-05
+    title: Answering a barb - Production
+    xp: 10
+    exercises:
+      - audio: tama_ka_na_late_nga_ako_pasensya_na
+        audio_text: Tama ka, na-late nga ako. Pasensya na.
+        type: choice
+        prompt: Which reply defuses a dig without a fight?
+        answer: Tama ka, na-late nga ako. Pasensya na.
+        distractors:
+          - Ikaw ba, perpekto ka?
+          - Wala kang pakialam.
+          - Baka ikaw ang problema.
+      - type: translate
+        prompt_en: I will not engage, it is not worth it.
+        answer_tl: Hindi ko na papatulan, hindi naman sulit.
+        extra_words:
+          - sasagutin, bukas, wala
+      - type: fill_blank
+        sentence: ___ na lang natin kung ano talaga ang ibig niyang sabihin.
+        translation: Let us just clarify what he really meant.
+        answer: Linawin
+        options:
+          - Linawin
+          - Kalimutan
+          - Palakihin
+      - audio: sinagot_niya_ng_biro_ang_patutsada
+        type: translate
+        prompt_tl: Sinagot niya ng biro ang patutsada kaya tumawa ang lahat.
+        answer_en: He answered the dig with a joke so everyone laughed.
+        accept:
+          - She replied to the jab with a joke and everyone laughed
+        extra_words:
+          - cried, cheap, sang, tomorrow
+      - audio: tama_ka_na_late_nga_ako
+        type: listen
+        answer_tl: Tama ka, na-late nga ako
+        accept:
+          - Tama ka na-late nga ako
+        extra_words:
+          - pasensya, patutsada, biro
+        grading:
+          hyphens: true
+      - type: fill_blank
+        sentence: Minsan mas mabuting ___ ang usapan kaysa magpatuloy.
+        translation: Sometimes it is better to end the conversation than to continue.
+        answer: putulin
+        options:
+          - putulin
+          - palawakin
+          - ulitin
+      - type: choice
+        prompt: Why does agreeing with a dig often end it?
+        answer: Wala nang laban kapag inamin mo agad
+        distractors:
+          - Nakakainis ito
+          - Bawal ito
+          - Mas mahaba ito
+      - type: match
+        pairs:
+          - tl: huwag patulan
+            en: don't engage
+          - tl: sagot na patawa
+            en: answer with a joke
+          - tl: linawin
+            en: clarify
+          - tl: harapin
+            en: face it directly
+  - id: sarcasm-and-irony-6-review-05
+    title: When not to be sarcastic - Production
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Do not joke like that with someone you just met.
+        answer_tl: Huwag kang magbibirong ganyan sa taong kababati mo pa lang.
+        extra_words:
+          - matagal, bukas, wala
+      - type: fill_blank
+        sentence: Hindi ___ ang pang-uuyam sa harap ng mga magulang niya.
+        translation: Sarcasm is not appropriate in front of his parents.
+        answer: bagay
+        options:
+          - bagay
+          - mahal
+          - madali
+      - audio: ang_biro_sa_sarili_ay_mas_ligtas_kaysa
+        type: translate
+        prompt_tl: Ang biro sa sarili ay mas ligtas kaysa biro sa iba.
+        answer_en: A joke about yourself is safer than a joke about someone else.
+        accept:
+          - Self-deprecating jokes are safer than jokes at others' expense
+        extra_words:
+          - dangerous, cheap, sang, tomorrow
+      - audio: ang_biro_sa_sarili_ay_mas_ligtas
+        type: listen
+        answer_tl: Ang biro sa sarili ay mas ligtas
+        extra_words:
+          - pang-uuyam, bagay, nakakasakit
+      - type: fill_blank
+        sentence: Kapag ___ na ang biro, humingi ka agad ng paumanhin.
+        translation: When the joke has become hurtful, apologise at once.
+        answer: nakakasakit
+        options:
+          - nakakasakit
+          - nakakatawa
+          - nakakagutom
+      - type: choice
+        prompt: Safest humour with new Filipino acquaintances?
+        answer: Biro tungkol sa sarili mong pagkakamali sa Tagalog
+        distractors:
+          - Biro tungkol sa pamilya nila
+          - Biro tungkol sa relihiyon
+          - Pang-uuyam sa trabaho nila
+      - type: choice
+        prompt: Sarcasm is riskiest for a learner because...
+        answer: Tone carries it, and a wrong tone reads as plain rudeness
+        distractors:
+          - It needs rare vocabulary
+          - It is grammatically hard
+          - It is illegal
+      - type: match
+        pairs:
+          - tl: bago pa lang
+            en: still new
+          - tl: hindi bagay
+            en: not appropriate
+          - tl: nakakasakit
+            en: hurtful
+          - tl: ligtas na biro
+            en: a safe joke
+  - id: sarcasm-and-irony-1-review-05
+    title: Hearing the edge - Production
+    xp: 10
+    exercises:
+      - audio: ang_bilis_mo_naman
+        type: listen
+        answer_tl: Ang bilis mo naman
+        extra_words:
+          - galing, talaga, banat
+      - type: fill_blank
+        sentence: Huwag kang ___, biro lang naman iyon.
+        translation: Don't be so touchy, that was just a joke.
+        answer: pikon
+        options:
+          - pikon
+          - pagod
+          - gutom
+      - type: choice
+        prompt: Which cue best signals sarcasm in Tagalog?
+        answer: Ang tono at ang haba ng "talaga"
+        distractors:
+          - Ang bilang ng salita
+          - Ang paggamit ng po
+          - Ang haba ng pangungusap
+      - type: match
+        pairs:
+          - tl: pang-uuyam
+            en: sarcasm, mockery
+          - tl: pasaring
+            en: veiled dig
+          - tl: banat
+            en: a jab
+          - tl: pikon
+            en: unable to take a joke
+      - audio: ang_bilis_mo_naman
+        audio_text: Ang bilis mo naman.
+        type: choice
+        prompt: Said flatly after a two-hour wait, 'Ang bilis mo naman' means...
+        answer: You took forever
+        distractors:
+          - You are genuinely fast
+          - You are early
+          - You are welcome
+      - audio: ang_bilis_mo_naman_dalawang_oras
+        type: translate
+        prompt_tl: Ang bilis mo naman, dalawang oras lang akong naghintay.
+        answer_en: So fast of you, I only waited two hours.
+        accept:
+          - How quick, I only waited two hours
+        extra_words:
+          - minutes, cheap, sang, tomorrow
+      - type: fill_blank
+        sentence: Ang galing mo ___, ikaw na ang magaling.
+        translation: You are so good, you are the best — said sarcastically.
+        answer: talaga
+        options:
+          - talaga
+          - kanina
+          - bukas
+      - type: translate
+        prompt_en: That was a jab, not a compliment.
+        answer_tl: Banat iyon, hindi papuri.
+        extra_words:
+          - pagbati, kahapon, wala
+  - id: sarcasm-and-irony-2-review-05
+    title: Ironic praise - Production
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Isang ___ na ngiti ang sagot niya sa tanong ko.
+        translation: A forced smile was his answer to my question.
+        answer: pilit
+        options:
+          - pilit
+          - tapat
+          - malawak
+      - type: choice
+        prompt: Ironic praise from a boss in front of a team is risky because...
+        answer: The team hears a public humiliation, not a joke
+        distractors:
+          - It is grammatically complex
+          - It takes too long
+          - It requires po
+      - audio: wow_ang_linis_ng_kwarto_mo
+        audio_text: Wow, ang linis ng kwarto mo.
+        type: choice
+        prompt: "'Wow, ang linis ng kwarto mo' to a teenager whose room is a mess is..."
+        answer: Irony used as a reprimand
+        distractors:
+          - Genuine praise
+          - A question
+          - An apology
+      - type: match
+        pairs:
+          - tl: papuring may kabig
+            en: praise with a hook
+          - tl: nagpapanggap
+            en: pretending
+          - tl: nagmamaang-maangan
+            en: playing innocent
+          - tl: pilit na ngiti
+            en: forced smile
+      - audio: salamat_ha_ang_laking_tulong_mo
+        type: translate
+        prompt_tl: Salamat ha, ang laking tulong mo talaga.
+        answer_en: Thanks a lot, you were such a big help.
+        accept:
+          - Thank you, you were so very helpful
+        extra_words:
+          - useless, cheap, sang, tomorrow
+      - type: fill_blank
+        sentence: Nagmamaang-___ ka pa, ikaw ang huling gumamit.
+        translation: You are still playing innocent, you were the last to use it.
+        answer: maangan
+        options:
+          - maangan
+          - mahalan
+          - marahan
+      - type: translate
+        prompt_en: He pretended not to know about the missing money.
+        answer_tl: Nagpanggap siyang walang alam tungkol sa nawawalang pera.
+        extra_words:
+          - marami, bukas, hindi
+      - audio: wow_ang_linis_ng_kwarto_mo
+        type: listen
+        answer_tl: Wow, ang linis ng kwarto mo
+        accept:
+          - Wow ang linis ng kwarto mo
+        extra_words:
+          - papuri, panggap, ngiti
+  - id: sarcasm-and-irony-3-review-05
+    title: Pasaring - Production
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: You realise a pasaring is about you. Best move?
+        answer: Sagutin nang kalmado o kausapin siya nang sarilinan
+        distractors:
+          - Sagutin ng mas matalim na pasaring
+          - Umalis nang biglaan
+          - Sumigaw
+      - type: match
+        pairs:
+          - tl: pasaring
+            en: sideways remark
+          - tl: patutsada
+            en: pointed dig
+          - tl: tampo
+            en: quiet hurt withdrawal
+          - tl: tinamaan
+            en: the one it hit
+      - audio: pasaring
+        audio_text: pasaring
+        type: choice
+        prompt: A 'pasaring' is aimed...
+        answer: At someone present, without naming them
+        distractors:
+          - At an absent stranger
+          - At oneself only
+          - At a public official
+      - audio: may_mga_taong_laging_late
+        type: translate
+        prompt_tl: May mga taong laging late, ano, walang pakialam sa oras ng iba.
+        answer_en: Some people are always late, aren't they, with no regard for others' time.
+        accept:
+          - There are people who are always late, no care for other people's time
+        extra_words:
+          - early, cheap, sang, tomorrow
+      - type: fill_blank
+        sentence: Kung sino ang ___, siya ang unang magsasalita.
+        translation: Whoever it hit will be the first to speak up.
+        answer: tinamaan
+        options:
+          - tinamaan
+          - tumakbo
+          - tumawa
+      - type: translate
+        prompt_en: She is sulking because of that remark.
+        answer_tl: Nagtatampo siya dahil sa sinabing iyon.
+        extra_words:
+          - tumatawa, bukas, hindi
+      - audio: pasaring
+        type: listen
+        answer_tl: pasaring
+        extra_words:
+          - patutsada, tampo, tinamaan
+      - type: fill_blank
+        sentence: Puro ___ ang usapan kaya naging mabigat ang hapunan.
+        translation: The conversation was all pointed digs so dinner felt heavy.
+        answer: patutsada
+        options:
+          - patutsada
+          - pagkain
+          - papuri
+  - id: sarcasm-and-irony-4-review-05
+    title: Deadpan and understatement - Production
+    xp: 10
+    exercises:
+      - audio: ayos_lang_konting_tubig_lang
+        audio_text: Ayos lang, konting tubig lang.
+        type: choice
+        prompt: After a typhoon floods the street, 'Ayos lang, konting tubig lang' is...
+        answer: Deadpan understatement
+        distractors:
+          - A weather report
+          - A genuine reassurance
+          - A complaint to the mayor
+      - type: match
+        pairs:
+          - tl: pagpapaliit
+            en: understatement
+          - tl: pagpapalabis
+            en: exaggeration
+          - tl: seryosong mukha
+            en: straight face
+          - tl: tawa ng kaba
+            en: nervous laugh
+      - audio: konting_tubig_lang_naman
+        type: translate
+        prompt_tl: Konting tubig lang naman, hanggang baywang lang.
+        answer_en: It is only a little water, just up to the waist.
+        accept:
+          - Just a bit of water, only waist-deep
+        extra_words:
+          - dry, cheap, sang, tomorrow
+      - type: fill_blank
+        sentence: Sinabi niya iyon nang seryoso ang ___ kaya nakakatawa.
+        translation: He said it with a straight face, which is what made it funny.
+        answer: mukha
+        options:
+          - mukha
+          - mata
+          - tainga
+      - type: translate
+        prompt_en: Filipinos joke in the middle of a disaster.
+        answer_tl: Nagbibiro ang mga Pilipino kahit nasa gitna ng sakuna.
+        extra_words:
+          - umiiyak, bukas, wala
+      - audio: ayos_lang_konting_tubig_lang
+        type: listen
+        answer_tl: Ayos lang, konting tubig lang
+        accept:
+          - Ayos lang konting tubig lang
+        extra_words:
+          - baha, sakuna, biro
+      - type: fill_blank
+        sentence: Ang ___ ang paraan namin para hindi mabaliw sa problema.
+        translation: Joking is how we keep from breaking under the problem.
+        answer: pagbibiro
+        options:
+          - pagbibiro
+          - pagtulog
+          - pagbili
+      - type: choice
+        prompt: Disaster humour in the Philippines usually signals...
+        answer: Resilience and shared endurance, not indifference
+        distractors:
+          - Ignorance of the danger
+          - Disrespect for victims
+          - A lack of vocabulary

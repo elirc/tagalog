@@ -1,0 +1,409 @@
+# Generated from 065-places-in-town-more.yaml. Review pass 7 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: places-in-town-more-review-07
+title: More places in town - Review 7
+section: foundations
+description: "Review more places in town. Recommended interval: six weeks later."
+tip: Answer from memory before using choices or hints. This interleaved practice pass changes the exercise
+  order between reviews.
+lessons:
+  - id: places-in-town-more-6-review-07
+    title: Making plans - Interleaved practice
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Anong oras tayo ___ sa mall?
+        translation: What time are we meeting at the mall?
+        answer: magkikita
+        options:
+          - magkikita
+          - kakain
+          - aalis
+          - uuwi
+      - type: choice
+        prompt: "'Dumaan tayo sa panaderya' means..."
+        answer: Let us drop by the bakery
+        distractors:
+          - Let us skip the bakery
+          - Let us wait at the bakery
+          - Let us open the bakery
+      - audio: magkita_tayo_sa_kanto
+        type: listen
+        answer_tl: Magkita tayo sa kanto
+        extra_words:
+          - bahay
+          - bukas
+      - type: translate
+        prompt_en: I will drop by the bank after work.
+        answer_tl: Dadaan ako sa bangko pagkatapos ng trabaho.
+        extra_words:
+          - koreo
+          - bukas
+          - bahay
+      - audio: sa_parke_muna_tayo
+        audio_text: Sa parke muna tayo.
+        type: choice
+        prompt: A friend asks 'Saan tayo pupunta?' A good reply is...
+        answer: Sa parke muna tayo
+        distractors:
+          - Galing ako sa parke
+          - Nasa parke sila
+          - Malayo ang parke
+      - type: match
+        pairs:
+          - tl: Saan tayo pupunta?
+            en: Where are we going?
+          - tl: Anong oras tayo aalis?
+            en: What time are we leaving?
+          - tl: Malapit lang.
+            en: It is just nearby.
+          - tl: Sabay na tayo.
+            en: Let us go together.
+      - type: translate
+        prompt_en: Let us go to the market first.
+        answer_tl: Sa palengke muna tayo.
+        extra_words:
+          - parke
+          - bukas
+          - malayo
+      - type: translate
+        prompt_tl: Malapit lang, lakarin na natin.
+        answer_en: It is just nearby, let us walk it.
+        extra_words:
+          - far
+          - ride
+          - tomorrow
+  - id: places-in-town-more-5-review-07
+    title: Open and closed - Interleaved practice
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: The eatery is open all day.
+        answer_tl: Bukas ang karinderya buong araw.
+        extra_words:
+          - sarado
+          - gabi
+          - panaderya
+      - type: fill_blank
+        sentence: ___ ang mall hanggang alas-nuwebe.
+        translation: The mall is open until nine.
+        answer: Bukas
+        options:
+          - Bukas
+          - Sarado
+          - Malapit
+          - Malayo
+      - type: choice
+        prompt: "'Anong oras kayo nagsasara?' asks..."
+        answer: What time do you close?
+        distractors:
+          - What time do you open?
+          - How much is it?
+          - Where are you?
+      - audio: sarado_na_po_kami
+        type: listen
+        answer_tl: Sarado na po kami
+        extra_words:
+          - bukas
+          - hindi
+      - type: choice
+        prompt: Which word means 'all day'?
+        answer: buong araw
+        distractors:
+          - buong gabi
+          - buong linggo
+          - buong taon
+      - type: match
+        pairs:
+          - tl: bukas
+            en: open
+          - tl: sarado
+            en: closed
+          - tl: buong araw
+            en: all day
+          - tl: tuwing Linggo
+            en: every Sunday
+      - audio: bukas_ba_ang_bangko
+        audio_text: Bukas ba ang bangko?
+        type: choice
+        prompt: How do you ask 'Is the bank open?'
+        answer: Bukas ba ang bangko?
+        distractors:
+          - Sarado ba ang bangko?
+          - Nasaan ang bangko?
+          - Malapit ba ang bangko?
+      - type: translate
+        prompt_tl: Sarado ang koreo tuwing Linggo.
+        answer_en: The post office is closed every Sunday.
+        extra_words:
+          - open
+          - Monday
+          - bank
+  - id: places-in-town-more-4-review-07
+    title: Where things are - Interleaved practice
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Nasa tabi ng bangko ang koreo.
+        answer_en: The post office is beside the bank.
+        extra_words:
+          - behind
+          - market
+          - school
+      - type: translate
+        prompt_en: The park is in front of the town hall.
+        answer_tl: Nasa harap ng munisipyo ang parke.
+        extra_words:
+          - likod
+          - bangko
+          - malayo
+      - type: fill_blank
+        sentence: Nasa ___ ng bahay namin ang tindahan.
+        translation: The store is behind our house.
+        answer: likod
+        options:
+          - likod
+          - harap
+          - tabi
+          - tapat
+      - type: choice
+        prompt: Which phrase means 'beside'?
+        answer: sa tabi ng
+        distractors:
+          - sa loob ng
+          - sa ibabaw ng
+          - sa ilalim ng
+      - audio: nasa_harap_ng_paaralan_ang_parke
+        type: listen
+        answer_tl: Nasa harap ng paaralan ang parke
+        extra_words:
+          - likod
+          - bangko
+      - type: choice
+        prompt: "'Nasa loob ng mall ang sinehan' means..."
+        answer: The cinema is inside the mall
+        distractors:
+          - The cinema is beside the mall
+          - The mall is inside the cinema
+          - The cinema is behind the mall
+      - type: match
+        pairs:
+          - tl: sa tabi ng
+            en: beside
+          - tl: sa harap ng
+            en: in front of
+          - tl: sa likod ng
+            en: behind
+          - tl: sa tapat ng
+            en: across from
+      - audio: sa_tapat_ng_simbahan
+        audio_text: Sa tapat ng simbahan.
+        type: choice
+        prompt: "'Sa tapat ng simbahan' means..."
+        answer: Across from the church
+        distractors:
+          - Behind the church
+          - Beside the church
+          - Inside the church
+  - id: places-in-town-more-3-review-07
+    title: Going out - Interleaved practice
+    xp: 10
+    exercises:
+      - audio: karinderya
+        audio_text: Karinderya.
+        type: choice
+        prompt: "'Karinderya' means..."
+        answer: A small eatery
+        distractors:
+          - A grocery
+          - A canteen at school
+          - A bakery
+      - type: translate
+        prompt_en: We ate at a small eatery.
+        answer_tl: Kumain kami sa karinderya.
+        extra_words:
+          - sinehan
+          - bahay
+          - tinapay
+      - type: translate
+        prompt_tl: Manonood kami ng sine bukas.
+        answer_en: We will watch a movie tomorrow.
+        extra_words:
+          - yesterday
+          - eat
+          - church
+      - type: fill_blank
+        sentence: Nasa ___ kami, malamig dito.
+        translation: We are at the mall, it is cold here.
+        answer: mall
+        options:
+          - mall
+          - kapilya
+          - karinderya
+      - audio: punta_tayo_sa_mall
+        audio_text: Punta tayo sa mall.
+        type: choice
+        prompt: How do you say 'Let us go to the mall'?
+        answer: Punta tayo sa mall
+        distractors:
+          - Punta ka sa mall
+          - Nasa mall tayo
+          - Galing tayo sa mall
+      - audio: kumain_tayo_sa_karinderya
+        type: listen
+        answer_tl: Kumain tayo sa karinderya
+        extra_words:
+          - sinehan
+          - bukas
+      - type: choice
+        prompt: "'Galing ako sa mall' means..."
+        answer: I came from the mall
+        distractors:
+          - I am going to the mall
+          - I am at the mall
+          - I like the mall
+      - type: match
+        pairs:
+          - tl: sinehan
+            en: cinema
+          - tl: mall
+            en: shopping mall
+          - tl: karinderya
+            en: eatery
+          - tl: kapilya
+            en: chapel
+  - id: places-in-town-more-2-review-07
+    title: Offices and services - Interleaved practice
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: bangko
+            en: bank
+          - tl: munisipyo
+            en: town hall
+          - tl: koreo
+            en: post office
+          - tl: presinto
+            en: police station
+      - audio: munisipyo
+        audio_text: Munisipyo.
+        type: choice
+        prompt: "'Munisipyo' means..."
+        answer: Town hall
+        distractors:
+          - Courthouse
+          - Church
+          - School
+      - type: translate
+        prompt_en: I am going to the bank today.
+        answer_tl: Pupunta ako sa bangko ngayon.
+        extra_words:
+          - koreo
+          - bukas
+          - bahay
+      - type: translate
+        prompt_tl: Nasa munisipyo ang opisina nila.
+        answer_en: Their office is at the town hall.
+        extra_words:
+          - bank
+          - church
+          - market
+      - type: fill_blank
+        sentence: Nagpadala ako ng sulat sa ___.
+        translation: I sent a letter at the post office.
+        answer: koreo
+        options:
+          - koreo
+          - bangko
+          - presinto
+          - parke
+      - type: choice
+        prompt: Where do you report a lost bag?
+        answer: presinto
+        distractors:
+          - panaderya
+          - koreo
+          - gasolinahan
+      - audio: sarado_ang_bangko_ngayon
+        type: listen
+        answer_tl: Sarado ang bangko ngayon
+        extra_words:
+          - bukas
+          - koreo
+      - audio: sarado
+        audio_text: Sarado.
+        type: choice
+        prompt: "'Sarado' means..."
+        answer: Closed
+        distractors:
+          - Open
+          - Full
+          - Busy
+  - id: places-in-town-more-1-review-07
+    title: Everyday stops - Interleaved practice
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: The park is near our house.
+        answer_tl: Malapit ang parke sa bahay namin.
+        extra_words:
+          - malayo
+          - palengke
+          - kanto
+      - type: match
+        pairs:
+          - tl: panaderya
+            en: bakery
+          - tl: barberya
+            en: barbershop
+          - tl: gasolinahan
+            en: gas station
+          - tl: parke
+            en: park
+      - audio: panaderya
+        audio_text: Panaderya.
+        type: choice
+        prompt: "'Panaderya' means..."
+        answer: Bakery
+        distractors:
+          - Butcher shop
+          - Pharmacy
+          - Barbershop
+      - audio: gasolinahan
+        audio_text: Gasolinahan.
+        type: choice
+        prompt: "'Gasolinahan' means..."
+        answer: Gas station
+        distractors:
+          - Bus terminal
+          - Parking lot
+          - Repair shop
+      - type: translate
+        prompt_tl: Pupunta ako sa panaderya.
+        answer_en: I am going to the bakery.
+        extra_words:
+          - park
+          - market
+          - coming
+      - type: fill_blank
+        sentence: Bumibili kami ng tinapay sa ___.
+        translation: We buy bread at the bakery.
+        answer: panaderya
+        options:
+          - panaderya
+          - barberya
+          - parke
+      - audio: nasa_parke_sila
+        type: listen
+        answer_tl: Nasa parke sila
+        extra_words:
+          - panaderya
+          - kami
+      - type: choice
+        prompt: Where do you get a haircut?
+        answer: barberya
+        distractors:
+          - panaderya
+          - gasolinahan
+          - parke

@@ -1,0 +1,451 @@
+# Generated from 616-summarizing.yaml. Review pass 7 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: summarizing-review-07
+title: Summarizing - Review 7
+section: fluency
+description: "Review summarizing. Recommended interval: six weeks later."
+tip: Answer from memory before using choices or hints. This interleaved practice pass changes the exercise
+  order between reviews.
+lessons:
+  - id: summarizing-6-review-07
+    title: Ulat sa boss - Interleaved practice
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I need a decision by Friday so we can start on Monday.
+        answer_tl: Kailangan ko po ng desisyon bago mag-Biyernes para makapagsimula tayo sa Lunes.
+        extra_words:
+          - wala
+          - mabagal
+          - kahapon
+      - audio: ito_po_ang_status_ng_proyekto
+        type: listen
+        answer_tl: Ito po ang status ng proyekto
+        extra_words:
+          - mungkahi
+          - problema
+      - audio: tatlong_minuto_lang_po
+        audio_text: Tatlong minuto lang po.
+        type: choice
+        prompt: Why say 'Tatlong minuto lang po' at the start?
+        answer: it tells a busy listener exactly what you're asking of them
+        distractors:
+          - it apologizes for the report
+          - it hides bad news
+          - it shortens the problem
+      - audio: kailangan_ko_po_ng_desisyon_ninyo
+        type: fill_blank
+        sentence: ___ ko po ng desisyon ninyo bago matapos ang linggo.
+        translation: I need your decision before the week ends.
+        answer: Kailangan
+        options:
+          - Kailangan
+          - Kalimutan
+          - Kinakain
+      - audio: tatlong_minuto_lang_po_ito_ang_status
+        audio_text: Tatlong minuto lang po — ito po ang status, ang problema, at ang mungkahi ko.
+        type: choice
+        prompt: Reporting to a busy manager. Which opening works best?
+        answer: Tatlong minuto lang po — ito po ang status, ang problema, at ang mungkahi ko.
+        distractors:
+          - Mahaba po itong kwento.
+          - Hindi ko po alam kung saan magsisimula.
+          - Pwede po bang sa susunod na lang?
+      - type: match
+        pairs:
+          - tl: ito po ang status
+            en: here's the status
+          - tl: ang problema po ay
+            en: the problem is
+          - tl: ang mungkahi ko po
+            en: my recommendation is
+          - tl: kailangan ko po ng desisyon
+            en: I need a decision from you
+      - audio: ang_problema_po_ay_kulang_tayo_ng_dalawang_tao
+        type: translate
+        prompt_tl: Ang problema po ay kulang tayo ng dalawang tao, kaya nahuhuli ang schedule.
+        answer_en: The problem is we're two people short, so the schedule is slipping.
+        accept:
+          - The issue is that we're short two people, which is why we're behind schedule
+        extra_words:
+          - ahead
+          - cheaper
+          - louder
+      - type: fill_blank
+        sentence: Ang ___ ko po ay kumuha muna tayo ng kontraktor.
+        translation: My recommendation is that we hire a contractor first.
+        answer: mungkahi
+        options:
+          - mungkahi
+          - reklamo
+          - pangalan
+  - id: summarizing-5-review-07
+    title: Buod ng kwento - Interleaved practice
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Ang ___ ko lang, hindi natin kayang gawin ito nang mag-isa.
+        translation: My point is simply that we can't do this alone.
+        answer: punto
+        options:
+          - punto
+          - pusa
+          - pinto
+      - type: translate
+        prompt_en: That's how it turned out, and honestly it was for the best.
+        answer_tl: Ganoon ang naging resulta, at sa totoo lang, mas mabuti nga.
+        extra_words:
+          - masama
+          - bukas
+          - malayo
+      - audio: sa_huli_naayos_din_naman
+        type: listen
+        answer_tl: Sa huli, naayos din naman
+        accept:
+          - Sa huli naayos din naman
+        extra_words:
+          - punto
+          - resulta
+      - audio: ang_punto_ko
+        audio_text: Ang punto ko...
+        type: choice
+        prompt: "'Ang punto ko' is used when the speaker wants to..."
+        answer: state the takeaway after a long story
+        distractors:
+          - begin a new story
+          - ask a question
+          - apologize for talking
+      - audio: ang_nangyari_kasi_nawalan_kami_ng_kuryente
+        type: fill_blank
+        sentence: Ang ___ kasi, nawalan kami ng kuryente nang alas-otso.
+        translation: What happened was, we lost power at eight.
+        answer: nangyari
+        options:
+          - nangyari
+          - natulog
+          - nabili
+      - type: match
+        pairs:
+          - tl: ang nangyari kasi
+            en: what happened was
+          - tl: sa huli
+            en: in the end
+          - tl: ang punto ko
+            en: my point is
+          - tl: ganoon ang naging resulta
+            en: that's how it turned out
+      - audio: ang_nangyari_kasi_na_late_ang_caterer
+        audio_text: Ang nangyari kasi, na-late ang caterer, kaya sa huli, kami na ang nagluto.
+        type: choice
+        prompt: A friend asks what happened at the party. Which reply summarizes well?
+        answer: Ang nangyari kasi, na-late ang caterer, kaya sa huli, kami na ang nagluto.
+        distractors:
+          - Basta, ang gulo.
+          - Wala akong masabi.
+          - Hindi ko na maalala.
+      - audio: sa_huli_naayos_din_namin_ang_lahat
+        type: translate
+        prompt_tl: Sa huli, naayos din namin ang lahat kahit dalawang oras kaming huli.
+        answer_en: In the end we sorted everything out, even though we were two hours late.
+        accept:
+          - We managed to fix it all in the end, though we were two hours behind
+        extra_words:
+          - never
+          - cheaper
+          - quietly
+  - id: summarizing-4-review-07
+    title: Tama ba ang buod ko - Interleaved practice
+    xp: 10
+    exercises:
+      - audio: dagdagan_ninyo_ako_kung_may_nakaligtaan
+        type: translate
+        prompt_tl: Dagdagan ninyo ako kung may nakaligtaan akong mahalagang punto.
+        answer_en: Fill me in if I missed an important point.
+        accept:
+          - Add to it if I overlooked something important
+        extra_words:
+          - nothing
+          - cheaper
+          - louder
+      - type: fill_blank
+        sentence: Iyan po ang ___ ng usapan natin ngayong hapon.
+        translation: That's the summary of our discussion this afternoon.
+        answer: buod
+        options:
+          - buod
+          - bahay
+          - bayad
+      - type: translate
+        prompt_en: That's everything, unless someone has one more item.
+        answer_tl: Iyon lang ang lahat, maliban kung may isa pang punto ang sinuman.
+        extra_words:
+          - marami
+          - bukas
+          - malayo
+      - audio: tama_ba_ang_buod_ko
+        type: listen
+        answer_tl: Tama ba ang buod ko
+        extra_words:
+          - nakalimutan
+          - dagdagan
+      - audio: may_nakalimutan_ba_ako
+        audio_text: May nakalimutan ba ako?
+        type: choice
+        prompt: "'May nakalimutan ba ako?' is asked to..."
+        answer: catch missing items while everyone is still in the room
+        distractors:
+          - apologize for the meeting
+          - show the speaker's memory is poor
+          - extend the meeting on purpose
+      - audio: dagdagan_ninyo_ako_kung_may_kulang
+        type: fill_blank
+        sentence: ___ ninyo ako kung may kulang sa listahan.
+        translation: Fill me in if something's missing from the list.
+        answer: Dagdagan
+        options:
+          - Dagdagan
+          - Bawasan
+          - Kalimutan
+      - audio: iyan_ang_buod_ko_tama_ba
+        audio_text: Iyan ang buod ko — tama ba, o may nakalimutan ako?
+        type: choice
+        prompt: Which closing invites correction before people leave?
+        answer: Iyan ang buod ko — tama ba, o may nakalimutan ako?
+        distractors:
+          - Tapos na, umalis na kayo.
+          - Wala nang tanong.
+          - Ako lang naman ang nakikinig.
+      - type: match
+        pairs:
+          - tl: buod
+            en: summary
+          - tl: may nakalimutan ba ako
+            en: did I forget anything
+          - tl: dagdagan ninyo ako
+            en: fill in what I missed
+          - tl: iyon lang ang lahat
+            en: that's everything
+  - id: summarizing-3-review-07
+    title: Sino ang gagawa - Interleaved practice
+    xp: 10
+    exercises:
+      - audio: ako_ang_bahala_sa_report_ikaw_naman_sa_budget
+        audio_text: Ako ang bahala sa report, ikaw naman sa budget — pasa tayo bago mag-Biyernes.
+        type: choice
+        prompt: Which closing assigns work clearly?
+        answer: Ako ang bahala sa report, ikaw naman sa budget — pasa tayo bago mag-Biyernes.
+        distractors:
+          - Sana may gumawa nito.
+          - Bahala na kung sino.
+          - Marami tayong dapat gawin.
+      - audio: kanino_nakaatang_ang_pag_follow_up
+        type: translate
+        prompt_tl: Kanino nakaatang ang pag-follow up sa kliyente, sa iyo o sa akin?
+        answer_en: Whose job is it to follow up with the client, yours or mine?
+        accept:
+          - Who is responsible for following up with the client, you or me?
+        extra_words:
+          - nobody
+          - cheaper
+          - tomorrow
+      - type: fill_blank
+        sentence: ___ ang bahala sa presentation, huwag na kayong mag-alala.
+        translation: I'll take care of the presentation, don't worry about it.
+        answer: Ako
+        options:
+          - Ako
+          - Sila
+          - Walang
+      - type: translate
+        prompt_en: When is the deadline, so we can plan backwards from it?
+        answer_tl: Kailan ang deadline, para makapagplano tayo pabalik mula doon?
+        extra_words:
+          - saan
+          - malayo
+          - bukas
+      - audio: ako_ang_bahala_sa_report
+        type: listen
+        answer_tl: Ako ang bahala sa report
+        extra_words:
+          - budget
+          - deadline
+      - audio: pangalanan_ang_may_hawak
+        audio_text: Pangalanan ang may hawak.
+        type: choice
+        prompt: Why name owners at the end of a meeting?
+        answer: unassigned tasks are the ones that don't get done
+        distractors:
+          - it fills the last five minutes
+          - it makes the notes longer
+          - it avoids further discussion
+      - audio: kanino_nakaatang_ang_pag_book_ng_venue
+        type: fill_blank
+        sentence: ___ nakaatang ang pag-book ng venue?
+        translation: Whose responsibility is booking the venue?
+        answer: Kanino
+        options:
+          - Kanino
+          - Kailan
+          - Saan
+      - type: match
+        pairs:
+          - tl: ako ang bahala sa
+            en: I'll take care of
+          - tl: ikaw naman sa
+            en: and you'll handle
+          - tl: kanino ito nakaatang
+            en: whose responsibility is this
+          - tl: kailan ang deadline
+            en: when is the deadline
+  - id: summarizing-2-review-07
+    title: Una, pangalawa, panghuli - Interleaved practice
+    xp: 10
+    exercises:
+      - audio: una_aayusin_natin_ang_datos
+        audio_text: Una, aayusin natin ang datos; pangalawa, ipapadala sa kliyente; panghuli, magpupulong ulit.
+        type: choice
+        prompt: Which sentence orders the points clearly?
+        answer: Una, aayusin natin ang datos; pangalawa, ipapadala sa kliyente; panghuli, magpupulong ulit.
+        distractors:
+          - Marami tayong gagawin.
+          - Basta, tapusin natin lahat.
+          - Ewan ko kung ano ang una.
+      - type: match
+        pairs:
+          - tl: una
+            en: first
+          - tl: pangalawa
+            en: second
+          - tl: panghuli
+            en: lastly
+          - tl: bukod pa riyan
+            en: on top of that
+      - type: translate
+        prompt_en: First we check the numbers, and lastly we send the report.
+        answer_tl: Una, titingnan natin ang mga numero, at panghuli, ipapadala natin ang ulat.
+        extra_words:
+          - huwag
+          - bukas
+          - malayo
+      - type: fill_blank
+        sentence: ___, kailangan nating kumpirmahin ang badyet bago tayo mag-order.
+        translation: First, we need to confirm the budget before we order.
+        answer: Una
+        options:
+          - Una
+          - Panghuli
+          - Sana
+      - audio: bukod_pa_riyan_may_dalawang_bagong_kliyente
+        type: translate
+        prompt_tl: Bukod pa riyan, may dalawang bagong kliyente tayong dapat asikasuhin.
+        answer_en: On top of that, we have two new clients to take care of.
+        accept:
+          - Besides that, there are two new clients we need to handle
+        extra_words:
+          - nobody
+          - cheaper
+          - quietly
+      - audio: una_pangalawa_at_panghuli
+        type: listen
+        answer_tl: Una, pangalawa, at panghuli
+        accept:
+          - Una pangalawa at panghuli
+        extra_words:
+          - bukod
+          - riyan
+      - audio: bilangin_ang_mga_punto
+        audio_text: Bilangin ang mga punto.
+        type: choice
+        prompt: Numbering points in a summary mainly helps listeners...
+        answer: remember how many items there are
+        distractors:
+          - agree with the speaker
+          - end the meeting sooner
+          - avoid asking questions
+      - audio: panghuli_magpapadala_tayo_ng_imbitasyon
+        type: fill_blank
+        sentence: ___, magpapadala tayo ng imbitasyon sa lahat.
+        translation: Lastly, we'll send an invitation to everyone.
+        answer: Panghuli
+        options:
+          - Panghuli
+          - Una
+          - Kanina
+  - id: summarizing-1-review-07
+    title: Para buurin - Interleaved practice
+    xp: 10
+    exercises:
+      - audio: ang_pinag_usapan_natin_ay_ang_dalawang_opsyon
+        type: fill_blank
+        sentence: Ang ___ natin ay ang dalawang opsyon para sa opisina.
+        translation: What we discussed was the two options for the office.
+        answer: pinag-usapan
+        options:
+          - pinag-usapan
+          - pinagbawalan
+          - pinakain
+        grading:
+          hyphens: true
+      - type: match
+        pairs:
+          - tl: para buurin
+            en: to sum up
+          - tl: sa madaling salita
+            en: in short
+          - tl: ang pinag-usapan natin
+            en: what we discussed
+          - tl: ito ang mahalaga
+            en: here's what matters
+      - audio: para_buurin_tatlong_bagay_ang_napagkasunduan
+        audio_text: Para buurin, tatlong bagay ang napagkasunduan natin ngayon.
+        type: choice
+        prompt: Which sentence signals that a summary is starting?
+        answer: Para buurin, tatlong bagay ang napagkasunduan natin ngayon.
+        distractors:
+          - Simulan na natin ang pulong.
+          - May tanong pa ba kayo?
+          - Hindi ko alam ang sagot.
+      - audio: ang_pinag_usapan_natin_ay_ang_badyet
+        type: translate
+        prompt_tl: Ang pinag-usapan natin ay ang badyet, ang timeline, at ang bagong kasapi.
+        answer_en: What we discussed was the budget, the timeline, and the new member.
+        accept:
+          - We talked about the budget, the timeline, and the new member
+        extra_words:
+          - nothing
+          - cheaper
+          - tomorrow
+      - type: fill_blank
+        sentence: Para ___, hindi natin itutuloy ang plano ngayong buwan.
+        translation: To sum up, we're not pushing through with the plan this month.
+        answer: buurin
+        options:
+          - buurin
+          - kainin
+          - itapon
+      - type: translate
+        prompt_en: In short, we agreed on the price but not on the date.
+        answer_tl: Sa madaling salita, nagkasundo tayo sa presyo pero hindi sa petsa.
+        extra_words:
+          - lahat
+          - malayo
+          - bukas
+      - audio: para_buurin_ito_ang_napagkasunduan
+        type: listen
+        answer_tl: Para buurin, ito ang napagkasunduan
+        accept:
+          - Para buurin ito ang napagkasunduan
+        extra_words:
+          - pinag-usapan
+          - mahalaga
+        grading:
+          hyphens: true
+      - audio: ito_ang_mahalaga
+        audio_text: Ito ang mahalaga.
+        type: choice
+        prompt: "'Ito ang mahalaga' before a list tells listeners to..."
+        answer: pay attention to the key points that follow
+        distractors:
+          - stop taking notes
+          - leave the meeting
+          - repeat what was said

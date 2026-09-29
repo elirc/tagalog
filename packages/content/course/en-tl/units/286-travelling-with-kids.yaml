@@ -1,0 +1,269 @@
+id: travelling-with-kids
+title: Travelling with kids
+section: out-and-about
+description: Pack for the children, handle strollers, fares and car sickness, and keep everyone together.
+tip: >-
+  Child gear keeps its English name in everyday speech: "stroller", "car seat",
+  "diaper". "Baon" is whatever food you bring along and "kandong" is riding on
+  someone's lap, which is why a small child often pays nothing: "Kandong lang
+  po ang bata." For car sickness say "Nahihilo po ang anak ko" or, when it is
+  worse, "Nasusuka po siya."
+lessons:
+  - id: travelling-with-kids-1
+    title: Packing for the kids
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: diaper, en: diaper }
+          - { tl: gatas, en: milk }
+          - { tl: baon, en: food you bring along }
+          - { tl: pamalit na damit, en: change of clothes }
+      - type: choice
+        prompt: "'May dala ka bang pamalit na damit?' asks..."
+        answer: Did you bring a change of clothes?
+        distractors: [Did you bring extra milk?, Did you bring the stroller?, Did you wash the clothes?]
+        audio: may_dala_ka_bang_pamalit_na_damit
+        audio_text: May dala ka bang pamalit na damit?
+      - type: translate
+        prompt_tl: Nakalimutan natin ang gatas ng bata.
+        answer_en: We forgot the child's milk.
+        extra_words: [diaper, bought, tomorrow]
+      - type: fill_blank
+        sentence: "Maglagay ka ng ___ sa bag, baka magutom sila."
+        translation: "Put some food in the bag, they might get hungry."
+        answer: baon
+        options: [baon, damit, laruan]
+      - type: translate
+        prompt_en: Do not forget the child's bag.
+        answer_tl: Huwag mong kalimutan ang bag ng bata.
+        extra_words: [gatas, bukas, akin]
+      - type: choice
+        prompt: "'Kulang ang dala nating diaper' means..."
+        answer: The diapers we brought are not enough
+        distractors: [The diapers we brought are too many, The milk we brought is not enough, We forgot to buy diapers at home]
+        audio: kulang_ang_dala_nating_diaper
+        audio_text: Kulang ang dala nating diaper.
+      - type: listen
+        audio: nakalimutan_natin_ang_gatas_ng_bata
+        answer_tl: Nakalimutan natin ang gatas ng bata
+        extra_words: [diaper, bumili]
+      - type: translate
+        prompt_en: I brought water and biscuits.
+        answer_tl: Nagdala po ako ng tubig at biskwit.
+        extra_words: [gatas, bukas, damit]
+  - id: travelling-with-kids-2
+    title: Strollers and seats
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: stroller, en: stroller }
+          - { tl: car seat, en: car seat }
+          - { tl: itiklop, en: to fold it }
+          - { tl: bitbitin, en: to carry it }
+      - type: choice
+        prompt: "'Pwede po bang itiklop ang stroller?' asks..."
+        answer: Can the stroller be folded?
+        distractors: [Can the stroller go inside?, Can the stroller be rented?, Can the stroller stay here?]
+        audio: pwede_po_bang_itiklop_ang_stroller
+        audio_text: Pwede po bang itiklop ang stroller?
+      - type: translate
+        prompt_tl: Nasa likod ang car seat ng anak ko.
+        answer_en: My child's car seat is at the back.
+        extra_words: [front, stroller, bought]
+      - type: fill_blank
+        sentence: "Ikabit po ninyo ang ___ ng bata."
+        translation: "Please fasten the child's seatbelt."
+        answer: seatbelt
+        options: [seatbelt, stroller, gatas]
+      - type: translate
+        prompt_en: Where can we leave the stroller?
+        answer_tl: Saan po namin pwedeng iwan ang stroller?
+        extra_words: [dalhin, magkano, bukas]
+      - type: choice
+        prompt: "'Bitbitin mo na lang ang bata' means..."
+        answer: Just carry the child
+        distractors: [Just wake the child up, Just hold the child's hand, Just leave the stroller here]
+        audio: bitbitin_mo_na_lang_ang_bata
+        audio_text: Bitbitin mo na lang ang bata.
+      - type: listen
+        audio: saan_po_namin_pwedeng_iwan_ang_stroller
+        answer_tl: Saan po namin pwedeng iwan ang stroller
+        extra_words: [dalhin, bata]
+      - type: translate
+        prompt_en: The stroller does not fit in the jeep.
+        answer_tl: Hindi kasya ang stroller sa jeep.
+        extra_words: [kotse, malaki, bukas]
+  - id: travelling-with-kids-3
+    title: Fares and seats
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: bayad ng bata, en: the child's fare }
+          - { tl: libre, en: free of charge }
+          - { tl: upuan, en: seat }
+          - { tl: kandong, en: on the lap }
+      - type: choice
+        prompt: "'Libre po ba ang bata?' asks..."
+        answer: Is the child free?
+        distractors: [Is the child seated?, Is the child asleep?, Is the ticket ready?]
+        audio: libre_po_ba_ang_bata
+        audio_text: Libre po ba ang bata?
+      - type: translate
+        prompt_tl: Kandong lang po ang bata, walang bayad.
+        answer_en: The child is just on my lap, no fare.
+        extra_words: [seat, ticket, sleeping]
+      - type: fill_blank
+        sentence: "May ___ pa po ba sa likod para sa amin?"
+        translation: "Is there still a seat at the back for us?"
+        answer: upuan
+        options: [upuan, bayad, bata]
+      - type: translate
+        prompt_en: Two adults and one child, please.
+        answer_tl: Dalawang matanda at isang bata po.
+        extra_words: [tatlong, tiket, bukas]
+      - type: choice
+        prompt: "'Bayad po ang batang may upuan' means..."
+        answer: A child with a seat pays a fare
+        distractors: [A child on a lap pays a fare, A child with a seat rides free, A child with a ticket sits alone]
+        audio: bayad_po_ang_batang_may_upuan
+        audio_text: Bayad po ang batang may upuan.
+      - type: listen
+        audio: libre_po_ba_ang_bata
+        answer_tl: Libre po ba ang bata
+        extra_words: [bayad, upuan]
+      - type: translate
+        prompt_en: Can my child sit beside me?
+        answer_tl: Pwede po bang katabi ko ang anak ko?
+        extra_words: [likod, bukas, upuan]
+  - id: travelling-with-kids-4
+    title: Car sickness and stops
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: nahihilo, en: dizzy }
+          - { tl: nasusuka, en: vomiting }
+          - { tl: huminto, en: to stop }
+          - { tl: hintuan, en: a stop }
+      - type: choice
+        prompt: "'Nasusuka po ang anak ko' means..."
+        answer: My child is vomiting
+        distractors: [My child is sleeping, My child is hungry, My child is crying]
+        audio: nasusuka_po_ang_anak_ko
+        audio_text: Nasusuka po ang anak ko.
+      - type: translate
+        prompt_tl: Pwede po bang huminto sandali?
+        answer_en: Can we stop for a moment?
+        extra_words: [leave, quickly, tomorrow]
+      - type: fill_blank
+        sentence: "___ po ang bata sa mahabang biyahe."
+        translation: "The child gets dizzy on a long trip."
+        answer: Nahihilo
+        options: [Nahihilo, Natutulog, Kumakain]
+      - type: translate
+        prompt_en: My child needs the restroom.
+        answer_tl: Kailangan pong mag-CR ng anak ko.
+        extra_words: [kumain, mamaya, bata]
+      - type: choice
+        prompt: "'Buksan mo ang bintana' means..."
+        answer: Open the window
+        distractors: [Close the window, Open the door, Lock the door]
+        audio: buksan_mo_ang_bintana
+        audio_text: Buksan mo ang bintana.
+      - type: listen
+        audio: pwede_po_bang_huminto_sandali
+        answer_tl: Pwede po bang huminto sandali
+        extra_words: [bukas, mabilis]
+      - type: translate
+        prompt_en: We will stop at the next stop.
+        answer_tl: Hihinto po kami sa susunod na hintuan.
+        extra_words: [bahay, bukas, mabilis]
+  - id: travelling-with-kids-5
+    title: Keeping them close
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: hawakan, en: to hold }
+          - { tl: huwag lumayo, en: do not go far }
+          - { tl: nawawala, en: missing }
+          - { tl: bantayan, en: to watch over }
+      - type: choice
+        prompt: "'Huwag kang lumayo sa akin' means..."
+        answer: Do not go far from me
+        distractors: [Do not run inside here, Do not let go of my bag, Do not talk to strangers]
+        audio: huwag_kang_lumayo_sa_akin
+        audio_text: Huwag kang lumayo sa akin.
+      - type: translate
+        prompt_tl: Hawakan mo ang kamay ko sa daan.
+        answer_en: Hold my hand on the road.
+        extra_words: [bag, house, later]
+      - type: fill_blank
+        sentence: "___ po ang anak ko, lima ang edad niya."
+        translation: "My child is missing, she is five years old."
+        answer: Nawawala
+        options: [Nawawala, Natutulog, Naglalaro]
+      - type: translate
+        prompt_en: Please watch the children for a while.
+        answer_tl: Pakibantayan po ang mga bata sandali.
+        extra_words: [kumain, bukas, kami]
+      - type: choice
+        prompt: "'Suot niya ang pulang damit' means..."
+        answer: She is wearing a red shirt
+        distractors: [She is wearing a blue shirt, She is carrying a red bag, She is holding a red toy]
+        audio: suot_niya_ang_pulang_damit
+        audio_text: Suot niya ang pulang damit.
+      - type: listen
+        audio: hawakan_mo_ang_kamay_ko_sa_daan
+        answer_tl: Hawakan mo ang kamay ko sa daan
+        extra_words: [bahay, mamaya]
+      - type: translate
+        prompt_en: Stay beside your big brother.
+        answer_tl: Manatili ka sa tabi ng kuya mo.
+        extra_words: [layo, bukas, kamay]
+  - id: travelling-with-kids-6
+    title: Feeding and naps
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: inaantok, en: sleepy }
+          - { tl: pakainin, en: to feed }
+          - { tl: gisingin, en: to wake someone }
+          - { tl: sanggol, en: baby }
+      - type: choice
+        prompt: "'Inaantok na po siya' means..."
+        answer: He is sleepy now
+        distractors: [He is hungry now, He is awake now, He is crying now]
+        audio: inaantok_na_po_siya
+        audio_text: Inaantok na po siya.
+      - type: translate
+        prompt_tl: Matutulog muna siya sa bus.
+        answer_en: He will sleep first on the bus.
+        extra_words: [eat, car, later]
+      - type: fill_blank
+        sentence: "___ mo muna ang bata bago tayo umalis."
+        translation: "Feed the child first before we leave."
+        answer: Pakainin
+        options: [Pakainin, Gisingin, Paliguan]
+      - type: translate
+        prompt_en: Can I warm the milk here?
+        answer_tl: Pwede po bang painitin dito ang gatas?
+        extra_words: [tubig, bukas, malamig]
+      - type: choice
+        prompt: "'Gisingin mo siya pagdating natin' means..."
+        answer: Wake him when we arrive
+        distractors: [Feed him when we arrive, Carry him when we arrive, Wake him before we leave]
+        audio: gisingin_mo_siya_pagdating_natin
+        audio_text: Gisingin mo siya pagdating natin.
+      - type: listen
+        audio: inaantok_na_po_siya
+        answer_tl: Inaantok na po siya
+        extra_words: [gutom, gising]
+      - type: translate
+        prompt_en: The baby slept the whole trip.
+        answer_tl: Natulog ang sanggol sa buong biyahe.
+        extra_words: [umiyak, bukas, gatas]

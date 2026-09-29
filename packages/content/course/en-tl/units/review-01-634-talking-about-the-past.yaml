@@ -1,0 +1,456 @@
+# Generated from 634-talking-about-the-past.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: talking-about-the-past-review-01
+title: Talking about the past - Review 1
+section: fluency
+description: "Review talking about the past. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: talking-about-the-past-1-review-01
+    title: Noon at dati - Recognition
+    xp: 10
+    exercises:
+      - audio: dati_akong_naglalakad_papasok_araw_araw
+        audio_text: Dati akong naglalakad papasok araw-araw.
+        type: choice
+        prompt: Which sentence describes a habit in the past?
+        answer: Dati akong naglalakad papasok araw-araw.
+        distractors:
+          - Naglalakad ako ngayon.
+          - Maglalakad ako bukas.
+          - Ayoko maglakad.
+      - audio: noong_bata_pa_ako_sa_probinsya_kami_nakatira
+        type: translate
+        prompt_tl: Noong bata pa ako, sa probinsya kami nakatira.
+        answer_en: When I was a child, we lived in the province.
+        accept:
+          - Back when I was small we lived in the countryside
+        extra_words:
+          - now
+          - city
+          - tomorrow
+      - type: fill_blank
+        sentence: ___ akong mahiyain, pero nagbago na ako.
+        translation: I used to be shy, but I've changed.
+        answer: Dati
+        options:
+          - Dati
+          - Bukas
+          - Ngayon
+      - type: translate
+        prompt_en: We met last year at a wedding.
+        answer_tl: Nagkakilala kami noong isang taon sa isang kasal.
+        extra_words:
+          - bukas
+          - hindi
+          - mahal
+      - audio: dati_akong_naglalakad_papasok_araw_araw
+        type: listen
+        answer_tl: Dati akong naglalakad papasok araw-araw
+        accept:
+          - Dati akong naglalakad papasok araw araw
+        extra_words:
+          - noong
+          - kagabi
+        grading:
+          hyphens: true
+      - audio: noong_panahon_namin
+        audio_text: Noong panahon namin
+        type: choice
+        prompt: "'Noong panahon namin' means..."
+        answer: Back in our day
+        distractors:
+          - In the coming days
+          - At this very moment
+          - Next season
+      - audio: kagabi_kaming_nag_usap_tungkol_diyan
+        type: fill_blank
+        sentence: ___ kaming nag-usap tungkol diyan.
+        translation: We talked about that last night.
+        answer: Kagabi
+        options:
+          - Kagabi
+          - Bukas
+          - Mamaya
+      - type: match
+        pairs:
+          - tl: noong
+            en: back when
+          - tl: dati
+            en: used to / formerly
+          - tl: kagabi
+            en: last night
+          - tl: noong isang taon
+            en: last year
+  - id: talking-about-the-past-2-review-01
+    title: Habang at nang - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: While we were eating, the power went out.
+        answer_tl: Habang kumakain kami, nawalan ng kuryente.
+        extra_words:
+          - tubig
+          - bukas
+          - mahal
+      - type: fill_blank
+        sentence: ___ dumating siya, tulog na ang lahat.
+        translation: When he arrived, everyone was already asleep.
+        answer: Nang
+        options:
+          - Nang
+          - Ng
+          - Kaya
+        grading:
+          ng_nang: true
+      - audio: samantala_naghihintay_pa_rin_kami_sa_labas
+        type: translate
+        prompt_tl: Samantala, naghihintay pa rin kami sa labas ng gusali.
+        answer_en: Meanwhile, we were still waiting outside the building.
+        accept:
+          - In the meantime we kept waiting outside the building
+        extra_words:
+          - inside
+          - tomorrow
+          - cheaper
+      - audio: habang_naglalakad_ako_biglang_umulan
+        type: listen
+        answer_tl: Habang naglalakad ako, biglang umulan
+        accept:
+          - Habang naglalakad ako biglang umulan
+        extra_words:
+          - samantala
+          - dumating
+      - audio: umalis_siya_nang_walang_paalam
+        audio_text: Umalis siya nang walang paalam.
+        hint: '"nang" before a manner or degree phrase; "ng" for objects and possession.'
+        type: choice
+        prompt: Why is 'nang' used in 'Umalis siya nang walang paalam'?
+        answer: It links a manner phrase to the verb
+        distractors:
+          - It marks a possessor
+          - It marks a plural
+          - It marks a question
+      - audio: bigla_na_lang_siyang_tumahimik
+        type: fill_blank
+        sentence: ___ na lang siyang tumahimik sa gitna ng usapan.
+        translation: He suddenly went quiet in the middle of the conversation.
+        answer: Bigla
+        options:
+          - Bigla
+          - Dahan
+          - Tuwing
+      - audio: habang_naglalakad_ako_biglang_umulan
+        audio_text: Habang naglalakad ako, biglang umulan.
+        type: choice
+        prompt: Which sentence sets a background action and an interrupting event?
+        answer: Habang naglalakad ako, biglang umulan.
+        distractors:
+          - Naglakad ako at umulan.
+          - Umulan kahapon.
+          - Maglalakad ako mamaya.
+      - type: match
+        pairs:
+          - tl: habang
+            en: while
+          - tl: bigla
+            en: suddenly
+          - tl: nang dumating
+            en: when (someone) arrived
+          - tl: samantala
+            en: meanwhile
+  - id: talking-about-the-past-3-review-01
+    title: Pagkukuwento - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Sa ___, nakuha rin namin ang gusto namin.
+        translation: In the end, we did get what we wanted.
+        answer: huli
+        options:
+          - huli
+          - umaga
+          - tabi
+      - type: translate
+        prompt_en: You won't believe what happened next.
+        answer_tl: Hindi mo maniniwala sa sumunod na nangyari.
+        extra_words:
+          - alam
+          - mahal
+          - bukas
+      - audio: may_nangyari_sa_akin_kahapon
+        type: listen
+        answer_tl: May nangyari sa akin kahapon
+        extra_words:
+          - kuwento
+          - pagkatapos
+      - audio: ang_haba_ng_kuwento_pero
+        audio_text: Ang haba ng kuwento, pero...
+        type: choice
+        prompt: "'Ang haba ng kuwento, pero...' signals that the speaker is about to..."
+        answer: Give a short version of a long story
+        distractors:
+          - Refuse to tell the story
+          - Ask a question
+          - Change the subject entirely
+      - audio: hindi_ko_malilimutan_ang_araw_na_iyon
+        type: fill_blank
+        sentence: Hindi ko ___ ang araw na iyon habang buhay.
+        translation: I won't forget that day as long as I live.
+        answer: malilimutan
+        options:
+          - malilimutan
+          - mabibili
+          - matatapos
+      - type: match
+        pairs:
+          - tl: kuwento
+            en: story
+          - tl: pagkatapos noon
+            en: after that
+          - tl: sa huli
+            en: in the end
+          - tl: hindi ko malilimutan
+            en: I'll never forget
+      - audio: may_nangyari_sa_akin_kahapon_na_hindi_ko
+        audio_text: May nangyari sa akin kahapon na hindi ko malilimutan.
+        type: choice
+        prompt: Which is a natural way to start telling a story?
+        answer: May nangyari sa akin kahapon na hindi ko malilimutan.
+        distractors:
+          - Wala akong kuwento.
+          - Tapos na ang kuwento.
+          - Bukas na lang.
+      - audio: pagkatapos_noon_tumawa_na_lang_kami
+        type: translate
+        prompt_tl: Pagkatapos noon, tumawa na lang kami dahil wala nang magagawa.
+        answer_en: After that, we just laughed because there was nothing else to do.
+        accept:
+          - Afterwards we just laughed since nothing could be done
+        extra_words:
+          - cried
+          - cheaper
+          - tomorrow
+  - id: talking-about-the-past-4-review-01
+    title: Mga pagbabago - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: The kids have grown so much.
+        answer_tl: Ang laki na ng mga bata.
+        accept:
+          - Sobrang laki na ng mga bata
+        extra_words:
+          - maliit
+          - bukas
+          - mahal
+      - audio: dati_tahimik_dito_ngayon_puro_gusali_na
+        type: listen
+        answer_tl: Dati tahimik dito, ngayon puro gusali na
+        accept:
+          - Dati tahimik dito ngayon puro gusali na
+        extra_words:
+          - nagbago
+          - nawala
+      - audio: hindi_na_katulad_dati
+        audio_text: Hindi na katulad dati.
+        type: choice
+        prompt: "'Hindi na katulad dati' expresses..."
+        answer: Things aren't the way they used to be
+        distractors:
+          - Everything is the same
+          - It got cheaper
+          - It's brand new
+      - audio: lumaki_nang_husto_ang_lungsod
+        type: fill_blank
+        sentence: ___ nang husto ang lungsod sa loob ng sampung taon.
+        translation: The city grew a great deal in ten years.
+        answer: Lumaki
+        options:
+          - Lumaki
+          - Lumiit
+          - Nawala
+      - audio: dati_tahimik_dito_ngayon_puro_gusali_na
+        audio_text: Dati tahimik dito, ngayon puro gusali na.
+        type: choice
+        prompt: Which sentence contrasts then and now?
+        answer: Dati tahimik dito, ngayon puro gusali na.
+        distractors:
+          - Tahimik dito.
+          - Marami nang gusali.
+          - Gusto ko dito.
+      - type: match
+        pairs:
+          - tl: nagbago
+            en: it changed
+          - tl: nawala
+            en: it disappeared
+          - tl: lumaki
+            en: it grew
+          - tl: hindi na katulad dati
+            en: not like it used to be
+      - audio: marami_nang_nagbago_simula_noong_huli_tayong_nagkita
+        type: translate
+        prompt_tl: Marami nang nagbago simula noong huli tayong nagkita.
+        answer_en: A lot has changed since we last saw each other.
+        accept:
+          - Much has changed since the last time we met
+        extra_words:
+          - nothing
+          - cheaper
+          - tomorrow
+      - type: fill_blank
+        sentence: ___ na ang lumang palengke, mall na ngayon.
+        translation: The old market is gone, it's a mall now.
+        answer: Wala
+        options:
+          - Wala
+          - Bukas
+          - Malapit
+  - id: talking-about-the-past-5-review-01
+    title: Pagsisisi at pasasalamat - Recognition
+    xp: 10
+    exercises:
+      - audio: buti_na_lang_naghintay_kami
+        type: listen
+        answer_tl: Buti na lang naghintay kami
+        extra_words:
+          - nagsisisi
+          - salamat
+      - audio: wala_na_akong_magagawa_doon
+        audio_text: Wala na akong magagawa doon.
+        type: choice
+        prompt: "'Wala na akong magagawa doon' means..."
+        answer: There's nothing I can do about it now
+        distractors:
+          - I'll fix it tomorrow
+          - I never tried
+          - I'm still angry
+      - audio: kung_sana_ako_nakinig_sa_payo_mo
+        type: fill_blank
+        sentence: ___ sana ako nakinig sa payo mo.
+        translation: I wish I had listened to your advice.
+        answer: Kung
+        options:
+          - Kung
+          - Kaya
+          - Habang
+      - type: match
+        pairs:
+          - tl: sana
+            en: if only / I wish
+          - tl: nagsisisi ako
+            en: I regret it
+          - tl: buti na lang
+            en: good thing
+          - tl: salamat sa
+            en: thanks to
+      - audio: buti_na_lang_naghintay_kami_kung_hindi_ay
+        type: translate
+        prompt_tl: Buti na lang naghintay kami, kung hindi ay hindi kami nakasakay.
+        answer_en: Good thing we waited, otherwise we wouldn't have gotten a ride.
+        accept:
+          - It's lucky we waited, or we would have missed the ride
+        extra_words:
+          - walked
+          - cheaper
+          - tomorrow
+      - audio: sana_hindi_ko_na_lang_ibinenta_ang_kotse
+        audio_text: Sana hindi ko na lang ibinenta ang kotse.
+        type: choice
+        prompt: Which expresses regret about something already done?
+        answer: Sana hindi ko na lang ibinenta ang kotse.
+        distractors:
+          - Ibebenta ko ang kotse.
+          - Maganda ang kotse ko.
+          - Wala akong kotse.
+      - type: fill_blank
+        sentence: ___ ako sa desisyon ko noon, pero natuto rin ako.
+        translation: I regret my decision back then, but I did learn from it.
+        answer: Nagsisisi
+        options:
+          - Nagsisisi
+          - Natutuwa
+          - Natutulog
+      - type: translate
+        prompt_en: Thanks to my friends, I got through that year.
+        answer_tl: Salamat sa mga kaibigan ko, nalampasan ko ang taong iyon.
+        extra_words:
+          - wala
+          - bukas
+          - mahal
+  - id: talking-about-the-past-6-review-01
+    title: Mahabang kuwento - Recognition
+    xp: 10
+    exercises:
+      - audio: ikaw_naman_may_ganoon_ka_na_rin_bang_naranasan
+        audio_text: Ikaw naman, may ganoon ka na rin bang naranasan?
+        type: choice
+        prompt: Which line invites the other person to share their own story?
+        answer: Ikaw naman, may ganoon ka na rin bang naranasan?
+        distractors:
+          - Tapos na ako.
+          - Huwag ka nang magkuwento.
+          - Wala akong interes.
+      - audio: nawawala_pa_rin_ang_bagahe_ko_hanggang_ngayon
+        type: fill_blank
+        sentence: ___ pa rin ang bagahe ko hanggang ngayon.
+        translation: My luggage is still lost up to now.
+        answer: Nawawala
+        options:
+          - Nawawala
+          - Nakita
+          - Nabili
+      - audio: ang_hirap_naantala_ang_eroplano_ng_apat_na_oras
+        audio_text: Ang hirap — naantala ang eroplano ng apat na oras, tapos nawala pa ang bagahe ko.
+        type: choice
+        prompt: Which answer to 'Kumusta ang biyahe mo?' actually tells a story?
+        answer: Ang hirap — naantala ang eroplano ng apat na oras, tapos nawala pa ang bagahe ko.
+        distractors:
+          - Okay lang.
+          - Biyahe lang.
+          - Bukas na lang.
+      - type: match
+        pairs:
+          - tl: naantala
+            en: got delayed
+          - tl: nawala
+            en: got lost
+          - tl: sa kabila noon
+            en: despite that
+          - tl: sa kabuuan
+            en: overall
+      - audio: sa_kabila_ng_lahat_masaya_pa_rin_ako_na_natuloy_ang_biyahe
+        type: translate
+        prompt_tl: Sa kabila ng lahat, masaya pa rin ako na natuloy ang biyahe.
+        answer_en: Despite everything, I'm still glad the trip pushed through.
+        accept:
+          - In spite of it all, I'm happy the trip happened
+        extra_words:
+          - cancelled
+          - cheaper
+          - angry
+      - type: fill_blank
+        sentence: Sa ___, sulit naman ang buong linggo.
+        translation: Overall, the whole week was worth it.
+        answer: kabuuan
+        options:
+          - kabuuan
+          - kanto
+          - kanan
+      - type: translate
+        prompt_en: I'd tell you the whole thing, but it would take an hour.
+        answer_tl: Ikukuwento ko sana ang buong nangyari, pero aabutin tayo ng isang oras.
+        extra_words:
+          - maikli
+          - bukas
+          - mura
+      - audio: sa_kabila_ng_lahat_masaya_pa_rin_ako
+        type: listen
+        answer_tl: Sa kabila ng lahat, masaya pa rin ako
+        accept:
+          - Sa kabila ng lahat masaya pa rin ako
+        extra_words:
+          - naantala
+          - kabuuan

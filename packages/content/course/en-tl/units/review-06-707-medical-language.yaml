@@ -1,0 +1,403 @@
+# Generated from 707-medical-language.yaml. Review pass 6 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: medical-language-review-06
+title: Medical language - Review 6
+section: mastery
+description: "Review medical language. Recommended interval: one month later."
+tip: Answer from memory before using choices or hints. This durable recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: medical-language-6-review-06
+    title: Talking about health with family - Durable recall
+    xp: 10
+    exercises:
+      - audio: magpahinga_ka_muna_huwag_kang_magmadaling_bumalik_sa
+        type: translate
+        prompt_tl: Magpahinga ka muna, huwag kang magmadaling bumalik sa trabaho.
+        answer_en: Rest first, don't rush back to work.
+        accept:
+          - Take a rest first, do not hurry back to work
+        extra_words:
+          - run, expensive, market, sang
+      - type: match
+        pairs:
+          - tl: pakiramdam
+            en: how one feels
+          - tl: paggaling
+            en: recovery
+          - tl: pahinga
+            en: rest
+          - tl: alaga
+            en: care, looking after
+      - audio: kumusta_na_po_ang_pakiramdam_ninyo
+        audio_text: Kumusta na po ang pakiramdam ninyo?
+        type: choice
+        prompt: "'Kumusta na po ang pakiramdam ninyo?' is asked..."
+        answer: To someone recovering from illness
+        distractors:
+          - To a stranger on the street
+          - To a cashier
+          - To a child playing
+      - type: choice
+        prompt: Why is 'Kaya mo pa ba?' a kinder question than 'Ayos ka lang?'
+        answer: It invites an honest no instead of a reflex yes
+        distractors:
+          - It is more formal
+          - It is more grammatical
+          - It is shorter
+      - type: fill_blank
+        sentence: Kami ang nag-___ sa kanya habang siya ay nasa ospital.
+        translation: We were the ones caring for him while he was in the hospital.
+        answer: alaga
+        options:
+          - alaga
+          - luto
+          - laba
+      - audio: magpahinga_ka_muna
+        type: listen
+        answer_tl: Magpahinga ka muna
+        extra_words:
+          - pakiramdam, paggaling, trabaho
+      - type: translate
+        prompt_en: My grandfather has high blood pressure and diabetes.
+        answer_tl: May alta-presyon at diyabetis ang lolo ko.
+        extra_words:
+          - wala, bata, bukas
+        grading:
+          hyphens: true
+      - type: fill_blank
+        sentence: Dahan-dahan po ang ___ ng inyong ina, ngunit maayos naman.
+        translation: Your mother's recovery is slow, but she is doing all right.
+        answer: paggaling
+        options:
+          - paggaling
+          - pagkain
+          - paglalakbay
+        grading:
+          hyphens: true
+  - id: medical-language-1-review-06
+    title: Saying what hurts - Durable recall
+    xp: 10
+    exercises:
+      - audio: nilalagnat_ako
+        type: listen
+        answer_tl: Nilalagnat ako
+        extra_words:
+          - nahihilo, masakit, ulo
+      - type: translate
+        prompt_en: My throat hurts and I cannot swallow well.
+        answer_tl: Masakit ang lalamunan ko at hindi ako makalunok nang maayos.
+        extra_words:
+          - tainga, mabilis, wala
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: ___ ako kapag mabilis akong tumayo.
+        translation: I get dizzy when I stand up quickly.
+        answer: Nahihilo
+        options:
+          - Nahihilo
+          - Nagugutom
+          - Natutulog
+      - audio: masakit_ang_tiyan_ko_mula_pa_kagabi
+        type: translate
+        prompt_tl: Masakit ang tiyan ko mula pa kagabi.
+        answer_en: My stomach has been hurting since last night.
+        accept:
+          - I have had a stomach ache since last night
+        extra_words:
+          - head, tomorrow, cheap, sang
+      - audio: nilalagnat_ako
+        audio_text: Nilalagnat ako.
+        type: choice
+        prompt: "'Nilalagnat ako' means..."
+        answer: I have a fever
+        distractors:
+          - I am hungry
+          - I am sleepy
+          - I am coughing
+      - type: match
+        pairs:
+          - tl: masakit ang ulo
+            en: headache
+          - tl: masakit ang tiyan
+            en: stomach ache
+          - tl: nilalagnat
+            en: having a fever
+          - tl: nahihilo
+            en: dizzy
+      - type: choice
+        prompt: Which is the more precise answer to 'Ano po ang masakit?'
+        answer: Masakit po ang kanang bahagi ng tiyan ko.
+        distractors:
+          - Masakit po lahat.
+          - Hindi ko po alam.
+          - Basta masakit po.
+      - type: fill_blank
+        sentence: May ___ akong tuyo tuwing gabi.
+        translation: I have a dry cough every night.
+        answer: ubo
+        options:
+          - ubo
+          - gutom
+          - tulog
+  - id: medical-language-2-review-06
+    title: How long and how bad - Durable recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Sa sukat na isa hanggang sampu, ___ po ang sakit.
+        translation: On a scale of one to ten, the pain is seven.
+        answer: pito
+        options:
+          - pito
+          - pera
+          - puno
+      - audio: gaano_na_po_katagal
+        type: listen
+        answer_tl: Gaano na po katagal
+        extra_words:
+          - palagi, sakit, araw
+      - audio: lumalala_ang_sakit_tuwing_gabi
+        type: translate
+        prompt_tl: Lumalala ang sakit tuwing gabi at bumubuti sa umaga.
+        answer_en: The pain worsens at night and improves in the morning.
+        accept:
+          - It gets worse at night and better in the morning
+        extra_words:
+          - disappears, expensive, sold, sang
+      - type: fill_blank
+        sentence: ___ araw na po akong hindi makatulog.
+        translation: I have not been able to sleep for four days now.
+        answer: Apat na
+        options:
+          - Apat na
+          - Isang
+          - Kalahating
+      - type: translate
+        prompt_en: The pain comes and goes about twice a day.
+        answer_tl: Paminsan-minsan lang ang sakit, mga dalawang beses sa isang araw.
+        extra_words:
+          - palagi, gabi, hindi
+        grading:
+          hyphens: true
+      - type: match
+        pairs:
+          - tl: tatlong araw na
+            en: for three days now
+          - tl: paminsan-minsan
+            en: once in a while
+          - tl: palagi
+            en: constantly
+          - tl: paulit-ulit
+            en: recurring
+      - audio: gaano_na_po_katagal
+        audio_text: Gaano na po katagal?
+        type: choice
+        prompt: "'Gaano na po katagal?' asks..."
+        answer: How long have you had it
+        distractors:
+          - How much does it cost
+          - How old are you
+          - How many pills
+      - type: choice
+        prompt: Which detail helps a doctor most?
+        answer: Kailan nagsimula at kung ano ang nagpapalala nito
+        distractors:
+          - Kung magkano ang gamot
+          - Kung sino ang nagsabi
+          - Kung anong araw ngayon
+  - id: medical-language-3-review-06
+    title: The consultation - Durable recall
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Bakit hindi mo sinabi na buntis ka?' — what should you always volunteer?"
+        answer: Pregnancy, allergies, and medicines you already take
+        distractors:
+          - Your salary
+          - Your address
+          - Your religion
+      - type: fill_blank
+        sentence: Ibibigay ko po ang ___ sa botika sa kanto.
+        translation: I will give the prescription to the pharmacy at the corner.
+        answer: reseta
+        options:
+          - reseta
+          - resibo
+          - retrato
+      - audio: ihiga_po_kayo_sa_kama
+        type: listen
+        answer_tl: Ihiga po kayo sa kama
+        extra_words:
+          - huminga, reseta, konsulta
+      - type: translate
+        prompt_en: I am allergic to that antibiotic.
+        answer_tl: Alerdyi po ako sa antibiyotikong iyon.
+        extra_words:
+          - gutom, dito, hindi
+      - type: fill_blank
+        sentence: Huminga po kayo nang ___ at pigilin sandali.
+        translation: Please breathe deeply and hold it for a moment.
+        answer: malalim
+        options:
+          - malalim
+          - mabilis
+          - mahina
+        grading:
+          ng_nang: true
+      - audio: magpasuri_ng_dugo_bago_magreseta
+        type: translate
+        prompt_tl: Kailangan po nating magpasuri ng dugo bago magreseta.
+        answer_en: We need to run a blood test before prescribing.
+        accept:
+          - We have to do a blood test before I prescribe anything
+        extra_words:
+          - after, cheap, sold, sang
+      - audio: ihiga_po_kayo_sa_kama
+        audio_text: Ihiga po kayo sa kama.
+        type: choice
+        prompt: The doctor says 'Ihiga po kayo sa kama.' You should...
+        answer: Lie down on the bed
+        distractors:
+          - Sit on the chair
+          - Open your mouth
+          - Go to the counter
+      - type: match
+        pairs:
+          - tl: konsulta
+            en: consultation
+          - tl: reseta
+            en: prescription
+          - tl: eksaminasyon
+            en: examination
+          - tl: pagsusuri ng dugo
+            en: blood test
+  - id: medical-language-4-review-06
+    title: Medicine instructions - Durable recall
+    xp: 10
+    exercises:
+      - audio: isang_tableta_tatlong_beses
+        audio_text: Isang tableta tatlong beses sa isang araw.
+        type: choice
+        prompt: "'Isang tableta tatlong beses sa isang araw' means..."
+        answer: One tablet three times a day
+        distractors:
+          - Three tablets once a day
+          - One tablet for three days
+          - Three tablets in the morning
+      - type: choice
+        prompt: A pharmacist says 'Wala pong stock, may generic po.' This means...
+        answer: The branded drug is out, an equivalent generic is available
+        distractors:
+          - The prescription is invalid
+          - You must see the doctor again
+          - The medicine is banned
+      - type: fill_blank
+        sentence: "May ___ ang gamot na ito: antok at tuyong bibig."
+        translation: "This medicine has side effects: drowsiness and dry mouth."
+        answer: epekto
+        options:
+          - epekto
+          - edad
+          - eroplano
+      - audio: isang_tableta_tatlong_beses
+        type: listen
+        answer_tl: Isang tableta tatlong beses sa isang araw
+        extra_words:
+          - gamot, umaga, kumain
+      - audio: huwag_pong_uminom_nang_walang_laman
+        type: translate
+        prompt_tl: Huwag pong uminom nito nang walang laman ang sikmura.
+        answer_en: Please do not take this on an empty stomach.
+        accept:
+          - Do not drink this with an empty stomach
+        extra_words:
+          - full, tomorrow, cheap, sang
+      - type: fill_blank
+        sentence: Ubusin po ninyo ang antibiyotiko kahit ___ na kayo.
+        translation: Please finish the antibiotic even if you already feel better.
+        answer: magaling
+        options:
+          - magaling
+          - may sakit
+          - gutom
+      - type: translate
+        prompt_en: Take the medicine after eating so your stomach does not hurt.
+        answer_tl: Inumin po ang gamot pagkatapos kumain upang hindi sumakit ang tiyan.
+        extra_words:
+          - bago, tumakbo, wala
+      - type: match
+        pairs:
+          - tl: pagkatapos kumain
+            en: after meals
+          - tl: bago matulog
+            en: before sleeping
+          - tl: tuwing umaga
+            en: every morning
+          - tl: kapag masakit
+            en: as needed for pain
+  - id: medical-language-5-review-06
+    title: Emergencies - Durable recall
+    xp: 10
+    exercises:
+      - audio: tumawag_kayo_ng_ambulansya_nawalan_siya_ng_malay
+        audio_text: Tumawag kayo ng ambulansya, nawalan siya ng malay.
+        type: choice
+        prompt: Someone collapses. The most useful shout is...
+        answer: Tumawag kayo ng ambulansya, nawalan siya ng malay!
+        distractors:
+          - Ang init naman dito.
+          - Sino ba iyan?
+          - Mamaya na lang.
+      - type: match
+        pairs:
+          - tl: ospital
+            en: hospital
+          - tl: emerhensiya
+            en: emergency
+          - tl: ambulansya
+            en: ambulance
+          - tl: nawalan ng malay
+            en: lost consciousness
+      - type: choice
+        prompt: Which information do you give the ambulance dispatcher first?
+        answer: Ang eksaktong lugar at kung ano ang nangyari
+        distractors:
+          - Ang pangalan ng doktor
+          - Ang edad ng lahat sa bahay
+          - Ang presyo ng gamot
+      - type: fill_blank
+        sentence: Anong ___ ng dugo niya, kailangan ng salinan.
+        translation: What is his blood type, a transfusion is needed.
+        answer: uri
+        options:
+          - uri
+          - ulo
+          - ubo
+      - audio: tumawag_kayo_ng_ambulansya
+        type: listen
+        answer_tl: Tumawag kayo ng ambulansya
+        extra_words:
+          - ospital, emerhensiya, doktor
+      - audio: nasa_emergency_room_siya
+        type: translate
+        prompt_tl: Nasa emergency room siya, hinihintay pa ang doktor.
+        answer_en: He is in the emergency room, still waiting for the doctor.
+        accept:
+          - She is in the emergency room and still waiting for a doctor
+        extra_words:
+          - home, cheap, tomorrow, sang
+      - type: fill_blank
+        sentence: Hindi siya ___ at malamig na ang kamay niya.
+        translation: He is not breathing and his hands are already cold.
+        answer: humihinga
+        options:
+          - humihinga
+          - kumakain
+          - natutulog
+      - type: translate
+        prompt_en: He is bleeding heavily, we need to go to the hospital now.
+        answer_tl: Malakas ang pagdurugo niya, kailangan nating pumunta sa ospital ngayon.
+        extra_words:
+          - mahina, bukas, hindi

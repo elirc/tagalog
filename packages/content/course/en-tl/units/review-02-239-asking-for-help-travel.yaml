@@ -1,0 +1,374 @@
+# Generated from 239-asking-for-help-travel.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: asking-for-help-travel-review-02
+title: Asking for help - Review 2
+section: out-and-about
+description: "Review asking for help. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: asking-for-help-travel-2-review-02
+    title: I'm lost - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I am looking for this address.
+        answer_tl: Hinahanap ko po ang address na ito.
+        extra_words:
+          - nakita, bukas, mapa
+      - audio: naliligaw_po_ako
+        audio_text: Naliligaw po ako.
+        type: choice
+        prompt: "'Naliligaw po ako' means..."
+        answer: I'm lost
+        distractors:
+          - I'm late
+          - I'm tired
+          - I'm alone
+      - type: match
+        pairs:
+          - tl: naliligaw
+            en: lost
+          - tl: mapa
+            en: map
+          - tl: direksyon
+            en: directions
+          - tl: address
+            en: address
+      - type: translate
+        prompt_en: Am I going the right way?
+        answer_tl: Tama po ba ang daan ko?
+        extra_words:
+          - mali, bukas, mapa
+      - audio: malayo_pa_po_iyan
+        audio_text: Malayo pa po iyan.
+        type: choice
+        prompt: Someone says 'Malayo pa po iyan.' That means...
+        answer: That's still far
+        distractors:
+          - That's very close
+          - That's closed now
+          - That's expensive
+      - audio: nasa_maling_kalye_po_kayo
+        type: listen
+        answer_tl: Nasa maling kalye po kayo
+        extra_words:
+          - tama, mapa
+      - type: translate
+        prompt_tl: Hindi ko po alam kung nasaan ako.
+        answer_en: I don't know where I am.
+        extra_words:
+          - going, tomorrow, map
+      - type: fill_blank
+        sentence: Puwede po bang ituro sa ___ kung nasaan tayo?
+        translation: Could you point out on the map where we are?
+        answer: mapa
+        options:
+          - mapa
+          - tiket
+          - address
+  - id: asking-for-help-travel-3-review-02
+    title: Not understanding - Guided recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ po kayong magsalita, konti pa lang ang Tagalog ko.
+        translation: Please speak slower, my Tagalog is still limited.
+        answer: Pabagal
+        options:
+          - Pabagal
+          - Pabilis
+          - Palakas
+      - type: translate
+        prompt_tl: Hindi ko po maintindihan.
+        answer_en: I don't understand.
+        extra_words:
+          - hear, know, later
+      - audio: pakiulit_po
+        audio_text: Pakiulit po.
+        type: choice
+        prompt: "'Pakiulit po' means..."
+        answer: Please say that again
+        distractors:
+          - Please speak up
+          - Please wait
+          - Please write it
+      - type: match
+        pairs:
+          - tl: pakiulit
+            en: please repeat
+          - tl: pabagal
+            en: slower please
+          - tl: hindi ko maintindihan
+            en: I don't understand
+          - tl: isulat
+            en: to write down
+      - type: translate
+        prompt_tl: Pakidahan-dahan po ng pagsasalita.
+        answer_en: Please speak slowly.
+        extra_words:
+          - loud, write, wait
+      - audio: marunong_po_ba_kayo_ng_ingles
+        audio_text: Marunong po ba kayo ng Ingles?
+        type: choice
+        prompt: Which sentence asks whether they speak English?
+        answer: Marunong po ba kayo ng Ingles?
+        distractors:
+          - Taga-rito po ba kayo?
+          - Malayo po ba iyon?
+          - May mapa po ba kayo?
+      - audio: kaunti_lang_po_ang_tagalog_ko
+        type: listen
+        answer_tl: Kaunti lang po ang Tagalog ko
+        extra_words:
+          - marami
+          - Ingles
+      - type: translate
+        prompt_en: Could you write it down, please?
+        answer_tl: Pakisulat po, kung puwede.
+        extra_words:
+          - basahin, bukas, mapa
+  - id: asking-for-help-travel-4-review-02
+    title: Practical trouble - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Naubusan po ako ng load.
+        answer_en: I ran out of phone credit.
+        extra_words:
+          - money, water, time
+      - type: fill_blank
+        sentence: Puwede po bang mag-___ ng telepono ko dito?
+        translation: May I charge my phone here?
+        answer: charge
+        options:
+          - charge
+          - bayad
+          - hiram
+      - type: translate
+        prompt_en: Where is the nearest ATM?
+        answer_tl: Saan po ang pinakamalapit na ATM?
+        extra_words:
+          - pinakamalayo, bukas, palengke
+      - audio: sira_ang_telepono_ko
+        audio_text: Sira ang telepono ko.
+        type: choice
+        prompt: "'Sira ang telepono ko' means..."
+        answer: My phone is broken
+        distractors:
+          - My phone is lost
+          - My phone is off
+          - My phone is new
+      - type: match
+        pairs:
+          - tl: naubusan ng pera
+            en: ran out of money
+          - tl: sira
+            en: broken
+          - tl: singil
+            en: charge
+          - tl: ATM
+            en: cash machine
+      - type: translate
+        prompt_en: My bag is too heavy, can you help me?
+        answer_tl: Sobrang bigat po ng bag ko, matutulungan po ba ninyo ako?
+        extra_words:
+          - magaan, bukas, mura
+      - audio: puwede_po_bang_makitawag
+        audio_text: Puwede po bang makitawag?
+        type: choice
+        prompt: Which sentence asks to borrow a phone?
+        answer: Puwede po bang makitawag?
+        distractors:
+          - Puwede po bang makikain?
+          - Puwede po bang makiupo?
+          - Puwede po bang makibili?
+      - audio: may_wifi_po_ba_dito
+        type: listen
+        answer_tl: May wifi po ba dito
+        extra_words:
+          - ATM, banyo
+  - id: asking-for-help-travel-5-review-02
+    title: Understanding the answer - Guided recall
+    xp: 10
+    exercises:
+      - audio: sabihin_mo_sa_drayber_kung_saan_ka_bababa
+        type: listen
+        answer_tl: Sabihin mo sa drayber kung saan ka bababa
+        extra_words:
+          - kanto, jeep
+      - type: translate
+        prompt_en: So it's straight, then left?
+        answer_tl: Diretso po, tapos kaliwa?
+        extra_words:
+          - kanan, bukas, malayo
+      - type: fill_blank
+        sentence: ___ ka sa tapat ng simbahan.
+        translation: Get off in front of the church.
+        answer: Baba
+        options:
+          - Baba
+          - Sakay
+          - Tayo
+      - type: translate
+        prompt_tl: Sumakay ka ng jeep papuntang bayan.
+        answer_en: Take a jeep going to town.
+        extra_words:
+          - walk, market, later
+      - audio: baba_ka_sa_pangalawang_kanto
+        audio_text: Baba ka sa pangalawang kanto.
+        type: choice
+        prompt: "'Baba ka sa pangalawang kanto' means..."
+        answer: Get off at the second corner
+        distractors:
+          - Turn at the first corner
+          - Cross at the second corner
+          - Wait at the second corner
+      - type: match
+        pairs:
+          - tl: dumaan
+            en: to pass by
+          - tl: sakay
+            en: ride
+          - tl: baba ka sa
+            en: get off at
+          - tl: pangalawang kanto
+            en: second corner
+      - type: translate
+        prompt_tl: Ihahatid na lang kita hanggang doon.
+        answer_en: I'll just walk you there.
+        extra_words:
+          - map, later, jeep
+      - audio: sabay_ka_na_sa_akin
+        audio_text: Sabay ka na sa akin.
+        type: choice
+        prompt: "'Sabay ka na sa akin' means..."
+        answer: Come along with me
+        distractors:
+          - Wait for me here
+          - Go on ahead
+          - Follow the sign
+  - id: asking-for-help-travel-6-review-02
+    title: Thanking and moving on - Guided recall
+    xp: 10
+    exercises:
+      - audio: huwag_na_po_tulong_lang_ito
+        audio_text: Huwag na po, tulong lang ito.
+        type: choice
+        prompt: Which reply refuses money offered for the help?
+        answer: Huwag na po, tulong lang ito
+        distractors:
+          - Sige po, akin na
+          - Kulang po ito
+          - Dagdagan po ninyo
+      - audio: salamat_po_sa_oras_ninyo
+        type: listen
+        answer_tl: Salamat po sa oras ninyo
+        extra_words:
+          - tulong, bukas
+      - type: fill_blank
+        sentence: Sige po, ___ na po ako.
+        translation: Alright, I'll be going now.
+        answer: aalis
+        options:
+          - aalis
+          - darating
+          - matutulog
+      - type: translate
+        prompt_tl: Walang anuman, ingat po kayo.
+        answer_en: You're welcome, take care.
+        extra_words:
+          - sorry, tomorrow, help
+      - type: match
+        pairs:
+          - tl: walang anuman
+            en: you're welcome
+          - tl: ingat
+            en: take care
+          - tl: sige po
+            en: alright then
+          - tl: paalam
+            en: goodbye
+      - type: translate
+        prompt_en: You saved me, thank you very much.
+        answer_tl: Iniligtas po ninyo ako, maraming salamat.
+        extra_words:
+          - wala, bukas, mahal
+      - audio: maraming_salamat_po_malaking_tulong
+        audio_text: Maraming salamat po, malaking tulong.
+        type: choice
+        prompt: After someone helps you, the warmest reply is...
+        answer: Maraming salamat po, malaking tulong
+        distractors:
+          - Sige lang po
+          - Bawal po iyan
+          - Magkano po?
+      - type: translate
+        prompt_en: I hope I can help you someday too.
+        answer_tl: Sana matulungan ko rin kayo balang araw.
+        extra_words:
+          - hindi, bukas, pera
+  - id: asking-for-help-travel-1-review-02
+    title: Getting attention - Guided recall
+    xp: 10
+    exercises:
+      - audio: puwede_po_bang_magtanong
+        audio_text: Puwede po bang magtanong?
+        type: choice
+        prompt: "'Puwede po bang magtanong?' means..."
+        answer: May I ask something?
+        distractors:
+          - May I come in?
+          - May I sit here?
+          - May I take a photo?
+      - type: match
+        pairs:
+          - tl: excuse po
+            en: excuse me
+          - tl: pasensya na po
+            en: sorry to bother you
+          - tl: magtanong
+            en: to ask a question
+          - tl: tulong
+            en: help
+      - type: translate
+        prompt_en: Sorry to bother you.
+        answer_tl: Pasensya na po sa abala.
+        extra_words:
+          - salamat, bukas, wala
+      - audio: pasensya_na_po_magtatanong_lang
+        audio_text: Pasensya na po, magtatanong lang.
+        type: choice
+        prompt: Which is the most polite way to stop someone?
+        answer: Kuya, pasensya na po, magtatanong lang
+        distractors:
+          - Kuya, halika dito
+          - Kuya, bilis
+          - Kuya, ano ba iyan
+      - audio: puwede_po_bang_humingi_ng_tulong
+        type: listen
+        answer_tl: Puwede po bang humingi ng tulong
+        extra_words:
+          - magtanong, salamat
+      - type: fill_blank
+        sentence: ___ po, saan ang terminal?
+        translation: Excuse me, where is the terminal?
+        answer: Excuse
+        options:
+          - Excuse
+          - Salamat
+          - Paalam
+      - type: translate
+        prompt_tl: Kailangan ko po ng tulong.
+        answer_en: I need help.
+        extra_words:
+          - want, later, money
+      - audio: pasensya_na_po
+        audio_text: Pasensya na po.
+        type: choice
+        prompt: "'Pasensya na po' is used to..."
+        answer: Apologise for bothering someone
+        distractors:
+          - Thank someone warmly
+          - Say goodbye
+          - Ask for a discount

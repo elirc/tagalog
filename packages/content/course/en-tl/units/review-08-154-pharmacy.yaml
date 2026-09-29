@@ -1,0 +1,409 @@
+# Generated from 154-pharmacy.yaml. Review pass 8 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: pharmacy-review-08
+title: At the pharmacy - Review 8
+section: everyday
+description: "Review at the pharmacy. Recommended interval: three months later."
+tip: Answer from memory before using choices or hints. This long-term retention pass changes the exercise
+  order between reviews.
+lessons:
+  - id: pharmacy-2-review-08
+    title: Asking for medicine - Long-term retention
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: gamot sa lagnat
+            en: fever medicine
+          - tl: gamot sa ubo
+            en: cough medicine
+          - tl: pampatulog
+            en: sleeping aid
+          - tl: bitamina
+            en: vitamins
+      - type: translate
+        prompt_tl: Ubos na po ang stock ng gamot na iyon.
+        answer_en: We're out of stock of that medicine.
+        extra_words:
+          - cheap
+          - tomorrow
+          - prescription
+      - audio: may_gamot_po_ba_sa_ubo
+        type: listen
+        answer_tl: May gamot po ba sa ubo
+        extra_words:
+          - lagnat
+          - bitamina
+      - audio: para_kanino_po
+        audio_text: Para kanino po?
+        type: choice
+        prompt: The pharmacist asks "Para kanino po?" She wants to know...
+        answer: Who the medicine is for
+        distractors:
+          - How much you'll pay
+          - When you got sick
+          - Where you live
+      - type: fill_blank
+        sentence: Pabili po ng ___ na tableta.
+        translation: I'd like to buy six tablets.
+        answer: anim
+        options:
+          - anim
+          - isa
+          - sampu
+      - type: translate
+        prompt_en: Is there a cheaper generic?
+        answer_tl: May mas murang generic po ba?
+        extra_words:
+          - mahal
+          - wala
+          - bukas
+      - type: translate
+        prompt_tl: Para po ito sa anak ko, walong taong gulang.
+        answer_en: This is for my child, eight years old.
+        extra_words:
+          - wife
+          - ten
+          - adult
+      - audio: pabili_po_ng_gamot_sa_sakit_ng_ulo
+        audio_text: Pabili po ng gamot sa sakit ng ulo.
+        type: choice
+        prompt: How do you ask for headache medicine?
+        answer: Pabili po ng gamot sa sakit ng ulo
+        distractors:
+          - Pabili po ng gamot sa ubo
+          - Magkano po ang bitamina
+          - Saan po ang doktor
+  - id: pharmacy-3-review-08
+    title: Dosage - Long-term retention
+    xp: 10
+    exercises:
+      - audio: isang_tableta_tatlong_beses_sa_isang_araw
+        audio_text: Isang tableta, tatlong beses sa isang araw.
+        type: choice
+        prompt: "'Isang tableta, tatlong beses sa isang araw' means..."
+        answer: One tablet, three times a day
+        distractors:
+          - Three tablets once a day
+          - One tablet every three days
+          - Three tablets at bedtime
+      - type: match
+        pairs:
+          - tl: dosis
+            en: dose
+          - tl: tatlong beses
+            en: three times
+          - tl: kada anim na oras
+            en: every six hours
+          - tl: pagkatapos kumain
+            en: after eating
+      - type: translate
+        prompt_tl: Tapusin mo ang buong reseta kahit gumaling ka na.
+        answer_en: Finish the whole prescription even if you feel better.
+        extra_words:
+          - stop
+          - half
+          - doctor
+      - audio: inumin_po_pagkatapos_kumain
+        type: listen
+        answer_tl: Inumin po pagkatapos kumain
+        extra_words:
+          - bago
+          - tubig
+      - audio: ilang_araw_po_itong_iinumin
+        audio_text: Ilang araw po itong iinumin?
+        type: choice
+        prompt: How do you ask how many days to take it?
+        answer: Ilang araw po itong iinumin
+        distractors:
+          - Magkano po ito lahat
+          - Saan po ako pipila
+          - Sino po ang doktor dito
+      - type: fill_blank
+        sentence: Huwag pong inumin nang walang ___.
+        translation: Don't take it on an empty stomach.
+        answer: laman ang tiyan
+        options:
+          - laman ang tiyan
+          - tubig
+          - reseta
+      - type: translate
+        prompt_en: Take it every six hours.
+        answer_tl: Inumin kada anim na oras.
+        extra_words:
+          - araw
+          - isang
+          - bago
+      - type: translate
+        prompt_tl: Inumin po pagkatapos kumain.
+        answer_en: Take it after eating.
+        extra_words:
+          - before
+          - sleep
+          - water
+  - id: pharmacy-4-review-08
+    title: Warnings and side effects - Long-term retention
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_tl: May allergy po ako sa penicillin.
+        answer_en: I'm allergic to penicillin.
+        extra_words:
+          - none
+          - medicine
+          - doctor
+      - audio: nakakaantok_ang_gamot_na_ito
+        audio_text: Nakakaantok ang gamot na ito.
+        type: choice
+        prompt: "'Nakakaantok ang gamot na ito' means..."
+        answer: This medicine makes you drowsy
+        distractors:
+          - This medicine keeps you awake
+          - This medicine is for sleep only
+          - This medicine has no effect
+      - type: match
+        pairs:
+          - tl: side effect
+            en: side effect
+          - tl: allergy
+            en: allergy
+          - tl: antok
+            en: drowsiness
+          - tl: bawal
+            en: not allowed
+      - type: translate
+        prompt_tl: Kung may pantal, itigil mo at magpatingin ka.
+        answer_en: If you get a rash, stop and see a doctor.
+        extra_words:
+          - continue
+          - tomorrow
+          - water
+      - audio: may_allergy_po_ako
+        type: listen
+        answer_tl: May allergy po ako
+        extra_words:
+          - gamot
+          - wala
+      - audio: may_side_effect_po_ba_ito
+        audio_text: May side effect po ba ito?
+        type: choice
+        prompt: How do you ask about side effects?
+        answer: May side effect po ba ito
+        distractors:
+          - Magkano po ito
+          - Kailan po ito
+          - Saan po ito gawa
+      - type: fill_blank
+        sentence: ___ po ito sa buntis.
+        translation: This is not allowed for pregnant women.
+        answer: Bawal
+        options:
+          - Bawal
+          - Mabuti
+          - Libre
+      - type: translate
+        prompt_en: Don't drive after taking it.
+        answer_tl: Huwag pong magmaneho pagkatapos uminom nito.
+        extra_words:
+          - matulog
+          - bukas
+          - kumain
+  - id: pharmacy-5-review-08
+    title: Paying and other items - Long-term retention
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_en: Do you accept the senior citizen discount?
+        answer_tl: Tinatanggap po ba ninyo ang senior citizen discount?
+        extra_words:
+          - bayad
+          - wala
+          - mahal
+      - type: translate
+        prompt_tl: Pabili rin po ng alcohol at benda.
+        answer_en: I'd also like to buy alcohol and a bandage.
+        extra_words:
+          - medicine
+          - tomorrow
+          - cheap
+      - type: match
+        pairs:
+          - tl: benda
+            en: bandage
+          - tl: alcohol
+            en: rubbing alcohol
+          - tl: thermometer
+            en: thermometer
+          - tl: face mask
+            en: face mask
+      - audio: magkano_po_lahat
+        audio_text: Magkano po lahat?
+        type: choice
+        prompt: "'Magkano po lahat?' at the pharmacy asks..."
+        answer: How much is everything
+        distractors:
+          - Where's the doctor
+          - Is it in stock
+          - What's the dosage
+      - type: translate
+        prompt_tl: Itago mo ang resibo, baka kailanganin sa reimbursement.
+        answer_en: Keep the receipt, you may need it for reimbursement.
+        extra_words:
+          - throw
+          - medicine
+          - doctor
+      - audio: pabili_rin_po_ng_alcohol
+        type: listen
+        answer_tl: Pabili rin po ng alcohol
+        extra_words:
+          - gamot
+          - benda
+      - type: choice
+        prompt: How do you ask if they have a thermometer?
+        answer: May thermometer po ba kayo
+        distractors:
+          - May doktor po ba kayo
+          - May pila po ba kayo
+          - May reseta po ba kayo
+      - type: fill_blank
+        sentence: Pakisama na rin po ang ___.
+        translation: Please include the receipt as well.
+        answer: resibo
+        options:
+          - resibo
+          - reseta
+          - gamot
+  - id: pharmacy-6-review-08
+    title: A pharmacy visit - Long-term retention
+    xp: 15
+    exercises:
+      - type: match
+        pairs:
+          - tl: mabisa
+            en: effective
+          - tl: kahon
+            en: box
+          - tl: magpatingin
+            en: to see a doctor
+          - tl: inirerekomenda
+            en: recommended
+      - type: fill_blank
+        sentence: Kung hindi gumaling sa ___ araw, magpatingin ka na.
+        translation: If it doesn't get better in three days, see a doctor.
+        answer: tatlong
+        options:
+          - tatlong
+          - sampung
+          - tatlumpung
+      - type: translate
+        prompt_en: I'll take one box, please.
+        answer_tl: Isang kahon po, salamat.
+        extra_words:
+          - dalawa
+          - wala
+          - bukas
+      - audio: ito_po_ang_pinakamabisa_at_mura
+        audio_text: Ito po ang pinakamabisa at mura.
+        type: choice
+        prompt: The pharmacist says "Ito po ang pinakamabisa at mura." She means...
+        answer: This is the most effective and cheap
+        distractors:
+          - This is the most expensive
+          - This one is out of stock
+          - This needs a prescription
+      - type: translate
+        prompt_tl: Ano po ang inirerekomenda ninyo sa sipon?
+        answer_en: What do you recommend for colds?
+        extra_words:
+          - where
+          - price
+          - fever
+      - type: translate
+        prompt_tl: Huwag kang basta-basta bumili ng antibiotic.
+        answer_en: Don't just buy antibiotics on your own.
+        extra_words:
+          - always
+          - cheap
+          - pharmacy
+      - type: choice
+        prompt: How do you say you'd rather ask a doctor first?
+        answer: Magtatanong muna ako sa doktor
+        distractors:
+          - Kukunin ko na kahit ano
+          - Hindi ko na kailangan ng doktor
+          - Bibili ako ng lahat ng gamot
+      - audio: salamat_po_sa_tulong
+        type: listen
+        answer_tl: Salamat po sa tulong
+        extra_words:
+          - gamot
+          - bukas
+  - id: pharmacy-1-review-08
+    title: Pharmacy words - Long-term retention
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Do you have medicine for a cough?
+        answer_tl: May gamot po ba kayo sa ubo?
+        extra_words:
+          - lagnat
+          - wala
+          - mahal
+      - audio: syrup
+        audio_text: Syrup.
+        type: choice
+        prompt: "'Syrup' is usually for..."
+        answer: Children or coughs
+        distractors:
+          - Skin wounds
+          - Eye drops
+          - Blood pressure only
+      - audio: bibili_ako_ng_gamot
+        type: listen
+        answer_tl: Bibili ako ng gamot
+        extra_words:
+          - botika
+          - bukas
+      - type: fill_blank
+        sentence: Kailangan po ba ng ___ para dito?
+        translation: Is a prescription needed for this?
+        answer: reseta
+        options:
+          - reseta
+          - resibo
+          - pila
+      - type: translate
+        prompt_tl: Bibili ako ng gamot sa botika.
+        answer_en: I'll buy medicine at the pharmacy.
+        extra_words:
+          - sell
+          - hospital
+          - tomorrow
+      - audio: reseta
+        audio_text: Reseta.
+        type: choice
+        prompt: "'Reseta' means..."
+        answer: A doctor's prescription
+        distractors:
+          - A receipt
+          - A recipe
+          - A referral letter
+      - audio: botika
+        audio_text: Botika.
+        type: choice
+        prompt: "'Botika' means..."
+        answer: Pharmacy
+        distractors:
+          - Clinic
+          - Hospital
+          - Laboratory
+      - type: match
+        pairs:
+          - tl: botika
+            en: pharmacy
+          - tl: gamot
+            en: medicine
+          - tl: tableta
+            en: tablet
+          - tl: reseta
+            en: prescription

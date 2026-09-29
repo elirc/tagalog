@@ -1,0 +1,373 @@
+# Generated from 253-public-market-tour.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: public-market-tour-review-02
+title: The public market - Review 2
+section: out-and-about
+description: "Review the public market. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: public-market-tour-2-review-02
+    title: Quantities - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Two kilos of tomatoes, please.
+        answer_tl: Dalawang kilo pong kamatis.
+        extra_words:
+          - isa, sibuyas, bukas
+      - audio: isang_tali_ng_sitaw
+        audio_text: Isang tali ng sitaw.
+        type: choice
+        prompt: "'Isang tali ng sitaw' means..."
+        answer: One bundle of string beans
+        distractors:
+          - One kilo of string beans
+          - One piece of string bean
+          - One sack of string beans
+      - type: match
+        pairs:
+          - tl: kilo
+            en: kilo
+          - tl: tali
+            en: bundle
+          - tl: piraso
+            en: piece
+          - tl: dosena
+            en: dozen
+      - type: translate
+        prompt_en: That's too much, make it half.
+        answer_tl: Sobra po iyan, kalahati na lang.
+        extra_words:
+          - kulang, dagdag, bukas
+      - audio: puwede_po_bang_kaunti_lang
+        audio_text: Puwede po bang kaunti lang?
+        type: choice
+        prompt: Which sentence asks for a smaller amount?
+        answer: Puwede po bang kaunti lang?
+        distractors:
+          - Puwede po bang dagdagan?
+          - Puwede po bang libre?
+          - Puwede po bang bukas na lang?
+      - audio: kalahating_kilo_lang_po
+        type: listen
+        answer_tl: Kalahating kilo lang po
+        extra_words:
+          - isa, dalawa
+      - type: translate
+        prompt_tl: Tatlong piraso lang po, tingi.
+        answer_en: Just three pieces, retail.
+        extra_words:
+          - kilo, bundle, tomorrow
+      - type: fill_blank
+        sentence: Isang ___ pong itlog.
+        translation: One dozen eggs, please.
+        answer: dosena
+        options:
+          - dosena
+          - kilo
+          - tali
+  - id: public-market-tour-3-review-02
+    title: Vegetables and fruit - Guided recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Magkano po ang isang ___ ng saging?
+        translation: How much is one hand of bananas?
+        answer: piling
+        options:
+          - piling
+          - kilo
+          - dosena
+      - type: translate
+        prompt_tl: Hinog na po ba ang mangga?
+        answer_en: Is the mango ripe?
+        extra_words:
+          - green, cheap, tomorrow
+      - audio: sariwa_ba_ito
+        audio_text: Sariwa ba ito?
+        type: choice
+        prompt: "'Sariwa ba ito?' means..."
+        answer: Is this fresh?
+        distractors:
+          - Is this ripe?
+          - Is this cheap?
+          - Is this local?
+      - type: match
+        pairs:
+          - tl: kamatis
+            en: tomato
+          - tl: sibuyas
+            en: onion
+          - tl: kalabasa
+            en: squash
+          - tl: saging
+            en: banana
+      - type: translate
+        prompt_tl: Pumili po kayo ng gusto ninyo.
+        answer_en: Pick whichever ones you like.
+        extra_words:
+          - pay, wait, tomorrow
+      - audio: hilaw_pa
+        audio_text: Hilaw pa.
+        type: choice
+        prompt: "'Hilaw pa' means..."
+        answer: It's still unripe
+        distractors:
+          - It's overripe
+          - It's cooked
+          - It's spoiled
+      - audio: bagong_ani_po_ang_gulay_na_ito
+        type: listen
+        answer_tl: Bagong ani po ang gulay na ito
+        extra_words:
+          - luma, mahal
+      - type: translate
+        prompt_en: Do you have local garlic?
+        answer_tl: May lokal po ba kayong bawang?
+        extra_words:
+          - wala, sibuyas, bukas
+  - id: public-market-tour-4-review-02
+    title: Meat and fish - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Walang buto po sana.
+        answer_en: Without bones, if possible.
+        extra_words:
+          - skin, fat, tomorrow
+      - type: fill_blank
+        sentence: Pakitanggal po ang ___ ng manok.
+        translation: Please remove the chicken skin.
+        answer: balat
+        options:
+          - balat
+          - buto
+          - laman
+      - type: translate
+        prompt_en: One kilo of pork belly, please.
+        answer_tl: Isang kilo pong liempo.
+        extra_words:
+          - manok, dalawa, bukas
+      - audio: pakihiwa_po_nang_manipis
+        audio_text: Pakihiwa po nang manipis.
+        type: choice
+        prompt: "'Pakihiwa po nang manipis' means..."
+        answer: Please slice it thin
+        distractors:
+          - Please slice it thick
+          - Please leave it whole
+          - Please grind it
+      - type: match
+        pairs:
+          - tl: baboy
+            en: pork
+          - tl: baka
+            en: beef
+          - tl: manok
+            en: chicken
+          - tl: hiwain
+            en: to slice
+      - type: translate
+        prompt_en: Is this beef or carabao meat?
+        answer_tl: Baka po ba ito o karne ng kalabaw?
+        extra_words:
+          - manok, baboy, bukas
+      - audio: pakilinis_po_ng_isda
+        audio_text: Pakilinis po ng isda.
+        type: choice
+        prompt: Which sentence asks the fishmonger to clean it?
+        answer: Pakilinis po ng isda
+        distractors:
+          - Pakiluto po ng isda
+          - Pakitimbang po ng gulay
+          - Pakibalot po ng karne
+      - audio: sariwang_sariwa_po_ang_isda_ngayon
+        type: listen
+        answer_tl: Sariwang-sariwa po ang isda ngayon
+        extra_words:
+          - luma, mahal
+  - id: public-market-tour-5-review-02
+    title: Prices and change - Guided recall
+    xp: 10
+    exercises:
+      - audio: sige_po_bigyan_ko_kayo_ng_tawad
+        type: listen
+        answer_tl: Sige po, bigyan ko kayo ng tawad
+        extra_words:
+          - hindi, mahal
+      - type: translate
+        prompt_tl: Wala po akong barya, limang daan lang.
+        answer_en: I don't have small change, only five hundred.
+        extra_words:
+          - price, tomorrow, discount
+      - type: fill_blank
+        sentence: Kulang po ang ___ ninyo sa akin.
+        translation: You gave me too little change.
+        answer: sukli
+        options:
+          - sukli
+          - presyo
+          - barya
+      - type: translate
+        prompt_en: Can you give me a little discount?
+        answer_tl: Puwede po bang tawad nang kaunti?
+        extra_words:
+          - dagdag, mahal, bukas
+      - audio: tumaas_ang_presyo_ng_bigas
+        audio_text: Tumaas ang presyo ng bigas.
+        type: choice
+        prompt: "'Tumaas ang presyo ng bigas' means..."
+        answer: The price of rice went up
+        distractors:
+          - The price of rice went down
+          - Rice is sold out
+          - Rice is on sale
+      - type: match
+        pairs:
+          - tl: presyo
+            en: price
+          - tl: tawad
+            en: discount
+          - tl: sukli
+            en: change
+          - tl: barya
+            en: coins
+      - type: translate
+        prompt_en: I'll come back to you next time.
+        answer_tl: Sa inyo ulit ako babalik sa susunod.
+        extra_words:
+          - hindi, bukas, mahal
+      - audio: suki
+        audio_text: Suki.
+        type: choice
+        prompt: "'Suki' refers to..."
+        answer: A regular customer or seller
+        distractors:
+          - A market official
+          - A first-time buyer
+          - A wholesale trader
+  - id: public-market-tour-6-review-02
+    title: A full market run - Guided recall
+    xp: 10
+    exercises:
+      - audio: puwede_po_bang_tulungan_ako_sa_mga_bag
+        audio_text: Puwede po bang tulungan ako sa mga bag?
+        type: choice
+        prompt: Which sentence asks a porter for help with the bags?
+        answer: Kuya, puwede po bang tulungan ako sa mga bag?
+        distractors:
+          - Kuya, magkano po ang isda?
+          - Kuya, saan po ang gulayan?
+          - Kuya, bukas po ba kayo?
+      - audio: salamat_po_suki_balik_kayo
+        type: listen
+        answer_tl: Salamat po suki, balik kayo
+        extra_words:
+          - paalam, bukas
+      - type: fill_blank
+        sentence: Mabigat na po, tama na ang ___ ko.
+        translation: It's heavy now, that's enough of my shopping.
+        answer: pinamili
+        options:
+          - pinamili
+          - listahan
+          - sukli
+      - type: translate
+        prompt_tl: May dala po akong sariling bag.
+        answer_en: I brought my own bag.
+        extra_words:
+          - wala, plastic, tomorrow
+      - type: match
+        pairs:
+          - tl: listahan
+            en: shopping list
+          - tl: bayad
+            en: payment
+          - tl: bag na tela
+            en: cloth bag
+          - tl: mabigat
+            en: heavy
+      - type: translate
+        prompt_en: A kilo of tomatoes, two bundles of greens, and a dozen eggs.
+        answer_tl: Isang kilong kamatis, dalawang taling gulay, at isang dosenang itlog.
+        extra_words:
+          - manok, tatlo, bukas
+      - audio: magandang_umaga_po_magkano_ang_kamatis
+        audio_text: Magandang umaga po, magkano ang kamatis?
+        type: choice
+        prompt: You arrive with a list. The natural opener to a vendor is...
+        answer: Magandang umaga po, magkano ang kamatis?
+        distractors:
+          - Magandang umaga po, saan po kayo nakatira?
+          - Magandang umaga po, sarado na po ba kayo?
+          - Magandang umaga po, taga-saan po kayo?
+      - type: translate
+        prompt_en: Thank you, everything I needed is here.
+        answer_tl: Salamat po, nandito lahat ng kailangan ko.
+        extra_words:
+          - wala, bukas, mahal
+  - id: public-market-tour-1-review-02
+    title: Sections of the market - Guided recall
+    xp: 10
+    exercises:
+      - audio: isdaan
+        audio_text: Isdaan.
+        type: choice
+        prompt: "'Isdaan' means..."
+        answer: The fish section
+        distractors:
+          - The fruit section
+          - The rice section
+          - The dry goods section
+      - type: match
+        pairs:
+          - tl: palengke
+            en: public market
+          - tl: gulayan
+            en: vegetable section
+          - tl: karnehan
+            en: meat section
+          - tl: isdaan
+            en: fish section
+      - type: translate
+        prompt_en: The market is busiest in the morning.
+        answer_tl: Pinakamatao ang palengke sa umaga.
+        extra_words:
+          - tahimik, gabi, bukas
+      - audio: tingi
+        audio_text: Tingi.
+        type: choice
+        prompt: "'Tingi' means..."
+        answer: Buying in small retail amounts
+        distractors:
+          - Buying wholesale
+          - Buying on credit
+          - Buying at a discount
+      - audio: saan_po_ang_prutasan
+        type: listen
+        answer_tl: Saan po ang prutasan
+        extra_words:
+          - gulayan, karnehan
+      - type: fill_blank
+        sentence: Dumaan muna tayo sa ___ para sa gulay.
+        translation: Let's go through the vegetable section first for greens.
+        answer: gulayan
+        options:
+          - gulayan
+          - isdaan
+          - karnehan
+      - type: translate
+        prompt_tl: Nasa dulo ang karnehan.
+        answer_en: The meat section is at the far end.
+        extra_words:
+          - front, fish, tomorrow
+      - audio: anong_atin
+        audio_text: Ano'ng atin?
+        type: choice
+        prompt: "'Ano'ng atin?' from a vendor means..."
+        answer: What would you like?
+        distractors:
+          - What's your name?
+          - Where are you from?
+          - How much do you have?

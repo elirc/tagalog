@@ -1,0 +1,415 @@
+# Generated from 259-coffee-shop.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: coffee-shop-review-01
+title: At the coffee shop - Review 1
+section: out-and-about
+description: "Review at the coffee shop. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: coffee-shop-1-review-01
+    title: Drinks - Recognition
+    xp: 10
+    exercises:
+      - audio: kape
+        audio_text: Kape.
+        type: choice
+        prompt: "'Kape' means..."
+        answer: Coffee
+        distractors:
+          - Tea
+          - Cocoa
+          - Juice
+      - audio: yelo
+        audio_text: Yelo.
+        type: choice
+        prompt: "'Yelo' means..."
+        answer: Ice
+        distractors:
+          - Cream
+          - Foam
+          - Syrup
+      - type: translate
+        prompt_tl: Umiinom ako ng kape tuwing umaga.
+        answer_en: I drink coffee every morning.
+        extra_words:
+          - tea
+          - evening
+          - buy
+      - type: fill_blank
+        sentence: Walang ___ po sa akin.
+        translation: No sugar for me.
+        answer: asukal
+        options:
+          - asukal
+          - gatas
+          - yelo
+      - audio: mainit_na_kape_po
+        type: listen
+        answer_tl: Mainit na kape po
+        extra_words:
+          - malamig
+          - gatas
+      - audio: tsaa
+        audio_text: Tsaa.
+        type: choice
+        prompt: "'Tsaa' means..."
+        answer: Tea
+        distractors:
+          - Coffee
+          - Water
+          - Milk
+      - type: translate
+        prompt_en: I want coffee with milk.
+        answer_tl: Gusto ko po ng kape na may gatas.
+        extra_words:
+          - asukal
+          - walang
+          - tsaa
+      - type: match
+        pairs:
+          - tl: kape
+            en: coffee
+          - tl: gatas
+            en: milk
+          - tl: asukal
+            en: sugar
+          - tl: yelo
+            en: ice
+  - id: coffee-shop-2-review-01
+    title: Ordering your way - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: One iced latte, medium.
+        answer_tl: Isang iced latte po, medium.
+        extra_words:
+          - malaki
+          - mainit
+          - dalawang
+      - type: fill_blank
+        sentence: ___ po, iuuwi ko lang.
+        translation: To go, please, I will just take it home.
+        answer: Take out
+        options:
+          - Take out
+          - Para dito
+          - Mainit
+      - type: translate
+        prompt_tl: Hindi masyadong matamis po sana.
+        answer_en: Not too sweet, please.
+        extra_words:
+          - strong
+          - cold
+          - large
+      - audio: bawasan_po_ang_yelo
+        audio_text: Bawasan po ang yelo.
+        type: choice
+        prompt: How do you ask for less ice?
+        answer: Bawasan po ang yelo
+        distractors:
+          - Dagdagan po ang yelo
+          - Bawasan po ang gatas
+          - Dagdagan po ang asukal
+      - audio: dalawang_kape_po_para_dito
+        type: listen
+        answer_tl: Dalawang kape po para dito
+        extra_words:
+          - take out
+          - isang
+      - type: translate
+        prompt_en: Make it hot, please.
+        answer_tl: Mainit po sana.
+        extra_words:
+          - malamig
+          - yelo
+          - malaki
+      - type: match
+        pairs:
+          - tl: para dito
+            en: for here
+          - tl: take out
+            en: to go
+          - tl: malaki
+            en: large
+          - tl: katamtaman
+            en: medium
+      - audio: para_dito_o_take_out_po
+        audio_text: Para dito o take out po?
+        type: choice
+        prompt: The barista asks 'Para dito o take out po?' She wants to know...
+        answer: Whether you will drink it there or take it away
+        distractors:
+          - Whether you want it hot or cold
+          - How much sugar you want
+          - If you are paying by card
+  - id: coffee-shop-3-review-01
+    title: Name and pick-up - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I will wait at the counter.
+        answer_tl: Maghihintay po ako sa counter.
+        extra_words:
+          - mesa
+          - labas
+          - mamaya
+      - type: fill_blank
+        sentence: Pakikuha po sa ___ kapag tinawag na.
+        translation: Please pick it up at the counter when it is called.
+        answer: counter
+        options:
+          - counter
+          - mesa
+          - pinto
+      - audio: kay_ana_po
+        audio_text: Kay Ana po.
+        type: choice
+        prompt: "'Kay Ana po' at the counter means..."
+        answer: Put it under Ana
+        distractors:
+          - Ana is paying
+          - Ana is not here
+          - Give it to Ana later
+      - audio: tawagin_po_ninyo_ako
+        type: listen
+        answer_tl: Tawagin po ninyo ako
+        extra_words:
+          - counter
+          - pangalan
+      - type: translate
+        prompt_tl: Sandali lang po, ginagawa pa.
+        answer_en: One moment, it is still being made.
+        accept:
+          - Just a moment, they are still making it
+        extra_words:
+          - ready
+          - cold
+          - gone
+      - type: match
+        pairs:
+          - tl: pangalan
+            en: name
+          - tl: tawagin
+            en: to call out
+          - tl: kunin
+            en: to pick up
+          - tl: counter
+            en: counter
+      - audio: anong_pangalan_po
+        audio_text: Anong pangalan po?
+        type: choice
+        prompt: "'Anong pangalan po?' at the counter means..."
+        answer: What name should I put on the order?
+        distractors:
+          - What size do you want?
+          - What is your number?
+          - What is the total?
+      - type: translate
+        prompt_tl: Tatawagin po namin ang pangalan ninyo.
+        answer_en: We will call your name.
+        extra_words:
+          - number
+          - later
+          - table
+  - id: coffee-shop-4-review-01
+    title: Seats and wifi - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Pwede po bang dito ako umupo?
+        answer_en: May I sit here?
+        extra_words:
+          - order
+          - pay
+          - leave
+      - audio: may_saksakan_po_ba_dito
+        audio_text: May saksakan po ba dito?
+        type: choice
+        prompt: "'May saksakan po ba dito?' asks..."
+        answer: Is there a power outlet here?
+        distractors:
+          - Is there wifi here?
+          - Is this seat taken?
+          - Is there a restroom here?
+      - audio: puno_na_po_sa_taas
+        type: listen
+        answer_tl: Puno na po sa taas
+        extra_words:
+          - bakante
+          - mesa
+      - type: translate
+        prompt_en: We will sit outside.
+        answer_tl: Sa labas po kami uupo.
+        extra_words:
+          - loob
+          - mesa
+          - mamaya
+      - type: match
+        pairs:
+          - tl: upuan
+            en: seat
+          - tl: mesa
+            en: table
+          - tl: bakante
+            en: vacant
+          - tl: password
+            en: password
+      - audio: bakante_po_ba_ang_upuang_ito
+        audio_text: Bakante po ba ang upuang ito?
+        type: choice
+        prompt: How do you ask if a seat is free?
+        answer: Bakante po ba ang upuang ito?
+        distractors:
+          - Magkano po ang upuang ito?
+          - Sarado po ba ang upuang ito?
+          - Bago po ba ang upuang ito?
+      - type: translate
+        prompt_en: What is the wifi password?
+        answer_tl: Ano po ang password ng wifi?
+        extra_words:
+          - numero
+          - mesa
+          - magkano
+      - type: fill_blank
+        sentence: Wala pong bakanteng ___ ngayon.
+        translation: There is no free table right now.
+        answer: mesa
+        options:
+          - mesa
+          - kape
+          - password
+  - id: coffee-shop-5-review-01
+    title: Paying and extras - Recognition
+    xp: 10
+    exercises:
+      - audio: ako_na_po_ang_magbabayad_sa_dalawa
+        audio_text: Ako na po ang magbabayad sa dalawa.
+        type: choice
+        prompt: How do you say you will pay for both?
+        answer: Ako na po ang magbabayad sa dalawa
+        distractors:
+          - Hati po tayo sa dalawa
+          - Ikaw na po ang magbayad
+          - Bukas na lang po ang bayad
+      - audio: card_po_ang_bayad_ko
+        type: listen
+        answer_tl: Card po ang bayad ko
+        extra_words:
+          - cash
+          - resibo
+      - type: translate
+        prompt_en: Keep the change.
+        answer_tl: Sa inyo na po ang sukli.
+        extra_words:
+          - bayad
+          - resibo
+          - salamat
+      - type: match
+        pairs:
+          - tl: bayad
+            en: payment
+          - tl: card
+            en: card
+          - tl: resibo
+            en: receipt
+          - tl: takip
+            en: lid
+      - audio: card_po_ba_o_cash
+        audio_text: Card po ba o cash?
+        type: choice
+        prompt: "'Card po ba o cash?' asks..."
+        answer: How you will pay
+        distractors:
+          - If you want a receipt
+          - If it is for here
+          - If you want a straw
+      - type: translate
+        prompt_en: Can I have a straw and a lid?
+        answer_tl: Pahingi po ng straw at takip.
+        extra_words:
+          - resibo
+          - tubig
+          - mamaya
+      - type: fill_blank
+        sentence: Pahingi po ng ___ para sa reimbursement.
+        translation: May I have the receipt for reimbursement.
+        answer: resibo
+        options:
+          - resibo
+          - takip
+          - sukli
+      - type: translate
+        prompt_tl: Isang daan at bente po lahat.
+        answer_en: One hundred twenty pesos in total.
+        extra_words:
+          - each
+          - change
+          - thirty
+  - id: coffee-shop-6-review-01
+    title: Meeting over coffee - Recognition
+    xp: 10
+    exercises:
+      - audio: magkape_tayo_mamaya
+        type: listen
+        answer_tl: Magkape tayo mamaya
+        extra_words:
+          - bukas
+          - umuwi
+      - type: translate
+        prompt_en: I come here often after work.
+        answer_tl: Madalas ako dito pagkatapos ng trabaho.
+        extra_words:
+          - minsan
+          - umaga
+          - kape
+      - audio: pareho_na_lang_po_sa_iyo
+        audio_text: Pareho na lang po sa iyo.
+        type: choice
+        prompt: "A friend asks what you want. Say you will have the same:"
+        answer: Pareho na lang po sa iyo
+        distractors:
+          - Wala po akong gusto
+          - Ako na po ang magbabayad
+          - Take out po ako
+      - type: translate
+        prompt_en: Let's have coffee tomorrow.
+        answer_tl: Magkape tayo bukas.
+        extra_words:
+          - mamaya
+          - kumain
+          - umuwi
+      - type: match
+        pairs:
+          - tl: magkape
+            en: to have coffee
+          - tl: pareho
+            en: the same
+          - tl: mag-usap
+            en: to talk
+          - tl: sarap
+            en: taste
+      - type: translate
+        prompt_tl: Mag-usap muna tayo bago umuwi.
+        answer_en: Let's talk first before going home.
+        extra_words:
+          - eat
+          - later
+          - order
+      - type: fill_blank
+        sentence: Ang ___ ng kape dito.
+        translation: The coffee here tastes great.
+        answer: sarap
+        options:
+          - sarap
+          - lamig
+          - mahal
+      - audio: medyo_mahal_pero_masarap
+        audio_text: Medyo mahal pero masarap.
+        type: choice
+        prompt: "'Medyo mahal pero masarap' means..."
+        answer: A bit pricey but good
+        distractors:
+          - Cheap and good
+          - Expensive and bad
+          - Cheap but bad

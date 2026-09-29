@@ -1,0 +1,413 @@
+# Generated from 363-dorm-life.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: dorm-life-review-01
+title: Dorm life - Review 1
+section: people-and-work
+description: "Review dorm life. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: dorm-life-1-review-01
+    title: The dorm - Recognition
+    xp: 10
+    exercises:
+      - audio: kuwarto
+        audio_text: Kuwarto.
+        type: choice
+        prompt: "'Kuwarto' means..."
+        answer: Room
+        distractors:
+          - Kitchen
+          - Corner
+          - Quarter
+      - audio: aparador
+        audio_text: Aparador.
+        type: choice
+        prompt: "'Aparador' means..."
+        answer: Cabinet
+        distractors:
+          - Bed
+          - Window
+          - Fan
+      - type: translate
+        prompt_tl: Dalawa kami sa kuwarto.
+        answer_en: There are two of us in the room.
+        extra_words:
+          - three
+          - house
+          - they
+      - type: fill_blank
+        sentence: Nasa ibaba ang ___ ko.
+        translation: My bed is on the bottom bunk.
+        answer: kama
+        options:
+          - kama
+          - banyo
+          - aparador
+      - audio: dalawa_kami_sa_kuwarto
+        type: listen
+        answer_tl: Dalawa kami sa kuwarto
+        extra_words:
+          - tatlo
+          - bahay
+      - audio: ilan_kayo_sa_kuwarto
+        audio_text: Ilan kayo sa kuwarto?
+        type: choice
+        prompt: "'Ilan kayo sa kuwarto?' asks..."
+        answer: How many of you are in the room?
+        distractors:
+          - Where is your room?
+          - When do you clean the room?
+          - Whose room is this?
+      - type: translate
+        prompt_en: The bathroom is shared.
+        answer_tl: Hatian ang banyo.
+        extra_words:
+          - kuwarto
+          - malinis
+          - bukas
+      - type: match
+        pairs:
+          - tl: kuwarto
+            en: room
+          - tl: kama
+            en: bed
+          - tl: aparador
+            en: cabinet
+          - tl: banyo
+            en: bathroom
+  - id: dorm-life-2-review-01
+    title: Roommates - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Mabait ang kasama ko sa kuwarto.
+        answer_en: My roommate is kind.
+        extra_words:
+          - noisy
+          - teacher
+          - was
+      - type: fill_blank
+        sentence: ___ dito tuwing gabi.
+        translation: It's quiet here every night.
+        answer: Tahimik
+        options:
+          - Tahimik
+          - Maingay
+          - Madumi
+      - type: translate
+        prompt_en: We get along well.
+        answer_tl: Magkasundo kami.
+        extra_words:
+          - away
+          - bukas
+          - sila
+      - audio: magkasundo_kami_sa_kuwarto
+        type: listen
+        answer_tl: Magkasundo kami sa kuwarto
+        extra_words:
+          - away
+          - bahay
+      - audio: pahina_naman_ng_tunog
+        audio_text: Pahina naman ng tunog.
+        type: choice
+        prompt: Which politely asks a roommate to lower the volume?
+        answer: Pahina naman ng tunog, natutulog na ako
+        distractors:
+          - Lakasan mo pa
+          - Bawal ka dito
+          - Umalis ka na sa kuwarto
+      - type: translate
+        prompt_tl: Bago ang kasama ko sa kuwarto ngayong semestre.
+        answer_en: My roommate is new this semester.
+        extra_words:
+          - old
+          - year
+          - kind
+      - type: match
+        pairs:
+          - tl: kasama sa kuwarto
+            en: roommate
+          - tl: mabait
+            en: kind
+          - tl: maingay
+            en: noisy
+          - tl: tahimik
+            en: quiet
+      - audio: maingay_ang_kasama_ko
+        audio_text: Maingay ang kasama ko.
+        type: choice
+        prompt: "'Maingay ang kasama ko' means..."
+        answer: My roommate is noisy
+        distractors:
+          - My roommate is quiet
+          - My roommate is kind
+          - My roommate is new
+  - id: dorm-life-3-review-01
+    title: Chores - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Ikaw naman ang ___ ngayong linggo.
+        translation: It's your turn to sweep this week.
+        answer: magwawalis
+        options:
+          - magwawalis
+          - maglalaba
+          - magluluto
+      - type: translate
+        prompt_en: Whose turn is it to wash the dishes?
+        answer_tl: Kaninong turno ang maghugas ng pinggan?
+        extra_words:
+          - saan
+          - maglaba
+          - bukas
+      - audio: maglilinis_ako_mamaya
+        type: listen
+        answer_tl: Maglilinis ako mamaya
+        extra_words:
+          - maglalaba
+          - bukas
+      - audio: hatian_tayo_sa_gawaing_bahay
+        audio_text: Hatian tayo sa gawaing bahay.
+        type: choice
+        prompt: Which proposes splitting the chores?
+        answer: Hatian tayo sa gawaing bahay
+        distractors:
+          - Ikaw lang ang gagawa ng lahat
+          - Wala tayong gawain
+          - Ako lang ang malinis dito
+      - type: translate
+        prompt_tl: Madumi ang kusina, linisin natin bago matulog.
+        answer_en: The kitchen is dirty, let's clean it before we sleep.
+        extra_words:
+          - clean
+          - room
+          - tomorrow
+      - type: match
+        pairs:
+          - tl: maglinis
+            en: to clean
+          - tl: maglaba
+            en: to do laundry
+          - tl: magwalis
+            en: to sweep
+          - tl: maghugas
+            en: to wash dishes
+      - audio: maglaba
+        audio_text: Maglaba.
+        type: choice
+        prompt: "'Maglaba' means..."
+        answer: To do the laundry
+        distractors:
+          - To sweep
+          - To cook
+          - To iron
+      - type: translate
+        prompt_tl: Naglilinis kami tuwing Sabado.
+        answer_en: We clean every Saturday.
+        extra_words:
+          - Sunday
+          - cook
+          - teacher
+  - id: dorm-life-4-review-01
+    title: House rules - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Rent is due every fifteenth.
+        answer_tl: Tuwing ikalabinlima ang bayad sa upa.
+        extra_words:
+          - kuryente
+          - bisita
+          - bukas
+      - audio: bawal_ang_bisita_dito
+        type: listen
+        answer_tl: Bawal ang bisita dito
+        extra_words:
+          - puwede
+          - gabi
+      - audio: puwede_po_bang_magdala_ng_bisita
+        audio_text: Puwede po bang magdala ng bisita?
+        type: choice
+        prompt: Which asks the landlady about a rule?
+        answer: Puwede po bang magdala ng bisita sa hapon?
+        distractors:
+          - Magkano po ang kurso ko?
+          - Sino po ang kaklase ko?
+          - Kailan po ang pagsusulit?
+      - type: translate
+        prompt_tl: Nakalimutan kong magbayad ng upa noong isang buwan.
+        answer_en: I forgot to pay the rent last month.
+        extra_words:
+          - remembered
+          - week
+          - electricity
+      - type: match
+        pairs:
+          - tl: curfew
+            en: curfew
+          - tl: bisita
+            en: visitor
+          - tl: upa
+            en: rent
+          - tl: kuryente
+            en: electricity
+      - audio: alas_diyes_ang_curfew_namin
+        audio_text: Alas-diyes ang curfew namin.
+        type: choice
+        prompt: "'Alas-diyes ang curfew namin' means..."
+        answer: Our curfew is ten o'clock
+        distractors:
+          - We wake up at ten
+          - Rent is due on the tenth
+          - We have ten roommates
+      - type: translate
+        prompt_tl: Bawal ang bisita pagkatapos ng alas-otso.
+        answer_en: Visitors aren't allowed after eight.
+        extra_words:
+          - before
+          - rent
+          - teacher
+      - type: fill_blank
+        sentence: Hati kami sa bayad sa ___.
+        translation: We split the electricity bill.
+        answer: kuryente
+        options:
+          - kuryente
+          - upa
+          - banyo
+  - id: dorm-life-5-review-01
+    title: Mixed practice - Recognition
+    xp: 10
+    exercises:
+      - audio: nangungulila_ako_sa_pamilya_ko
+        type: listen
+        answer_tl: Nangungulila ako sa pamilya ko
+        extra_words:
+          - masaya
+          - bukas
+      - audio: magsaing_tayo_at_magprito_ng_itlog
+        audio_text: Magsaing tayo at magprito ng itlog.
+        type: choice
+        prompt: Which is a cheap dorm dinner plan?
+        answer: Magsaing tayo at magprito ng itlog
+        distractors:
+          - Kumain tayo sa mamahaling restawran
+          - Wala tayong pagkain kailanman
+          - Umuwi tayo sa probinsiya ngayon
+      - type: translate
+        prompt_tl: Dalawang linggo pa bago ang padala ng magulang ko.
+        answer_en: It's still two weeks before my parents' remittance.
+        extra_words:
+          - three
+          - months
+          - allowance
+      - type: match
+        pairs:
+          - tl: nangungulila
+            en: homesick
+          - tl: budget
+            en: budget
+          - tl: tipid
+            en: thrift
+          - tl: ulam
+            en: main dish
+      - audio: tipid_ang_budget_ko
+        audio_text: Tipid ang budget ko.
+        type: choice
+        prompt: "'Tipid ang budget ko' means..."
+        answer: My budget is tight
+        distractors:
+          - My budget is large
+          - I lost my budget
+          - I have no budget at all
+      - type: translate
+        prompt_tl: Nagluluto kami ng sarili naming ulam para makatipid.
+        answer_en: We cook our own dishes to save money.
+        extra_words:
+          - buy
+          - expensive
+          - teacher
+      - type: fill_blank
+        sentence: ___ ako sa pamilya ko minsan.
+        translation: I get homesick for my family sometimes.
+        answer: Nangungulila
+        options:
+          - Nangungulila
+          - Nagluluto
+          - Naglilinis
+      - type: translate
+        prompt_en: My allowance runs out quickly.
+        answer_tl: Mabilis maubos ang alawans ko.
+        extra_words:
+          - mabagal
+          - tipid
+          - bukas
+  - id: dorm-life-6-review-01
+    title: A roommate conversation - Recognition
+    xp: 10
+    exercises:
+      - audio: pakisara_na_lang_ang_ilaw
+        audio_text: Pakisara na lang ang ilaw.
+        type: choice
+        prompt: Which raises a small annoyance kindly?
+        answer: Pasensiya na, pero pakisara na lang ang ilaw bago matulog
+        distractors:
+          - Ang sama mo talagang kasama
+          - Umalis ka na sa dorm
+          - Hindi na kita kakausapin
+      - type: translate
+        prompt_tl: Salamat, mabuti at magkasundo tayo dito.
+        answer_en: Thanks, it's good that we get along here.
+        extra_words:
+          - bad
+          - tomorrow
+          - rent
+      - audio: sige_gamitin_mo_lang
+        audio_text: Sige, gamitin mo lang.
+        type: choice
+        prompt: "Roommate: 'Puwede bang gamitin ang kalan mo?' Best reply..."
+        answer: Sige, gamitin mo lang, basta linisin mo pagkatapos
+        distractors:
+          - Wala akong kuwarto
+          - Bawal ang bisita dito
+          - Alas-diyes ang curfew
+      - type: translate
+        prompt_tl: Pasensiya na, nagising ba kita kagabi?
+        answer_en: Sorry, did I wake you up last night?
+        extra_words:
+          - tomorrow
+          - cooked
+          - cleaned
+      - type: match
+        pairs:
+          - tl: gamitin
+            en: to use
+          - tl: humiram
+            en: to borrow
+          - tl: isauli
+            en: to return
+          - tl: paalala
+            en: reminder
+      - type: fill_blank
+        sentence: ___ ko na bukas ang hiniram kong tuwalya.
+        translation: I'll return the towel I borrowed tomorrow.
+        answer: Isasauli
+        options:
+          - Isasauli
+          - Hihiramin
+          - Gagamitin
+      - audio: pasensiya_na_nagising_ba_kita
+        type: listen
+        answer_tl: Pasensiya na nagising ba kita
+        extra_words:
+          - salamat
+          - bukas
+      - type: translate
+        prompt_en: Please remind me about the rent.
+        answer_tl: Paalalahanan mo naman ako tungkol sa upa.
+        extra_words:
+          - kuryente
+          - huwag
+          - bukas

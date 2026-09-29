@@ -1,0 +1,285 @@
+id: people
+title: People
+section: foundations
+description: Pronouns and family.
+tip: >-
+  Tagalog pronouns don't mark gender: siya means both "he" and "she".
+  Context does the work English pronouns do.
+lessons:
+  - id: people-1
+    title: I, you, they
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: ako, en: I }
+          - { tl: ikaw, en: you }
+          - { tl: siya, en: he/she }
+          - { tl: sila, en: they }
+      - type: choice
+        prompt: "'Siya' means..."
+        answer: He or she
+        distractors: [Only he, Only she, They]
+        audio: siya
+        hint: Tagalog pronouns don't mark gender.
+      - type: choice
+        prompt: "Which 'we' includes the person you're talking to?"
+        answer: tayo
+        distractors: [kami, sila, ikaw]
+        audio: tayo
+      - type: translate
+        prompt_tl: Kaibigan kita.
+        answer_en: You are my friend.
+        accept: ["You're my friend"]
+        extra_words: [she, they, name]
+        hint: '"kita" = I…you in one word.'
+      - type: listen
+        audio: sila
+        answer_tl: Sila
+        extra_words: [siya, kami]
+      - type: fill_blank
+        sentence: "___ si Maria."
+        translation: "She is Maria."
+        answer: Siya
+        options: [Siya, Sila, Ako]
+      - type: translate
+        prompt_en: We (including you) are friends.
+        answer_tl: Magkaibigan tayo.
+        extra_words: [kami, sila, ako]
+      - type: choice
+        prompt: "'Kami' means..."
+        answer: We (not including you)
+        distractors: [We (including you), They, You all]
+        audio: kami
+  - id: people-2
+    title: Family
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: nanay, en: mom }
+          - { tl: tatay, en: dad }
+          - { tl: kapatid, en: sibling }
+          - { tl: anak, en: child }
+      - type: choice
+        prompt: "'Lola' means..."
+        answer: Grandmother
+        distractors: [Grandfather, Mother, Aunt]
+        audio: lola
+      - type: translate
+        prompt_tl: Siya ang nanay ko.
+        answer_en: She is my mom.
+        accept: ["She's my mom", "She is my mother"]
+        extra_words: [dad, friend, name]
+        audio: siya_ang_nanay_ko
+      - type: translate
+        prompt_en: He is my dad.
+        answer_tl: Siya ang tatay ko.
+        extra_words: [nanay, lola, si]
+      - type: listen
+        audio: kapatid
+        answer_tl: Kapatid
+        extra_words: [nanay, tatay]
+      - type: fill_blank
+        sentence: "Siya ang ___ ko."
+        translation: "She is my grandmother."
+        answer: lola
+        options: [lola, lolo, tatay]
+      - type: match
+        pairs:
+          - { tl: lola, en: grandmother }
+          - { tl: lolo, en: grandfather }
+          - { tl: pamilya, en: family }
+      - type: translate
+        prompt_tl: Malaki ang pamilya ko.
+        answer_en: My family is big.
+        accept: ["I have a big family"]
+        extra_words: [small, friend, mom]
+  - id: people-3
+    title: Man, woman, child
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: lalaki, en: man }
+          - { tl: babae, en: woman }
+          - { tl: kaibigan, en: friend }
+      - type: choice
+        prompt: "'Babae' means..."
+        answer: Woman
+        distractors: [Man, Child, Friend]
+        audio: babae
+      - type: translate
+        prompt_tl: Kaibigan ko si Ben.
+        answer_en: Ben is my friend.
+        accept: ["My friend is Ben"]
+        extra_words: [mom, man, family]
+      - type: fill_blank
+        sentence: "Si Ana ay ___."
+        translation: "Ana is a woman."
+        answer: babae
+        options: [babae, lalaki, nanay]
+      - type: listen
+        audio: kaibigan
+        answer_tl: Kaibigan
+        extra_words: [babae, lalaki]
+      - type: translate
+        prompt_en: She is beautiful.
+        answer_tl: Maganda siya.
+        extra_words: [malaki, ako, babae]
+        audio: maganda_siya
+      - type: choice
+        prompt: "'Maganda' means..."
+        answer: Beautiful
+        distractors: [Big, Small, Fast]
+        audio: maganda
+      - type: translate
+        prompt_tl: Mabuti siyang kaibigan.
+        answer_en: She is a good friend.
+        accept: ["He is a good friend"]
+        extra_words: [beautiful, mom, they]
+  - id: people-4
+    title: Who is that?
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: sino, en: who }
+          - { tl: ito, en: this }
+          - { tl: kilala ko siya, en: I know him }
+          - { tl: sila, en: they }
+      - type: choice
+        prompt: "'Sino siya?' means..."
+        answer: "Who is he?"
+        distractors: ["Where is he?", "How is he?", "Who are they?"]
+        audio: sino_siya
+        audio_text: Sino siya?
+        hint: '"siya" is he or she.'
+      - type: translate
+        prompt_tl: Sino ang lalaki?
+        answer_en: Who is the man?
+        extra_words: [woman, child, where]
+        audio: sino_ang_lalaki
+      - type: translate
+        prompt_en: Who is this?
+        answer_tl: Sino ito?
+        extra_words: [siya, sila, ang]
+      - type: fill_blank
+        sentence: "___ ko sila."
+        translation: "They are my friends."
+        answer: Kaibigan
+        options: [Kaibigan, Kapatid, Anak]
+      - type: listen
+        audio: kilala_ko_siya
+        answer_tl: Kilala ko siya
+        extra_words: [mo, sino]
+      - type: choice
+        prompt: "'Kilala mo ba siya?' asks..."
+        answer: "Do you know him?"
+        distractors: ["Do you like him?", "Do you see him?", "Do you need him?"]
+        audio: kilala_mo_ba_siya
+        audio_text: Kilala mo ba siya?
+        hint: '"kilala ko" = I know (a person); "kilala mo" = you know; "ba" makes it a question.'
+      - type: translate
+        prompt_tl: Kilala ko ang nanay niya.
+        answer_en: I know his mom.
+        accept: ["I know her mom", "I know his mother", "I know her mother"]
+        extra_words: [dad, who, friend]
+        hint: '"niya" = his/her.'
+        audio: kilala_ko_ang_nanay_niya
+  - id: people-5
+    title: What are they like?
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: mabait, en: kind }
+          - { tl: matangkad, en: tall }
+          - { tl: gwapo, en: handsome }
+          - { tl: maganda, en: beautiful }
+      - type: choice
+        prompt: "'Matangkad ang kapatid ko' means..."
+        answer: My sibling is tall
+        distractors: [My sibling is kind, My sibling is small, My friend is tall]
+        audio: matangkad_ang_kapatid_ko
+        audio_text: Matangkad ang kapatid ko.
+      - type: translate
+        prompt_tl: Mabait ang nanay ko.
+        answer_en: My mom is kind.
+        accept: ["My mother is kind"]
+        extra_words: [tall, dad, beautiful]
+        audio: mabait_ang_nanay_ko
+      - type: translate
+        prompt_en: Ben is tall.
+        answer_tl: Matangkad si Ben.
+        extra_words: [mabait, ang, siya]
+      - type: fill_blank
+        sentence: "___ ang tatay mo."
+        translation: "Your dad is handsome."
+        answer: Gwapo
+        options: [Gwapo, Mabait, Malaki]
+        hint: '"mo" after a noun = your.'
+      - type: listen
+        audio: mabait_ang_lola_ko
+        answer_tl: Mabait ang lola ko
+        extra_words: [maganda, tatay]
+      - type: choice
+        prompt: "'Mabait' means..."
+        answer: Kind
+        distractors: [Tall, Handsome, Big]
+        audio: mabait
+        audio_text: Mabait
+      - type: translate
+        prompt_tl: Mabait ba siya?
+        answer_en: Is she kind?
+        accept: ["Is he kind?"]
+        extra_words: [tall, they, you]
+        hint: '"ba" makes a yes/no question.'
+        audio: mabait_ba_siya
+  - id: people-6
+    title: Friends and siblings
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: magkapatid, en: siblings }
+          - { tl: magkaibigan, en: friends }
+          - { tl: marami, en: many }
+          - { tl: mga bata, en: children }
+      - type: choice
+        prompt: "'Magkapatid kami' means..."
+        answer: We are siblings
+        distractors: [We are friends, We are cousins, We are parents]
+        audio: magkapatid_kami
+        audio_text: Magkapatid kami.
+        hint: '"magkapatid" = siblings of each other; "magkaibigan" = friends with each other.'
+      - type: translate
+        prompt_tl: Magkaibigan sina Ana at Ben.
+        answer_en: Ana and Ben are friends.
+        extra_words: [siblings, mom, they]
+        hint: '"sina" is the plural of "si".'
+        audio: magkaibigan_sina_ana_at_ben
+      - type: translate
+        prompt_en: The children are beautiful.
+        answer_tl: Maganda ang mga bata.
+        extra_words: [babae, sila, malaki]
+        hint: '"mga" makes a noun plural.'
+      - type: fill_blank
+        sentence: "Kaibigan ko ang ___ lalaki."
+        translation: "The men are my friends."
+        answer: mga
+        options: [mga, si, ng]
+      - type: listen
+        audio: magkaibigan_sila
+        answer_tl: Magkaibigan sila
+        extra_words: [magkapatid, kami]
+      - type: choice
+        prompt: "Putting 'mga' before a noun makes it..."
+        answer: Plural
+        distractors: [Polite, Past tense, A question]
+      - type: translate
+        prompt_tl: Marami ang kaibigan ko.
+        answer_en: I have many friends.
+        accept: ["My friends are many", "I have a lot of friends"]
+        extra_words: [siblings, few, they]
+        audio: marami_ang_kaibigan_ko

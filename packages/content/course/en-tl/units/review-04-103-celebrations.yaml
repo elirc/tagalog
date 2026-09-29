@@ -1,0 +1,321 @@
+# Generated from 103-celebrations.yaml. Review pass 4 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: celebrations-review-04
+title: Celebrations & culture - Review 4
+section: everyday
+description: "Review celebrations & culture. Recommended interval: one week later."
+tip: Answer from memory before using choices or hints. This mixed retrieval pass changes the exercise order
+  between reviews.
+lessons:
+  - id: fiesta-4-review-04
+    title: Inviting and greeting - Mixed retrieval
+    xp: 15
+    exercises:
+      - audio: tuloy_po_kayo
+        type: listen
+        answer_tl: Tuloy po kayo
+        extra_words:
+          - halika
+          - salamat
+      - audio: binabati_kita
+        audio_text: Binabati kita!
+        type: choice
+        prompt: "'Binabati kita!' means..."
+        answer: Congratulations!
+        distractors:
+          - Goodbye!
+          - I'm sorry!
+          - Thank you!
+      - audio: tuloy_po_kayo
+        type: fill_blank
+        sentence: Tuloy ___ kayo!
+        translation: Please come in! (polite)
+        answer: po
+        options:
+          - po
+          - ka
+          - ako
+      - type: translate
+        prompt_en: Come to my birthday!
+        answer_tl: Halika sa kaarawan ko!
+        extra_words:
+          - pista
+          - imbitasyon
+          - po
+      - audio: salamat_sa_imbitasyon
+        type: translate
+        prompt_tl: Salamat sa imbitasyon.
+        answer_en: Thanks for the invitation.
+        accept:
+          - Thank you for the invitation
+        extra_words:
+          - gift
+          - party
+          - guest
+      - audio: halika_sa_handaan
+        audio_text: Halika sa handaan!
+        type: choice
+        prompt: "'Halika sa handaan!' means..."
+        answer: Come to the party!
+        distractors:
+          - Leave the party!
+          - Where is the party?
+          - The party is over
+      - type: match
+        pairs:
+          - tl: imbitasyon
+            en: invitation
+          - tl: halika
+            en: come along
+          - tl: pagdiriwang
+            en: celebration
+          - tl: bisita
+            en: guest
+      - audio: maligayang_pasko_po_lola
+        audio_text: Maligayang Pasko po, Lola.
+        type: choice
+        prompt: "It's Christmas. You greet your grandmother politely. Say:"
+        answer: Maligayang Pasko po, Lola
+        distractors:
+          - Maligayang kaarawan
+          - Manigong Bagong Taon
+          - Kain tayo
+      - type: translate
+        prompt_tl: Nagdiriwang kami ngayon.
+        answer_en: We are celebrating today.
+        accept:
+          - Today we are celebrating
+        extra_words:
+          - tomorrow
+          - eating
+          - party
+  - id: fiesta-1-review-04
+    title: Happy birthday! - Mixed retrieval
+    xp: 10
+    exercises:
+      - audio: maligayang_kaarawan
+        type: translate
+        prompt_en: Happy birthday!
+        answer_tl: Maligayang kaarawan!
+        extra_words:
+          - Pasko
+          - regalo
+          - masaya
+      - type: translate
+        prompt_tl: Kaarawan ko ngayon.
+        answer_en: It's my birthday today.
+        extra_words:
+          - gift
+          - tomorrow
+          - party
+      - audio: maligayang_kaarawan
+        audio_text: Maligayang kaarawan!
+        type: choice
+        prompt: "'Maligayang kaarawan!' means..."
+        answer: Happy birthday!
+        distractors:
+          - Merry Christmas!
+          - Happy New Year!
+          - Congratulations!
+      - type: match
+        pairs:
+          - tl: kaarawan
+            en: birthday
+          - tl: regalo
+            en: gift
+          - tl: masaya
+            en: happy
+      - type: fill_blank
+        sentence: Masaya ang ___ ko.
+        translation: My birthday is fun.
+        answer: kaarawan
+        options:
+          - kaarawan
+          - regalo
+          - pamilya
+      - type: translate
+        prompt_en: I have a gift.
+        answer_tl: May regalo ako.
+        extra_words:
+          - wala
+          - kaarawan
+          - si
+      - type: choice
+        prompt: Your friend hands you a regalo at your party. It is...
+        answer: A gift
+        distractors:
+          - A guest
+          - A song
+          - An invitation
+      - audio: maligayang_kaarawan
+        type: listen
+        answer_tl: Maligayang kaarawan
+        accept:
+          - Maligayang kaarawan!
+        extra_words:
+          - Pasko
+          - regalo
+      - audio: maligayang_kaarawan_lola
+        type: fill_blank
+        sentence: ___ kaarawan, Lola!
+        translation: Happy birthday, Grandma!
+        answer: Maligayang
+        options:
+          - Maligayang
+          - Magandang
+          - Maraming
+  - id: fiesta-2-review-04
+    title: The fiesta - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Marami ang ___ sa handaan.
+        translation: There is a lot of food at the party.
+        answer: handa
+        options:
+          - handa
+          - bisita
+          - regalo
+      - type: translate
+        prompt_tl: May pista bukas.
+        answer_en: There is a fiesta tomorrow.
+        accept:
+          - Tomorrow there is a fiesta
+        extra_words:
+          - yesterday
+          - church
+          - guest
+      - type: choice
+        prompt: A town pista is held for...
+        answer: The town's patron saint
+        distractors:
+          - The mayor
+          - The town's oldest family
+          - The rice harvest
+      - audio: pista
+        audio_text: Pista.
+        type: choice
+        prompt: "'Pista' means..."
+        answer: A town fiesta
+        distractors:
+          - A birthday
+          - A wedding
+          - A market
+      - type: match
+        pairs:
+          - tl: pista
+            en: fiesta
+          - tl: handa
+            en: party food
+          - tl: handaan
+            en: party
+          - tl: bisita
+            en: guest
+      - type: translate
+        prompt_tl: Masarap ang handa nila.
+        answer_en: Their food is delicious.
+        extra_words:
+          - expensive
+          - guest
+          - party
+      - audio: kain_tayo
+        type: translate
+        prompt_en: Let's eat!
+        answer_tl: Kain tayo!
+        extra_words:
+          - handa
+          - pista
+          - ako
+      - audio: kain_tayo
+        type: listen
+        answer_tl: Kain tayo
+        extra_words:
+          - handa
+          - pista
+      - audio: kain_tayo
+        audio_text: Kain tayo!
+        type: choice
+        prompt: Your host says 'Kain tayo!' — they are...
+        answer: Inviting you to eat
+        distractors:
+          - Saying goodbye
+          - Asking if you cooked
+          - Telling you the food is gone
+  - id: fiesta-3-review-04
+    title: Pasko and Bagong Taon - Mixed retrieval
+    xp: 10
+    exercises:
+      - audio: maligayang_pasko
+        type: listen
+        answer_tl: Maligayang Pasko
+        extra_words:
+          - kaarawan
+          - parol
+      - audio: maligayang_pasko
+        type: fill_blank
+        sentence: Maligayang ___!
+        translation: Merry Christmas!
+        answer: Pasko
+        options:
+          - Pasko
+          - kaarawan
+          - gabi
+      - audio: manigong_bagong_taon
+        audio_text: Manigong Bagong Taon!
+        type: choice
+        prompt: On New Year, Filipinos wish you...
+        answer: Manigong Bagong Taon
+        distractors:
+          - Maligayang Pasko
+          - Maligayang kaarawan
+          - Magandang gabi
+      - audio: maligayang_pasko
+        type: translate
+        prompt_en: Merry Christmas!
+        answer_tl: Maligayang Pasko!
+        extra_words:
+          - kaarawan
+          - parol
+          - masaya
+      - audio: maligayang_pasko
+        audio_text: Maligayang Pasko!
+        type: choice
+        prompt: "'Maligayang Pasko!' means..."
+        answer: Merry Christmas!
+        distractors:
+          - Happy birthday!
+          - Happy New Year!
+          - Good evening!
+      - type: match
+        pairs:
+          - tl: Pasko
+            en: Christmas
+          - tl: parol
+            en: Christmas lantern
+          - tl: Bagong Taon
+            en: New Year
+          - tl: simbahan
+            en: church
+      - type: translate
+        prompt_en: We are going to Simbang Gabi.
+        answer_tl: Pupunta kami sa Simbang Gabi.
+        extra_words:
+          - tayo
+          - pista
+          - bukas
+      - type: translate
+        prompt_tl: Maraming parol sa simbahan.
+        answer_en: There are many lanterns at the church.
+        extra_words:
+          - few
+          - house
+          - gift
+      - audio: simbang_gabi
+        audio_text: Simbang Gabi.
+        type: choice
+        prompt: Simbang Gabi is...
+        answer: Nine dawn Masses before Christmas
+        distractors:
+          - A midnight feast on New Year's Eve
+          - A parade of lanterns
+          - A carol contest

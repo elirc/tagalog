@@ -1,0 +1,314 @@
+id: maki-social-verbs
+title: maki- and social verbs
+section: mastery
+description: >-
+  Use maki- to join in, ask a favour, or share in something, and tell it apart
+  from the paki- request form.
+tip: >-
+  Maki- means taking part in what someone else is doing or asking to share in
+  it: "Makikain ako sa inyo" is I will eat with you, "Makikisakay ako" is let
+  me ride along. The same root gives paki-, which turns a verb into a polite
+  request: "Pakisara ang pinto." Maki- keeps the speaker as the actor, while
+  paki- hands the action to the listener, and both soften what would otherwise
+  be a blunt demand.
+lessons:
+  - id: maki-social-verbs-1
+    title: Joining in
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: makikain, en: to eat along with others }
+          - { tl: makisakay, en: to ride along }
+          - { tl: makitulog, en: to sleep over }
+          - { tl: makipag-usap, en: to talk with someone }
+      - type: choice
+        prompt: "'Makikisakay ako sa inyo' means..."
+        answer: Can I ride along with you
+        distractors: [I will drive you, I bought a car, I am walking home]
+        audio: makikisakay_ako_sa_inyo
+        audio_text: Makikisakay ako sa inyo.
+      - type: choice
+        prompt: "The core idea of maki- is..."
+        answer: The speaker joins an activity that already belongs to someone else
+        distractors:
+          - The speaker orders someone to act
+          - The action is impossible
+          - The action happened long ago
+        hint: "Compare kumain (eat) with makikain (eat at someone else's table)."
+      - type: translate
+        prompt_tl: Makikain muna ako sa inyo bago ako umuwi.
+        answer_en: I will eat with you first before I go home.
+        accept: ["Let me eat with you before I head home"]
+        extra_words: [cooked, later, alone, refused]
+        audio: makikain_muna_ako_sa_inyo
+      - type: fill_blank
+        sentence: "___ ako ng payong, malakas ang ulan."
+        translation: "Let me share an umbrella, the rain is heavy."
+        answer: Makikihiram
+        options: [Makikihiram, Hihiramin, Nagpahiram]
+        grading: { ng_nang: true }
+      - type: translate
+        prompt_en: I want to join the practice tomorrow.
+        answer_tl: Gusto kong makisali sa praktis bukas.
+        extra_words: [ayaw, kahapon, matulog]
+      - type: listen
+        audio: makikisakay_ako_sa_inyo
+        answer_tl: Makikisakay ako sa inyo
+        extra_words: [makikain, bahay, salamat]
+      - type: choice
+        prompt: "Which sentence asks to sleep over at a friend's place?"
+        answer: Makikitulog ako sa bahay mo mamayang gabi.
+        distractors:
+          - "Matutulog ka sa bahay ko mamayang gabi."
+          - "Patutulugin kita mamayang gabi."
+          - "Natulog ako sa bahay mo kagabi."
+  - id: maki-social-verbs-2
+    title: maki- versus makipag-
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "Which form is used when there is another person on the other side of the action?"
+        answer: "makipag-"
+        distractors: ["maki-", "magka-", "pinaki-"]
+        hint: "makipag-usap, makipagkita, makipagkaibigan all involve a partner."
+      - type: match
+        pairs:
+          - { tl: makipagkita, en: to meet up with someone }
+          - { tl: makipagkaibigan, en: to make friends with }
+          - { tl: makipag-away, en: to pick a fight with }
+          - { tl: makisama, en: to get along with others }
+      - type: fill_blank
+        sentence: "Gusto kong ___ sa bagong kapitbahay natin."
+        translation: "I want to make friends with our new neighbour."
+        answer: makipagkaibigan
+        options: [makipagkaibigan, makikain, makisakay]
+      - type: translate
+        prompt_en: She met up with her old classmates last weekend.
+        answer_tl: Nakipagkita siya sa mga dating kaklase noong nakaraang katapusan ng linggo.
+        extra_words: [nakipag-away, guro, bukas]
+        grading: { hyphens: true }
+      - type: choice
+        prompt: "'Marunong siyang makisama' is a compliment meaning..."
+        answer: She gets along well with people
+        distractors: [She is very strict, She works alone, She talks too much]
+        audio: marunong_siyang_makisama
+        audio_text: Marunong siyang makisama.
+      - type: translate
+        prompt_tl: Ayokong makipag-away, mag-usap na lang tayo nang maayos.
+        answer_en: I do not want to fight, let us just talk it out properly.
+        accept: ["I would rather not fight, let us just talk calmly"]
+        extra_words: [shout, tomorrow, forget, cooked]
+        audio: ayokong_makipag_away
+        grading: { hyphens: true }
+      - type: listen
+        audio: marunong_siyang_makisama
+        answer_tl: Marunong siyang makisama
+        extra_words: [makipagkita, hindi, tao]
+      - type: fill_blank
+        sentence: "___ ako sa kanya bukas para pag-usapan ang kontrata."
+        translation: "I will meet with him tomorrow to discuss the contract."
+        answer: Makikipagkita
+        options: [Makikipagkita, Nakipagkita, Makikita]
+        hint: "Makikita is will be seen; makikipagkita is will meet with."
+  - id: maki-social-verbs-3
+    title: paki- for requests
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Pakisara ang pinto.", en: Please close the door. }
+          - { tl: "Pakiabot ng asin.", en: Please pass the salt. }
+          - { tl: "Pakibuksan ang bintana.", en: Please open the window. }
+          - { tl: "Pakiulit po.", en: Please say it again. }
+      - type: choice
+        prompt: "paki- differs from maki- because..."
+        answer: paki- asks the listener to do it, maki- has the speaker joining in
+        distractors:
+          - "paki- is only for the past"
+          - "maki- is impolite"
+          - "They are regional variants of one form"
+      - type: fill_blank
+        sentence: "___ mo naman ang ilaw sa sala."
+        translation: "Please turn off the light in the living room."
+        answer: Pakipatay
+        options: [Pakipatay, Makipatay, Patayan]
+      - type: translate
+        prompt_en: Please wait for me at the corner.
+        answer_tl: Pakihintay mo ako sa kanto.
+        extra_words: [pakitawag, palengke, bukas]
+      - type: choice
+        prompt: "Which sounds most polite to a stranger on the phone?"
+        answer: Pakiulit po ang pangalan ninyo.
+        distractors:
+          - "Ulitin mo ang pangalan mo."
+          - "Anong pangalan?"
+          - "Sabihin mo nga."
+        audio: pakiulit_po_ang_pangalan_ninyo
+        audio_text: Pakiulit po ang pangalan ninyo.
+      - type: translate
+        prompt_tl: Pakisabi na lang po sa kanya na dumaan ako kanina.
+        answer_en: Please just tell him that I dropped by earlier.
+        accept: ["Please let her know I came by earlier"]
+        extra_words: [ask, tomorrow, forget, wrote]
+        audio: pakisabi_na_lang_po_sa_kanya
+      - type: listen
+        audio: pakiulit_po_ang_pangalan_ninyo
+        answer_tl: Pakiulit po ang pangalan ninyo
+        extra_words: [pakisabi, salamat, opo]
+      - type: fill_blank
+        sentence: "Paki___ po ng resibo sa akin."
+        translation: "Please hand me the receipt."
+        answer: abot
+        options: [abot, abutin, abutan]
+  - id: maki-social-verbs-4
+    title: Sharing and borrowing
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Makikigamit ako ng charger mo' means..."
+        answer: Let me use your charger for a bit
+        distractors: [I bought you a charger, I broke your charger, I will charge your phone]
+        audio: makikigamit_ako_ng_charger_mo
+        audio_text: Makikigamit ako ng charger mo.
+      - type: match
+        pairs:
+          - { tl: makigamit, en: to use someone else's thing }
+          - { tl: makihiram, en: to borrow along with others }
+          - { tl: makitabi, en: to sit beside someone }
+          - { tl: makisilong, en: to take shelter with }
+      - type: fill_blank
+        sentence: "___ po ako sandali, wala akong payong."
+        translation: "Let me take shelter with you for a moment, I have no umbrella."
+        answer: Makikisilong
+        options: [Makikisilong, Nakisilong, Sumilong]
+      - type: translate
+        prompt_en: May I sit beside you? The other seats are taken.
+        answer_tl: Puwede po bang makitabi sa inyo? Puno na ang ibang upuan.
+        extra_words: [tumayo, bukas, malamig]
+      - type: choice
+        prompt: "A guest says 'Makikiraan po.' They mean..."
+        answer: Excuse me, let me pass
+        distractors: [Please come in, Where is the road, Please wait for me]
+        audio: makikiraan_po
+        audio_text: Makikiraan po.
+        hint: A common phrase in crowded jeepneys and markets.
+      - type: translate
+        prompt_tl: Nakikigamit lang ako ng lamesa, sandali lang po.
+        answer_en: I am just using the table for a moment.
+        accept: ["I am only borrowing the table for a short while"]
+        extra_words: [bought, chair, forever, tomorrow]
+        audio: nakikigamit_lang_ako_ng_lamesa
+        grading: { ng_nang: true }
+      - type: listen
+        audio: makikiraan_po
+        answer_tl: Makikiraan po
+        extra_words: [makikitabi, salamat, sandali]
+      - type: fill_blank
+        sentence: "___ muna ako ng bolpen mo, nawala ang akin."
+        translation: "Let me borrow your pen for now, mine is lost."
+        answer: Makikihiram
+        options: [Makikihiram, Ipahiram, Hiniram]
+        grading: { ng_nang: true }
+  - id: maki-social-verbs-5
+    title: Tone and register
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Makikikuha lang po ako.", en: "I will just get something, excuse me." }
+          - { tl: "Pakikuha naman.", en: Please get it for me. }
+          - { tl: "Kunin mo.", en: Get it. }
+          - { tl: "Kukunin ko na po.", en: I will take it now. }
+      - type: choice
+        prompt: "Which is the softest way to ask a colleague for the file?"
+        answer: Pakipasa naman po ng file mamaya.
+        distractors:
+          - "Ipasa mo ang file."
+          - "File ko ngayon."
+          - "Bakit wala pa ang file?"
+      - type: fill_blank
+        sentence: "___ lang po ako ng tubig sa gripo ninyo."
+        translation: "I will just get some water from your tap."
+        answer: Makikikuha
+        options: [Makikikuha, Kukunin, Pakikuha]
+        grading: { ng_nang: true }
+      - type: translate
+        prompt_en: Excuse me, may I pass through here?
+        answer_tl: Makikiraan po ako dito.
+        extra_words: [makikitabi, salamat, bukas]
+      - type: choice
+        prompt: "Adding 'naman' to a paki- request usually..."
+        answer: Softens it into a friendly appeal
+        distractors: [Makes it a question, Makes it past tense, Makes it formal and cold]
+        audio: pakiabot_naman_ng_asin
+        audio_text: Pakiabot naman ng asin.
+      - type: translate
+        prompt_tl: Nakikiusap ako sa inyo na bigyan pa kami ng kaunting panahon.
+        answer_en: I am asking you to give us a little more time.
+        accept: ["I am appealing to you for a bit more time"]
+        extra_words: [refuse, money, yesterday, quickly]
+        audio: nakikiusap_ako_sa_inyo
+        grading: { ng_nang: true }
+      - type: listen
+        audio: pakiabot_naman_ng_asin
+        answer_tl: Pakiabot naman ng asin
+        grading: { ng_nang: true }
+        extra_words: [pakisara, pinto, salamat]
+      - type: fill_blank
+        sentence: "___ po ako ng konting pasensiya, ipapaliwanag ko lahat."
+        translation: "I am asking for a little patience, I will explain everything."
+        answer: Nakikiusap
+        options: [Nakikiusap, Nakikikain, Nakikisakay]
+        grading: { ng_nang: true }
+  - id: maki-social-verbs-6
+    title: Everyday exchanges
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "You board a full jeepney and want the person to move over. Say:"
+        answer: Pakiusog po nang kaunti.
+        distractors:
+          - "Makikiusog ka po."
+          - "Umusog ako po."
+          - "Iusog mo ako po."
+        audio: pakiusog_po_nang_kaunti
+        audio_text: Pakiusog po nang kaunti.
+      - type: match
+        pairs:
+          - { tl: "Makikain na po kayo.", en: Please join us at the table. }
+          - { tl: "Sige, salamat po.", en: "All right, thank you." }
+          - { tl: "Busog pa po ako.", en: I am still full. }
+          - { tl: "Kaunti lang po.", en: "Just a little, please." }
+      - type: translate
+        prompt_en: Join us for lunch, there is plenty of food.
+        answer_tl: Makikain ka na sa amin, marami pang pagkain.
+        extra_words: [umalis, gutom, bukas]
+      - type: fill_blank
+        sentence: "Salamat, pero ___ na po ako kanina."
+        translation: "Thank you, but I already ate earlier."
+        answer: kumain
+        options: [kumain, makikain, kinain]
+      - type: translate
+        prompt_tl: Makikisali sana ako sa grupo ninyo kung papayag kayo.
+        answer_en: I would like to join your group if you agree.
+        accept: ["I hope to join your group if that is fine with you"]
+        extra_words: [leave, alone, yesterday, cooked]
+        audio: makikisali_sana_ako_sa_grupo
+      - type: choice
+        prompt: "Someone offers food and you are genuinely full. Polite reply:"
+        answer: Salamat po, busog pa ako.
+        distractors:
+          - "Ayoko."
+          - "Hindi masarap."
+          - "Kain ka na lang."
+      - type: listen
+        audio: pakiusog_po_nang_kaunti
+        answer_tl: Pakiusog po nang kaunti
+        extra_words: [makikiraan, salamat, upuan]
+      - type: fill_blank
+        sentence: "___ po kami ng kuryente sa inyo hanggang bukas."
+        translation: "We will share your electricity until tomorrow."
+        answer: Makikigamit
+        options: [Makikigamit, Gagamitin, Pakigamit]
+        grading: { ng_nang: true }

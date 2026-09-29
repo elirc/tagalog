@@ -1,0 +1,268 @@
+id: kitchen-items
+title: In the kitchen
+section: foundations
+description: Name kitchen tools and tableware and ask for what you need while cooking.
+tip: >-
+  Filipino tableware words split by shape: "plato" is a plate, "mangkok" a bowl,
+  "baso" a drinking glass and "tasa" a cup with a handle. For cooking, "kaldero"
+  is the tall pot for rice and "kawali" the frying pan. Ask for things at the
+  table with "paki-": "Pakiabot ng kutsara." = Please pass a spoon.
+lessons:
+  - id: kitchen-items-1
+    title: On the table
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: plato, en: plate }
+          - { tl: baso, en: drinking glass }
+          - { tl: kutsara, en: spoon }
+          - { tl: tinidor, en: fork }
+      - type: choice
+        prompt: "'Kutsilyo' means..."
+        answer: Knife
+        distractors: [Spoon, Fork, Plate]
+        audio: kutsilyo
+        audio_text: Kutsilyo.
+      - type: translate
+        prompt_tl: Pakiabot ng kutsara.
+        answer_en: Please pass a spoon.
+        extra_words: [fork, knife, plate]
+      - type: fill_blank
+        sentence: "Punuin mo ng tubig ang ___."
+        translation: "Fill the glass with water."
+        answer: baso
+        options: [baso, plato, kutsilyo]
+      - type: listen
+        audio: pakiabot_ng_kutsara
+        answer_tl: Pakiabot ng kutsara
+        extra_words: [tinidor, plato]
+      - type: choice
+        prompt: "Filipinos most often eat rice and ulam with..."
+        answer: kutsara at tinidor
+        distractors: [kutsilyo at tinidor, kutsara lang, kutsilyo lang]
+        audio: kutsara_at_tinidor
+        audio_text: Kutsara at tinidor.
+      - type: translate
+        prompt_en: The plate is dirty.
+        answer_tl: Marumi ang plato.
+        extra_words: [malinis, baso, mesa]
+      - type: translate
+        prompt_tl: Kulang ang mangkok para sa amin.
+        answer_en: There are not enough bowls for us.
+        extra_words: [plates, extra, clean]
+  - id: kitchen-items-2
+    title: Pots and pans
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: kaldero, en: pot }
+          - { tl: kawali, en: frying pan }
+          - { tl: sandok, en: ladle }
+          - { tl: takip, en: lid }
+      - type: choice
+        prompt: "Which do you use to fry an egg?"
+        answer: kawali
+        distractors: [kaldero, sandok, mangkok]
+        audio: kawali
+        audio_text: Kawali.
+      - type: translate
+        prompt_tl: Nasa kaldero ang kanin.
+        answer_en: The rice is in the pot.
+        extra_words: [pan, bowl, table]
+      - type: fill_blank
+        sentence: "Takpan mo ng ___ ang kaldero."
+        translation: "Cover the pot with a lid."
+        answer: takip
+        options: [takip, sandok, plato]
+      - type: listen
+        audio: nasa_kaldero_ang_kanin
+        answer_tl: Nasa kaldero ang kanin
+        extra_words: [kawali, ulam]
+      - type: choice
+        prompt: "'Sandok' is used to..."
+        answer: Serve soup or rice
+        distractors: [Cut meat, Cover a pot, Wash dishes]
+        audio: sandok
+        audio_text: Sandok.
+      - type: translate
+        prompt_en: The pan is hot.
+        answer_tl: Mainit ang kawali.
+        extra_words: [malamig, kaldero, bago]
+      - type: translate
+        prompt_tl: Hugasan mo muna ang kaldero.
+        answer_en: Wash the pot first.
+        extra_words: [later, pan, dry]
+  - id: kitchen-items-3
+    title: The kitchen itself
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: kalan, en: stove }
+          - { tl: ref, en: fridge }
+          - { tl: lababo, en: sink }
+          - { tl: hurno, en: oven }
+      - type: choice
+        prompt: "'Nasa ref ang gatas' means..."
+        answer: The milk is in the fridge
+        distractors: [The milk is on the stove, The milk is finished, The milk is warm]
+        audio: nasa_ref_ang_gatas
+        audio_text: Nasa ref ang gatas.
+      - type: translate
+        prompt_tl: Buksan mo ang kalan.
+        answer_en: Turn on the stove.
+        extra_words: [off, oven, fridge]
+      - type: fill_blank
+        sentence: "Nasa ___ ang maruruming pinggan."
+        translation: "The dirty dishes are in the sink."
+        answer: lababo
+        options: [lababo, hurno, ref]
+      - type: listen
+        audio: buksan_mo_ang_kalan
+        answer_tl: Buksan mo ang kalan
+        extra_words: [ref, patayin]
+      - type: choice
+        prompt: "Which appliance keeps food cold?"
+        answer: ref
+        distractors: [kalan, hurno, kawali]
+        audio: ref
+        audio_text: Ref.
+      - type: translate
+        prompt_en: Turn off the stove.
+        answer_tl: Patayin mo ang kalan.
+        extra_words: [buksan, ref, mainit]
+      - type: translate
+        prompt_tl: Walang laman ang ref namin.
+        answer_en: Our fridge is empty.
+        extra_words: [full, kitchen, cold]
+  - id: kitchen-items-4
+    title: Cooking verbs
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: magluto, en: to cook }
+          - { tl: magprito, en: to fry }
+          - { tl: magpakulo, en: to boil }
+          - { tl: maghiwa, en: to slice }
+      - type: choice
+        prompt: "'Nagpiprito ako ng isda' means..."
+        answer: I am frying fish
+        distractors: [I am boiling fish, I am buying fish, I am eating fish]
+        audio: nagpiprito_ako_ng_isda
+        audio_text: Nagpiprito ako ng isda.
+      - type: translate
+        prompt_tl: Magluluto ako ng adobo mamaya.
+        answer_en: I will cook adobo later.
+        extra_words: [yesterday, buy, rice]
+      - type: fill_blank
+        sentence: "___ mo muna ang tubig."
+        translation: "Boil the water first."
+        answer: Pakuluan
+        options: [Pakuluan, Hiwain, Hugasan]
+      - type: listen
+        audio: magluluto_ako_ng_adobo
+        answer_tl: Magluluto ako ng adobo
+        extra_words: [pansit, bukas]
+      - type: choice
+        prompt: "Which verb do you use for slicing onions?"
+        answer: maghiwa
+        distractors: [magpakulo, maghugas, magtimpla]
+        audio: maghiwa
+        audio_text: Maghiwa.
+      - type: translate
+        prompt_en: Please wash the vegetables.
+        answer_tl: Pakihugas ng gulay.
+        extra_words: [isda, kanin, salamat]
+      - type: translate
+        prompt_tl: Nagtitimpla ako ng kape tuwing umaga.
+        answer_en: I make coffee every morning.
+        extra_words: [tea, evening, drink]
+  - id: kitchen-items-5
+    title: Seasoning and helping
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: asin, en: salt }
+          - { tl: asukal, en: sugar }
+          - { tl: mantika, en: cooking oil }
+          - { tl: toyo, en: soy sauce }
+      - type: choice
+        prompt: "'Kulang sa asin' means..."
+        answer: It needs more salt
+        distractors: [It is too salty, It needs sugar, It is finished]
+        audio: kulang_sa_asin
+        audio_text: Kulang sa asin.
+      - type: translate
+        prompt_tl: Lagyan mo ng kaunting toyo.
+        answer_en: Add a little soy sauce.
+        extra_words: [salt, more, sugar]
+      - type: fill_blank
+        sentence: "Wala nang ___, hindi ako makakapagprito."
+        translation: "There is no more oil, I cannot fry."
+        answer: mantika
+        options: [mantika, asukal, toyo]
+      - type: listen
+        audio: lagyan_mo_ng_asin
+        answer_tl: Lagyan mo ng asin
+        extra_words: [asukal, konti]
+      - type: choice
+        prompt: "You want to help in the kitchen. You ask..."
+        answer: May maitutulong po ba ako?
+        distractors: [Kailan po ang hapunan?, Masarap po ba?, Magkano po ang ulam?]
+        audio: may_maitutulong_po_ba_ako
+        audio_text: May maitutulong po ba ako?
+      - type: translate
+        prompt_en: Add a little sugar to the coffee.
+        answer_tl: Lagyan mo ng kaunting asukal ang kape.
+        extra_words: [asin, tubig, gatas]
+      - type: translate
+        prompt_tl: Ako na ang maghuhugas ng pinggan.
+        answer_en: I will wash the dishes.
+        extra_words: [cook, later, you]
+  - id: kitchen-items-6
+    title: Around the table
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "Before eating, a host says 'Kain na tayo.' You reply..."
+        answer: Salamat po, kain na po tayo
+        distractors: [Wala po akong gutom, Mamaya na lang po, Ayaw ko po nito]
+        audio: salamat_po_kain_na_po_tayo
+        audio_text: Salamat po, kain na po tayo.
+      - type: match
+        pairs:
+          - { tl: mesa, en: table }
+          - { tl: pinggan, en: dishes }
+          - { tl: tubig, en: water }
+          - { tl: ulam, en: main dish }
+      - type: translate
+        prompt_tl: Pakiabot nga po ng tubig.
+        answer_en: Could you pass the water, please.
+        extra_words: [rice, spoon, plate]
+      - type: fill_blank
+        sentence: "Ihanda mo na ang ___ sa mesa."
+        translation: "Set the plates on the table."
+        answer: pinggan
+        options: [pinggan, kalan, hurno]
+      - type: listen
+        audio: pakiabot_nga_po_ng_tubig
+        answer_tl: Pakiabot nga po ng tubig
+        extra_words: [kanin, kutsara]
+      - type: translate
+        prompt_en: The food is delicious, thank you.
+        answer_tl: Masarap ang pagkain, salamat po.
+        extra_words: [maalat, tubig, hindi]
+      - type: choice
+        prompt: "After the meal, which offer is most natural?"
+        answer: Ako na po ang maghuhugas
+        distractors: [Gutom pa po ako, Magluluto pa po ako, Bibili pa po ako]
+        audio: ako_na_po_ang_maghuhugas
+        audio_text: Ako na po ang maghuhugas.
+      - type: translate
+        prompt_tl: Busog na busog ako, salamat po.
+        answer_en: I am very full, thank you.
+        extra_words: [hungry, water, more]

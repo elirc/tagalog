@@ -1,0 +1,270 @@
+id: college-courses
+title: College courses
+section: people-and-work
+description: Say what you're studying, what year you're in, and talk about majors and units.
+tip: >-
+  In the Philippines, "kurso" means your degree program, not a single class:
+  "Ano ang kurso mo?" = What's your degree? A single class is "subject" or
+  "asignatura". Year level is said as "first year", "second year" and so on,
+  even in Tagalog sentences: "Second year na ako ngayon."
+lessons:
+  - id: college-courses-1
+    title: What are you taking
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: kurso, en: degree program }
+          - { tl: kolehiyo, en: college }
+          - { tl: unibersidad, en: university }
+          - { tl: mag-aaral, en: student }
+      - type: choice
+        prompt: "'Ano ang kurso mo?' asks..."
+        answer: What is your degree program?
+        distractors: [What is your class today?, What is your grade?, What is your school?]
+        audio: ano_ang_kurso_mo
+        audio_text: Ano ang kurso mo?
+      - type: choice
+        prompt: "'Unibersidad' means..."
+        answer: University
+        distractors: [Universe, Uniform, Union]
+        audio: unibersidad
+        audio_text: Unibersidad.
+      - type: translate
+        prompt_tl: Nursing ang kurso ko.
+        answer_en: My degree is nursing.
+        extra_words: [teaching, school, was]
+      - type: fill_blank
+        sentence: "Nag-aaral ako sa ___ ng Pilipinas."
+        translation: "I study at the University of the Philippines."
+        answer: unibersidad
+        options: [unibersidad, kurso, klase]
+      - type: listen
+        audio: ano_ang_kurso_mo
+        answer_tl: Ano ang kurso mo
+        extra_words: [saan, klase]
+      - type: choice
+        prompt: "'Mag-aaral' means..."
+        answer: Student
+        distractors: [Teacher, Janitor, Dean]
+        audio: mag_aaral
+        audio_text: Mag-aaral.
+      - type: translate
+        prompt_en: I'm studying engineering.
+        answer_tl: Nag-aaral ako ng inhinyeriya.
+        extra_words: [nursing, guro, bukas]
+  - id: college-courses-2
+    title: Year level
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: unang taon, en: first year }
+          - { tl: ikalawang taon, en: second year }
+          - { tl: huling taon, en: final year }
+          - { tl: freshman, en: freshman }
+      - type: choice
+        prompt: "'Second year na ako' means..."
+        answer: I'm in second year now
+        distractors: [I'll be in second year, I finished second year, I repeated second year]
+        audio: second_year_na_ako
+        audio_text: Second year na ako.
+      - type: translate
+        prompt_tl: Huling taon ko na sa kolehiyo.
+        answer_en: This is my last year in college.
+        extra_words: [first, school, tomorrow]
+      - type: fill_blank
+        sentence: "___ taon pa lang siya."
+        translation: "She's only in first year."
+        answer: Unang
+        options: [Unang, Huling, Ikatlong]
+      - type: translate
+        prompt_en: I'm a freshman.
+        answer_tl: Freshman ako.
+        extra_words: [guro, huling, siya]
+      - type: listen
+        audio: huling_taon_ko_na
+        answer_tl: Huling taon ko na
+        extra_words: [unang, kolehiyo]
+      - type: choice
+        prompt: "Which asks someone's year level?"
+        answer: Anong taon ka na sa kolehiyo?
+        distractors: [Anong oras ang klase mo?, Sino ang guro mo?, Saan ka nakatira?]
+        audio: anong_taon_ka_na_sa_kolehiyo
+        audio_text: Anong taon ka na sa kolehiyo?
+      - type: translate
+        prompt_tl: Isang taon na lang at magtatapos na ako.
+        answer_en: One more year and I'll graduate.
+        extra_words: [two, enrolled, teacher]
+  - id: college-courses-3
+    title: Subjects and units
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: yunit, en: unit }
+          - { tl: mabigat, en: heavy }
+          - { tl: elektib, en: elective }
+          - { tl: pangunahing asignatura, en: major subject }
+      - type: choice
+        prompt: "'Mabigat ang load ko' means..."
+        answer: My course load is heavy
+        distractors: [My bag is heavy, My grade is low, My schedule is empty]
+        audio: mabigat_ang_load_ko
+        audio_text: Mabigat ang load ko.
+      - type: translate
+        prompt_tl: Dalawampu't isang yunit ang kinuha ko.
+        answer_en: I took twenty-one units.
+        extra_words: [eighteen, subjects, dropped]
+      - type: fill_blank
+        sentence: "Kumuha ako ng isang ___ na Espanyol."
+        translation: "I took one Spanish elective."
+        answer: elektib
+        options: [elektib, yunit, kurso]
+      - type: translate
+        prompt_en: Math is my major subject.
+        answer_tl: Math ang pangunahing asignatura ko.
+        extra_words: [elektib, mabigat, bukas]
+      - type: listen
+        audio: mabigat_ang_semestre_ko
+        answer_tl: Mabigat ang semestre ko
+        extra_words: [magaan, bukas]
+      - type: choice
+        prompt: "'Magaan ang semestre ko' means..."
+        answer: My semester is light
+        distractors: [My semester is heavy, My semester is over, My semester starts late]
+        audio: magaan_ang_semestre_ko
+        audio_text: Magaan ang semestre ko.
+      - type: translate
+        prompt_tl: Nag-drop ako ng isang subject dahil sobra ang yunit ko.
+        answer_en: I dropped one subject because I had too many units.
+        extra_words: [added, few, teacher]
+  - id: college-courses-4
+    title: Professors and classes
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: propesor, en: professor }
+          - { tl: lektura, en: lecture }
+          - { tl: laboratoryo, en: laboratory }
+          - { tl: pasok, en: attendance }
+      - type: choice
+        prompt: "'Mabait ang propesor namin' means..."
+        answer: Our professor is kind
+        distractors: [Our professor is strict, Our professor is absent, Our professor is new]
+        audio: mabait_ang_propesor_namin
+        audio_text: Mabait ang propesor namin.
+      - type: translate
+        prompt_tl: Tatlong oras ang lektura namin tuwing Huwebes.
+        answer_en: Our lecture is three hours every Thursday.
+        extra_words: ["two", "Monday, laboratory"]
+      - type: fill_blank
+        sentence: "May ___ kami sa Chemistry mamayang hapon."
+        translation: "We have a Chemistry laboratory this afternoon."
+        answer: laboratoryo
+        options: [laboratoryo, lektura, propesor]
+      - type: translate
+        prompt_en: The professor is strict about attendance.
+        answer_tl: Mahigpit ang propesor sa pasok.
+        extra_words: [mabait, lektura, bukas]
+      - type: listen
+        audio: mahigpit_ang_propesor_namin
+        answer_tl: Mahigpit ang propesor namin
+        extra_words: [mabait, klase]
+      - type: choice
+        prompt: "Which explains you missed class because you were sick?"
+        answer: Hindi po ako nakapasok dahil may sakit ako
+        distractors: [Hindi po ako nakapasok dahil masaya ako, Nakapasok po ako kanina, Wala po akong propesor]
+        audio: hindi_po_ako_nakapasok_dahil_may_sakit_ako
+        audio_text: Hindi po ako nakapasok dahil may sakit ako.
+      - type: translate
+        prompt_tl: Kinansela ang lektura namin kanina.
+        answer_en: Our lecture earlier was canceled.
+        extra_words: [moved, tomorrow, laboratory]
+  - id: college-courses-5
+    title: Mixed practice
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: shifting, en: changing courses }
+          - { tl: irregular, en: off-sequence student }
+          - { tl: nag-aalinlangan, en: unsure }
+          - { tl: payo, en: advice }
+      - type: choice
+        prompt: "'Nag-shift ako ng kurso' means..."
+        answer: I changed my degree program
+        distractors: [I changed my schedule, I changed schools, I changed my section]
+        audio: nag_shift_ako_ng_kurso
+        audio_text: Nag-shift ako ng kurso.
+      - type: translate
+        prompt_tl: Nag-aalinlangan pa ako sa kursong kukunin ko.
+        answer_en: I'm still unsure about the degree I'll take.
+        extra_words: [certain, school, yesterday]
+      - type: fill_blank
+        sentence: "Humingi ako ng ___ sa tagapayo ko."
+        translation: "I asked my adviser for advice."
+        answer: payo
+        options: [payo, yunit, kurso]
+      - type: translate
+        prompt_en: I'm an irregular student this semester.
+        answer_tl: Irregular ako ngayong semestre.
+        extra_words: [freshman, kurso, bukas]
+      - type: listen
+        audio: humingi_ako_ng_payo
+        answer_tl: Humingi ako ng payo
+        extra_words: [nagbigay, tagapayo]
+      - type: choice
+        prompt: "Which sentence encourages someone unsure of their course?"
+        answer: Okay lang magpalit, marami pang panahon
+        distractors: ["Huli na, huwag ka nang mangarap", "Bawal magpalit ng kurso", "Wala kang kurso"]
+        audio: okay_lang_magpalit
+        audio_text: Okay lang magpalit.
+      - type: translate
+        prompt_tl: Gusto ko sana ng kursong may kinalaman sa sining.
+        answer_en: I'd like a degree related to art.
+        extra_words: [science, teacher, yesterday]
+  - id: college-courses-6
+    title: Meeting a new classmate
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "New classmate: 'Ano ang kurso mo?' Best reply..."
+        answer: Accountancy, ikaw ba?
+        distractors: [Alas-otso ang klase ko, Wala akong kurso, Guro ako dito]
+        audio: accountancy_ikaw_ba
+        audio_text: Accountancy, ikaw ba?
+      - type: translate
+        prompt_tl: Saan ka nagmula bago ka pumasok dito?
+        answer_en: Where did you come from before you entered here?
+        extra_words: [when, teacher, class]
+      - type: match
+        pairs:
+          - { tl: kaklase, en: classmate }
+          - { tl: kakilala, en: acquaintance }
+          - { tl: probinsiya, en: province }
+          - { tl: dorm, en: dormitory }
+      - type: fill_blank
+        sentence: "Taga-___ ako, kaya nasa dorm ako ngayon."
+        translation: "I'm from the province, so I'm in a dorm now."
+        answer: probinsiya
+        options: [probinsiya, kolehiyo, kurso]
+      - type: listen
+        audio: taga_probinsiya_ako
+        answer_tl: Taga-probinsiya ako
+        extra_words: [Maynila, dorm]
+      - type: translate
+        prompt_en: Let's have lunch together sometime.
+        answer_tl: Mananghalian tayong sabay minsan.
+        extra_words: [almusal, bukas, sila]
+      - type: choice
+        prompt: "Which closes a friendly first conversation?"
+        answer: Sige, magkita tayo sa susunod na klase
+        distractors: [Huwag mo na akong kausapin, Bagsak ka sigurado, Bawal ang bagong kaklase]
+        audio: magkita_tayo_sa_susunod_na_klase
+        audio_text: Magkita tayo sa susunod na klase.
+      - type: translate
+        prompt_tl: Magkaklase pala tayo sa dalawang subject.
+        answer_en: It turns out we're classmates in two subjects.
+        extra_words: [three, teacher, yesterday]

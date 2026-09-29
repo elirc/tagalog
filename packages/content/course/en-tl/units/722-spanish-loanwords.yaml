@@ -1,0 +1,279 @@
+id: spanish-loanwords
+title: Spanish loanwords
+section: mastery
+description: >-
+  Recognise the Spanish layer in Tagalog and the meaning shifts it went through.
+tip: >-
+  Roughly a fifth of everyday Tagalog vocabulary is Spanish, reshaped by
+  Tagalog sound rules: f becomes p ("fiesta" to "piyesta"), and Spanish
+  spelling gives way to Tagalog ("cuchara" to "kutsara"). Watch for meaning
+  shifts: "siguro" is Spanish "seguro" (sure) but means "maybe", and "asar"
+  means to annoy, not to roast.
+lessons:
+  - id: spanish-loanwords-1
+    title: Sound changes
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: kutsara, en: spoon (cuchara) }
+          - { tl: tinidor, en: fork (tenedor) }
+          - { tl: kutsilyo, en: knife (cuchillo) }
+          - { tl: baso, en: drinking glass (vaso) }
+      - type: choice
+        prompt: "Spanish 'fiesta' became Tagalog 'piyesta' because..."
+        answer: Tagalog turns f into p
+        distractors: ["Tagalog has no vowels", "Spanish changed spelling", "It is a different word"]
+        audio: piyesta
+        audio_text: piyesta
+      - type: translate
+        prompt_tl: Kumuha ka ng kutsara at tinidor para sa bisita.
+        answer_en: Get a spoon and fork for the guest.
+        accept: ["Fetch a spoon and a fork for the visitor"]
+        extra_words: ["knife", "cheap", "sang", "tomorrow"]
+        audio: kumuha_ka_ng_kutsara_at_tinidor_para_sa
+      - type: fill_blank
+        sentence: "Nabasag ang ___ nang mahulog sa lababo."
+        translation: "The glass broke when it fell into the sink."
+        answer: baso
+        options: ["baso", "bakod", "buhok"]
+      - type: translate
+        prompt_en: The knife is not sharp enough.
+        answer_tl: Hindi sapat ang talas ng kutsilyo.
+        extra_words: ["tinidor", "marami", "wala"]
+      - type: listen
+        audio: kumuha_ka_ng_kutsara_at_tinidor
+        answer_tl: Kumuha ka ng kutsara at tinidor
+        extra_words: ["kutsilyo", "baso", "piyesta"]
+      - type: fill_blank
+        sentence: "Ang salitang ___ ay galing sa cuchara ng Kastila."
+        translation: "The word \"kutsara\" comes from Spanish \"cuchara\"."
+        answer: kutsara
+        options: ["kutsara", "kanin", "kalan"]
+      - type: choice
+        prompt: "Which spelling rule did Tagalog apply to Spanish loans?"
+        answer: Write what you hear, using Tagalog letters
+        distractors: ["Keep the Spanish spelling exactly", "Add an extra vowel", "Drop the last syllable"]
+  - id: spanish-loanwords-2
+    title: Time and numbers
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Alas-singko ng hapon' means..."
+        answer: Five in the afternoon
+        distractors: ["Fifteen minutes", "The fifth of the month", "Five pesos"]
+        audio: alas_singko_ng_hapon
+        audio_text: alas-singko ng hapon
+        hint: Clock time in Tagalog is almost entirely Spanish.
+      - type: match
+        pairs:
+          - { tl: "alas-dose", en: "twelve o'clock" }
+          - { tl: kinse, en: fifteen }
+          - { tl: singkuwenta, en: fifty }
+          - { tl: media, en: half }
+      - type: translate
+        prompt_tl: Alas-otso y media ng umaga ang alis ng bus.
+        answer_en: The bus leaves at half past eight in the morning.
+        accept: ["The bus departs at eight thirty in the morning"]
+        extra_words: ["evening", "cheap", "sang", "tomorrow"]
+        audio: alas_otso_y_media_ng_umaga
+      - type: fill_blank
+        sentence: "Singkuwenta pesos po ang isang ___ ng bigas."
+        translation: "One kilo of rice is fifty pesos."
+        answer: kilo
+        options: ["kilo", "kahon", "kalan"]
+      - type: translate
+        prompt_en: The meeting is at three in the afternoon.
+        answer_tl: Alas-tres ng hapon ang pulong.
+        extra_words: ["umaga", "bukas", "wala"]
+        grading: { hyphens: true }
+      - type: listen
+        audio: alas_singko_ng_hapon
+        answer_tl: alas-singko ng hapon
+        grading: { hyphens: true }
+        extra_words: ["alas-dose", "media", "kinse"]
+      - type: fill_blank
+        sentence: "___ minuto na lang bago magsara ang tindahan."
+        translation: "Only fifteen minutes left before the store closes."
+        answer: Kinse
+        options: ["Kinse", "Isang", "Sampung"]
+      - type: choice
+        prompt: "Why did Spanish numbers stay for time and money?"
+        answer: Trade and clocks arrived with the Spanish system
+        distractors: ["Tagalog has no numbers", "They are shorter", "They are easier to spell"]
+  - id: spanish-loanwords-3
+    title: Meaning shifts
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: siguro, en: "maybe (from seguro, sure)" }
+          - { tl: asar, en: "to annoy (from asar, to roast)" }
+          - { tl: pirmi, en: "always (from firme, firm)" }
+          - { tl: kumusta, en: how are you (from cómo está) }
+      - type: choice
+        prompt: "Spanish 'seguro' means sure. Tagalog 'siguro' means..."
+        answer: Maybe
+        distractors: ["Certainly", "Never", "Immediately"]
+        audio: siguro
+        audio_text: siguro
+        hint: The certainty drained out of the word on the way into Tagalog.
+      - type: translate
+        prompt_tl: Siguro ay hindi na siya darating, alas-nuwebe na.
+        answer_en: Maybe he is not coming anymore, it is already nine.
+        accept: ["Perhaps she is no longer coming", "it is nine o'clock"]
+        extra_words: ["certainly", "cheap", "sang", "tomorrow"]
+        audio: siguro_ay_hindi_na_siya_darating
+      - type: fill_blank
+        sentence: "Huwag mo akong ___, seryoso ako ngayon."
+        translation: "Don't annoy me, I am serious right now."
+        answer: asarin
+        options: ["asarin", "lutuin", "tawagin"]
+      - type: translate
+        prompt_en: He is always late, that is his habit.
+        answer_tl: Pirmi siyang huli, ugali na niya iyon.
+        extra_words: ["maaga", "bukas", "hindi"]
+      - type: listen
+        audio: siguro
+        answer_tl: siguro
+        extra_words: ["asar", "pirmi", "kumusta"]
+      - type: fill_blank
+        sentence: "___ ka na, matagal na tayong hindi nagkita."
+        translation: "How are you, we have not seen each other in a long time."
+        answer: Kumusta
+        options: ["Kumusta", "Kailan", "Kanino"]
+      - type: choice
+        prompt: "A Spanish speaker hears 'siguro' and expects certainty. This is..."
+        answer: A false friend between the two languages
+        distractors: ["A grammar error", "A regional accent", "A modern coinage"]
+  - id: spanish-loanwords-4
+    title: Church and family
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Kumpare' and 'kumare' name..."
+        answer: The godparents of your child, and by extension close friends
+        distractors: ["Your cousins", "Your employers", "Your in-laws only"]
+        audio: kumpare_at_kumare
+        audio_text: kumpare at kumare
+      - type: match
+        pairs:
+          - { tl: ninong, en: godfather }
+          - { tl: ninang, en: godmother }
+          - { tl: binyag, en: baptism }
+          - { tl: kumpisal, en: confession }
+      - type: translate
+        prompt_tl: Ninong ko siya sa binyag kaya malapit kami sa isa't isa.
+        answer_en: He is my godfather from my baptism so we are close to each other.
+        accept: ["He was my baptismal godfather", "so we are close"]
+        extra_words: ["stranger", "cheap", "sang", "tomorrow"]
+        audio: ninong_ko_siya_sa_binyag
+      - type: fill_blank
+        sentence: "Sino po ang magiging ___ ng sanggol sa Linggo?"
+        translation: "Who will be the baby's godmother on Sunday?"
+        answer: ninang
+        options: ["ninang", "nanay", "nars"]
+      - type: translate
+        prompt_en: The whole neighbourhood came to the baptism.
+        answer_tl: Dumating ang buong kapitbahayan sa binyag.
+        extra_words: ["umalis", "kahapon", "wala"]
+      - type: listen
+        audio: kumpare_at_kumare
+        answer_tl: kumpare at kumare
+        extra_words: ["ninong", "ninang", "binyag"]
+      - type: fill_blank
+        sentence: "Ang ___ ay nagiging tunay na kamag-anak sa kultura natin."
+        translation: "A godparent becomes real family in our culture."
+        answer: ninong
+        options: ["ninong", "nobyo", "negosyante"]
+      - type: choice
+        prompt: "Why does 'kumpare' extend beyond godparenthood?"
+        answer: Ritual kinship became a general bond of friendship
+        distractors: ["The word was mistranslated", "It is a legal term", "It refers to business partners only"]
+  - id: spanish-loanwords-5
+    title: Work and the street
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: trabaho, en: work (trabajo) }
+          - { tl: sweldo, en: salary (sueldo) }
+          - { tl: kalye, en: street (calle) }
+          - { tl: bintana, en: window (ventana) }
+      - type: choice
+        prompt: "'Sweldo' comes from Spanish 'sueldo' and means..."
+        answer: Salary
+        distractors: ["Weld", "Soldier", "Debt"]
+        audio: sweldo
+        audio_text: sweldo
+      - type: translate
+        prompt_tl: Tuwing kinsenas at katapusan ang sweldo namin.
+        answer_en: We get paid on the fifteenth and the end of the month.
+        accept: ["Our salary comes on the fifteenth and the last day of the month"]
+        extra_words: ["weekly", "cheap", "sang", "tomorrow"]
+        audio: tuwing_kinsenas_at_katapusan
+      - type: fill_blank
+        sentence: "Maingay ang ___ tuwing gabi ng Sabado."
+        translation: "The street is noisy every Saturday night."
+        answer: kalye
+        options: ["kalye", "kusina", "kama"]
+      - type: translate
+        prompt_en: Please close the window, it is raining.
+        answer_tl: Pakisara po ang bintana, umuulan na.
+        extra_words: ["pinto", "bukas", "hindi"]
+      - type: listen
+        audio: sweldo
+        answer_tl: sweldo
+        extra_words: ["trabaho", "kalye", "bintana"]
+      - type: fill_blank
+        sentence: "Hinahanap niya ang bagong ___ sa siyudad."
+        translation: "He is looking for new work in the city."
+        answer: trabaho
+        options: ["trabaho", "tulog", "tubig"]
+      - type: choice
+        prompt: "Native 'gawain' and borrowed 'trabaho' differ how?"
+        answer: "\"Trabaho\" usually means paid employment"
+        distractors: ["They are identical", "\\\"Gawain\\\" is Spanish", "\\\"Trabaho\\\" is archaic"]
+  - id: spanish-loanwords-6
+    title: Spotting the layer
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "Which word is NOT from Spanish?"
+        answer: bahay
+        distractors: ["mesa", "silya", "kutsara"]
+        hint: '"Bahay" is native Austronesian.'
+      - type: match
+        pairs:
+          - { tl: mesa, en: table (Spanish) }
+          - { tl: hapag, en: dining table (native) }
+          - { tl: relo, en: watch (Spanish) }
+          - { tl: orasan, en: clock (from Spanish hora with a native suffix) }
+      - type: translate
+        prompt_en: The native word and the borrowed word often live side by side.
+        answer_tl: Madalas na magkatabing nabubuhay ang katutubo at hiram na salita.
+        extra_words: ["namamatay", "bukas", "hindi"]
+      - type: fill_blank
+        sentence: "Ang ___ ay hiram sa hora ngunit may panlaping Tagalog."
+        translation: "\"Orasan\" is borrowed from \"hora\" but carries a Tagalog suffix."
+        answer: orasan
+        options: ["orasan", "obispo", "opisina"]
+      - type: translate
+        prompt_tl: Hindi nakakabawas sa pagka-Tagalog ang paghiram ng salita.
+        answer_en: Borrowing words does not make the language any less Tagalog.
+        accept: ["Loanwords do not make Tagalog less Tagalog"]
+        extra_words: ["reduces", "cheap", "sang", "tomorrow"]
+        audio: hindi_nakakabawas_ang_paghiram_ng_salita
+      - type: listen
+        audio: hindi_nakakabawas_ang_paghiram_ng_salita
+        answer_tl: Hindi nakakabawas sa pagka-Tagalog ang paghiram ng salita
+        extra_words: ["katutubo", "hiram", "orasan"]
+      - type: fill_blank
+        sentence: "Sa lumang tula, ___ ang tawag sa hapag-kainan."
+        translation: "In old poetry, the dining table is called \"hapag\"."
+        answer: hapag
+        options: ["hapag", "mesa", "silya"]
+      - type: choice
+        prompt: "How can you often spot a Spanish loan by eye?"
+        answer: The syllable shapes and the ending, as in -syon and -dor
+        distractors: ["The length", "The first letter", "The presence of ng"]

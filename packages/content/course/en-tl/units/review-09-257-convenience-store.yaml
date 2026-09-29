@@ -1,0 +1,417 @@
+# Generated from 257-convenience-store.yaml. Review pass 9 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: convenience-store-review-09
+title: Convenience store - Review 9
+section: out-and-about
+description: "Review convenience store. Recommended interval: at the mastery checkpoint."
+tip: Answer from memory before using choices or hints. This mastery check pass changes the exercise order
+  between reviews.
+lessons:
+  - id: convenience-store-2-review-09
+    title: Drinks and snacks - Mastery check
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Meron po ba kayong malamig na softdrinks?
+        answer_en: Do you have cold soft drinks?
+        extra_words:
+          - hot
+          - coffee
+          - cheap
+      - type: translate
+        prompt_en: I want a hot coffee.
+        answer_tl: Gusto ko po ng mainit na kape.
+        extra_words:
+          - malamig
+          - tubig
+          - meryenda
+      - type: fill_blank
+        sentence: Bumili ako ng ___ para sa meryenda.
+        translation: I bought biscuits for a snack.
+        answer: biskwit
+        options:
+          - biskwit
+          - barya
+          - load
+      - audio: uminit_po_ba
+        audio_text: Uminit po ba?
+        type: choice
+        prompt: The clerk asks 'Uminit po ba?' She is asking...
+        answer: Should I heat it up?
+        distractors:
+          - Is it too hot?
+          - Do you want ice?
+          - Is this for here?
+      - audio: dalawang_malamig_na_tubig_po
+        type: listen
+        answer_tl: Dalawang malamig na tubig po
+        extra_words:
+          - mainit
+          - kape
+      - type: translate
+        prompt_tl: Uminit po ninyo ang siopao.
+        answer_en: Please heat up the siopao.
+        extra_words:
+          - cold
+          - buy
+          - later
+      - type: match
+        pairs:
+          - tl: malamig
+            en: cold
+          - tl: mainit
+            en: hot
+          - tl: inumin
+            en: drink
+          - tl: meryenda
+            en: snack
+      - audio: malamig_na_tubig_po
+        audio_text: Malamig na tubig po.
+        type: choice
+        prompt: "'Malamig na tubig po' means..."
+        answer: Cold water, please
+        distractors:
+          - Hot water, please
+          - A glass of water
+          - No water for now
+  - id: convenience-store-1-review-09
+    title: Small purchases - Mastery check
+    xp: 10
+    exercises:
+      - audio: pabili_po
+        audio_text: Pabili po.
+        type: choice
+        prompt: "'Pabili po' means..."
+        answer: I would like to buy something
+        distractors:
+          - Please wait
+          - Do you sell this?
+          - Please deliver it
+      - audio: tingi
+        audio_text: Tingi.
+        type: choice
+        prompt: "'Tingi' means..."
+        answer: Sold by the piece
+        distractors:
+          - Sold by the box
+          - Sold on credit
+          - Sold at a discount
+      - type: translate
+        prompt_tl: Pabili po ng isang tinapay.
+        answer_en: I would like to buy one bread roll.
+        accept:
+          - One bread roll, please
+        extra_words:
+          - two
+          - water
+          - sell
+      - type: fill_blank
+        sentence: Wala po akong ___.
+        translation: I do not have coins.
+        answer: barya
+        options:
+          - barya
+          - tinapay
+          - load
+      - audio: pabili_po_ng_tubig
+        type: listen
+        answer_tl: Pabili po ng tubig
+        extra_words:
+          - tinapay
+          - isang
+      - audio: sari_sari_store
+        audio_text: Sari-sari store.
+        type: choice
+        prompt: "'Sari-sari store' sells..."
+        answer: A little bit of everything
+        distractors:
+          - Only rice
+          - Only drinks
+          - Only cigarettes
+      - type: translate
+        prompt_en: I would like to buy two eggs.
+        answer_tl: Pabili po ng dalawang itlog.
+        extra_words:
+          - tatlong
+          - tinapay
+          - tingi
+      - type: match
+        pairs:
+          - tl: tindahan
+            en: sari-sari store
+          - tl: pabili
+            en: I would like to buy
+          - tl: tingi
+            en: single piece
+          - tl: barya
+            en: coins
+  - id: convenience-store-6-review-09
+    title: A quick run - Mastery check
+    xp: 10
+    exercises:
+      - audio: magkano_po_lahat
+        type: listen
+        answer_tl: Magkano po lahat
+        extra_words:
+          - sukli
+          - bayad
+      - type: translate
+        prompt_en: Thank you, I will come back tomorrow.
+        answer_tl: Salamat po, babalik ako bukas.
+        extra_words:
+          - mamaya
+          - tindahan
+          - bumili
+      - audio: pabili_po_ng_tingi
+        audio_text: Pabili po ng tingi.
+        type: choice
+        prompt: "You want one cigarette-pack-sized item sold loose. Ask:"
+        answer: Pabili po ng tingi
+        distractors:
+          - Pabili po ng kahon
+          - Pabili po ng kilo
+          - Pabili po ng dosena
+      - type: translate
+        prompt_en: How much is everything?
+        answer_tl: Magkano po lahat?
+        extra_words:
+          - sukli
+          - bayad
+          - isa
+      - type: match
+        pairs:
+          - tl: lahat
+            en: everything
+          - tl: dagdag
+            en: extra
+          - tl: tama na
+            en: that is enough
+          - tl: salamat po
+            en: thank you
+      - type: translate
+        prompt_tl: Tama na po, salamat.
+        answer_en: That is enough, thank you.
+        extra_words:
+          - more
+          - sorry
+          - again
+      - type: fill_blank
+        sentence: ___ pa po ng isang tinapay.
+        translation: One more bread roll, please.
+        answer: Dagdag
+        options:
+          - Dagdag
+          - Tama
+          - Wala
+      - audio: ilalagay_ko_po_sa_plastic
+        audio_text: Ilalagay ko po sa plastic.
+        type: choice
+        prompt: "'Ilalagay ko po sa plastic' means..."
+        answer: I will put it in a plastic bag
+        distractors:
+          - I will heat it up
+          - I will keep the change
+          - I will wrap it tomorrow
+  - id: convenience-store-5-review-09
+    title: Quick errands - Mastery check
+    xp: 10
+    exercises:
+      - audio: babalik_po_ako_agad
+        audio_text: Babalik po ako agad.
+        type: choice
+        prompt: How do you say you will be right back?
+        answer: Babalik po ako agad
+        distractors:
+          - Aalis na po ako
+          - Hindi po ako babalik
+          - Nandito na po ako
+      - audio: pabili_po_ng_asin_at_asukal
+        type: listen
+        answer_tl: Pabili po ng asin at asukal
+        extra_words:
+          - tinapay
+          - tubig
+      - type: translate
+        prompt_tl: Malapit lang po ang tindahan sa amin.
+        answer_en: The store is just near our place.
+        extra_words:
+          - far
+          - closed
+          - expensive
+      - type: match
+        pairs:
+          - tl: bukas buong araw
+            en: open all day
+          - tl: gabi
+            en: night
+          - tl: sunog na bombilya
+            en: burnt-out bulb
+          - tl: kailangan
+            en: need
+      - audio: bukas_po_ba_kayo_buong_gabi
+        audio_text: Bukas po ba kayo buong gabi?
+        type: choice
+        prompt: "'Bukas po ba kayo buong gabi?' asks..."
+        answer: Are you open all night?
+        distractors:
+          - Do you open tomorrow night?
+          - Do you close early?
+          - Do you deliver at night?
+      - type: translate
+        prompt_en: I need a bulb and batteries.
+        answer_tl: Kailangan ko po ng bombilya at baterya.
+        extra_words:
+          - sabon
+          - bumili
+          - mamaya
+      - type: fill_blank
+        sentence: Pabili po ng isang ___ ng shampoo.
+        translation: One sachet of shampoo, please.
+        answer: sachet
+        options:
+          - sachet
+          - bote
+          - kilo
+      - type: translate
+        prompt_tl: Nauubusan na po kami ng tubig.
+        answer_en: We are running out of water.
+        extra_words:
+          - bread
+          - plenty
+          - cheap
+  - id: convenience-store-4-review-09
+    title: Paying and change - Mastery check
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Heto po ang ___ ko.
+        translation: Here is my payment.
+        answer: bayad
+        options:
+          - bayad
+          - sukli
+          - utang
+      - audio: pautang_po_muna
+        audio_text: Pautang po muna.
+        type: choice
+        prompt: "'Pautang po muna' means..."
+        answer: Let me pay for it later
+        distractors:
+          - Give me a discount
+          - Wrap it up please
+          - Keep the change
+      - audio: heto_po_ang_sukli_ninyo
+        type: listen
+        answer_tl: Heto po ang sukli ninyo
+        extra_words:
+          - bayad
+          - barya
+      - type: translate
+        prompt_tl: Kulang po ng limang piso.
+        answer_en: It is five pesos short.
+        extra_words:
+          - ten
+          - extra
+          - correct
+      - type: match
+        pairs:
+          - tl: sukli
+            en: change
+          - tl: piso
+            en: peso
+          - tl: bayad
+            en: payment
+          - tl: utang
+            en: credit
+      - audio: wala_po_akong_sukli
+        audio_text: Wala po akong sukli.
+        type: choice
+        prompt: "'Wala po akong sukli' means..."
+        answer: I do not have change
+        distractors:
+          - I do not have coins to give you
+          - Sorry we are closed
+          - The price went up
+      - type: translate
+        prompt_tl: Bente pesos po lahat.
+        answer_en: That is twenty pesos in total.
+        accept:
+          - Twenty pesos altogether
+        extra_words:
+          - thirty
+          - each
+          - change
+      - type: translate
+        prompt_en: Do you have smaller bills?
+        answer_tl: Meron po ba kayong mas maliit na pera?
+        extra_words:
+          - barya
+          - sukli
+          - malaki
+  - id: convenience-store-3-review-09
+    title: Load and top-ups - Mastery check
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Hindi pa po ___ ang load ko.
+        translation: My load has not gone through yet.
+        answer: nakapasok
+        options:
+          - nakapasok
+          - nakalimutan
+          - nakabili
+      - type: translate
+        prompt_tl: Anong promo po ang gusto ninyo?
+        answer_en: Which promo do you want?
+        extra_words:
+          - number
+          - how much
+          - receipt
+      - audio: sandali_po_ipapadala_ko
+        audio_text: Sandali po, ipapadala ko.
+        type: choice
+        prompt: "'Sandali po, ipapadala ko' means..."
+        answer: One moment, I will send it
+        distractors:
+          - We have no load left
+          - Please write your number
+          - Come back tomorrow
+      - audio: pa_load_po_ng_limampu
+        type: listen
+        answer_tl: Pa-load po ng limampu
+        extra_words:
+          - isang
+          - daan
+      - type: translate
+        prompt_en: The load already went through.
+        answer_tl: Nakapasok na po ang load.
+        extra_words:
+          - numero
+          - hindi
+          - bukas
+      - type: match
+        pairs:
+          - tl: load
+            en: prepaid credit
+          - tl: numero
+            en: number
+          - tl: promo
+            en: promo
+          - tl: nakapasok
+            en: went through
+      - audio: pa_load_po_ng_isang_daan
+        audio_text: Pa-load po ng isang daan.
+        type: choice
+        prompt: How do you ask for one hundred pesos of load?
+        answer: Pa-load po ng isang daan
+        distractors:
+          - Pabili po ng isang daan
+          - Pahingi po ng isang daan
+          - Pautang po ng isang daan
+      - type: translate
+        prompt_en: This is my number.
+        answer_tl: Ito po ang numero ko.
+        extra_words:
+          - load
+          - promo
+          - bayad

@@ -1,0 +1,409 @@
+# Generated from 456-indefinite-pronouns.yaml. Review pass 3 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: indefinite-pronouns-review-03
+title: Anyone, something, nobody - Review 3
+section: grammar-core
+description: "Review anyone, something, nobody. Recommended interval: three days later."
+tip: Answer from memory before using choices or hints. This active recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: indefinite-pronouns-3-review-03
+    title: Nobody and nothing - Active recall
+    xp: 10
+    exercises:
+      - audio: walang_tao_sa_loob_ng_bahay
+        type: listen
+        answer_tl: Walang tao sa loob ng bahay
+        extra_words:
+          - marami
+          - naghihintay
+      - type: choice
+        prompt: Which one says you know nothing about it?
+        answer: Wala akong alam tungkol doon.
+        distractors:
+          - Hindi ako alam tungkol doon.
+          - May alam ako tungkol doon.
+          - Alam ko ang lahat tungkol doon.
+      - type: fill_blank
+        sentence: ___ nang natitira sa pinggan.
+        translation: There is nothing left on the plate.
+        answer: Wala
+        options:
+          - Wala
+          - Marami
+          - May
+      - type: match
+        pairs:
+          - tl: walang tao
+            en: there is nobody
+          - tl: walang pumunta
+            en: nobody came
+          - tl: wala akong alam
+            en: I know nothing
+          - tl: wala akong nakita
+            en: I saw nothing
+      - type: choice
+        prompt: "'Walang pumunta sa pulong' means..."
+        answer: Nobody came to the meeting
+        distractors:
+          - Everybody came to the meeting
+          - Somebody came to the meeting
+          - The meeting was cancelled
+      - audio: walang_tao_sa_loob_ng_bahay
+        type: translate
+        prompt_tl: Walang tao sa loob ng bahay.
+        answer_en: There is nobody inside the house.
+        extra_words:
+          - someone
+          - waiting
+          - tomorrow
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: ___ akong nakitang pulis sa kanto.
+        translation: I did not see any police officer at the corner.
+        answer: Wala
+        options:
+          - Wala
+          - Hindi
+          - May
+      - type: translate
+        prompt_en: Nobody answered the phone.
+        answer_tl: Walang sumagot sa telepono.
+        extra_words:
+          - may
+          - bukas
+          - bahay
+  - id: indefinite-pronouns-4-review-03
+    title: Sinuman and anuman - Active recall
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: Where are you most likely to meet 'sinuman' and 'anuman'?
+        answer: In a notice or a formal speech
+        distractors:
+          - In a text to a close friend
+          - In a shopping list
+          - In a child's nickname
+      - type: fill_blank
+        sentence: ___ ang tumawag, sabihin mong wala ako.
+        translation: Whoever calls, tell them I am not here.
+        answer: Sinuman
+        options:
+          - Sinuman
+          - Anuman
+          - Saanman
+      - type: choice
+        prompt: "'Anuman ang mangyari, nandito ako' means..."
+        answer: Whatever happens, I am here
+        distractors:
+          - Nothing happened, I am here
+          - When it happens, I will come
+          - If something happens, leave
+      - type: match
+        pairs:
+          - tl: sinuman
+            en: anyone (formal)
+          - tl: anuman
+            en: anything (formal)
+          - tl: saanman
+            en: anywhere (formal)
+          - tl: anuman ang mangyari
+            en: whatever happens
+      - audio: sinumang_interesado_ay_maaaring_mag_apply
+        type: translate
+        prompt_tl: Sinumang interesado ay maaaring mag-apply.
+        answer_en: Anyone interested may apply.
+        extra_words:
+          - nobody
+          - paid
+          - tomorrow
+      - type: fill_blank
+        sentence: ___ ang mangyari, huwag kang susuko.
+        translation: Whatever happens, do not give up.
+        answer: Anuman
+        options:
+          - Anuman
+          - Sinuman
+          - Saanman
+      - type: translate
+        prompt_en: Anyone may enter the hall.
+        answer_tl: Maaaring pumasok sa bulwagan ang sinuman.
+        extra_words:
+          - walang
+          - bukas
+          - bahay
+      - audio: sinumang_interesado_ay_maaaring_mag_apply
+        type: listen
+        answer_tl: Sinumang interesado ay maaaring mag-apply
+        extra_words:
+          - bukas
+          - bayad
+  - id: indefinite-pronouns-5-review-03
+    title: Whoever and whatever - Active recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ sino man ang mananalo, magdiriwang tayo.
+        translation: Whoever wins, we will celebrate.
+        answer: Kung
+        options:
+          - Kung
+          - Wala
+          - May
+      - type: match
+        pairs:
+          - tl: kung sino man
+            en: whoever
+          - tl: kung ano man
+            en: whatever
+          - tl: kung saan man
+            en: wherever
+          - tl: kung kailan man
+            en: whenever
+      - type: choice
+        prompt: "'Kung sino man ang nagnakaw, mahuhuli siya' means..."
+        answer: Whoever stole it will be caught
+        distractors:
+          - Nobody stole it
+          - Someone will steal it
+          - He was caught stealing
+      - audio: kunin_mo_kung_ano_ang_gusto_mo
+        type: translate
+        prompt_tl: Kunin mo kung ano ang gusto mo.
+        answer_en: Take whatever you want.
+        extra_words:
+          - nothing
+          - bought
+          - tomorrow
+      - type: fill_blank
+        sentence: Hindi ko alam ___ sino ang tumawag.
+        translation: I do not know who called.
+        answer: kung
+        options:
+          - kung
+          - kahit
+          - na
+      - type: translate
+        prompt_en: I do not know who took my pen.
+        answer_tl: Hindi ko alam kung sino ang kumuha ng panulat ko.
+        extra_words:
+          - kahit
+          - bukas
+          - bahay
+        grading:
+          ng_nang: true
+      - audio: kunin_mo_kung_ano_ang_gusto_mo
+        type: listen
+        answer_tl: Kunin mo kung ano ang gusto mo
+        extra_words:
+          - wala
+          - bumili
+      - type: choice
+        prompt: After 'Hindi ko alam', an embedded question starts with...
+        answer: kung
+        distractors:
+          - kahit
+          - ay
+          - na
+  - id: indefinite-pronouns-6-review-03
+    title: In conversation - Active recall
+    xp: 10
+    exercises:
+      - audio: kahit_saan_ikaw_ang_bahala
+        audio_text: Kahit saan, ikaw ang bahala.
+        type: choice
+        prompt: A friend asks where to meet and you do not mind. You reply...
+        answer: Kahit saan, ikaw ang bahala.
+        distractors:
+          - Kahit sino, ikaw ang bahala.
+          - Walang saan, ikaw ang bahala.
+          - Anuman ang bahala.
+      - type: translate
+        prompt_en: Nobody told me about the change.
+        answer_tl: Walang nagsabi sa akin tungkol sa pagbabago.
+        extra_words:
+          - may
+          - bukas
+          - bahay
+      - type: match
+        pairs:
+          - tl: Ikaw ang bahala.
+            en: It is up to you.
+          - tl: Kahit ano lang.
+            en: Anything is fine.
+          - tl: Wala akong alam diyan.
+            en: I know nothing about that.
+          - tl: May naririnig ako.
+            en: I hear something.
+      - audio: may_naghahanap_sa_iyo_sa_opisina
+        type: translate
+        prompt_tl: May naghahanap sa iyo sa opisina.
+        answer_en: Someone is looking for you at the office.
+        extra_words:
+          - nobody
+          - house
+          - tomorrow
+      - hint: '"May" cannot carry an enclitic like "ba", so "mayroon" takes over.'
+        type: fill_blank
+        sentence: ___ bang tumawag kanina?
+        translation: Did anyone call earlier?
+        answer: Mayroon
+        options:
+          - Mayroon
+          - May
+          - Sino
+      - audio: may_naghahanap_sa_iyo_sa_opisina
+        type: listen
+        answer_tl: May naghahanap sa iyo sa opisina
+        extra_words:
+          - wala
+          - bukas
+      - type: choice
+        prompt: "'Wala akong alam diyan' is a polite way to say..."
+        answer: I have no idea about that
+        distractors:
+          - I do not want to
+          - I already know that
+          - That is not allowed
+      - type: fill_blank
+        sentence: Kahit ___ ang piliin mo, sasama ako.
+        translation: Whichever one you choose, I will come along.
+        answer: alin
+        options:
+          - alin
+          - sino
+          - kailan
+  - id: indefinite-pronouns-1-review-03
+    title: Kahit sino, kahit ano - Active recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Tawagan mo ako kahit ___ , gising naman ako.
+        translation: Call me anytime, I am awake anyway.
+        answer: kailan
+        options:
+          - kailan
+          - saan
+          - sino
+      - type: translate
+        prompt_en: Anyone can use this room.
+        answer_tl: Pwedeng gamitin ng kahit sino ang kuwartong ito.
+        extra_words:
+          - walang
+          - bukas
+          - bahay
+        grading:
+          ng_nang: true
+      - audio: pwede_tayong_kumain_kahit_saan
+        type: listen
+        answer_tl: Pwede tayong kumain kahit saan
+        extra_words:
+          - sino
+          - mahal
+      - type: choice
+        prompt: A friend asks what you want to eat and you do not mind. You say...
+        answer: Kahit ano, basta masarap.
+        distractors:
+          - Kahit sino, basta masarap.
+          - Kahit saan, basta masarap.
+          - Kahit kailan, basta masarap.
+      - type: fill_blank
+        sentence: Kahit ___ pwedeng sumali sa laro.
+        translation: Anyone can join the game.
+        answer: sino
+        options:
+          - sino
+          - ano
+          - saan
+      - type: match
+        pairs:
+          - tl: kahit sino
+            en: anyone
+          - tl: kahit ano
+            en: anything
+          - tl: kahit saan
+            en: anywhere
+          - tl: kahit kailan
+            en: anytime
+      - type: choice
+        prompt: "'Pwedeng sumali ang kahit sino' means..."
+        answer: Anyone can join
+        distractors:
+          - Only members can join
+          - Nobody can join
+          - Somebody joined
+      - audio: pwede_tayong_kumain_kahit_saan
+        type: translate
+        prompt_tl: Pwede tayong kumain kahit saan.
+        answer_en: We can eat anywhere.
+        extra_words:
+          - anyone
+          - expensive
+          - tomorrow
+  - id: indefinite-pronouns-2-review-03
+    title: Someone and something - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Someone is waiting for you outside.
+        answer_tl: May naghihintay sa iyo sa labas.
+        extra_words:
+          - wala
+          - bukas
+          - bahay
+      - audio: may_nagsabi_sa_akin_na_lilipat_ka_na
+        type: listen
+        answer_tl: May nagsabi sa akin na lilipat ka na
+        extra_words:
+          - kahapon
+          - bahay
+      - type: choice
+        prompt: How do you say 'I have something to ask you'?
+        answer: May itatanong ako sa iyo.
+        distractors:
+          - Wala akong itatanong sa iyo.
+          - May itinanong ka sa akin.
+          - Ano ang itatanong mo?
+      - hint: A consonant-final noun takes the linker na.
+        type: fill_blank
+        sentence: May ___ na naghahanap sa iyo kanina.
+        translation: A doctor was looking for you earlier.
+        answer: doktor
+        options:
+          - doktor
+          - wala
+          - sino
+      - type: choice
+        prompt: "'May tumawag sa iyo kanina' means..."
+        answer: Someone called you earlier
+        distractors:
+          - You called someone earlier
+          - Nobody called you
+          - I called you earlier
+      - type: match
+        pairs:
+          - tl: may tumawag
+            en: someone called
+          - tl: may kumakatok
+            en: someone is knocking
+          - tl: may nagsabi sa akin
+            en: someone told me
+          - tl: may naghihintay sa labas
+            en: someone is waiting outside
+      - audio: may_nagsabi_sa_akin_na_lilipat_ka_na
+        type: translate
+        prompt_tl: May nagsabi sa akin na lilipat ka na.
+        answer_en: Someone told me you are moving.
+        extra_words:
+          - nobody
+          - yesterday
+          - house
+      - type: fill_blank
+        sentence: ___ kumakatok sa pinto.
+        translation: Someone is knocking at the door.
+        answer: May
+        options:
+          - May
+          - Wala
+          - Sino

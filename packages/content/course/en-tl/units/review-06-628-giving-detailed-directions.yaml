@@ -1,0 +1,450 @@
+# Generated from 628-giving-detailed-directions.yaml. Review pass 6 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: giving-detailed-directions-review-06
+title: Giving detailed directions - Review 6
+section: fluency
+description: "Review giving detailed directions. Recommended interval: one month later."
+tip: Answer from memory before using choices or hints. This durable recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: giving-detailed-directions-6-review-06
+    title: Sa telepono - Durable recall
+    xp: 10
+    exercises:
+      - audio: nasa_harap_ako_ng_isang_panaderya
+        type: translate
+        prompt_tl: Nasa harap ako ng isang panaderya, pero wala akong makitang kanto.
+        answer_en: I'm in front of a bakery, but I can't see any corner.
+        accept:
+          - I'm standing in front of a bakery and I don't see a corner
+        extra_words:
+          - behind
+          - hungry
+          - tomorrow
+      - type: match
+        pairs:
+          - tl: nasaan ka na
+            en: where are you now
+          - tl: naligaw ako
+            en: I got lost
+          - tl: sunod na kanto
+            en: the next corner
+          - tl: hintayin mo ako
+            en: wait for me
+      - audio: ano_ang_nakikita_mo_ngayon_sa_paligid_mo
+        audio_text: Ano ang nakikita mo ngayon sa paligid mo?
+        type: choice
+        prompt: On the phone, the person is already lost. Which opener helps most?
+        answer: Ano ang nakikita mo ngayon sa paligid mo?
+        distractors:
+          - Bakit ka naligaw?
+          - Sabi ko na sa iyo.
+          - Bumalik ka na lang.
+      - audio: sa_sunod_na_kanto_kumanan_ka_at_nandoon_na_ako
+        type: fill_blank
+        sentence: Sa ___ na kanto, kumanan ka at nandoon na ako.
+        translation: At the next corner, turn right and I'll be there.
+        answer: sunod
+        options:
+          - sunod
+          - huling
+          - unang
+      - audio: ayos_lang_malapit_ka_na_sunduin_na_lang_kita
+        audio_text: Ayos lang, malapit ka na — sunduin na lang kita.
+        type: choice
+        prompt: Which closing line is warm and reassuring?
+        answer: Ayos lang, malapit ka na — sunduin na lang kita.
+        distractors:
+          - Bahala ka na diyan.
+          - Ang layo mo pala, wala akong magagawa.
+          - Bakit hindi ka nakinig?
+      - audio: ano_ang_nakikita_mo_ngayon_sa_paligid_mo
+        type: listen
+        answer_tl: Ano ang nakikita mo ngayon sa paligid mo
+        extra_words:
+          - naligaw
+          - kanto
+      - type: translate
+        prompt_en: Turn around and walk back to the last corner.
+        answer_tl: Bumalik ka at maglakad pabalik sa huling kanto.
+        extra_words:
+          - dumeretso
+          - mabilis
+          - mahal
+      - type: fill_blank
+        sentence: Sige, ___ ka lang diyan at susunduin kita.
+        translation: Okay, just stay there and I'll come get you.
+        answer: maghintay
+        options:
+          - maghintay
+          - umalis
+          - tumakbo
+  - id: giving-detailed-directions-1-review-06
+    title: Mga hakbang sa daan - Durable recall
+    xp: 10
+    exercises:
+      - audio: dumeretso_ka_muna_tapos_kumaliwa_sa_kanto
+        type: listen
+        answer_tl: Dumeretso ka muna, tapos kumaliwa sa kanto
+        accept:
+          - Dumeretso ka muna tapos kumaliwa sa kanto
+        extra_words:
+          - kumanan
+          - simbahan
+      - type: translate
+        prompt_en: Walk straight for about five minutes.
+        answer_tl: Maglakad ka nang deretso nang mga limang minuto.
+        extra_words:
+          - kumanan
+          - sasakyan
+          - kahapon
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Kumaliwa ka sa unang ___ pagkatapos ng ilaw.
+        translation: Turn left at the first corner after the traffic light.
+        answer: kanto
+        options:
+          - kanto
+          - bahay
+          - oras
+      - audio: dumeretso_ka_hanggang_sa_may_simbahan
+        type: translate
+        prompt_tl: Dumeretso ka hanggang sa may simbahan, tapos kumanan.
+        answer_en: Go straight until you reach the church, then turn right.
+        accept:
+          - Keep going straight until the church, then turn right
+        extra_words:
+          - left
+          - backwards
+          - yesterday
+      - audio: dumeretso_ka_muna_tapos_kumaliwa_sa_kanto
+        audio_text: Dumeretso ka muna, tapos kumaliwa sa kanto.
+        type: choice
+        prompt: Which sentence chains two steps rather than giving just one?
+        answer: Dumeretso ka muna, tapos kumaliwa sa kanto.
+        distractors:
+          - Kumaliwa ka sa kanto.
+          - Nasa kanto ang tindahan.
+          - Malapit lang ang kanto.
+      - type: match
+        pairs:
+          - tl: dumeretso
+            en: go straight
+          - tl: kumaliwa
+            en: turn left
+          - tl: kumanan
+            en: turn right
+          - tl: kanto
+            en: street corner
+      - audio: dumeretso_ka_pa_nang_isang_kanto_bago_kumanan
+        type: fill_blank
+        sentence: ___ ka pa nang isang kanto bago kumanan.
+        translation: Go one more corner before turning right.
+        answer: Dumeretso
+        options:
+          - Dumeretso
+          - Bumalik
+          - Huminto
+      - audio: bago_mo_marating_ang_tulay
+        audio_text: Bago mo marating ang tulay
+        type: choice
+        prompt: "'Bago mo marating ang tulay' means..."
+        answer: Before you reach the bridge
+        distractors:
+          - After you cross the bridge
+          - The bridge is closed
+          - Wait at the bridge
+  - id: giving-detailed-directions-2-review-06
+    title: Mga palatandaan - Durable recall
+    xp: 10
+    exercises:
+      - audio: katapat_ng_terminal_ng_jeep_may_malaking_dilaw_na_karatula
+        audio_text: Katapat ng terminal ng jeep, may malaking dilaw na karatula.
+        type: choice
+        prompt: Which landmark description is most useful to a stranger?
+        answer: Katapat ng terminal ng jeep, may malaking dilaw na karatula.
+        distractors:
+          - Nasa kalye lang iyon.
+          - Alam mo na iyon.
+          - Malapit sa bahay ko.
+      - audio: katapat_lang_ng_bangko_ang_tindahan
+        type: listen
+        answer_tl: Katapat lang ng bangko ang tindahan
+        extra_words:
+          - katabi
+          - palengke
+      - audio: pag_nakita_mo_na_ang_asul_na_gate
+        type: translate
+        prompt_tl: Pag nakita mo na ang asul na gate, malapit ka na.
+        answer_en: Once you see the blue gate, you're close.
+        accept:
+          - When you see the blue gate, you're almost there
+        extra_words:
+          - far
+          - never
+          - expensive
+      - type: fill_blank
+        sentence: Gawin mong ___ ang malaking puno sa gitna ng plaza.
+        translation: Use the big tree in the middle of the plaza as your landmark.
+        answer: palatandaan
+        options:
+          - palatandaan
+          - pangalan
+          - panahon
+      - type: translate
+        prompt_en: It's right next to the pharmacy, behind the market.
+        answer_tl: Katabi lang ito ng botika, sa likod ng palengke.
+        extra_words:
+          - malayo
+          - bukas
+          - mahal
+      - type: match
+        pairs:
+          - tl: katapat
+            en: directly across from
+          - tl: katabi
+            en: right next to
+          - tl: sa likod ng
+            en: behind
+          - tl: palatandaan
+            en: landmark
+      - audio: katapat_lang_ng_bangko_ang_tindahan
+        audio_text: Katapat lang ng bangko ang tindahan.
+        type: choice
+        prompt: "You want to say the store is directly across from the bank. You say:"
+        answer: Katapat lang ng bangko ang tindahan.
+        distractors:
+          - Malayo sa bangko ang tindahan.
+          - Nasa loob ng bangko ang tindahan.
+          - Sarado ang bangko at ang tindahan.
+      - audio: katabi_ng_bakery_ang_daan_papasok_sa_eskinita
+        type: fill_blank
+        sentence: ___ ng bakery ang daan papasok sa eskinita.
+        translation: Beside the bakery is the way into the small alley.
+        answer: Katabi
+        options:
+          - Katabi
+          - Katapat
+          - Malayo
+  - id: giving-detailed-directions-3-review-06
+    title: Sakay at baba - Durable recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Kapag lumagpas ka sa tulay, ___ ka na.
+        translation: If you go past the bridge, you've gone too far.
+        answer: sobra
+        options:
+          - sobra
+          - tama
+          - malapit
+      - audio: yung_jeep_na_may_nakasulat_na_ayala_ang_sakyan_mo
+        audio_text: Yung jeep na may nakasulat na Ayala ang sakyan mo.
+        type: choice
+        prompt: Which is the natural way to tell someone which ride to take?
+        answer: Yung jeep na may nakasulat na Ayala ang sakyan mo.
+        distractors:
+          - Kahit anong jeep, pareho lang.
+          - Huwag kang sumakay ng jeep.
+          - Wala nang jeep ngayon.
+      - audio: bumaba_ka_sa_tapat_ng_ospital
+        type: listen
+        answer_tl: Bumaba ka sa tapat ng ospital
+        extra_words:
+          - sumakay
+          - terminal
+      - audio: mga_tatlong_hinto_pa_bago_ang_babaan_mo
+        type: translate
+        prompt_tl: Mga tatlong hinto pa bago ang babaan mo.
+        answer_en: It's about three stops before your drop-off point.
+        accept:
+          - Your stop is about three stops from here
+        extra_words:
+          - driver
+          - cheaper
+          - later
+      - type: fill_blank
+        sentence: Sabihin mo lang sa drayber, ___ po sa kanto.
+        translation: Just tell the driver, by the corner please.
+        answer: para
+        options:
+          - para
+          - tabi
+          - bilis
+      - type: translate
+        prompt_en: Take the jeepney to Cubao, then get off at the terminal.
+        answer_tl: Sumakay ka ng jeep papuntang Cubao, tapos bumaba ka sa terminal.
+        extra_words:
+          - maglakad
+          - mahal
+          - kahapon
+      - audio: bumaba_ka_sa_tapat_ng_ospital
+        audio_text: Bumaba ka sa tapat ng ospital.
+        type: choice
+        prompt: "'Bumaba ka sa tapat ng ospital' tells the listener to..."
+        answer: Get off in front of the hospital
+        distractors:
+          - Go into the hospital
+          - Wait inside the hospital
+          - Get on at the hospital
+      - type: match
+        pairs:
+          - tl: sumakay
+            en: to board / get on
+          - tl: bumaba
+            en: to get off
+          - tl: sumakay ng jeep
+            en: take a jeepney
+          - tl: terminal
+            en: terminal / depot
+  - id: giving-detailed-directions-4-review-06
+    title: Babala at paglilinaw - Durable recall
+    xp: 10
+    exercises:
+      - audio: madalas_nagkakamali_dito_kasi_magkatabi_ang_dalawang_kanto
+        audio_text: Madalas nagkakamali dito kasi magkatabi ang dalawang kanto.
+        type: choice
+        prompt: Which sentence warns about a mistake people commonly make?
+        answer: Madalas nagkakamali dito kasi magkatabi ang dalawang kanto.
+        distractors:
+          - Madali lang ang daan.
+          - Malapit lang ang kanto.
+          - Wala nang ibang daan.
+      - audio: masikip_ang_daan_na_iyon_kaya_mas_mabuting_maglakad
+        type: fill_blank
+        sentence: Masikip ang ___ na iyon, kaya mas mabuting maglakad.
+        translation: That road is congested, so it's better to walk.
+        answer: daan
+        options:
+          - daan
+          - ulan
+          - gabi
+      - audio: nasusundan_mo_ba_ako_o_uulitin_ko
+        audio_text: Nasusundan mo ba ako, o uulitin ko?
+        type: choice
+        prompt: The listener looks confused. Which line checks understanding?
+        answer: Nasusundan mo ba ako, o uulitin ko?
+        distractors:
+          - Tapos na tayo.
+          - Alam mo naman iyan.
+          - Huwag ka nang magtanong.
+      - audio: mag_ingat_ka_sa_kantong_iyon_dahil_walang_ilaw_sa_gabi
+        type: listen
+        answer_tl: Mag-ingat ka sa kantong iyon dahil walang ilaw sa gabi
+        accept:
+          - Mag ingat ka sa kantong iyon dahil walang ilaw sa gabi
+        extra_words:
+          - maligaw
+          - lumagpas
+        grading:
+          hyphens: true
+      - type: translate
+        prompt_en: If you get lost, call me and I'll explain again.
+        answer_tl: Kung maligaw ka, tawagan mo ako at ipapaliwanag ko ulit.
+        extra_words:
+          - nawala
+          - bukas
+          - sarado
+      - type: fill_blank
+        sentence: Huwag kang ___ sa pulang gate, doon ka na papasok.
+        translation: Don't go past the red gate — that's where you enter.
+        answer: lumagpas
+        options:
+          - lumagpas
+          - umupo
+          - tumawa
+      - audio: mag_ingat_ka_sa_kantong_iyon_dahil_walang_ilaw_sa_gabi
+        type: translate
+        prompt_tl: Mag-ingat ka sa kantong iyon dahil walang ilaw sa gabi.
+        answer_en: Be careful at that corner because there's no light at night.
+        accept:
+          - Watch out at that corner, there's no light at night
+        extra_words:
+          - morning
+          - cheap
+          - laughing
+      - type: match
+        pairs:
+          - tl: mag-ingat
+            en: be careful
+          - tl: huwag kang lumagpas
+            en: don't go past it
+          - tl: masikip
+            en: narrow / congested
+          - tl: sagabal
+            en: obstruction
+  - id: giving-detailed-directions-5-review-06
+    title: Buong ruta - Durable recall
+    xp: 10
+    exercises:
+      - audio: ang_pinakamabilis_na_ruta_ay_sa_likod_ng_eskuwelahan
+        type: translate
+        prompt_tl: Ang pinakamabilis na ruta ay sa likod ng eskuwelahan, pero masikip pag umaga.
+        answer_en: The fastest route is behind the school, but it's congested in the morning.
+        accept:
+          - The quickest way is behind the school, though it's jammed in the mornings
+        extra_words:
+          - slowest
+          - cheaper
+          - evening
+      - type: match
+        pairs:
+          - tl: ruta
+            en: route
+          - tl: pinakamabilis
+            en: the fastest
+          - tl: iwasan
+            en: to avoid
+          - tl: trapiko
+            en: traffic
+      - audio: kung_mabigat_ang_trapiko_mag_tren_ka_na_lang
+        type: fill_blank
+        sentence: Kung mabigat ang ___, mag-tren ka na lang.
+        translation: If the traffic is heavy, just take the train.
+        answer: trapiko
+        options:
+          - trapiko
+          - ulan
+          - gutom
+      - audio: mas_mahaba_pero_mas_maaasahan
+        audio_text: Mas mahaba pero mas maaasahan.
+        type: choice
+        prompt: "'Mas mahaba pero mas maaasahan' describes a route that is..."
+        answer: Longer but more dependable
+        distractors:
+          - Shorter and cheaper
+          - Longer and riskier
+          - Closed at night
+      - audio: doon_ka_sa_likod_mas_mahaba_pero_walang_trapiko
+        type: listen
+        answer_tl: Doon ka sa likod, mas mahaba pero walang trapiko
+        accept:
+          - Doon ka sa likod mas mahaba pero walang trapiko
+        extra_words:
+          - ruta
+          - iwasan
+      - type: translate
+        prompt_en: From here it's about twenty minutes if there's no traffic.
+        answer_tl: Mga bente minuto lang mula rito kung walang trapiko.
+        extra_words:
+          - oras
+          - mabagal
+          - mahal
+      - type: fill_blank
+        sentence: ___ mo ang EDSA pag alas-sais ng gabi.
+        translation: Avoid EDSA at six in the evening.
+        answer: Iwasan
+        options:
+          - Iwasan
+          - Hanapin
+          - Sundan
+      - audio: doon_ka_sa_likod_mas_mahaba_pero_walang_trapiko
+        audio_text: Doon ka sa likod, mas mahaba pero walang trapiko.
+        type: choice
+        prompt: Which reply gives a route AND a reason to prefer it?
+        answer: Doon ka sa likod, mas mahaba pero walang trapiko.
+        distractors:
+          - Doon ka sa likod.
+          - May trapiko ngayon.
+          - Hindi ko alam ang daan.

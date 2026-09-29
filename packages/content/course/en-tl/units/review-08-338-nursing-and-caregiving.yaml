@@ -1,0 +1,413 @@
+# Generated from 338-nursing-and-caregiving.yaml. Review pass 8 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: nursing-and-caregiving-review-08
+title: Nursing and caregiving - Review 8
+section: people-and-work
+description: "Review nursing and caregiving. Recommended interval: three months later."
+tip: Answer from memory before using choices or hints. This long-term retention pass changes the exercise
+  order between reviews.
+lessons:
+  - id: nursing-and-caregiving-2-review-08
+    title: Asking how they feel - Long-term retention
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: pakiramdam
+            en: feeling
+          - tl: masakit
+            en: painful
+          - tl: lagnat
+            en: fever
+          - tl: hilo
+            en: dizziness
+      - type: translate
+        prompt_en: Tell me if it hurts.
+        answer_tl: Sabihin ninyo po kung masakit.
+        extra_words:
+          - ayoko
+          - bukas
+          - nars
+      - audio: mahina_po_ang_katawan_ko
+        audio_text: Mahina po ang katawan ko.
+        type: choice
+        prompt: "'Mahina po ang katawan ko' means..."
+        answer: My body feels weak
+        distractors:
+          - My body feels strong
+          - My body is warm
+          - My body is sore
+      - audio: kumusta_ang_pakiramdam_ninyo
+        type: listen
+        answer_tl: Kumusta ang pakiramdam ninyo
+        extra_words:
+          - saan
+          - gamot
+      - type: translate
+        prompt_tl: Nahihilo po ako kapag tumatayo.
+        answer_en: I get dizzy when I stand up.
+        extra_words:
+          - sitting
+          - sleeping
+          - medicine
+      - type: fill_blank
+        sentence: May ___ po siya kagabi.
+        translation: He had a fever last night.
+        answer: lagnat
+        options:
+          - lagnat
+          - gamot
+          - tubig
+      - type: translate
+        prompt_en: Where does it hurt?
+        answer_tl: Saan po masakit?
+        extra_words:
+          - kailan
+          - wala
+          - gamot
+      - audio: kumusta_ang_pakiramdam_ninyo
+        audio_text: Kumusta ang pakiramdam ninyo?
+        type: choice
+        prompt: "'Kumusta ang pakiramdam ninyo?' means..."
+        answer: How are you feeling?
+        distractors:
+          - Where does it hurt?
+          - Did you eat already?
+          - Do you need medicine?
+  - id: nursing-and-caregiving-3-review-08
+    title: Medicine and vitals - Long-term retention
+    xp: 10
+    exercises:
+      - audio: iinom_na_po_tayo_ng_gamot
+        audio_text: Iinom na po tayo ng gamot.
+        type: choice
+        prompt: "'Iinom na po tayo ng gamot' means..."
+        answer: Let's take our medicine now
+        distractors:
+          - Let's eat now
+          - Let's rest now
+          - Let's go outside now
+      - type: match
+        pairs:
+          - tl: gamot
+            en: medicine
+          - tl: presyon
+            en: blood pressure
+          - tl: iniksyon
+            en: injection
+          - tl: dosis
+            en: dose
+      - type: translate
+        prompt_en: Take this after eating.
+        answer_tl: Inumin po ninyo ito pagkatapos kumain.
+        extra_words:
+          - bago
+          - ayoko
+          - presyon
+      - audio: konting_kirot_lang_po
+        audio_text: Konting kirot lang po.
+        type: choice
+        prompt: "'Konting kirot lang po' before an injection means..."
+        answer: It will just sting a little
+        distractors:
+          - It will hurt a lot
+          - It will take a while
+          - It is finished
+      - audio: iinom_na_po_tayo_ng_gamot
+        type: listen
+        answer_tl: Iinom na po tayo ng gamot
+        extra_words:
+          - kakain
+          - bukas
+      - type: translate
+        prompt_tl: Normal po ang presyon ninyo.
+        answer_en: Your blood pressure is normal.
+        extra_words:
+          - high
+          - medicine
+          - tomorrow
+      - type: fill_blank
+        sentence: Dalawang beses sa isang araw ang ___.
+        translation: The dose is twice a day.
+        answer: dosis
+        options:
+          - dosis
+          - presyon
+          - pasyente
+      - type: translate
+        prompt_en: I'll check your blood pressure.
+        answer_tl: Kukunin ko po ang presyon ninyo.
+        extra_words:
+          - bukas
+          - ayoko
+          - gamot
+  - id: nursing-and-caregiving-4-review-08
+    title: Daily care - Long-term retention
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_en: Let's take a bath now.
+        answer_tl: Maligo na po tayo.
+        extra_words:
+          - kumain
+          - bukas
+          - gamot
+      - audio: aalalayan_ko_po_kayo
+        audio_text: Aalalayan ko po kayo.
+        type: choice
+        prompt: "'Aalalayan ko po kayo' means..."
+        answer: I'll assist you
+        distractors:
+          - I'll leave you
+          - I'll call you
+          - I'll wait for you
+      - type: match
+        pairs:
+          - tl: paliguan
+            en: to bathe someone
+          - tl: pakainin
+            en: to feed someone
+          - tl: bihisan
+            en: to dress someone
+          - tl: alalayan
+            en: to assist
+      - type: translate
+        prompt_en: I'll change the sheets.
+        answer_tl: Papalitan ko po ang kumot.
+        extra_words:
+          - ayoko
+          - bukas
+          - gamot
+      - audio: hawakan_ninyo_po_ang_braso_ko
+        audio_text: Hawakan ninyo po ang braso ko.
+        type: choice
+        prompt: Which offers help getting up?
+        answer: Hawakan ninyo po ang braso ko
+        distractors:
+          - Umupo po kayo mag-isa
+          - Matulog na po kayo
+          - Kumain na po kayo
+      - audio: aalalayan_ko_po_kayo
+        type: listen
+        answer_tl: Aalalayan ko po kayo
+        extra_words:
+          - iiwan
+          - bukas
+      - type: translate
+        prompt_tl: Dahan-dahan po tayo sa paglakad.
+        answer_en: Let's walk slowly.
+        extra_words:
+          - fast
+          - sit
+          - eat
+      - type: fill_blank
+        sentence: ___ ko po muna kayo bago mag-almusal.
+        translation: I'll dress you first before breakfast.
+        answer: Bibihisan
+        options:
+          - Bibihisan
+          - Paliliguan
+          - Pakakainin
+  - id: nursing-and-caregiving-5-review-08
+    title: Comfort and reassurance - Long-term retention
+    xp: 15
+    exercises:
+      - type: fill_blank
+        sentence: Sana ___ na po kayo agad.
+        translation: I hope you get well soon.
+        answer: gumaling
+        options:
+          - gumaling
+          - umalis
+          - matulog
+      - type: translate
+        prompt_en: Don't worry, it will pass.
+        answer_tl: Huwag po kayong mag-alala, lilipas din ito.
+        extra_words:
+          - ayoko
+          - bukas
+          - gamot
+      - audio: nandito_lang_po_ako
+        audio_text: Nandito lang po ako.
+        type: choice
+        prompt: "'Nandito lang po ako' means..."
+        answer: I'm right here
+        distractors:
+          - I'm leaving now
+          - I'll be back tomorrow
+          - I'm busy now
+      - type: match
+        pairs:
+          - tl: huwag mag-alala
+            en: don't worry
+          - tl: nandito ako
+            en: I'm here
+          - tl: gumaling
+            en: to get well
+          - tl: pasensya
+            en: patience
+      - type: translate
+        prompt_en: You did well today.
+        answer_tl: Magaling po kayo ngayong araw.
+        extra_words:
+          - bukas
+          - ayoko
+          - gamot
+      - audio: lola_gising_na_po_tayo
+        audio_text: Lola, gising na po tayo.
+        type: choice
+        prompt: Which is a gentle way to wake a patient?
+        answer: Lola, gising na po tayo.
+        distractors:
+          - Lola, bilisan mo.
+          - Lola, huli na kayo.
+          - Lola, umalis na kayo.
+      - audio: huwag_po_kayong_mag_alala
+        type: listen
+        answer_tl: Huwag po kayong mag-alala
+        extra_words:
+          - bukas
+          - gamot
+      - type: translate
+        prompt_tl: Konting pasensya po, malapit na tayong matapos.
+        answer_en: A little patience, we're almost done.
+        extra_words:
+          - starting
+          - medicine
+          - never
+  - id: nursing-and-caregiving-6-review-08
+    title: Updating the family - Long-term retention
+    xp: 15
+    exercises:
+      - type: fill_blank
+        sentence: Bukas po lalabas ang ___ ng test.
+        translation: The result of the test will come out tomorrow.
+        answer: resulta
+        options:
+          - resulta
+          - gamot
+          - presyon
+      - type: translate
+        prompt_tl: Kumain po siya nang maayos kanina.
+        answer_en: He ate properly earlier.
+        extra_words:
+          - tomorrow
+          - slept
+          - medicine
+      - type: translate
+        prompt_en: His condition has improved.
+        answer_tl: Bumuti na po ang kalagayan niya.
+        extra_words:
+          - lumala
+          - bukas
+          - gamot
+      - type: match
+        pairs:
+          - tl: kalagayan
+            en: condition
+          - tl: bumuti
+            en: improved
+          - tl: lumala
+            en: worsened
+          - tl: resulta
+            en: result
+      - audio: maam_update_lang_po_sa_kalagayan_ni_tatay
+        audio_text: Ma'am, update lang po sa kalagayan ni Tatay.
+        type: choice
+        prompt: Which starts an update to the family?
+        answer: Ma'am, update lang po sa kalagayan ni Tatay.
+        distractors:
+          - Ma'am, wala po akong alam.
+          - Ma'am, huwag po kayong pumunta.
+          - Ma'am, tapos na ang trabaho ko.
+      - type: translate
+        prompt_en: Rest well, I'll watch over him.
+        answer_tl: Magpahinga po kayo, ako na ang bahala sa kanya.
+        extra_words:
+          - ayoko
+          - bukas
+          - resulta
+      - audio: tatawagan_ko_po_kayo_kapag_may_bago
+        audio_text: Tatawagan ko po kayo kapag may bago.
+        type: choice
+        prompt: "'Tatawagan ko po kayo kapag may bago' means..."
+        answer: I'll call you if there's anything new
+        distractors:
+          - I'll visit you tomorrow
+          - I'll wait for your call
+          - I'll bring the medicine
+      - audio: bumuti_na_po_ang_kalagayan_niya
+        type: listen
+        answer_tl: Bumuti na po ang kalagayan niya
+        extra_words:
+          - lumala
+          - bukas
+  - id: nursing-and-caregiving-1-review-08
+    title: Care words - Long-term retention
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I work in a home for the elderly.
+        answer_tl: Nagtatrabaho ako sa tahanan para sa matatanda.
+        extra_words:
+          - paaralan
+          - ayoko
+          - gamot
+      - audio: doktor
+        audio_text: Doktor.
+        type: choice
+        prompt: "'Doktor' means..."
+        answer: Doctor
+        distractors:
+          - Nurse
+          - Medicine
+          - Ward
+      - audio: nars_ako_sa_ospital
+        type: listen
+        answer_tl: Nars ako sa ospital
+        extra_words:
+          - guro
+          - wala
+      - type: fill_blank
+        sentence: May tatlong ___ ako ngayong shift.
+        translation: I have three patients this shift.
+        answer: pasyente
+        options:
+          - pasyente
+          - kaibigan
+          - gamot
+      - type: translate
+        prompt_tl: Inaalagaan ko ang lola ko.
+        answer_en: I take care of my grandmother.
+        extra_words:
+          - visit
+          - mother
+          - tomorrow
+      - audio: nars_ako_sa_ospital
+        audio_text: Nars ako sa ospital.
+        type: choice
+        prompt: "'Nars ako sa ospital' means..."
+        answer: I'm a nurse at the hospital
+        distractors:
+          - I'm a patient at the hospital
+          - I visit the hospital
+          - I clean the hospital
+      - audio: tagapag_alaga
+        audio_text: Tagapag-alaga.
+        type: choice
+        prompt: "'Tagapag-alaga' means..."
+        answer: Caregiver
+        distractors:
+          - Doctor
+          - Patient
+          - Visitor
+      - type: match
+        pairs:
+          - tl: nars
+            en: nurse
+          - tl: pasyente
+            en: patient
+          - tl: ospital
+            en: hospital
+          - tl: tagapag-alaga
+            en: caregiver

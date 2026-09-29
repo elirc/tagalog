@@ -1,0 +1,411 @@
+# Generated from 148-haircut-salon.yaml. Review pass 8 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: haircut-salon-review-08
+title: At the salon - Review 8
+section: everyday
+description: "Review at the salon. Recommended interval: three months later."
+tip: Answer from memory before using choices or hints. This long-term retention pass changes the exercise
+  order between reviews.
+lessons:
+  - id: haircut-salon-2-review-08
+    title: Booking and waiting - Long-term retention
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: appointment
+            en: appointment
+          - tl: pila
+            en: queue
+          - tl: maghintay
+            en: to wait
+          - tl: bakante
+            en: available
+      - type: translate
+        prompt_tl: Babalik na lang po ako mamaya.
+        answer_en: I'll just come back later.
+        extra_words:
+          - now
+          - never
+          - price
+      - audio: gaano_katagal_po_ang_hintay
+        type: listen
+        answer_tl: Gaano katagal po ang hintay
+        extra_words:
+          - magkano
+          - bukas
+      - audio: maupo_po_kayo_sandali_lang
+        audio_text: Maupo po kayo, sandali lang.
+        type: choice
+        prompt: The staff says "Maupo po kayo, sandali lang." She means...
+        answer: Please sit, it will be quick
+        distractors:
+          - Please come back tomorrow
+          - We are closed
+          - Please pay first
+      - type: fill_blank
+        sentence: Dalawang tao pa po ang nasa ___.
+        translation: There are still two people in the queue.
+        answer: pila
+        options:
+          - pila
+          - gunting
+          - salamin
+      - type: translate
+        prompt_en: I'd like to book for three in the afternoon.
+        answer_tl: Gusto ko pong magpa-book ng alas-tres ng hapon.
+        extra_words:
+          - umaga
+          - bukas
+          - wala
+      - type: translate
+        prompt_tl: Gaano katagal ang hintay?
+        answer_en: How long is the wait?
+        extra_words:
+          - price
+          - where
+          - cut
+      - audio: may_bakante_po_ba_ngayon
+        audio_text: May bakante po ba ngayon?
+        type: choice
+        prompt: "'May bakante po ba ngayon?' asks..."
+        answer: Is there an opening now?
+        distractors:
+          - Is it expensive now?
+          - Are you closing now?
+          - Do you have change?
+  - id: haircut-salon-3-review-08
+    title: Saying what you want - Long-term retention
+    xp: 10
+    exercises:
+      - audio: konti_lang_po_sa_dulo
+        audio_text: Konti lang po sa dulo.
+        type: choice
+        prompt: "'Konti lang po sa dulo' means..."
+        answer: Just a little off the ends
+        distractors:
+          - Cut it very short
+          - Color it black
+          - Wash it twice
+      - type: match
+        pairs:
+          - tl: maikli
+            en: short
+          - tl: katamtaman
+            en: medium
+          - tl: mahaba
+            en: long
+          - tl: bangs
+            en: bangs
+      - type: translate
+        prompt_tl: Trim lang po, ayaw kong magbago nang husto.
+        answer_en: Just a trim, I don't want a big change.
+        extra_words:
+          - color
+          - tomorrow
+          - long
+      - audio: maikli_po_sana
+        type: listen
+        answer_tl: Maikli po sana
+        extra_words:
+          - mahaba
+          - gupit
+      - audio: huwag_na_pong_paikliin
+        audio_text: Huwag na pong paikliin, ayusin lang po.
+        type: choice
+        prompt: How do you say you want to keep the length?
+        answer: Huwag na pong paikliin, ayusin lang po
+        distractors:
+          - Gupitin po ninyo nang maikli
+          - Kulayan po ninyo ng itim
+          - Huwag na po ninyong hugasan
+      - type: fill_blank
+        sentence: Ganito po, ___ nitong larawan.
+        translation: Like this, as short as in this photo.
+        answer: kasingikli
+        options:
+          - kasingikli
+          - kasinghaba
+          - kasingmahal
+      - type: translate
+        prompt_tl: Huwag pong masyadong maikli.
+        answer_en: Please not too short.
+        extra_words:
+          - long
+          - color
+          - wash
+      - type: translate
+        prompt_en: Please make it short on the sides.
+        answer_tl: Paikliin po ninyo sa gilid.
+        extra_words:
+          - mahaba
+          - kulay
+          - bukas
+  - id: haircut-salon-4-review-08
+    title: Other services - Long-term retention
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_tl: Magkano po ang manicure at pedicure?
+        answer_en: How much is a manicure and pedicure?
+        extra_words:
+          - where
+          - haircut
+          - color
+      - audio: magpapakulay_ako_ng_buhok
+        audio_text: Magpapakulay ako ng buhok.
+        type: choice
+        prompt: "'Magpapakulay ako ng buhok' means..."
+        answer: I'm going to have my hair colored
+        distractors:
+          - I'm going to cut my hair
+          - I'm going to wash my hair
+          - I'm buying dye
+      - type: match
+        pairs:
+          - tl: shampoo
+            en: shampoo
+          - tl: kulayan
+            en: to color
+          - tl: rebond
+            en: hair straightening
+          - tl: manicure
+            en: manicure
+      - type: translate
+        prompt_tl: Mas mahal ang treatment kaysa sa simpleng gupit.
+        answer_en: A treatment costs more than a simple haircut.
+        extra_words:
+          - cheaper
+          - salon
+          - color
+      - audio: kasama_po_ba_ang_shampoo
+        type: listen
+        answer_tl: Kasama po ba ang shampoo
+        extra_words:
+          - gupit
+          - bayad
+      - audio: ano_po_ang_mairerekomenda_ninyo
+        audio_text: Ano po ang mairerekomenda ninyo?
+        type: choice
+        prompt: How do you ask what they recommend?
+        answer: Ano po ang mairerekomenda ninyo
+        distractors:
+          - Magkano po lahat
+          - Saan po kayo nakatira
+          - Kailan po kayo sarado
+      - type: fill_blank
+        sentence: Kasama po ba ang ___ sa gupit?
+        translation: Is the shampoo included with the haircut?
+        answer: shampoo
+        options:
+          - shampoo
+          - kulay
+          - manicure
+      - type: translate
+        prompt_en: How long does hair coloring take?
+        answer_tl: Gaano katagal ang pagkukulay ng buhok?
+        extra_words:
+          - magkano
+          - gupit
+          - bukas
+  - id: haircut-salon-5-review-08
+    title: How it turned out - Long-term retention
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_en: It's a bit uneven on this side.
+        answer_tl: Medyo hindi pantay sa gilid na ito.
+        extra_words:
+          - pantay
+          - maikli
+          - bukas
+      - type: translate
+        prompt_tl: Kontento naman ako sa gupit.
+        answer_en: I'm happy with the haircut.
+        extra_words:
+          - angry
+          - salon
+          - long
+      - type: match
+        pairs:
+          - tl: bagay
+            en: suits you
+          - tl: sobrang ikli
+            en: too short
+          - tl: hindi pantay
+            en: uneven
+          - tl: kontento
+            en: satisfied
+      - audio: ang_ganda_ng_gupit_mo
+        audio_text: Ang ganda ng gupit mo.
+        type: choice
+        prompt: "'Ang ganda ng gupit mo' means..."
+        answer: Your haircut looks great
+        distractors:
+          - Your haircut is too short
+          - Your hair is wet
+          - You need a haircut
+      - type: translate
+        prompt_tl: Tutubo rin naman ito ulit.
+        answer_en: It will grow back anyway.
+        extra_words:
+          - never
+          - short
+          - salon
+      - audio: salamat_po_maganda_ang_gupit
+        type: listen
+        answer_tl: Salamat po maganda ang gupit
+        extra_words:
+          - pangit
+          - bukas
+      - audio: puwede_po_bang_ayusin_nang_kaunti
+        audio_text: Puwede po bang ayusin nang kaunti?
+        type: choice
+        prompt: How do you politely ask for a fix?
+        answer: Puwede po bang ayusin nang kaunti
+        distractors:
+          - Sira na po ang buhok ko
+          - Hindi na po ako babalik
+          - Huwag na po ninyong ituloy
+      - type: fill_blank
+        sentence: Sobrang ___ po yata ang nagawa.
+        translation: It came out a bit too short, I think.
+        answer: ikli
+        options:
+          - ikli
+          - haba
+          - kulay
+  - id: haircut-salon-6-review-08
+    title: A salon conversation - Long-term retention
+    xp: 15
+    exercises:
+      - type: match
+        pairs:
+          - tl: suki
+            en: regular client
+          - tl: tip
+            en: tip
+          - tl: bayad
+            en: payment
+          - tl: susunod
+            en: next time
+      - type: fill_blank
+        sentence: Tatlong buwan na po mula ___ gupit ko.
+        translation: It's been three months since my last haircut.
+        answer: noong huling
+        options:
+          - noong huling
+          - sa susunod
+          - kanina lang
+      - type: translate
+        prompt_en: Just a haircut, please, no color.
+        answer_tl: Gupit lang po, walang kulay.
+        extra_words:
+          - manicure
+          - mahal
+          - bukas
+      - audio: ano_pong_gusto_ninyong_gawin
+        audio_text: Ano pong gusto ninyong gawin?
+        type: choice
+        prompt: The stylist asks "Ano pong gusto ninyong gawin?" She wants to know...
+        answer: What service you want
+        distractors:
+          - Where you live
+          - How you'll pay
+          - When you'll leave
+      - type: translate
+        prompt_tl: Kailan ka huling nagpagupit?
+        answer_en: When did you last get a haircut?
+        extra_words:
+          - where
+          - color
+          - price
+      - type: translate
+        prompt_tl: Salamat po, kita tayo sa susunod.
+        answer_en: Thank you, see you next time.
+        extra_words:
+          - goodbye
+          - price
+          - never
+      - type: choice
+        prompt: How do you say you'll book again next month?
+        answer: Magpapa-book po ulit ako sa susunod na buwan
+        distractors:
+          - Hindi na po ako babalik dito
+          - Nagpa-book na po ako kahapon
+          - Wala na po akong buhok
+      - audio: gupit_lang_po
+        type: listen
+        answer_tl: Gupit lang po
+        extra_words:
+          - kulay
+          - bayad
+  - id: haircut-salon-1-review-08
+    title: Salon words - Long-term retention
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: How much is a haircut?
+        answer_tl: Magkano po ang gupit?
+        extra_words:
+          - saan
+          - kulay
+          - wala
+      - audio: suklay
+        audio_text: Suklay.
+        type: choice
+        prompt: "'Suklay' means..."
+        answer: Comb
+        distractors:
+          - Scissors
+          - Mirror
+          - Towel
+      - audio: magpapagupit_ako_bukas
+        type: listen
+        answer_tl: Magpapagupit ako bukas
+        extra_words:
+          - kahapon
+          - buhok
+      - type: fill_blank
+        sentence: Pupunta ako sa ___ mamaya.
+        translation: I'll go to the salon later.
+        answer: parlor
+        options:
+          - parlor
+          - palengke
+          - bangko
+      - type: translate
+        prompt_tl: Mahaba na ang buhok ko.
+        answer_en: My hair is long now.
+        extra_words:
+          - short
+          - salon
+          - cut
+      - audio: barbero
+        audio_text: Barbero.
+        type: choice
+        prompt: "'Barbero' means..."
+        answer: Barber
+        distractors:
+          - Customer
+          - Cashier
+          - Owner
+      - audio: magpapagupit_ako
+        audio_text: Magpapagupit ako.
+        type: choice
+        prompt: "'Magpapagupit ako' means..."
+        answer: I'm going to get a haircut
+        distractors:
+          - I will cut someone's hair
+          - I sell scissors
+          - I dye hair
+      - type: match
+        pairs:
+          - tl: gupit
+            en: haircut
+          - tl: buhok
+            en: hair
+          - tl: gunting
+            en: scissors
+          - tl: parlor
+            en: salon

@@ -1,0 +1,420 @@
+# Generated from 608-expressing-certainty.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: expressing-certainty-review-01
+title: Expressing certainty - Review 1
+section: fluency
+description: "Review expressing certainty. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: expressing-certainty-1-review-01
+    title: Sigurado ako - Recognition
+    xp: 10
+    exercises:
+      - audio: siguradong_sigurado_ako_nandoon_ako_mismo
+        audio_text: Siguradong-sigurado ako, nandoon ako mismo noon.
+        hint: Doubling an adjective with a hyphen intensifies it.
+        type: choice
+        prompt: Which sentence states the strongest confidence?
+        answer: Siguradong-sigurado ako, nandoon ako mismo noon.
+        distractors:
+          - Sigurado ata ako.
+          - Baka ganoon nga.
+          - Parang ganoon.
+      - audio: sigurado_akong_nandoon_siya_kahapon
+        type: translate
+        prompt_tl: Sigurado akong nandoon siya kahapon, magkasama kami sa hapunan.
+        answer_en: I'm sure she was there yesterday, we had dinner together.
+        accept:
+          - I'm certain he was there yesterday, we ate dinner together
+        extra_words:
+          - tomorrow, alone, doubtful
+      - type: fill_blank
+        sentence: Walang ___ na siya ang pinakamahusay sa grupo.
+        translation: There's no doubt she's the best in the group.
+        answer: duda
+        options:
+          - duda
+          - tanong
+          - oras
+      - type: translate
+        prompt_en: I know that for a fact, I read the memo myself.
+        answer_tl: Alam kong totoo iyan, binasa ko mismo ang memo.
+        extra_words:
+          - narinig, bukas, malayo
+      - audio: sigurado_ako_walang_duda
+        type: listen
+        answer_tl: Sigurado ako, walang duda
+        accept:
+          - Sigurado ako walang duda
+        extra_words:
+          - alam, mismo
+      - audio: sigurado_at_siguro
+        audio_text: sigurado at siguro
+        type: choice
+        prompt: How does 'sigurado' differ from 'siguro'?
+        answer: sigurado means certain; siguro means maybe
+        distractors:
+          - they mean exactly the same thing
+          - sigurado is the past tense of siguro
+          - siguro is more formal than sigurado
+      - audio: sigurado_ako_sa_sinasabi_ko
+        type: fill_blank
+        sentence: ___ ako sa sinasabi ko, tiningnan ko ang record.
+        translation: I'm sure of what I'm saying, I checked the record.
+        answer: Sigurado
+        options:
+          - Sigurado
+          - Siguro
+          - Baka
+      - type: match
+        pairs:
+          - tl: sigurado ako
+            en: I'm sure
+          - tl: alam ko iyan
+            en: I know that
+          - tl: walang duda
+            en: no doubt about it
+          - tl: siguradong-sigurado
+            en: absolutely certain
+  - id: expressing-certainty-2-review-01
+    title: Nakita ko mismo - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: It came straight from him, not from the group chat.
+        answer_tl: Galing mismo sa kanya, hindi sa group chat.
+        extra_words:
+          - amin, malayo, bukas
+      - type: fill_blank
+        sentence: May ___ ako ng resibo kung kailangan ninyo.
+        translation: I have a copy of the receipt if you need it.
+        answer: kopya
+        options:
+          - kopya
+          - oras
+          - tanong
+      - audio: nasa_sulat_mismo_ang_petsa
+        type: translate
+        prompt_tl: Nasa sulat mismo ang petsa, hindi ko lang iyon naaalala basta-basta.
+        answer_en: The date is right there in the letter, I'm not just recalling it loosely.
+        accept:
+          - The date is in the letter itself, I'm not merely remembering it
+        extra_words:
+          - forgot, cheaper, quietly
+      - audio: nakita_ko_mismo_kaya_sigurado_ako
+        type: listen
+        answer_tl: Nakita ko mismo, kaya sigurado ako
+        accept:
+          - Nakita ko mismo kaya sigurado ako
+        extra_words:
+          - kopya, sulat
+      - audio: oo_may_kopya_pa_nga_ako_ng_email
+        audio_text: Oo, may kopya pa nga ako ng email.
+        type: choice
+        prompt: Which reply best answers 'Sigurado ka ba diyan?'
+        answer: Oo, may kopya pa nga ako ng email.
+        distractors:
+          - Basta, sigurado ako.
+          - Hindi ko alam kung saan galing.
+          - Sabi lang nila.
+      - audio: galing_mismo_sa_kanya_ang_balita
+        type: fill_blank
+        sentence: ___ mismo sa kanya ang balita, hindi tsismis.
+        translation: The news came straight from her, it's not gossip.
+        answer: Galing
+        options:
+          - Galing
+          - Layo
+          - Tapos
+      - audio: nakita_ko_mismo
+        audio_text: Nakita ko mismo.
+        type: choice
+        prompt: "'Nakita ko mismo' strengthens a claim by..."
+        answer: naming the speaker as a direct witness
+        distractors:
+          - quoting a newspaper
+          - guessing at the truth
+          - asking for confirmation
+      - type: match
+        pairs:
+          - tl: nakita ko mismo
+            en: I saw it myself
+          - tl: galing mismo sa kanya
+            en: it came straight from her
+          - tl: nasa sulat
+            en: it's in the letter
+          - tl: may kopya ako
+            en: I have a copy
+  - id: expressing-certainty-3-review-01
+    title: Pangako - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ ko sa iyo, hindi ito mauulit.
+        translation: I promise you, this won't happen again.
+        answer: Pangako
+        options:
+          - Pangako
+          - Pasensiya
+          - Paalala
+      - type: translate
+        prompt_en: You can count on me, I'll be there before eight.
+        answer_tl: Asahan mo ako, nandoon na ako bago mag-alas-otso.
+        extra_words:
+          - hindi, malayo, bukas
+      - audio: pangako_hindi_ito_mauulit
+        type: listen
+        answer_tl: Pangako, hindi ito mauulit
+        accept:
+          - Pangako hindi ito mauulit
+        extra_words:
+          - asahan, bibiguin
+      - audio: sana_at_pangako
+        audio_text: sana at pangako
+        type: choice
+        prompt: "'Sana' in place of 'pangako' changes the sentence to..."
+        answer: a hope, not a commitment
+        distractors:
+          - a stronger promise
+          - a question
+          - a refusal
+      - audio: hindi_kita_bibiguin_alam_mo_naman_iyan
+        type: fill_blank
+        sentence: Hindi kita ___, alam mo naman iyan.
+        translation: I won't let you down, you know that.
+        answer: bibiguin
+        options:
+          - bibiguin
+          - kakalimutan
+          - tatawagan
+      - type: match
+        pairs:
+          - tl: pangako
+            en: promise
+          - tl: pangako ko sa iyo
+            en: I promise you
+          - tl: hindi kita bibiguin
+            en: I won't let you down
+          - tl: asahan mo ako
+            en: you can count on me
+      - audio: pangako_ko_sa_iyo_matatapos_ito_bago_mag_biyernes
+        audio_text: Pangako ko sa iyo, matatapos ito bago mag-Biyernes.
+        type: choice
+        prompt: Which is a firm commitment rather than a hope?
+        answer: Pangako ko sa iyo, matatapos ito bago mag-Biyernes.
+        distractors:
+          - Sana matapos ito bago mag-Biyernes.
+          - Baka matapos ito bago mag-Biyernes.
+          - Titingnan ko kung kaya bago mag-Biyernes.
+      - audio: asahan_mo_ako_hindi_kita_bibiguin
+        type: translate
+        prompt_tl: Asahan mo ako, hindi kita bibiguin sa pagkakataong ito.
+        answer_en: You can count on me, I won't let you down this time.
+        accept:
+          - Count on me, I won't fail you this time
+        extra_words:
+          - never, cheaper, loudly
+  - id: expressing-certainty-4-review-01
+    title: Talaga at totoo - Recognition
+    xp: 10
+    exercises:
+      - audio: totoo_ang_lahat_ng_sinabi_ko
+        type: translate
+        prompt_tl: Totoo ang lahat ng sinabi ko, kaya handa akong ulitin sa harap nila.
+        answer_en: Everything I said is true, so I'm ready to repeat it in front of them.
+        accept:
+          - All of what I said is true, and I'm willing to say it again in front of them
+        extra_words:
+          - false, quietly, tomorrow
+      - audio: sa_totoo_lang_iyon_ang_pinakamaganda
+        type: listen
+        answer_tl: Sa totoo lang, iyon ang pinakamaganda
+        accept:
+          - Sa totoo lang iyon ang pinakamaganda
+        extra_words:
+          - talaga, bersyon
+      - audio: siyang_siya
+        audio_text: Siyang-siya.
+        type: choice
+        prompt: "'Siyang-siya' as a reaction means..."
+        answer: that's exactly it
+        distractors:
+          - he is alone
+          - that is wrong
+          - please repeat
+      - audio: sa_totoo_lang_hindi_ko_rin_ito_inaasahan
+        type: fill_blank
+        sentence: Sa ___ lang, hindi ko rin ito inaasahan.
+        translation: Honestly, I didn't expect this either.
+        answer: totoo
+        options:
+          - totoo
+          - tingin
+          - tabi
+      - audio: talagang_ganoon
+        audio_text: Talagang ganoon.
+        type: choice
+        prompt: "'Talagang ganoon' means..."
+        answer: that's genuinely how it is
+        distractors:
+          - it might be that way
+          - it used to be that way
+          - it should be that way
+      - type: match
+        pairs:
+          - tl: talaga
+            en: really / genuinely
+          - tl: totoo
+            en: "true"
+          - tl: sa totoo lang
+            en: honestly
+          - tl: siyang-siya
+            en: that's exactly it
+      - type: translate
+        prompt_en: Honestly, this is the best version we've had so far.
+        answer_tl: Sa totoo lang, ito ang pinakamagandang bersyon sa ngayon.
+        extra_words:
+          - pangit, bukas, malayo
+      - type: fill_blank
+        sentence: ___ ganoon ang proseso dito, hindi lang nasusulat.
+        translation: That's genuinely how the process works here, it just isn't written down.
+        answer: Talagang
+        options:
+          - Talagang
+          - Bakang
+          - Parang
+  - id: expressing-certainty-5-review-01
+    title: Tiyak na mangyayari - Recognition
+    xp: 10
+    exercises:
+      - audio: tiyak_na_matutuloy_ito
+        type: listen
+        answer_tl: Tiyak na matutuloy ito
+        extra_words:
+          - nakatakda, pirmado
+      - audio: wala_nang_babaguhin
+        audio_text: Wala nang babaguhin.
+        type: choice
+        prompt: "'Wala nang babaguhin' tells the listener that..."
+        answer: the decision is closed to further changes
+        distractors:
+          - changes are still welcome
+          - nothing has been decided
+          - the project was cancelled
+      - audio: tiyak_akong_may_mangyayaring_maganda_dito
+        type: fill_blank
+        sentence: ___ akong may mangyayaring maganda dito.
+        translation: I'm certain something good will come of this.
+        answer: Tiyak
+        options:
+          - Tiyak
+          - Duda
+          - Takot
+      - type: match
+        pairs:
+          - tl: tiyak
+            en: certain / bound to
+          - tl: siguradong mangyayari
+            en: it will definitely happen
+          - tl: nakatakda na
+            en: it's already scheduled
+          - tl: wala nang babaguhin
+            en: nothing more will change
+      - audio: nakatakda_na_ang_petsa_wala_nang_babaguhin
+        audio_text: Nakatakda na ang petsa, wala nang babaguhin.
+        type: choice
+        prompt: Which sentence says the plan is final?
+        answer: Nakatakda na ang petsa, wala nang babaguhin.
+        distractors:
+          - Baka mag-iba pa ang petsa.
+          - Pinag-uusapan pa ang petsa.
+          - Wala pa kaming petsa.
+      - audio: tiyak_na_darating_siya
+        type: translate
+        prompt_tl: Tiyak na darating siya, kanina pa siya nasa daan papunta rito.
+        answer_en: He's certain to arrive, he's been on the road here for a while now.
+        accept:
+          - She will definitely arrive, she's already been on her way here
+        extra_words:
+          - never, cheaper, angrily
+      - type: fill_blank
+        sentence: ___ na ang schedule, ipinadala na sa lahat.
+        translation: The schedule is set, it's already been sent to everyone.
+        answer: Nakatakda
+        options:
+          - Nakatakda
+          - Nawawala
+          - Nasira
+      - type: translate
+        prompt_en: This will definitely happen, the contract has been signed.
+        answer_tl: Siguradong mangyayari ito, pirmado na ang kontrata.
+        extra_words:
+          - baka, mabagal, bukas
+  - id: expressing-certainty-6-review-01
+    title: Paninindigan - Recognition
+    xp: 10
+    exercises:
+      - audio: kung_mali_ako_aaminin_ko
+        audio_text: Kung mali ako, aaminin ko.
+        type: choice
+        prompt: Adding 'kung mali ako, aaminin ko' to a firm claim does what?
+        answer: keeps the speaker credible instead of stubborn
+        distractors:
+          - weakens the claim to a guess
+          - turns the sentence into a question
+          - accuses the listener of lying
+      - audio: nasa_akin_ang_lahat_ng_datos
+        type: fill_blank
+        sentence: Nasa ___ ang lahat ng datos, ipapakita ko mamaya.
+        translation: I have all the data, I'll show it later.
+        answer: akin
+        options:
+          - akin
+          - kanila
+          - labas
+      - audio: paninindigan_ko_ito_nandito_ang_dokumento
+        audio_text: Paninindigan ko ito — nandito ang dokumento kung gusto ninyong makita.
+        type: choice
+        prompt: You are challenged on a claim you know is right. Which reply stands firm politely?
+        answer: Paninindigan ko ito — nandito ang dokumento kung gusto ninyong makita.
+        distractors:
+          - Basta, tama ako.
+          - Bahala kayo kung ayaw ninyong maniwala.
+          - Hindi ko na kayo pakikinggan.
+      - type: match
+        pairs:
+          - tl: paninindigan ko
+            en: I stand by it
+          - tl: handa akong patunayan
+            en: I'm ready to prove it
+          - tl: kung mali ako, aaminin ko
+            en: if I'm wrong I'll admit it
+          - tl: nasa akin ang datos
+            en: I have the data
+      - audio: kung_mali_ako_aaminin_ko_agad
+        type: translate
+        prompt_tl: Kung mali ako, aaminin ko agad, pero sa ngayon paninindigan ko ito.
+        answer_en: If I'm wrong I'll admit it right away, but for now I stand by this.
+        accept:
+          - If I turn out wrong I'll admit it immediately, but for now I stand by it
+        extra_words:
+          - never, louder, cheaper
+      - type: fill_blank
+        sentence: Handa akong ___ ito sa harap ng buong grupo.
+        translation: I'm ready to prove this in front of the whole group.
+        answer: patunayan
+        options:
+          - patunayan
+          - kalimutan
+          - itago
+      - type: translate
+        prompt_en: I have the data, and I'll send it to everyone tonight.
+        answer_tl: Nasa akin ang datos, at ipapadala ko iyon sa lahat mamayang gabi.
+        extra_words:
+          - wala, umaga, mabagal
+      - audio: paninindigan_ko_ang_sinabi_ko
+        type: listen
+        answer_tl: Paninindigan ko ang sinabi ko
+        extra_words:
+          - patunayan, datos

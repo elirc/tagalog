@@ -1,0 +1,407 @@
+# Generated from 442-tag-questions.yaml. Review pass 6 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: tag-questions-review-06
+title: Tag questions - Review 6
+section: grammar-core
+description: "Review tag questions. Recommended interval: one month later."
+tip: Answer from memory before using choices or hints. This durable recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: tag-questions-6-review-06
+    title: Keeping a conversation going - Durable recall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: Oo nga, ano.
+            en: Yeah, you're right.
+          - tl: Talaga?
+            en: Really?
+          - tl: Ganoon pala.
+            en: I see.
+          - tl: Sige, ingat ka.
+            en: Alright, take care.
+      - type: translate
+        prompt_en: The traffic is bad today, isn't it?
+        answer_tl: Ang bigat ng trapiko ngayon, ano?
+        extra_words:
+          - magaan
+          - bukas
+          - wala
+        grading:
+          ng_nang: true
+      - audio: oo_nga_grabe
+        audio_text: Oo nga, grabe.
+        type: choice
+        prompt: A friend says 'Ang init ngayon, ano?' A natural reply is...
+        answer: Oo nga, grabe.
+        distractors:
+          - Ano po ba?
+          - Wala akong init.
+          - Di ba hindi ba.
+      - type: fill_blank
+        sentence: Uuwi ka na ba? Sige, ___ ka.
+        translation: Are you going home? Alright, take care.
+        answer: ingat
+        options:
+          - ingat
+          - tama
+          - sigurado
+      - type: choice
+        prompt: "'Oo nga, ano.' is used to..."
+        answer: Agree warmly with what was just said
+        distractors:
+          - Ask a new question
+          - Change the topic
+          - Refuse politely
+      - audio: talaga_hindi_ko_alam_iyon
+        type: listen
+        answer_tl: Talaga hindi ko alam iyon
+        extra_words:
+          - bukas
+          - oo
+      - type: fill_blank
+        sentence: Bagong tindahan pala iyon, ___ ko alam.
+        translation: So that is a new store, I did not know.
+        answer: hindi
+        options:
+          - hindi
+          - oo
+          - sige
+      - audio: talaga_hindi_ko_alam_iyon
+        type: translate
+        prompt_tl: Talaga? Hindi ko alam iyon.
+        answer_en: Really? I did not know that.
+        extra_words:
+          - tomorrow
+          - yes
+          - tired
+  - id: tag-questions-1-review-06
+    title: Di ba - Durable recall
+    xp: 10
+    exercises:
+      - audio: malapit_lang_ang_tindahan_di_ba
+        type: listen
+        answer_tl: Malapit lang ang tindahan di ba
+        extra_words:
+          - malayo
+          - mahal
+      - type: translate
+        prompt_en: You are the teacher, right?
+        answer_tl: Ikaw ang guro, di ba?
+        extra_words:
+          - estudyante
+          - bahay
+          - wala
+      - type: fill_blank
+        sentence: Bukas ang klase, ___ ba?
+        translation: Class is tomorrow, right?
+        answer: di
+        options:
+          - di
+          - daw
+          - po
+      - audio: malapit_lang_ang_tindahan_di_ba
+        type: translate
+        prompt_tl: Malapit lang ang tindahan, di ba?
+        answer_en: The store is close by, right?
+        extra_words:
+          - far
+          - tomorrow
+          - expensive
+      - type: choice
+        prompt: "'Di ba' is the shortened form of..."
+        answer: hindi ba
+        distractors:
+          - dahil ba
+          - daw ba
+          - dito ba
+      - type: match
+        pairs:
+          - tl: di ba
+            en: right?
+          - tl: Malapit lang, di ba?
+            en: It is close by, right?
+          - tl: Mahal, di ba?
+            en: It is expensive, isn't it?
+          - tl: Ikaw si Ana, di ba?
+            en: You are Ana, aren't you?
+      - type: fill_blank
+        sentence: ___ sabi mo pupunta ka?
+        translation: Didn't you say you were coming?
+        answer: Di ba
+        options:
+          - Di ba
+          - Kasi
+          - Sana
+      - type: choice
+        prompt: Where can 'di ba' appear?
+        answer: At the end, or at the start of the sentence
+        distractors:
+          - Only at the end
+          - Only at the start
+          - Only in writing
+  - id: tag-questions-2-review-06
+    title: Ano and ha - Durable recall
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Ano?' as a tag differs from 'Ano?' as a question how?"
+        answer: As a tag it means "isn't it", as a question it means "what"
+        distractors:
+          - No difference
+          - It is always "what"
+          - It is always polite
+      - audio: maghihintay_ako_ha
+        type: listen
+        answer_tl: Maghihintay ako ha
+        extra_words:
+          - aalis
+          - pagod
+      - type: translate
+        prompt_en: We will meet at five, okay?
+        answer_tl: Magkikita tayo nang alas-singko, ha?
+        extra_words:
+          - ba
+          - bahay
+          - bukas
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Huwag kang male-late, ___.
+        translation: Do not be late, okay?
+        answer: ha
+        options:
+          - ha
+          - ba
+          - po
+      - audio: maghihintay_ako_ha
+        type: translate
+        prompt_tl: Maghihintay ako, ha?
+        answer_en: I will be waiting, okay?
+        extra_words:
+          - leaving
+          - tomorrow
+          - tired
+      - type: match
+        pairs:
+          - tl: Bukas na lang, ha?
+            en: Let's make it tomorrow, okay?
+          - tl: Ayos lang, ano?
+            en: It is fine, isn't it?
+          - tl: Sige ha.
+            en: Alright then.
+          - tl: Ingat ka ha.
+            en: Take care, okay.
+      - audio: bukas_na_lang_ha
+        audio_text: Bukas na lang, ha?
+        type: choice
+        prompt: "'Bukas na lang, ha?' is asking for..."
+        answer: Agreement, gently
+        distractors:
+          - A fact
+          - A price
+          - A location
+      - type: fill_blank
+        sentence: Masarap, ___?
+        translation: It's tasty, isn't it?
+        answer: ano
+        options:
+          - ano
+          - sino
+          - saan
+  - id: tag-questions-3-review-06
+    title: Answering tags - Durable recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Oo, ___ ka.
+        translation: Yes, you are right.
+        answer: tama
+        options:
+          - tama
+          - mali
+          - pagod
+      - type: choice
+        prompt: "'Oo nga' adds what to plain 'Oo'?"
+        answer: Confirmation that the other person is right
+        distractors:
+          - Doubt
+          - A question
+          - A refusal
+      - audio: oo_nga_tama_ka
+        type: listen
+        answer_tl: Oo nga tama ka
+        extra_words:
+          - mali
+          - pagod
+      - type: translate
+        prompt_en: Yes, that is exactly it.
+        answer_tl: Oo, iyon nga.
+        extra_words:
+          - hindi
+          - bahay
+          - bukas
+      - type: fill_blank
+        sentence: ___ naman, hindi ganoon kamahal.
+        translation: Not really, it is not that expensive.
+        answer: Hindi
+        options:
+          - Hindi
+          - Oo
+          - Sige
+      - audio: oo_nga_tama_ka
+        type: translate
+        prompt_tl: Oo nga, tama ka.
+        answer_en: Yes, you are right.
+        extra_words:
+          - wrong
+          - tomorrow
+          - tired
+      - type: choice
+        prompt: "'Malayo, di ba?' — 'Hindi.' means..."
+        answer: It is not far
+        distractors:
+          - It is far
+          - I do not know
+          - Maybe
+      - type: match
+        pairs:
+          - tl: Oo, tama ka.
+            en: Yes, you are right.
+          - tl: Hindi, mali.
+            en: No, that is wrong.
+          - tl: Oo nga.
+            en: Yes, that is true.
+          - tl: Hindi naman.
+            en: Not really.
+  - id: tag-questions-4-review-06
+    title: Checking your understanding - Durable recall
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: You are not sure you heard right. What do you say?
+        answer: Ulitin mo nga, pakiusap.
+        distractors:
+          - Tama ka, di ba.
+          - Bukas na lang ha.
+          - Oo nga pala.
+      - type: fill_blank
+        sentence: ___ pala, hindi ko alam.
+        translation: Oh I see, I did not know.
+        answer: Ganoon
+        options:
+          - Ganoon
+          - Tama
+          - Sigurado
+      - type: choice
+        prompt: "'Ganoon ba?' shows..."
+        answer: Mild surprise or interest
+        distractors:
+          - Anger
+          - A command
+          - A refusal
+      - audio: tama_ba_ako_sa_naintindihan_ko
+        type: listen
+        answer_tl: Tama ba ako sa naintindihan ko
+        extra_words:
+          - mali
+          - bukas
+      - type: translate
+        prompt_en: So we are meeting on Saturday, right?
+        answer_tl: Kaya sa Sabado tayo magkikita, di ba?
+        extra_words:
+          - Linggo
+          - bahay
+          - wala
+      - type: fill_blank
+        sentence: ___ ka ba na bukas ang miting?
+        translation: Are you sure the meeting is tomorrow?
+        answer: Sigurado
+        options:
+          - Sigurado
+          - Pagod
+          - Masaya
+      - audio: tama_ba_ako_sa_naintindihan_ko
+        type: translate
+        prompt_tl: Tama ba ako sa naintindihan ko?
+        answer_en: Did I understand that correctly?
+        extra_words:
+          - wrong
+          - tomorrow
+          - market
+      - type: match
+        pairs:
+          - tl: Tama ba ako?
+            en: Am I right?
+          - tl: Ganoon ba?
+            en: Is that so?
+          - tl: Sigurado ka?
+            en: Are you sure?
+          - tl: Ulitin mo nga.
+            en: Say that again.
+  - id: tag-questions-5-review-06
+    title: Mixed practice - Durable recall
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: Which tag is best for asking a favour to be agreed to?
+        answer: ha
+        distractors:
+          - di ba
+          - ano
+          - nga
+      - type: match
+        pairs:
+          - tl: di ba
+            en: right?
+          - tl: ano
+            en: isn't it?
+          - tl: ha
+            en: okay?
+          - tl: nga
+            en: really, indeed
+      - type: fill_blank
+        sentence: Sige ___, mauna na ako.
+        translation: Alright then, I will go ahead.
+        answer: ha
+        options:
+          - ha
+          - ba
+          - daw
+      - type: choice
+        prompt: Which is NOT a tag question?
+        answer: Ano ang pangalan mo?
+        distractors:
+          - Masarap, ano?
+          - Malapit, di ba?
+          - Bukas na lang, ha?
+      - audio: dadaan_ka_sa_bahay_ha
+        type: listen
+        answer_tl: Dadaan ka sa bahay ha
+        extra_words:
+          - bukas
+          - palengke
+      - type: translate
+        prompt_en: That is the last one, isn't it?
+        answer_tl: Iyon na ang huli, di ba?
+        extra_words:
+          - una
+          - bahay
+          - bukas
+      - type: fill_blank
+        sentence: Malayo pa, ___ ba?
+        translation: It is still far, right?
+        answer: di
+        options:
+          - di
+          - daw
+          - po
+      - audio: dadaan_ka_sa_bahay_ha
+        type: translate
+        prompt_tl: Dadaan ka sa bahay, ha?
+        answer_en: You will drop by the house, okay?
+        extra_words:
+          - tomorrow
+          - leave
+          - market

@@ -1,0 +1,411 @@
+# Generated from 311-weddings.yaml. Review pass 7 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: weddings-review-07
+title: Weddings - Review 7
+section: people-and-work
+description: "Review weddings. Recommended interval: six weeks later."
+tip: Answer from memory before using choices or hints. This interleaved practice pass changes the exercise
+  order between reviews.
+lessons:
+  - id: weddings-6-review-07
+    title: Talking about it after - Interleaved practice
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: dumalo
+            en: attended
+          - tl: larawan
+            en: photo
+          - tl: mag-asawa
+            en: married couple
+          - tl: anibersaryo
+            en: anniversary
+      - audio: ipapadala_ko_ang_mga_larawan
+        type: listen
+        answer_tl: Ipapadala ko ang mga larawan
+        extra_words:
+          - kukunin
+          - bukas
+      - audio: kasal_na_sila
+        audio_text: Kasal na sila.
+        type: choice
+        prompt: "'Kasal na sila' means..."
+        answer: They're already married
+        distractors:
+          - They're getting married
+          - They're engaged
+          - They're separated
+      - type: translate
+        prompt_tl: Anim na taon na silang mag-asawa pero parang bago pa rin.
+        answer_en: They've been married six years but it still feels new.
+        accept:
+          - They have been married for six years but it seems new
+        extra_words:
+          - months
+          - never
+          - tired
+      - type: translate
+        prompt_tl: Kumusta ang kasal noong Sabado?
+        answer_en: How was the wedding on Saturday?
+        extra_words:
+          - work
+          - Sunday
+          - house
+      - audio: ang_ganda_pero_ang_init_sa_simbahan
+        audio_text: Ang ganda, pero ang init sa simbahan.
+        type: choice
+        prompt: A friend asks how the wedding went. A full reply is...
+        answer: Ang ganda, pero ang init sa simbahan
+        distractors:
+          - Wala akong pera
+          - Bukas na lang tayo
+          - Hindi ko alam ang oras
+      - type: fill_blank
+        sentence: Ilang ___ ang dumalo?
+        translation: How many guests attended?
+        answer: bisita
+        options:
+          - bisita
+          - kanta
+          - singsing
+      - type: translate
+        prompt_en: They're going on a honeymoon next week.
+        answer_tl: Mag-ha-honeymoon sila sa susunod na linggo.
+        extra_words:
+          - nagtrabaho
+          - kahapon
+          - kami
+  - id: weddings-5-review-07
+    title: Congratulations - Interleaved practice
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ kayo, ang ganda ng kasal ninyo.
+        translation: Congratulations, your wedding was beautiful.
+        answer: Congrats
+        options:
+          - Congrats
+          - Paalam
+          - Pasensya
+      - type: translate
+        prompt_en: Thank you for coming.
+        answer_tl: Salamat sa pagdalo ninyo.
+        extra_words:
+          - pagkain
+          - hindi
+          - bukas
+      - audio: mabuhay_ang_bagong_kasal
+        type: listen
+        answer_tl: Mabuhay ang bagong kasal
+        extra_words:
+          - paalam
+          - bisita
+      - audio: bagong_kasal
+        audio_text: Bagong kasal.
+        type: choice
+        prompt: "'Bagong kasal' means..."
+        answer: Newlyweds
+        distractors:
+          - Engaged couple
+          - Wedding sponsors
+          - Old married couple
+      - type: translate
+        prompt_tl: Nagpapasalamat po kami sa lahat ng dumalo.
+        answer_en: We thank everyone who came.
+        accept:
+          - We are grateful to everyone who attended
+        extra_words:
+          - food
+          - tomorrow
+          - sorry
+      - audio: maligayang_bati_sa_inyong_dalawa
+        audio_text: Maligayang bati sa inyong dalawa.
+        type: choice
+        prompt: Which greets the newlyweds?
+        answer: Maligayang bati sa inyong dalawa
+        distractors:
+          - Ingat kayo sa biyahe
+          - Pasensya na po
+          - Salamat sa pagkain
+      - type: match
+        pairs:
+          - tl: bati
+            en: greeting
+          - tl: nawa
+            en: may it be
+          - tl: masaya
+            en: happy
+          - tl: habambuhay
+            en: forever
+      - type: translate
+        prompt_tl: Sana habambuhay kayong masaya.
+        answer_en: I hope you're happy forever.
+        extra_words:
+          - rich
+          - tomorrow
+          - apart
+  - id: weddings-4-review-07
+    title: The reception - Interleaved practice
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: What gift should we bring?
+        answer_tl: Anong regalo ang dadalhin natin?
+        extra_words:
+          - pagkain
+          - kailan
+          - sila
+      - type: fill_blank
+        sentence: Marami ang ___ sa handaan.
+        translation: There was a lot of food at the reception.
+        answer: pagkain
+        options:
+          - pagkain
+          - sayaw
+          - upuan
+      - type: translate
+        prompt_tl: Kumanta ang kuya ng ikakasal na lalaki.
+        answer_en: The groom's brother sang.
+        extra_words:
+          - danced
+          - sister
+          - cooked
+      - audio: sumayaw_sila_sa_unang_kanta
+        type: listen
+        answer_tl: Sumayaw sila sa unang kanta
+        extra_words:
+          - kumain
+          - huling
+      - type: choice
+        prompt: "'Money dance' is called..."
+        answer: Sayaw ng pera
+        distractors:
+          - Kanta ng pera
+          - Handaan ng pera
+          - Regalo ng pera
+      - type: translate
+        prompt_en: We stayed until midnight.
+        answer_tl: Nanatili kami hanggang hatinggabi.
+        extra_words:
+          - umalis
+          - umaga
+          - siya
+      - type: match
+        pairs:
+          - tl: handaan
+            en: reception
+          - tl: regalo
+            en: gift
+          - tl: sayaw
+            en: dance
+          - tl: kanta
+            en: song
+      - audio: saan_ang_handaan
+        audio_text: Saan ang handaan?
+        type: choice
+        prompt: "'Saan ang handaan?' asks..."
+        answer: Where is the reception?
+        distractors:
+          - When is the reception?
+          - Who is coming?
+          - How much is it?
+  - id: weddings-3-review-07
+    title: The ceremony - Interleaved practice
+    xp: 10
+    exercises:
+      - audio: nagpalitan_sila_ng_singsing
+        audio_text: Nagpalitan sila ng singsing.
+        type: choice
+        prompt: "'Nagpalitan sila ng singsing' means..."
+        answer: They exchanged rings
+        distractors:
+          - They bought rings
+          - They lost the rings
+          - They wore matching rings
+      - type: translate
+        prompt_tl: Umiyak ang nanay ng ikakasal na babae.
+        answer_en: The bride's mother cried.
+        extra_words:
+          - laughed
+          - sang
+          - father
+      - type: fill_blank
+        sentence: Alas-tres ang simula ng ___.
+        translation: The ceremony starts at three.
+        answer: seremonya
+        options:
+          - seremonya
+          - hapunan
+          - biyahe
+      - type: translate
+        prompt_en: The wedding was beautiful.
+        answer_tl: Ang ganda ng kasal.
+        extra_words:
+          - pangit
+          - mahal
+          - bahay
+      - audio: huwag_kang_mahuli_sa_simbahan
+        type: listen
+        answer_tl: Huwag kang mahuli sa simbahan
+        extra_words:
+          - maaga
+          - bahay
+      - audio: nagbigay_sila_ng_panata_sa_isat_isa
+        audio_text: Nagbigay sila ng panata sa isa't isa.
+        type: choice
+        prompt: "'Nagbigay sila ng panata sa isa't isa' means..."
+        answer: They gave each other vows
+        distractors:
+          - They gave each other gifts
+          - They sang to each other
+          - They wrote to each other
+      - type: translate
+        prompt_tl: Nakasuot ng barong ang lahat ng abay.
+        answer_en: All the attendants wore barongs.
+        extra_words:
+          - dress
+          - none
+          - bought
+      - type: match
+        pairs:
+          - tl: singsing
+            en: ring
+          - tl: panata
+            en: vow
+          - tl: simbahan
+            en: church
+          - tl: bendisyon
+            en: blessing
+  - id: weddings-2-review-07
+    title: Who is who - Interleaved practice
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: ikakasal na babae
+            en: bride
+          - tl: ikakasal na lalaki
+            en: groom
+          - tl: ninong
+            en: male sponsor
+          - tl: abay
+            en: attendant
+      - audio: ninang
+        audio_text: Ninang.
+        type: choice
+        prompt: A 'ninang' is...
+        answer: A female wedding sponsor
+        distractors:
+          - The bride's sister
+          - The wedding planner
+          - The flower girl
+      - type: translate
+        prompt_en: I am one of the attendants.
+        answer_tl: Isa ako sa mga abay.
+        extra_words:
+          - bisita
+          - ninong
+          - hindi
+      - type: fill_blank
+        sentence: ___ ako sa kasal ng pinsan ko.
+        translation: I'm a sponsor at my cousin's wedding.
+        answer: Ninong
+        options:
+          - Ninong
+          - Bisita
+          - Pari
+      - type: translate
+        prompt_tl: Ang pari ang magkakasal sa kanila.
+        answer_en: The priest will marry them.
+        extra_words:
+          - mayor
+          - sing
+          - tomorrow
+      - audio: ang_ganda_ng_ikakasal_na_babae
+        type: listen
+        answer_tl: Ang ganda ng ikakasal na babae
+        extra_words:
+          - lalaki
+          - pangit
+      - type: choice
+        prompt: "'Ang bulaklak ay dala ng flower girl' means..."
+        answer: The flower girl carries the flowers
+        distractors:
+          - The flowers are expensive
+          - The flower girl is late
+          - The flowers are for the church
+      - type: translate
+        prompt_en: My aunt is the sponsor.
+        answer_tl: Ang tita ko ang ninang.
+        extra_words:
+          - tito
+          - ninong
+          - kaibigan
+  - id: weddings-1-review-07
+    title: The invitation - Interleaved practice
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Sa simbahan sa Quiapo ang kasal.
+        answer_en: The wedding is at the church in Quiapo.
+        extra_words:
+          - beach
+          - hotel
+          - tomorrow
+      - type: match
+        pairs:
+          - tl: kasal
+            en: wedding
+          - tl: imbitasyon
+            en: invitation
+          - tl: bisita
+            en: guest
+          - tl: petsa
+            en: date
+      - audio: ikakasal_na_sila_sa_disyembre
+        audio_text: Ikakasal na sila sa Disyembre.
+        type: choice
+        prompt: "'Ikakasal na sila sa Disyembre' means..."
+        answer: They're getting married in December
+        distractors:
+          - They got married in December
+          - They met in December
+          - They moved in December
+      - type: translate
+        prompt_tl: May imbitasyon ako sa kasal nila.
+        answer_en: I have an invitation to their wedding.
+        extra_words:
+          - birthday
+          - ticket
+          - tomorrow
+      - type: fill_blank
+        sentence: Anong ___ ng kasal?
+        translation: What's the date of the wedding?
+        answer: petsa
+        options:
+          - petsa
+          - kulay
+          - presyo
+      - type: translate
+        prompt_en: I'm invited to the wedding.
+        answer_tl: Imbitado ako sa kasal.
+        extra_words:
+          - handaan
+          - hindi
+          - siya
+      - audio: sino_ang_ikakasal
+        type: listen
+        answer_tl: Sino ang ikakasal
+        extra_words:
+          - saan
+          - kailan
+      - audio: pupunta_ako_salamat_sa_imbita
+        audio_text: Pupunta ako, salamat sa imbita.
+        type: choice
+        prompt: How do you confirm you'll come?
+        answer: Pupunta ako, salamat sa imbita
+        distractors:
+          - Hindi ko alam ang kasal
+          - Nasaan ang simbahan?
+          - Ilan ang bisita?

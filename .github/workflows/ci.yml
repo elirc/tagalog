@@ -1,0 +1,42 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 9.12.3
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+
+      # The course compile is the slow step (~10 min); key it on the sources
+      # so an unchanged course is restored rather than rebuilt.
+      - uses: actions/cache@v4
+        id: content
+        with:
+          path: packages/content/dist
+          key: content-${{ hashFiles('packages/content/course/**', 'packages/content/src/**', 'packages/content/scripts/**') }}
+      - if: steps.content.outputs.cache-hit != 'true'
+        run: pnpm content:build
+
+      - run: pnpm --filter @aral/core test
+      - run: pnpm --filter @aral/content test
+      - run: pnpm typecheck
+      - run: pnpm --filter @aral/web build
+        env:
+          NEXT_PUBLIC_API_URL: https://api.example.invalid

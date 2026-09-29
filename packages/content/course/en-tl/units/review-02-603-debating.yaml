@@ -1,0 +1,609 @@
+# Generated from 603-debating.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: debating-review-02
+title: Debating a position - Review 2
+section: fluency
+description: "Review debating a position. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: debating-2-review-02
+    title: Conceding a point - Guided recall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: aaminin ko
+            en: I will admit
+          - tl: sang-ayon ako
+            en: I agree
+          - tl: bagaman
+            en: although (formal)
+      - audio: aaminin_ko
+        type: translate
+        prompt_tl: Aaminin ko, may katotohanan ang sinasabi mo.
+        answer_en: I will admit, there is truth in what you are saying.
+        accept:
+          - I'll admit there is truth in what you are saying
+        extra_words:
+          - lie
+          - forget
+          - nothing
+          - refuse
+      - audio: may_punto_ka
+        audio_text: May punto ka
+        type: choice
+        prompt: "'May punto ka' means..."
+        answer: You have a point
+        distractors:
+          - You are wrong
+          - You are late
+          - You have a pen
+      - audio: tanggap_ko_ang_punto_mo
+        audio_text: Tanggap ko ang punto mo, ngunit
+        type: choice
+        prompt: You want to concede before rebutting. Best opener?
+        answer: Tanggap ko ang punto mo, ngunit...
+        distractors:
+          - Mali ka talaga
+          - Ayoko makinig
+          - Wala kang alam
+      - hint: '"Subalit" and "ngunit" are the formal "but".'
+        type: fill_blank
+        sentence: Totoo iyan, ___ hindi pa rin sapat ang paliwanag.
+        translation: That's true, but the explanation is still not enough.
+        answer: subalit
+        options:
+          - subalit
+          - kaya
+          - dahil
+      - type: translate
+        prompt_en: I agree with half of your argument.
+        answer_tl: Sang-ayon ako sa kalahati ng iyong pangangatwiran.
+        extra_words:
+          - tutol
+          - buong
+          - hindi
+        grading:
+          ng_nang: true
+      - audio: may_punto_ka
+        type: listen
+        answer_tl: May punto ka
+        extra_words:
+          - naman
+          - wala
+          - hindi
+      - hint: '"Bagaman" is the written cousin of "kahit na".'
+        type: fill_blank
+        sentence: ___ tama ka sa puntong iyan, iba ang datos ko.
+        translation: Although you are right on that point, my data is different.
+        answer: Bagaman
+        options:
+          - Bagaman
+          - Dahil
+          - Kaya
+  - id: debating-3-review-02
+    title: Rebutting - Guided recall
+    xp: 10
+    exercises:
+      - audio: tutol_ako_sa_panukala
+        type: fill_blank
+        sentence: ___ ako sa panukala dahil mahal ang gastos.
+        translation: I am against the proposal because the cost is high.
+        answer: Tutol
+        options:
+          - Tutol
+          - Sang-ayon
+          - Handa
+      - hint: '"Paratang" = accusation / claim levelled at someone.'
+        type: translate
+        prompt_en: I would like to refute that claim.
+        answer_tl: Nais kong pabulaanan ang paratang na iyon.
+        extra_words:
+          - suportahan
+          - tanggapin
+          - tanong
+        grading:
+          ng_nang: true
+      - audio: salungat_iyan_sa_datos
+        audio_text: Salungat iyan sa datos
+        type: choice
+        prompt: "'Salungat iyan sa datos' means..."
+        answer: That contradicts the data
+        distractors:
+          - That matches the data
+          - That explains the data
+          - That is the data
+      - type: match
+        pairs:
+          - tl: tutol ako
+            en: I object / I am against
+          - tl: salungat
+            en: contrary / opposed
+          - tl: pabulaanan
+            en: to refute / disprove
+      - type: fill_blank
+        sentence: Mahina ang ___ ng kanyang argumento.
+        translation: The foundation of his argument is weak.
+        answer: pundasyon
+        options:
+          - pundasyon
+          - panuto
+          - panahon
+      - audio: hindi_mapagkakatiwalaan
+        type: translate
+        prompt_tl: Hindi mapagkakatiwalaan ang pinagmulan ng ulat na iyan.
+        answer_en: The source of that report cannot be trusted.
+        accept:
+          - That report's source cannot be trusted
+        extra_words:
+          - believed
+          - writer
+          - cheap
+          - tomorrow
+      - audio: salungat_iyan_sa_datos
+        type: listen
+        answer_tl: Salungat iyan sa datos
+        extra_words:
+          - tutol
+          - paratang
+          - ako
+      - audio: wala_kang_basehan
+        audio_text: Wala kang basehan.
+        hint: '"Basehan" (from "basis") = grounds.'
+        type: choice
+        prompt: Which is the sharpest, least polite rebuttal?
+        answer: Wala kang basehan.
+        distractors:
+          - Baka po may iba pang anggulo.
+          - Sa palagay ko naman, kabaligtaran.
+          - Puwede ko bang idagdag lang?
+  - id: debating-4-review-02
+    title: Disagreeing politely - Guided recall
+    xp: 10
+    exercises:
+      - hint: '"Nang buong paggalang" = with full respect.'
+        type: translate
+        prompt_en: With respect, I see it differently.
+        answer_tl: Nang buong paggalang, iba ang nakikita ko.
+        extra_words:
+          - pareho
+          - walang
+          - galit
+        grading:
+          ng_nang: true
+      - audio: sa_aking_pananaw_kulang_pa_ang_ebidensiya
+        type: fill_blank
+        sentence: Sa aking ___, kulang pa ang ebidensiya.
+        translation: From my perspective, the evidence is still lacking.
+        answer: pananaw
+        options:
+          - pananaw
+          - panaginip
+          - pananghalian
+      - type: match
+        pairs:
+          - tl: sa palagay ko
+            en: in my view
+          - tl: sa aking pananaw
+            en: from my perspective
+          - tl: kung tutuusin
+            en: if we are being honest
+      - audio: igagalang_ko_ang_opinyon_mo
+        type: translate
+        prompt_tl: Igagalang ko ang opinyon mo, pero hindi ako sang-ayon.
+        answer_en: I will respect your opinion, but I do not agree.
+        accept:
+          - I'll respect your opinion but I don't agree
+        extra_words:
+          - ignore
+          - always
+          - money
+          - love
+      - audio: sa_palagay_ko_naman_po
+        audio_text: Sa palagay ko naman po, iba ang sitwasyon.
+        hint: '"Naman" is the softening particle doing the work here.'
+        type: choice
+        prompt: "'Sa palagay ko naman po, iba ang sitwasyon' is..."
+        answer: A softened, respectful disagreement
+        distractors:
+          - A blunt insult
+          - A question about time
+          - An apology
+      - hint: Depending on tone, "naman" can make the disagreement sound less abrupt.
+        type: choice
+        prompt: Which particle most softens 'Mali iyan'?
+        answer: naman
+        distractors:
+          - talaga
+          - agad
+          - muli
+      - hint: '"Hindi... kundi..." = not... but rather...'
+        type: fill_blank
+        sentence: Hindi ko po sinasabing mali kayo, ___ may ibang anggulo lang.
+        translation: I'm not saying you're wrong, it's just that there's another angle.
+        answer: kundi
+        options:
+          - kundi
+          - kaya
+          - dahil
+      - audio: sa_aking_pananaw
+        type: listen
+        answer_tl: Sa aking pananaw
+        extra_words:
+          - palagay
+          - tutuusin
+          - ko
+  - id: debating-5-review-02
+    title: Structuring an argument - Guided recall
+    xp: 10
+    exercises:
+      - audio: una_sa_lahat
+        type: listen
+        answer_tl: Una sa lahat
+        extra_words:
+          - bukod
+          - dito
+          - huli
+      - type: choice
+        prompt: Which phrase signals your conclusion in a formal debate?
+        answer: Sa pagtatapos
+        distractors:
+          - Teka lang
+          - Nga pala
+          - Basta
+      - hint: '"Kabuuan" = the whole / the total.'
+        type: fill_blank
+        sentence: Sa ___, tatlong dahilan ang aking inilatag.
+        translation: In summary, I laid out three reasons.
+        answer: kabuuan
+        options:
+          - kabuuan
+          - kalahati
+          - kabundukan
+      - audio: bukod_dito_badyet
+        type: translate
+        prompt_en: Furthermore, the budget was never explained to the public.
+        answer_tl: Bukod dito, hindi kailanman ipinaliwanag sa publiko ang badyet.
+        extra_words:
+          - palagi
+          - itinago
+          - salapi
+      - type: match
+        pairs:
+          - tl: una sa lahat
+            en: first of all
+          - tl: bukod dito
+            en: furthermore
+          - tl: sa huli
+            en: in the end / finally
+      - audio: una_sa_lahat
+        audio_text: Una sa lahat
+        type: choice
+        prompt: "'Una sa lahat' means..."
+        answer: First of all
+        distractors:
+          - In conclusion
+          - By the way
+          - On the contrary
+      - type: fill_blank
+        sentence: ___ dito, mas mabilis ang proseso sa ibang bansa.
+        translation: Furthermore, the process is faster in other countries.
+        answer: Bukod
+        options:
+          - Bukod
+          - Salamat
+          - Tapat
+      - audio: ikalawa_pinsala_pakinabang
+        type: translate
+        prompt_tl: Ikalawa, mas malaki ang pinsala kaysa sa pakinabang.
+        answer_en: Second, the damage is greater than the benefit.
+        accept:
+          - Secondly, the damage is greater than the benefit
+        extra_words:
+          - smaller
+          - first
+          - house
+          - cheaper
+  - id: debating-6-review-02
+    title: Asking hard questions - Guided recall
+    xp: 10
+    exercises:
+      - audio: nakalimutan_mong_sagutin
+        type: translate
+        prompt_tl: Nakalimutan mo bang sagutin ang unang tanong ko.
+        answer_en: You forgot to answer my first question.
+        accept:
+          - Did you forget to answer my first question
+        extra_words:
+          - remember
+          - last
+          - buy
+          - sell
+      - audio: sino_ang_mananagot
+        type: listen
+        answer_tl: Sino ang mananagot
+        extra_words:
+          - basehan
+          - ano
+          - kung
+      - audio: bakit_walang_sumusuporta
+        audio_text: Kung totoo iyan, bakit walang sumusuporta sa iyo?
+        type: choice
+        prompt: Which question challenges whether a claim has support?
+        answer: Kung totoo iyan, bakit walang sumusuporta sa iyo?
+        distractors:
+          - Ano ang oras ngayon?
+          - Nasaan ang banyo?
+          - Kumain ka na ba?
+      - hint: '"Pagtugmain" means to reconcile or make two accounts agree.'
+        type: fill_blank
+        sentence: Paano mo ___ ang dalawang magkasalungat na ulat?
+        translation: How do you reconcile the two contradicting reports?
+        answer: pagtutugmain
+        options:
+          - pagtutugmain
+          - kakainin
+          - bibilhin
+      - type: translate
+        prompt_en: What is the basis of that number?
+        answer_tl: Ano ang basehan ng bilang na iyan?
+        extra_words:
+          - presyo
+          - saan
+          - kailan
+        grading:
+          ng_nang: true
+      - audio: sino_ang_mananagot_kung_mabigo_ito
+        audio_text: Sino ang mananagot kung mabigo ito?
+        hint: '"Managot" = to answer for, to be accountable.'
+        type: choice
+        prompt: "'Sino ang mananagot kung mabigo ito?' asks..."
+        answer: Who will be held accountable if this fails?
+        distractors:
+          - Who will pay the bill?
+          - Who is coming tomorrow?
+          - Who wrote this?
+      - type: match
+        pairs:
+          - tl: paano mo ipaliliwanag
+            en: how do you explain
+          - tl: ano ang basehan
+            en: what is the basis
+          - tl: sino ang mananagot
+            en: who will be accountable
+      - type: fill_blank
+        sentence: ___ ang ebidensiyang binanggit mo kanina?
+        translation: Where is the evidence you mentioned earlier?
+        answer: Nasaan
+        options:
+          - Nasaan
+          - Kailan
+          - Sino
+  - id: debating-7-review-02
+    title: Naming fallacies - Guided recall
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: Someone answers your policy question by insulting your job. That is...
+        answer: Pag-atake sa tao, hindi pangangatwiran
+        distractors:
+          - Malakas na ebidensiya
+          - Magandang panukala
+          - Tamang pagsagot
+      - hint: '"Ugnay" = connection; "kaugnay" = related to.'
+        type: fill_blank
+        sentence: Hindi ___ ang sagot mo — ibang tanong ang sinagot mo.
+        translation: Your answer is not relevant — you answered a different question.
+        answer: kaugnay
+        options:
+          - kaugnay
+          - kaibigan
+          - kasama
+      - audio: pagpapalit_ng_paksa
+        type: listen
+        answer_tl: Pagpapalit ng paksa
+        extra_words:
+          - haka-haka
+          - katwiran
+          - mababaw
+      - hint: '"Mababaw" literally means shallow water.'
+        type: translate
+        prompt_en: That is a shallow argument without evidence.
+        answer_tl: Mababaw na katwiran iyan na walang ebidensiya.
+        extra_words:
+          - malalim
+          - maraming
+          - tubig
+      - type: fill_blank
+        sentence: Puro ___ ang sinasabi mo, walang patunay.
+        translation: Everything you say is speculation, with no proof.
+        answer: haka-haka
+        options:
+          - haka-haka
+          - katotohanan
+          - patakaran
+        grading:
+          hyphens: true
+      - audio: inaatake_mo_ang_tao
+        hint: This describes an ad hominem attack rather than a response to the issue.
+        type: translate
+        prompt_tl: Inaatake mo ang tao, hindi ang argumento.
+        answer_en: You are attacking the person, not the argument.
+        accept:
+          - You attack the person not the argument
+        extra_words:
+          - defending
+          - house
+          - book
+          - praising
+      - type: match
+        pairs:
+          - tl: paninirang-puri
+            en: character attack / slander
+          - tl: mababaw na katwiran
+            en: shallow reasoning
+          - tl: haka-haka
+            en: speculation
+      - audio: pagpapalit_ng_paksa
+        audio_text: Pagpapalit ng paksa
+        type: choice
+        prompt: "'Pagpapalit ng paksa' in a debate means..."
+        answer: Changing the subject (dodging)
+        distractors:
+          - Repeating the subject
+          - Proving the subject
+          - Ending the debate
+  - id: debating-8-review-02
+    title: Closing the debate - Guided recall
+    xp: 15
+    exercises:
+      - audio: iginigiit_ko_pa_rin_ang_aking_paninindigan
+        audio_text: Iginigiit ko pa rin ang aking paninindigan.
+        hint: '"Igiit" = to insist, to press a point.'
+        type: choice
+        prompt: "'Iginigiit ko pa rin ang aking paninindigan' means..."
+        answer: I still maintain my position
+        distractors:
+          - I withdraw my position
+          - I never had a position
+          - I forgot my position
+      - audio: marami_akong_natutunan_sa_iyo
+        audio_text: Marami akong natutunan sa iyo ngayon.
+        type: choice
+        prompt: Which line closes a debate respectfully?
+        answer: Marami akong natutunan sa iyo ngayon.
+        distractors:
+          - Sayang ang oras ko.
+          - Hindi ka marunong makinig.
+          - Wala akong pakialam.
+      - hint: '"Talakayan" = discussion, from "talakay".'
+        type: fill_blank
+        sentence: Nagpapasalamat ako sa masusing ___ nating dalawa.
+        translation: I am grateful for our thorough exchange.
+        answer: talakayan
+        options:
+          - talakayan
+          - tanghalian
+          - tulugan
+      - audio: iginigiit_ko_pa_rin
+        type: listen
+        answer_tl: Iginigiit ko pa rin
+        extra_words:
+          - matatag
+          - paninindigan
+          - ako
+      - hint: '"Ipaubaya" = to entrust / leave it up to; "taumbayan" = the public.'
+        type: translate
+        prompt_en: Let us leave the decision to the people.
+        answer_tl: Ipaubaya natin sa taumbayan ang pasya.
+        extra_words:
+          - itago
+          - kalimutan
+          - pera
+      - audio: nananatili_akong_matatag
+        type: fill_blank
+        sentence: Nananatili akong ___ sa aking unang panukala.
+        translation: I remain firm in my original proposal.
+        answer: matatag
+        options:
+          - matatag
+          - mahina
+          - pagod
+      - type: match
+        pairs:
+          - tl: sa kabila ng
+            en: despite
+          - tl: hindi pagkakasundo
+            en: disagreement
+          - tl: pagsasara ng usapin
+            en: closing the matter
+      - audio: sa_kabila_ng_hindi_pagkakasundo
+        type: translate
+        prompt_tl: Sa kabila ng aming hindi pagkakasundo, iginagalang ko ang iyong katapatan.
+        answer_en: Despite our disagreement, I respect your sincerity.
+        accept:
+          - In spite of our disagreement I respect your sincerity
+        extra_words:
+          - because
+          - hatred
+          - money
+          - forget
+  - id: debating-1-review-02
+    title: Stating your position - Guided recall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: paninindigan
+            en: stand / position
+          - tl: pangangatwiran
+            en: reasoning / argument
+          - tl: katunayan
+            en: fact / evidence
+      - audio: ang_paninindigan_ko_ay
+        audio_text: Ang paninindigan ko ay
+        hint: '"Paninindigan" comes from "tindig" — to stand.'
+        type: choice
+        prompt: "'Ang paninindigan ko ay...' opens a sentence meaning..."
+        answer: My stand / position is...
+        distractors:
+          - My question is...
+          - My apology is...
+          - My schedule is...
+      - audio: ayon_sa_pag_aaral
+        audio_text: Ayon sa pag-aaral ng unibersidad
+        hint: '"Ayon sa" = according to.'
+        type: choice
+        prompt: Which phrase introduces your evidence most formally?
+        answer: Ayon sa pag-aaral ng unibersidad
+        distractors:
+          - Sabi nila
+          - Feeling ko lang
+          - Baka naman
+      - audio: batay_sa_datos_tumaas_ang_bilang_ng_estudyante
+        type: fill_blank
+        sentence: Batay sa ___, tumaas ang bilang ng estudyante.
+        translation: Based on the data, the number of students rose.
+        answer: datos
+        options:
+          - datos
+          - damdamin
+          - dahilan
+      - audio: ang_paninindigan_ko_ay
+        type: listen
+        answer_tl: Ang paninindigan ko ay
+        extra_words:
+          - pangangatwiran
+          - katunayan
+          - hindi
+      - hint: '"Nakasalalay sa" = rests / depends on.'
+        type: translate
+        prompt_en: My argument rests on one clear fact.
+        answer_tl: Nakasalalay ang aking pangangatwiran sa isang malinaw na katunayan.
+        extra_words:
+          - tanong
+          - kasinungalingan
+          - malabo
+        grading:
+          ng_nang: true
+      - hint: The abstract noun for "where you stand".
+        type: fill_blank
+        sentence: Ang ___ ko ay dapat ipagbawal ang plastik.
+        translation: My position is that plastic should be banned.
+        answer: paninindigan
+        options:
+          - paninindigan
+          - pananghalian
+          - panaginip
+      - audio: naniniwala_akong_edukasyon
+        type: translate
+        prompt_tl: Naniniwala akong dapat pagtuunan ng pansin ang edukasyon.
+        answer_en: I believe that education should be given attention.
+        accept:
+          - I believe education should be given attention
+        extra_words:
+          - health
+          - ignored
+          - money
+          - forgotten

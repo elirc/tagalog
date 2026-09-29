@@ -1,0 +1,405 @@
+# Generated from 518-hospitality.yaml. Review pass 3 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: hospitality-review-03
+title: Hospitality - Review 3
+section: culture-and-media
+description: "Review hospitality. Recommended interval: three days later."
+tip: Answer from memory before using choices or hints. This active recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: hospitality-3-review-03
+    title: Accepting and declining - Active recall
+    xp: 10
+    exercises:
+      - audio: busog_pa_po_ako
+        type: listen
+        answer_tl: Busog pa po ako
+        extra_words:
+          - gutom
+          - bukas
+      - type: translate
+        prompt_en: The host offered three times.
+        answer_tl: Tatlong beses nag-alok ang may bahay.
+        extra_words:
+          - isang
+          - bisita
+          - bukas
+      - type: translate
+        prompt_tl: Tikman ninyo kahit kaunti.
+        answer_en: Try it, even just a little.
+        extra_words:
+          - buy
+          - plenty
+          - later
+      - type: choice
+        prompt: A soft way to accept just a little is...
+        answer: Sige po, kaunti lang
+        distractors:
+          - Ayoko po
+          - Marami po sana
+          - Wala po akong gusto
+      - type: match
+        pairs:
+          - tl: busog
+            en: full
+          - tl: kaunti lang
+            en: just a little
+          - tl: sige po
+            en: all right then
+          - tl: salamat po
+            en: thank you
+      - type: translate
+        prompt_tl: Salamat po, busog pa po ako.
+        answer_en: Thank you, I'm still full.
+        extra_words:
+          - hungry
+          - later
+          - thirsty
+      - type: fill_blank
+        sentence: ___ lang po, marami pa akong lakad.
+        translation: Just a little, please, I still have errands.
+        answer: Kaunti
+        options:
+          - Kaunti
+          - Marami
+          - Lahat
+      - type: choice
+        prompt: "'Nakakahiya naman po' in this setting means..."
+        answer: I feel awkward taking so much
+        distractors:
+          - I don't like the food
+          - I have to leave now
+          - I already ate here
+  - id: hospitality-4-review-03
+    title: Pasalubong - Active recall
+    xp: 10
+    exercises:
+      - audio: para_po_sa_mga_anak_ninyo_ito
+        audio_text: Para po sa mga anak ninyo ito.
+        type: choice
+        prompt: How do you say 'this is for your children'?
+        answer: Para po sa mga anak ninyo ito
+        distractors:
+          - Para po sa akin ito
+          - Bili ko po ito
+          - Hindi ko po ito dala
+      - type: translate
+        prompt_tl: Nahihiya akong dumating nang walang dala.
+        answer_en: I'd feel awkward arriving empty-handed.
+        extra_words:
+          - happy
+          - leaving
+          - full
+      - type: match
+        pairs:
+          - tl: pasalubong
+            en: a gift brought back for others
+          - tl: dala
+            en: something brought along
+          - tl: galing
+            en: coming from
+          - tl: biyahe
+            en: trip
+      - audio: pasalubong
+        audio_text: Pasalubong.
+        type: choice
+        prompt: "'Pasalubong' is..."
+        answer: Something you bring home for others after a trip
+        distractors:
+          - A goodbye party
+          - A tip for the driver
+          - A welcome banner
+      - type: translate
+        prompt_tl: May pasalubong ako galing Baguio.
+        answer_en: I have something for you from Baguio.
+        extra_words:
+          - nothing
+          - going
+          - bought
+      - type: fill_blank
+        sentence: Anong ___ mo sa amin?
+        translation: What did you bring back for us?
+        answer: pasalubong
+        options:
+          - pasalubong
+          - biyahe
+          - bisita
+      - type: translate
+        prompt_en: Don't bring anything, just come.
+        answer_tl: Huwag ka nang magdala, pumunta ka lang.
+        extra_words:
+          - marami
+          - bahay
+          - bukas
+      - audio: may_pasalubong_ako_sa_iyo
+        type: listen
+        answer_tl: May pasalubong ako sa iyo
+        extra_words:
+          - wala
+          - bukas
+  - id: hospitality-5-review-03
+    title: Putting it together - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Hindi nila kami pinauwi nang gutom.
+        answer_en: They did not let us go home hungry.
+        extra_words:
+          - full
+          - early
+          - tomorrow
+      - type: match
+        pairs:
+          - tl: may bahay
+            en: the host
+          - tl: pagtanggap
+            en: the welcome given a guest
+          - tl: silid
+            en: room
+          - tl: magdamag
+            en: overnight
+      - audio: dito_na_kayo_matulog
+        audio_text: Dito na kayo matulog.
+        type: choice
+        prompt: Which sentence means 'stay the night here'?
+        answer: Dito na kayo matulog
+        distractors:
+          - Umuwi na kayo ngayon
+          - Bumalik na lang kayo bukas
+          - Sa labas na lang kayo
+      - type: translate
+        prompt_tl: Ibinigay nila sa amin ang kuwarto nila.
+        answer_en: They gave us their own room.
+        extra_words:
+          - sold
+          - took
+          - kitchen
+      - type: fill_blank
+        sentence: Malayo pa ang uuwian ninyo, ___ na kayo dito.
+        translation: Your way home is still far, just stay here.
+        answer: tumuloy
+        options:
+          - tumuloy
+          - umalis
+          - tumakbo
+      - type: translate
+        prompt_en: The guest slept in the eldest child's bed.
+        answer_tl: Sa kama ng panganay natulog ang bisita.
+        extra_words:
+          - sahig
+          - bukas
+          - walang
+      - audio: dito_na_po_kayo_maghapunan
+        type: listen
+        answer_tl: Dito na po kayo maghapunan
+        extra_words:
+          - umuwi
+          - bukas
+      - type: choice
+        prompt: "'May bahay' in this context means..."
+        answer: The head of the household, the host
+        distractors:
+          - A house for sale
+          - A landlord
+          - A carpenter
+  - id: hospitality-6-review-03
+    title: Saying goodbye - Active recall
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: How do you take your leave politely?
+        answer: Mauuna na po kami
+        distractors:
+          - Bukas na po kami
+          - Dito na po kami
+          - Hindi na po kami
+      - type: translate
+        prompt_en: Thank you for the warm welcome.
+        answer_tl: Salamat po sa magandang pagtanggap.
+        extra_words:
+          - pangit
+          - bukas
+          - bahay
+      - type: match
+        pairs:
+          - tl: ingat
+            en: take care
+          - tl: balik
+            en: come back
+          - tl: paalam
+            en: farewell
+          - tl: hatid
+            en: to see someone off
+      - type: fill_blank
+        sentence: ___ po kayo sa daan.
+        translation: Take care on the way.
+        answer: Ingat
+        options:
+          - Ingat
+          - Tulog
+          - Kain
+      - audio: ingat_po_kayo_sa_daan
+        type: listen
+        answer_tl: Ingat po kayo sa daan
+        extra_words:
+          - salamat
+          - bukas
+      - type: translate
+        prompt_tl: Hinatid nila kami hanggang kanto.
+        answer_en: They walked us as far as the corner.
+        extra_words:
+          - door
+          - market
+          - drove
+      - audio: balik_po_kayo_ha
+        audio_text: Balik po kayo ha.
+        type: choice
+        prompt: The host says 'Balik po kayo ha.' This means...
+        answer: Please come back again
+        distractors:
+          - Please pay before you go
+          - Please close the gate
+          - Please call first next time
+      - type: translate
+        prompt_en: We will visit again next month.
+        answer_tl: Dadalaw ulit kami sa susunod na buwan.
+        extra_words:
+          - kahapon
+          - hindi
+          - bahay
+  - id: hospitality-1-review-03
+    title: Welcoming someone in - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Tuloy po kayo, nakabukas ang pinto.
+        answer_en: Please come in, the door is open.
+        extra_words:
+          - closed
+          - window
+          - later
+      - type: fill_blank
+        sentence: ___ po muna kayo, ihahanda ko ang kape.
+        translation: Please have a seat first, I'll get the coffee ready.
+        answer: Maupo
+        options:
+          - Maupo
+          - Umalis
+          - Tumayo
+      - audio: tuloy_po_kayo_sa_loob
+        type: listen
+        answer_tl: Tuloy po kayo sa loob
+        extra_words:
+          - labas
+          - bukas
+      - type: translate
+        prompt_en: You are welcome in our home.
+        answer_tl: Malugod po kayong tinatanggap sa bahay namin.
+        extra_words:
+          - hindi
+          - malayo
+          - bukas
+      - audio: parang_nasa_sarili_po_kayong_bahay
+        audio_text: Parang nasa sarili po kayong bahay.
+        type: choice
+        prompt: How do you tell someone to make themselves at home?
+        answer: Parang nasa sarili po kayong bahay
+        distractors:
+          - Sandali po lang kayo
+          - Mamaya na po kayo
+          - Sa labas po muna kayo
+      - type: match
+        pairs:
+          - tl: tuloy po kayo
+            en: please come in
+          - tl: upo
+            en: to sit
+          - tl: bisita
+            en: guest
+          - tl: pinto
+            en: door
+      - audio: tuloy_po_kayo
+        audio_text: Tuloy po kayo.
+        type: choice
+        prompt: "'Tuloy po kayo' means..."
+        answer: Please come in
+        distractors:
+          - Please wait outside
+          - Please come back later
+          - Please close the door
+      - audio: maupo_po_kayo
+        audio_text: Maupo po kayo.
+        type: choice
+        prompt: "'Maupo po kayo' means..."
+        answer: Please have a seat
+        distractors:
+          - Please stand up
+          - Please help yourself
+          - Please take your shoes off
+  - id: hospitality-2-review-03
+    title: Offering food - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Have some more rice.
+        answer_tl: Dagdagan mo pa ang kanin mo.
+        extra_words:
+          - bawasan
+          - tubig
+          - bukas
+      - audio: kain_po_muna_tayo
+        type: listen
+        answer_tl: Kain po muna tayo
+        extra_words:
+          - alis
+          - bukas
+      - audio: marami_akong_niluto
+        audio_text: Marami akong niluto.
+        type: choice
+        prompt: How do you say 'I cooked a lot'?
+        answer: Marami akong niluto
+        distractors:
+          - Kaunti akong niluto
+          - Wala akong niluto
+          - Bumili ako ng luto
+      - type: translate
+        prompt_tl: Huwag po kayong mahiya.
+        answer_en: Please don't be shy about it.
+        extra_words:
+          - hurry
+          - leave
+          - eat
+      - type: match
+        pairs:
+          - tl: kain tayo
+            en: let's eat
+          - tl: meryenda
+            en: afternoon snack
+          - tl: kape
+            en: coffee
+          - tl: dagdag
+            en: a second helping
+      - audio: kain_tayo
+        audio_text: Kain tayo.
+        type: choice
+        prompt: Someone walks in while you are eating. You say...
+        answer: Kain tayo
+        distractors:
+          - Alis muna kayo
+          - Sarado na kami
+          - Bukas na lang
+      - type: translate
+        prompt_tl: May meryenda po sa mesa.
+        answer_en: There is a snack on the table.
+        extra_words:
+          - kitchen
+          - none
+          - dinner
+      - type: fill_blank
+        sentence: Gusto po ba ninyo ng ___ na kape?
+        translation: Would you like some hot coffee?
+        answer: mainit
+        options:
+          - mainit
+          - malamig
+          - matamis

@@ -1,0 +1,446 @@
+# Generated from 422-personal-markers-si-ni-kay.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: personal-markers-si-ni-kay-review-01
+title: Si, ni and kay - Review 1
+section: grammar-core
+description: "Review si, ni and kay. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: personal-markers-si-ni-kay-1-review-01
+    title: si for the focused name - Recognition
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: Which marker goes before a name in the focused slot?
+        answer: si
+        distractors:
+          - ang
+          - ni
+          - kay
+      - audio: dumating_si_ben_kaninang_umaga
+        type: translate
+        prompt_tl: Dumating si Ben kaninang umaga.
+        answer_en: Ben arrived this morning.
+        extra_words:
+          - left
+          - evening
+          - teacher
+      - type: fill_blank
+        sentence: Nagluto ___ Nanay ng adobo.
+        translation: Mom cooked adobo.
+        answer: si
+        options:
+          - si
+          - ni
+          - kay
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: Ana is a teacher.
+        answer_tl: Guro si Ana.
+        extra_words:
+          - ang
+          - ni
+          - bata
+        grading:
+          ng_nang: true
+      - audio: dumating_si_ben_kaninang_umaga
+        type: listen
+        answer_tl: Dumating si Ben kaninang umaga
+        extra_words:
+          - umalis
+          - gabi
+      - type: choice
+        prompt: Which is wrong?
+        answer: Dumating ang Ben.
+        distractors:
+          - Dumating si Ben.
+          - Dumating ang guro.
+          - Dumating sina Ben.
+      - type: fill_blank
+        sentence: Kapatid ko ___ Ana.
+        translation: Ana is my sibling.
+        answer: si
+        options:
+          - si
+          - ni
+          - kay
+        grading:
+          ng_nang: true
+      - type: match
+        pairs:
+          - tl: si Ana
+            en: Ana (focused)
+          - tl: ni Ana
+            en: of / by Ana
+          - tl: kay Ana
+            en: to / at Ana
+          - tl: sina Ana
+            en: Ana and company
+  - id: personal-markers-si-ni-kay-2-review-01
+    title: ni for possession and unfocused doers - Recognition
+    xp: 10
+    exercises:
+      - audio: kinain_ni_ben_ang_tinapay
+        type: translate
+        prompt_tl: Kinain ni Ben ang tinapay.
+        answer_en: Ben ate the bread.
+        extra_words:
+          - drank
+          - rice
+          - teacher
+      - type: fill_blank
+        sentence: Binili ___ Ana ang bulaklak.
+        translation: Ana bought the flowers.
+        answer: ni
+        options:
+          - ni
+          - si
+          - kay
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: That is Ben's bag.
+        answer_tl: Bag ni Ben iyan.
+        extra_words:
+          - si
+          - kay
+          - bahay
+        grading:
+          ng_nang: true
+      - audio: kinain_ni_ben_ang_tinapay
+        type: listen
+        answer_tl: Kinain ni Ben ang tinapay
+        extra_words:
+          - kanin
+          - si
+      - type: choice
+        prompt: In object focus, the doer with a name takes...
+        answer: ni
+        distractors:
+          - si
+          - kay
+          - ang
+      - type: fill_blank
+        sentence: Nilinis ___ Tatay ang kotse kahapon.
+        translation: Dad cleaned the car yesterday.
+        answer: ni
+        options:
+          - ni
+          - si
+          - kay
+        grading:
+          ng_nang: true
+      - audio: bahay_ni_ben
+        audio_text: bahay ni Ben
+        type: choice
+        prompt: "'Bahay ni Ben' means..."
+        answer: Ben's house
+        distractors:
+          - the house for Ben
+          - Ben is a house
+          - at Ben's house
+      - type: match
+        pairs:
+          - tl: kotse ni Tatay
+            en: Dad's car
+          - tl: libro ni Ana
+            en: Ana's book
+          - tl: pangalan ni Ben
+            en: Ben's name
+          - tl: bahay ni Lola
+            en: Grandma's house
+  - id: personal-markers-si-ni-kay-3-review-01
+    title: kay for recipients and places - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Nagpadala ako ng liham ___ Lola.
+        translation: I sent a letter to Grandma.
+        answer: kay
+        options:
+          - kay
+          - ni
+          - si
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: This gift is from Ben.
+        answer_tl: Galing kay Ben ang regalong ito.
+        extra_words:
+          - si
+          - ni
+          - bahay
+        grading:
+          ng_nang: true
+      - audio: ibinigay_ko_ang_susi_kay_ana
+        type: listen
+        answer_tl: Ibinigay ko ang susi kay Ana
+        extra_words:
+          - libro
+          - si
+      - type: choice
+        prompt: Which is correct?
+        answer: Pumunta kami kina Tita.
+        distractors:
+          - Pumunta kami sa Tita.
+          - Pumunta kami ni Tita.
+          - Pumunta kami si Tita.
+      - type: fill_blank
+        sentence: Nasa ___ Ben ang bag ko.
+        translation: My bag is at Ben's place.
+        answer: kay
+        options:
+          - kay
+          - ni
+          - si
+        grading:
+          ng_nang: true
+      - type: match
+        pairs:
+          - tl: kay Ana
+            en: to Ana
+          - tl: para kay Ana
+            en: for Ana
+          - tl: galing kay Ana
+            en: from Ana
+          - tl: kina Ana
+            en: at Ana's place
+      - type: choice
+        prompt: "'Pumunta ako kay Ben' means..."
+        answer: I went to Ben.
+        distractors:
+          - Ben went to me.
+          - Ben's place is far.
+          - I bought from Ben.
+      - audio: ibinigay_ko_ang_susi_kay_ana
+        type: translate
+        prompt_tl: Ibinigay ko ang susi kay Ana.
+        answer_en: I gave the key to Ana.
+        extra_words:
+          - took
+          - book
+          - tomorrow
+  - id: personal-markers-si-ni-kay-4-review-01
+    title: The plural set - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Ben and Ana are coming later.
+        answer_tl: Darating sina Ben at Ana mamaya.
+        extra_words:
+          - ang
+          - kay
+          - kahapon
+        grading:
+          ng_nang: true
+      - audio: bahay_nina_ana_ang_katabi_namin
+        type: listen
+        answer_tl: Bahay nina Ana ang katabi namin
+        extra_words:
+          - tindahan
+          - kina
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: "'kina Lola' can mean..."
+        answer: to Grandma and the people with her
+        distractors:
+          - Grandma alone
+          - Grandma's name
+          - the grandmothers only
+      - type: fill_blank
+        sentence: Nagluto ___ Nanay at Tita ng handa.
+        translation: Mom and Auntie cooked a spread.
+        answer: sina
+        options:
+          - sina
+          - nina
+          - kina
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: The plural of 'si' is...
+        answer: sina
+        distractors:
+          - nina
+          - kina
+          - ang mga
+      - type: match
+        pairs:
+          - tl: sina Ben at Ana
+            en: Ben and Ana
+          - tl: nina Ben at Ana
+            en: of Ben and Ana
+          - tl: kina Ben at Ana
+            en: to Ben and Ana
+          - tl: kina Lola
+            en: at Grandma's household
+      - audio: bahay_nina_ana_ang_katabi_namin
+        type: translate
+        prompt_tl: Bahay nina Ana ang katabi namin.
+        answer_en: Ana's family's house is next to ours.
+        extra_words:
+          - store
+          - behind
+          - tomorrow
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Dumalaw kami ___ Tito noong Linggo.
+        translation: We visited Uncle's household on Sunday.
+        answer: kina
+        options:
+          - kina
+          - sina
+          - nina
+        grading:
+          ng_nang: true
+  - id: personal-markers-si-ni-kay-5-review-01
+    title: Mixed practice - Recognition
+    xp: 10
+    exercises:
+      - audio: sinundo_ni_tatay_si_ana_sa_paaralan
+        type: listen
+        answer_tl: Sinundo ni Tatay si Ana sa paaralan
+        extra_words:
+          - palengke
+          - kina
+      - type: choice
+        prompt: Which sentence has the markers right?
+        answer: Tinawagan ni Ana si Ben.
+        distractors:
+          - Tinawagan si Ana si Ben.
+          - Tinawagan kay Ana ni Ben.
+          - Tinawagan ang Ana ni Ben.
+      - type: fill_blank
+        sentence: Nakita ko ___ Ben sa mall kahapon.
+        translation: I saw Ben at the mall yesterday.
+        answer: si
+        options:
+          - si
+          - ni
+          - kay
+        grading:
+          ng_nang: true
+      - type: match
+        pairs:
+          - tl: ang / si
+            en: focused
+          - tl: ng / ni
+            en: possessor or unfocused doer
+          - tl: sa / kay
+            en: destination or recipient
+          - tl: mga / sina
+            en: plural
+      - type: choice
+        prompt: "'Ibinigay ___ Ana ang regalo ___ bata.' Fill both blanks."
+        answer: ni ... sa
+        distractors:
+          - si ... ng
+          - kay ... ni
+          - ng ... kay
+      - audio: sinundo_ni_tatay_si_ana_sa_paaralan
+        type: translate
+        prompt_tl: Sinundo ni Tatay si Ana sa paaralan.
+        answer_en: Dad picked Ana up at school.
+        extra_words:
+          - dropped
+          - market
+          - tomorrow
+      - hint: '"nanay" is a common noun here, so it takes "ang".'
+        type: fill_blank
+        sentence: Guro ___ nanay ni Ben.
+        translation: Ben's mother is a teacher.
+        answer: ang
+        options:
+          - ang
+          - si
+          - kay
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: I gave the book to Ana's sibling.
+        answer_tl: Ibinigay ko ang libro sa kapatid ni Ana.
+        extra_words:
+          - si
+          - kay
+          - bahay
+        grading:
+          ng_nang: true
+  - id: personal-markers-si-ni-kay-6-review-01
+    title: Introducing people - Recognition
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: Someone says 'Ikinagagalak kong makilala ka.' You reply...
+        answer: Ako rin po.
+        distractors:
+          - Ako po si.
+          - Kilala ko po siya kay.
+          - Wala po akong kilala.
+      - type: fill_blank
+        sentence: Bisita natin ngayon sina Tita at ___ Ben.
+        translation: Our guests today are Auntie and Ben.
+        answer: si
+        options:
+          - si
+          - ni
+          - kay
+        grading:
+          ng_nang: true
+      - audio: ito_po_si_ana_kaibigan_ko
+        audio_text: Ito po si Ana, kaibigan ko.
+        type: choice
+        prompt: You introduce a friend. Say...
+        answer: Ito po si Ana, kaibigan ko.
+        distractors:
+          - Ito po ni Ana, kaibigan ko.
+          - Ito po kay Ana kaibigan.
+          - Si po Ana ito kaibigan ko.
+      - type: translate
+        prompt_en: This is my mother.
+        answer_tl: Ito po ang nanay ko.
+        extra_words:
+          - si
+          - ni
+          - kapatid
+        grading:
+          ng_nang: true
+      - type: match
+        pairs:
+          - tl: Ito si Ben.
+            en: This is Ben.
+          - tl: Kilala mo ba si Ana?
+            en: Do you know Ana?
+          - tl: Kapatid ko siya.
+            en: She is my sibling.
+          - tl: Ikinagagalak kong makilala ka.
+            en: Pleased to meet you.
+      - type: fill_blank
+        sentence: Kilala mo ba ___ Ben, ang kapitbahay namin?
+        translation: Do you know Ben, our neighbor?
+        answer: si
+        options:
+          - si
+          - ni
+          - kay
+        grading:
+          ng_nang: true
+      - audio: kaibigan_ko_si_ana_mula_noong_hayskul
+        type: translate
+        prompt_tl: Kaibigan ko si Ana mula noong hayskul.
+        answer_en: Ana has been my friend since high school.
+        extra_words:
+          - teacher
+          - college
+          - tomorrow
+        grading:
+          ng_nang: true
+      - audio: ito_po_si_ana_kaibigan_ko
+        type: listen
+        answer_tl: Ito po si Ana kaibigan ko
+        extra_words:
+          - kapatid
+          - kina

@@ -1,0 +1,448 @@
+# Generated from 633-talking-about-the-future.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: talking-about-the-future-review-02
+title: Talking about the future - Review 2
+section: fluency
+description: "Review talking about the future. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: talking-about-the-future-2-review-02
+    title: Mga hula - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: It'll probably rain later this afternoon.
+        answer_tl: Malamang uulan mamayang hapon.
+        extra_words:
+          - araw
+          - kahapon
+          - mahal
+      - type: match
+        pairs:
+          - tl: baka
+            en: might
+          - tl: malamang
+            en: likely
+          - tl: tiyak
+            en: certain
+          - tl: mahirap sabihin
+            en: hard to say
+      - audio: baka_tumaas_pa_ang_presyo_sa_susunod_na_buwan
+        audio_text: Baka tumaas pa ang presyo sa susunod na buwan.
+        type: choice
+        prompt: Which prediction is hedged rather than certain?
+        answer: Baka tumaas pa ang presyo sa susunod na buwan.
+        distractors:
+          - Tataas ang presyo, sigurado.
+          - Bumaba ang presyo noong isang taon.
+          - Wala nang presyo.
+      - audio: baka_hindi_na_siya_babalik_dito
+        type: fill_blank
+        sentence: ___ hindi na siya babalik dito.
+        translation: He might not come back here anymore.
+        answer: Baka
+        options:
+          - Baka
+          - Tiyak
+          - Talaga
+      - audio: malamang
+        audio_text: Malamang
+        type: choice
+        prompt: "'Malamang' sits where on the certainty scale?"
+        answer: Likely, but not guaranteed
+        distractors:
+          - Impossible
+          - Absolutely certain
+          - Already finished
+      - audio: baka_tumaas_pa_ang_presyo_sa_susunod_na_buwan
+        type: listen
+        answer_tl: Baka tumaas pa ang presyo sa susunod na buwan
+        extra_words:
+          - malamang
+          - tiyak
+      - audio: mahirap_sabihin_kung_ano_ang_mangyayari
+        type: translate
+        prompt_tl: Mahirap sabihin kung ano ang mangyayari sa susunod na taon.
+        answer_en: It's hard to say what will happen next year.
+        accept:
+          - Who knows what will happen next year
+        extra_words:
+          - easy
+          - yesterday
+          - cheaper
+      - type: fill_blank
+        sentence: ___ na mauubos ito bago mag-alas-singko.
+        translation: It's certain this will run out before five.
+        answer: Tiyak
+        options:
+          - Tiyak
+          - Baka
+          - Hindi
+  - id: talking-about-the-future-3-review-02
+    title: Kung walang aberya - Guided recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Tuloy ang lakad ___ hindi umulan nang malakas.
+        translation: The trip is on as long as it doesn't rain hard.
+        answer: basta
+        options:
+          - basta
+          - kaya
+          - pero
+      - audio: sakaling_maantala_ang_flight
+        type: translate
+        prompt_tl: Sakaling maantala ang flight, tatawagan kita agad.
+        answer_en: In case the flight gets delayed, I'll call you right away.
+        accept:
+          - If the flight is delayed I'll ring you immediately
+        extra_words:
+          - early
+          - never
+          - cheaper
+      - audio: darating_ako_ng_alas_otso_kung_walang_aberya
+        audio_text: Darating ako ng alas-otso, kung walang aberya.
+        type: choice
+        prompt: Which promise leaves room for things going wrong?
+        answer: Darating ako ng alas-otso, kung walang aberya.
+        distractors:
+          - Darating ako ng alas-otso, sigurado.
+          - Hindi ako darating.
+          - Dumating ako kahapon.
+      - type: match
+        pairs:
+          - tl: aberya
+            en: hitch / breakdown
+          - tl: kung walang aberya
+            en: barring any hitch
+          - tl: basta
+            en: as long as
+          - tl: sakaling
+            en: in case
+      - audio: sakaling_magbago_ang_isip_mo
+        type: fill_blank
+        sentence: ___ magbago ang isip mo, sabihan mo lang ako.
+        translation: In case you change your mind, just let me know.
+        answer: Sakaling
+        options:
+          - Sakaling
+          - Dahil
+          - Habang
+      - audio: may_aberya_sa_daan
+        audio_text: May aberya sa daan.
+        type: choice
+        prompt: "'May aberya sa daan' means..."
+        answer: There was a hitch on the way
+        distractors:
+          - The road is new
+          - The trip was cancelled
+          - The road is free
+      - audio: darating_ako_ng_alas_otso_kung_walang_aberya
+        type: listen
+        answer_tl: Darating ako ng alas-otso, kung walang aberya
+        accept:
+          - Darating ako ng alas otso kung walang aberya
+        extra_words:
+          - sakaling
+          - basta
+        grading:
+          hyphens: true
+      - type: translate
+        prompt_en: We'll adjust if something comes up.
+        answer_tl: Mag-aadjust kami kung may biglaang mangyayari.
+        extra_words:
+          - tapos
+          - mahal
+          - kahapon
+  - id: talking-about-the-future-4-review-02
+    title: Pangako at komitment - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I'll let you know by tomorrow morning.
+        answer_tl: Sasabihin ko sa iyo bukas ng umaga.
+        extra_words:
+          - kagabi
+          - mahal
+          - malaki
+      - type: fill_blank
+        sentence: ___ kita, huwag mo akong bibiguin.
+        translation: I'm counting on you, don't let me down.
+        answer: Aasahan
+        options:
+          - Aasahan
+          - Iiwan
+          - Kakalimutan
+      - audio: pipilitin_kong_matapos_ito_pero_hindi_ko_masisigurado
+        type: translate
+        prompt_tl: Pipilitin kong matapos ito, pero hindi ko masisigurado ang oras.
+        answer_en: I'll do my best to finish this, but I can't guarantee the time.
+        accept:
+          - I'll try hard to finish it, though I can't promise when
+        extra_words:
+          - refuse
+          - cheaper
+          - yesterday
+      - type: match
+        pairs:
+          - tl: pangako
+            en: promise
+          - tl: aasahan kita
+            en: I'll count on you
+          - tl: pipilitin ko
+            en: I'll do my best
+          - tl: hindi ko masisigurado
+            en: I can't guarantee
+      - audio: ipapasa_ko_ito_bago_mag_alas_singko_pangako
+        audio_text: Ipapasa ko ito bago mag-alas-singko, pangako.
+        type: choice
+        prompt: Which is a firm commitment rather than a vague hope?
+        answer: Ipapasa ko ito bago mag-alas-singko, pangako.
+        distractors:
+          - Sana maipasa ko ito.
+          - Titingnan ko kung kaya.
+          - Baka bukas na lang.
+      - audio: pangako_ko_sa_iyo_hindi_na_mauulit_ito
+        type: fill_blank
+        sentence: ___ ko sa iyo, hindi na mauulit ito.
+        translation: I promise you, this won't happen again.
+        answer: Pangako
+        options:
+          - Pangako
+          - Pasensiya
+          - Pahinga
+      - audio: titingnan_ko
+        audio_text: Titingnan ko.
+        hint: A hedge like this often means the answer will be no.
+        type: choice
+        prompt: Someone says 'Titingnan ko.' You should read this as...
+        answer: A soft maybe, not a yes
+        distractors:
+          - A firm yes
+          - A firm no
+          - An apology
+      - audio: pipilitin_kong_matapos_ito
+        type: listen
+        answer_tl: Pipilitin kong matapos ito
+        extra_words:
+          - pangako
+          - aasahan
+  - id: talking-about-the-future-5-review-02
+    title: Sa mahabang panahon - Guided recall
+    xp: 10
+    exercises:
+      - audio: sa_kalaunan_kailangan_nating_baguhin_ang_buong_sistema
+        type: listen
+        answer_tl: Sa kalaunan, kailangan nating baguhin ang buong sistema
+        accept:
+          - Sa kalaunan kailangan nating baguhin ang buong sistema
+        extra_words:
+          - hinaharap
+          - darating
+      - type: translate
+        prompt_en: We're thinking long-term, not just about this year.
+        answer_tl: Pangmatagalan ang iniisip namin, hindi lang ngayong taon.
+        extra_words:
+          - maikli
+          - mahal
+          - kahapon
+      - type: fill_blank
+        sentence: Maganda ang ___ ng industriyang ito sa Pilipinas.
+        translation: The future of this industry in the Philippines is bright.
+        answer: hinaharap
+        options:
+          - hinaharap
+          - nakaraan
+          - kahapon
+      - audio: sa_kalaunan_kailangan_nating_baguhin_ang_buong_sistema
+        audio_text: Sa kalaunan, kailangan nating baguhin ang buong sistema.
+        type: choice
+        prompt: Which sentence takes a long view rather than next week's view?
+        answer: Sa kalaunan, kailangan nating baguhin ang buong sistema.
+        distractors:
+          - Bukas na lang natin ayusin.
+          - Kanina pa ito sira.
+          - Wala nang oras ngayon.
+      - audio: sa_mga_darating_na_taon_mas_marami_sigurong_magtatrabaho
+        type: translate
+        prompt_tl: Sa mga darating na taon, mas marami sigurong magtatrabaho mula sa bahay.
+        answer_en: In the years ahead, probably more people will work from home.
+        accept:
+          - Over the coming years more will likely work from home
+        extra_words:
+          - office
+          - cheaper
+          - yesterday
+      - type: match
+        pairs:
+          - tl: sa mga darating na taon
+            en: in the years to come
+          - tl: sa kalaunan
+            en: eventually
+          - tl: pangmatagalan
+            en: long-term
+          - tl: hinaharap
+            en: the future
+      - audio: nag_iipon_kami_para_sa_kinabukasan_ng_mga_anak_namin
+        type: fill_blank
+        sentence: Nag-iipon kami para sa ___ ng mga anak namin.
+        translation: We're saving for our children's future.
+        answer: kinabukasan
+        options:
+          - kinabukasan
+          - kahapon
+          - kagabi
+      - audio: sa_kalaunan
+        audio_text: Sa kalaunan
+        type: choice
+        prompt: "'Sa kalaunan' means..."
+        answer: Eventually, after some time
+        distractors:
+          - Immediately
+          - Never
+          - Last year
+  - id: talking-about-the-future-6-review-02
+    title: Usapang plano - Guided recall
+    xp: 10
+    exercises:
+      - audio: ikaw_ano_naman_ang_balak_mo_sa_susunod_na_taon
+        audio_text: Ikaw, ano naman ang balak mo sa susunod na taon?
+        type: choice
+        prompt: Which reply keeps the conversation going instead of ending it?
+        answer: Ikaw, ano naman ang balak mo sa susunod na taon?
+        distractors:
+          - Ganoon lang.
+          - Tapos na ang usapan.
+          - Ayoko nang mag-usap.
+      - audio: nakadepende_pa_iyan_sa_trabaho_ko
+        type: listen
+        answer_tl: Nakadepende pa iyan sa trabaho ko
+        extra_words:
+          - matutuloy
+          - plano
+      - type: translate
+        prompt_en: What are your plans after graduation?
+        answer_tl: Ano ang mga plano mo pagkatapos mong makapagtapos?
+        extra_words:
+          - bago
+          - mahal
+          - kahapon
+      - type: fill_blank
+        sentence: Kung ___ ang lipat, magkikita tayo sa Cebu.
+        translation: If the move pushes through, we'll see each other in Cebu.
+        answer: matutuloy
+        options:
+          - matutuloy
+          - matatapos
+          - mawawala
+      - audio: nakadepende_pa_iyan_sa_trabaho_ko_pero_excited
+        type: translate
+        prompt_tl: Nakadepende pa iyan sa trabaho ko, pero excited na ako.
+        answer_en: That still depends on my job, but I'm already excited.
+        accept:
+          - It depends on my work, though I'm excited already
+        extra_words:
+          - bored
+          - cheaper
+          - yesterday
+      - type: match
+        pairs:
+          - tl: ano ang plano mo
+            en: what's your plan
+          - tl: kung matutuloy
+            en: if it pushes through
+          - tl: nakadepende sa
+            en: it depends on
+          - tl: tingnan natin
+            en: let's see how it goes
+      - audio: sa_tingin_ko_mananatili_muna_ako_rito_ng_dalawang_taon
+        audio_text: Sa tingin ko, mananatili muna ako rito ng dalawang taon, tapos baka mag-abroad.
+        type: choice
+        prompt: A friend asks about your next five years. Which answer is full and natural?
+        answer: Sa tingin ko, mananatili muna ako rito ng dalawang taon, tapos baka mag-abroad.
+        distractors:
+          - Hindi ko alam.
+          - Bukas.
+          - Wala akong sasabihin.
+      - audio: tingnan_na_lang_natin_kung_ano_ang_mangyayari
+        type: fill_blank
+        sentence: ___ na lang natin kung ano ang mangyayari.
+        translation: Let's just see what happens.
+        answer: Tingnan
+        options:
+          - Tingnan
+          - Kalimutan
+          - Itapon
+  - id: talking-about-the-future-1-review-02
+    title: Mga plano - Guided recall
+    xp: 10
+    exercises:
+      - audio: balak_kong_lumipat_sana_sa_susunod_na_taon
+        audio_text: Balak kong lumipat sana sa susunod na taon.
+        type: choice
+        prompt: Which is a natural way to state a plan without sounding rigid?
+        answer: Balak kong lumipat sana sa susunod na taon.
+        distractors:
+          - Lilipat ako. Tapos.
+          - Ayaw kong lumipat.
+          - Lumipat ako noon.
+      - type: match
+        pairs:
+          - tl: balak
+            en: plan / intention
+          - tl: sa susunod na taon
+            en: next year
+          - tl: siguro
+            en: probably
+          - tl: sana
+            en: hopefully
+      - audio: sana_magkatotoo_ang_mga_plano_namin
+        type: fill_blank
+        sentence: ___ magkatotoo ang mga plano namin.
+        translation: Hopefully our plans come true.
+        answer: Sana
+        options:
+          - Sana
+          - Kaya
+          - Dahil
+      - audio: wala_pa_akong_plano
+        audio_text: Wala pa akong plano.
+        type: choice
+        prompt: "'Wala pa akong plano' means..."
+        answer: I don't have plans yet
+        distractors:
+          - I have many plans
+          - I already left
+          - I changed my mind
+      - audio: balak_kong_lumipat_sana_sa_susunod_na_taon
+        type: listen
+        answer_tl: Balak kong lumipat sana sa susunod na taon
+        extra_words:
+          - siguro
+          - plano
+      - type: translate
+        prompt_en: I'm going to look for a new job this year.
+        answer_tl: Maghahanap ako ng bagong trabaho ngayong taon.
+        extra_words:
+          - nakita
+          - mahal
+          - kahapon
+      - type: fill_blank
+        sentence: ___ kong mag-aral ulit pagkatapos ng trabaho.
+        translation: I plan to study again after work.
+        answer: Balak
+        options:
+          - Balak
+          - Ayaw
+          - Tapos
+      - audio: sa_susunod_na_buwan_magsisimula_na_kami
+        type: translate
+        prompt_tl: Sa susunod na buwan, magsisimula na kami ng bagong proyekto.
+        answer_en: Next month we'll be starting a new project.
+        accept:
+          - We're starting a new project next month
+        extra_words:
+          - finished
+          - yesterday
+          - cheaper

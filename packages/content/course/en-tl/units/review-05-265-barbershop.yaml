@@ -1,0 +1,415 @@
+# Generated from 265-barbershop.yaml. Review pass 5 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: barbershop-review-05
+title: At the barbershop - Review 5
+section: out-and-about
+description: "Review at the barbershop. Recommended interval: two weeks later."
+tip: Answer from memory before using choices or hints. This production pass changes the exercise order between
+  reviews.
+lessons:
+  - id: barbershop-5-review-05
+    title: Waiting your turn - Production
+    xp: 10
+    exercises:
+      - audio: sino_po_ang_sunod
+        audio_text: Sino po ang sunod?
+        type: choice
+        prompt: "'Sino po ang sunod?' means..."
+        answer: Who is next?
+        distractors:
+          - Who is the barber?
+          - Who is paying?
+          - Who is with you?
+      - type: translate
+        prompt_en: How long is the wait?
+        answer_tl: Gaano po katagal ang hintay?
+        extra_words:
+          - magkano
+          - saan
+          - sino
+      - type: fill_blank
+        sentence: Ikaw po ang susunod na ___.
+        translation: It is your turn next.
+        answer: turno
+        options:
+          - turno
+          - gupit
+          - bayad
+      - type: translate
+        prompt_tl: Wala pong appointment, walk-in lang po.
+        answer_en: There is no appointment, just walk in.
+        extra_words:
+          - closed
+          - tomorrow
+          - expensive
+      - audio: babalik_na_lang_po_ako_mamaya
+        audio_text: Babalik na lang po ako mamaya.
+        type: choice
+        prompt: How do you say you will come back later?
+        answer: Babalik na lang po ako mamaya
+        distractors:
+          - Maghihintay na lang po ako dito
+          - Hindi na po ako magpapagupit
+          - Bayaran ko na po ngayon
+      - audio: dalawang_tao_pa_po_sa_unahan
+        type: listen
+        answer_tl: Dalawang tao pa po sa unahan
+        extra_words:
+          - turno
+          - maghintay
+      - type: translate
+        prompt_en: I will wait here.
+        answer_tl: Dito na lang po ako maghihintay.
+        extra_words:
+          - babalik
+          - mamaya
+          - gupit
+      - type: match
+        pairs:
+          - tl: turno
+            en: turn
+          - tl: sino ang sunod
+            en: who is next
+          - tl: maghintay
+            en: to wait
+          - tl: appointment
+            en: appointment
+  - id: barbershop-6-review-05
+    title: Finishing up - Production
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: ayos na
+            en: it is fine
+          - tl: salamin
+            en: mirror
+          - tl: bayad
+            en: payment
+          - tl: sunod na buwan
+            en: next month
+      - type: translate
+        prompt_tl: Magkano po lahat kasama ang shampoo?
+        answer_en: How much is everything including the shampoo?
+        extra_words:
+          - tomorrow
+          - discount
+          - change
+      - type: fill_blank
+        sentence: Babalik po ako sa ___.
+        translation: I will come back next month.
+        answer: sunod na buwan
+        options:
+          - sunod na buwan
+          - kahapon
+          - kanina
+      - audio: salamat_po_magaling_kayo
+        audio_text: Salamat po, magaling kayo.
+        type: choice
+        prompt: "'Salamat po, magaling kayo' means..."
+        answer: Thank you, you are good at this
+        distractors:
+          - Thank you, that was fast
+          - Thank you, it was cheap
+          - Thank you, see you tomorrow
+      - audio: ayos_na_po_salamat
+        type: listen
+        answer_tl: Ayos na po salamat
+        extra_words:
+          - gupit
+          - bayad
+      - type: translate
+        prompt_en: Here is the payment and a tip.
+        answer_tl: Heto po ang bayad at tip.
+        extra_words:
+          - sukli
+          - resibo
+          - mamaya
+      - audio: ayos_na_po_salamat
+        audio_text: Ayos na po, salamat.
+        type: choice
+        prompt: "The barber shows you the back with a mirror. You are happy. Say:"
+        answer: Ayos na po, salamat
+        distractors:
+          - Paikliin pa po
+          - Masyadong maikli po
+          - Hindi po ito ang hiningi ko
+      - type: translate
+        prompt_en: It is a bit too short on the side.
+        answer_tl: Medyo maikli po sa gilid.
+        extra_words:
+          - mahaba
+          - harap
+          - mamaya
+  - id: barbershop-1-review-05
+    title: Getting a haircut - Production
+    xp: 10
+    exercises:
+      - audio: magpapagupit_po_ako
+        type: listen
+        answer_tl: Magpapagupit po ako
+        extra_words:
+          - buhok
+          - salon
+      - audio: salon
+        audio_text: Salon.
+        type: choice
+        prompt: "'Salon' usually offers..."
+        answer: Haircuts and hair treatments
+        distractors:
+          - Only shaves
+          - Only massages
+          - Only manicures
+      - type: translate
+        prompt_en: I want a haircut, please.
+        answer_tl: Gusto ko pong magpagupit.
+        extra_words:
+          - maglinis
+          - mamaya
+          - buhok
+      - type: match
+        pairs:
+          - tl: gupit
+            en: haircut
+          - tl: buhok
+            en: hair
+          - tl: barbero
+            en: barber
+          - tl: salon
+            en: salon
+      - audio: magpapagupit_ako
+        audio_text: Magpapagupit ako.
+        type: choice
+        prompt: "'Magpapagupit ako' means..."
+        answer: I am going to get a haircut
+        distractors:
+          - I am going to wash my hair
+          - I am going to dye my hair
+          - I am going to grow my hair
+      - audio: barbero
+        audio_text: Barbero.
+        type: choice
+        prompt: "'Barbero' means..."
+        answer: Barber
+        distractors:
+          - Customer
+          - Mirror
+          - Razor
+      - type: translate
+        prompt_tl: Mahaba na po ang buhok ko.
+        answer_en: My hair is long now.
+        extra_words:
+          - short
+          - thin
+          - curly
+      - type: fill_blank
+        sentence: Magkano po ang ___?
+        translation: How much is a haircut?
+        answer: gupit
+        options:
+          - gupit
+          - shampoo
+          - buhok
+  - id: barbershop-2-review-05
+    title: How short - Production
+    xp: 10
+    exercises:
+      - audio: huwag_pong_masyadong_maikli
+        type: listen
+        answer_tl: Huwag pong masyadong maikli
+        extra_words:
+          - mahaba
+          - gupit
+      - type: translate
+        prompt_en: Leave the top long.
+        answer_tl: Pahabain po sa itaas.
+        extra_words:
+          - gilid
+          - likod
+          - maikli
+      - type: match
+        pairs:
+          - tl: maikli
+            en: short
+          - tl: mahaba
+            en: long
+          - tl: paikliin
+            en: to make shorter
+          - tl: pulgada
+            en: inch
+      - audio: paikliin_po_nang_kaunti
+        audio_text: Paikliin po nang kaunti.
+        type: choice
+        prompt: "'Paikliin po nang kaunti' means..."
+        answer: Take a little off
+        distractors:
+          - Shave it all off
+          - Leave it long
+          - Wash it first
+      - type: translate
+        prompt_en: Not too short, please.
+        answer_tl: Huwag pong masyadong maikli.
+        extra_words:
+          - mahaba
+          - gupit
+          - mamaya
+      - type: fill_blank
+        sentence: Kalahating ___ lang po.
+        translation: Just half an inch, please.
+        answer: pulgada
+        options:
+          - pulgada
+          - kilo
+          - oras
+      - type: translate
+        prompt_tl: Ganito po ba kaikli?
+        answer_en: Is this short enough?
+        accept:
+          - This short?
+        extra_words:
+          - long
+          - expensive
+          - fast
+      - audio: paikliin_po_sa_gilid
+        audio_text: Paikliin po sa gilid.
+        type: choice
+        prompt: How do you ask for shorter sides?
+        answer: Paikliin po sa gilid
+        distractors:
+          - Paikliin po sa harap
+          - Pahabain po sa gilid
+          - Huwag pong gupitan ang gilid
+  - id: barbershop-3-review-05
+    title: Styles and parts of the head - Production
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: The same as last time.
+        answer_tl: Pareho po ng nakaraan.
+        extra_words:
+          - bago
+          - mamaya
+          - maikli
+      - type: match
+        pairs:
+          - tl: harap
+            en: front
+          - tl: likod
+            en: back
+          - tl: gilid
+            en: side
+          - tl: bangs
+            en: fringe
+      - audio: sa_likod_po_paikliin
+        audio_text: Sa likod po, paikliin.
+        type: choice
+        prompt: "'Sa likod po, paikliin' means..."
+        answer: Make it shorter at the back
+        distractors:
+          - Make it longer at the back
+          - Leave the back alone
+          - Shave the back completely
+      - type: translate
+        prompt_en: Please trim my fringe.
+        answer_tl: Pakigupit po ang bangs ko.
+        extra_words:
+          - likod
+          - gilid
+          - mamaya
+      - type: fill_blank
+        sentence: Huwag po ninyong gupitan ang ___.
+        translation: Please do not cut the front.
+        answer: harap
+        options:
+          - harap
+          - likod
+          - gilid
+      - type: translate
+        prompt_tl: Gusto ko po ng fade sa gilid.
+        answer_en: I want a fade on the sides.
+        extra_words:
+          - back
+          - front
+          - longer
+      - audio: ganito_po_ba
+        audio_text: Ganito po ba?
+        type: choice
+        prompt: "'Ganito po ba?' while showing the mirror means..."
+        answer: Is this how you want it?
+        distractors:
+          - Should I stop now?
+          - Do you want a shampoo?
+          - Is the price okay?
+      - audio: pakigupit_po_ang_bangs
+        type: listen
+        answer_tl: Pakigupit po ang bangs
+        extra_words:
+          - gilid
+          - likod
+  - id: barbershop-4-review-05
+    title: Extras - Production
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: shampoo
+            en: shampoo
+          - tl: ahit
+            en: shave
+          - tl: bigote
+            en: moustache
+          - tl: masahe
+            en: massage
+      - audio: gusto_po_ba_ninyo_ng_shampoo
+        audio_text: Gusto po ba ninyo ng shampoo?
+        type: choice
+        prompt: "'Gusto po ba ninyo ng shampoo?' asks..."
+        answer: Would you like a hair wash?
+        distractors:
+          - Would you like a shave?
+          - Would you like a massage?
+          - Would you like to pay now?
+      - type: translate
+        prompt_en: Please trim my moustache too.
+        answer_tl: Pakiayos din po ang bigote ko.
+        extra_words:
+          - buhok
+          - bangs
+          - mamaya
+      - type: fill_blank
+        sentence: Magkano po ang dagdag sa ___?
+        translation: How much extra is the shave?
+        answer: ahit
+        options:
+          - ahit
+          - gupit
+          - masahe
+      - type: translate
+        prompt_tl: Kasama na po ang masahe sa gupit.
+        answer_en: The massage is included with the haircut.
+        extra_words:
+          - extra
+          - free
+          - later
+      - audio: hindi_na_po_salamat
+        audio_text: Hindi na po, salamat.
+        type: choice
+        prompt: How do you decline an extra politely?
+        answer: Hindi na po, salamat
+        distractors:
+          - Sige po, dagdagan ninyo
+          - Bukas na lang po ulit
+          - Magkano po lahat
+      - audio: gupit_lang_po_walang_shampoo
+        type: listen
+        answer_tl: Gupit lang po walang shampoo
+        extra_words:
+          - ahit
+          - masahe
+      - type: translate
+        prompt_en: Just the haircut, please.
+        answer_tl: Gupit lang po.
+        extra_words:
+          - ahit
+          - masahe
+          - dagdag

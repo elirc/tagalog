@@ -1,0 +1,373 @@
+# Generated from 344-suppliers-and-stock.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: suppliers-and-stock-review-02
+title: Suppliers and stock - Review 2
+section: people-and-work
+description: "Review suppliers and stock. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: suppliers-and-stock-2-review-02
+    title: Placing an order - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I'd like twenty sacks.
+        answer_tl: Gusto ko po ng dalawampung sako.
+        extra_words:
+          - ayoko, sampu, kahon
+      - audio: ilan_pong_kahon_ang_gusto_ninyo
+        audio_text: Ilan pong kahon ang gusto ninyo?
+        type: choice
+        prompt: "'Ilan pong kahon ang gusto ninyo?' means..."
+        answer: How many boxes do you want?
+        distractors:
+          - When do you want them?
+          - Where do we deliver?
+          - How will you pay?
+      - type: match
+        pairs:
+          - tl: dami
+            en: quantity
+          - tl: presyo
+            en: price
+          - tl: petsa
+            en: date
+          - tl: kumpirmahin
+            en: to confirm
+      - type: translate
+        prompt_en: Please send it before Friday.
+        answer_tl: Ipadala po ninyo bago mag-Biyernes.
+        extra_words:
+          - pagkatapos, ayoko, kahon
+      - audio: may_diskwento_po_ba_kapag_marami
+        audio_text: May diskwento po ba kapag marami?
+        type: choice
+        prompt: Which asks for a bulk discount?
+        answer: May diskwento po ba kapag marami?
+        distractors:
+          - May sukli po ba kayo?
+          - May resibo po ba ito?
+          - May bagong stock po ba?
+      - audio: gusto_ko_po_ng_dalawampung_sako
+        type: listen
+        answer_tl: Gusto ko po ng dalawampung sako
+        extra_words:
+          - ayoko, sampu
+      - type: translate
+        prompt_tl: Kumpirmado na po ang order ninyo.
+        answer_en: Your order is confirmed.
+        extra_words:
+          - cancelled, delayed, paid
+      - type: fill_blank
+        sentence: Anong ___ po ang deliber?
+        translation: What date is the delivery?
+        answer: petsa
+        options:
+          - petsa
+          - presyo
+          - dami
+  - id: suppliers-and-stock-3-review-02
+    title: Delivery day - Guided recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Kailangan po ng ___ ninyo sa papel.
+        translation: We need your signature on the paper.
+        answer: pirma
+        options:
+          - pirma
+          - presyo
+          - kahon
+      - type: translate
+        prompt_en: Two boxes are missing.
+        answer_tl: Kulang ng dalawang kahon.
+        extra_words:
+          - sobra, wala, presyo
+      - audio: dumating_na_po_ang_deliber
+        audio_text: Dumating na po ang deliber.
+        type: choice
+        prompt: "'Dumating na po ang deliber' means..."
+        answer: The delivery has arrived
+        distractors:
+          - The delivery is late
+          - The delivery is cancelled
+          - The delivery is short
+      - type: match
+        pairs:
+          - tl: dumating
+            en: arrived
+          - tl: naantala
+            en: delayed
+          - tl: kulang
+            en: short
+          - tl: pirma
+            en: signature
+      - type: translate
+        prompt_en: Let me count them first.
+        answer_tl: Bibilangin ko po muna.
+        extra_words:
+          - ayoko, bukas, pirma
+      - audio: may_mga_sirang_bote_sa_loob
+        audio_text: May mga sirang bote sa loob.
+        type: choice
+        prompt: Which reports damaged goods?
+        answer: May mga sirang bote sa loob
+        distractors:
+          - May bagong bote sa loob
+          - Walang laman ang kahon
+          - Tama ang bilang
+      - audio: dumating_na_po_ang_deliber
+        type: listen
+        answer_tl: Dumating na po ang deliber
+        extra_words:
+          - naantala, bukas
+      - type: translate
+        prompt_tl: Naantala ang deliber dahil sa trapik.
+        answer_en: The delivery was delayed because of traffic.
+        extra_words:
+          - early, rain, order
+  - id: suppliers-and-stock-4-review-02
+    title: Counting stock - Guided recall
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_tl: Mag-i-inventory kami tuwing Linggo.
+        answer_en: We do inventory every Sunday.
+        extra_words:
+          - monthly, deliver, order
+      - type: fill_blank
+        sentence: Ilagay mo ang bago sa likod ng ___.
+        translation: Put the new stock at the back of the shelf.
+        answer: istante
+        options:
+          - istante
+          - bodega
+          - kahon
+      - type: translate
+        prompt_en: Only five are left.
+        answer_tl: Lima na lang ang natira.
+        extra_words:
+          - marami, wala, kahon
+      - audio: bodega
+        audio_text: Bodega.
+        type: choice
+        prompt: "'Bodega' means..."
+        answer: Stockroom
+        distractors:
+          - Storefront
+          - Delivery truck
+          - Cash register
+      - type: match
+        pairs:
+          - tl: bodega
+            en: stockroom
+          - tl: natira
+            en: what's left
+          - tl: bilang
+            en: count
+          - tl: istante
+            en: shelf
+      - type: translate
+        prompt_en: Order again before it runs out.
+        answer_tl: Mag-order ulit bago maubos.
+        extra_words:
+          - pagkatapos, ayoko, bodega
+      - audio: mauubos_na_ang_stock
+        audio_text: Mauubos na ang stock.
+        type: choice
+        prompt: "'Mauubos na ang stock' means..."
+        answer: The stock is about to run out
+        distractors:
+          - The stock just arrived
+          - The stock is too much
+          - The stock is damaged
+      - audio: lima_na_lang_ang_natira
+        type: listen
+        answer_tl: Lima na lang ang natira
+        extra_words:
+          - marami, wala
+  - id: suppliers-and-stock-5-review-02
+    title: Terms and payment - Guided recall
+    xp: 15
+    exercises:
+      - audio: tatlumpung_araw_ang_bayaran
+        type: listen
+        answer_tl: Tatlumpung araw ang bayaran
+        extra_words:
+          - pito, wala
+      - type: translate
+        prompt_tl: Cash po ang bayad namin, walang tseke.
+        answer_en: We pay in cash, no check.
+        extra_words:
+          - card, later, deposit
+      - type: fill_blank
+        sentence: May ___ pa po kami sa nakaraang order.
+        translation: We still have a balance from the last order.
+        answer: utang
+        options:
+          - utang
+          - tseke
+          - istante
+      - type: translate
+        prompt_en: Can I pay half now?
+        answer_tl: Pwede po bang kalahati muna ang bayad?
+        extra_words:
+          - lahat, ayoko, bukas
+      - audio: tatlumpung_araw_ang_bayaran
+        audio_text: Tatlumpung araw ang bayaran.
+        type: choice
+        prompt: "'Tatlumpung araw ang bayaran' means..."
+        answer: Payment is due in thirty days
+        distractors:
+          - Delivery takes thirty days
+          - The discount lasts thirty days
+          - The order is for thirty pieces
+      - type: match
+        pairs:
+          - tl: bayaran
+            en: terms of payment
+          - tl: paunang bayad
+            en: deposit
+          - tl: utang
+            en: outstanding balance
+          - tl: tseke
+            en: check
+      - type: translate
+        prompt_en: I'll pay the balance on Friday.
+        answer_tl: Babayaran ko ang utang sa Biyernes.
+        extra_words:
+          - ayoko, kahapon, tseke
+      - audio: pwede_po_bang_mas_mahabang_bayaran
+        audio_text: Pwede po bang mas mahabang bayaran?
+        type: choice
+        prompt: Which asks for better terms?
+        answer: Pwede po bang mas mahabang bayaran?
+        distractors:
+          - Pwede po bang mas maraming kahon?
+          - Pwede po bang bukas na lang?
+          - Pwede po bang ibang kulay?
+  - id: suppliers-and-stock-6-review-02
+    title: A call to the supplier - Guided recall
+    xp: 15
+    exercises:
+      - audio: salamat_po_aasahan_namin
+        audio_text: Salamat po, aasahan namin.
+        type: choice
+        prompt: "'Salamat po, aasahan namin' means..."
+        answer: Thank you, we'll be expecting it
+        distractors:
+          - Thank you, we'll cancel it
+          - Thank you, we'll pay later
+          - Thank you, we'll return it
+      - audio: sinusundan_ko_lang_po_ang_order_namin
+        type: listen
+        answer_tl: Sinusundan ko lang po ang order namin
+        extra_words:
+          - ayoko, bukas
+      - type: fill_blank
+        sentence: Sundin po natin ang ___ noong isang buwan.
+        translation: Let's follow the agreement from last month.
+        answer: usapan
+        options:
+          - usapan
+          - kahon
+          - bodega
+      - type: translate
+        prompt_tl: Iba na po ang presyo ngayon.
+        answer_en: The price is different now.
+        extra_words:
+          - same, delivery, yesterday
+      - type: translate
+        prompt_en: I'm following up on our order.
+        answer_tl: Sinusundan ko lang po ang order namin.
+        extra_words:
+          - ayoko, bukas, presyo
+      - type: match
+        pairs:
+          - tl: tanong
+            en: question
+          - tl: sundan
+            en: to follow up
+          - tl: usapan
+            en: agreement
+          - tl: bagong presyo
+            en: new price
+      - audio: hello_po_tatanong_lang_po_sa_order_namin
+        audio_text: Hello po, tatanong lang po sa order namin.
+        type: choice
+        prompt: Which opens a call to a supplier?
+        answer: Hello po, tatanong lang po sa order namin.
+        distractors:
+          - Hello po, wala akong sasabihin.
+          - Hello po, sarado na kami.
+          - Hello po, ayaw ko na.
+      - type: translate
+        prompt_en: Please text me when it leaves.
+        answer_tl: Text ninyo po ako kapag umalis na.
+        extra_words:
+          - ayoko, kahapon, utang
+  - id: suppliers-and-stock-1-review-02
+    title: Supplier words - Guided recall
+    xp: 10
+    exercises:
+      - audio: mag_o_order_ako_bukas
+        audio_text: Mag-o-order ako bukas.
+        type: choice
+        prompt: "'Mag-o-order ako bukas' means..."
+        answer: I'll place an order tomorrow
+        distractors:
+          - I received an order today
+          - I cancelled my order
+          - I paid the order
+      - type: match
+        pairs:
+          - tl: supplier
+            en: supplier
+          - tl: order
+            en: order
+          - tl: kahon
+            en: box
+          - tl: paninda
+            en: goods
+      - type: translate
+        prompt_en: Who is your supplier?
+        answer_tl: Sino ang supplier ninyo?
+        extra_words:
+          - saan, ayoko, kahon
+      - audio: sako
+        audio_text: Sako.
+        type: choice
+        prompt: "'Sako' is a unit meaning..."
+        answer: Sack
+        distractors:
+          - Box
+          - Bundle
+          - Crate
+      - audio: mag_o_order_ako_bukas
+        type: listen
+        answer_tl: Mag-o-order ako bukas
+        extra_words:
+          - kahapon, wala
+      - type: fill_blank
+        sentence: Sampung ___ ng sabon ang kailangan namin.
+        translation: We need ten boxes of soap.
+        answer: kahon
+        options:
+          - kahon
+          - kilo
+          - tao
+      - type: translate
+        prompt_tl: Tatlo ang supplier namin.
+        answer_en: We have three suppliers.
+        extra_words:
+          - two, customer, none
+      - audio: kahon
+        audio_text: Kahon.
+        type: choice
+        prompt: "'Kahon' means..."
+        answer: Box
+        distractors:
+          - Sack
+          - Bottle
+          - Shelf

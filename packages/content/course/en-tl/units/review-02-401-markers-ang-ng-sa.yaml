@@ -1,0 +1,601 @@
+# Generated from 401-markers-ang-ng-sa.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: markers-ang-ng-sa-review-02
+title: Markers — ang, ng, sa - Review 2
+section: grammar-core
+description: "Review markers — ang, ng, sa. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: markers-ang-ng-sa-2-review-02
+    title: What ng does - Guided recall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: kotse ng tatay
+            en: dad's car
+          - tl: pangalan ng aso
+            en: the dog's name
+          - tl: kulay ng bahay
+            en: the color of the house
+      - audio: kumakain_ang_bata_ng_mangga
+        type: translate
+        prompt_tl: Kumakain ang bata ng mangga.
+        answer_en: The child is eating a mango.
+        extra_words:
+          - dog
+          - sleeping
+          - house
+        grading:
+          ng_nang: true
+      - audio: bahay_ng_guro
+        audio_text: bahay ng guro
+        hint: '"ng" between two nouns marks possession.'
+        type: choice
+        prompt: "'Bahay ng guro' means..."
+        answer: The teacher's house
+        distractors:
+          - The house for the teacher
+          - The house is a teacher
+          - The teacher in the house
+      - type: fill_blank
+        sentence: Anak ___ doktor si Ana.
+        translation: Ana is a doctor's child.
+        answer: ng
+        options:
+          - ng
+          - ang
+          - kay
+        grading:
+          ng_nang: true
+      - hint: Spelled ng, said "nang" — but the separate word "nang" has other jobs.
+        type: choice
+        prompt: "'ng' is pronounced..."
+        answer: nang
+        distractors:
+          - en-jee
+          - eng
+          - na
+      - audio: kumakain_ang_bata_ng_mangga
+        type: listen
+        answer_tl: Kumakain ang bata ng mangga
+        extra_words:
+          - aso
+          - tubig
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: I am reading a book.
+        answer_tl: Nagbabasa ako ng libro.
+        extra_words:
+          - ang
+          - sa
+          - bahay
+        grading:
+          ng_nang: true
+      - hint: In actor focus the thing acted on is unfocused, so it takes "ng".
+        type: fill_blank
+        sentence: Umiinom siya ___ tubig.
+        translation: She is drinking water.
+        answer: ng
+        options:
+          - ng
+          - ang
+          - sa
+        grading:
+          ng_nang: true
+  - id: markers-ang-ng-sa-3-review-02
+    title: What sa does - Guided recall
+    xp: 10
+    exercises:
+      - hint: '"sa" marks the recipient when the verb is not focused on them.'
+        type: fill_blank
+        sentence: Nagbigay ako ng regalo ___ kapatid ko.
+        translation: I gave a gift to my sibling.
+        answer: sa
+        options:
+          - sa
+          - ng
+          - ang
+        grading:
+          ng_nang: true
+      - audio: nasa_mesa_ang_libro
+        type: translate
+        prompt_tl: Nasa mesa ang libro.
+        answer_en: The book is on the table.
+        extra_words:
+          - chair
+          - under
+          - dog
+      - audio: pumunta_ako_sa_palengke
+        audio_text: Pumunta ako sa palengke.
+        type: choice
+        prompt: "'Pumunta ako sa palengke.' 'sa' here marks..."
+        answer: The destination
+        distractors:
+          - The actor
+          - The thing bought
+          - Possession
+      - type: match
+        pairs:
+          - tl: sa bahay
+            en: at / to the house
+          - tl: sa palengke
+            en: at the market
+          - tl: sa kaibigan
+            en: to the friend
+      - type: fill_blank
+        sentence: ___ opisina siya ngayon.
+        translation: She is at the office now.
+        answer: Nasa
+        options:
+          - Nasa
+          - Ang
+          - Ng
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: "'nasa' is best understood as..."
+        answer: is located at — na + sa
+        distractors:
+          - a past tense marker
+          - a plural marker
+          - a question word
+      - audio: nasa_mesa_ang_libro
+        type: listen
+        answer_tl: Nasa mesa ang libro
+        extra_words:
+          - silya
+          - aso
+      - type: translate
+        prompt_en: We are going to the church.
+        answer_tl: Pupunta kami sa simbahan.
+        extra_words:
+          - ang
+          - ng
+          - bahay
+        grading:
+          ng_nang: true
+  - id: markers-ang-ng-sa-4-review-02
+    title: si, ni, kay - Guided recall
+    xp: 10
+    exercises:
+      - hint: '"Kay Ana ang bag" says the bag belongs to Ana.'
+        type: translate
+        prompt_en: The bag is Ana's.
+        answer_tl: Kay Ana ang bag.
+        accept:
+          - Bag ni Ana ito
+        extra_words:
+          - si
+          - ang
+          - guro
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Ibinigay ko ang libro ___ Maria.
+        translation: I gave the book to Maria.
+        answer: kay
+        options:
+          - kay
+          - ni
+          - si
+        grading:
+          ng_nang: true
+      - audio: kinain_ni_ben_ang_tinapay
+        type: translate
+        prompt_tl: Kinain ni Ben ang tinapay.
+        answer_en: Ben ate the bread.
+        extra_words:
+          - rice
+          - cooked
+          - teacher
+      - type: match
+        pairs:
+          - tl: si Ana
+            en: Ana (focused)
+          - tl: ni Ana
+            en: of / by Ana
+          - tl: kay Ana
+            en: to / at Ana
+      - hint: Personal names commonly use si, ni, and kay where common nouns use ang, ng, and sa.
+        type: choice
+        prompt: Which marker goes before a person's name in the focused slot?
+        answer: si
+        distractors:
+          - ang
+          - ni
+          - kay
+      - hint: '"nanay" is a common noun here, so it takes "ang"; only the name "Ben" takes "ni".'
+        type: fill_blank
+        sentence: Guro ___ nanay ni Ben.
+        translation: Ben's mother is a teacher.
+        answer: ang
+        options:
+          - ang
+          - si
+          - kay
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: Which is correct?
+        answer: Tumawag si Ana.
+        distractors:
+          - Tumawag ang Ana.
+          - Tumawag ni Ana.
+          - Tumawag kay Ana.
+      - audio: kinain_ni_ben_ang_tinapay
+        type: listen
+        answer_tl: Kinain ni Ben ang tinapay
+        extra_words:
+          - kanin
+          - si
+  - id: markers-ang-ng-sa-5-review-02
+    title: Plurals — ang mga, ng mga, sa mga - Guided recall
+    xp: 10
+    exercises:
+      - audio: naglalaro_ang_mga_bata_sa_kalye
+        type: listen
+        answer_tl: Naglalaro ang mga bata sa kalye
+        extra_words:
+          - natutulog
+          - bahay
+      - type: translate
+        prompt_en: The teachers' books are here.
+        answer_tl: Nandito ang mga libro ng mga guro.
+        extra_words:
+          - sa
+          - si
+          - bahay
+        grading:
+          ng_nang: true
+      - hint: -an focus puts the receivers in the "ang" slot.
+        type: fill_blank
+        sentence: Binigyan ko ___ mga bisita ng pagkain.
+        translation: I gave the guests food.
+        answer: ang
+        options:
+          - ang
+          - sa
+          - ni
+        grading:
+          ng_nang: true
+      - audio: naglalaro_ang_mga_bata_sa_kalye
+        type: translate
+        prompt_tl: Naglalaro ang mga bata sa kalye.
+        answer_en: The children are playing in the street.
+        extra_words:
+          - house
+          - sleeping
+          - dog
+      - audio: mga
+        audio_text: mga
+        type: choice
+        prompt: "'mga' is pronounced..."
+        answer: ma-nga
+        distractors:
+          - em-gee-ay
+          - mag-a
+          - mga as written
+      - type: match
+        pairs:
+          - tl: ang mga bata
+            en: the children
+          - tl: ng mga bata
+            en: of / by the children
+          - tl: sa mga bata
+            en: to the children
+      - type: fill_blank
+        sentence: Dumating ___ Ana at Ben.
+        translation: Ana and Ben arrived.
+        answer: sina
+        options:
+          - sina
+          - nina
+          - kina
+      - hint: The plural personal set is sina / nina / kina.
+        type: choice
+        prompt: For plural personal names, 'si' becomes...
+        answer: sina
+        distractors:
+          - ang mga
+          - nina
+          - kina
+  - id: markers-ang-ng-sa-6-review-02
+    title: Choosing between ng and sa - Guided recall
+    xp: 10
+    exercises:
+      - hint: Destinations normally take "sa" or, before a personal name, "kay".
+        type: choice
+        prompt: Which is wrong?
+        answer: Pumunta ako ng simbahan.
+        distractors:
+          - Pumunta ako sa simbahan.
+          - Bumili ako ng tinapay.
+          - Nasa simbahan ako.
+      - audio: bumili_ako_ng_bigas_sa_palengke
+        type: listen
+        answer_tl: Bumili ako ng bigas sa palengke
+        extra_words:
+          - tindahan
+          - kanin
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: I am waiting for my friend at the corner.
+        answer_tl: Naghihintay ako ng kaibigan ko sa kanto.
+        extra_words:
+          - ang
+          - bahay
+          - bukas
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Nagluto siya ___ adobo para sa amin.
+        translation: She cooked adobo for us.
+        answer: ng
+        options:
+          - ng
+          - sa
+          - ang
+        grading:
+          ng_nang: true
+      - type: match
+        pairs:
+          - tl: ng kape
+            en: some coffee (the thing)
+          - tl: sa kape
+            en: at / to the coffee (place)
+          - tl: ng kaibigan
+            en: by a friend
+      - audio: bumili_ako_ng_bigas_sa_palengke
+        type: translate
+        prompt_tl: Bumili ako ng bigas sa palengke.
+        answer_en: I bought rice at the market.
+        extra_words:
+          - sold
+          - house
+          - tomorrow
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: "'Bumili ako ng bigas' vs 'Bumili ako sa tindahan'. The difference is..."
+        answer: ng marks what was bought, sa marks where
+        distractors:
+          - ng is past, sa is future
+          - They mean the same
+          - ng is polite
+      - type: fill_blank
+        sentence: Nagbigay ang guro ___ libro sa mga bata.
+        translation: The teacher gave books to the children.
+        answer: ng
+        options:
+          - ng
+          - sa
+          - ang
+        grading:
+          ng_nang: true
+  - id: markers-ang-ng-sa-7-review-02
+    title: ng versus nang - Guided recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Natulog ako ___ maaga kagabi.
+        translation: I slept early last night.
+        answer: nang
+        options:
+          - nang
+          - ng
+          - ang
+        grading:
+          ng_nang: true
+      - hint: The object takes "ng"; the manner takes "nang".
+        type: choice
+        prompt: "Pick the correct pair: 'Bumili siya ___ gatas ___ mabilis.'"
+        answer: ng ... nang
+        distractors:
+          - nang ... ng
+          - ng ... ng
+          - nang ... nang
+      - audio: kumain_siya_nang_mabilis
+        type: listen
+        answer_tl: Kumain siya nang mabilis
+        extra_words:
+          - mabagal
+          - tinapay
+        grading:
+          ng_nang: true
+      - hint: '"nang" also means "when" before a completed clause.'
+        type: translate
+        prompt_en: I was eating when she arrived.
+        answer_tl: Kumakain ako nang dumating siya.
+        extra_words:
+          - ng
+          - sa
+          - bukas
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Kumanta siya ___ malakas.
+        translation: He sang loudly.
+        answer: nang
+        options:
+          - nang
+          - ng
+          - sa
+        grading:
+          ng_nang: true
+      - audio: umuwi_ako_nang_alas_diyes
+        type: translate
+        prompt_tl: Umuwi ako nang alas-diyes.
+        answer_en: I went home at ten.
+        extra_words:
+          - eleven
+          - left
+          - market
+        grading:
+          ng_nang: true
+      - type: match
+        pairs:
+          - tl: ng tinapay
+            en: some bread (object)
+          - tl: nang mabilis
+            en: quickly
+          - tl: nang umalis siya
+            en: when he left
+      - audio: kumain_siya_nang_mabilis
+        audio_text: Kumain siya nang mabilis.
+        hint: '"nang + adjective" is the adverb pattern.'
+        type: choice
+        prompt: In 'Kumain siya nang mabilis', 'nang' means...
+        answer: quickly — it turns the adjective into an adverb
+        distractors:
+          - some food
+          - at the market
+          - and then
+  - id: markers-ang-ng-sa-8-review-02
+    title: The full grid - Guided recall
+    xp: 15
+    exercises:
+      - type: match
+        pairs:
+          - tl: ang / si / sina
+            en: focused phrase
+          - tl: ng / ni / nina
+            en: unfocused actor or possessor
+          - tl: sa / kay / kina
+            en: location, direction, recipient
+      - hint: Nakita is object focus — the seers take "ng", the cat takes "ang".
+        type: fill_blank
+        sentence: Nakita ng mga bata ang pusa sa ___.
+        translation: The children saw the cat on the roof.
+        answer: bubong
+        options:
+          - bubong
+          - bata
+          - pusa
+        grading:
+          ng_nang: true
+      - hint: Mark a recipient with "sa" or, before a personal name, "kay".
+        type: choice
+        prompt: Which sentence means 'I gave a gift to my friend'?
+        answer: Nagbigay ako ng regalo sa kaibigan ko.
+        distractors:
+          - Bumili ako ng regalo para sa kaibigan ko.
+          - Ibinigay sa akin ng kaibigan ko ang regalo.
+          - Regalo ng kaibigan ko iyon.
+      - audio: binili_ni_tatay_ang_bahay_sa_maynila
+        type: listen
+        answer_tl: Binili ni Tatay ang bahay sa Maynila
+        extra_words:
+          - si
+          - kay
+      - type: translate
+        prompt_en: The children's teacher gave a book to Ana.
+        answer_tl: Nagbigay ng libro kay Ana ang guro ng mga bata.
+        extra_words:
+          - si
+          - ni
+          - bahay
+        grading:
+          ng_nang: true
+      - hint: Actor focus (nagluto) puts Nanay in the focused slot — si.
+        type: fill_blank
+        sentence: Nagluto si Nanay ng pansit para ___ mga bisita.
+        translation: Mom cooked pancit for the guests.
+        answer: sa
+        options:
+          - sa
+          - ng
+          - ang
+        grading:
+          ng_nang: true
+      - audio: binili_ni_tatay_ang_bahay_sa_maynila
+        type: translate
+        prompt_tl: Binili ni Tatay ang bahay sa Maynila.
+        answer_en: Dad bought the house in Manila.
+        extra_words:
+          - sold
+          - sister
+          - tomorrow
+      - hint: "Object focus: giver = ni (name), recipient = sa (common noun)."
+        type: choice
+        prompt: "'Ibinigay ___ Ana ang regalo ___ bata.' Fill both blanks."
+        answer: ni ... sa
+        distractors:
+          - si ... ng
+          - kay ... ni
+          - ng ... kay
+  - id: markers-ang-ng-sa-1-review-02
+    title: What ang does - Guided recall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: ang bata
+            en: the child (focused)
+          - tl: ng bata
+            en: of / by the child
+          - tl: sa bata
+            en: to / at the child
+      - hint: "\"ang\" points at whichever participant the verb's affix has selected."
+        type: choice
+        prompt: In 'Kumain ang bata', what does 'ang' tell you about 'bata'?
+        answer: It is the phrase the verb is focused on
+        distractors:
+          - It is the object of the verb
+          - It is a location
+          - It is possessive
+      - type: fill_blank
+        sentence: Maganda ___ bulaklak.
+        translation: The flower is beautiful.
+        answer: ang
+        options:
+          - ang
+          - ng
+          - sa
+        grading:
+          ng_nang: true
+      - hint: '"tumakbo" is actor focus, so the runner must be an "ang" phrase.'
+        type: choice
+        prompt: Which sentence is well-formed?
+        answer: Tumakbo ang bata.
+        distractors:
+          - Tumakbo ng bata.
+          - Tumakbo sa bata.
+          - Tumakbo bata.
+      - audio: natutulog_ang_aso
+        type: listen
+        answer_tl: Natutulog ang aso
+        extra_words:
+          - pusa
+          - kumakain
+      - type: translate
+        prompt_en: The teacher is arriving.
+        answer_tl: Dumarating ang guro.
+        extra_words:
+          - ng
+          - sa
+          - bata
+        grading:
+          ng_nang: true
+      - hint: An actor-focus verb puts its actor in an "ang" phrase.
+        type: fill_blank
+        sentence: Umiiyak ___ sanggol.
+        translation: The baby is crying.
+        answer: ang
+        options:
+          - ang
+          - ng
+          - sa
+        grading:
+          ng_nang: true
+      - audio: natutulog_ang_aso
+        type: translate
+        prompt_tl: Natutulog ang aso.
+        answer_en: The dog is sleeping.
+        extra_words:
+          - cat
+          - eating
+          - child

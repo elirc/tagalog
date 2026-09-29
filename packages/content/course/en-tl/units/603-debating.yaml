@@ -1,0 +1,398 @@
+id: debating
+title: Debating a position
+section: fluency
+description: >-
+  Argue a case in Tagalog: state a thesis, concede a point, rebut it, and
+  disagree without sounding rude.
+tip: >-
+  A concession such as "May punto ka, pero..." can acknowledge another view
+  before a rebuttal. "Naman" may soften a counterclaim, "kasi" supplies a
+  reason, and "bagaman" introduces a formal concession. The right level of
+  directness depends on the setting.
+lessons:
+  - id: debating-1
+    title: Stating your position
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Ang paninindigan ko ay...' opens a sentence meaning..."
+        answer: My stand / position is...
+        distractors: [My question is..., My apology is..., My schedule is...]
+        audio: ang_paninindigan_ko_ay
+        audio_text: Ang paninindigan ko ay
+        hint: '"Paninindigan" comes from "tindig" — to stand.'
+      - type: match
+        pairs:
+          - { tl: paninindigan, en: stand / position }
+          - { tl: pangangatwiran, en: reasoning / argument }
+          - { tl: katunayan, en: fact / evidence }
+      - type: translate
+        prompt_tl: Naniniwala akong dapat pagtuunan ng pansin ang edukasyon.
+        answer_en: I believe that education should be given attention.
+        accept: ["I believe education should be given attention"]
+        extra_words: [health, ignored, money, forgotten]
+        audio: naniniwala_akong_edukasyon
+      - type: fill_blank
+        sentence: "Ang ___ ko ay dapat ipagbawal ang plastik."
+        translation: "My position is that plastic should be banned."
+        answer: paninindigan
+        options: [paninindigan, pananghalian, panaginip]
+        hint: The abstract noun for "where you stand".
+      - type: translate
+        prompt_en: My argument rests on one clear fact.
+        answer_tl: Nakasalalay ang aking pangangatwiran sa isang malinaw na katunayan.
+        extra_words: [tanong, kasinungalingan, malabo]
+        grading: { ng_nang: true }
+        hint: '"Nakasalalay sa" = rests / depends on.'
+      - type: listen
+        audio: ang_paninindigan_ko_ay
+        answer_tl: Ang paninindigan ko ay
+        extra_words: [pangangatwiran, katunayan, hindi]
+      - type: fill_blank
+        sentence: "Batay sa ___, tumaas ang bilang ng estudyante."
+        translation: "Based on the data, the number of students rose."
+        answer: datos
+        options: [datos, damdamin, dahilan]
+        audio: batay_sa_datos_tumaas_ang_bilang_ng_estudyante
+      - type: choice
+        prompt: "Which phrase introduces your evidence most formally?"
+        answer: Ayon sa pag-aaral ng unibersidad
+        distractors: [Sabi nila, Feeling ko lang, Baka naman]
+        audio: ayon_sa_pag_aaral
+        audio_text: Ayon sa pag-aaral ng unibersidad
+        hint: '"Ayon sa" = according to.'
+  - id: debating-2
+    title: Conceding a point
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'May punto ka' means..."
+        answer: You have a point
+        distractors: [You are wrong, You are late, You have a pen]
+        audio: may_punto_ka
+        audio_text: May punto ka
+      - type: translate
+        prompt_tl: Aaminin ko, may katotohanan ang sinasabi mo.
+        answer_en: I will admit, there is truth in what you are saying.
+        accept: ["I'll admit there is truth in what you are saying"]
+        extra_words: [lie, forget, nothing, refuse]
+        audio: aaminin_ko
+      - type: match
+        pairs:
+          - { tl: aaminin ko, en: I will admit }
+          - { tl: sang-ayon ako, en: I agree }
+          - { tl: bagaman, en: although (formal) }
+      - type: fill_blank
+        sentence: "___ tama ka sa puntong iyan, iba ang datos ko."
+        translation: "Although you are right on that point, my data is different."
+        answer: Bagaman
+        options: [Bagaman, Dahil, Kaya]
+        hint: '"Bagaman" is the written cousin of "kahit na".'
+      - type: listen
+        audio: may_punto_ka
+        answer_tl: May punto ka
+        extra_words: [naman, wala, hindi]
+      - type: translate
+        prompt_en: I agree with half of your argument.
+        answer_tl: Sang-ayon ako sa kalahati ng iyong pangangatwiran.
+        extra_words: [tutol, buong, hindi]
+        grading: { ng_nang: true }
+      - type: fill_blank
+        sentence: "Totoo iyan, ___ hindi pa rin sapat ang paliwanag."
+        translation: "That's true, but the explanation is still not enough."
+        answer: subalit
+        options: [subalit, kaya, dahil]
+        hint: '"Subalit" and "ngunit" are the formal "but".'
+      - type: choice
+        prompt: "You want to concede before rebutting. Best opener?"
+        answer: Tanggap ko ang punto mo, ngunit...
+        distractors: [Mali ka talaga, Ayoko makinig, Wala kang alam]
+        audio: tanggap_ko_ang_punto_mo
+        audio_text: Tanggap ko ang punto mo, ngunit
+  - id: debating-3
+    title: Rebutting
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: tutol ako, en: I object / I am against }
+          - { tl: salungat, en: contrary / opposed }
+          - { tl: pabulaanan, en: to refute / disprove }
+      - type: choice
+        prompt: "'Salungat iyan sa datos' means..."
+        answer: That contradicts the data
+        distractors: [That matches the data, That explains the data, That is the data]
+        audio: salungat_iyan_sa_datos
+        audio_text: Salungat iyan sa datos
+      - type: translate
+        prompt_en: I would like to refute that claim.
+        answer_tl: Nais kong pabulaanan ang paratang na iyon.
+        extra_words: [suportahan, tanggapin, tanong]
+        grading: { ng_nang: true }
+        hint: '"Paratang" = accusation / claim levelled at someone.'
+      - type: fill_blank
+        sentence: "___ ako sa panukala dahil mahal ang gastos."
+        translation: "I am against the proposal because the cost is high."
+        answer: Tutol
+        options: [Tutol, Sang-ayon, Handa]
+        audio: tutol_ako_sa_panukala
+      - type: choice
+        prompt: "Which is the sharpest, least polite rebuttal?"
+        answer: Wala kang basehan.
+        distractors: ["Baka po may iba pang anggulo.", "Sa palagay ko naman, kabaligtaran.", "Puwede ko bang idagdag lang?"]
+        audio: wala_kang_basehan
+        audio_text: Wala kang basehan.
+        hint: '"Basehan" (from "basis") = grounds.'
+      - type: listen
+        audio: salungat_iyan_sa_datos
+        answer_tl: Salungat iyan sa datos
+        extra_words: [tutol, paratang, ako]
+      - type: translate
+        prompt_tl: Hindi mapagkakatiwalaan ang pinagmulan ng ulat na iyan.
+        answer_en: The source of that report cannot be trusted.
+        accept: ["That report's source cannot be trusted"]
+        extra_words: [believed, writer, cheap, tomorrow]
+        audio: hindi_mapagkakatiwalaan
+      - type: fill_blank
+        sentence: "Mahina ang ___ ng kanyang argumento."
+        translation: "The foundation of his argument is weak."
+        answer: pundasyon
+        options: [pundasyon, panuto, panahon]
+  - id: debating-4
+    title: Disagreeing politely
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Sa palagay ko naman po, iba ang sitwasyon' is..."
+        answer: A softened, respectful disagreement
+        distractors: [A blunt insult, A question about time, An apology]
+        audio: sa_palagay_ko_naman_po
+        audio_text: Sa palagay ko naman po, iba ang sitwasyon.
+        hint: '"Naman" is the softening particle doing the work here.'
+      - type: translate
+        prompt_tl: Igagalang ko ang opinyon mo, pero hindi ako sang-ayon.
+        answer_en: I will respect your opinion, but I do not agree.
+        accept: ["I'll respect your opinion but I don't agree"]
+        extra_words: [ignore, always, money, love]
+        audio: igagalang_ko_ang_opinyon_mo
+      - type: match
+        pairs:
+          - { tl: sa palagay ko, en: in my view }
+          - { tl: sa aking pananaw, en: from my perspective }
+          - { tl: kung tutuusin, en: if we are being honest }
+      - type: fill_blank
+        sentence: "Sa aking ___, kulang pa ang ebidensiya."
+        translation: "From my perspective, the evidence is still lacking."
+        answer: pananaw
+        options: [pananaw, panaginip, pananghalian]
+        audio: sa_aking_pananaw_kulang_pa_ang_ebidensiya
+      - type: translate
+        prompt_en: With respect, I see it differently.
+        answer_tl: Nang buong paggalang, iba ang nakikita ko.
+        extra_words: [pareho, walang, galit]
+        grading: { ng_nang: true }
+        hint: '"Nang buong paggalang" = with full respect.'
+      - type: listen
+        audio: sa_aking_pananaw
+        answer_tl: Sa aking pananaw
+        extra_words: [palagay, tutuusin, ko]
+      - type: fill_blank
+        sentence: "Hindi ko po sinasabing mali kayo, ___ may ibang anggulo lang."
+        translation: "I'm not saying you're wrong, it's just that there's another angle."
+        answer: kundi
+        options: [kundi, kaya, dahil]
+        hint: '"Hindi... kundi..." = not... but rather...'
+      - type: choice
+        prompt: "Which particle most softens 'Mali iyan'?"
+        answer: naman
+        distractors: [talaga, agad, muli]
+        hint: 'Depending on tone, "naman" can make the disagreement sound less abrupt.'
+  - id: debating-5
+    title: Structuring an argument
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Una sa lahat' means..."
+        answer: First of all
+        distractors: [In conclusion, By the way, On the contrary]
+        audio: una_sa_lahat
+        audio_text: Una sa lahat
+      - type: match
+        pairs:
+          - { tl: una sa lahat, en: first of all }
+          - { tl: bukod dito, en: furthermore }
+          - { tl: sa huli, en: in the end / finally }
+      - type: translate
+        prompt_en: Furthermore, the budget was never explained to the public.
+        answer_tl: Bukod dito, hindi kailanman ipinaliwanag sa publiko ang badyet.
+        extra_words: [palagi, itinago, salapi]
+        audio: bukod_dito_badyet
+      - type: fill_blank
+        sentence: "Sa ___, tatlong dahilan ang aking inilatag."
+        translation: "In summary, I laid out three reasons."
+        answer: kabuuan
+        options: [kabuuan, kalahati, kabundukan]
+        hint: '"Kabuuan" = the whole / the total.'
+      - type: choice
+        prompt: "Which phrase signals your conclusion in a formal debate?"
+        answer: Sa pagtatapos
+        distractors: [Teka lang, Nga pala, Basta]
+      - type: listen
+        audio: una_sa_lahat
+        answer_tl: Una sa lahat
+        extra_words: [bukod, dito, huli]
+      - type: translate
+        prompt_tl: Ikalawa, mas malaki ang pinsala kaysa sa pakinabang.
+        answer_en: Second, the damage is greater than the benefit.
+        accept: ["Secondly, the damage is greater than the benefit"]
+        extra_words: [smaller, first, house, cheaper]
+        audio: ikalawa_pinsala_pakinabang
+      - type: fill_blank
+        sentence: "___ dito, mas mabilis ang proseso sa ibang bansa."
+        translation: "Furthermore, the process is faster in other countries."
+        answer: Bukod
+        options: [Bukod, Salamat, Tapat]
+  - id: debating-6
+    title: Asking hard questions
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: paano mo ipaliliwanag, en: how do you explain }
+          - { tl: ano ang basehan, en: what is the basis }
+          - { tl: sino ang mananagot, en: who will be accountable }
+      - type: choice
+        prompt: "'Sino ang mananagot kung mabigo ito?' asks..."
+        answer: Who will be held accountable if this fails?
+        distractors: [Who will pay the bill?, Who is coming tomorrow?, Who wrote this?]
+        audio: sino_ang_mananagot_kung_mabigo_ito
+        audio_text: Sino ang mananagot kung mabigo ito?
+        hint: '"Managot" = to answer for, to be accountable.'
+      - type: translate
+        prompt_en: What is the basis of that number?
+        answer_tl: Ano ang basehan ng bilang na iyan?
+        extra_words: [presyo, saan, kailan]
+        grading: { ng_nang: true }
+      - type: fill_blank
+        sentence: "Paano mo ___ ang dalawang magkasalungat na ulat?"
+        translation: "How do you reconcile the two contradicting reports?"
+        answer: pagtutugmain
+        options: [pagtutugmain, kakainin, bibilhin]
+        hint: '"Pagtugmain" means to reconcile or make two accounts agree.'
+      - type: choice
+        prompt: "Which question challenges whether a claim has support?"
+        answer: Kung totoo iyan, bakit walang sumusuporta sa iyo?
+        distractors: [Ano ang oras ngayon?, Nasaan ang banyo?, Kumain ka na ba?]
+        audio: bakit_walang_sumusuporta
+        audio_text: Kung totoo iyan, bakit walang sumusuporta sa iyo?
+      - type: listen
+        audio: sino_ang_mananagot
+        answer_tl: Sino ang mananagot
+        extra_words: [basehan, ano, kung]
+      - type: translate
+        prompt_tl: Nakalimutan mo bang sagutin ang unang tanong ko.
+        answer_en: You forgot to answer my first question.
+        accept: ["Did you forget to answer my first question"]
+        extra_words: [remember, last, buy, sell]
+        audio: nakalimutan_mong_sagutin
+      - type: fill_blank
+        sentence: "___ ang ebidensiyang binanggit mo kanina?"
+        translation: "Where is the evidence you mentioned earlier?"
+        answer: Nasaan
+        options: [Nasaan, Kailan, Sino]
+  - id: debating-7
+    title: Naming fallacies
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Pagpapalit ng paksa' in a debate means..."
+        answer: Changing the subject (dodging)
+        distractors: [Repeating the subject, Proving the subject, Ending the debate]
+        audio: pagpapalit_ng_paksa
+        audio_text: Pagpapalit ng paksa
+      - type: match
+        pairs:
+          - { tl: paninirang-puri, en: character attack / slander }
+          - { tl: mababaw na katwiran, en: shallow reasoning }
+          - { tl: haka-haka, en: speculation }
+      - type: translate
+        prompt_tl: Inaatake mo ang tao, hindi ang argumento.
+        answer_en: You are attacking the person, not the argument.
+        accept: ["You attack the person not the argument"]
+        extra_words: [defending, house, book, praising]
+        audio: inaatake_mo_ang_tao
+        hint: This describes an ad hominem attack rather than a response to the issue.
+      - type: fill_blank
+        sentence: "Puro ___ ang sinasabi mo, walang patunay."
+        translation: "Everything you say is speculation, with no proof."
+        answer: haka-haka
+        options: [haka-haka, katotohanan, patakaran]
+        grading: { hyphens: true }
+      - type: translate
+        prompt_en: That is a shallow argument without evidence.
+        answer_tl: Mababaw na katwiran iyan na walang ebidensiya.
+        extra_words: [malalim, maraming, tubig]
+        hint: '"Mababaw" literally means shallow water.'
+      - type: listen
+        audio: pagpapalit_ng_paksa
+        answer_tl: Pagpapalit ng paksa
+        extra_words: [haka-haka, katwiran, mababaw]
+      - type: fill_blank
+        sentence: "Hindi ___ ang sagot mo — ibang tanong ang sinagot mo."
+        translation: "Your answer is not relevant — you answered a different question."
+        answer: kaugnay
+        options: [kaugnay, kaibigan, kasama]
+        hint: '"Ugnay" = connection; "kaugnay" = related to.'
+      - type: choice
+        prompt: "Someone answers your policy question by insulting your job. That is..."
+        answer: Pag-atake sa tao, hindi pangangatwiran
+        distractors: [Malakas na ebidensiya, Magandang panukala, Tamang pagsagot]
+  - id: debating-8
+    title: Closing the debate
+    xp: 15
+    exercises:
+      - type: choice
+        prompt: "'Iginigiit ko pa rin ang aking paninindigan' means..."
+        answer: I still maintain my position
+        distractors: [I withdraw my position, I never had a position, I forgot my position]
+        audio: iginigiit_ko_pa_rin_ang_aking_paninindigan
+        audio_text: Iginigiit ko pa rin ang aking paninindigan.
+        hint: '"Igiit" = to insist, to press a point.'
+      - type: translate
+        prompt_tl: Sa kabila ng aming hindi pagkakasundo, iginagalang ko ang iyong katapatan.
+        answer_en: Despite our disagreement, I respect your sincerity.
+        accept: ["In spite of our disagreement I respect your sincerity"]
+        extra_words: [because, hatred, money, forget]
+        audio: sa_kabila_ng_hindi_pagkakasundo
+      - type: match
+        pairs:
+          - { tl: sa kabila ng, en: despite }
+          - { tl: hindi pagkakasundo, en: disagreement }
+          - { tl: pagsasara ng usapin, en: closing the matter }
+      - type: fill_blank
+        sentence: "Nananatili akong ___ sa aking unang panukala."
+        translation: "I remain firm in my original proposal."
+        answer: matatag
+        options: [matatag, mahina, pagod]
+        audio: nananatili_akong_matatag
+      - type: translate
+        prompt_en: Let us leave the decision to the people.
+        answer_tl: Ipaubaya natin sa taumbayan ang pasya.
+        extra_words: [itago, kalimutan, pera]
+        hint: '"Ipaubaya" = to entrust / leave it up to; "taumbayan" = the public.'
+      - type: listen
+        audio: iginigiit_ko_pa_rin
+        answer_tl: Iginigiit ko pa rin
+        extra_words: [matatag, paninindigan, ako]
+      - type: fill_blank
+        sentence: "Nagpapasalamat ako sa masusing ___ nating dalawa."
+        translation: "I am grateful for our thorough exchange."
+        answer: talakayan
+        options: [talakayan, tanghalian, tulugan]
+        hint: '"Talakayan" = discussion, from "talakay".'
+      - type: choice
+        prompt: "Which line closes a debate respectfully?"
+        answer: Marami akong natutunan sa iyo ngayon.
+        distractors: [Sayang ang oras ko., Hindi ka marunong makinig., Wala akong pakialam.]
+        audio: marami_akong_natutunan_sa_iyo
+        audio_text: Marami akong natutunan sa iyo ngayon.

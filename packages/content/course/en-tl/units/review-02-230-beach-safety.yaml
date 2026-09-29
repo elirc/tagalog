@@ -1,0 +1,419 @@
+# Generated from 230-beach-safety.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: beach-safety-review-02
+title: Beach safety - Review 2
+section: out-and-about
+description: "Review beach safety. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: beach-safety-2-review-02
+    title: Safe or not - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Ligtas ba lumangoy dito?
+        answer_en: Is it safe to swim here?
+        extra_words:
+          - deep
+          - fish
+          - walk
+      - audio: delikado_dito
+        audio_text: Delikado dito.
+        type: choice
+        prompt: "'Delikado dito' means..."
+        answer: It's dangerous here
+        distractors:
+          - It's safe here
+          - It's shallow here
+          - It's quiet here
+      - type: match
+        pairs:
+          - tl: delikado
+            en: dangerous
+          - tl: ligtas
+            en: safe
+          - tl: mababaw
+            en: shallow
+          - tl: malalim
+            en: deep
+      - type: translate
+        prompt_tl: Huwag kang lumayo sa pampang.
+        answer_en: Don't go far from the shore.
+        accept:
+          - Do not go far from the shore
+        extra_words:
+          - swim
+          - deep
+          - wave
+      - audio: delikado_ang_agos
+        type: listen
+        answer_tl: Delikado ang agos
+        extra_words:
+          - ligtas
+          - alon
+      - audio: malakas_ba_ang_agos
+        audio_text: Malakas ba ang agos?
+        type: choice
+        prompt: How do you ask if the current is strong?
+        answer: Malakas ba ang agos?
+        distractors:
+          - Malamig ba ang tubig?
+          - Malinaw ba ang dagat?
+          - Mababaw ba dito?
+      - type: fill_blank
+        sentence: ___ ang lumangoy sa gabi.
+        translation: Swimming at night is dangerous.
+        answer: Delikado
+        options:
+          - Delikado
+          - Ligtas
+          - Mababaw
+      - type: translate
+        prompt_en: The water is shallow near the shore.
+        answer_tl: Mababaw ang tubig malapit sa baybayin.
+        extra_words:
+          - malalim
+          - dagat
+          - malayo
+  - id: beach-safety-3-review-02
+    title: Warnings - Guided recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: May ___ sa bato, pulang bandera.
+        translation: There is a warning on the rock, a red flag.
+        answer: babala
+        options:
+          - babala
+          - alon
+          - buhangin
+      - type: translate
+        prompt_en: Be careful, the current is strong.
+        answer_tl: Mag-ingat ka, malakas ang agos.
+        extra_words:
+          - mabagal
+          - ligtas
+          - tubig
+      - audio: bawal_lumangoy_dito
+        audio_text: Bawal lumangoy dito.
+        type: choice
+        prompt: "'Bawal lumangoy dito' means..."
+        answer: Swimming is not allowed here
+        distractors:
+          - Swimming is free here
+          - The water is deep here
+          - Please swim slowly
+      - type: match
+        pairs:
+          - tl: mag-ingat
+            en: be careful
+          - tl: bawal
+            en: not allowed
+          - tl: babala
+            en: warning
+          - tl: bandera
+            en: flag
+      - type: translate
+        prompt_en: Swimming is not allowed after six.
+        answer_tl: Bawal lumangoy pagkatapos ng alas-sais.
+        extra_words:
+          - puwede
+          - umaga
+          - dagat
+      - audio: huwag_kang_lumangoy_nang_mag_isa
+        audio_text: Huwag kang lumangoy nang mag-isa.
+        type: choice
+        prompt: Which sentence tells a child not to swim alone?
+        answer: Huwag kang lumangoy nang mag-isa
+        distractors:
+          - Lumangoy ka nang mag-isa
+          - Mabilis kang lumangoy
+          - Malalim ang dagat dito
+      - audio: mag_ingat_sa_bato
+        type: listen
+        answer_tl: Mag-ingat sa bato
+        extra_words:
+          - alon
+          - malalim
+      - type: translate
+        prompt_tl: Pulang bandera ang nakataas.
+        answer_en: The red flag is up.
+        extra_words:
+          - green
+          - sand
+          - boat
+  - id: beach-safety-4-review-02
+    title: Sun and gear - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I forgot my hat.
+        answer_tl: Nakalimutan ko ang sombrero ko.
+        extra_words:
+          - tuwalya
+          - dagat
+          - bago
+      - type: fill_blank
+        sentence: Uminom ka ng maraming ___ sa init.
+        translation: Drink a lot of water in the heat.
+        answer: tubig
+        options:
+          - tubig
+          - buhangin
+          - alon
+      - type: translate
+        prompt_tl: Maglagay ka ng sunblock.
+        answer_en: Put on some sunscreen.
+        accept:
+          - Put on sunscreen
+        extra_words:
+          - hat
+          - towel
+          - drink
+      - audio: nasunog_ang_balat_ko
+        audio_text: Nasunog ang balat ko.
+        type: choice
+        prompt: "'Nasunog ang balat ko' means..."
+        answer: I got sunburned
+        distractors:
+          - I got seasick
+          - I lost my hat
+          - My skin is dry
+      - type: match
+        pairs:
+          - tl: sunblock
+            en: sunscreen
+          - tl: salaming pang-dagat
+            en: goggles
+          - tl: salakot
+            en: wide sun hat
+          - tl: sombrero
+            en: hat
+      - type: translate
+        prompt_tl: Magpahinga muna tayo sa lilim.
+        answer_en: Let's rest in the shade first.
+        extra_words:
+          - swim
+          - sand
+          - later
+      - audio: salaming_pang_dagat
+        audio_text: Salaming pang-dagat.
+        type: choice
+        prompt: "'Salaming pang-dagat' are..."
+        answer: Swimming goggles
+        distractors:
+          - Sunglasses
+          - Reading glasses
+          - A snorkel
+      - audio: sobrang_init_ng_araw
+        type: listen
+        answer_tl: Sobrang init ng araw
+        extra_words:
+          - malamig
+          - gabi
+  - id: beach-safety-5-review-02
+    title: Putting it together - Guided recall
+    xp: 10
+    exercises:
+      - audio: umahon_ka_na
+        type: listen
+        answer_tl: Umahon ka na
+        extra_words:
+          - lumangoy
+          - tubig
+      - type: translate
+        prompt_en: The lifeguard is watching us.
+        answer_tl: Nakabantay sa amin ang lifeguard.
+        extra_words:
+          - natutulog
+          - dagat
+          - bata
+      - type: fill_blank
+        sentence: Huwag kang lalayo, malakas ang ___.
+        translation: Don't go far, the current is strong.
+        answer: agos
+        options:
+          - agos
+          - lilim
+          - buhangin
+      - type: translate
+        prompt_tl: Taog na, umahon na tayo.
+        answer_en: It's high tide, let's get out of the water.
+        extra_words:
+          - swim
+          - sand
+          - morning
+      - audio: kati_na_ang_tubig
+        audio_text: Kati na ang tubig.
+        type: choice
+        prompt: "'Kati na ang tubig' means..."
+        answer: The tide has gone out
+        distractors:
+          - The tide is coming in
+          - The water is warm
+          - The waves are big
+      - type: match
+        pairs:
+          - tl: agos
+            en: current
+          - tl: taog
+            en: high tide
+          - tl: kati
+            en: low tide
+          - tl: lilim
+            en: shade
+      - type: translate
+        prompt_tl: Bantayan mo ang mga bata sa tubig.
+        answer_en: Watch the kids in the water.
+        accept:
+          - Watch the children in the water
+        extra_words:
+          - sand
+          - sleep
+          - boat
+      - audio: tumataas_na_ang_tubig
+        audio_text: Tumataas na ang tubig.
+        type: choice
+        prompt: Which sentence warns about a rising tide?
+        answer: Tumataas na ang tubig
+        distractors:
+          - Bumababa na ang araw
+          - Malinaw ang tubig
+          - Mainit ang buhangin
+  - id: beach-safety-6-review-02
+    title: Talking to the lifeguard - Guided recall
+    xp: 10
+    exercises:
+      - audio: nalulunod_siya
+        audio_text: Nalulunod siya.
+        type: choice
+        prompt: "'Nalulunod siya' means..."
+        answer: He is drowning
+        distractors:
+          - He is swimming
+          - He is diving
+          - He is resting
+      - audio: tulong_may_nalulunod
+        type: listen
+        answer_tl: Tulong, may nalulunod
+        extra_words:
+          - ligtas
+          - mababaw
+      - type: fill_blank
+        sentence: Kunin mo ang ___ para sa bata.
+        translation: Get the life ring for the child.
+        answer: salbabida
+        options:
+          - salbabida
+          - sombrero
+          - tuwalya
+      - type: translate
+        prompt_tl: Hanggang saan po puwedeng lumangoy?
+        answer_en: How far out can we swim?
+        extra_words:
+          - when
+          - boat
+          - deep
+      - type: match
+        pairs:
+          - tl: lifeguard
+            en: lifeguard
+          - tl: salbabida
+            en: life ring
+          - tl: tulong
+            en: help
+          - tl: umahon
+            en: to come out of the water
+      - type: translate
+        prompt_en: Excuse me, is it safe to swim here?
+        answer_tl: Kuya, ligtas po bang lumangoy dito?
+        extra_words:
+          - delikado
+          - mahal
+          - bukas
+      - audio: saan_po_ligtas_lumangoy
+        audio_text: Saan po ligtas lumangoy?
+        type: choice
+        prompt: You want to ask a lifeguard where it is safe. Say...
+        answer: Saan po ligtas lumangoy?
+        distractors:
+          - Saan po malalim?
+          - Ano po ang oras?
+          - Magkano po ang upa?
+      - type: translate
+        prompt_en: Thank you, we will stay near the shore.
+        answer_tl: Salamat po, sa may baybayin lang kami.
+        extra_words:
+          - malayo
+          - bukas
+          - dagat
+  - id: beach-safety-1-review-02
+    title: At the shore - Guided recall
+    xp: 10
+    exercises:
+      - audio: alon
+        audio_text: Alon.
+        type: choice
+        prompt: "'Alon' means..."
+        answer: Wave
+        distractors:
+          - Sand
+          - Boat
+          - Shell
+      - type: match
+        pairs:
+          - tl: dagat
+            en: sea
+          - tl: alon
+            en: wave
+          - tl: buhangin
+            en: sand
+          - tl: baybayin
+            en: shore
+      - type: translate
+        prompt_en: The water is cold.
+        answer_tl: Malamig ang tubig.
+        extra_words:
+          - mainit
+          - dagat
+          - buhangin
+      - audio: malalim
+        audio_text: Malalim.
+        type: choice
+        prompt: "'Malalim' means..."
+        answer: Deep
+        distractors:
+          - Shallow
+          - Salty
+          - Cold
+      - audio: malinaw_ang_tubig
+        type: listen
+        answer_tl: Malinaw ang tubig
+        extra_words:
+          - madilim
+          - alon
+      - type: fill_blank
+        sentence: Mainit ang ___ sa tanghali.
+        translation: The sand is hot at noon.
+        answer: buhangin
+        options:
+          - buhangin
+          - dagat
+          - alon
+      - type: translate
+        prompt_tl: Malakas ang alon ngayon.
+        answer_en: The waves are strong today.
+        extra_words:
+          - calm
+          - sand
+          - boat
+      - audio: lumangoy
+        audio_text: Lumangoy.
+        type: choice
+        prompt: "'Lumangoy' means..."
+        answer: To swim
+        distractors:
+          - To sail
+          - To dive for shells
+          - To walk on sand

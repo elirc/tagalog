@@ -1,0 +1,303 @@
+id: lang-and-din
+title: Lang and din
+section: mastery
+description: >-
+  Use lang to limit or soften, din and rin to add, and place both correctly in
+  a sentence.
+tip: >-
+  "Lang" (fuller form "lamang") narrows things down: "Isa lang" is only one,
+  while "Tanong lang" softens an interruption into just a question. "Din"
+  becomes "rin" after a vowel or w and y, the same rule daw and raw follow:
+  "Ako rin" but "Siya din". Watch what each one attaches to, since "Ako lang ang
+  pumunta" says only I went, while "Pumunta lang ako" says I only went, nothing
+  more.
+lessons:
+  - id: lang-and-din-1
+    title: Lang for limiting
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: Isa lang, en: Only one }
+          - { tl: Tingin lang, en: Just looking }
+          - { tl: Sandali lang, en: Just a moment }
+          - { tl: Ako lang, en: Only me }
+      - type: choice
+        prompt: "A vendor asks if you are buying. You are browsing. Say:"
+        answer: Tingin lang po muna.
+        distractors:
+          - "Bibili po ako ng lahat."
+          - "Ayoko po ng tindahan ninyo."
+          - "Wala po akong makita."
+        audio: tingin_lang_po_muna
+        audio_text: Tingin lang po muna.
+      - type: choice
+        prompt: "'Lamang' compared with 'lang' is..."
+        answer: The fuller form, more common in writing and formal speech
+        distractors: ["A different word entirely", "A question particle", "Rude"]
+      - type: fill_blank
+        sentence: "Dalawa ___ ang kailangan namin, hindi lima."
+        translation: "We only need two, not five."
+        answer: lang
+        options: ["lang", "din", "pa"]
+      - type: translate
+        prompt_en: I just want to ask something.
+        answer_tl: Gusto ko lang magtanong.
+        extra_words: ["ayaw", "sumagot", "bukas"]
+      - type: translate
+        prompt_tl: Sandali lang po, kukunin ko lang ang papeles sa loob.
+        answer_en: Just a moment, I will get the papers inside.
+        accept: ["One moment please", "I will fetch the documents inside"]
+        extra_words: ["outside", "refused", "tomorrow", "cooked"]
+        audio: sandali_lang_po_kukunin_ko_lang_ang_papeles
+      - type: listen
+        audio: tingin_lang_po_muna
+        answer_tl: Tingin lang po muna
+        extra_words: ["bibili", "salamat", "ako"]
+      - type: fill_blank
+        sentence: "Tanong ___ po, saan ang sakayan papuntang Cubao?"
+        translation: "Just a question, where is the ride to Cubao?"
+        answer: lang
+        options: ["lang", "rin", "nga"]
+  - id: lang-and-din-2
+    title: Where lang attaches
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Ako lang ang pumunta' means..."
+        answer: I was the only one who went
+        distractors: ["I only went", "I went and did other things", "Someone else went"]
+        audio: ako_lang_ang_pumunta
+        audio_text: Ako lang ang pumunta.
+      - type: match
+        pairs:
+          - { tl: Ako lang ang pumunta, en: Only I went }
+          - { tl: Pumunta lang ako, en: "I just went, nothing more" }
+          - { tl: Doon lang ako pumunta, en: That is the only place I went }
+          - { tl: Kahapon lang ako pumunta, en: I only went yesterday }
+      - type: fill_blank
+        sentence: "Sa palengke ___ ako pumunta, hindi sa mall."
+        translation: "The market is the only place I went, not the mall."
+        answer: lang
+        options: ["lang", "rin", "pa"]
+      - type: translate
+        prompt_en: Only she knows the password.
+        answer_tl: Siya lang ang nakakaalam ng password.
+        extra_words: ["kami", "hindi", "bukas"]
+        grading: { ng_nang: true }
+      - type: choice
+        prompt: "To say you merely looked and bought nothing, say:"
+        answer: Tumingin lang ako.
+        distractors:
+          - "Ako lang ang tumingin."
+          - "Tumingin ako doon lang."
+          - "Bumili lang ako."
+      - type: translate
+        prompt_tl: Dalawang beses lang ako nakapunta doon sa buong taon.
+        answer_en: I was only able to go there twice in the whole year.
+        accept: ["I only managed to visit there twice all year"]
+        extra_words: ["often", "refused", "tomorrow", "cooked"]
+        audio: dalawang_beses_lang_ako_nakapunta
+      - type: listen
+        audio: ako_lang_ang_pumunta
+        answer_tl: Ako lang ang pumunta
+        extra_words: ["siya", "hindi", "kami"]
+      - type: fill_blank
+        sentence: "Kahapon ___ dumating ang padala, hindi noong Lunes."
+        translation: "The package came only yesterday, not on Monday."
+        answer: lang
+        options: ["lang", "din", "nga"]
+  - id: lang-and-din-3
+    title: Din and rin
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "Which form follows a vowel?"
+        answer: rin
+        distractors: ["din", "din rin", "lin"]
+        audio: ako_rin
+        audio_text: Ako rin.
+        hint: "Ako rin, but siya din."
+      - type: match
+        pairs:
+          - { tl: Ako rin, en: Me too }
+          - { tl: Siya din, en: Him too }
+          - { tl: Ikaw din, en: You too }
+          - { tl: Kami rin, en: Us too }
+      - type: fill_blank
+        sentence: "Gusto ko ng kape. Ako ___."
+        translation: "I want coffee. Me too."
+        answer: rin
+        options: ["rin", "din", "lang"]
+        grading: { ng_nang: true }
+      - type: translate
+        prompt_en: He is coming too.
+        answer_tl: Sasama din siya.
+        extra_words: ["aalis", "hindi", "bukas"]
+      - type: choice
+        prompt: "Which sentence spells the particle correctly?"
+        answer: Masaya rin ako para sa iyo.
+        distractors:
+          - "Masaya din ako para sa iyo."
+          - "Masaya rinn ako para sa iyo."
+          - "Masaya lang din ako para sa iyo."
+        hint: "Masaya ends in a vowel."
+      - type: translate
+        prompt_tl: Pumunta rin sila sa handaan pero maaga silang umuwi.
+        answer_en: They went to the party too, but they left early.
+        accept: ["They also came to the party", "though they went home early"]
+        extra_words: ["refused", "late", "tomorrow", "cooked"]
+        audio: pumunta_rin_sila_sa_handaan
+      - type: listen
+        audio: ako_rin
+        answer_tl: Ako rin
+        extra_words: ["siya", "din", "hindi"]
+      - type: fill_blank
+        sentence: "Nagtatrabaho ___ siya tuwing Sabado."
+        translation: "He works on Saturdays as well."
+        answer: din
+        options: ["din", "rin", "lang"]
+  - id: lang-and-din-4
+    title: Lang and din together
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: Ito lang din, en: Just this one as well }
+          - { tl: Konti lang din, en: Only a little as well }
+          - { tl: Ganoon din, en: The same goes for that }
+          - { tl: Ganoon lang, en: That is all it is }
+      - type: choice
+        prompt: "'Konti lang din ang natira sa amin' means..."
+        answer: Only a little was left for us too
+        distractors: ["We got a lot", "We got nothing", "We gave it away"]
+        audio: konti_lang_din_ang_natira_sa_amin
+        audio_text: Konti lang din ang natira sa amin.
+      - type: fill_blank
+        sentence: "Pagod ako. Ako ___, kanina pa kami."
+        translation: "I am tired. Me too, we have been at it a while."
+        answer: rin
+        options: ["rin", "din", "lang"]
+      - type: translate
+        prompt_en: We are just neighbours as well.
+        answer_tl: Magkapitbahay lang din kami.
+        extra_words: ["magkaibigan", "hindi", "bukas"]
+      - type: choice
+        prompt: "Which order sounds natural?"
+        answer: Isa lang din ang natira.
+        distractors:
+          - "Isa din lang ang natira."
+          - "Din lang isa ang natira."
+          - "Natira isa lang din ang."
+        hint: Both orders exist, but lang before din is the common one.
+      - type: translate
+        prompt_tl: Ganoon din ang nangyari sa amin noong isang buwan.
+        answer_en: The same thing happened to us last month.
+        accept: ["That is exactly what happened to us a month ago"]
+        extra_words: ["different", "refused", "tomorrow", "cooked"]
+        audio: ganoon_din_ang_nangyari_sa_amin
+      - type: listen
+        audio: konti_lang_din_ang_natira
+        answer_tl: Konti lang din ang natira
+        extra_words: ["marami", "sa", "amin"]
+      - type: fill_blank
+        sentence: "Ganoon ___ talaga sa simula, mahirap."
+        translation: "That is really how it is at the start, difficult."
+        answer: lang
+        options: ["lang", "rin", "ba"]
+  - id: lang-and-din-5
+    title: Softening with lang
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Nagtatanong lang po ako' is used to..."
+        answer: Make an inquiry sound harmless
+        distractors: ["Complain loudly", "Give an order", "Refuse service"]
+        audio: nagtatanong_lang_po_ako
+        audio_text: Nagtatanong lang po ako.
+      - type: match
+        pairs:
+          - { tl: "Dumaan lang ako.", en: I just dropped by. }
+          - { tl: "Nagpapaalam lang po.", en: I am just letting you know. }
+          - { tl: "Sinasabi ko lang.", en: I am just saying. }
+          - { tl: "Nagtatanong lang.", en: Just asking. }
+      - type: fill_blank
+        sentence: "Dumaan ___ ako para ibigay ito, aalis na rin ako agad."
+        translation: "I just dropped by to give this, I am leaving right away."
+        answer: lang
+        options: ["lang", "din", "pa"]
+      - type: translate
+        prompt_en: I am just letting you know that I will be late.
+        answer_tl: Nagpapaalam lang po ako na mahuhuli ako.
+        extra_words: ["maaga", "hindi", "bukas"]
+      - type: choice
+        prompt: "Adding lang to a complaint like 'Ang init lang' makes it..."
+        answer: Sound like a light remark rather than an accusation
+        distractors: ["More formal", "A question", "A command"]
+      - type: translate
+        prompt_tl: Sinasabi ko lang po para malaman ninyo, hindi ako nagrereklamo.
+        answer_en: I am only saying it so you know, I am not complaining.
+        accept: ["I mention it just so you are aware", "not as a complaint"]
+        extra_words: ["angry", "refused", "tomorrow", "cooked"]
+        audio: sinasabi_ko_lang_po
+      - type: listen
+        audio: nagtatanong_lang_po_ako
+        answer_tl: Nagtatanong lang po ako
+        extra_words: ["dumaan", "salamat", "hindi"]
+      - type: fill_blank
+        sentence: "Sandali ___ po, tinatapos ko lang ito."
+        translation: "Just a moment please, I am only finishing this."
+        answer: lang
+        options: ["lang", "rin", "ba"]
+  - id: lang-and-din-6
+    title: Small talk practice
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "Someone says 'Salamat sa tulong.' Reply that returns the sentiment:"
+        answer: Salamat din sa iyo.
+        distractors:
+          - "Salamat lang."
+          - "Ayoko nga."
+          - "Wala akong ginawa kaya huwag ka nang magpasalamat."
+        audio: salamat_din_sa_iyo
+        audio_text: Salamat din sa iyo.
+      - type: match
+        pairs:
+          - { tl: "Ingat ka.", en: Take care. }
+          - { tl: "Ikaw din, ingat.", en: "You too, take care." }
+          - { tl: "Kita-kits.", en: See you around. }
+          - { tl: "Sige, mauna na ako.", en: "All right, I will go ahead." }
+      - type: translate
+        prompt_en: You take care too, see you next week.
+        answer_tl: Ingat ka rin, kita tayo sa susunod na linggo.
+        extra_words: ["salamat", "kahapon", "hindi"]
+      - type: fill_blank
+        sentence: "Mauna na ako, mag-usap ___ lang tayo bukas."
+        translation: "I will go ahead, let us just talk tomorrow."
+        answer: na
+        options: ["na", "pa", "ba"]
+        grading: { hyphens: true }
+      - type: translate
+        prompt_tl: Uuwi na rin ako, sabay na lang tayo hanggang sa kanto.
+        answer_en: I am heading home too, let us walk together as far as the corner.
+        accept: ["I am going home as well", "we can go together up to the corner"]
+        extra_words: ["stayed", "refused", "tomorrow", "cooked"]
+        audio: uuwi_na_rin_ako
+      - type: choice
+        prompt: "Which reply both agrees and limits?"
+        answer: Oo, pero isang oras lang ako.
+        distractors:
+          - "Oo, buong araw ako."
+          - "Hindi ako pupunta."
+          - "Ikaw ang bahala."
+      - type: listen
+        audio: salamat_din_sa_iyo
+        answer_tl: Salamat din sa iyo
+        extra_words: ["ingat", "rin", "ako"]
+      - type: fill_blank
+        sentence: "Isang tasa ___ po ng kape, salamat."
+        translation: "Just one cup of coffee, thank you."
+        answer: lang
+        options: ["lang", "din", "pa"]
+        grading: { ng_nang: true }

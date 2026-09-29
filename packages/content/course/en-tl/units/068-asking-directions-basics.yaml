@@ -1,0 +1,259 @@
+id: asking-directions-basics
+title: Asking for directions
+section: foundations
+description: Ask where a place is, how to get there, and how long it takes.
+tip: >-
+  Two questions cover most of it: "Nasaan po ang ___?" asks where something is,
+  and "Paano po pumunta sa ___?" asks how to get there. Add "po" to both when
+  you are speaking to a stranger. A common answer starts with "Diretso lang po"
+  = Just go straight.
+lessons:
+  - id: asking-directions-basics-1
+    title: Where is it
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: Nasaan po?, en: Where is it? }
+          - { tl: dito, en: here }
+          - { tl: doon, en: over there }
+          - { tl: diyan, en: there near you }
+      - type: choice
+        prompt: "'Nasaan po ang banyo?' means..."
+        answer: Where is the restroom?
+        distractors: [Is the restroom free?, Whose restroom is this?, When does the restroom open?]
+        audio: nasaan_po_ang_banyo
+        audio_text: Nasaan po ang banyo?
+      - type: choice
+        prompt: "Which word means 'over there', away from both of us?"
+        answer: doon
+        distractors: [dito, diyan, dine]
+        audio: doon
+        audio_text: Doon.
+      - type: translate
+        prompt_tl: Nasaan po ang palengke?
+        answer_en: Where is the market?
+        extra_words: [when, how, church]
+      - type: fill_blank
+        sentence: "___ po ang bangko?"
+        translation: "Where is the bank?"
+        answer: Nasaan
+        options: [Nasaan, Magkano, Kailan]
+      - type: listen
+        audio: nasaan_po_ang_simbahan
+        answer_tl: Nasaan po ang simbahan
+        extra_words: [palengke, magkano]
+      - type: choice
+        prompt: "Someone points and says 'Nandoon po.' They mean..."
+        answer: It is over there
+        distractors: [It is right here, It is closed, It is far away]
+      - type: translate
+        prompt_en: The store is here.
+        answer_tl: Nandito ang tindahan.
+        extra_words: [doon, malayo, bangko]
+  - id: asking-directions-basics-2
+    title: How do I get there
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: Paano pumunta?, en: How do I get there? }
+          - { tl: Ano ang sasakyan?, en: What ride do I take? }
+          - { tl: papunta, en: going to }
+          - { tl: galing, en: coming from }
+      - type: choice
+        prompt: "'Paano po pumunta sa ospital?' asks..."
+        answer: How do I get to the hospital?
+        distractors: [Where is the hospital?, When does the hospital open?, Who works at the hospital?]
+        audio: paano_po_pumunta_sa_ospital
+        audio_text: Paano po pumunta sa ospital?
+      - type: translate
+        prompt_en: How do I get to the terminal?
+        answer_tl: Paano po pumunta sa terminal?
+        extra_words: [nasaan, magkano, bahay]
+      - type: translate
+        prompt_tl: Sumakay po kayo ng dyip papuntang Cubao.
+        answer_en: Take a jeepney going to Cubao.
+        extra_words: [walk, from, taxi]
+      - type: fill_blank
+        sentence: "___ po kayo ng traysikel, malapit lang."
+        translation: "Take a tricycle, it is just nearby."
+        answer: Sumakay
+        options: [Sumakay, Bumaba, Naglakad]
+      - type: choice
+        prompt: "'Papuntang Maynila' means..."
+        answer: Going to Manila
+        distractors: [Coming from Manila, Near Manila, Around Manila]
+      - type: listen
+        audio: paano_po_ako_makakarating_doon
+        answer_tl: Paano po ako makakarating doon
+        extra_words: [magkano, kailan]
+      - type: choice
+        prompt: "Which asks what ride to take?"
+        answer: Ano po ang sasakyan ko?
+        distractors: [Nasaan po ang sasakyan ko?, Magkano po ang sasakyan?, Kailan po ang sasakyan?]
+  - id: asking-directions-basics-3
+    title: Near and far
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: malapit, en: near }
+          - { tl: malayo, en: far }
+          - { tl: katabi, en: right beside }
+          - { tl: sa dulo, en: at the end }
+      - type: choice
+        prompt: "'Malapit lang po' means..."
+        answer: It is just nearby
+        distractors: [It is quite far, It is closed now, It is straight ahead]
+        audio: malapit_lang_po
+        audio_text: Malapit lang po.
+      - type: translate
+        prompt_tl: Malayo pa po iyon.
+        answer_en: That is still far.
+        extra_words: [near, here, closed]
+      - type: translate
+        prompt_en: The pharmacy is right beside the hospital.
+        answer_tl: Katabi ng ospital ang botika.
+        extra_words: [malayo, simbahan, bangko]
+      - type: fill_blank
+        sentence: "Nasa ___ po ng kalye ang paaralan."
+        translation: "The school is at the end of the street."
+        answer: dulo
+        options: [dulo, tabi, harap, likod]
+      - type: choice
+        prompt: "How do you ask 'Is it far from here?'"
+        answer: Malayo po ba dito?
+        distractors: [Malapit po ba kayo?, Nasaan po dito?, Saan po galing?]
+      - type: listen
+        audio: malapit_lang_sa_kanto
+        answer_tl: Malapit lang sa kanto
+        extra_words: [malayo, tulay]
+      - type: choice
+        prompt: "'Lakarin mo na lang' means..."
+        answer: Just walk it
+        distractors: [Just ride it, Just wait there, Just ask again]
+  - id: asking-directions-basics-4
+    title: How long
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: Ilang minuto?, en: How many minutes? }
+          - { tl: mga sampung minuto, en: about ten minutes }
+          - { tl: Gaano katagal?, en: How long? }
+          - { tl: sandali lang, en: just a moment }
+      - type: choice
+        prompt: "'Mga sampung minuto' means..."
+        answer: About ten minutes
+        distractors: [Exactly ten minutes, Ten hours, Ten kilometers]
+        audio: mga_sampung_minuto
+        audio_text: Mga sampung minuto.
+      - type: translate
+        prompt_en: How many minutes from here?
+        answer_tl: Ilang minuto po mula dito?
+        extra_words: [oras, malayo, doon]
+      - type: translate
+        prompt_tl: Mga limang minutong lakad lang po.
+        answer_en: It is only about a five minute walk.
+        extra_words: [ride, hour, far]
+      - type: fill_blank
+        sentence: "___ katagal po ang biyahe papuntang Tagaytay?"
+        translation: "How long is the trip to Tagaytay?"
+        answer: Gaano
+        options: [Gaano, Ilan, Saan, Kailan]
+      - type: choice
+        prompt: "Which word softens a number to 'about'?"
+        answer: mga
+        distractors: [na, po, lang]
+        hint: '"mga" also marks plurals.'
+      - type: listen
+        audio: mga_dalawang_oras_po
+        answer_tl: Mga dalawang oras po
+        extra_words: [minuto, isa]
+      - type: choice
+        prompt: "'Sandali lang po' means..."
+        answer: "Just a moment, please"
+        distractors: ["Go straight ahead", "Turn left here", "Wait for me there"]
+  - id: asking-directions-basics-5
+    title: Understanding the answer
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: Diretso lang po., en: Just go straight. }
+          - { tl: Nasa kaliwa po., en: It is on the left. }
+          - { tl: Nasa kanan po., en: It is on the right. }
+          - { tl: Makikita ninyo po., en: You will see it. }
+      - type: choice
+        prompt: "'Diretso lang po, nasa kanan' means..."
+        answer: "Go straight, it is on the right"
+        distractors: ["Turn right, then go straight", "Go straight, it is on the left", "Turn around and go back"]
+      - type: translate
+        prompt_tl: Makikita ninyo po ang simbahan sa kanan.
+        answer_en: You will see the church on the right.
+        extra_words: [left, behind, market]
+      - type: translate
+        prompt_en: Go straight, then ask again.
+        answer_tl: Diretso lang po, tapos magtanong ulit.
+        extra_words: [kaliwa, bumaba, malayo]
+      - type: fill_blank
+        sentence: "Nasa ___ po ng kalye ang botika."
+        translation: "The pharmacy is on the left side of the street."
+        answer: kaliwa
+        options: [kaliwa, kanan, harap, dulo]
+      - type: choice
+        prompt: "If you did not understand, you say..."
+        answer: Pakiulit po
+        distractors: [Paalam po, Salamat po, Tuloy po kayo]
+        audio: pakiulit_po
+        audio_text: Pakiulit po.
+      - type: listen
+        audio: diretso_lang_po_kayo
+        answer_tl: Diretso lang po kayo
+        extra_words: [kaliwa, kanan]
+      - type: choice
+        prompt: "'Hindi ko po alam' means..."
+        answer: I do not know
+        distractors: [I am not from here, I cannot help you, I did not hear you]
+  - id: asking-directions-basics-6
+    title: On the street
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "The politest way to stop a stranger to ask is..."
+        answer: "Excuse me po, magtatanong lang sana ako"
+        distractors: ["Uy, saan ba doon? Sabihin mo nga", "Ikaw, tanong lang, saan ito?", "Ano ba iyan, hindi mo alam?"]
+        audio: excuse_me_po_magtatanong_lang
+        audio_text: Excuse me po, magtatanong lang sana ako.
+      - type: match
+        pairs:
+          - { tl: "Magtatanong lang po sana.", en: "May I just ask something." }
+          - { tl: "Taga-rito po ba kayo?", en: "Are you from around here?" }
+          - { tl: "Salamat po sa tulong.", en: "Thank you for the help." }
+          - { tl: "Pasensya na po.", en: "Sorry to bother you." }
+      - type: translate
+        prompt_en: Excuse me, where is the bus terminal?
+        answer_tl: Pasensya na po, nasaan ang terminal ng bus?
+        extra_words: [magkano, malapit, dyip]
+      - type: translate
+        prompt_tl: Hindi po ako taga-rito.
+        answer_en: I am not from around here.
+        extra_words: [near, know, stranger]
+      - type: fill_blank
+        sentence: "___ po sa tulong ninyo."
+        translation: "Thank you for your help."
+        answer: Salamat
+        options: [Salamat, Paalam, Pasensya, Kumusta]
+      - type: choice
+        prompt: "Someone answers 'Hindi po ako taga-rito.' You should..."
+        answer: Thank them and ask someone else
+        distractors: [Repeat the question louder, Follow them, Wait for them to return]
+      - type: listen
+        audio: salamat_po_sa_tulong_ninyo
+        answer_tl: Salamat po sa tulong ninyo
+        extra_words: [pasensya, paalam]
+      - type: translate
+        prompt_en: Please help me find this address.
+        answer_tl: Pakitulungan po ninyo akong hanapin ang address na ito.
+        extra_words: [bangko, malayo, bukas]

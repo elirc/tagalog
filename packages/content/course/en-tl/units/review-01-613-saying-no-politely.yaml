@@ -1,0 +1,457 @@
+# Generated from 613-saying-no-politely.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: saying-no-politely-review-01
+title: Saying no politely - Review 1
+section: fluency
+description: "Review saying no politely. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: saying-no-politely-1-review-01
+    title: Sayang, may lakad ako - Recognition
+    xp: 10
+    exercises:
+      - audio: sayang_may_lakad_na_ako_sa_sabado
+        audio_text: Sayang, may lakad na ako sa Sabado — sa susunod na lang, ha?
+        hint: '"Sayang" signals that you would have wanted to come.'
+        type: choice
+        prompt: Which declines an invitation warmly?
+        answer: Sayang, may lakad na ako sa Sabado — sa susunod na lang, ha?
+        distractors:
+          - Hindi ako pupunta.
+          - Ayoko.
+          - Bakit ako sasama?
+      - audio: salamat_sa_alok_kaso_may_pinuntahan_na_ako
+        type: translate
+        prompt_tl: Salamat sa alok, kaso may pinuntahan na akong iba nang araw ding iyon.
+        answer_en: Thanks for the offer, but I'd already committed to something else that day.
+        accept:
+          - Thank you for the invitation, but I already had something else that day
+        extra_words:
+          - nothing
+          - louder
+          - cheaper
+      - type: fill_blank
+        sentence: ___, hindi ako makakasama sa Linggo.
+        translation: What a shame, I can't come on Sunday.
+        answer: Sayang
+        options:
+          - Sayang
+          - Salamat
+          - Sandali
+      - type: translate
+        prompt_en: Next time for sure, I really want to join.
+        answer_tl: Sa susunod talaga, gustong-gusto kong sumama.
+        extra_words:
+          - ayaw
+          - bukas
+          - malayo
+      - audio: sayang_may_lakad_na_ako
+        type: listen
+        answer_tl: Sayang, may lakad na ako
+        accept:
+          - Sayang may lakad na ako
+        extra_words:
+          - susunod
+          - salamat
+      - audio: may_lakad_na_ako
+        audio_text: May lakad na ako.
+        type: choice
+        prompt: Why decline with 'may lakad na ako' rather than 'ayoko'?
+        answer: it points at the schedule instead of rejecting the person
+        distractors:
+          - it is more formal
+          - it is a stronger refusal
+          - it asks for a different date
+      - audio: salamat_sa_alok_pero_hindi_ako_makakapunta
+        type: fill_blank
+        sentence: Salamat sa ___, pero hindi ako makakapunta ngayon.
+        translation: Thanks for the invitation, but I can't come this time.
+        answer: alok
+        options:
+          - alok
+          - galit
+          - pera
+      - type: match
+        pairs:
+          - tl: sayang
+            en: what a shame
+          - tl: may lakad na ako
+            en: I already have plans
+          - tl: sa susunod na lang
+            en: next time then
+          - tl: salamat sa alok
+            en: thanks for the offer
+  - id: saying-no-politely-2-review-01
+    title: Hindi ko kaya sa ngayon - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: My week is full, but try asking Ana — she handled this last month.
+        answer_tl: Puno ang linggo ko, pero subukan mo kay Ana — siya ang humawak nito noong isang buwan.
+        extra_words:
+          - walang
+          - bukas
+          - malayo
+      - type: fill_blank
+        sentence: Hindi ko po ___ sa ngayon, pero sa susunod pwede.
+        translation: I can't manage it right now, but next time I can.
+        answer: kaya
+        options:
+          - kaya
+          - gusto
+          - alam
+      - audio: sana_maintindihan_mo_ayaw_kong_mangako
+        type: translate
+        prompt_tl: Sana maintindihan mo, ayaw kong mangako ng hindi ko matutupad.
+        answer_en: I hope you understand, I don't want to promise something I can't keep.
+        accept:
+          - I hope you'll understand, I'd rather not promise what I can't deliver
+        extra_words:
+          - never
+          - cheaper
+          - angrily
+      - audio: puno_ang_linggo_ko_pasensiya_na
+        type: listen
+        answer_tl: Puno ang linggo ko, pasensiya na
+        accept:
+          - Puno ang linggo ko pasensiya na
+        extra_words:
+          - kaya
+          - subukan
+      - audio: mas_mabuting_maaga_ang_hindi
+        audio_text: Mas mabuting maaga ang hindi.
+        type: choice
+        prompt: Why is a clear no sometimes kinder than a vague yes?
+        answer: it lets the other person find help in time
+        distractors:
+          - it ends the friendship faster
+          - it sounds more formal
+          - it avoids an explanation
+      - audio: sana_maintindihan_mo_hindi_ito_personal
+        type: fill_blank
+        sentence: Sana ___ mo, hindi ito personal.
+        translation: I hope you understand, this isn't personal.
+        answer: maintindihan
+        options:
+          - maintindihan
+          - makalimutan
+          - marinig
+      - audio: pasensiya_na_hindi_ko_kaya_sa_ngayon
+        audio_text: Pasensiya na, hindi ko kaya sa ngayon — puno ang linggo ko, pero itanong mo kay Ana.
+        hint: Offering an alternative person keeps the no from being a dead end.
+        type: choice
+        prompt: A colleague asks for help you genuinely can't give. Which reply is honest and kind?
+        answer: Pasensiya na, hindi ko kaya sa ngayon — puno ang linggo ko, pero itanong mo kay Ana.
+        distractors:
+          - Hindi, busy ako.
+          - Bakit ako lagi ang tinatanong mo?
+          - Sige, kahit hindi ko kaya.
+      - type: match
+        pairs:
+          - tl: hindi ko kaya sa ngayon
+            en: I can't manage it right now
+          - tl: puno ang linggo ko
+            en: my week is full
+          - tl: subukan mo kay
+            en: try asking
+          - tl: sana maintindihan mo
+            en: I hope you understand
+  - id: saying-no-politely-3-review-01
+    title: Pautang at pabor - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Kung ___ ko lang sana, ibibigay ko agad.
+        translation: If only I could, I'd give it right away.
+        answer: kaya
+        options:
+          - kaya
+          - ayaw
+          - alam
+      - type: translate
+        prompt_en: I don't have any to spare either, money has been tight this month.
+        answer_tl: Wala rin akong pang-ekstra, mahigpit ang pera ngayong buwan.
+        extra_words:
+          - marami
+          - bukas
+          - malayo
+      - audio: wala_rin_akong_pang_ekstra_ngayon
+        type: listen
+        answer_tl: Wala rin akong pang-ekstra ngayon
+        accept:
+          - Wala rin akong pang ekstra ngayon
+        extra_words:
+          - maipapahiram
+          - mahigpit
+        grading:
+          hyphens: true
+      - audio: kung_kaya_ko_lang_sana
+        audio_text: Kung kaya ko lang sana.
+        type: choice
+        prompt: "'Kung kaya ko lang sana' communicates that..."
+        answer: the willingness is there but the means aren't
+        distractors:
+          - the speaker refuses on principle
+          - the speaker will decide later
+          - the speaker is offended
+      - audio: may_maitutulong_ako_kahit_hindi_sa_pera
+        type: fill_blank
+        sentence: May ___ ako sa iba kahit hindi sa pera.
+        translation: I can help in another way even if not with money.
+        answer: maitutulong
+        options:
+          - maitutulong
+          - maibibigay
+          - maiiwasan
+      - type: match
+        pairs:
+          - tl: manghihiram sana ako
+            en: I was hoping to borrow
+          - tl: wala rin akong pang-ekstra
+            en: I don't have any to spare either
+          - tl: kung kaya ko lang sana
+            en: if only I could
+          - tl: may maitutulong ako sa iba
+            en: I can help in another way
+      - audio: kung_kaya_ko_lang_sana_kaso_wala_rin_ako
+        audio_text: Kung kaya ko lang sana, kaso wala rin akong pang-ekstra ngayong buwan.
+        type: choice
+        prompt: A friend asks to borrow money you don't have. Which reply is best?
+        answer: Kung kaya ko lang sana, kaso wala rin akong pang-ekstra ngayong buwan.
+        distractors:
+          - Wala akong pera, tigilan mo ako.
+          - Lagi ka na lang nanghihiram.
+          - Sige, hahanap ako kahit wala ako.
+      - audio: wala_akong_maipapahiram_ngayon
+        type: translate
+        prompt_tl: Wala akong maipapahiram ngayon, pero pwede kitang samahan sa hanapan ng ibang paraan.
+        answer_en: I have nothing to lend right now, but I can help you look for another way.
+        accept:
+          - I can't lend anything at the moment, but I'll help you find another option
+        extra_words:
+          - plenty
+          - refuse
+          - tomorrow
+  - id: saying-no-politely-4-review-01
+    title: Hindi na lang muna - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Maybe another day, my schedule is a mess this week.
+        answer_tl: Baka sa ibang araw na lang, magulo ang schedule ko ngayong linggo.
+        extra_words:
+          - maayos
+          - bukas
+          - malayo
+      - audio: hindi_na_lang_muna_ako
+        type: listen
+        answer_tl: Hindi na lang muna ako
+        extra_words:
+          - handa
+          - ibang
+      - audio: muna_at_talaga
+        audio_text: muna at talaga
+        type: choice
+        prompt: How is 'hindi na lang muna' different from 'hindi na talaga'?
+        answer: muna means for now; talaga closes it for good
+        distractors:
+          - they mean exactly the same
+          - muna is the ruder of the two
+          - talaga marks a question
+      - audio: sabihan_mo_ulit_ako_kapag_inilipat_ang_petsa
+        type: fill_blank
+        sentence: ___ mo ulit ako kapag inilipat ninyo ang petsa.
+        translation: Let me know again if you move the date.
+        answer: Sabihan
+        options:
+          - Sabihan
+          - Kalimutan
+          - Iwasan
+      - audio: hindi_na_lang_muna_pero_sabihan_mo_ulit_ako
+        audio_text: Hindi na lang muna, pero sabihan mo ulit ako sa susunod.
+        type: choice
+        prompt: Which phrase leaves the door open without committing?
+        answer: Hindi na lang muna, pero sabihan mo ulit ako sa susunod.
+        distractors:
+          - Hindi na talaga, huwag mo na akong tawagan.
+          - Oo, sige, sasama ako.
+          - Bahala ka.
+      - type: match
+        pairs:
+          - tl: hindi na lang muna
+            en: I'll pass for now
+          - tl: baka sa ibang araw
+            en: maybe another day
+          - tl: sabihan mo ulit ako
+            en: let me know again
+          - tl: hindi pa ako handa
+            en: I'm not ready yet
+      - audio: hindi_pa_ako_handa_sa_ganoong_kalaking_desisyon
+        type: translate
+        prompt_tl: Hindi pa ako handa sa ganoong kalaking desisyon, bigyan mo muna ako ng panahon.
+        answer_en: I'm not ready for a decision that big, give me some time first.
+        accept:
+          - I'm not prepared for such a big decision, let me have some time
+        extra_words:
+          - immediately
+          - cheaper
+          - louder
+      - type: fill_blank
+        sentence: ___ na lang muna ako, medyo pagod pa ako ngayon.
+        translation: I'll pass for now, I'm still a bit tired.
+        answer: Hindi
+        options:
+          - Hindi
+          - Sige
+          - Tara
+  - id: saying-no-politely-5-review-01
+    title: Pagtanggi sa nakatatanda - Recognition
+    xp: 10
+    exercises:
+      - audio: pasensiya_na_po_may_pasok_po_ako
+        type: listen
+        answer_tl: Pasensiya na po, may pasok po ako
+        accept:
+          - Pasensiya na po may pasok po ako
+        extra_words:
+          - pag-alala
+          - makakatanggi
+        grading:
+          hyphens: true
+      - audio: salamat_po_sa_pag_alala
+        audio_text: Salamat po sa pag-alala.
+        type: choice
+        prompt: Why add 'salamat po sa pag-alala' when declining an elder?
+        answer: it honors the invitation even as you turn it down
+        distractors:
+          - it accepts the invitation after all
+          - it asks for a different date
+          - it apologizes for a past mistake
+      - audio: may_pinagkakaabalahan_po_ako_nang_araw_na_iyon
+        type: fill_blank
+        sentence: May ___ po ako nang araw na iyon, kaya hindi po ako makakasama.
+        translation: I have something to attend to that day, so I can't come along.
+        answer: pinagkakaabalahan
+        options:
+          - pinagkakaabalahan
+          - pinapangarap
+          - pinagbabawal
+      - type: match
+        pairs:
+          - tl: pasensiya na po
+            en: I'm sorry
+          - tl: hindi po ako makakatanggi kung kaya ko lang
+            en: I wouldn't refuse if I could
+          - tl: may pinagkakaabalahan po ako
+            en: I have something I must attend to
+          - tl: salamat po sa pag-alala
+            en: thank you for thinking of me
+      - audio: pasensiya_na_po_tita_may_pinagkakaabalahan_po_ako
+        audio_text: Pasensiya na po, Tita, may pinagkakaabalahan po ako sa Sabado — salamat po sa pag-alala.
+        type: choice
+        prompt: Declining an aunt's invitation. Which is the most respectful?
+        answer: Pasensiya na po, Tita, may pinagkakaabalahan po ako sa Sabado — salamat po sa pag-alala.
+        distractors:
+          - Hindi po ako pupunta.
+          - Ayoko po.
+          - Bakit po ba ako ang inaanyayahan?
+      - audio: hindi_po_ako_makakatanggi_kung_kaya_ko_lang
+        type: translate
+        prompt_tl: Hindi po ako makakatanggi kung kaya ko lang, pero may pasok po ako nang araw na iyon.
+        answer_en: I wouldn't refuse if I could help it, but I have work that day.
+        accept:
+          - I would never say no if I could avoid it, but I have work that day
+        extra_words:
+          - nothing
+          - louder
+          - cheaper
+      - type: fill_blank
+        sentence: Salamat po sa ___, susunod po ako sa isa pang okasyon.
+        translation: Thank you for thinking of me, I'll come to another occasion.
+        answer: pag-alala
+        options:
+          - pag-alala
+          - pagkain
+          - pagtulog
+        grading:
+          hyphens: true
+      - type: translate
+        prompt_en: I'm sorry, I have something I must attend to that morning.
+        answer_tl: Pasensiya na po, may pinagkakaabalahan po ako nang umagang iyon.
+        extra_words:
+          - wala
+          - gabi
+          - bukas
+  - id: saying-no-politely-6-review-01
+    title: Paulit-ulit na paanyaya - Recognition
+    xp: 10
+    exercises:
+      - audio: sana_igalang_ninyo
+        audio_text: Sana igalang ninyo.
+        type: choice
+        prompt: "'Sana igalang ninyo' asks the other person to..."
+        answer: accept the decision without pressing further
+        distractors:
+          - change the decision
+          - apologize immediately
+          - repeat the request tomorrow
+      - audio: hindi_po_ako_magbabago_ng_isip
+        type: fill_blank
+        sentence: Hindi po ako ___ ng isip, kahit ilang beses pa itanong.
+        translation: I won't change my mind, no matter how many times it's asked.
+        answer: magbabago
+        options:
+          - magbabago
+          - matutulog
+          - magsasalita
+      - audio: pasensiya_na_talaga_pero_final_na_po_ito
+        audio_text: Pasensiya na talaga, pero hindi na po ako makakapayag — final na po ito.
+        type: choice
+        prompt: Someone won't take your no. Which reply is firm but still respectful?
+        answer: Pasensiya na talaga, pero hindi na po ako makakapayag — final na po ito.
+        distractors:
+          - Sige na nga, kahit ayoko.
+          - Tigilan mo na ako.
+          - Baka pwede pa naman.
+      - type: match
+        pairs:
+          - tl: final na po ito
+            en: this is final
+          - tl: paulit-ulit na po tayo
+            en: we're going in circles
+          - tl: hindi ako magbabago ng isip
+            en: I won't change my mind
+          - tl: sana igalang ninyo
+            en: I hope you'll respect it
+      - audio: paulit_ulit_na_po_tayo
+        type: translate
+        prompt_tl: Paulit-ulit na po tayo, at hindi ako magbabago ng isip sa usaping ito.
+        answer_en: We're going in circles, and I won't change my mind on this matter.
+        accept:
+          - We keep repeating ourselves, and I'm not changing my mind about this
+        extra_words:
+          - maybe
+          - cheaper
+          - tomorrow
+      - type: fill_blank
+        sentence: ___ na po ito, hindi na po ako sasagot ulit.
+        translation: This is final, I won't answer again.
+        answer: Final
+        options:
+          - Final
+          - Simula
+          - Bukas
+      - type: translate
+        prompt_en: I hope you'll respect my decision, even if you disagree.
+        answer_tl: Sana igalang ninyo ang desisyon ko, kahit hindi kayo sang-ayon.
+        extra_words:
+          - kalimutan
+          - malayo
+          - bukas
+      - audio: hindi_ako_magbabago_ng_isip
+        type: listen
+        answer_tl: Hindi ako magbabago ng isip
+        extra_words:
+          - final
+          - igalang

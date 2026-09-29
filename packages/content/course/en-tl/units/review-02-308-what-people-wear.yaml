@@ -1,0 +1,418 @@
+# Generated from 308-what-people-wear.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: what-people-wear-review-02
+title: What people are wearing - Review 2
+section: people-and-work
+description: "Review what people are wearing. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: what-people-wear-2-review-02
+    title: Colors and fit - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: This shirt doesn't fit me.
+        answer_tl: Hindi kasya sa akin ang damit na ito.
+        extra_words:
+          - maluwag
+          - bago
+          - siya
+      - audio: masikip_ang_pantalon_ko
+        audio_text: Masikip ang pantalon ko.
+        type: choice
+        prompt: "'Masikip ang pantalon ko' means..."
+        answer: My pants are tight
+        distractors:
+          - My pants are loose
+          - My pants are new
+          - My pants are dirty
+      - type: match
+        pairs:
+          - tl: masikip
+            en: tight
+          - tl: maluwag
+            en: loose
+          - tl: sukat
+            en: size
+          - tl: kasya
+            en: fits
+      - type: translate
+        prompt_en: I like the blue one.
+        answer_tl: Gusto ko iyong asul.
+        extra_words:
+          - pula
+          - ayaw
+          - sila
+      - audio: pwede_ko_bang_isukat
+        audio_text: Pwede ko bang isukat?
+        type: choice
+        prompt: In a store, how do you ask to try something on?
+        answer: Pwede ko bang isukat?
+        distractors:
+          - Pwede ko bang kainin?
+          - Pwede ko bang tawagan?
+          - Pwede ko bang itapon?
+      - audio: may_mas_malaki_ba_kayo
+        type: listen
+        answer_tl: May mas malaki ba kayo
+        extra_words:
+          - maliit
+          - wala
+      - type: translate
+        prompt_tl: Medyo maluwag pero okay lang.
+        answer_en: It's a bit loose but it's fine.
+        extra_words:
+          - tight
+          - expensive
+          - never
+      - type: fill_blank
+        sentence: Ano ang ___ mo ng sapatos?
+        translation: What is your shoe size?
+        answer: sukat
+        options:
+          - sukat
+          - kulay
+          - presyo
+  - id: what-people-wear-3-review-02
+    title: Dressing for the weather - Guided recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Mainit ngayon kaya nakashorts ___.
+        translation: It's hot today so I'm in shorts.
+        answer: ako
+        options:
+          - ako
+          - siya
+          - kami
+      - type: translate
+        prompt_tl: Malamig, magsuot ka ng jacket.
+        answer_en: It's cold, put on a jacket.
+        extra_words:
+          - hot
+          - umbrella
+          - tomorrow
+      - audio: magdala_ka_ng_payong
+        audio_text: Magdala ka ng payong.
+        type: choice
+        prompt: "'Magdala ka ng payong' means..."
+        answer: Bring an umbrella
+        distractors:
+          - Buy an umbrella
+          - Open the umbrella
+          - Leave the umbrella
+      - type: match
+        pairs:
+          - tl: jacket
+            en: jacket
+          - tl: payong
+            en: umbrella
+          - tl: kapote
+            en: raincoat
+          - tl: sumbrero
+            en: hat
+      - type: translate
+        prompt_tl: Nakakapote siya dahil umuulan.
+        answer_en: He has a raincoat on because it's raining.
+        extra_words:
+          - sunny
+          - hat
+          - yesterday
+      - hint: '"Basa" here is wet, with stress on the first syllable.'
+        type: choice
+        prompt: "'Basa ang damit ko' means..."
+        answer: My clothes are wet
+        distractors:
+          - My clothes are dry
+          - My clothes are torn
+          - I read the label
+      - audio: basa_ang_damit_ko
+        type: listen
+        answer_tl: Basa ang damit ko
+        extra_words:
+          - tuyo
+          - sapatos
+      - type: translate
+        prompt_en: Wear a hat, the sun is strong.
+        answer_tl: Magsumbrero ka, matindi ang araw.
+        extra_words:
+          - payong
+          - ulan
+          - malamig
+  - id: what-people-wear-4-review-02
+    title: Office and formal - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Kailangan ba ng kurbata?
+        answer_en: Is a necktie required?
+        accept:
+          - Do we need a necktie?
+        extra_words:
+          - shoes
+          - tomorrow
+          - expensive
+      - type: fill_blank
+        sentence: Nakabarong ang ___ sa kasal.
+        translation: The groom is in a barong at the wedding.
+        answer: lalaking ikakasal
+        options:
+          - lalaking ikakasal
+          - bata
+          - guro
+      - type: translate
+        prompt_en: We wear a uniform at work.
+        answer_tl: Nakauniporme kami sa trabaho.
+        extra_words:
+          - bahay
+          - damit
+          - siya
+      - audio: barong
+        audio_text: Barong.
+        type: choice
+        prompt: "'Barong' is worn..."
+        answer: For formal Filipino occasions
+        distractors:
+          - Only at the beach
+          - Only for sports
+          - Only by children
+      - type: match
+        pairs:
+          - tl: barong
+            en: barong
+          - tl: kurbata
+            en: necktie
+          - tl: uniporme
+            en: uniform
+          - tl: bestida
+            en: dress
+      - type: translate
+        prompt_en: I don't have formal clothes.
+        answer_tl: Wala akong pormal na damit.
+        extra_words:
+          - may
+          - bago
+          - kanila
+      - audio: pormal_kaya_magbarong_ka
+        audio_text: Pormal, kaya magbarong ka.
+        type: choice
+        prompt: Someone asks 'Ano ang dress code?' A useful reply is...
+        answer: Pormal, kaya magbarong ka
+        distractors:
+          - Alas-diyes ng gabi
+          - Sa bahay namin
+          - Wala akong gutom
+      - audio: smart_casual_lang_ang_dress_code
+        type: listen
+        answer_tl: Smart casual lang ang dress code
+        extra_words:
+          - pormal
+          - hindi
+  - id: what-people-wear-5-review-02
+    title: Compliments and comments - Guided recall
+    xp: 10
+    exercises:
+      - audio: bagong_bili_ko_lang
+        type: listen
+        answer_tl: Bagong bili ko lang
+        extra_words:
+          - luma
+          - siya
+      - type: translate
+        prompt_en: Where did you buy that?
+        answer_tl: Saan mo binili iyan?
+        extra_words:
+          - kailan
+          - ginawa
+          - ako
+      - type: fill_blank
+        sentence: Salamat, ___ ko lang ito.
+        translation: Thanks, this is just old.
+        answer: luma
+        options:
+          - luma
+          - bago
+          - mahal
+      - type: translate
+        prompt_tl: Bagay sa iyo ang kulay na iyan.
+        answer_en: That color suits you.
+        extra_words:
+          - wrong
+          - buy
+          - yesterday
+      - type: match
+        pairs:
+          - tl: bagay
+            en: suits you
+          - tl: bago
+            en: new
+          - tl: luma
+            en: old
+          - tl: mamahalin
+            en: expensive
+      - audio: ang_ganda_ng_suot_mo
+        audio_text: Ang ganda ng suot mo.
+        type: choice
+        prompt: How do you compliment someone's outfit?
+        answer: Ang ganda ng suot mo
+        distractors:
+          - Ang init ng ulo mo
+          - Ang tagal mo
+          - Ang layo ng bahay mo
+      - type: translate
+        prompt_tl: Mukha kang pormal ngayon, may lakad ka ba?
+        answer_en: You look dressed up today, do you have plans?
+        accept:
+          - You look formal today, are you going somewhere?
+        extra_words:
+          - tired
+          - cheap
+          - never
+      - audio: ang_bango_mo
+        audio_text: Ang bango mo.
+        type: choice
+        prompt: "'Ang bango mo' compliments your..."
+        answer: Scent
+        distractors:
+          - Voice
+          - Shoes
+          - Haircut
+  - id: what-people-wear-6-review-02
+    title: Getting ready - Guided recall
+    xp: 10
+    exercises:
+      - audio: magpapalit_lang_ako
+        audio_text: Magpapalit lang ako.
+        type: choice
+        prompt: "'Magpapalit lang ako' means..."
+        answer: I'll just change clothes
+        distractors:
+          - I'll just pay
+          - I'll just call
+          - I'll just sleep
+      - audio: magbibihis_pa_ako_sandali
+        type: listen
+        answer_tl: Magbibihis pa ako sandali
+        extra_words:
+          - kakain
+          - mamaya
+      - type: match
+        pairs:
+          - tl: magbihis
+            en: to get dressed
+          - tl: magpalit
+            en: to change clothes
+          - tl: maong
+            en: jeans
+          - tl: plantsa
+            en: iron
+      - type: translate
+        prompt_en: I'm still choosing what to wear.
+        answer_tl: Pumipili pa ako ng isusuot.
+        extra_words:
+          - bumibili
+          - kumakain
+          - siya
+      - type: fill_blank
+        sentence: Nagpaplantsa ako ng ___ ko para bukas.
+        translation: I'm ironing my shirt for tomorrow.
+        answer: polo
+        options:
+          - polo
+          - sapatos
+          - payong
+      - audio: t_shirt_at_maong_lang_hindi_pormal
+        audio_text: T-shirt at maong lang, hindi pormal.
+        type: choice
+        prompt: A friend asks what to wear to a casual dinner. You say...
+        answer: T-shirt at maong lang, hindi pormal
+        distractors:
+          - Uniporme at kurbata
+          - Kapote at bota
+          - Wala kang isusuot
+      - type: translate
+        prompt_tl: Ano ang isusuot ko bukas?
+        answer_en: What should I wear tomorrow?
+        extra_words:
+          - eat
+          - buy
+          - yesterday
+      - type: translate
+        prompt_tl: Sandali lang, magbibihis lang ako at aalis na tayo.
+        answer_en: Just a moment, I'll change and then we can go.
+        accept:
+          - Wait a bit, I'll get dressed and we'll leave
+        extra_words:
+          - eat
+          - sleep
+          - buy
+  - id: what-people-wear-1-review-02
+    title: Everyday clothes - Guided recall
+    xp: 10
+    exercises:
+      - audio: pantalon
+        audio_text: Pantalon.
+        type: choice
+        prompt: "'Pantalon' means..."
+        answer: Pants
+        distractors:
+          - Skirt
+          - Shirt
+          - Shoes
+      - type: match
+        pairs:
+          - tl: damit
+            en: clothes
+          - tl: pantalon
+            en: pants
+          - tl: palda
+            en: skirt
+          - tl: sapatos
+            en: shoes
+      - audio: tsinelas
+        audio_text: Tsinelas.
+        type: choice
+        prompt: "'Tsinelas' are..."
+        answer: Slippers
+        distractors:
+          - Socks
+          - Sneakers
+          - Sandals with straps
+      - type: translate
+        prompt_en: I am wearing a skirt.
+        answer_tl: Nakapalda ako.
+        extra_words:
+          - pantalon
+          - siya
+          - damit
+      - audio: maganda_ang_damit_mo
+        type: listen
+        answer_tl: Maganda ang damit mo
+        extra_words:
+          - pangit
+          - sapatos
+      - type: fill_blank
+        sentence: Nakaputing ___ siya ngayon.
+        translation: She has a white shirt on today.
+        answer: t-shirt
+        options:
+          - t-shirt
+          - sapatos
+          - sumbrero
+      - type: translate
+        prompt_tl: Bago ang sapatos ko.
+        answer_en: My shoes are new.
+        extra_words:
+          - old
+          - shirt
+          - her
+      - audio: ano_ang_suot_mo
+        audio_text: Ano ang suot mo?
+        type: choice
+        prompt: "'Ano ang suot mo?' asks..."
+        answer: What are you wearing?
+        distractors:
+          - What do you want?
+          - Where are you going?
+          - What did you buy?

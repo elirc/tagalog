@@ -1,0 +1,413 @@
+# Generated from 059-basic-verbs-going.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: basic-verbs-going-review-02
+title: Going and coming - Review 2
+section: foundations
+description: "Review going and coming. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: basic-verbs-going-2-review-02
+    title: Coming from - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: She arrived early.
+        answer_tl: Dumating siya nang maaga.
+        extra_words:
+          - umalis
+          - huli
+          - bukas
+      - audio: galing_ako_sa_trabaho
+        audio_text: Galing ako sa trabaho.
+        type: choice
+        prompt: "'Galing ako sa trabaho' means..."
+        answer: I came from work
+        distractors:
+          - I am going to work
+          - I am at work
+          - I will go to work
+      - type: match
+        pairs:
+          - tl: galing
+            en: came from
+          - tl: dumating
+            en: arrived
+          - tl: darating
+            en: will arrive
+          - tl: umalis
+            en: left
+      - type: translate
+        prompt_tl: Kadarating ko lang.
+        answer_en: I just arrived.
+        extra_words:
+          - left
+          - tomorrow
+          - work
+      - audio: galing_ako_sa_trabaho
+        type: listen
+        answer_tl: Galing ako sa trabaho
+        extra_words:
+          - pupunta
+          - paaralan
+      - audio: saan_ka_galing
+        audio_text: Saan ka galing?
+        type: choice
+        prompt: "'Saan ka galing?' asks..."
+        answer: Where did you come from?
+        distractors:
+          - Where are you going?
+          - Where do you work?
+          - Where do you live?
+      - type: fill_blank
+        sentence: ___ ang bus nang alas-otso.
+        translation: The bus will arrive at eight.
+        answer: Darating
+        options:
+          - Darating
+          - Dumating
+          - Umalis
+      - type: translate
+        prompt_tl: Umalis sila kanina.
+        answer_en: They left a while ago.
+        extra_words:
+          - arrived
+          - tomorrow
+          - home
+  - id: basic-verbs-going-3-review-02
+    title: Going home - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Umuwi kami nang gabi.
+        answer_en: We went home at night.
+        extra_words:
+          - morning
+          - left
+          - arrived
+      - type: translate
+        prompt_en: I will come back tomorrow.
+        answer_tl: Babalik ako bukas.
+        extra_words:
+          - bumalik
+          - kahapon
+          - umuwi
+      - audio: uuwi_ako_nang_alas_sais
+        audio_text: Uuwi ako nang alas-sais.
+        type: choice
+        prompt: "'Uuwi ako nang alas-sais' means..."
+        answer: I will go home at six
+        distractors:
+          - I went home at six
+          - I am home at six
+          - I will come back at six
+      - type: match
+        pairs:
+          - tl: umuwi
+            en: went home
+          - tl: uuwi
+            en: will go home
+          - tl: bumalik
+            en: came back
+          - tl: babalik
+            en: will come back
+      - type: translate
+        prompt_tl: Bumalik siya sa opisina pagkatapos.
+        answer_en: He came back to the office afterwards.
+        extra_words:
+          - before
+          - home
+          - tomorrow
+      - audio: babalik_ako_bukas
+        type: listen
+        answer_tl: Babalik ako bukas
+        extra_words:
+          - uuwi
+          - kahapon
+      - audio: umuwi
+        audio_text: Umuwi.
+        type: choice
+        prompt: Which verb means specifically 'to go home'?
+        answer: Umuwi
+        distractors:
+          - Pumunta
+          - Dumating
+          - Umalis
+      - type: fill_blank
+        sentence: Anong oras ka ___?
+        translation: What time will you go home?
+        answer: uuwi
+        options:
+          - uuwi
+          - umuwi
+          - dumating
+  - id: basic-verbs-going-4-review-02
+    title: Getting there - Guided recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ tayo ng tricycle papunta doon.
+        translation: Let's ride a tricycle going there.
+        answer: Sumakay
+        options:
+          - Sumakay
+          - Bumaba
+          - Maglakad
+      - type: translate
+        prompt_tl: Bumaba ako sa kanto.
+        answer_en: I got off at the corner.
+        extra_words:
+          - rode
+          - walked
+          - tomorrow
+      - type: translate
+        prompt_en: I will walk to the market.
+        answer_tl: Maglalakad ako papunta sa palengke.
+        extra_words:
+          - sasakay
+          - bahay
+          - kahapon
+      - audio: sumakay_ako_ng_jeep
+        audio_text: Sumakay ako ng jeep.
+        type: choice
+        prompt: "'Sumakay ako ng jeep' means..."
+        answer: I rode a jeepney
+        distractors:
+          - I got off the jeepney
+          - I walked instead
+          - I drove a jeepney
+      - type: match
+        pairs:
+          - tl: sumakay
+            en: to ride
+          - tl: bumaba
+            en: to get off
+          - tl: maglakad
+            en: to walk
+          - tl: byahe
+            en: trip
+      - type: translate
+        prompt_tl: Maglakad na lang tayo, malapit lang.
+        answer_en: Let's just walk, it is near.
+        extra_words:
+          - far
+          - ride
+          - tomorrow
+      - audio: sumakay_ako_ng_jeep
+        type: listen
+        answer_tl: Sumakay ako ng jeep
+        extra_words:
+          - bumaba
+          - kanto
+      - audio: gaano_katagal_ang_byahe
+        audio_text: Gaano katagal ang byahe?
+        type: choice
+        prompt: "'Gaano katagal ang byahe?' asks..."
+        answer: How long is the trip?
+        distractors:
+          - How much is the fare?
+          - Where is the trip?
+          - When is the trip?
+  - id: basic-verbs-going-5-review-02
+    title: When and where - Guided recall
+    xp: 10
+    exercises:
+      - audio: mag_isa_lang_ako_pupunta
+        audio_text: Mag-isa lang ako pupunta.
+        type: choice
+        prompt: "'Mag-isa lang ako pupunta' means..."
+        answer: I will go alone
+        distractors:
+          - I will go with friends
+          - I will not go
+          - I will go tomorrow
+      - type: fill_blank
+        sentence: ___ oras ka uuwi?
+        translation: What time will you go home?
+        answer: Anong
+        options:
+          - Anong
+          - Saang
+          - Sinong
+      - type: translate
+        prompt_tl: Sino ang kasama mo pupunta?
+        answer_en: Who is going with you?
+        extra_words:
+          - when
+          - where
+          - price
+      - type: translate
+        prompt_en: When will you arrive?
+        answer_tl: Kailan ka darating?
+        extra_words:
+          - saan
+          - umalis
+          - bukas
+      - audio: kailan_ka_aalis
+        audio_text: Kailan ka aalis?
+        type: choice
+        prompt: "'Kailan ka aalis?' means..."
+        answer: When will you leave?
+        distractors:
+          - Where will you go?
+          - Why will you leave?
+          - With whom will you go?
+      - type: match
+        pairs:
+          - tl: Kailan?
+            en: When?
+          - tl: Saan?
+            en: Where?
+          - tl: Anong oras?
+            en: What time?
+          - tl: Kanino?
+            en: With whom?
+      - type: translate
+        prompt_tl: Pupunta kami doon sa Sabado.
+        answer_en: We will go there on Saturday.
+        extra_words:
+          - Sunday
+          - came
+          - home
+      - audio: kailan_ka_darating
+        type: listen
+        answer_tl: Kailan ka darating
+        extra_words:
+          - saan
+          - aalis
+  - id: basic-verbs-going-6-review-02
+    title: Making plans - Guided recall
+    xp: 10
+    exercises:
+      - audio: papunta_na_ako
+        audio_text: Papunta na ako.
+        type: choice
+        prompt: "'Papunta na ako' means..."
+        answer: I am on my way
+        distractors:
+          - I already arrived
+          - I am not going
+          - I went home
+      - audio: sabay_tayong_pumunta_bukas
+        type: listen
+        answer_tl: Sabay tayong pumunta bukas
+        extra_words:
+          - mauna
+          - susunod
+      - type: fill_blank
+        sentence: ___ na lang ako mamaya sa opisina.
+        translation: I'll just follow later at the office.
+        answer: Susunod
+        options:
+          - Susunod
+          - Umuwi
+          - Dumating
+      - type: translate
+        prompt_tl: Mauna ka na, susunod na lang ako.
+        answer_en: You go ahead, I'll follow later.
+        extra_words:
+          - arrive
+          - home
+          - yesterday
+      - type: match
+        pairs:
+          - tl: Saan ka pupunta?
+            en: Where are you going?
+          - tl: Sabay tayo.
+            en: Let's go together.
+          - tl: Mauna ka na.
+            en: You go ahead.
+          - tl: Susunod na lang ako.
+            en: I'll follow later.
+      - type: translate
+        prompt_en: Let's go together tomorrow.
+        answer_tl: Sabay tayong pumunta bukas.
+        extra_words:
+          - kahapon
+          - umuwi
+          - wala
+      - audio: sa_palengke_lang_bibili_ako_ng_gulay
+        audio_text: Sa palengke lang, bibili ako ng gulay.
+        type: choice
+        prompt: A friend asks where you are headed. A natural reply is...
+        answer: Sa palengke lang, bibili ako ng gulay
+        distractors:
+          - Wala akong sasabihin
+          - Bakit mo tinatanong
+          - Hindi ako pupunta kahit saan
+      - type: translate
+        prompt_en: I am on my way, wait for me.
+        answer_tl: Papunta na ako, hintayin mo ako.
+        extra_words:
+          - umuwi
+          - kahapon
+          - wala
+  - id: basic-verbs-going-1-review-02
+    title: Going somewhere - Guided recall
+    xp: 10
+    exercises:
+      - audio: pupunta_ako_sa_palengke
+        audio_text: Pupunta ako sa palengke.
+        type: choice
+        prompt: "'Pupunta ako sa palengke' means..."
+        answer: I will go to the market
+        distractors:
+          - I went to the market
+          - I am at the market
+          - I came from the market
+      - type: match
+        pairs:
+          - tl: pumunta
+            en: to go or went
+          - tl: pupunta
+            en: will go
+          - tl: pumupunta
+            en: goes regularly
+          - tl: saan
+            en: where
+      - type: translate
+        prompt_en: We will go to school.
+        answer_tl: Pupunta kami sa paaralan.
+        extra_words:
+          - pumunta
+          - bahay
+          - kahapon
+      - audio: saan_ka_pupunta
+        audio_text: Saan ka pupunta?
+        type: choice
+        prompt: "'Saan ka pupunta?' means..."
+        answer: Where are you going?
+        distractors:
+          - Where did you come from?
+          - Where do you live?
+          - When will you go?
+      - audio: pupunta_ako_sa_palengke
+        type: listen
+        answer_tl: Pupunta ako sa palengke
+        extra_words:
+          - pumunta
+          - ospital
+      - type: fill_blank
+        sentence: ___ ka ba sa simbahan bukas?
+        translation: Will you go to church tomorrow?
+        answer: Pupunta
+        options:
+          - Pupunta
+          - Pumunta
+          - Pumupunta
+      - type: translate
+        prompt_tl: Pumunta ako sa ospital kahapon.
+        answer_en: I went to the hospital yesterday.
+        extra_words:
+          - tomorrow
+          - market
+          - came
+      - audio: pumunta_sa_bahay
+        audio_text: Pumunta sa bahay.
+        type: choice
+        prompt: Which marker introduces the destination?
+        answer: sa
+        distractors:
+          - ng
+          - ang
+          - ay

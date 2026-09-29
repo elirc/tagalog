@@ -1,0 +1,263 @@
+id: delivery-apps
+title: Food delivery
+section: everyday
+description: Order food for delivery, give directions to the rider, and check your order at the door.
+tip: >-
+  The rider is "rider" or "delivery"; the food itself is "pagkain". Give
+  landmarks rather than street numbers — that is how directions actually work
+  in Metro Manila: "Katapat po ng sari-sari store." = Right across from the
+  sari-sari store. When the rider calls, "Nasa gate na po ako." means he is
+  already at your gate.
+lessons:
+  - id: delivery-apps-1
+    title: Placing an order
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: pagkain, en: food }
+          - { tl: baon, en: packed meal }
+          - { tl: rider, en: delivery rider }
+          - { tl: bayad, en: payment }
+      - type: choice
+        prompt: "'Nag-order ako ng pagkain' means..."
+        answer: I ordered food
+        distractors: [I cooked food, I bought a phone, I paid the rider]
+        audio: nag_order_ako_ng_pagkain
+        audio_text: Nag-order ako ng pagkain.
+      - type: choice
+        prompt: "'Rider' in an app order refers to..."
+        answer: The delivery person
+        distractors: [The cook, The cashier, The customer]
+        audio: rider
+        audio_text: Rider.
+      - type: translate
+        prompt_tl: Gutom na ako, mag-o-order na tayo.
+        answer_en: I'm hungry, let's order now.
+        extra_words: [full, tomorrow, cook]
+      - type: fill_blank
+        sentence: "Dalawang order po ng ___ at isang kanin."
+        translation: "Two orders of adobo and one rice."
+        answer: adobo
+        options: [adobo, tubig, tinapay]
+      - type: listen
+        audio: mag_order_na_tayo_ng_hapunan
+        answer_tl: Mag-order na tayo ng hapunan
+        extra_words: [almusal, pagkain]
+      - type: choice
+        prompt: "How do you ask how long delivery takes?"
+        answer: Gaano po katagal ang delivery?
+        distractors: ["Magkano po ang delivery?", "Sino po ang rider?", "Saan po galing?"]
+        audio: gaano_po_katagal_ang_delivery
+        audio_text: "Gaano po katagal ang delivery?"
+      - type: translate
+        prompt_en: Add one more drink.
+        answer_tl: Dagdagan mo ng isang inumin.
+        extra_words: [bawasan, kanin, bukas]
+  - id: delivery-apps-2
+    title: Address and landmarks
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: katapat, en: across from }
+          - { tl: kanto, en: corner }
+          - { tl: gate, en: gate }
+          - { tl: eskinita, en: narrow alley }
+      - type: choice
+        prompt: "'Katapat po ng sari-sari store' means..."
+        answer: Across from the sari-sari store
+        distractors: [Behind the sari-sari store, Inside the sari-sari store, Next to the church]
+        audio: katapat_po_ng_sari_sari_store
+        audio_text: Katapat po ng sari-sari store.
+      - type: translate
+        prompt_en: Turn at the corner, then go straight.
+        answer_tl: Liko po sa kanto, tapos diretso.
+        extra_words: [kaliwa, bahay, bukas]
+      - type: translate
+        prompt_tl: Pasok po kayo sa eskinita, pangalawang bahay.
+        answer_en: Go into the alley, second house.
+        extra_words: [first, corner, gate]
+      - type: fill_blank
+        sentence: "Nasa ___ na po ako, lumabas na kayo."
+        translation: "I'm at the gate already, come out."
+        answer: gate
+        options: [gate, kusina, palengke]
+      - type: listen
+        audio: nasa_gate_na_po_ako
+        answer_tl: Nasa gate na po ako
+        extra_words: [kanto, eskinita]
+      - type: choice
+        prompt: "Which describes a blue gate as a landmark?"
+        answer: Asul po ang gate namin
+        distractors: [Mabilis po ang gate namin, Bago po ang pagkain namin, Malayo po ang palengke]
+        audio: asul_po_ang_gate_namin
+        audio_text: Asul po ang gate namin.
+      - type: translate
+        prompt_en: The house is beside the bakery.
+        answer_tl: Katabi po ng panaderya ang bahay.
+        extra_words: [katapat, kanto, bukas]
+  - id: delivery-apps-3
+    title: The rider calls
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: tumawag, en: to call }
+          - { tl: hintayin, en: to wait for }
+          - { tl: bumaba, en: to come down }
+          - { tl: sandali po, en: one moment }
+      - type: choice
+        prompt: "'Bababa po ako sandali' means..."
+        answer: I'll come down in a moment
+        distractors: [I'll call you later, I'll pay tomorrow, I'll cancel the order]
+        audio: bababa_po_ako_sandali
+        audio_text: Bababa po ako sandali.
+      - type: translate
+        prompt_tl: Hintayin niyo po ako sa labas.
+        answer_en: Please wait for me outside.
+        extra_words: [inside, tomorrow, call]
+      - type: translate
+        prompt_en: I'm coming down now.
+        answer_tl: Bumababa na po ako.
+        extra_words: [umaakyat, mamaya, bukas]
+      - type: fill_blank
+        sentence: "Tumawag po kayo pag ___ na kayo."
+        translation: "Please call when you're here already."
+        answer: nandiyan
+        options: [nandiyan, malayo, bukas]
+      - type: listen
+        audio: sandali_po_lalabas_na_ako
+        answer_tl: Sandali po lalabas na ako
+        extra_words: [bumaba, hintayin]
+      - type: choice
+        prompt: "Which thanks the rider for waiting?"
+        answer: Salamat po sa paghihintay
+        distractors: [Bakit po kayo nandito, Ayaw ko po ng pagkain, Mali po ang address ninyo]
+      - type: translate
+        prompt_tl: Pasensya na po, matagal akong bumaba.
+        answer_en: Sorry, I took a while to come down.
+        extra_words: [fast, tomorrow, gate]
+  - id: delivery-apps-4
+    title: Checking the order
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: kulang, en: missing or short }
+          - { tl: sobra, en: extra }
+          - { tl: malamig, en: cold }
+          - { tl: tumagas, en: leaked }
+      - type: choice
+        prompt: "'Kulang po ang kanin' means..."
+        answer: The rice is short
+        distractors: [The rice is cold, The rice is extra, The rice is spicy]
+        audio: kulang_po_ang_kanin
+        audio_text: Kulang po ang kanin.
+      - type: translate
+        prompt_en: The soup leaked in the bag.
+        answer_tl: Tumagas po ang sabaw sa bag.
+        extra_words: [malamig, kanin, bukas]
+      - type: translate
+        prompt_tl: Malamig na po ang pagkain.
+        answer_en: The food is already cold.
+        extra_words: [hot, missing, tomorrow]
+      - type: fill_blank
+        sentence: "Wala pong kasamang ___ sa order ko."
+        translation: "There was no sauce with my order."
+        answer: sarsa
+        options: [sarsa, kanin, tubig]
+      - type: listen
+        audio: kulang_po_ang_natanggap_namin
+        answer_tl: Kulang po ang natanggap namin
+        extra_words: [sobra, malamig]
+      - type: choice
+        prompt: "Which reports a problem politely?"
+        answer: Pasensya po, may problema sa order ko
+        distractors: [Ang pangit ng serbisyo niyo, Hindi na ako uulit, Bahala kayo diyan]
+      - type: translate
+        prompt_en: Please send the missing item.
+        answer_tl: Pakipadala po ang kulang na item.
+        extra_words: [sobra, bukas, bayad]
+  - id: delivery-apps-5
+    title: Delivery mix
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: tip, en: tip }
+          - { tl: sukli, en: change }
+          - { tl: barya, en: coins }
+          - { tl: kanselahin, en: to cancel }
+      - type: translate
+        prompt_en: Do you have change for a thousand?
+        answer_tl: May sukli po ba kayo sa isang libo?
+        extra_words: [barya, bukas, bayad]
+      - type: choice
+        prompt: "'Sa inyo na po ang sukli' means..."
+        answer: Keep the change
+        distractors: [Give me the change, I have no change, The change is wrong]
+        audio: sa_inyo_na_po_ang_sukli
+        audio_text: Sa inyo na po ang sukli.
+      - type: fill_blank
+        sentence: "Kailangan ko pong ___ ang order, pasensya na."
+        translation: "I need to cancel the order, sorry."
+        answer: kanselahin
+        options: [kanselahin, bayaran, kainin]
+      - type: translate
+        prompt_tl: Wala po akong barya, GCash na lang.
+        answer_en: I have no coins, let's do GCash instead.
+        extra_words: [cash, change, tomorrow]
+      - type: listen
+        audio: may_sukli_po_ba_kayo
+        answer_tl: May sukli po ba kayo
+        extra_words: [barya, bayad]
+      - type: choice
+        prompt: "Which gives the rider a tip?"
+        answer: Eto po, pang-tip niyo
+        distractors: ["Eto po, bayad ko lang", Wala po akong pera, Bukas na lang po]
+      - type: translate
+        prompt_en: Thank you, ride safely.
+        answer_tl: Salamat po, ingat po sa daan.
+        extra_words: [bilis, bukas, sukli]
+  - id: delivery-apps-6
+    title: Order to doorstep
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "A rider texts 'Boss, nasa kanto na po ako.' What should you do?"
+        answer: Meet him at the corner
+        distractors: [Cancel the order, Pay online, Wait for tomorrow]
+        audio: boss_nasa_kanto_na_po_ako
+        audio_text: Boss, nasa kanto na po ako.
+      - type: translate
+        prompt_en: Wait there, I'm walking over.
+        answer_tl: Hintay lang po kayo, papunta na ako.
+        extra_words: [bukas, sakay, malayo]
+      - type: match
+        pairs:
+          - { tl: papunta na, en: on the way }
+          - { tl: nandito na, en: already here }
+          - { tl: nakaabang, en: waiting outside }
+          - { tl: tapos na, en: all done }
+      - type: translate
+        prompt_tl: Nakaabang po ako sa harap ng bahay.
+        answer_en: I'm waiting in front of the house.
+        extra_words: [behind, corner, later]
+      - type: fill_blank
+        sentence: "___ na po ang order, salamat."
+        translation: "The order is complete, thank you."
+        answer: Kumpleto
+        options: [Kumpleto, Kulang, Malamig]
+      - type: listen
+        audio: kumpleto_na_po_salamat
+        answer_tl: Kumpleto na po salamat
+        extra_words: [kulang, order]
+      - type: choice
+        prompt: "Which rates a rider well in the app?"
+        answer: Mabilis at magalang ang rider
+        distractors: [Ang bagal at bastos, Hindi dumating ang order, Mali ang address ko]
+      - type: translate
+        prompt_tl: Mabilis po kayo, salamat, five stars.
+        answer_en: You were fast, thanks, five stars.
+        extra_words: [slow, tomorrow, food]

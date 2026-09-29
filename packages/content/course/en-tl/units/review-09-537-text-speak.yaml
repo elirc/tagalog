@@ -1,0 +1,401 @@
+# Generated from 537-text-speak.yaml. Review pass 9 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: text-speak-review-09
+title: Text speak - Review 9
+section: culture-and-media
+description: "Review text speak. Recommended interval: at the mastery checkpoint."
+tip: Answer from memory before using choices or hints. This mastery check pass changes the exercise order
+  between reviews.
+lessons:
+  - id: text-speak-2-review-09
+    title: The number two - Mastery check
+    xp: 10
+    exercises:
+      - audio: sinu_sino_ang_pupunta
+        audio_text: Sinu-sino ang pupunta?
+        type: choice
+        prompt: "'Sino2 ang pupunta?' written out is..."
+        answer: Sinu-sino ang pupunta?
+        distractors:
+          - Sino ang dalawa?
+          - Sino ang pupunta bukas?
+          - Dalawa ang pupunta?
+      - type: translate
+        prompt_tl: Sinu-sino ang pupunta bukas?
+        answer_en: Who all are going tomorrow?
+        accept:
+          - Who are going tomorrow?
+        extra_words:
+          - where
+          - yesterday
+          - why
+      - type: fill_blank
+        sentence: ___ tayo mamayang gabi.
+        translation: Let us meet up tonight.
+        answer: Kitakita
+        options:
+          - Kitakita
+          - Kumain
+          - Umuwi
+      - audio: kitakita_tayo_mamaya
+        type: listen
+        answer_tl: Kitakita tayo mamaya
+        extra_words:
+          - bukas
+          - hindi
+      - type: translate
+        prompt_en: I am on my way here.
+        answer_tl: Papunta na ako dito.
+        extra_words:
+          - uuwi
+          - hindi
+          - siya
+      - type: choice
+        prompt: "'D2 lng ako' means..."
+        answer: I am just here
+        distractors:
+          - I have two
+          - I am leaving
+          - I will call you
+      - type: match
+        pairs:
+          - tl: kita2
+            en: kitakita
+          - tl: sino2
+            en: sinu-sino
+          - tl: d2
+            en: dito
+          - tl: pa2
+            en: papunta
+      - type: choice
+        prompt: In text speak, the numeral 2 usually marks...
+        answer: A repeated syllable
+        distractors:
+          - A question
+          - Two people
+          - A number of days
+  - id: text-speak-1-review-09
+    title: Dropped vowels - Mastery check
+    xp: 10
+    exercises:
+      - audio: salamat
+        audio_text: Salamat.
+        type: choice
+        prompt: "'Slmt' is short for..."
+        answer: Salamat
+        distractors:
+          - Sumulat
+          - Silim
+          - Salamin
+      - type: choice
+        prompt: "'Wla akong pera' written out is..."
+        answer: Wala akong pera
+        distractors:
+          - Wili akong pera
+          - Wala kang pera
+          - Wala akong papel
+      - type: translate
+        prompt_tl: Wala akong pera ngayon.
+        answer_en: I have no money right now.
+        extra_words:
+          - time
+          - tomorrow
+          - much
+      - type: fill_blank
+        sentence: ___ ang ibig sabihin ng bkit.
+        translation: '"Bakit" is what "bkit" means.'
+        answer: Bakit
+        options:
+          - Bakit
+          - Kumusta
+          - Salamat
+      - audio: wala_akong_pera_ngayon
+        type: listen
+        answer_tl: Wala akong pera ngayon
+        extra_words:
+          - meron
+          - bukas
+      - type: choice
+        prompt: Why did Filipino text speak get so compressed?
+        answer: SMS messages were limited to 160 characters
+        distractors:
+          - Tagalog has no vowels
+          - Phones could not display letters
+          - It was required by law
+      - type: translate
+        prompt_en: Thank you very much.
+        answer_tl: Maraming salamat sa iyo.
+        extra_words:
+          - paalam
+          - wala
+          - hindi
+      - type: match
+        pairs:
+          - tl: slmt
+            en: salamat
+          - tl: wla
+            en: wala
+          - tl: kmusta
+            en: kumusta
+          - tl: bkit
+            en: bakit
+  - id: text-speak-6-review-09
+    title: Writing back - Mastery check
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_tl: Sorry, ngayon ko lang nabasa.
+        answer_en: Sorry, I only read it now.
+        extra_words:
+          - wrote
+          - yesterday
+          - again
+      - type: translate
+        prompt_en: Message me when you get home.
+        answer_tl: Mag-message ka pagdating mo sa bahay.
+        extra_words:
+          - tawag
+          - bago
+          - hindi
+      - audio: nasa_daan_na_ako
+        audio_text: Nasa daan na ako.
+        type: choice
+        prompt: A friend texts "Nsan k na? Pa2 na kami." A good reply is...
+        answer: Nasa daan na ako, mga sampung minuto pa
+        distractors:
+          - Wala akong telepono
+          - Hindi ko alam ang pangalan mo
+          - Bukas na lang tayo kumain
+      - type: translate
+        prompt_en: I will be there in ten minutes.
+        answer_tl: Nandiyan ako sa loob ng sampung minuto.
+        extra_words:
+          - oras
+          - hindi
+          - bukas
+      - type: match
+        pairs:
+          - tl: minuto
+            en: minute
+          - tl: daan
+            en: road
+          - tl: sandali
+            en: a moment
+          - tl: dating
+            en: arrival
+      - type: fill_blank
+        sentence: Malapit na ___, sandali lang.
+        translation: I am almost there, just a moment.
+        answer: ako
+        options:
+          - ako
+          - siya
+          - sila
+      - audio: malapit_na_ako_sandali_lang
+        type: listen
+        answer_tl: Malapit na ako, sandali lang
+        extra_words:
+          - malayo
+          - bukas
+      - type: choice
+        prompt: Which message is clearest for someone who dislikes shorthand?
+        answer: Papunta na po ako, salamat sa paghihintay.
+        distractors:
+          - Pa2 na po ako, slmt.
+          - P2 n po, ty
+          - Pa2, slmt
+  - id: text-speak-5-review-09
+    title: Decoding a message - Mastery check
+    xp: 15
+    exercises:
+      - audio: kahit_ano_ayos_lang
+        type: listen
+        answer_tl: Kahit ano, ayos lang
+        extra_words:
+          - wala
+          - hindi
+      - type: translate
+        prompt_en: Do you have credit on your phone?
+        answer_tl: May load ka ba sa telepono mo?
+        extra_words:
+          - wala
+          - bahay
+          - siya
+      - type: choice
+        prompt: Which is the full form of "npka ganda"?
+        answer: Napakaganda
+        distractors:
+          - Naka ganda
+          - Nag ganda
+          - Nasa ganda
+      - type: match
+        pairs:
+          - tl: ngyn
+            en: ngayon
+          - tl: kht
+            en: kahit
+          - tl: gnda
+            en: ganda
+          - tl: mron
+            en: meron
+      - audio: meron_ka_bang_load
+        audio_text: Meron ka bang load?
+        type: choice
+        prompt: "'Mron ka bang load?' asks..."
+        answer: Do you have phone credit?
+        distractors:
+          - Do you have a load of laundry?
+          - Are you carrying something?
+          - Are you free?
+      - type: choice
+        prompt: "'Kht ano' expands to..."
+        answer: Kahit ano
+        distractors:
+          - Kanina ano
+          - Kita ano
+          - Kulit ano
+      - type: translate
+        prompt_tl: Kahit ano, ayos lang sa akin.
+        answer_en: Anything is fine with me.
+        extra_words:
+          - nothing
+          - tomorrow
+          - expensive
+      - type: fill_blank
+        sentence: ___ ka na ba?
+        translation: Have you eaten already?
+        answer: Nakakain
+        options:
+          - Nakakain
+          - Nakatulog
+          - Nakauwi
+  - id: text-speak-4-review-09
+    title: Politeness in short form - Mastery check
+    xp: 15
+    exercises:
+      - type: fill_blank
+        sentence: Paki-___ na lang po ang address.
+        translation: Please send the address.
+        answer: send
+        options:
+          - send
+          - kain
+          - tulog
+      - audio: pasensya_na_po_sa_abala
+        type: listen
+        answer_tl: Pasensya na po sa abala
+        extra_words:
+          - salamat
+          - hindi
+      - type: translate
+        prompt_en: I will reply later, sorry.
+        answer_tl: Sasagot po ako mamaya, pasensya na.
+        extra_words:
+          - kahapon
+          - hindi
+          - bukas
+      - type: choice
+        prompt: When texting a stranger for work, the safest style is...
+        answer: Full words with po and a clear request
+        distractors:
+          - Heavy shorthand
+          - All caps
+          - Emoji only
+      - type: match
+        pairs:
+          - tl: po
+            en: politeness marker
+          - tl: opo
+            en: yes, politely
+          - tl: pasensya
+            en: apology
+          - tl: paki
+            en: please, as a verb prefix
+      - type: choice
+        prompt: Dropping "po" in a text to an older relative usually reads as...
+        answer: Curt or careless
+        distractors:
+          - More respectful
+          - More formal
+          - Perfectly neutral
+      - audio: salamat_po_ulit
+        audio_text: Salamat po.
+        type: choice
+        prompt: Which shorthand still keeps the politeness?
+        answer: Slmt po
+        distractors:
+          - Slmt
+          - Ty
+          - k
+      - type: translate
+        prompt_tl: Pasensya na po sa abala.
+        answer_en: Sorry for the trouble.
+        extra_words:
+          - thanks
+          - again
+          - money
+  - id: text-speak-3-review-09
+    title: Quick replies - Mastery check
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Ayos lang, huwag kang mag-alala.
+        answer_en: It is fine, do not worry.
+        extra_words:
+          - angry
+          - later
+          - hurry
+      - type: fill_blank
+        sentence: ___ ka na ba, papunta na ako.
+        translation: Are you there already, I am on my way.
+        answer: Nandiyan
+        options:
+          - Nandiyan
+          - Wala
+          - Bukas
+      - audio: ayos_lang_huwag_kang_mag_alala
+        type: listen
+        answer_tl: Ayos lang, huwag kang mag-alala
+        extra_words:
+          - sige
+          - hindi
+      - type: translate
+        prompt_en: Where are you now?
+        answer_tl: Nasaan ka na ngayon?
+        extra_words:
+          - sino
+          - bukas
+          - bahay
+      - type: choice
+        prompt: Which is a complete, polite written reply to a teacher?
+        answer: Opo, ma'am, natanggap ko po ang mensahe.
+        distractors:
+          - Ok lng po
+          - k po
+          - Cge po ty
+      - type: match
+        pairs:
+          - tl: cge
+            en: sige
+          - tl: ok lng
+            en: okay lang
+          - tl: ung
+            en: iyong
+          - tl: nsan
+            en: nasaan
+      - audio: sige_mamaya_na_lang
+        audio_text: Sige, mamaya na lang.
+        type: choice
+        prompt: A friend texts "Cge, mamaya na lang." That means...
+        answer: Okay, let us do it later
+        distractors:
+          - No, never
+          - Come here now
+          - I did not receive it
+      - type: choice
+        prompt: "'Ok lng' signals..."
+        answer: It is fine, no problem
+        distractors:
+          - It is broken
+          - It is expensive
+          - It is far

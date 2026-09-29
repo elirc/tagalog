@@ -1,0 +1,412 @@
+# Generated from 061-family-basics-more.yaml. Review pass 3 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: family-basics-more-review-03
+title: More family words - Review 3
+section: foundations
+description: "Review more family words. Recommended interval: three days later."
+tip: Answer from memory before using choices or hints. This active recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: family-basics-more-3-review-03
+    title: Sons and daughters - Active recall
+    xp: 10
+    exercises:
+      - audio: ilan_ang_anak_mo
+        audio_text: Ilan ang anak mo?
+        type: choice
+        prompt: How do you ask 'How many children do you have?'
+        answer: Ilan ang anak mo?
+        distractors:
+          - Sino ang anak mo?
+          - Nasaan ang anak mo?
+          - Kailan ang anak mo?
+      - audio: isa_lang_ang_anak_ko
+        type: listen
+        answer_tl: Isa lang ang anak ko
+        extra_words:
+          - dalawa
+          - pamangkin
+      - type: choice
+        prompt: "'Pamangkin' means..."
+        answer: Niece or nephew
+        distractors:
+          - Grandchild
+          - Cousin
+          - Godchild
+      - type: match
+        pairs:
+          - tl: anak na lalaki
+            en: son
+          - tl: anak na babae
+            en: daughter
+          - tl: nag-iisang anak
+            en: only child
+          - tl: pamangkin
+            en: niece or nephew
+      - audio: anak_na_babae
+        audio_text: Anak na babae.
+        type: choice
+        prompt: "'Anak na babae' means..."
+        answer: Daughter
+        distractors:
+          - Son
+          - Niece
+          - Granddaughter
+      - type: translate
+        prompt_en: I have two sons.
+        answer_tl: May dalawang anak na lalaki ako.
+        extra_words:
+          - babae
+          - tatlo
+          - pamangkin
+      - type: translate
+        prompt_tl: Nag-iisang anak siya.
+        answer_en: She is an only child.
+        accept:
+          - He is an only child.
+        extra_words:
+          - twin
+          - eldest
+          - brother
+      - type: fill_blank
+        sentence: Guro ang ___ na babae nila.
+        translation: Their daughter is a teacher.
+        answer: anak
+        options:
+          - anak
+          - kapatid
+          - pamangkin
+  - id: family-basics-more-4-review-03
+    title: Who lives with you - Active recall
+    xp: 10
+    exercises:
+      - audio: nakatira_siya_sa_probinsya
+        type: listen
+        answer_tl: Nakatira siya sa probinsya
+        extra_words:
+          - Maynila
+          - kasama
+      - type: translate
+        prompt_en: My sibling lives far away.
+        answer_tl: Malayo ang tinitirhan ng kapatid ko.
+        extra_words:
+          - malapit
+          - bahay
+          - nanay
+      - type: match
+        pairs:
+          - tl: kasama
+            en: housemate
+          - tl: nakatira
+            en: lives
+          - tl: kasambahay
+            en: household helper
+          - tl: malapit
+            en: close
+      - audio: nakatira_ako_sa_maynila
+        audio_text: Nakatira ako sa Maynila.
+        type: choice
+        prompt: "'Nakatira ako sa Maynila' means..."
+        answer: I live in Manila
+        distractors:
+          - I work in Manila
+          - I was born in Manila
+          - I am going to Manila
+      - type: translate
+        prompt_en: I live with my parents.
+        answer_tl: Nakatira ako kasama ang mga magulang ko.
+        extra_words:
+          - kapatid
+          - bahay
+          - malayo
+      - type: translate
+        prompt_tl: Malapit kami sa isa't isa.
+        answer_en: We are close to each other.
+        extra_words:
+          - far
+          - family
+          - friend
+      - type: fill_blank
+        sentence: ___ ba kayo sa iisang bahay?
+        translation: Do you live in the same house?
+        answer: Nakatira
+        options:
+          - Nakatira
+          - Nagtatrabaho
+          - Kumakain
+          - Pumupunta
+      - type: choice
+        prompt: "'Kasambahay' means..."
+        answer: A household helper
+        distractors:
+          - A close friend
+          - A landlord
+          - A next-door cousin
+  - id: family-basics-more-5-review-03
+    title: Putting it together - Active recall
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: Which sentence says 'I am the youngest'?
+        answer: Bunso ako
+        distractors:
+          - Panganay ako
+          - Kambal ako
+          - Anak ako
+      - type: match
+        pairs:
+          - tl: buong pamilya
+            en: the whole family
+          - tl: mga kamag-anak
+            en: relatives
+          - tl: matanda
+            en: old
+          - tl: bata
+            en: young
+      - audio: buong_pamilya
+        audio_text: Buong pamilya.
+        type: choice
+        prompt: How do you say 'the whole family'?
+        answer: buong pamilya
+        distractors:
+          - malaking pamilya
+          - bagong pamilya
+          - unang pamilya
+      - type: translate
+        prompt_tl: Malaki ang pamilya namin.
+        answer_en: Our family is big.
+        extra_words:
+          - small
+          - friend
+          - house
+      - type: translate
+        prompt_en: The whole family eats together.
+        answer_tl: Sabay-sabay kumakain ang buong pamilya.
+        extra_words:
+          - mag-asawa
+          - bahay
+          - gabi
+      - type: fill_blank
+        sentence: Marami kaming ___ sa probinsya.
+        translation: We have many relatives in the province.
+        answer: kamag-anak
+        options:
+          - kamag-anak
+          - kaibigan
+          - kapitbahay
+      - audio: bata_pa_siya
+        audio_text: Bata pa siya.
+        type: choice
+        prompt: "'Bata pa siya' means..."
+        answer: She is still young
+        distractors:
+          - She is already old
+          - She is a child now
+          - She is the youngest
+      - audio: matanda_na_ang_lola_ko
+        type: listen
+        answer_tl: Matanda na ang lola ko
+        extra_words:
+          - bata
+          - tatay
+  - id: family-basics-more-6-review-03
+    title: Talking about family - Active recall
+    xp: 10
+    exercises:
+      - audio: ilan_kayong_magkakapatid
+        audio_text: Ilan kayong magkakapatid?
+        type: choice
+        prompt: Someone asks 'Ilan kayong magkakapatid?' They want to know...
+        answer: How many siblings there are
+        distractors:
+          - How old you are
+          - Where you live
+          - Who your parents are
+      - type: translate
+        prompt_en: We are four siblings.
+        answer_tl: Apat kaming magkakapatid.
+        extra_words:
+          - lima
+          - kambal
+          - pamilya
+      - type: match
+        pairs:
+          - tl: Ilan kayo?
+            en: How many are you?
+          - tl: Sino ang bunso?
+            en: Who is the youngest?
+          - tl: Saan kayo nakatira?
+            en: Where do you live?
+          - tl: Kasama ko sila.
+            en: They are with me.
+      - type: translate
+        prompt_tl: Ako ang panganay, at bunso ang kapatid ko.
+        answer_en: I am the eldest, and my sibling is the youngest.
+        extra_words:
+          - cousin
+          - twin
+          - mother
+      - type: fill_blank
+        sentence: Sino po ang ___ sa inyo?
+        translation: Who is the eldest among you?
+        answer: panganay
+        options:
+          - panganay
+          - bunso
+          - kambal
+          - pamangkin
+      - type: choice
+        prompt: A polite way to say 'I live with my grandmother' is...
+        answer: Kasama ko po ang lola ko sa bahay
+        distractors:
+          - Kasama ko ang lola sa palengke
+          - Lola ko po ang bahay
+          - Nasa lola ko po ang bahay
+      - audio: kasama_ko_ang_pamilya_ko
+        type: listen
+        answer_tl: Kasama ko ang pamilya ko
+        extra_words:
+          - kaibigan
+          - bahay
+      - type: translate
+        prompt_en: My family is important to me.
+        answer_tl: Mahalaga sa akin ang pamilya ko.
+        extra_words:
+          - kaibigan
+          - malaki
+          - bahay
+  - id: family-basics-more-1-review-03
+    title: In the house - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Panganay ako sa amin.
+        answer_en: I am the eldest in our family.
+        extra_words:
+          - youngest
+          - cousin
+          - twin
+      - type: fill_blank
+        sentence: Ang ___ namin ay tatlong taong gulang.
+        translation: Our youngest is three years old.
+        answer: bunso
+        options:
+          - bunso
+          - panganay
+          - kambal
+      - audio: kambal_sila
+        type: listen
+        answer_tl: Kambal sila
+        extra_words:
+          - panganay
+          - bunso
+          - kami
+      - type: choice
+        prompt: "'Mag-anak' means..."
+        answer: A family household
+        distractors:
+          - A married couple
+          - A pair of siblings
+          - A group of friends
+      - type: translate
+        prompt_en: We are five in the family.
+        answer_tl: Lima kami sa mag-anak.
+        extra_words:
+          - anim
+          - kambal
+          - bunso
+      - type: match
+        pairs:
+          - tl: mag-anak
+            en: family household
+          - tl: panganay
+            en: eldest child
+          - tl: bunso
+            en: youngest child
+          - tl: kambal
+            en: twin
+      - audio: panganay
+        audio_text: Panganay.
+        type: choice
+        prompt: "'Panganay' means..."
+        answer: The eldest child
+        distractors:
+          - The youngest child
+          - The only child
+          - The middle child
+      - audio: kambal
+        audio_text: Kambal.
+        type: choice
+        prompt: "'Kambal' means..."
+        answer: Twin
+        distractors:
+          - Cousin
+          - Nephew
+          - Neighbor
+  - id: family-basics-more-2-review-03
+    title: Sets of relatives - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: My parents are still young.
+        answer_tl: Bata pa ang mga magulang ko.
+        extra_words:
+          - matanda
+          - kapatid
+          - kambal
+      - type: fill_blank
+        sentence: ___ sila, hindi magkaibigan.
+        translation: They are siblings, not friends.
+        answer: Magkapatid
+        options:
+          - Magkapatid
+          - Mag-asawa
+          - Mag-ina
+          - Mag-ama
+      - audio: mag_ama_sila
+        type: listen
+        answer_tl: Mag-ama sila
+        extra_words:
+          - mag-ina
+          - magkapatid
+      - hint: '"Magkapatid" and "magkaibigan" both use it.'
+        type: choice
+        prompt: Which word joins two people of the same kind, like siblings?
+        answer: magka-
+        distractors:
+          - taga-
+          - ka-
+          - pina-
+      - type: match
+        pairs:
+          - tl: mag-asawa
+            en: married couple
+          - tl: magkapatid
+            en: pair of siblings
+          - tl: mag-ina
+            en: mother and child
+          - tl: mag-ama
+            en: father and child
+      - audio: mag_asawa_sila
+        audio_text: Mag-asawa sila.
+        type: choice
+        prompt: How do you say 'They are a married couple'?
+        answer: Mag-asawa sila
+        distractors:
+          - Magkapatid sila
+          - Mag-ina sila
+          - Magkaibigan sila
+      - type: choice
+        prompt: "'Magkapatid kami' means..."
+        answer: We are siblings
+        distractors:
+          - We are cousins
+          - We are married
+          - We are twins
+      - type: translate
+        prompt_tl: Mag-ina sila.
+        answer_en: They are mother and child.
+        extra_words:
+          - father
+          - siblings
+          - couple

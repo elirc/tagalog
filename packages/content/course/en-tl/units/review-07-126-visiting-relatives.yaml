@@ -1,0 +1,415 @@
+# Generated from 126-visiting-relatives.yaml. Review pass 7 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: visiting-relatives-review-07
+title: Visiting relatives - Review 7
+section: everyday
+description: "Review visiting relatives. Recommended interval: six weeks later."
+tip: Answer from memory before using choices or hints. This interleaved practice pass changes the exercise
+  order between reviews.
+lessons:
+  - id: visiting-relatives-6-review-07
+    title: A day with family - Interleaved practice
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Salamat po sa pagtanggap, ___ po.
+        translation: Thank you for having us, until next time.
+        answer: sa uulitin
+        options:
+          - sa uulitin
+          - tuloy po kayo
+          - kain po tayo
+      - audio: mag_ingat_po_kayo_sa_daan
+        type: listen
+        answer_tl: Mag-ingat po kayo sa daan
+        extra_words:
+          - bahay
+          - bukas
+      - audio: salamat_po_hindi_na_po_sana
+        audio_text: Salamat po, hindi na po sana.
+        type: choice
+        prompt: A relative gives you food to take home. What do you say?
+        answer: Salamat po, hindi na po sana
+        distractors:
+          - Ayaw po namin niyan
+          - Kulang po ito
+          - Bukas na lang po
+      - type: translate
+        prompt_en: We'll visit again during the holidays.
+        answer_tl: Dadalaw ulit kami tuwing bakasyon.
+        extra_words:
+          - Lunes
+          - umalis
+          - minsan
+      - audio: mauuna_na_po_kami_salamat_sa_lahat
+        audio_text: Mauuna na po kami, salamat sa lahat.
+        type: choice
+        prompt: You are leaving a relative's house. What do you say?
+        answer: Mauuna na po kami, salamat sa lahat
+        distractors:
+          - Tuloy po kayo sa loob
+          - Kain na po tayo
+          - Nandito na po kami
+      - type: match
+        pairs:
+          - tl: mauuna na po kami
+            en: we'll be going ahead
+          - tl: ingat kayo
+            en: take care
+          - tl: balik kayo
+            en: come back
+          - tl: sa uulitin
+            en: until next time
+      - type: translate
+        prompt_en: Take care on the road.
+        answer_tl: Mag-ingat po kayo sa daan.
+        extra_words:
+          - bahay
+          - bukas
+          - salamat
+      - type: translate
+        prompt_tl: Balik kayo, huwag kayong magtagal.
+        answer_en: Come back, don't stay away so long.
+        extra_words:
+          - leave
+          - tomorrow
+          - eat
+  - id: visiting-relatives-5-review-07
+    title: Mixed practice - Interleaved practice
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Babalik po kami sa ___ na linggo.
+        translation: We'll come back next week.
+        answer: susunod
+        options:
+          - susunod
+          - nakaraan
+          - bawat
+      - audio: sandali_lang_ang_dalaw_namin
+        audio_text: Sandali lang ang dalaw namin.
+        type: choice
+        prompt: Which sentence says a visit was short?
+        answer: Sandali lang ang dalaw namin
+        distractors:
+          - Buong araw ang dalaw namin
+          - Hindi kami nakadalaw
+          - Madalas kaming dumalaw
+      - audio: madalas_kaming_dumalaw
+        type: listen
+        answer_tl: Madalas kaming dumalaw
+        extra_words:
+          - bihira
+          - bukas
+      - type: translate
+        prompt_en: We'll say goodbye, it's getting late.
+        answer_tl: Magpapaalam na po kami, gabi na.
+        extra_words:
+          - umaga
+          - dadalaw
+          - bukas
+      - type: translate
+        prompt_tl: Ihatid mo sila hanggang sa kanto.
+        answer_en: Walk them as far as the corner.
+        extra_words:
+          - house
+          - wait
+          - tomorrow
+      - type: match
+        pairs:
+          - tl: magpaalam
+            en: to say goodbye
+          - tl: samahan
+            en: to accompany
+          - tl: susunod na linggo
+            en: next week
+          - tl: madalas
+            en: often
+      - audio: madalas_kaming_dumalaw
+        audio_text: Madalas kaming dumalaw.
+        type: choice
+        prompt: "'Madalas kaming dumalaw' means..."
+        answer: We visit often
+        distractors:
+          - We rarely visit
+          - We visited once
+          - We never visit
+      - type: translate
+        prompt_tl: Samahan mo ako sa bahay ni Tita.
+        answer_en: Come with me to Aunt's house.
+        extra_words:
+          - alone
+          - tomorrow
+          - cook
+  - id: visiting-relatives-4-review-07
+    title: Being fed - Interleaved practice
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Thank you, but we already ate.
+        answer_tl: Salamat po, pero kumain na po kami.
+        extra_words:
+          - gutom
+          - mamaya
+          - bukas
+      - type: fill_blank
+        sentence: ___ po, busog pa po ako.
+        translation: No thank you, I'm still full.
+        answer: Hindi na
+        options:
+          - Hindi na
+          - Sige po
+          - Salamat
+      - audio: sige_po_kaunti_lang
+        audio_text: Sige po, kaunti lang.
+        type: choice
+        prompt: A relative insists you eat. What's a warm way to give in?
+        answer: Sige po, kaunti lang
+        distractors:
+          - Ayaw ko po talaga
+          - Umalis na po kami
+          - Marumi po ang mesa
+      - audio: kain_muna_kayo_bago_umuwi
+        type: listen
+        answer_tl: Kain muna kayo bago umuwi
+        extra_words:
+          - mamaya
+          - aalis
+      - type: translate
+        prompt_tl: Nakakahiya naman po sa inyo.
+        answer_en: We feel bad putting you to trouble.
+        accept:
+          - We're embarrassed to trouble you
+        extra_words:
+          - thanks
+          - later
+          - hungry
+      - type: translate
+        prompt_en: Grandma cooked our favorite dish.
+        answer_tl: Niluto ni Lola ang paborito naming ulam.
+        extra_words:
+          - bumili
+          - bukas
+          - ayaw
+      - type: match
+        pairs:
+          - tl: pakainin
+            en: to feed someone
+          - tl: hindi na po
+            en: no thank you
+          - tl: sige na
+            en: go on
+          - tl: nakakahiya
+            en: I feel shy about it
+      - audio: kain_muna_kayo_bago_umuwi
+        audio_text: Kain muna kayo bago umuwi.
+        type: choice
+        prompt: "'Kain muna kayo bago umuwi' means..."
+        answer: Eat first before you go home
+        distractors:
+          - Go home before you eat
+          - Cook something before you go
+          - Wait outside before you eat
+  - id: visiting-relatives-3-review-07
+    title: Catching up - Interleaved practice
+    xp: 10
+    exercises:
+      - audio: kumusta_na_po_kayo
+        audio_text: Kumusta na po kayo?
+        type: choice
+        prompt: "'Kumusta na po kayo?' is asked..."
+        answer: To someone you haven't seen in a while
+        distractors:
+          - To someone you just greeted
+          - To a shopkeeper about a price
+          - To someone leaving the house
+      - type: translate
+        prompt_tl: Ang laki na ng mga bata.
+        answer_en: The children have gotten so big.
+        extra_words:
+          - small
+          - quiet
+          - tired
+      - type: fill_blank
+        sentence: Ano na po ang ___ diyan sa inyo?
+        translation: What's the news there with you?
+        answer: balita
+        options:
+          - balita
+          - presyo
+          - ulam
+      - audio: namiss_po_namin_kayo
+        audio_text: Namiss po namin kayo.
+        type: choice
+        prompt: How do you say you miss them?
+        answer: Namiss po namin kayo
+        distractors:
+          - Nakalimutan po namin kayo
+          - Umalis na po kami
+          - Bumili po kami ng regalo
+      - audio: ang_laki_na_ng_mga_bata
+        type: listen
+        answer_tl: Ang laki na ng mga bata
+        extra_words:
+          - maliit
+          - tahimik
+      - type: translate
+        prompt_en: How is Uncle's health?
+        answer_tl: Kumusta po ang kalusugan ni Tito?
+        extra_words:
+          - trabaho
+          - saan
+          - bahay
+      - type: translate
+        prompt_tl: Marami kaming ikukuwento sa inyo.
+        answer_en: We have a lot to tell you.
+        extra_words:
+          - little
+          - cook
+          - leave
+      - type: match
+        pairs:
+          - tl: kumusta na kayo
+            en: how have you all been
+          - tl: matagal na
+            en: it's been a long time
+          - tl: balita
+            en: news
+          - tl: lumaki
+            en: to grow up
+  - id: visiting-relatives-2-review-07
+    title: Arriving - Interleaved practice
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: mano po
+            en: a respectful greeting to an elder
+          - tl: tuloy po kayo
+            en: please come in
+          - tl: dumating
+            en: to arrive
+          - tl: yakap
+            en: hug
+      - audio: mano_po
+        audio_text: Mano po.
+        type: choice
+        prompt: When do you say 'Mano po'?
+        answer: When greeting an elder on arrival
+        distractors:
+          - When leaving a restaurant
+          - When asking for the price
+          - When someone sneezes
+      - type: translate
+        prompt_en: We've arrived, Grandma.
+        answer_tl: Nandito na po kami, Lola.
+        extra_words:
+          - aalis
+          - bukas
+          - kanina
+      - type: fill_blank
+        sentence: ___ po kayo, nakahanda na ang pagkain.
+        translation: Please come in, the food is ready.
+        answer: Tuloy
+        options:
+          - Tuloy
+          - Umalis
+          - Maghintay
+      - audio: opo_tita_matagal_na_po_tayong_hindi_nagkita
+        audio_text: Opo, Tita, matagal na po tayong hindi nagkita.
+        type: choice
+        prompt: An aunt says 'Ang laki mo na!' What's a natural reply?
+        answer: Opo, Tita, matagal na po tayong hindi nagkita
+        distractors:
+          - Hindi po ako lumaki
+          - Bakit po ninyo sinabi iyan
+          - Aalis na po ako
+      - audio: nandito_na_po_kami
+        type: listen
+        answer_tl: Nandito na po kami
+        extra_words:
+          - aalis
+          - bukas
+      - type: translate
+        prompt_tl: Yumakap si Lola sa mga apo.
+        answer_en: Grandma hugged the grandchildren.
+        extra_words:
+          - called
+          - cooked
+          - waited
+      - type: translate
+        prompt_en: Sorry we're late.
+        answer_tl: Pasensya na po, na-late kami.
+        extra_words:
+          - maaga
+          - salamat
+          - umuwi
+  - id: visiting-relatives-1-review-07
+    title: Planning a visit - Interleaved practice
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: We haven't visited in a long time.
+        answer_tl: Matagal na kaming hindi nakakadalaw.
+        extra_words:
+          - kanina
+          - bukas
+          - umuwi
+      - type: match
+        pairs:
+          - tl: dumalaw
+            en: to visit
+          - tl: dalaw
+            en: a visit
+          - tl: kamag-anak
+            en: relative
+          - tl: probinsya
+            en: the province
+      - audio: dadalaw_kami_bukas
+        audio_text: Dadalaw kami bukas.
+        type: choice
+        prompt: "'Dadalaw kami bukas' means..."
+        answer: We'll visit tomorrow
+        distractors:
+          - We visited yesterday
+          - We're leaving tomorrow
+          - We're staying home
+      - audio: kamag_anak
+        audio_text: Kamag-anak.
+        type: choice
+        prompt: "'Kamag-anak' means..."
+        answer: Relative
+        distractors:
+          - Neighbor
+          - Friend
+          - Guest
+      - type: translate
+        prompt_tl: Dadalawin namin sina Lola sa Linggo.
+        answer_en: We'll visit Grandma and the others on Sunday.
+        extra_words:
+          - Saturday
+          - called
+          - left
+      - type: fill_blank
+        sentence: Uuwi kami sa ___ ngayong bakasyon.
+        translation: We'll go home to the province this vacation.
+        answer: probinsya
+        options:
+          - probinsya
+          - palengke
+          - opisina
+      - audio: dadalaw_kami_bukas
+        type: listen
+        answer_tl: Dadalaw kami bukas
+        extra_words:
+          - kahapon
+          - uuwi
+      - audio: pwede_po_ba_kaming_dumalaw_bukas
+        audio_text: Pwede po ba kaming dumalaw bukas?
+        type: choice
+        prompt: How do you ask if it's okay to come over?
+        answer: Pwede po ba kaming dumalaw bukas?
+        distractors:
+          - Nasaan po kayo bukas?
+          - Ano po ang ulam bukas?
+          - Magkano po ang pamasahe?

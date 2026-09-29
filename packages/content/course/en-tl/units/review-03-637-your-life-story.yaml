@@ -1,0 +1,423 @@
+# Generated from 637-your-life-story.yaml. Review pass 3 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: your-life-story-review-03
+title: Your life story - Review 3
+section: fluency
+description: "Review your life story. Recommended interval: three days later."
+tip: Answer from memory before using choices or hints. This active recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: your-life-story-3-review-03
+    title: Pag-aaral at trabaho - Active recall
+    xp: 10
+    exercises:
+      - audio: nag_aral_ako_ng_inhinyeriya
+        type: listen
+        answer_tl: Nag-aral ako ng inhinyeriya
+        accept:
+          - Nag aral ako ng inhinyeriya
+        extra_words:
+          - nagtapos, karanasan
+        grading:
+          hyphens: true
+      - audio: sampung_taon_na_akong_nasa_larangang_ito
+        audio_text: Sampung taon na akong nasa larangang ito.
+        type: choice
+        prompt: "'Sampung taon na akong nasa larangang ito' means..."
+        answer: I've been in this field for ten years
+        distractors:
+          - I'll join this field in ten years
+          - I left the field ten years ago
+          - I studied for ten years
+      - audio: malaki_ang_naging_karanasan_ko
+        type: fill_blank
+        sentence: Malaki ang naging ___ ko sa unang kompanyang pinasukan ko.
+        translation: I gained a lot of experience at the first company I joined.
+        answer: karanasan
+        options:
+          - karanasan
+          - kasalanan
+          - kalungkutan
+      - type: match
+        pairs:
+          - tl: nag-aral ako ng
+            en: I studied
+          - tl: nagtapos ako noong
+            en: I graduated in
+          - tl: unang trabaho ko
+            en: my first job
+          - tl: karanasan
+            en: experience
+      - audio: nag_aral_ako_ng_inhinyeriya_tapos_nagsimula_ako
+        audio_text: Nag-aral ako ng inhinyeriya, tapos nagsimula ako sa isang maliit na kompanya.
+        type: choice
+        prompt: Which sentence links education to a first job?
+        answer: Nag-aral ako ng inhinyeriya, tapos nagsimula ako sa isang maliit na kompanya.
+        distractors:
+          - Nag-aral ako.
+          - May trabaho ako.
+          - Mahal ang matrikula.
+      - audio: nagtapos_ako_noong_dalawang_libo_labinlima
+        type: translate
+        prompt_tl: Nagtapos ako noong 2015, pero dalawang taon bago ako nakahanap ng maayos na trabaho.
+        answer_en: I graduated in 2015, but it took two years before I found decent work.
+        accept:
+          - I finished in 2015 and only found a proper job two years later
+        extra_words:
+          - immediately, cheaper, refused
+      - type: fill_blank
+        sentence: Ang unang ___ ko ay sa isang call center sa Ortigas.
+        translation: My first job was at a call center in Ortigas.
+        answer: trabaho
+        options:
+          - trabaho
+          - tulog
+          - tanim
+      - type: translate
+        prompt_en: I learned more from working than from school.
+        answer_tl: Mas marami akong natutunan sa trabaho kaysa sa paaralan.
+        extra_words:
+          - konti, mahal, bukas
+  - id: your-life-story-4-review-03
+    title: Mga sandaling nagpabago - Active recall
+    xp: 10
+    exercises:
+      - audio: doon_ako_natauhan
+        audio_text: Doon ako natauhan.
+        type: choice
+        prompt: "'Doon ako natauhan' means..."
+        answer: That's when I came to my senses
+        distractors:
+          - That's where I was born
+          - That's when I fell asleep
+          - That's where I studied
+      - audio: mula_noon_hindi_na_ako_bumalik
+        type: fill_blank
+        sentence: ___ noon, hindi na ako bumalik sa dating trabaho.
+        translation: Since then, I never went back to my old job.
+        answer: Mula
+        options:
+          - Mula
+          - Bago
+          - Habang
+      - audio: doon_nagbago_ang_lahat_para_sa_akin
+        audio_text: Doon nagbago ang lahat para sa akin.
+        type: choice
+        prompt: Which sentence marks a turning point?
+        answer: Doon nagbago ang lahat para sa akin.
+        distractors:
+          - Ganoon lang talaga.
+          - Wala namang nangyari.
+          - Bukas na lang.
+      - type: match
+        pairs:
+          - tl: mula noon
+            en: since then
+          - tl: nagbago ang lahat
+            en: everything changed
+          - tl: pagkakataon
+            en: opportunity
+          - tl: desisyon
+            en: decision
+      - audio: mula_noong_lumipat_ako_mas_naging_tahimik_ang
+        type: translate
+        prompt_tl: Mula noong lumipat ako, mas naging tahimik ang buhay ko.
+        answer_en: Since I moved, my life has been quieter.
+        accept:
+          - Ever since the move, life has been calmer
+        extra_words:
+          - noisier, cheaper, tomorrow
+      - type: fill_blank
+        sentence: Ang ___ na iyon ang nagbago sa direksyon ng buhay ko.
+        translation: That decision changed the direction of my life.
+        answer: desisyon
+        options:
+          - desisyon
+          - dahilan
+          - damit
+      - type: translate
+        prompt_en: One opportunity changed everything for me.
+        answer_tl: Isang pagkakataon ang nagbago ng lahat para sa akin.
+        extra_words:
+          - wala, mahal, bukas
+      - audio: mula_noong_lumipat_ako
+        type: listen
+        answer_tl: Mula noong lumipat ako
+        extra_words:
+          - desisyon, pagkakataon
+  - id: your-life-story-5-review-03
+    title: Nasaan ako ngayon - Active recall
+    xp: 10
+    exercises:
+      - audio: hindi_pa_ang_kuwento_ko
+        type: fill_blank
+        sentence: ___ pa ang kuwento ko, marami pang darating.
+        translation: My story isn't finished, there's more to come.
+        answer: Hindi
+        options:
+          - Hindi
+          - Tapos
+          - Wala
+      - type: match
+        pairs:
+          - tl: sa ngayon
+            en: as of now
+          - tl: kontento ako
+            en: I'm content
+          - tl: kasalukuyan
+            en: the present / currently
+          - tl: hindi pa tapos
+            en: not finished yet
+      - audio: sa_kasalukuyan_kontento_na_ako_sa_simpleng_buhay
+        type: translate
+        prompt_tl: Sa kasalukuyan, kontento na ako sa simpleng buhay namin dito.
+        answer_en: At present, I'm content with our simple life here.
+        accept:
+          - Right now I'm happy with the simple life we have here
+        extra_words:
+          - unhappy, cheaper, yesterday
+      - audio: ito_ang_buhay_ko_ngayon
+        audio_text: Ito ang buhay ko ngayon, pero hindi pa ito ang huling kabanata.
+        type: choice
+        prompt: Which line describes the present without closing the story off?
+        answer: Ito ang buhay ko ngayon, pero hindi pa ito ang huling kabanata.
+        distractors:
+          - Tapos na ang lahat.
+          - Wala nang mangyayari.
+          - Ganoon lang ako.
+      - type: fill_blank
+        sentence: Sa ___, nasa Maynila pa rin ako at nagtatrabaho sa gabi.
+        translation: As of now, I'm still in Manila and working nights.
+        answer: ngayon
+        options:
+          - ngayon
+          - noon
+          - bukas
+      - type: translate
+        prompt_en: I'm not rich, but we have enough.
+        answer_tl: Hindi ako mayaman, pero sapat naman ang meron kami.
+        extra_words:
+          - kulang, bukas, mahal
+      - audio: sa_kasalukuyan_kontento_na_ako
+        type: listen
+        answer_tl: Sa kasalukuyan, kontento na ako
+        accept:
+          - Sa kasalukuyan kontento na ako
+        extra_words:
+          - ngayon, sapat
+      - audio: sapat_naman
+        audio_text: Sapat naman.
+        type: choice
+        prompt: "'Sapat naman' expresses..."
+        answer: It's enough, and that's fine
+        distractors:
+          - It's far too little
+          - It's more than needed
+          - It costs nothing
+  - id: your-life-story-6-review-03
+    title: Pagkukuwento ng buhay - Active recall
+    xp: 10
+    exercises:
+      - audio: taga_iloilo_ako_lumaki_sa_maynila
+        audio_text: Taga-Iloilo ako, lumaki sa Maynila, at halos sampung taon na akong nagtuturo.
+        type: choice
+        prompt: Someone asks 'Ikuwento mo naman ang sarili mo.' Which reply is a real answer?
+        answer: Taga-Iloilo ako, lumaki sa Maynila, at halos sampung taon na akong nagtuturo.
+        distractors:
+          - Ako si Ana.
+          - Wala akong maikukuwento.
+          - Mahaba iyon.
+      - type: match
+        pairs:
+          - tl: ikuwento mo naman
+            en: tell me about it
+          - tl: sa madaling sabi
+            en: to put it briefly
+          - tl: ganoon ang buhay
+            en: that's life
+          - tl: hanggang ngayon
+            en: to this day
+      - audio: sa_madaling_sabi_marami_akong_pinagdaanan_pero_wala
+        type: translate
+        prompt_tl: Sa madaling sabi, marami akong pinagdaanan pero wala akong pinagsisisihan.
+        answer_en: To put it briefly, I've been through a lot but I regret nothing.
+        accept:
+          - In short, I went through a lot but have no regrets
+        extra_words:
+          - everything, cheaper, tomorrow
+      - type: fill_blank
+        sentence: ___ ngayon, may bahid pa rin ng probinsya ang pananalita ko.
+        translation: To this day, my speech still carries a trace of the province.
+        answer: Hanggang
+        options:
+          - Hanggang
+          - Bago
+          - Habang
+      - type: translate
+        prompt_en: That's my story in a nutshell — now tell me yours.
+        answer_tl: Iyan ang kuwento ko sa maikling salita — ikaw naman.
+        extra_words:
+          - tapos, mahal, bukas
+      - audio: sa_madaling_sabi_marami_akong_pinagdaanan
+        type: listen
+        answer_tl: Sa madaling sabi, marami akong pinagdaanan
+        accept:
+          - Sa madaling sabi marami akong pinagdaanan
+        extra_words:
+          - pinagsisisihan, hanggang
+      - audio: ano_ang_pinakamahirap_na_parte_noong_lumipat_kayo
+        audio_text: Ano ang pinakamahirap na parte noong lumipat kayo?
+        type: choice
+        prompt: Which follow-up question invites a fuller story?
+        answer: Ano ang pinakamahirap na parte noong lumipat kayo?
+        distractors:
+          - Ilang taon ka na?
+          - Magkano ang sahod mo?
+          - Tapos na ba?
+      - audio: ganoon_talaga_ang_buhay
+        type: fill_blank
+        sentence: ___ talaga ang buhay, minsan pataas, minsan pababa.
+        translation: That's really how life is, sometimes up, sometimes down.
+        answer: Ganoon
+        options:
+          - Ganoon
+          - Ganito
+          - Wala
+  - id: your-life-story-1-review-03
+    title: Saan ako galing - Active recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ ako sa isang maliit na bayan sa Batangas.
+        translation: I grew up in a small town in Batangas.
+        answer: Lumaki
+        options:
+          - Lumaki
+          - Lumipat
+          - Lumabas
+      - type: translate
+        prompt_en: I moved to the city when I was fifteen.
+        answer_tl: Lumipat ako sa siyudad noong labinlimang taong gulang ako.
+        extra_words:
+          - bumalik, mahal, bukas
+      - audio: ipinanganak_ako_sa_bacolod_pero_lumaki_ako_sa_quezon_city
+        type: listen
+        answer_tl: Ipinanganak ako sa Bacolod, pero lumaki ako sa Quezon City
+        accept:
+          - Ipinanganak ako sa Bacolod pero lumaki ako sa Quezon City
+        extra_words:
+          - probinsya, lumipat
+      - audio: taga_cebu_ako
+        audio_text: Taga-Cebu ako.
+        type: choice
+        prompt: "'Taga-Cebu ako' claims..."
+        answer: Cebu as where I'm from
+        distractors:
+          - Cebu as where I'm going
+          - Cebu as where I work
+          - Cebu as where I studied
+      - audio: sa_probinsya_ako_lumaki
+        type: fill_blank
+        sentence: Sa ___ ako lumaki, malayo sa ingay ng siyudad.
+        translation: I grew up in the province, far from the city noise.
+        answer: probinsya
+        options:
+          - probinsya
+          - palengke
+          - paaralan
+      - type: match
+        pairs:
+          - tl: taga-saan ka
+            en: where are you from
+          - tl: lumaki ako sa
+            en: I grew up in
+          - tl: ipinanganak ako
+            en: I was born
+          - tl: probinsya
+            en: province / countryside
+      - audio: ipinanganak_ako_sa_bacolod_pero_lumaki_ako_sa_quezon_city
+        audio_text: Ipinanganak ako sa Bacolod, pero lumaki ako sa Quezon City.
+        type: choice
+        prompt: Which sentence distinguishes birthplace from where you grew up?
+        answer: Ipinanganak ako sa Bacolod, pero lumaki ako sa Quezon City.
+        distractors:
+          - Taga-Bacolod ako.
+          - Nasa Quezon City ako ngayon.
+          - Gusto ko sa Bacolod.
+      - audio: taga_probinsya_ang_mga_magulang_ko
+        type: translate
+        prompt_tl: Taga-probinsya ang mga magulang ko, kaya doon kami tuwing bakasyon.
+        answer_en: My parents are from the province, so we go there every vacation.
+        accept:
+          - My parents come from the countryside, so we spend holidays there
+        extra_words:
+          - city, never, cheaper
+  - id: your-life-story-2-review-03
+    title: Pamilya at pinagmulan - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: My father was a farmer and my mother taught school.
+        answer_tl: Magsasaka ang tatay ko at guro naman ang nanay ko.
+        extra_words:
+          - drayber, mahal, bukas
+      - audio: anim_kami_sa_pamilya_at_ako_ang_panganay
+        type: listen
+        answer_tl: Anim kami sa pamilya, at ako ang panganay
+        accept:
+          - Anim kami sa pamilya at ako ang panganay
+        extra_words:
+          - bunso, lola
+      - audio: panganay
+        audio_text: Panganay
+        type: choice
+        prompt: "'Panganay' carries an unspoken expectation of..."
+        answer: Responsibility for younger siblings
+        distractors:
+          - Being spoiled
+          - Living abroad
+          - Studying medicine
+      - audio: matagal_na_nagtrabaho_sa_abroad_ang_tatay_ko
+        type: fill_blank
+        sentence: Matagal na ___ sa abroad ang tatay ko, halos sampung taon.
+        translation: My father worked overseas a long time, almost ten years.
+        answer: nagtrabaho
+        options:
+          - nagtrabaho
+          - natulog
+          - naglaro
+      - audio: anim_kami_sa_pamilya_at_ako_ang_panganay
+        audio_text: Anim kami sa pamilya, at ako ang panganay.
+        type: choice
+        prompt: Which sentence describes a family situation without complaint?
+        answer: Anim kami sa pamilya, at ako ang panganay.
+        distractors:
+          - Ang dami naming, nakakapagod.
+          - Wala akong pamilya.
+          - Ayoko sa pamilya ko.
+      - type: match
+        pairs:
+          - tl: panganay
+            en: eldest child
+          - tl: bunso
+            en: youngest child
+          - tl: nagtrabaho sa abroad
+            en: worked overseas
+          - tl: pinalaki ako ng
+            en: I was raised by
+      - audio: pinalaki_ako_ng_lola_ko
+        type: translate
+        prompt_tl: Pinalaki ako ng lola ko habang nasa abroad ang nanay ko.
+        answer_en: I was raised by my grandmother while my mother was abroad.
+        accept:
+          - My grandma raised me while my mom worked overseas
+        extra_words:
+          - father, cheaper, tomorrow
+      - type: fill_blank
+        sentence: Ako ang ___, kaya ako ang laging bata sa mata nila.
+        translation: I'm the youngest, so I'm always the kid in their eyes.
+        answer: bunso
+        options:
+          - bunso
+          - panganay
+          - pinsan

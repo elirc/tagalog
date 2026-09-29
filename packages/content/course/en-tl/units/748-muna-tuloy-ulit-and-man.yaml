@@ -1,0 +1,320 @@
+id: muna-tuloy-ulit-and-man
+title: Muna, tuloy, ulit and man
+section: mastery
+description: >-
+  Order events with muna, mark an unplanned result with tuloy, repeat with ulit,
+  uli and muli, and concede a point with man and man lang.
+tip: >-
+  "Muna" puts one thing before another or marks a temporary arrangement: "Kain
+  muna tayo." (Let us eat first.) "Dito muna ako." (I will stay here for now.)
+  "Tuloy" as an enclitic gives a result nobody planned: "Nagising tuloy ang
+  bata." (So the child woke up.) That is different from the verb "tuloy" in
+  "Tuloy po kayo." (Come in.) "Ulit" and "uli" both mean again, and "muli" is
+  the formal choice: "Salamat muli." "Man" concedes: "Pagod man ako, pupunta
+  ako." (Even though I am tired, I will go.) "Man lang" means even just, at
+  least: "Kumain ka man lang."
+lessons:
+  - id: muna-tuloy-ulit-and-man-1
+    title: Muna for first
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Kain muna tayo.", en: Let us eat first. }
+          - { tl: "Sandali muna.", en: Just a moment. }
+          - { tl: "Magpahinga ka muna.", en: Rest first. }
+          - { tl: "Tapusin mo muna ito.", en: Finish this first. }
+      - type: choice
+        prompt: "'Magbihis ka muna bago lumabas' means..."
+        answer: Get dressed first before going out
+        distractors:
+          - "Do not get dressed before going out"
+          - "You got dressed and then went out"
+          - "Get dressed again before going out"
+        audio: magbihis_ka_muna_bago_lumabas
+        audio_text: Magbihis ka muna bago lumabas.
+      - type: translate
+        prompt_tl: Maghugas muna tayo ng kamay bago kumain.
+        answer_en: Let us wash our hands first before eating.
+        accept: ["Let us wash our hands first before we eat"]
+        extra_words: ["after", "feet", "again", "later"]
+        audio: maghugas_muna_tayo_ng_kamay_bago_kumain
+      - type: fill_blank
+        sentence: "Uminom ka ___ ng tubig bago ka umalis."
+        translation: "Drink some water first before you leave."
+        answer: muna
+        options: ["muna", "man", "tuloy"]
+      - type: translate
+        prompt_en: Let us rest first.
+        answer_tl: Magpahinga muna tayo.
+        accept: ["Magpahinga tayo muna"]
+        extra_words: ["ulit", "kayo", "bukas"]
+      - type: listen
+        audio: magbihis_ka_muna_bago_lumabas
+        answer_tl: Magbihis ka muna bago lumabas
+        extra_words: ["ulit", "tuloy", "pumasok"]
+      - type: fill_blank
+        sentence: "Teka ___, hindi pa ako tapos."
+        translation: "Wait a moment, I am not done yet."
+        answer: muna
+        options: ["muna", "ulit", "man"]
+      - type: choice
+        prompt: "'Muna' in 'Kain muna tayo' tells you that..."
+        answer: Eating comes before whatever is next
+        distractors:
+          - "Eating happened for a second time"
+          - "Eating was the result nobody planned"
+          - "Eating is only a remote possibility"
+  - id: muna-tuloy-ulit-and-man-2
+    title: Muna for now
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Dito muna ako.", en: I will stay here for now. }
+          - { tl: "Huwag muna.", en: "Not yet, not for now." }
+          - { tl: "Ito muna ang gamitin mo.", en: Use this one for now. }
+          - { tl: "Hindi muna ako iinom ng kape.", en: I will skip coffee for now. }
+      - type: choice
+        prompt: "'Dito muna kami titira habang inaayos ang bahay' means..."
+        answer: We will live here for now while the house is being fixed
+        distractors:
+          - "We lived here before the house was finally fixed"
+          - "We will live here again once the house is fixed"
+          - "We cannot live here until the house has been fixed"
+        audio: dito_muna_kami_titira_habang_inaayos_ang_bahay
+        audio_text: Dito muna kami titira habang inaayos ang bahay.
+      - type: translate
+        prompt_tl: Huwag muna nating sabihin sa kanila ang balita.
+        answer_en: Let us not tell them the news for now.
+        accept: ["Let us not tell them the news yet"]
+        extra_words: ["always", "again", "never", "story"]
+        audio: huwag_muna_nating_sabihin_sa_kanila_ang_balita
+      - type: fill_blank
+        sentence: "Itago mo ___ ang regalo, may bisita pa."
+        translation: "Hide the gift for now, there are still visitors."
+        answer: muna
+        options: ["muna", "tuloy", "man"]
+      - type: translate
+        prompt_en: I will not buy a car for now.
+        answer_tl: Hindi muna ako bibili ng kotse.
+        extra_words: ["ulit", "bahay", "kahapon"]
+      - type: listen
+        audio: dito_muna_kami_titira_habang_inaayos_ang_bahay
+        answer_tl: Dito muna kami titira habang inaayos ang bahay
+        extra_words: ["ulit", "kayo", "sasakyan"]
+      - type: fill_blank
+        sentence: "Ito na lang ___ ang kunin mo, wala pa ang iba."
+        translation: "Just take this one for now, the others are not here yet."
+        answer: muna
+        options: ["muna", "ulit", "tuloy"]
+      - type: choice
+        prompt: "Which reading does 'muna' have in 'Dito muna ako'?"
+        answer: A temporary arrangement, for the time being
+        distractors:
+          - "A repeated action, once again"
+          - "An unexpected consequence, as a result"
+          - "A concession, even so and all the same"
+  - id: muna-tuloy-ulit-and-man-3
+    title: Tuloy as a result
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Nainip tuloy ako.", en: So I got impatient. }
+          - { tl: "Nabasa tuloy ang labada.", en: So the laundry got wet. }
+          - { tl: "Hindi tuloy ako nakapasok.", en: So I could not go in. }
+          - { tl: "Nagalit tuloy si Nanay.", en: So Mother got angry. }
+      - type: choice
+        prompt: "'Nakalimutan ko ang susi, hindi tuloy ako nakapasok sa bahay' means..."
+        answer: I forgot the key, so I could not get into the house
+        distractors:
+          - "I forgot the key, then I went on into the house"
+          - "I forgot the key, but I still got into the house"
+          - "I forgot the key again when I got into the house"
+        audio: nakalimutan_ko_ang_susi_hindi_tuloy_ako_nakapasok_sa_bahay
+        audio_text: Nakalimutan ko ang susi, hindi tuloy ako nakapasok sa bahay.
+      - type: translate
+        prompt_tl: Umulan nang malakas, nabasa tuloy ang mga labada.
+        answer_en: It rained hard, so the laundry got wet.
+        accept: ["It rained heavily and as a result the laundry got wet"]
+        extra_words: ["dried", "again", "first", "lightly"]
+        audio: umulan_nang_malakas_nabasa_tuloy_ang_mga_labada
+      - type: fill_blank
+        sentence: "Natulog ako nang gabing-gabi, nahuli ___ ako sa klase."
+        translation: "I went to sleep very late, so I was late for class."
+        answer: tuloy
+        options: ["tuloy", "muna", "man"]
+      - type: translate
+        prompt_en: The dog barked, so the baby woke up.
+        answer_tl: Tumahol ang aso, nagising tuloy ang sanggol.
+        extra_words: ["ulit", "muna", "natulog"]
+      - type: listen
+        audio: nakalimutan_ko_ang_susi_hindi_tuloy_ako_nakapasok_sa_bahay
+        answer_tl: Nakalimutan ko ang susi, hindi tuloy ako nakapasok sa bahay
+        extra_words: ["ulit", "muna", "pera"]
+      - type: fill_blank
+        sentence: "Naubos ang pera ko, wala ___ akong pamasahe pauwi."
+        translation: "My money ran out, so I had no fare to get home."
+        answer: tuloy
+        options: ["tuloy", "muna", "man"]
+      - type: choice
+        prompt: "'Tuloy' in 'Nagising tuloy ang bata' marks..."
+        answer: A result the speaker did not plan
+        distractors:
+          - "An action done for a second time"
+          - "A step taken before another step"
+          - "A polite request to keep on going"
+        hint: The enclitic follows the first word of the clause, like other particles.
+  - id: muna-tuloy-ulit-and-man-4
+    title: Ulit, uli and muli
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Sabihin mo ulit.", en: Say it again. }
+          - { tl: "Nakita ko uli siya.", en: I saw him again. }
+          - { tl: "Salamat muli.", en: Thank you once more. }
+          - { tl: paulit-ulit, en: over and over }
+      - type: choice
+        prompt: "'Pakiulit po, hindi ko narinig' means..."
+        answer: Please repeat it, I did not hear it
+        distractors:
+          - "Please stop it, I did not hear it"
+          - "Please wait, I heard it already"
+          - "Please go on, I heard it clearly"
+        audio: pakiulit_po_hindi_ko_narinig
+        audio_text: Pakiulit po, hindi ko narinig.
+      - type: translate
+        prompt_tl: Bumalik ulit siya sa tindahan dahil nakalimutan niya ang sukli.
+        answer_en: He went back to the store again because he forgot the change.
+        accept: ["She returned to the store again because she forgot her change"]
+        extra_words: ["never", "market", "first", "keys"]
+        audio: bumalik_ulit_siya_sa_tindahan_dahil_nakalimutan_niya_ang_sukli
+      - type: fill_blank
+        sentence: "Nagkita ___ ang magkaibigan pagkatapos ng sampung taon."
+        translation: "The two friends met again after ten years."
+        answer: uli
+        options: ["uli", "muna", "man"]
+      - type: translate
+        prompt_en: Let us meet again next week.
+        answer_tl: Magkita ulit tayo sa susunod na linggo.
+        accept: ["Magkita tayo ulit sa susunod na linggo"]
+        extra_words: ["muna", "kahapon", "hindi"]
+      - type: listen
+        audio: pakiulit_po_hindi_ko_narinig
+        answer_tl: Pakiulit po, hindi ko narinig
+        extra_words: ["muna", "nakita", "niya"]
+      - type: fill_blank
+        sentence: "Sana ay magkita tayong ___ sa lalong madaling panahon."
+        translation: "I hope we meet again at the soonest possible time."
+        answer: muli
+        options: ["muli", "muna", "man"]
+        hint: Formal register, with the linker on "tayong".
+      - type: choice
+        prompt: "Compared with 'ulit' and 'uli', 'muli' is..."
+        answer: The more formal or literary choice
+        distractors:
+          - "The more casual, everyday choice"
+          - "The only one used in questions"
+          - "The only one used with commands"
+  - id: muna-tuloy-ulit-and-man-5
+    title: Man and man lang
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Ako man ay natakot.", en: Even I was afraid. }
+          - { tl: "Mahal man, bibilhin ko.", en: "Even if it is expensive, I will buy it." }
+          - { tl: "Wala man lang salamat.", en: Not even a thank you. }
+          - { tl: "Kahit isa man lang.", en: Even just one. }
+      - type: choice
+        prompt: "'Pagod man ako, pupunta pa rin ako' means..."
+        answer: Even though I am tired, I will still go
+        distractors:
+          - "Because I am tired, I will not go"
+          - "I am tired, so I will go a bit later"
+          - "I am tired again, and I will go now"
+        audio: pagod_man_ako_pupunta_pa_rin_ako
+        audio_text: Pagod man ako, pupunta pa rin ako.
+      - type: translate
+        prompt_tl: Hindi man lang siya nagpaalam bago umalis.
+        answer_en: He did not even say goodbye before leaving.
+        accept: ["She did not so much as say goodbye before she left"]
+        extra_words: ["again", "always", "first", "arriving"]
+        audio: hindi_man_lang_siya_nagpaalam_bago_umalis
+      - type: fill_blank
+        sentence: "Maliit ___ ang bahay, masaya naman kami."
+        translation: "Even if the house is small, we are happy."
+        answer: man
+        options: ["man", "kung", "para"]
+      - type: translate
+        prompt_en: Eat at least a little.
+        answer_tl: Kumain ka man lang nang kaunti.
+        extra_words: ["muna", "ulit", "marami"]
+      - type: listen
+        audio: pagod_man_ako_pupunta_pa_rin_ako
+        answer_tl: Pagod man ako, pupunta pa rin ako
+        extra_words: ["muna", "siya", "hindi"]
+      - type: fill_blank
+        sentence: "Isang beses ___ lang, subukan mo."
+        translation: "Even just once, try it."
+        answer: man
+        options: ["man", "kung", "para"]
+      - type: choice
+        prompt: "'Man lang' in 'Wala man lang salamat' adds the sense of..."
+        answer: Not even the smallest expected thing
+        distractors:
+          - "A wish to do the thing once more"
+          - "A step to be taken before the rest"
+          - "An unplanned result of the action"
+  - id: muna-tuloy-ulit-and-man-6
+    title: Tuloy the verb, and a review
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Tuloy po kayo.", en: Please come in. }
+          - { tl: "Tuloy ba ang lakad?", en: Is the outing still on? }
+          - { tl: "Ituloy mo lang.", en: Just carry on. }
+          - { tl: "Nainip tuloy siya.", en: So he got impatient. }
+      - type: choice
+        prompt: "'Tuloy ba ang miting bukas?' asks..."
+        answer: Whether the meeting is still going ahead tomorrow
+        distractors:
+          - "Whether the meeting happened as a result yesterday"
+          - "Whether the meeting will be repeated again tomorrow"
+          - "Whether the meeting should come before others tomorrow"
+        audio: tuloy_ba_ang_miting_bukas
+        audio_text: Tuloy ba ang miting bukas?
+      - type: translate
+        prompt_tl: Tuloy po kayo, maupo muna kayo habang naghihintay.
+        answer_en: Please come in, sit down first while you wait.
+        accept: ["Come in, have a seat for now while waiting"]
+        extra_words: ["leave", "stand", "again", "later"]
+        audio: tuloy_po_kayo_maupo_muna_kayo_habang_naghihintay
+      - type: fill_blank
+        sentence: "Kumain ka ___ bago ka umalis ulit."
+        translation: "Eat first before you leave again."
+        answer: muna
+        options: ["muna", "man", "tuloy"]
+      - type: translate
+        prompt_en: The rain did not stop, so we could not go to the beach.
+        answer_tl: Hindi tumigil ang ulan, hindi tuloy kami nakapunta sa dagat.
+        extra_words: ["ulit", "muna", "bundok"]
+      - type: listen
+        audio: tuloy_ba_ang_miting_bukas
+        answer_tl: Tuloy ba ang miting bukas
+        extra_words: ["ulit", "kahapon", "muna"]
+      - type: fill_blank
+        sentence: "Mahal ___ ang bayad, sulit naman ang serbisyo."
+        translation: "Even if the fee is high, the service is worth it."
+        answer: man
+        options: ["man", "kung", "para"]
+      - type: choice
+        prompt: "In 'Hindi tuloy ako nakapunta', which reading of 'tuloy' is at work?"
+        answer: The result particle, so I could not go
+        distractors:
+          - "The verb to go on, so I kept going"
+          - "The verb to come in, so I went inside"
+          - "The word for a repeat, so I went again"

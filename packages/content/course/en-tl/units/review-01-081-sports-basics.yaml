@@ -1,0 +1,404 @@
+# Generated from 081-sports-basics.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: sports-basics-review-01
+title: Sports - Review 1
+section: foundations
+description: "Review sports. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: sports-basics-1-review-01
+    title: Sports names - Recognition
+    xp: 10
+    exercises:
+      - audio: boksing
+        audio_text: Boksing.
+        type: choice
+        prompt: "'Boksing' means..."
+        answer: Boxing
+        distractors:
+          - Wrestling
+          - Fencing
+          - Running
+      - type: choice
+        prompt: Which sport is played on a court with a net over it?
+        answer: badminton
+        distractors:
+          - boksing
+          - basketbol
+          - takbo
+      - type: translate
+        prompt_tl: Naglaro kami ng basketbol kahapon.
+        answer_en: We played basketball yesterday.
+        extra_words:
+          - boxing
+          - tomorrow
+          - watched
+      - type: fill_blank
+        sentence: Mahilig siya sa ___, tuwing gabi siya nanonood.
+        translation: He is fond of boxing, he watches every night.
+        answer: boksing
+        options:
+          - boksing
+          - badminton
+          - volleyball
+      - audio: naglaro_kami_ng_basketbol
+        type: listen
+        answer_tl: Naglaro kami ng basketbol
+        extra_words:
+          - boksing
+          - bukas
+      - type: choice
+        prompt: "'Maglaro' takes which marker before the sport?"
+        answer: ng
+        distractors:
+          - sa
+          - ang
+          - si
+      - type: translate
+        prompt_en: I play volleyball on Saturdays.
+        answer_tl: Naglalaro ako ng volleyball tuwing Sabado.
+        extra_words:
+          - basketbol
+          - gabi
+          - panalo
+      - type: match
+        pairs:
+          - tl: basketbol
+            en: basketball
+          - tl: boksing
+            en: boxing
+          - tl: badminton
+            en: badminton
+          - tl: volleyball
+            en: volleyball
+  - id: sports-basics-2-review-01
+    title: Moving - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I exercise every morning.
+        answer_tl: Nag-e-ehersisyo ako tuwing umaga.
+        extra_words:
+          - gabi
+          - tumakbo
+          - panalo
+      - type: translate
+        prompt_tl: Marunong ka bang lumangoy?
+        answer_en: Do you know how to swim?
+        extra_words:
+          - run
+          - cycle
+          - play
+      - type: fill_blank
+        sentence: ___ ako sa parke tuwing umaga.
+        translation: I run in the park every morning.
+        answer: Tumatakbo
+        options:
+          - Tumatakbo
+          - Lumalangoy
+          - Naglalaro
+          - Nanonood
+      - type: choice
+        prompt: Which activity needs water?
+        answer: lumangoy
+        distractors:
+          - tumakbo
+          - mag-bike
+          - boksing
+      - audio: marunong_ka_bang_lumangoy
+        type: listen
+        answer_tl: Marunong ka bang lumangoy
+        extra_words:
+          - tumakbo
+          - bukas
+      - type: choice
+        prompt: "'Nag-jo-jogging ako' is..."
+        answer: Everyday Taglish for I go jogging
+        distractors:
+          - Formal Tagalog
+          - Incorrect grammar
+          - A regional dialect
+      - type: match
+        pairs:
+          - tl: tumakbo
+            en: to run
+          - tl: lumangoy
+            en: to swim
+          - tl: mag-ehersisyo
+            en: to exercise
+          - tl: mag-bike
+            en: to cycle
+      - audio: lumangoy
+        audio_text: Lumangoy.
+        type: choice
+        prompt: "'Lumangoy' means..."
+        answer: To swim
+        distractors:
+          - To run
+          - To dive
+          - To row
+  - id: sports-basics-3-review-01
+    title: Teams and players - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: He is the best player on the team.
+        answer_tl: Siya ang pinakamagaling na manlalaro sa koponan.
+        extra_words:
+          - kalaban
+          - coach
+          - laro
+      - type: fill_blank
+        sentence: Lima ang ___ sa isang koponan ng basketbol.
+        translation: There are five players on a basketball team.
+        answer: manlalaro
+        options:
+          - manlalaro
+          - koponan
+          - kalaban
+          - coach
+      - type: choice
+        prompt: Who guides the team from the sidelines?
+        answer: coach
+        distractors:
+          - manlalaro
+          - kalaban
+          - tagahanga
+      - audio: malakas_ang_kalaban_namin
+        type: listen
+        answer_tl: Malakas ang kalaban namin
+        extra_words:
+          - mahina
+          - koponan
+      - type: choice
+        prompt: "'Tagahanga' means..."
+        answer: A fan
+        distractors:
+          - A referee
+          - A sponsor
+          - A rookie
+      - type: match
+        pairs:
+          - tl: koponan
+            en: team
+          - tl: manlalaro
+            en: player
+          - tl: kalaban
+            en: opponent
+          - tl: coach
+            en: coach
+      - audio: koponan
+        audio_text: Koponan.
+        type: choice
+        prompt: "'Koponan' means..."
+        answer: Team
+        distractors:
+          - Player
+          - Referee
+          - Stadium
+      - type: translate
+        prompt_tl: Malakas ang kalaban namin.
+        answer_en: Our opponent is strong.
+        extra_words:
+          - weak
+          - team
+          - coach
+  - id: sports-basics-4-review-01
+    title: Winning and losing - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ ang laro, walang natalo.
+        translation: The game was a draw, nobody lost.
+        answer: Tabla
+        options:
+          - Tabla
+          - Panalo
+          - Talo
+          - Iskor
+      - type: choice
+        prompt: "'Malapit ang laban' means..."
+        answer: The game was close
+        distractors:
+          - The game was one sided
+          - The venue was nearby
+          - The game starts soon
+      - audio: panalo_kami_sa_laro
+        type: listen
+        answer_tl: Panalo kami sa laro
+        extra_words:
+          - talo
+          - kalaban
+      - type: choice
+        prompt: Which word would a commentator use for the final score?
+        answer: iskor
+        distractors:
+          - koponan
+          - tabla
+          - tagahanga
+      - type: match
+        pairs:
+          - tl: panalo
+            en: a win
+          - tl: talo
+            en: a loss
+          - tl: tabla
+            en: a draw
+          - tl: iskor
+            en: score
+      - audio: talo_kami_kagabi
+        audio_text: Talo kami kagabi.
+        type: choice
+        prompt: "'Talo kami kagabi' means..."
+        answer: We lost last night
+        distractors:
+          - We won last night
+          - We played last night
+          - We tied last night
+      - type: translate
+        prompt_en: We won the game.
+        answer_tl: Panalo kami sa laro.
+        extra_words:
+          - talo
+          - kalaban
+          - bukas
+      - type: translate
+        prompt_tl: Ano ang iskor?
+        answer_en: What is the score?
+        extra_words:
+          - who
+          - when
+          - team
+  - id: sports-basics-5-review-01
+    title: Watching - Recognition
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: Which is the biggest event of a season?
+        answer: kampeonato
+        distractors:
+          - ensayo
+          - palaro
+          - laro
+      - audio: nanonood_kami_ng_laro_tuwing_linggo
+        type: listen
+        answer_tl: Nanonood kami ng laro tuwing Linggo
+        extra_words:
+          - Sabado
+          - palaro
+      - type: choice
+        prompt: "'Ensayo' means..."
+        answer: Practice
+        distractors:
+          - Final match
+          - Halftime
+          - Injury
+      - type: match
+        pairs:
+          - tl: manood ng laro
+            en: to watch a game
+          - tl: liga
+            en: league
+          - tl: kampeonato
+            en: championship
+          - tl: palaro
+            en: sports meet
+      - audio: palaro
+        audio_text: Palaro.
+        type: choice
+        prompt: "'Palaro' refers to..."
+        answer: A local sports meet
+        distractors:
+          - A playground
+          - A single match
+          - A gym
+      - type: translate
+        prompt_tl: Nanonood kami ng laro tuwing Linggo.
+        answer_en: We watch the game every Sunday.
+        extra_words:
+          - play
+          - Saturday
+          - league
+      - type: translate
+        prompt_en: The championship is next month.
+        answer_tl: Sa susunod na buwan ang kampeonato.
+        extra_words:
+          - liga
+          - kahapon
+          - laro
+      - type: fill_blank
+        sentence: May ___ sa barangay tuwing tag-init.
+        translation: There is a sports meet in the barangay every summer.
+        answer: palaro
+        options:
+          - palaro
+          - liga
+          - iskor
+          - koponan
+  - id: sports-basics-6-review-01
+    title: Talking sports - Recognition
+    xp: 10
+    exercises:
+      - audio: sino_ang_nanalo_sa_laro
+        type: listen
+        answer_tl: Sino ang nanalo sa laro
+        extra_words:
+          - kailan
+          - koponan
+      - type: translate
+        prompt_en: Let us play basketball tomorrow.
+        answer_tl: Maglaro tayo ng basketbol bukas.
+        extra_words:
+          - volleyball
+          - kahapon
+          - panalo
+      - audio: basketbol_po_naglalaro_ako_tuwing_weekend
+        audio_text: Basketbol po, naglalaro ako tuwing weekend.
+        type: choice
+        prompt: A friend asks 'Anong sports ang paborito mo?' You answer...
+        answer: Basketbol po, naglalaro ako tuwing weekend
+        distractors:
+          - Wala akong paborito kahit kailan
+          - Nasa bahay ako kahapon
+          - Mahal ang tiket po
+      - type: match
+        pairs:
+          - tl: Anong sports ang gusto mo?
+            en: What sport do you like?
+          - tl: Naglalaro ka ba?
+            en: Do you play?
+          - tl: Sino ang panalo?
+            en: Who won?
+          - tl: Sayang naman.
+            en: What a shame.
+      - type: translate
+        prompt_en: Who won the game?
+        answer_tl: Sino ang nanalo sa laro?
+        extra_words:
+          - natalo
+          - kailan
+          - koponan
+      - type: translate
+        prompt_tl: Sayang, muntik na kaming manalo.
+        answer_en: What a shame, we almost won.
+        extra_words:
+          - lost
+          - again
+          - team
+      - type: fill_blank
+        sentence: ___ naman, ang lapit ng laban.
+        translation: What a shame, the game was so close.
+        answer: Sayang
+        options:
+          - Sayang
+          - Panalo
+          - Salamat
+          - Talaga
+      - type: choice
+        prompt: Congratulating a winning friend, you say...
+        answer: Congrats, ang galing ninyo
+        distractors:
+          - Sayang naman
+          - Talo pala kayo
+          - Ayoko ng basketbol

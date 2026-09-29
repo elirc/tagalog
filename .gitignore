@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.next/
+.turbo/
+.expo/
+*.tsbuildinfo
+.env
+.env.local
+coverage/
+# compiled content bundles are build artifacts
+packages/content/dist/
+
+# synced from packages/content/dist at build time (PERF-01)
+apps/web/public/content/
+
+# Vercel CLI link + local build output (contains .env.production.local)
+.vercel/

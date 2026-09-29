@@ -1,0 +1,399 @@
+# Generated from 090-likes-and-dislikes.yaml. Review pass 8 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: likes-and-dislikes-review-08
+title: Likes and dislikes - Review 8
+section: foundations
+description: "Review likes and dislikes. Recommended interval: three months later."
+tip: Answer from memory before using choices or hints. This long-term retention pass changes the exercise
+  order between reviews.
+lessons:
+  - id: likes-and-dislikes-2-review-08
+    title: Things you dislike - Long-term retention
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: ayaw
+            en: dislike
+          - tl: maingay
+            en: noisy
+          - tl: marumi
+            en: dirty
+          - tl: madilim
+            en: dark
+      - type: choice
+        prompt: Which word is the opposite of 'gusto'?
+        answer: ayaw
+        distractors:
+          - mahilig
+          - paborito
+          - masaya
+      - type: choice
+        prompt: "'Hindi ko gusto ang pelikula' means..."
+        answer: I do not like the movie
+        distractors:
+          - I did not watch the movie
+          - I do not know the movie
+          - I do not have the movie
+      - audio: ayaw_ko_ng_ingay_sa_gabi
+        type: listen
+        answer_tl: Ayaw ko ng ingay sa gabi
+        extra_words:
+          - gusto
+          - umaga
+      - type: fill_blank
+        sentence: ___ ko ng madilim na lugar.
+        translation: I do not like dark places.
+        answer: Ayaw
+        options:
+          - Ayaw
+          - Gusto
+          - Mahilig
+      - type: translate
+        prompt_en: I do not like dirty rooms.
+        answer_tl: Ayaw ko ng maruming kwarto.
+        extra_words:
+          - malinis
+          - bahay
+          - gusto
+      - type: translate
+        prompt_tl: Ayaw niya ng malamig na tubig.
+        answer_en: She does not like cold water.
+        extra_words:
+          - hot
+          - likes
+          - coffee
+      - audio: ayaw_ko_ng_maingay_na_lugar
+        audio_text: Ayaw ko ng maingay na lugar.
+        type: choice
+        prompt: "'Ayaw ko ng maingay na lugar' means..."
+        answer: I do not like noisy places
+        distractors:
+          - I do not like dirty places
+          - I do not like faraway places
+          - I do not like dark places
+  - id: likes-and-dislikes-3-review-08
+    title: Things you like doing - Long-term retention
+    xp: 10
+    exercises:
+      - audio: gusto_kong_matulog_nang_maaga
+        audio_text: Gusto kong matulog nang maaga.
+        type: choice
+        prompt: "'Gusto kong matulog nang maaga' means..."
+        answer: I like to sleep early
+        distractors:
+          - I want to wake up early
+          - I like to sleep late
+          - I have to sleep early
+      - type: match
+        pairs:
+          - tl: Gusto kong matulog.
+            en: I want to sleep.
+          - tl: Gusto kong maglakad.
+            en: I like to walk.
+          - tl: Ayaw kong maglinis.
+            en: I do not like to clean.
+          - tl: Gusto kong kumanta.
+            en: I like to sing.
+      - type: choice
+        prompt: "'Ayaw kong umalis' means..."
+        answer: I do not want to leave
+        distractors:
+          - I do not want to stay
+          - I cannot leave now
+          - I will leave later
+      - type: choice
+        prompt: Why is there a '-ng' in 'Gusto kong kumain'?
+        answer: It links 'gusto ko' to the verb
+        distractors:
+          - It marks the past tense
+          - It makes the verb plural
+          - It makes the sentence polite
+      - audio: gusto_kong_matuto_ng_tagalog
+        type: listen
+        answer_tl: Gusto kong matuto ng Tagalog
+        extra_words:
+          - ayaw
+          - kumain
+      - type: fill_blank
+        sentence: Gusto ___ kumain sa labas ngayon.
+        translation: I want to eat out today.
+        answer: kong
+        options:
+          - kong
+          - mong
+          - niyang
+      - type: translate
+        prompt_en: I like walking in the park.
+        answer_tl: Gusto kong maglakad sa parke.
+        extra_words:
+          - tumakbo
+          - bahay
+          - ayaw
+      - type: translate
+        prompt_tl: Ayaw kong maglinis tuwing Linggo.
+        answer_en: I do not like cleaning on Sundays.
+        extra_words:
+          - cooking
+          - Saturday
+          - want
+  - id: likes-and-dislikes-4-review-08
+    title: Asking others - Long-term retention
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Ano ang paborito mong kanta?
+        answer_en: What is your favorite song?
+        extra_words:
+          - movie
+          - color
+          - where
+      - audio: gusto_mo_ba_ng_kape
+        audio_text: Gusto mo ba ng kape?
+        type: choice
+        prompt: "'Gusto mo ba ng kape?' asks..."
+        answer: Would you like coffee?
+        distractors:
+          - Do you drink coffee?
+          - Is the coffee good?
+          - Where is the coffee?
+      - type: match
+        pairs:
+          - tl: Gusto mo ba ito?
+            en: Do you like this?
+          - tl: Ano ang gusto mo?
+            en: What do you want?
+          - tl: Ayaw mo ba nito?
+            en: You do not like this?
+          - tl: Gusto mo bang sumama?
+            en: Do you want to come along?
+      - type: choice
+        prompt: Which question asks what someone wants?
+        answer: Ano ang gusto mo?
+        distractors:
+          - Sino ang gusto mo?
+          - Saan ang gusto mo?
+          - Kailan ang gusto mo?
+      - type: choice
+        prompt: Someone offers you food you do not want. Politely you say...
+        answer: Salamat po, busog pa ako
+        distractors:
+          - Ayoko nga niyan
+          - Bakit po iyan?
+          - Wala po akong pera
+      - audio: ano_ang_gusto_mong_gawin_ngayon
+        type: listen
+        answer_tl: Ano ang gusto mong gawin ngayon
+        extra_words:
+          - saan
+          - bukas
+      - type: fill_blank
+        sentence: ___ mo ba ang lugar na ito?
+        translation: Do you like this place?
+        answer: Gusto
+        options:
+          - Gusto
+          - Saan
+          - Ilan
+      - type: translate
+        prompt_en: Do you want to come along?
+        answer_tl: Gusto mo bang sumama?
+        extra_words:
+          - ayaw
+          - umuwi
+          - siya
+  - id: likes-and-dislikes-5-review-08
+    title: Saying which you prefer - Long-term retention
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I prefer coffee to tea.
+        answer_tl: Mas gusto ko ang kape kaysa sa tsaa.
+        extra_words:
+          - tubig
+          - ayaw
+          - gatas
+      - type: translate
+        prompt_tl: Mas gusto ko ang tahimik na lugar.
+        answer_en: I prefer a quiet place.
+        extra_words:
+          - noisy
+          - dislike
+          - house
+      - audio: mas_gusto_ko_ang_umaga_kaysa_sa_gabi
+        audio_text: Mas gusto ko ang umaga kaysa sa gabi.
+        type: choice
+        prompt: "'Mas gusto ko ang umaga kaysa sa gabi' means..."
+        answer: I prefer the morning to the night
+        distractors:
+          - I prefer the night to the morning
+          - I like the morning and the night
+          - I wake up early in the morning
+      - type: match
+        pairs:
+          - tl: mas gusto
+            en: prefer
+          - tl: kaysa
+            en: than
+          - tl: pareho
+            en: the same
+          - tl: tahimik
+            en: quiet
+      - type: choice
+        prompt: "'Hindi ko masyadong gusto ang pelikula' means..."
+        answer: I do not like the movie very much
+        distractors:
+          - I really like the movie
+          - I have not seen the movie
+          - I do not know the movie
+      - type: choice
+        prompt: "'Pareho lang sa akin' means..."
+        answer: It is the same to me
+        distractors:
+          - It is new to me
+          - It is far from me
+          - It is too much for me
+      - audio: mas_gusto_ko_ang_tsaa
+        type: listen
+        answer_tl: Mas gusto ko ang tsaa
+        extra_words:
+          - kape
+          - ayaw
+      - type: fill_blank
+        sentence: ___ gusto ko ang bahay kaysa sa hotel.
+        translation: I prefer the house to the hotel.
+        answer: Mas
+        options:
+          - Mas
+          - Hindi
+          - Wala
+  - id: likes-and-dislikes-6-review-08
+    title: Talking about what you like - Long-term retention
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ ako sa musika at sa sayaw.
+        translation: I am fond of music and dancing.
+        answer: Mahilig
+        options:
+          - Mahilig
+          - Marunong
+          - Malungkot
+      - type: translate
+        prompt_en: I like this place because it is quiet.
+        answer_tl: Gusto ko ang lugar na ito dahil tahimik.
+        extra_words:
+          - maingay
+          - bahay
+          - ayaw
+      - type: translate
+        prompt_tl: Gusto ko ang musika pero ayaw kong sumayaw.
+        answer_en: I like music but I do not like dancing.
+        extra_words:
+          - singing
+          - movies
+          - hate
+      - audio: gusto_kong_magbasa_at_manood_ng_pelikula
+        audio_text: Gusto kong magbasa at manood ng pelikula.
+        type: choice
+        prompt: A friend asks what you like doing. A natural answer is...
+        answer: Gusto kong magbasa at manood ng pelikula
+        distractors:
+          - Hindi ako marunong magbasa ng libro
+          - Wala akong alam na bagong pelikula
+          - Ayaw ko ng mga libro at pelikula
+      - type: match
+        pairs:
+          - tl: Mahilig ako sa musika.
+            en: I am fond of music.
+          - tl: Gusto ko ang lugar na ito.
+            en: I like this place.
+          - tl: Ayaw ko ng ingay.
+            en: I do not like noise.
+          - tl: Mas gusto ko ito.
+            en: I prefer this one.
+      - type: choice
+        prompt: Which answer says you like both?
+        answer: Pareho kong gusto
+        distractors:
+          - Pareho kong ayaw
+          - Wala akong gusto
+          - Ikaw ang pumili
+      - type: choice
+        prompt: "'Ayaw ko ng malamig' means..."
+        answer: I do not like the cold
+        distractors:
+          - I do not like the heat
+          - I do not drink cold water
+          - I feel cold now
+      - audio: paborito_ko_ang_kulay_berde
+        type: listen
+        answer_tl: Paborito ko ang kulay berde
+        extra_words:
+          - pula
+          - gusto
+  - id: likes-and-dislikes-1-review-08
+    title: Things you like - Long-term retention
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: Which sentence says you like books?
+        answer: Gusto ko ang mga libro
+        distractors:
+          - Ayaw ko ng mga libro
+          - Marami akong libro
+          - Binili ko ang libro
+      - type: choice
+        prompt: "'Paborito' means..."
+        answer: Favorite
+        distractors:
+          - Familiar
+          - Famous
+          - Expensive
+      - audio: gusto_ko_ang_kantang_ito
+        type: listen
+        answer_tl: Gusto ko ang kantang ito
+        extra_words:
+          - ayaw
+          - pelikula
+      - type: fill_blank
+        sentence: ___ ko ang mga lumang kanta.
+        translation: I like old songs.
+        answer: Gusto
+        options:
+          - Gusto
+          - Ayaw
+          - Wala
+      - type: translate
+        prompt_en: My favorite color is red.
+        answer_tl: Pula ang paborito kong kulay.
+        extra_words:
+          - asul
+          - damit
+          - gusto
+      - type: translate
+        prompt_tl: Gusto ko ang pelikulang ito.
+        answer_en: I like this movie.
+        extra_words:
+          - that
+          - song
+          - hate
+      - audio: gusto_ko_ang_kulay_asul
+        audio_text: Gusto ko ang kulay asul.
+        type: choice
+        prompt: "'Gusto ko ang kulay asul' means..."
+        answer: I like the color blue
+        distractors:
+          - I like the color green
+          - I wear blue clothes
+          - I bought a blue bag
+      - type: match
+        pairs:
+          - tl: gusto
+            en: like
+          - tl: paborito
+            en: favorite
+          - tl: kulay
+            en: color
+          - tl: pelikula
+            en: movie

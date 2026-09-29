@@ -1,0 +1,407 @@
+# Generated from 064-jobs-basics.yaml. Review pass 5 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: jobs-basics-review-05
+title: Common jobs - Review 5
+section: foundations
+description: "Review common jobs. Recommended interval: two weeks later."
+tip: Answer from memory before using choices or hints. This production pass changes the exercise order between
+  reviews.
+lessons:
+  - id: jobs-basics-5-review-05
+    title: Mixing jobs - Production
+    xp: 10
+    exercises:
+      - audio: negosyante
+        audio_text: Negosyante.
+        type: choice
+        prompt: "'Negosyante' means..."
+        answer: Businessperson
+        distractors:
+          - Customer
+          - Cashier
+          - Accountant
+      - type: translate
+        prompt_tl: Negosyante ang nanay ko sa palengke.
+        answer_en: My mother is a businesswoman at the market.
+        extra_words:
+          - teacher
+          - father
+          - office
+      - type: translate
+        prompt_en: The barber is my neighbor.
+        answer_tl: Kapitbahay ko ang barbero.
+        extra_words:
+          - tsuper
+          - kaibigan
+          - palengke
+      - type: fill_blank
+        sentence: ___ ng jeepney ang tiyo ko.
+        translation: My uncle is a jeepney driver.
+        answer: Tsuper
+        options:
+          - Tsuper
+          - Barbero
+          - Negosyante
+          - Bumbero
+      - type: choice
+        prompt: Who would you go to for a haircut?
+        answer: barbero
+        distractors:
+          - mekaniko
+          - sundalo
+          - negosyante
+      - audio: negosyante_ang_asawa_niya
+        type: listen
+        answer_tl: Negosyante ang asawa niya
+        extra_words:
+          - guro
+          - tsuper
+      - type: choice
+        prompt: "'Katulong' in a household means..."
+        answer: A helper
+        distractors:
+          - A guest
+          - A landlord
+          - A relative
+      - type: match
+        pairs:
+          - tl: negosyante
+            en: businessperson
+          - tl: katulong
+            en: helper
+          - tl: tsuper
+            en: driver
+          - tl: barbero
+            en: barber
+  - id: jobs-basics-6-review-05
+    title: Talking about your work - Production
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I like my job.
+        answer_tl: Gusto ko ang trabaho ko.
+        extra_words:
+          - ayaw
+          - opisina
+          - mahirap
+      - type: translate
+        prompt_tl: Mahirap ang trabaho ko pero masaya ako.
+        answer_en: My job is hard but I am happy.
+        extra_words:
+          - easy
+          - sad
+          - office
+      - type: fill_blank
+        sentence: Maaga akong ___ sa trabaho tuwing Lunes.
+        translation: I leave for work early every Monday.
+        answer: umaalis
+        options:
+          - umaalis
+          - kumakain
+          - natutulog
+          - nagbabasa
+      - type: choice
+        prompt: Someone says 'Wala akong pasok bukas.' It means...
+        answer: I have no work tomorrow
+        distractors:
+          - I am late tomorrow
+          - I have a meeting tomorrow
+          - I am new at work
+      - audio: masaya_ako_sa_trabaho_ko
+        type: listen
+        answer_tl: Masaya ako sa trabaho ko
+        extra_words:
+          - malungkot
+          - opisina
+      - type: translate
+        prompt_en: I want to work in a hospital someday.
+        answer_tl: Gusto kong magtrabaho sa ospital balang-araw.
+        extra_words:
+          - opisina
+          - ayaw
+          - kahapon
+      - audio: guro_po_ako_sa_elementarya
+        audio_text: Guro po ako sa elementarya.
+        type: choice
+        prompt: A polite way to say what you do is...
+        answer: Guro po ako sa elementarya
+        distractors:
+          - Guro ka po sa elementarya
+          - Guro po ba ako?
+          - Guro po ang elementarya
+      - type: match
+        pairs:
+          - tl: Gusto ko ang trabaho ko.
+            en: I like my job.
+          - tl: Mahirap pero masaya.
+            en: It is hard but fun.
+          - tl: Malayo ang opisina.
+            en: The office is far.
+          - tl: Maaga akong umaalis.
+            en: I leave early.
+  - id: jobs-basics-1-review-05
+    title: Jobs around town - Production
+    xp: 10
+    exercises:
+      - audio: mekaniko_ang_kuya_ko
+        type: listen
+        answer_tl: Mekaniko ang kuya ko
+        extra_words:
+          - karpintero
+          - ate
+      - type: choice
+        prompt: Who fixes a car?
+        answer: mekaniko
+        distractors:
+          - karpintero
+          - kusinero
+          - tindera
+      - type: translate
+        prompt_en: I am a carpenter.
+        answer_tl: Karpintero ako.
+        extra_words:
+          - mekaniko
+          - siya
+          - guro
+      - type: match
+        pairs:
+          - tl: karpintero
+            en: carpenter
+          - tl: mekaniko
+            en: mechanic
+          - tl: kusinero
+            en: cook
+          - tl: mangingisda
+            en: fisherman
+      - audio: karpintero
+        audio_text: Karpintero.
+        type: choice
+        prompt: "'Karpintero' means..."
+        answer: Carpenter
+        distractors:
+          - Mechanic
+          - Painter
+          - Plumber
+      - audio: mangingisda
+        audio_text: Mangingisda.
+        type: choice
+        prompt: "'Mangingisda' means..."
+        answer: Fisherman
+        distractors:
+          - Farmer
+          - Sailor
+          - Vendor
+      - type: translate
+        prompt_tl: Kusinero ang tatay ko.
+        answer_en: My father is a cook.
+        extra_words:
+          - driver
+          - mother
+          - mechanic
+      - type: fill_blank
+        sentence: ___ siya sa palengke.
+        translation: She is a vendor at the market.
+        answer: Tindera
+        options:
+          - Tindera
+          - Kusinero
+          - Karpintero
+  - id: jobs-basics-2-review-05
+    title: Offices and uniforms - Production
+    xp: 10
+    exercises:
+      - audio: abogado_po_ako
+        type: listen
+        answer_tl: Abogado po ako
+        extra_words:
+          - sundalo
+          - siya
+      - type: choice
+        prompt: "'Guwardiya' means..."
+        answer: Security guard
+        distractors:
+          - Soldier
+          - Firefighter
+          - Janitor
+      - type: match
+        pairs:
+          - tl: abogado
+            en: lawyer
+          - tl: bumbero
+            en: firefighter
+          - tl: sundalo
+            en: soldier
+          - tl: sekretarya
+            en: secretary
+      - audio: bumbero
+        audio_text: Bumbero.
+        type: choice
+        prompt: "'Bumbero' means..."
+        answer: Firefighter
+        distractors:
+          - Police officer
+          - Soldier
+          - Guard
+      - type: translate
+        prompt_en: My sister is a lawyer.
+        answer_tl: Abogado ang ate ko.
+        extra_words:
+          - nars
+          - kuya
+          - sundalo
+      - type: translate
+        prompt_tl: Sundalo siya noon.
+        answer_en: He used to be a soldier.
+        extra_words:
+          - now
+          - lawyer
+          - guard
+      - type: fill_blank
+        sentence: Nagtatrabaho ang ___ sa opisina.
+        translation: The secretary works in the office.
+        answer: sekretarya
+        options:
+          - sekretarya
+          - bumbero
+          - sundalo
+          - mekaniko
+      - audio: nagtatrabaho_ako_sa_ospital
+        audio_text: Nagtatrabaho ako sa ospital.
+        type: choice
+        prompt: How do you say 'I work at a hospital'?
+        answer: Nagtatrabaho ako sa ospital
+        distractors:
+          - Nag-aaral ako sa ospital
+          - Pumupunta ako sa ospital
+          - Nakatira ako sa ospital
+  - id: jobs-basics-3-review-05
+    title: Asking about work - Production
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: Which answer fits 'Ano ang trabaho mo?'
+        answer: Drayber ako
+        distractors:
+          - Sa Maynila ako
+          - Bukas na lang
+          - Mabuti naman
+      - type: match
+        pairs:
+          - tl: Ano ang trabaho mo?
+            en: What is your job?
+          - tl: Saan ka nagtatrabaho?
+            en: Where do you work?
+          - tl: Matagal na ba?
+            en: Has it been long?
+          - tl: Gusto mo ba?
+            en: Do you like it?
+      - audio: ano_po_ang_trabaho_ninyo
+        audio_text: Ano po ang trabaho ninyo?
+        type: choice
+        prompt: The polite version of 'Ano ang trabaho mo?' is...
+        answer: Ano po ang trabaho ninyo?
+        distractors:
+          - Ano ba ang trabaho mo?
+          - Ano na ang trabaho mo?
+          - Trabaho mo po ba?
+      - type: translate
+        prompt_tl: Saan ka nagtatrabaho?
+        answer_en: Where do you work?
+        extra_words:
+          - study
+          - live
+          - when
+      - type: translate
+        prompt_en: I work in a small office.
+        answer_tl: Nagtatrabaho ako sa maliit na opisina.
+        extra_words:
+          - malaki
+          - bahay
+          - guro
+      - type: fill_blank
+        sentence: ___ na akong nars ng limang taon.
+        translation: I have been a nurse for five years.
+        answer: Nagtatrabaho
+        options:
+          - Nagtatrabaho
+          - Nag-aaral
+          - Naglalakad
+      - type: choice
+        prompt: "'Wala pa akong trabaho' means..."
+        answer: I do not have a job yet
+        distractors:
+          - I do not like my job
+          - I am late for work
+          - I already quit my job
+      - audio: saan_po_kayo_nagtatrabaho
+        type: listen
+        answer_tl: Saan po kayo nagtatrabaho
+        extra_words:
+          - kailan
+          - bahay
+  - id: jobs-basics-4-review-05
+    title: Work words - Production
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: sahod
+            en: salary
+          - tl: oras ng trabaho
+            en: work hours
+          - tl: bakasyon
+            en: vacation
+          - tl: amo
+            en: boss
+      - audio: amo
+        audio_text: Amo.
+        type: choice
+        prompt: "'Amo' means..."
+        answer: Boss or employer
+        distractors:
+          - Workmate
+          - Customer
+          - Trainee
+      - type: translate
+        prompt_en: My boss is strict.
+        answer_tl: Mahigpit ang amo ko.
+        extra_words:
+          - mabait
+          - sahod
+          - opisina
+      - type: translate
+        prompt_tl: Tuwing Biyernes ang sahod namin.
+        answer_en: Our salary comes every Friday.
+        extra_words:
+          - Monday
+          - boss
+          - office
+      - type: fill_blank
+        sentence: Walo ang ___ ko sa isang araw.
+        translation: I have eight work hours in a day.
+        answer: oras
+        options:
+          - oras
+          - sahod
+          - araw
+          - taon
+      - type: choice
+        prompt: How do you say 'I am on vacation'?
+        answer: Bakasyon ako
+        distractors:
+          - Trabaho ako
+          - Sahod ako
+          - Amo ako
+      - audio: mabait_ang_amo_namin
+        type: listen
+        answer_tl: Mabait ang amo namin
+        extra_words:
+          - mahigpit
+          - sahod
+      - type: choice
+        prompt: "'Overtime' in everyday Manila speech is usually said as..."
+        answer: OT
+        distractors:
+          - OD
+          - TO
+          - OP

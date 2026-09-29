@@ -1,0 +1,377 @@
+# Generated from 043-paying-the-bill.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: paying-the-bill-review-02
+title: Paying the bill - Review 2
+section: foundations
+description: "Review paying the bill. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: paying-the-bill-2-review-02
+    title: Ways to pay - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Do you accept cards?
+        answer_tl: Tumatanggap po ba kayo ng card?
+        extra_words:
+          - cash, wala, bukas
+      - audio: cash_po_ako
+        audio_text: Cash po ako.
+        type: choice
+        prompt: "'Cash po ako' means..."
+        answer: I'll pay in cash
+        distractors:
+          - I have no money
+          - I'll pay by card
+          - I'll pay tomorrow
+      - type: match
+        pairs:
+          - tl: cash
+            en: cash
+          - tl: card
+            en: card
+          - tl: GCash
+            en: mobile wallet
+          - tl: magbayad
+            en: to pay
+      - type: translate
+        prompt_tl: Cash lang po kami, walang card.
+        answer_en: We only take cash, no cards.
+        extra_words:
+          - receipt, tomorrow, table
+      - audio: cash_po_ako
+        type: listen
+        answer_tl: Cash po ako
+        extra_words:
+          - card, bayad
+      - audio: pwede_po_bang_gcash
+        audio_text: Pwede po bang GCash?
+        type: choice
+        prompt: "'Pwede po bang GCash?' means..."
+        answer: Can I pay by mobile wallet?
+        distractors:
+          - Can I have the menu?
+          - Can we sit outside?
+          - Can I get more rice?
+      - type: fill_blank
+        sentence: Cash o ___ po?
+        translation: Cash or card?
+        answer: card
+        options:
+          - card
+          - mesa
+          - kanin
+      - type: translate
+        prompt_tl: Magbabayad na po ako.
+        answer_en: I will pay now.
+        extra_words:
+          - eat, wait, tomorrow
+  - id: paying-the-bill-3-review-02
+    title: Change and coins - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Wala po akong barya.
+        answer_en: I don't have coins.
+        extra_words:
+          - receipt, table, tomorrow
+      - type: translate
+        prompt_en: Here is my payment.
+        answer_tl: Heto po ang bayad ko.
+        extra_words:
+          - sukli, wala, bukas
+      - audio: kulang_po_ang_sukli
+        audio_text: Kulang po ang sukli.
+        type: choice
+        prompt: "'Kulang po ang sukli' means..."
+        answer: The change is short
+        distractors:
+          - The change is too much
+          - I have no change
+          - The bill is correct
+      - type: match
+        pairs:
+          - tl: sukli
+            en: change
+          - tl: barya
+            en: coins
+          - tl: buo
+            en: whole or unbroken
+          - tl: kulang
+            en: short or lacking
+      - type: translate
+        prompt_tl: Sobra po ang sukli ninyo.
+        answer_en: Your change is too much.
+        accept:
+          - You gave me too much change
+        extra_words:
+          - short, coins, tomorrow
+      - audio: wala_po_akong_barya
+        type: listen
+        answer_tl: Wala po akong barya
+        extra_words:
+          - sukli, bayad
+      - audio: sakto_po_ang_bayad
+        audio_text: Sakto po ang bayad.
+        type: choice
+        prompt: "'Sakto po ang bayad' means..."
+        answer: The payment is exact
+        distractors:
+          - The payment is short
+          - The payment is late
+          - The payment is by card
+      - type: fill_blank
+        sentence: Pahingi po ng ___ ko.
+        translation: May I have my change, please.
+        answer: sukli
+        options:
+          - sukli
+          - menu
+          - mesa
+  - id: paying-the-bill-4-review-02
+    title: Splitting the bill - Guided recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ na lang po ang bill namin.
+        translation: Please make our bills separate.
+        answer: Hiwalay
+        options:
+          - Hiwalay
+          - Sama
+          - Dagdag
+      - type: translate
+        prompt_tl: Libre kita ngayon.
+        answer_en: It's my treat today.
+        accept:
+          - I'm treating you today
+        extra_words:
+          - tomorrow, pay, split
+      - type: translate
+        prompt_en: I'll take care of it.
+        answer_tl: Ako na ang bahala.
+        extra_words:
+          - ikaw, wala, bukas
+      - audio: hati_hati_tayo
+        audio_text: Hati-hati tayo.
+        type: choice
+        prompt: "'Hati-hati tayo' means..."
+        answer: Let's split the bill
+        distractors:
+          - I'll pay for everyone
+          - Let's eat together
+          - Let's leave now
+      - type: match
+        pairs:
+          - tl: hati-hati
+            en: split evenly
+          - tl: Ako na.
+            en: I've got it.
+          - tl: libre
+            en: free or treated
+          - tl: separate bill
+            en: separate bills
+      - type: translate
+        prompt_tl: Magkano ang hati ko?
+        answer_en: How much is my share?
+        extra_words:
+          - who, receipt, later
+      - audio: hati_hati_tayo
+        type: listen
+        answer_tl: Hati-hati tayo
+        extra_words:
+          - libre, bahala
+      - audio: salamat_ako_naman_sa_susunod
+        audio_text: Salamat, ako naman sa susunod.
+        type: choice
+        prompt: A friend says 'Ako na ang bahala.' You reply...
+        answer: Salamat, ako naman sa susunod
+        distractors:
+          - Wala akong pera
+          - Mahal ang pagkain
+          - Bukas na lang tayo kakain
+  - id: paying-the-bill-5-review-02
+    title: Tips and service - Guided recall
+    xp: 10
+    exercises:
+      - audio: sa_inyo_na_po_ang_sukli
+        audio_text: Sa inyo na po ang sukli.
+        type: choice
+        prompt: "'Sa inyo na po ang sukli' means..."
+        answer: Keep the change
+        distractors:
+          - Give me my change
+          - The change is short
+          - I have no change
+      - type: fill_blank
+        sentence: ___ na po ang service charge sa bill.
+        translation: The service charge is already included in the bill.
+        answer: Kasama
+        options:
+          - Kasama
+          - Hiwalay
+          - Kulang
+      - type: translate
+        prompt_tl: Hiwalay po ang tip.
+        answer_en: The tip is separate.
+        extra_words:
+          - included, total, coins
+      - type: translate
+        prompt_en: Keep the change.
+        answer_tl: Sa inyo na po ang sukli.
+        extra_words:
+          - akin, wala, bukas
+      - audio: kasama_na_po_ba_ang_service_charge
+        audio_text: Kasama na po ba ang service charge?
+        type: choice
+        prompt: "'Kasama na po ba ang service charge?' means..."
+        answer: Is the service charge included?
+        distractors:
+          - Can I pay by card?
+          - Is the food ready?
+          - Where is the receipt?
+      - type: match
+        pairs:
+          - tl: tip
+            en: tip
+          - tl: service charge
+            en: service charge
+          - tl: kasama
+            en: included
+          - tl: hiwalay
+            en: separate
+      - type: translate
+        prompt_tl: Magaling ang serbisyo dito.
+        answer_en: The service here is good.
+        extra_words:
+          - expensive, slow, food
+      - audio: kasama_na_po_ang_service_charge
+        type: listen
+        answer_tl: Kasama na po ang service charge
+        extra_words:
+          - hiwalay, tip
+  - id: paying-the-bill-6-review-02
+    title: Settling up - Guided recall
+    xp: 10
+    exercises:
+      - audio: sakto_po_ang_bayad_ninyo
+        audio_text: Sakto po ang bayad ninyo.
+        type: choice
+        prompt: The cashier says 'Sakto po ang bayad ninyo.' That means...
+        answer: Your payment is exact
+        distractors:
+          - Your payment is short
+          - You paid by card
+          - You need a receipt
+      - audio: mali_po_ang_bill
+        type: listen
+        answer_tl: Mali po ang bill
+        extra_words:
+          - tama, sukli
+      - type: fill_blank
+        sentence: ___ po ang bill, hindi po tama.
+        translation: The bill is wrong, it is not correct.
+        answer: Mali
+        options:
+          - Mali
+          - Tama
+          - Sakto
+      - type: translate
+        prompt_tl: Pakicheck po ulit ang bill.
+        answer_en: Please check the bill again.
+        extra_words:
+          - pay, cancel, tomorrow
+      - type: match
+        pairs:
+          - tl: Bill po.
+            en: The bill, please.
+          - tl: Cash po.
+            en: In cash.
+          - tl: Salamat po.
+            en: Thank you.
+          - tl: Sukli po.
+            en: My change, please.
+      - type: translate
+        prompt_en: The bill is wrong, we did not order soup.
+        answer_tl: Mali po ang bill, hindi kami umorder ng sabaw.
+        extra_words:
+          - tama, kanin, bukas
+      - audio: kuya_bill_po
+        audio_text: Kuya, bill po.
+        type: choice
+        prompt: You are ready to leave and want the bill. You say...
+        answer: Kuya, bill po
+        distractors:
+          - Kuya, menu po
+          - Kuya, tubig po
+          - Kuya, mesa po
+      - type: translate
+        prompt_en: Thank you, here is the payment.
+        answer_tl: Salamat po, heto po ang bayad.
+        extra_words:
+          - sukli, wala, bukas
+  - id: paying-the-bill-1-review-02
+    title: Asking for the bill - Guided recall
+    xp: 10
+    exercises:
+      - audio: pakisingil_po
+        audio_text: Pakisingil po.
+        type: choice
+        prompt: "'Pakisingil po' means..."
+        answer: The bill, please
+        distractors:
+          - The menu, please
+          - More rice, please
+          - We are leaving now
+      - type: match
+        pairs:
+          - tl: bill
+            en: the bill
+          - tl: resibo
+            en: receipt
+          - tl: kabuuan
+            en: total
+          - tl: bayad
+            en: payment
+      - type: translate
+        prompt_tl: Magkano po ang kabuuan?
+        answer_en: How much is the total?
+        extra_words:
+          - where, who, receipt
+      - audio: magkano_po_lahat
+        audio_text: Magkano po lahat?
+        type: choice
+        prompt: How do you ask for the total?
+        answer: Magkano po lahat?
+        distractors:
+          - Ilan po kayo?
+          - Saan po ang mesa?
+          - Sino po ang kasama?
+      - audio: pakisingil_po
+        type: listen
+        answer_tl: Pakisingil po
+        extra_words:
+          - resibo, bayad
+      - type: fill_blank
+        sentence: Pahingi po ng ___.
+        translation: May I have the receipt, please.
+        answer: resibo
+        options:
+          - resibo
+          - menu
+          - mesa
+      - type: translate
+        prompt_en: The bill, please.
+        answer_tl: Bill po, pakisuyo.
+        extra_words:
+          - menu, wala, bukas
+      - audio: resibo
+        audio_text: Resibo.
+        type: choice
+        prompt: "'Resibo' means..."
+        answer: Receipt
+        distractors:
+          - Change
+          - Tip
+          - Menu

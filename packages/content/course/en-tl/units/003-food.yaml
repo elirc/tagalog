@@ -1,0 +1,284 @@
+id: food
+title: Food
+section: foundations
+description: Order, eat, and say it's delicious.
+tip: >-
+  "Gusto ko ng kape" — gusto (want/like) takes ng before the thing you
+  want. Masarap (delicious) is the word you'll use most at the table.
+lessons:
+  - id: food-1
+    title: At the table
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: kanin, en: rice }
+          - { tl: tubig, en: water }
+          - { tl: tinapay, en: bread }
+          - { tl: itlog, en: egg }
+      - type: choice
+        prompt: "'Kape' means..."
+        answer: Coffee
+        distractors: [Milk, Water, Rice]
+        audio: kape
+      - type: listen
+        audio: tubig
+        answer_tl: Tubig
+        extra_words: [gatas, kape]
+      - type: fill_blank
+        sentence: "Masarap ang ___."
+        translation: "The bread is delicious."
+        answer: tinapay
+        options: [tinapay, tubig, gatas]
+        audio: masarap_ang_tinapay
+      - type: translate
+        prompt_tl: Masarap ang kanin.
+        answer_en: The rice is delicious.
+        extra_words: [bread, water, egg]
+      - type: match
+        pairs:
+          - { tl: gatas, en: milk }
+          - { tl: kape, en: coffee }
+          - { tl: masarap, en: delicious }
+      - type: choice
+        prompt: "You take a bite and love it. Say:"
+        answer: Masarap!
+        distractors: [Paalam!, Nasaan?, Hindi!]
+        audio: masarap
+      - type: translate
+        prompt_en: The coffee is delicious.
+        answer_tl: Masarap ang kape.
+        extra_words: [gatas, tubig, siya]
+  - id: food-2
+    title: I like / I don't like
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Gusto ko ng kape.
+        answer_en: I like coffee.
+        accept: ["I want coffee"]
+        extra_words: [milk, water, not]
+        audio: gusto_ko_ng_kape
+      - type: choice
+        prompt: "'Ayaw ko ng gatas' means..."
+        answer: I don't like milk
+        distractors: [I like milk, I drink milk, More milk please]
+        audio: ayaw_ko_ng_gatas
+        audio_text: Ayaw ko ng gatas.
+      - type: fill_blank
+        sentence: "___ ko ng tubig."
+        translation: "I want water."
+        answer: Gusto
+        options: [Gusto, Ayaw, Masarap]
+      - type: translate
+        prompt_en: I don't like coffee.
+        answer_tl: Ayaw ko ng kape.
+        extra_words: [gusto, gatas, masarap]
+      - type: listen
+        audio: gusto_ko_ng_kape
+        answer_tl: Gusto ko ng kape
+        extra_words: [ayaw, tubig]
+      - type: match
+        pairs:
+          - { tl: gusto, en: like/want }
+          - { tl: ayaw, en: don't like }
+          - { tl: masarap, en: delicious }
+      - type: fill_blank
+        sentence: "Gusto ko ___ tinapay."
+        translation: "I like bread."
+        answer: ng
+        options: [ng, si, ang]
+        hint: '"ng" links the verb to its object.'
+      - type: translate
+        prompt_tl: Gusto ko ng isda at kanin.
+        answer_en: I like fish and rice.
+        extra_words: [bread, chicken, milk]
+        hint: '"at" = and'
+  - id: food-3
+    title: Eating and drinking
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Kumain' means..."
+        answer: Ate
+        distractors: [Drank, Slept, Went]
+        audio: kumain
+      - type: translate
+        prompt_tl: Kumain ako ng kanin.
+        answer_en: I ate rice.
+        extra_words: [drank, water, bread]
+        audio: kumain_ako_ng_kanin
+      - type: translate
+        prompt_tl: Uminom siya ng tubig.
+        answer_en: She drank water.
+        accept: ["He drank water"]
+        extra_words: [ate, coffee, milk]
+        audio: uminom_siya_ng_tubig
+      - type: fill_blank
+        sentence: "___ ako ng itlog."
+        translation: "I ate an egg."
+        answer: Kumain
+        options: [Kumain, Uminom, Gusto]
+      - type: listen
+        audio: kumain_ako_ng_kanin
+        answer_tl: Kumain ako ng kanin
+        extra_words: [uminom, tubig]
+      - type: translate
+        prompt_en: They ate chicken.
+        answer_tl: Kumain sila ng manok.
+        extra_words: [siya, isda, uminom]
+      - type: fill_blank
+        sentence: "Kumain siya ___ mabilis."
+        translation: "She ate quickly."
+        answer: nang
+        options: [nang, ng, na]
+        grading: { ng_nang: true }
+        hint: '"nang" (not "ng") links verbs to adverbs — but we''ll accept both.'
+      - type: match
+        pairs:
+          - { tl: kumain, en: ate }
+          - { tl: uminom, en: drank }
+          - { tl: manok, en: chicken }
+          - { tl: isda, en: fish }
+  - id: food-4
+    title: Please give me
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: pahingi, en: please give me }
+          - { tl: ulam, en: dish (eaten with rice) }
+          - { tl: gulay, en: vegetable }
+          - { tl: prutas, en: fruit }
+      - type: choice
+        prompt: "'Pahingi po ng tubig' means..."
+        answer: Please give me water
+        distractors: [Please give me coffee, Please give me rice, Please give me bread]
+        audio: pahingi_po_ng_tubig
+        audio_text: Pahingi po ng tubig.
+        hint: '"Pahingi ng ___" asks for something; "po" keeps it polite.'
+      - type: translate
+        prompt_tl: Pahingi po ng kanin.
+        answer_en: Please give me rice.
+        accept: ["Rice, please", "Please give me some rice", "May I have some rice, please?"]
+        extra_words: [water, coffee, eat]
+        audio: pahingi_po_ng_kanin
+      - type: translate
+        prompt_en: I like vegetables.
+        answer_tl: Gusto ko ng gulay.
+        extra_words: [ayaw, prutas, ulam]
+      - type: fill_blank
+        sentence: "___ po ng prutas."
+        translation: "Please give me some fruit."
+        answer: Pahingi
+        options: [Pahingi, Masarap, Kumain]
+      - type: listen
+        audio: pahingi_po_ng_tubig
+        answer_tl: Pahingi po ng tubig
+        extra_words: [kanin, gusto]
+      - type: choice
+        prompt: "'Ulam' is..."
+        answer: The dish eaten with rice
+        distractors: [The rice on the plate, A sweet after the meal, A cold drink with ice]
+      - type: translate
+        prompt_tl: Gusto ko ng prutas at gulay.
+        answer_en: I like fruit and vegetables.
+        accept: ["I like fruits and vegetables", "I want fruit and vegetables"]
+        extra_words: [rice, coffee, not]
+        audio: gusto_ko_ng_prutas_at_gulay
+  - id: food-5
+    title: Let's eat!
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: gutom, en: hungry }
+          - { tl: busog, en: full }
+          - { tl: kain tayo, en: let's eat }
+          - { tl: gusto mo ba, en: do you want }
+      - type: choice
+        prompt: "'Gutom ka ba?' asks..."
+        answer: "Are you hungry?"
+        distractors: ["Are you full?", "Are you thirsty?", "Are you tired?"]
+        audio: gutom_ka_ba
+        audio_text: Gutom ka ba?
+      - type: translate
+        prompt_tl: Gutom na ako. Kain tayo!
+        answer_en: I am hungry now. Let's eat!
+        accept: ["I'm hungry now. Let's eat!", "I am hungry. Let's eat!", "I'm hungry. Let's eat!"]
+        extra_words: [full, drink, you]
+        hint: '"na" marks a change: "gutom na" = hungry now.'
+        audio: gutom_na_ako_kain_tayo
+      - type: translate
+        prompt_en: Do you want rice?
+        answer_tl: Gusto mo ba ng kanin?
+        extra_words: [ko, ayaw, tubig]
+      - type: fill_blank
+        sentence: "___ na ako, salamat po."
+        translation: "I am full now, thank you."
+        answer: Busog
+        options: [Busog, Gutom, Masarap]
+      - type: listen
+        audio: kain_na_tayo
+        answer_tl: Kain na tayo
+        accept: ["Kain na tayo!"]
+        extra_words: [gutom, ako]
+        hint: '"Kain tayo!" is the everyday, clipped way to say "Let us eat!".'
+      - type: choice
+        prompt: "It is lunchtime and you call everyone to the table. Say:"
+        answer: Kain na tayo!
+        distractors: [Busog na ako!, Salamat po!, Masarap ito!]
+        audio: kain_na_tayo
+        audio_text: Kain na tayo!
+      - type: translate
+        prompt_tl: Gusto mo ba ng kape?
+        answer_en: Do you want coffee?
+        accept: ["Would you like coffee?", "Do you like coffee?"]
+        extra_words: [water, I, not]
+        audio: gusto_mo_ba_ng_kape
+  - id: food-6
+    title: Meals of the day
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: almusal, en: breakfast }
+          - { tl: tanghalian, en: lunch }
+          - { tl: hapunan, en: dinner }
+          - { tl: meryenda, en: snack }
+      - type: choice
+        prompt: "'Kumain ako ng almusal' means..."
+        answer: I ate breakfast
+        distractors: [I ate lunch, I ate dinner, I ate a snack]
+        audio: kumain_ako_ng_almusal
+        audio_text: Kumain ako ng almusal.
+      - type: translate
+        prompt_tl: Itlog at kanin ang almusal ko.
+        answer_en: My breakfast is egg and rice.
+        accept: ["My breakfast is eggs and rice", "Egg and rice is my breakfast"]
+        extra_words: [lunch, bread, dinner]
+        audio: itlog_at_kanin_ang_almusal_ko
+      - type: translate
+        prompt_en: Lunch is delicious.
+        answer_tl: Masarap ang tanghalian.
+        extra_words: [hapunan, almusal, gusto]
+      - type: fill_blank
+        sentence: "Kumain sila ng ___ sa umaga."
+        translation: "They ate breakfast in the morning."
+        answer: almusal
+        options: [almusal, hapunan, tanghalian]
+        hint: '"sa umaga" = in the morning.'
+      - type: listen
+        audio: masarap_ang_hapunan
+        answer_tl: Masarap ang hapunan
+        extra_words: [almusal, tinapay]
+      - type: choice
+        prompt: "'Meryenda' is..."
+        answer: A snack between meals
+        distractors: [The first meal of the day, The last meal of the day, A cup of hot coffee]
+      - type: translate
+        prompt_tl: Uminom kami ng kape sa almusal.
+        answer_en: We drank coffee at breakfast.
+        accept: ["We drank coffee for breakfast"]
+        extra_words: [ate, lunch, they]
+        audio: uminom_kami_ng_kape_sa_almusal

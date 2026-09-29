@@ -1,0 +1,413 @@
+# Generated from 235-museums-churches.yaml. Review pass 6 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: museums-churches-review-06
+title: Museums and churches - Review 6
+section: out-and-about
+description: "Review museums and churches. Recommended interval: one month later."
+tip: Answer from memory before using choices or hints. This durable recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: museums-churches-6-review-06
+    title: At the entrance desk - Durable recall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: matanda
+            en: adult
+          - tl: bata
+            en: child
+          - tl: senior
+            en: senior citizen
+          - tl: resibo
+            en: receipt
+      - type: translate
+        prompt_en: Where do we leave our bags?
+        answer_tl: Saan po namin iiwan ang mga bag namin?
+        extra_words:
+          - kailan
+          - magkano
+          - bukas
+      - audio: dalawang_matanda_at_isang_bata_po
+        audio_text: Dalawang matanda at isang bata po.
+        type: choice
+        prompt: At the desk you say you are two adults and a child. Which is right?
+        answer: Dalawang matanda at isang bata po
+        distractors:
+          - Dalawang bata at isang matanda po
+          - Tatlong matanda po
+          - Isang bata lang po
+      - type: translate
+        prompt_en: Thank you, the museum was very interesting.
+        answer_tl: Salamat po, napakainteresante ng museo.
+        extra_words:
+          - pangit
+          - bukas
+          - mahal
+      - audio: isang_oras_lang_po_ang_bisita
+        audio_text: Isang oras lang po ang bisita.
+        type: choice
+        prompt: "'Isang oras lang po ang bisita' means..."
+        answer: The visit is only one hour
+        distractors:
+          - We open in one hour
+          - One hour has passed
+          - One person per hour
+      - audio: sa_kaliwa_po_ang_daan_papasok
+        type: listen
+        answer_tl: Sa kaliwa po ang daan papasok
+        extra_words:
+          - kanan
+          - labasan
+      - type: fill_blank
+        sentence: Itago po ninyo ang ___ hanggang sa labasan.
+        translation: Please keep the receipt until the exit.
+        answer: resibo
+        options:
+          - resibo
+          - kandila
+          - bag
+      - type: translate
+        prompt_tl: May bayad po ba ang kamera?
+        answer_en: Is there a fee for the camera?
+        extra_words:
+          - ticket
+          - guide
+          - open
+  - id: museums-churches-1-review-06
+    title: Inside the building - Durable recall
+    xp: 10
+    exercises:
+      - audio: pumasok_po_tayo_sa_simbahan
+        type: listen
+        answer_tl: Pumasok po tayo sa simbahan
+        extra_words:
+          - lumabas
+          - museo
+      - type: fill_blank
+        sentence: Nasa ___ ang mga lumang larawan.
+        translation: The old paintings are in the museum.
+        answer: museo
+        options:
+          - museo
+          - simbahan
+          - plaza
+      - type: translate
+        prompt_tl: Napakaganda ng loob ng simbahan.
+        answer_en: The inside of the church is very beautiful.
+        extra_words:
+          - outside
+          - old
+          - tower
+      - audio: museo
+        audio_text: Museo.
+        type: choice
+        prompt: "'Museo' means..."
+        answer: Museum
+        distractors:
+          - Library
+          - Gallery shop
+          - Town hall
+      - audio: kampanaryo
+        audio_text: Kampanaryo.
+        type: choice
+        prompt: "'Kampanaryo' means..."
+        answer: Bell tower
+        distractors:
+          - Courtyard
+          - Chapel
+          - Entrance hall
+      - type: match
+        pairs:
+          - tl: museo
+            en: museum
+          - tl: simbahan
+            en: church
+          - tl: kampanaryo
+            en: bell tower
+          - tl: altar
+            en: altar
+      - type: translate
+        prompt_en: The church is more than two hundred years old.
+        answer_tl: Mahigit dalawang daang taon na ang simbahan.
+        extra_words:
+          - bago
+          - museo
+          - maliit
+      - audio: bulwagan
+        audio_text: Bulwagan.
+        type: choice
+        prompt: "'Bulwagan' means..."
+        answer: Hall
+        distractors:
+          - Doorway
+          - Basement
+          - Staircase
+  - id: museums-churches-2-review-06
+    title: Rules inside - Durable recall
+    xp: 10
+    exercises:
+      - audio: sa_labas_po_ang_bag
+        audio_text: Sa labas po ang bag.
+        type: choice
+        prompt: A guard says 'Sa labas po ang bag.' He means...
+        answer: Bags stay outside
+        distractors:
+          - Your bag is outside
+          - Bags are checked at the exit
+          - Bags cost extra
+      - audio: bawal_pumasok_sa_bahaging_ito
+        type: listen
+        answer_tl: Bawal pumasok sa bahaging ito
+        extra_words:
+          - puwede
+          - museo
+      - type: translate
+        prompt_tl: Patayin po ninyo ang cellphone.
+        answer_en: Please turn off your phone.
+        extra_words:
+          - open
+          - camera
+          - later
+      - type: fill_blank
+        sentence: ___ po tayo, may misa sa loob.
+        translation: Let's keep quiet, there's a mass inside.
+        answer: Manahimik
+        options:
+          - Manahimik
+          - Magsalita
+          - Tumakbo
+      - type: translate
+        prompt_en: Please don't touch the statue.
+        answer_tl: Huwag po ninyong hawakan ang estatwa.
+        extra_words:
+          - kunin
+          - bukas
+          - litrato
+      - audio: bawal_kumuha_ng_litrato
+        audio_text: Bawal kumuha ng litrato.
+        type: choice
+        prompt: "'Bawal kumuha ng litrato' means..."
+        answer: No photos allowed
+        distractors:
+          - Photos are free here
+          - Photos only outside
+          - Ask before taking photos
+      - type: match
+        pairs:
+          - tl: bawal
+            en: not allowed
+          - tl: manahimik
+            en: to keep quiet
+          - tl: huwag hawakan
+            en: do not touch
+          - tl: paumanhin
+            en: my apologies
+      - type: translate
+        prompt_en: Sorry, I didn't know it wasn't allowed.
+        answer_tl: Paumanhin po, hindi ko alam na bawal.
+        extra_words:
+          - salamat
+          - puwede
+          - bukas
+  - id: museums-churches-3-review-06
+    title: Asking about what you see - Durable recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Ano ang kuwento sa likod nito?
+        answer_en: What's the story behind this?
+        extra_words:
+          - price
+          - guide
+          - year
+      - audio: panahon_ng_kastila
+        audio_text: Panahon ng Kastila.
+        type: choice
+        prompt: "'Panahon ng Kastila' refers to..."
+        answer: The Spanish period
+        distractors:
+          - The rainy season
+          - The American period
+          - The war years
+      - audio: mula_pa_ito_noong_panahon_ng_kastila
+        type: listen
+        answer_tl: Mula pa ito noong panahon ng Kastila
+        extra_words:
+          - bago
+          - taon
+      - type: translate
+        prompt_en: What year was this built?
+        answer_tl: Anong taon ito itinayo?
+        extra_words:
+          - sino
+          - saan
+          - mahal
+      - type: fill_blank
+        sentence: Bahagi ito ng ___ ng bayan.
+        translation: This is part of the town's history.
+        answer: kasaysayan
+        options:
+          - kasaysayan
+          - palengke
+          - panahon
+      - type: translate
+        prompt_tl: Sino ang gumawa ng larawang ito?
+        answer_en: Who made this painting?
+        extra_words:
+          - when
+          - statue
+          - buy
+      - audio: gaano_na_katanda_ito
+        audio_text: Gaano na katanda ito?
+        type: choice
+        prompt: "'Gaano na katanda ito?' means..."
+        answer: How old is this?
+        distractors:
+          - How big is this?
+          - How much is this?
+          - Who made this?
+      - type: match
+        pairs:
+          - tl: larawan
+            en: painting
+          - tl: estatwa
+            en: statue
+          - tl: kasaysayan
+            en: history
+          - tl: taon
+            en: year
+  - id: museums-churches-4-review-06
+    title: Guides and tours - Durable recall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: tagapaglibot
+            en: tour guide
+          - tl: paglilibot
+            en: guided tour
+          - tl: paliwanag
+            en: explanation
+          - tl: pila
+            en: queue
+      - type: translate
+        prompt_en: We will join the eleven o'clock tour.
+        answer_tl: Sasama kami sa paglilibot ng alas-onse.
+        extra_words:
+          - alas-dose
+          - bukas
+          - hindi
+      - audio: marunong_po_ba_kayong_mag_ingles
+        audio_text: Marunong po ba kayong mag-Ingles?
+        type: choice
+        prompt: Which sentence asks whether the guide speaks English?
+        answer: Marunong po ba kayong mag-Ingles?
+        distractors:
+          - Taga-rito po ba kayo?
+          - Bukas po ba bukas?
+          - Magkano po ang tiket?
+      - audio: sundan_po_ninyo_ako
+        type: listen
+        answer_tl: Sundan po ninyo ako
+        extra_words:
+          - maghintay
+          - pila
+      - type: translate
+        prompt_tl: Maaari po bang ulitin ninyo ang paliwanag?
+        answer_en: Could you repeat the explanation, please?
+        extra_words:
+          - buy
+          - wait
+          - close
+      - type: fill_blank
+        sentence: Mahaba ang ___ sa labas.
+        translation: The queue outside is long.
+        answer: pila
+        options:
+          - pila
+          - paliwanag
+          - museo
+      - type: translate
+        prompt_en: What time does the next tour start?
+        answer_tl: Anong oras magsisimula ang susunod na paglilibot?
+        extra_words:
+          - magkano
+          - saan
+          - kahapon
+      - audio: may_libreng_paglilibot_po_ba
+        audio_text: May libreng paglilibot po ba?
+        type: choice
+        prompt: "'May libreng paglilibot po ba?' asks..."
+        answer: Is there a free guided tour?
+        distractors:
+          - Is entry free?
+          - Is there a free map?
+          - Is parking free?
+  - id: museums-churches-5-review-06
+    title: Mass and services - Durable recall
+    xp: 10
+    exercises:
+      - audio: anong_oras_ang_misa
+        audio_text: Anong oras ang misa?
+        type: choice
+        prompt: "'Anong oras ang misa?' means..."
+        answer: What time is mass?
+        distractors:
+          - Where is the mass?
+          - Who says the mass?
+          - Is there mass today?
+      - type: match
+        pairs:
+          - tl: misa
+            en: mass
+          - tl: dasal
+            en: prayer
+          - tl: pari
+            en: priest
+          - tl: kandila
+            en: candle
+      - type: translate
+        prompt_tl: Hintayin natin matapos ang misa bago maglibot.
+        answer_en: Let's wait for the mass to end before we look around.
+        extra_words:
+          - photo
+          - priest
+          - morning
+      - audio: nagdarasal_siya
+        audio_text: Nagdarasal siya.
+        type: choice
+        prompt: "'Nagdarasal siya' means..."
+        answer: She is praying
+        distractors:
+          - She is singing
+          - She is lighting a candle
+          - She is leaving
+      - audio: tapos_na_po_ang_misa
+        type: listen
+        answer_tl: Tapos na po ang misa
+        extra_words:
+          - magsisimula
+          - dasal
+      - type: translate
+        prompt_en: Please wear something with sleeves inside the church.
+        answer_tl: Magsuot po kayo ng may manggas sa loob ng simbahan.
+        extra_words:
+          - sapatos
+          - labas
+          - bukas
+      - type: fill_blank
+        sentence: Magsindi tayo ng ___ para sa pamilya.
+        translation: Let's light a candle for the family.
+        answer: kandila
+        options:
+          - kandila
+          - larawan
+          - tiket
+      - type: translate
+        prompt_tl: May misa tuwing alas-sais ng umaga.
+        answer_en: There's a mass every six in the morning.
+        extra_words:
+          - evening
+          - Sunday
+          - priest

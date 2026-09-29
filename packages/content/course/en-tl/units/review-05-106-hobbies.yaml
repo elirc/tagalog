@@ -1,0 +1,320 @@
+# Generated from 106-hobbies.yaml. Review pass 5 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: hobbies-review-05
+title: Hobbies & free time - Review 5
+section: everyday
+description: "Review hobbies & free time. Recommended interval: two weeks later."
+tip: Answer from memory before using choices or hints. This production pass changes the exercise order between
+  reviews.
+lessons:
+  - id: hobbies-1-review-05
+    title: Hobbies and games - Production
+    xp: 10
+    exercises:
+      - audio: naglalaro_sila_ng_basketbol
+        type: listen
+        answer_tl: Naglalaro sila ng basketbol
+        extra_words:
+          - kumakanta
+          - musika
+      - audio: maglaro
+        audio_text: Maglaro
+        type: choice
+        prompt: "'Maglaro' means..."
+        answer: To play
+        distractors:
+          - To sing
+          - To watch
+          - To read
+      - type: translate
+        prompt_tl: Ano ang hilig mo?
+        answer_en: What are you into?
+        accept:
+          - What is your hobby?
+          - What are your hobbies?
+          - What do you like?
+        extra_words:
+          - where
+          - who
+          - game
+      - type: match
+        pairs:
+          - tl: laro
+            en: game
+          - tl: maglaro
+            en: to play
+          - tl: libangan
+            en: hobby
+          - tl: basketbol
+            en: basketball
+      - audio: libangan
+        audio_text: Libangan
+        type: choice
+        prompt: "'Libangan' means..."
+        answer: Hobby
+        distractors:
+          - Game
+          - Sport
+          - Music
+      - type: translate
+        prompt_tl: Naglalaro sila ng basketbol.
+        answer_en: They are playing basketball.
+        accept:
+          - They play basketball
+        extra_words:
+          - singing
+          - music
+          - watching
+      - type: translate
+        prompt_en: I am playing.
+        answer_tl: Naglalaro ako.
+        extra_words:
+          - kumakanta
+          - laro
+          - siya
+      - type: fill_blank
+        sentence: Naglalaro sila ng ___.
+        translation: They are playing basketball.
+        answer: basketbol
+        options:
+          - basketbol
+          - musika
+          - laro
+  - id: hobbies-2-review-05
+    title: Music and dancing - Production
+    xp: 10
+    exercises:
+      - audio: kumakanta_siya
+        type: listen
+        answer_tl: Kumakanta siya
+        extra_words:
+          - sumasayaw
+          - kanta
+      - type: translate
+        prompt_tl: Sumasayaw at kumakanta kami.
+        answer_en: We are dancing and singing.
+        accept:
+          - We dance and sing
+          - We are singing and dancing
+        extra_words:
+          - playing
+          - watching
+          - they
+      - audio: videoke
+        audio_text: Videoke
+        type: choice
+        prompt: Where can you sing along and receive a score?
+        answer: Videoke
+        distractors:
+          - Basketbol
+          - Palengke
+          - Ospital
+      - type: match
+        pairs:
+          - tl: kumakanta
+            en: singing
+          - tl: sumasayaw
+            en: dancing
+          - tl: kanta
+            en: song
+          - tl: musika
+            en: music
+      - audio: kumakanta
+        audio_text: Kumakanta
+        type: choice
+        prompt: "'Kumakanta' means..."
+        answer: Singing (sings)
+        distractors:
+          - Dancing
+          - Playing
+          - Watching
+      - type: translate
+        prompt_tl: Kumakanta siya sa videoke.
+        answer_en: She is singing at the videoke.
+        accept:
+          - He is singing at the videoke
+        extra_words:
+          - dancing
+          - playing
+          - music
+      - type: translate
+        prompt_en: They are dancing.
+        answer_tl: Sumasayaw sila.
+        extra_words:
+          - kumakanta
+          - musika
+          - ako
+      - type: fill_blank
+        sentence: ___ ako ng kanta.
+        translation: I am singing a song.
+        answer: Kumakanta
+        options:
+          - Kumakanta
+          - Sumasayaw
+          - Naglalaro
+      - audio: gitara
+        audio_text: Gitara
+        type: choice
+        prompt: "'Gitara' means..."
+        answer: Guitar
+        distractors:
+          - Song
+          - Music
+          - Movie
+  - id: hobbies-3-review-05
+    title: Gusto kong... - Production
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Gusto ___ maglaro.
+        translation: They want to play.
+        answer: nilang
+        options:
+          - nilang
+          - nila
+          - mong
+      - type: translate
+        prompt_en: We want to watch a movie.
+        answer_tl: Gusto naming manood ng pelikula.
+        extra_words:
+          - kumanta
+          - magbasa
+          - ako
+      - audio: gusto_kong_kumanta
+        audio_text: Gusto kong kumanta.
+        type: choice
+        prompt: "'Gusto kong kumanta' means..."
+        answer: I want to sing
+        distractors:
+          - I am singing
+          - I sang
+          - Do you want to sing?
+      - type: translate
+        prompt_tl: Gusto kong maglaro ng basketbol.
+        answer_en: I want to play basketball.
+        accept:
+          - I like to play basketball
+        extra_words:
+          - sing
+          - watch
+          - read
+      - type: translate
+        prompt_en: I like to sing.
+        answer_tl: Gusto kong kumanta.
+        extra_words:
+          - sumayaw
+          - maglaro
+          - siya
+      - type: fill_blank
+        sentence: Gusto ___ sumayaw.
+        translation: I want to dance.
+        answer: kong
+        options:
+          - kong
+          - ko
+          - ang
+      - audio: manood
+        audio_text: Manood
+        type: choice
+        prompt: "'Manood' means..."
+        answer: To watch
+        distractors:
+          - To play
+          - To sing
+          - To read
+      - type: translate
+        prompt_tl: Gusto niyang manood ng pelikula.
+        answer_en: She wants to watch a movie.
+        accept:
+          - He wants to watch a movie
+          - She likes to watch a movie
+          - He likes to watch a movie
+        extra_words:
+          - read
+          - sing
+          - game
+      - audio: gusto_kong_magbasa
+        type: listen
+        answer_tl: Gusto kong magbasa
+        extra_words:
+          - kumanta
+          - sumayaw
+  - id: hobbies-4-review-05
+    title: My free time - Production
+    xp: 15
+    exercises:
+      - type: match
+        pairs:
+          - tl: naglalaro
+            en: playing
+          - tl: kumakanta
+            en: singing
+          - tl: sumasayaw
+            en: dancing
+          - tl: nanonood
+            en: watching
+      - type: match
+        pairs:
+          - tl: manood
+            en: to watch
+          - tl: magbasa
+            en: to read
+          - tl: kumanta
+            en: to sing
+          - tl: sumayaw
+            en: to dance
+      - audio: paborito
+        audio_text: Paborito
+        type: choice
+        prompt: "'Paborito' means..."
+        answer: Favorite
+        distractors:
+          - Hobby
+          - Sport
+          - Game
+      - type: translate
+        prompt_tl: Ano ang paborito mong libangan?
+        answer_en: What is your favorite hobby?
+        extra_words:
+          - song
+          - movie
+          - sport
+      - type: translate
+        prompt_en: Basketball is my favorite hobby.
+        answer_tl: Basketbol ang paborito kong libangan.
+        extra_words:
+          - kanta
+          - pelikula
+          - gusto
+      - type: fill_blank
+        sentence: Gusto kong ___ ng libro.
+        translation: I like to read a book.
+        answer: magbasa
+        options:
+          - magbasa
+          - manood
+          - maglaro
+      - audio: gusto_niyang_sumayaw
+        type: listen
+        answer_tl: Gusto niyang sumayaw
+        extra_words:
+          - kumanta
+          - maglaro
+      - type: translate
+        prompt_tl: Nanonood kami ng pelikula sa bahay.
+        answer_en: We are watching a movie at home.
+        accept:
+          - We watch a movie at home
+        extra_words:
+          - playing
+          - singing
+          - school
+      - audio: gusto_mo_bang_kumanta
+        audio_text: Gusto mo bang kumanta?
+        type: choice
+        prompt: "You want to invite a friend to sing. Say:"
+        answer: Gusto mo bang kumanta?
+        distractors:
+          - Kumanta ka na
+          - Ayaw kong kumanta
+          - Sumasayaw siya

@@ -1,0 +1,399 @@
+# Generated from 540-folk-songs.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: folk-songs-review-01
+title: Folk songs - Review 1
+section: culture-and-media
+description: "Review folk songs. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: folk-songs-1-review-01
+    title: Kinds of songs - Recognition
+    xp: 10
+    exercises:
+      - audio: oyayi
+        audio_text: Oyayi.
+        type: choice
+        prompt: An "oyayi" is sung to...
+        answer: Put a baby to sleep
+        distractors:
+          - Open a fiesta
+          - Say goodbye at a wake
+          - Start a race
+      - type: choice
+        prompt: A "kundiman" is usually about...
+        answer: Longing and love
+        distractors:
+          - Farming tools
+          - Traffic
+          - School rules
+      - type: translate
+        prompt_tl: Kinakanta ng lola ang oyayi.
+        answer_en: The grandmother sings the lullaby.
+        extra_words:
+          - dances
+          - writes
+          - child
+      - type: fill_blank
+        sentence: ___ ang tawag sa lumang kanta ng bayan.
+        translation: Old songs of the people are called folk songs.
+        answer: Awiting bayan
+        options:
+          - Awiting bayan
+          - Balita
+          - Tula
+      - audio: kinakanta_ng_lola_ang_oyayi
+        type: listen
+        answer_tl: Kinakanta ng lola ang oyayi
+        extra_words:
+          - kundiman
+          - hindi
+      - type: choice
+        prompt: Which is not a folk song genre?
+        answer: Balita
+        distractors:
+          - Kundiman
+          - Oyayi
+          - Awiting bayan
+      - type: translate
+        prompt_en: My grandmother knows many old songs.
+        answer_tl: Marami pong alam na lumang kanta ang lola ko.
+        extra_words:
+          - bago
+          - hindi
+          - tatay
+      - type: match
+        pairs:
+          - tl: awiting bayan
+            en: folk song
+          - tl: kundiman
+            en: traditional love song
+          - tl: oyayi
+            en: lullaby
+          - tl: sayaw
+            en: dance
+  - id: folk-songs-2-review-01
+    title: Bahay Kubo - Recognition
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: A "bahay kubo" is built mainly from...
+        answer: Bamboo and nipa
+        distractors:
+          - Concrete and glass
+          - Brick and steel
+          - Stone and marble
+      - type: translate
+        prompt_tl: Maliit ang bahay kubo pero maraming gulay sa paligid.
+        answer_en: The hut is small but there are many vegetables around it.
+        extra_words:
+          - large
+          - flowers
+          - none
+      - type: fill_blank
+        sentence: Gawa sa ___ ang dingding ng kubo.
+        translation: The walls of the hut are made of bamboo.
+        answer: kawayan
+        options:
+          - kawayan
+          - bakal
+          - salamin
+      - audio: maliit_ang_bahay_kubo
+        type: listen
+        answer_tl: Maliit ang bahay kubo
+        extra_words:
+          - malaki
+          - gulay
+      - type: translate
+        prompt_en: There are many vegetables in the garden.
+        answer_tl: Maraming gulay sa hardin.
+        extra_words:
+          - kaunti
+          - isda
+          - bahay
+      - type: choice
+        prompt: Why do Filipino children learn Bahay Kubo early?
+        answer: It teaches vegetable names in a simple tune
+        distractors:
+          - It is the national anthem
+          - It is required for baptism
+          - It has no words
+      - type: match
+        pairs:
+          - tl: kubo
+            en: hut
+          - tl: kawayan
+            en: bamboo
+          - tl: gulay
+            en: vegetable
+          - tl: nipa
+            en: palm thatch
+      - audio: bahay_kubo
+        audio_text: Bahay kubo.
+        type: choice
+        prompt: Bahay Kubo lists...
+        answer: The vegetables growing around a small house
+        distractors:
+          - The names of rivers
+          - A list of saints
+          - Kinds of fish
+  - id: folk-songs-3-review-01
+    title: Work and the fields - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Hindi biro ang magtanim ng palay.
+        answer_en: Planting rice is no joke.
+        extra_words:
+          - easy
+          - selling
+          - fish
+      - type: fill_blank
+        sentence: Nagtatrabaho sila sa ___ buong araw.
+        translation: They work in the field all day.
+        answer: bukid
+        options:
+          - bukid
+          - opisina
+          - paaralan
+      - audio: hindi_biro_ang_magtanim
+        type: listen
+        answer_tl: Hindi biro ang magtanim
+        extra_words:
+          - madali
+          - palay
+      - type: translate
+        prompt_en: The farmers work from morning to night.
+        answer_tl: Nagtatrabaho ang mga magsasaka mula umaga hanggang gabi.
+        extra_words:
+          - natutulog
+          - hindi
+          - bahay
+      - type: choice
+        prompt: The song is often sung today as...
+        answer: A reminder of the labor behind rice
+        distractors:
+          - A wedding march
+          - A birthday song
+          - A national anthem
+      - type: match
+        pairs:
+          - tl: magtanim
+            en: to plant
+          - tl: palay
+            en: rice plant
+          - tl: bukid
+            en: field
+          - tl: araw-gabi
+            en: day and night
+      - type: choice
+        prompt: The song "Magtanim Ay Di Biro" says that planting rice is...
+        answer: Hard work, bent over from morning to night
+        distractors:
+          - Easy and quick
+          - Only for children
+          - Done once a year
+      - audio: hindi_biro
+        audio_text: Hindi biro.
+        type: choice
+        prompt: "'Di biro' means..."
+        answer: No joke, not easy
+        distractors:
+          - Very funny
+          - Free of charge
+          - Very fast
+  - id: folk-songs-4-review-01
+    title: Songs from other languages - Recognition
+    xp: 15
+    exercises:
+      - type: fill_blank
+        sentence: ___ ang wika ng Dandansoy.
+        translation: Hiligaynon is the language of Dandansoy.
+        answer: Hiligaynon
+        options:
+          - Hiligaynon
+          - Ilocano
+          - Kapampangan
+      - audio: hindi_tagalog_ang_kantang_iyan
+        type: listen
+        answer_tl: Hindi Tagalog ang kantang iyan
+        extra_words:
+          - Ingles
+          - oo
+      - type: translate
+        prompt_en: Every region has its own songs.
+        answer_tl: May sariling kanta ang bawat rehiyon.
+        extra_words:
+          - wala
+          - bahay
+          - isa
+      - type: choice
+        prompt: "'Singsing' in the Kapampangan title means..."
+        answer: Ring
+        distractors:
+          - Song
+          - River
+          - Star
+      - type: match
+        pairs:
+          - tl: Pamulinawen
+            en: Ilocano folk song
+          - tl: Dandansoy
+            en: Hiligaynon folk song
+          - tl: Atin Cu Pung Singsing
+            en: Kapampangan folk song
+          - tl: Sarung Banggi
+            en: Bikol folk song
+      - type: choice
+        prompt: The song "Atin Cu Pung Singsing" is about...
+        answer: A ring that was lost
+        distractors:
+          - A boat that sank
+          - A festival in Manila
+          - A love letter
+      - audio: itinuturo_sa_paaralan
+        audio_text: Itinuturo sa paaralan.
+        type: choice
+        prompt: These songs are taught nationwide because...
+        answer: Schools teach folk songs from several regions
+        distractors:
+          - They are all in Tagalog
+          - They were written in Manila
+          - They are the national anthem
+      - type: translate
+        prompt_tl: Hindi Tagalog ang kantang iyan.
+        answer_en: That song is not in Tagalog.
+        extra_words:
+          - English
+          - new
+          - mine
+  - id: folk-songs-5-review-01
+    title: Dances and games - Recognition
+    xp: 15
+    exercises:
+      - audio: natutong_sumayaw_ang_mga_bata
+        type: listen
+        answer_tl: Natutong sumayaw ang mga bata
+        extra_words:
+          - kumanta
+          - hindi
+      - type: translate
+        prompt_en: We danced at the school program.
+        answer_tl: Sumayaw kami sa programa ng paaralan.
+        extra_words:
+          - kumanta
+          - bukas
+          - siya
+      - type: translate
+        prompt_tl: Mahirap ang tinikling sa una.
+        answer_en: The tinikling is hard at first.
+        extra_words:
+          - easy
+          - later
+          - dance
+      - type: match
+        pairs:
+          - tl: tinikling
+            en: bamboo pole dance
+          - tl: pandanggo
+            en: lamp dance
+          - tl: sayawan
+            en: dance gathering
+          - tl: palakpak
+            en: clapping
+      - audio: tinikling
+        audio_text: Tinikling.
+        type: choice
+        prompt: In tinikling, dancers step between...
+        answer: Two bamboo poles being clapped together
+        distractors:
+          - Two ropes
+          - Rows of chairs
+          - Rings of fire
+      - type: translate
+        prompt_tl: Natutong sumayaw ng tinikling ang mga bata.
+        answer_en: The children learned to dance the tinikling.
+        extra_words:
+          - sing
+          - teachers
+          - forgot
+      - type: fill_blank
+        sentence: Gamit ang ___ sa sayaw na tinikling.
+        translation: Bamboo poles are used in the tinikling dance.
+        answer: kawayan
+        options:
+          - kawayan
+          - papel
+          - bato
+      - type: choice
+        prompt: A "pandanggo sa ilaw" dancer balances...
+        answer: Oil lamps
+        distractors:
+          - Books
+          - Baskets of fish
+          - Bamboo poles
+  - id: folk-songs-6-review-01
+    title: Singing together - Recognition
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_tl: Kinanta namin ito noong bata pa kami.
+        answer_en: We sang this when we were still children.
+        extra_words:
+          - wrote
+          - tomorrow
+          - adults
+      - type: translate
+        prompt_en: My grandfather played the guitar for us.
+        answer_tl: Tumugtog ng gitara ang lolo ko para sa amin.
+        extra_words:
+          - kumanta
+          - hindi
+          - bukas
+      - audio: susubukan_ko_po
+        audio_text: Susubukan ko po.
+        type: choice
+        prompt: An elder asks you to sing. A gracious reply is...
+        answer: Susubukan ko po, pasensya na kung sablay
+        distractors:
+          - Ayoko po
+          - Kayo na lang
+          - Hindi ako kumakanta kailanman
+      - type: translate
+        prompt_en: Please teach me the words.
+        answer_tl: Pakituro po sa akin ang mga salita.
+        extra_words:
+          - kanta
+          - bukas
+          - huwag
+      - type: match
+        pairs:
+          - tl: taludtod
+            en: line of a song
+          - tl: saliw
+            en: accompaniment
+          - tl: sabayan
+            en: to sing along
+          - tl: ulitin
+            en: to repeat
+      - type: fill_blank
+        sentence: ___ mo ako, alam mo naman ang kanta.
+        translation: Sing along with me, you know the song anyway.
+        answer: Sabayan
+        options:
+          - Sabayan
+          - Iwanan
+          - Kalimutan
+      - audio: alam_mo_ba_ang_kantang_ito
+        type: listen
+        answer_tl: Alam mo ba ang kantang ito
+        extra_words:
+          - hindi
+          - sayaw
+      - type: choice
+        prompt: Which line asks someone to repeat a verse?
+        answer: Pakiulit po ng taludtod
+        distractors:
+          - Tumigil na po kayo
+          - Huwag na po
+          - Bilisan ninyo

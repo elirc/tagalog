@@ -1,0 +1,272 @@
+id: last-week-next-week
+title: Last week, next week
+section: foundations
+description: Place events in time with yesterday, later, last week, and next week, and match the verb to them.
+tip: >-
+  "Noong" points back and "sa" points forward: "noong isang linggo" is last
+  week, "sa susunod na linggo" is next week. The same pair works with days:
+  "noong Lunes" is the Monday that passed, "sa Lunes" the coming one. Within
+  today, "kanina" is earlier and "mamaya" is later. Match the verb: "Pumunta
+  ako kahapon." but "Pupunta ako bukas."
+lessons:
+  - id: last-week-next-week-1
+    title: Yesterday and tomorrow
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: kahapon, en: yesterday }
+          - { tl: ngayon, en: today }
+          - { tl: bukas, en: tomorrow }
+          - { tl: kagabi, en: last night }
+      - type: choice
+        prompt: "'Umulan nang malakas kahapon' means..."
+        answer: It rained hard yesterday
+        distractors: [It rained hard last night, It will rain hard tomorrow, It rains hard every day]
+        audio: umulan_nang_malakas_kahapon
+        audio_text: Umulan nang malakas kahapon.
+      - type: translate
+        prompt_tl: Pupunta ako sa palengke bukas.
+        answer_en: I will go to the market tomorrow.
+        extra_words: [went, yesterday]
+      - type: translate
+        prompt_en: I worked yesterday.
+        answer_tl: Nagtrabaho ako kahapon.
+        extra_words: [bukas, ngayon]
+      - type: fill_blank
+        sentence: "Pupunta kami sa simbahan ___."
+        translation: "We will go to church tomorrow."
+        answer: bukas
+        options: [bukas, kahapon, kagabi]
+      - type: listen
+        audio: natulog_ako_nang_maaga_kagabi
+        answer_tl: Natulog ako nang maaga kagabi
+        extra_words: [bukas, gumising]
+      - type: choice
+        prompt: "'Kagabi' means..."
+        answer: Last night
+        distractors: [Tonight, Tomorrow night, Every night]
+      - type: choice
+        prompt: "Which sentence is about yesterday?"
+        answer: "Kumain kami sa labas kahapon"
+        distractors:
+          - "Kakain kami sa labas bukas"
+          - "Kumakain kami sa labas ngayon"
+          - "Kakain kami sa labas mamaya"
+  - id: last-week-next-week-2
+    title: Earlier and later today
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: kanina, en: earlier }
+          - { tl: mamaya, en: later }
+          - { tl: ngayon, en: now }
+          - { tl: kaninang umaga, en: earlier this morning }
+      - type: choice
+        prompt: "'Tumawag siya kanina' means..."
+        answer: He called earlier
+        distractors: [He will call later, He calls every day, He called yesterday]
+        audio: tumawag_siya_kanina
+        audio_text: Tumawag siya kanina.
+      - type: translate
+        prompt_tl: Mamayang gabi ako uuwi.
+        answer_en: I will go home later tonight.
+        extra_words: [morning, arrived]
+      - type: translate
+        prompt_en: I will eat later.
+        answer_tl: Kakain ako mamaya.
+        extra_words: [kanina, ngayon]
+      - type: fill_blank
+        sentence: "Bumili ako ng tinapay ___ umaga."
+        translation: "I bought bread earlier this morning."
+        answer: kaninang
+        options: [kaninang, mamayang, tuwing]
+      - type: listen
+        audio: mamaya_na_lang_tayo_pumunta
+        answer_tl: Mamaya na lang tayo pumunta
+        extra_words: [kanina, bukas]
+      - type: choice
+        prompt: "'Kanina' and 'mamaya' both point to..."
+        answer: Times within today
+        distractors: [Days of the week, Times last week, Times next month]
+      - type: choice
+        prompt: "Which word fits an action already done?"
+        answer: kanina
+        distractors: [mamaya, bukas, makalawa]
+  - id: last-week-next-week-3
+    title: Last week and last month
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: noong isang linggo, en: last week }
+          - { tl: noong isang buwan, en: last month }
+          - { tl: noong isang taon, en: last year }
+          - { tl: noong Lunes, en: last Monday }
+      - type: choice
+        prompt: "'Pumunta ako sa Maynila noong isang linggo' means..."
+        answer: I went to Manila last week
+        distractors:
+          - I will go to Manila next week
+          - I went to Manila last month
+          - I go to Manila every week
+        audio: pumunta_ako_sa_maynila_noong_isang_linggo
+        audio_text: Pumunta ako sa Maynila noong isang linggo.
+      - type: translate
+        prompt_tl: Bumili kami ng kotse noong isang buwan.
+        answer_en: We bought a car last month.
+        extra_words: [year, house]
+      - type: translate
+        prompt_en: I started working last year.
+        answer_tl: Nagsimula akong magtrabaho noong isang taon.
+        extra_words: [linggo, siya]
+      - type: fill_blank
+        sentence: "___ isang linggo, nagbakasyon kami sa probinsya."
+        translation: "Last week, we had a vacation in the province."
+        answer: Noong
+        options: [Noong, Sa, Tuwing]
+      - type: listen
+        audio: nagkasakit_siya_noong_isang_linggo
+        answer_tl: Nagkasakit siya noong isang linggo
+        extra_words: [bukas, gumaling]
+      - type: choice
+        prompt: "'Noong' points to..."
+        answer: A time in the past
+        distractors: [A time in the future, A repeated habit, A place far away]
+      - type: choice
+        prompt: "Which verb form fits 'noong isang taon'?"
+        answer: nagtrabaho
+        distractors: [magtatrabaho, nagtatrabaho, magtrabaho]
+  - id: last-week-next-week-4
+    title: Next week and next month
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: sa susunod na linggo, en: next week }
+          - { tl: sa susunod na buwan, en: next month }
+          - { tl: sa susunod na taon, en: next year }
+          - { tl: sa Biyernes, en: on Friday }
+      - type: choice
+        prompt: "'Pupunta kami sa Baguio sa susunod na linggo' means..."
+        answer: We will go to Baguio next week
+        distractors:
+          - We went to Baguio last week
+          - We will go to Baguio next month
+          - We go to Baguio every year
+        audio: pupunta_kami_sa_baguio_sa_susunod_na_linggo
+        audio_text: Pupunta kami sa Baguio sa susunod na linggo.
+      - type: translate
+        prompt_tl: Uuwi ako sa probinsya sa susunod na buwan.
+        answer_en: I will go home to the province next month.
+        extra_words: [week, went]
+      - type: translate
+        prompt_en: We will move next year.
+        answer_tl: Lilipat kami sa susunod na taon.
+        extra_words: [buwan, kahapon]
+      - type: fill_blank
+        sentence: "Sa ___ na linggo ako magsisimula."
+        translation: "I will start next week."
+        answer: susunod
+        options: [susunod, nakaraan, bawat]
+      - type: listen
+        audio: may_bakasyon_kami_sa_susunod_na_buwan
+        answer_tl: May bakasyon kami sa susunod na buwan
+        extra_words: [linggo, wala]
+      - type: choice
+        prompt: "Which phrase points to the future?"
+        answer: "Sa susunod na linggo"
+        distractors: ["Noong isang linggo", "Noong isang buwan", "Kagabi pa lang"]
+      - type: choice
+        prompt: "'Lilipat kami sa susunod na taon' means..."
+        answer: We will move next year
+        distractors: [We moved last year, We move every year, We are moving now]
+  - id: last-week-next-week-5
+    title: Days around today
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: makalawa, en: the day after tomorrow }
+          - { tl: kamakalawa, en: the day before yesterday }
+          - { tl: sa Lunes, en: on Monday }
+          - { tl: kailan, en: when }
+      - type: choice
+        prompt: "'Babalik ako makalawa' means..."
+        answer: I will come back the day after tomorrow
+        distractors:
+          - I came back the day before yesterday
+          - I will come back tomorrow afternoon
+          - I came back here early this morning
+        audio: babalik_ako_makalawa
+        audio_text: Babalik ako makalawa.
+      - type: translate
+        prompt_tl: Dumating siya kamakalawa.
+        answer_en: He arrived the day before yesterday.
+        extra_words: [tomorrow, left]
+      - type: translate
+        prompt_en: I will see the doctor on Monday.
+        answer_tl: Magpapatingin ako sa doktor sa Lunes.
+        extra_words: [Martes, kahapon]
+      - type: fill_blank
+        sentence: "Umalis siya ___ Lunes."
+        translation: "She left last Monday."
+        answer: noong
+        options: [noong, sa, tuwing]
+      - type: listen
+        audio: kailan_ka_babalik_dito
+        answer_tl: Kailan ka babalik dito
+        extra_words: [saan, bukas]
+      - type: choice
+        prompt: "'Sa Lunes' points to..."
+        answer: The coming Monday
+        distractors: [The Monday that passed, Every Monday, Monday morning only]
+      - type: choice
+        prompt: "Someone asks 'Kailan ka dumating?'. They want..."
+        answer: The day you arrived
+        distractors: [The place you came from, The person you came with, The time you will leave]
+  - id: last-week-next-week-6
+    title: Putting it together
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Kailan ka umalis?", en: "When did you leave?" }
+          - { tl: "Kailan ka babalik?", en: "When will you come back?" }
+          - { tl: "ngayong linggo", en: "this week" }
+          - { tl: "ngayong buwan", en: "this month" }
+      - type: choice
+        prompt: "'Abala ako ngayong linggo pero libre ako sa susunod' means..."
+        answer: I am busy this week but free next week
+        distractors:
+          - I was busy last week but I am free now
+          - I am free this week but busy next week
+          - I am busy this week and also next week
+        audio: abala_ako_ngayong_linggo_pero_libre_ako_sa_susunod
+        audio_text: Abala ako ngayong linggo pero libre ako sa susunod.
+      - type: translate
+        prompt_tl: Nagtrabaho ako kahapon at magpapahinga ako bukas.
+        answer_en: I worked yesterday and I will rest tomorrow.
+        extra_words: [today, slept]
+      - type: translate
+        prompt_en: We watched a movie last week.
+        answer_tl: Nanood kami ng sine noong isang linggo.
+        extra_words: [bukas, kakain]
+      - type: fill_blank
+        sentence: "___ ako sa doktor noong isang linggo."
+        translation: "I went to the doctor last week."
+        answer: Pumunta
+        options: [Pumunta, Pupunta, Pumupunta]
+      - type: listen
+        audio: ngayong_linggo_ako_maglilinis_ng_bahay
+        answer_tl: Ngayong linggo ako maglilinis ng bahay
+        extra_words: [kahapon, naglinis]
+      - type: choice
+        prompt: "'Noong isang linggo' and 'sa susunod na linggo' differ in..."
+        answer: Past versus future
+        distractors: [Polite versus casual, Singular versus plural, Question versus answer]
+      - type: choice
+        prompt: "Which sentence goes with 'bukas'?"
+        answer: "Maglalaba ako bukas"
+        distractors: ["Naglaba ako kahapon", "Naglalaba ako ngayon", "Naglaba ako kagabi"]

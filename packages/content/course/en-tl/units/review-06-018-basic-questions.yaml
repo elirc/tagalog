@@ -1,0 +1,409 @@
+# Generated from 018-basic-questions.yaml. Review pass 6 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: basic-questions-review-06
+title: Who, what and where - Review 6
+section: foundations
+description: "Review who, what and where. Recommended interval: one month later."
+tip: Answer from memory before using choices or hints. This durable recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: basic-questions-6-review-06
+    title: An interview - Durable recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Kailan po kayo lumipat dito?
+        answer_en: When did you move here?
+        extra_words:
+          - why
+          - leave
+          - there
+      - type: match
+        pairs:
+          - tl: kapitbahay
+            en: neighbor
+          - tl: bago
+            en: new
+          - tl: lumipat
+            en: to move
+          - tl: tanong
+            en: question
+      - audio: taga_saan_po_kayo
+        audio_text: Taga-saan po kayo?
+        type: choice
+        prompt: You meet a new neighbor. Which opening question fits best?
+        answer: Taga-saan po kayo?
+        distractors:
+          - Magkano po kayo?
+          - Bakit po kayo?
+          - Ilan po kayo?
+      - type: translate
+        prompt_tl: Salamat sa pagsagot sa mga tanong ko.
+        answer_en: Thanks for answering my questions.
+        extra_words:
+          - asking
+          - your
+          - sorry
+      - audio: magkano_ang_sahod_mo
+        audio_text: Magkano ang sahod mo?
+        type: choice
+        prompt: Which question is too personal for a first meeting?
+        answer: Magkano ang sahod mo?
+        distractors:
+          - Taga-saan ka?
+          - Ano ang trabaho mo?
+          - Ilang taon ka na?
+      - type: translate
+        prompt_en: How many are you in the house?
+        answer_tl: Ilan po kayo sa bahay?
+        extra_words:
+          - sino
+          - kailan
+          - ako
+      - audio: bago_po_kami_dito
+        type: listen
+        answer_tl: Bago po kami dito
+        extra_words:
+          - taga
+          - kayo
+      - type: fill_blank
+        sentence: ___ po ang pangalan ninyo?
+        translation: What is your name?
+        answer: Ano
+        options:
+          - Ano
+          - Sino
+          - Saan
+  - id: basic-questions-1-review-06
+    title: Sino and ano - Durable recall
+    xp: 10
+    exercises:
+      - audio: kanino_ang_bag_na_ito
+        audio_text: Kanino ang bag na ito?
+        type: choice
+        prompt: How do you ask whose bag this is?
+        answer: Kanino ang bag na ito?
+        distractors:
+          - Sino ang bag na ito?
+          - Ano ang bag na ito?
+          - Alin ang bag na ito?
+      - audio: ano_ang_trabaho_mo
+        type: listen
+        answer_tl: Ano ang trabaho mo
+        extra_words:
+          - sino
+          - pangalan
+      - type: fill_blank
+        sentence: ___ ang nagluto nito?
+        translation: Who cooked this?
+        answer: Sino
+        options:
+          - Sino
+          - Ano
+          - Saan
+      - type: translate
+        prompt_tl: Ano ang trabaho mo?
+        answer_en: What is your job?
+        extra_words:
+          - name
+          - where
+          - who
+      - audio: sino_ang_kasama_mo
+        audio_text: Sino ang kasama mo?
+        type: choice
+        prompt: "'Sino ang kasama mo?' asks..."
+        answer: Who is with you?
+        distractors:
+          - What are you doing?
+          - Where are you going?
+          - When did you arrive?
+      - type: match
+        pairs:
+          - tl: sino
+            en: who
+          - tl: ano
+            en: what
+          - tl: kanino
+            en: whose
+          - tl: alin
+            en: which
+      - type: translate
+        prompt_tl: Alin ang mas masarap?
+        answer_en: Which one is tastier?
+        extra_words:
+          - cheaper
+          - who
+          - this
+      - type: translate
+        prompt_en: Who is that?
+        answer_tl: Sino iyon?
+        extra_words:
+          - ano
+          - ito
+          - saan
+  - id: basic-questions-2-review-06
+    title: Saan and nasaan - Durable recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Where is the market?
+        answer_tl: Nasaan ang palengke?
+        extra_words:
+          - saan
+          - bahay
+          - ito
+      - audio: saan_ka_nagtatrabaho
+        audio_text: Saan ka nagtatrabaho?
+        type: choice
+        prompt: Which asks where someone works?
+        answer: Saan ka nagtatrabaho?
+        distractors:
+          - Nasaan ang trabaho mo?
+          - Ano ang trabaho mo?
+          - Kailan ka nagtatrabaho?
+      - audio: saan_ka_pupunta
+        type: listen
+        answer_tl: Saan ka pupunta
+        extra_words:
+          - nasaan
+          - siya
+      - type: fill_blank
+        sentence: ___ ang banyo po?
+        translation: Where is the bathroom?
+        answer: Nasaan
+        options:
+          - Nasaan
+          - Saan
+          - Kailan
+      - type: translate
+        prompt_tl: Saan ka pupunta?
+        answer_en: Where are you going?
+        extra_words:
+          - coming
+          - when
+          - who
+      - type: match
+        pairs:
+          - tl: saan
+            en: where to
+          - tl: nasaan
+            en: where is
+          - tl: taga-saan
+            en: where from
+          - tl: hanggang saan
+            en: how far
+      - type: choice
+        prompt: Which word asks where something is located?
+        answer: nasaan
+        distractors:
+          - saan
+          - kailan
+          - paano
+      - type: translate
+        prompt_tl: Taga-saan ang pamilya mo?
+        answer_en: Where is your family from?
+        extra_words:
+          - going
+          - house
+          - when
+  - id: basic-questions-3-review-06
+    title: Kailan and ilan - Durable recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Kailan ang kaarawan mo?
+        answer_en: When is your birthday?
+        extra_words:
+          - where
+          - party
+          - how
+      - type: translate
+        prompt_en: How many children do you have?
+        answer_tl: Ilan ang anak mo?
+        extra_words:
+          - sino
+          - bahay
+          - kailan
+      - audio: gaano_katagal_ang_biyahe
+        audio_text: Gaano katagal ang biyahe?
+        type: choice
+        prompt: Which asks how long the trip takes?
+        answer: Gaano katagal ang biyahe?
+        distractors:
+          - Kailan ang biyahe?
+          - Ilan ang biyahe?
+          - Saan ang biyahe?
+      - audio: kailan_ka_babalik
+        type: listen
+        answer_tl: Kailan ka babalik
+        extra_words:
+          - saan
+          - sino
+      - type: fill_blank
+        sentence: ___ kayo sa bahay?
+        translation: How many of you are there at home?
+        answer: Ilan
+        options:
+          - Ilan
+          - Sino
+          - Kailan
+      - type: translate
+        prompt_tl: Kailan ka dumating?
+        answer_en: When did you arrive?
+        extra_words:
+          - leave
+          - where
+          - who
+      - audio: anong_oras_ka_aalis
+        audio_text: Anong oras ka aalis?
+        type: choice
+        prompt: "'Anong oras ka aalis?' asks..."
+        answer: What time are you leaving?
+        distractors:
+          - Where are you going?
+          - How long is the trip?
+          - Who is leaving?
+      - type: match
+        pairs:
+          - tl: kailan
+            en: when
+          - tl: ilan
+            en: how many
+          - tl: anong oras
+            en: what time
+          - tl: gaano katagal
+            en: how long
+  - id: basic-questions-4-review-06
+    title: Bakit and paano - Durable recall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: bakit
+            en: why
+          - tl: paano
+            en: how
+          - tl: kasi
+            en: because
+          - tl: magkano
+            en: how much
+      - type: translate
+        prompt_tl: Paano ito gamitin?
+        answer_en: How do I use this?
+        accept:
+          - How is this used
+        extra_words:
+          - why
+          - buy
+          - that
+      - type: translate
+        prompt_en: Why is it closed?
+        answer_tl: Bakit sarado?
+        extra_words:
+          - bukas
+          - paano
+          - kailan
+      - audio: kasi_pagod_na_ako
+        audio_text: Kasi pagod na ako.
+        type: choice
+        prompt: Which answer fits 'Bakit ka umuwi?'
+        answer: Kasi pagod na ako
+        distractors:
+          - Sa jeep po
+          - Alas-singko
+          - Sa bahay namin
+      - audio: bakit_po
+        type: listen
+        answer_tl: Bakit po
+        extra_words:
+          - paano
+          - saan
+      - type: fill_blank
+        sentence: ___ ang isang kilo ng mangga?
+        translation: How much is a kilo of mangoes?
+        answer: Magkano
+        options:
+          - Magkano
+          - Ilan
+          - Paano
+      - type: translate
+        prompt_tl: Paano ka pumunta dito?
+        answer_en: How did you get here?
+        extra_words:
+          - why
+          - when
+          - leave
+      - audio: bakit_ka_nahuli
+        audio_text: Bakit ka nahuli?
+        type: choice
+        prompt: "'Bakit ka nahuli?' asks..."
+        answer: Why were you late?
+        distractors:
+          - How did you get here?
+          - When did you leave?
+          - Who came late?
+  - id: basic-questions-5-review-06
+    title: Questions with ba - Durable recall
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: Where does 'ba' usually go?
+        answer: Right after the first word
+        distractors:
+          - At the very end
+          - At the very start
+          - Before the verb
+      - type: match
+        pairs:
+          - tl: ba
+            en: question particle
+          - tl: oo
+            en: yes
+          - tl: hindi
+            en: no
+          - tl: siguro
+            en: maybe
+      - type: translate
+        prompt_tl: Pwede ba tayong magtanong?
+        answer_en: Can we ask a question?
+        extra_words:
+          - they
+          - answer
+          - later
+      - type: translate
+        prompt_en: Is this yours?
+        answer_tl: Sa iyo ba ito?
+        extra_words:
+          - akin
+          - doon
+          - ano
+      - audio: masarap_ba_ang_pagkain
+        audio_text: Masarap ba ang pagkain?
+        type: choice
+        prompt: Which is a correct yes-no question?
+        answer: Masarap ba ang pagkain?
+        distractors:
+          - Ba masarap ang pagkain?
+          - Masarap ang pagkain ba masarap?
+          - Ano ba masarap?
+      - audio: marunong_ka_ba_mag_tagalog
+        type: listen
+        answer_tl: Marunong ka ba mag-Tagalog
+        extra_words:
+          - hindi
+          - po
+      - type: fill_blank
+        sentence: Marunong ka ___ mag-Tagalog?
+        translation: Do you know how to speak Tagalog?
+        answer: ba
+        options:
+          - ba
+          - na
+          - po
+      - type: translate
+        prompt_tl: Bago ka ba dito?
+        answer_en: Are you new here?
+        extra_words:
+          - old
+          - there
+          - going

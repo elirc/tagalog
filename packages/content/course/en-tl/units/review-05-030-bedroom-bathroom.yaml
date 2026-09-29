@@ -1,0 +1,413 @@
+# Generated from 030-bedroom-bathroom.yaml. Review pass 5 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: bedroom-bathroom-review-05
+title: Bedroom and bathroom - Review 5
+section: foundations
+description: "Review bedroom and bathroom. Recommended interval: two weeks later."
+tip: Answer from memory before using choices or hints. This production pass changes the exercise order between
+  reviews.
+lessons:
+  - id: bedroom-bathroom-5-review-05
+    title: Keeping it tidy - Production
+    xp: 10
+    exercises:
+      - audio: ligpitin_mo_ang_kama_mo
+        audio_text: Ligpitin mo ang kama mo.
+        type: choice
+        prompt: "'Ligpitin mo ang kama mo' means..."
+        answer: Make your bed
+        distractors:
+          - Sweep your room
+          - Wash your clothes
+          - Close the window
+      - type: translate
+        prompt_tl: Naglalaba ako tuwing Sabado.
+        answer_en: I do the laundry every Saturday.
+        extra_words:
+          - sweep
+          - Sunday
+          - clean
+      - type: fill_blank
+        sentence: ___ ka muna ng sahig.
+        translation: Sweep the floor first.
+        answer: Magwalis
+        options:
+          - Magwalis
+          - Maglaba
+          - Maligo
+      - audio: naglalaba_ako_tuwing_sabado
+        type: listen
+        answer_tl: Naglalaba ako tuwing Sabado
+        extra_words:
+          - naglilinis
+          - Linggo
+      - audio: banyo
+        audio_text: Banyo.
+        type: choice
+        prompt: Which room needs cleaning most often?
+        answer: banyo
+        distractors:
+          - aparador
+          - hagdan
+          - terasa
+      - type: translate
+        prompt_en: My room is messy.
+        answer_tl: Magulo ang kwarto ko.
+        extra_words:
+          - malinis
+          - bahay
+          - hindi
+      - type: translate
+        prompt_tl: Tulungan mo akong magligpit.
+        answer_en: Help me tidy up.
+        extra_words:
+          - cook
+          - later
+          - alone
+      - type: match
+        pairs:
+          - tl: maglinis
+            en: to clean
+          - tl: magligpit
+            en: to tidy up
+          - tl: maglaba
+            en: to do laundry
+          - tl: magwalis
+            en: to sweep
+  - id: bedroom-bathroom-6-review-05
+    title: Morning and night - Production
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Pagkatapos maligo, nagbihis ako.
+        answer_en: After bathing, I got dressed.
+        extra_words:
+          - before
+          - ate
+          - slept
+      - type: fill_blank
+        sentence: Magsipilyo ka ___ matulog.
+        translation: Brush your teeth before sleeping.
+        answer: bago
+        options:
+          - bago
+          - pagkatapos
+          - agad
+      - audio: magsipilyo_ka_bago_matulog
+        type: listen
+        answer_tl: Magsipilyo ka bago matulog
+        extra_words:
+          - maligo
+          - umaga
+      - type: translate
+        prompt_en: I take a bath before work.
+        answer_tl: Naliligo ako bago magtrabaho.
+        extra_words:
+          - pagkatapos
+          - kumain
+          - gabi
+      - audio: matulog_ka_na_maaga_ka_bukas
+        audio_text: Matulog ka na, maaga ka bukas.
+        type: choice
+        prompt: "'Matulog ka na, maaga ka bukas' is advice to..."
+        answer: Sleep now because tomorrow is early
+        distractors:
+          - Wake up early tomorrow
+          - Rest after work
+          - Stay up a little longer
+      - type: translate
+        prompt_tl: Magandang gabi, hanggang bukas.
+        answer_en: Good night, see you tomorrow.
+        accept:
+          - Good night, until tomorrow
+        extra_words:
+          - morning
+          - sleep
+          - thanks
+      - audio: gumising_maligo_kumain
+        audio_text: Gumising, maligo, kumain.
+        type: choice
+        prompt: Which order fits a normal morning?
+        answer: Gumising, maligo, kumain
+        distractors:
+          - Matulog, maligo, gumising
+          - Kumain, matulog, maligo
+          - Maligo, matulog, kumain
+      - type: match
+        pairs:
+          - tl: bago
+            en: before
+          - tl: pagkatapos
+            en: after
+          - tl: muna
+            en: first
+          - tl: agad
+            en: right away
+  - id: bedroom-bathroom-1-review-05
+    title: In the bedroom - Production
+    xp: 10
+    exercises:
+      - audio: sa_aparador
+        audio_text: Sa aparador.
+        type: choice
+        prompt: Where do you keep your clothes?
+        answer: sa aparador
+        distractors:
+          - sa kama
+          - sa banyo
+          - sa kusina
+      - type: translate
+        prompt_en: The bed is big.
+        answer_tl: Malaki ang kama.
+        extra_words:
+          - maliit
+          - unan
+          - kwarto
+      - type: translate
+        prompt_tl: Natutulog kami sa banig kapag maraming bisita.
+        answer_en: We sleep on a mat when there are many guests.
+        extra_words:
+          - bed
+          - few
+          - floor
+      - type: match
+        pairs:
+          - tl: kama
+            en: bed
+          - tl: unan
+            en: pillow
+          - tl: kumot
+            en: blanket
+          - tl: aparador
+            en: closet
+      - audio: unan
+        audio_text: Unan.
+        type: choice
+        prompt: "'Unan' means..."
+        answer: Pillow
+        distractors:
+          - Blanket
+          - Mattress
+          - Curtain
+      - type: translate
+        prompt_tl: Malambot ang unan ko.
+        answer_en: My pillow is soft.
+        extra_words:
+          - hard
+          - blanket
+          - new
+      - type: fill_blank
+        sentence: Malamig ngayon, magdala ka ng ___.
+        translation: It is cold now, bring a blanket.
+        answer: kumot
+        options:
+          - kumot
+          - unan
+          - banig
+      - audio: nasa_kama_ang_unan
+        type: listen
+        answer_tl: Nasa kama ang unan
+        extra_words:
+          - kumot
+          - aparador
+  - id: bedroom-bathroom-2-review-05
+    title: Sleeping and waking - Production
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I slept late last night.
+        answer_tl: Nahuli akong matulog kagabi.
+        extra_words:
+          - maaga
+          - gumising
+          - bukas
+      - type: translate
+        prompt_tl: Ang ganda ng panaginip ko kagabi.
+        answer_en: I had a lovely dream last night.
+        extra_words:
+          - bad
+          - tonight
+          - woke
+      - type: match
+        pairs:
+          - tl: matulog
+            en: to sleep
+          - tl: gumising
+            en: to wake up
+          - tl: antok
+            en: sleepy
+          - tl: panaginip
+            en: dream
+      - audio: inaantok_na_ako
+        audio_text: Inaantok na ako.
+        type: choice
+        prompt: "'Inaantok na ako' means..."
+        answer: I am getting sleepy
+        distractors:
+          - I am awake now
+          - I am tired from work
+          - I had a dream
+      - type: translate
+        prompt_tl: Gumigising ako nang alas-sais.
+        answer_en: I wake up at six.
+        extra_words:
+          - sleep
+          - seven
+          - night
+      - type: fill_blank
+        sentence: ___ na tayo, gabi na.
+        translation: Let's sleep, it is late.
+        answer: Matulog
+        options:
+          - Matulog
+          - Gumising
+          - Maligo
+      - audio: gumigising_ako_nang_alas_sais
+        type: listen
+        answer_tl: Gumigising ako nang alas-sais
+        extra_words:
+          - natutulog
+          - gabi
+      - audio: magandang_gabi_matulog_ka_na
+        audio_text: Magandang gabi, matulog ka na.
+        type: choice
+        prompt: What do you say to someone going to bed?
+        answer: Magandang gabi, matulog ka na
+        distractors:
+          - Magandang umaga, gumising ka na
+          - Kain na tayo
+          - Ingat sa daan
+  - id: bedroom-bathroom-3-review-05
+    title: In the bathroom - Production
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Sira ang gripo sa banyo.
+        answer_en: The tap in the bathroom is broken.
+        extra_words:
+          - working
+          - kitchen
+          - new
+      - type: match
+        pairs:
+          - tl: tabo
+            en: dipper
+          - tl: timba
+            en: pail
+          - tl: sabon
+            en: soap
+          - tl: tuwalya
+            en: towel
+      - audio: tabo
+        audio_text: Tabo.
+        type: choice
+        prompt: A 'tabo' is used to...
+        answer: Scoop water for rinsing
+        distractors:
+          - Hold soap
+          - Dry your hands
+          - Store shampoo
+      - type: translate
+        prompt_tl: Wala nang tubig sa timba.
+        answer_en: There is no more water in the pail.
+        extra_words:
+          - soap
+          - towel
+          - full
+      - type: fill_blank
+        sentence: Pahiram nga ng ___, basa pa ako.
+        translation: Lend me a towel, I am still wet.
+        answer: tuwalya
+        options:
+          - tuwalya
+          - sabon
+          - timba
+      - audio: wala_nang_tubig_sa_timba
+        type: listen
+        answer_tl: Wala nang tubig sa timba
+        extra_words:
+          - sabon
+          - tabo
+      - audio: gripo
+        audio_text: Gripo.
+        type: choice
+        prompt: Which is the tap?
+        answer: gripo
+        distractors:
+          - timba
+          - tabo
+          - sabon
+      - type: translate
+        prompt_en: There is no soap.
+        answer_tl: Wala nang sabon.
+        extra_words:
+          - tuwalya
+          - may
+          - tubig
+  - id: bedroom-bathroom-4-review-05
+    title: Washing up - Production
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: maligo
+            en: to bathe
+          - tl: magsipilyo
+            en: to brush teeth
+          - tl: maghilamos
+            en: to wash your face
+          - tl: magsuklay
+            en: to comb your hair
+      - audio: maliligo_muna_ako
+        audio_text: Maliligo muna ako.
+        type: choice
+        prompt: "'Maliligo muna ako' means..."
+        answer: I will take a bath first
+        distractors:
+          - I will eat first
+          - I will sleep first
+          - I will wash the dishes first
+      - type: translate
+        prompt_tl: Nagsisipilyo ako pagkatapos kumain.
+        answer_en: I brush my teeth after eating.
+        extra_words:
+          - before
+          - sleeping
+          - comb
+      - type: fill_blank
+        sentence: ___ ka muna bago kumain.
+        translation: Wash your face first before eating.
+        answer: Maghilamos
+        options:
+          - Maghilamos
+          - Magsuklay
+          - Matulog
+      - audio: maliligo_muna_ako
+        type: listen
+        answer_tl: Maliligo muna ako
+        extra_words:
+          - kakain
+          - mamaya
+      - audio: magsipilyo
+        audio_text: Magsipilyo.
+        type: choice
+        prompt: Which needs a sipilyo?
+        answer: magsipilyo
+        distractors:
+          - maghilamos
+          - magsuklay
+          - maligo
+      - type: translate
+        prompt_en: I bathe every morning.
+        answer_tl: Naliligo ako tuwing umaga.
+        extra_words:
+          - gabi
+          - kumakain
+          - hindi
+      - type: translate
+        prompt_tl: Malamig ang tubig sa umaga.
+        answer_en: The water is cold in the morning.
+        extra_words:
+          - hot
+          - evening
+          - shower

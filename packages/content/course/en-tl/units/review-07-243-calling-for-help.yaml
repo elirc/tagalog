@@ -1,0 +1,373 @@
+# Generated from 243-calling-for-help.yaml. Review pass 7 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: calling-for-help-review-07
+title: Calling for help - Review 7
+section: out-and-about
+description: "Review calling for help. Recommended interval: six weeks later."
+tip: Answer from memory before using choices or hints. This interleaved practice pass changes the exercise
+  order between reviews.
+lessons:
+  - id: calling-for-help-6-review-07
+    title: A whole call - Interleaved practice
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Gising po siya pero hindi siya ___.
+        translation: He is awake but he can't stand up.
+        answer: makatayo
+        options:
+          - makatayo
+          - makakain
+          - makatulog
+      - audio: pakibilisan_po_dumudugo_siya
+        type: listen
+        answer_tl: Pakibilisan po, dumudugo siya
+        extra_words:
+          - maghintay, tulong
+      - audio: ito_po_ang_numero_ko_kung_mawala_ang_linya
+        audio_text: Ito po ang numero ko kung mawala ang linya.
+        type: choice
+        prompt: Which sentence gives a callback number?
+        answer: Ito po ang numero ko kung mawala ang linya
+        distractors:
+          - Wala po akong numero
+          - Mali po ang numero ninyo
+          - Huwag po kayong tumawag
+      - type: translate
+        prompt_en: Thank you, they have arrived.
+        answer_tl: Salamat po, nandito na sila.
+        extra_words:
+          - wala, bukas, malayo
+      - audio: emergency_po_may_aksidente_sa_kalye_rizal
+        audio_text: Emergency po, may aksidente sa Kalye Rizal.
+        type: choice
+        prompt: Which is the best first line of an emergency call?
+        answer: Emergency po, may aksidente sa Kalye Rizal
+        distractors:
+          - Magandang umaga po, kumusta kayo?
+          - Magkano po ang bayad?
+          - Bukas po ba kayo ngayon?
+      - type: translate
+        prompt_en: A motorcycle hit a pedestrian.
+        answer_tl: Nabangga po ng motor ang isang naglalakad.
+        extra_words:
+          - kotse, bukas, bahay
+      - type: match
+        pairs:
+          - tl: motor
+            en: motorcycle
+          - tl: nabangga
+            en: was hit
+          - tl: naglalakad
+            en: pedestrian
+          - tl: mabilis
+            en: fast
+      - type: translate
+        prompt_tl: Isang lalaki po, mga tatlumpung taong gulang.
+        answer_en: One man, about thirty years old.
+        extra_words:
+          - woman, child, forty
+  - id: calling-for-help-5-review-07
+    title: Following instructions - Interleaved practice
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ po ninyo ang sugat ng malinis na tela.
+        translation: Cover the wound with a clean cloth.
+        answer: Takpan
+        options:
+          - Takpan
+          - Hugasan
+          - Hawakan
+      - type: translate
+        prompt_en: Move everyone away from the building.
+        answer_tl: Palayuin po ninyo ang lahat sa gusali.
+        extra_words:
+          - pumasok, bukas, apoy
+      - audio: papunta_na_po_ang_ambulansya
+        type: listen
+        answer_tl: Papunta na po ang ambulansya
+        extra_words:
+          - bumbero, hintay
+      - audio: limang_minuto_po_sila
+        audio_text: Limang minuto po sila.
+        type: choice
+        prompt: "'Limang minuto po sila' means..."
+        answer: They will be there in five minutes
+        distractors:
+          - They left five minutes ago
+          - They are five people
+          - They stay five minutes
+      - type: translate
+        prompt_tl: Buksan po ninyo ang gate para makapasok sila.
+        answer_en: Open the gate so they can get in.
+        extra_words:
+          - close, later, road
+      - type: match
+        pairs:
+          - tl: kalmado
+            en: calm
+          - tl: huwag galawin
+            en: don't move it
+          - tl: takpan
+            en: to cover
+          - tl: lumayo
+            en: to move away
+      - audio: kalma_lang_po_kayo
+        audio_text: Kalma lang po kayo.
+        type: choice
+        prompt: "'Kalma lang po kayo' means..."
+        answer: Please stay calm
+        distractors:
+          - Please stay put
+          - Please speak up
+          - Please hurry
+      - type: translate
+        prompt_tl: Huwag ninyong galawin ang nasaktan.
+        answer_en: Don't move the injured person.
+        extra_words:
+          - carry, later, call
+  - id: calling-for-help-4-review-07
+    title: Saying what is wrong - Interleaved practice
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: May naipit po sa kotse.
+        answer_en: Someone is trapped in the car.
+        extra_words:
+          - house, later, hurt
+      - type: fill_blank
+        sentence: Hindi po siya ___, tulungan po ninyo kami.
+        translation: He isn't breathing, please help us.
+        answer: humihinga
+        options:
+          - humihinga
+          - kumakain
+          - natutulog
+      - type: translate
+        prompt_en: Two people are hurt.
+        answer_tl: Dalawa po ang nasaktan.
+        extra_words:
+          - isa, bukas, kotse
+      - audio: dumudugo_po_siya_nang_malakas
+        type: listen
+        answer_tl: Dumudugo po siya nang malakas
+        extra_words:
+          - nahihilo, tulong
+      - audio: kumakalat_na_po_ang_apoy
+        audio_text: Kumakalat na po ang apoy.
+        type: choice
+        prompt: Which sentence says the fire is spreading?
+        answer: Kumakalat na po ang apoy
+        distractors:
+          - Namatay na po ang apoy
+          - Maliit lang po ang apoy
+          - Malayo po ang apoy
+      - type: translate
+        prompt_tl: May mga bata pa po sa loob.
+        answer_en: There are still children inside.
+        extra_words:
+          - outside, later, car
+      - type: match
+        pairs:
+          - tl: nasaktan
+            en: got hurt
+          - tl: hindi humihinga
+            en: not breathing
+          - tl: walang malay
+            en: unconscious
+          - tl: naipit
+            en: trapped
+      - audio: walang_malay_siya
+        audio_text: Walang malay siya.
+        type: choice
+        prompt: "'Walang malay siya' means..."
+        answer: He is unconscious
+        distractors:
+          - He is asleep
+          - He is confused
+          - He is drunk
+  - id: calling-for-help-3-review-07
+    title: Giving your location - Interleaved practice
+    xp: 10
+    exercises:
+      - audio: katapat_ng_simbahan
+        audio_text: Katapat ng simbahan.
+        type: choice
+        prompt: "'Katapat ng simbahan' means..."
+        answer: Across from the church
+        distractors:
+          - Behind the church
+          - Inside the church
+          - Near the church gate
+      - type: translate
+        prompt_en: We are on Rizal Street, beside the school.
+        answer_tl: Nasa Kalye Rizal po kami, sa tabi ng paaralan.
+        extra_words:
+          - likod, bukas, simbahan
+      - type: fill_blank
+        sentence: Nasa ___ Uno po kami, malapit sa palengke.
+        translation: We are in Barangay Uno, near the market.
+        answer: Barangay
+        options:
+          - Barangay
+          - Kalye
+          - Bahay
+      - type: translate
+        prompt_tl: May asul na gate sa harap.
+        answer_en: There's a blue gate in front.
+        extra_words:
+          - red, behind, school
+      - audio: sa_tabi_po_ng_gasolinahan
+        type: listen
+        answer_tl: Sa tabi po ng gasolinahan
+        extra_words:
+          - katapat, palengke
+      - audio: katapat_ng_malaking_puno_sa_kanto
+        audio_text: Katapat ng malaking puno sa kanto.
+        type: choice
+        prompt: Which detail helps a driver find you fastest?
+        answer: Katapat ng malaking puno sa kanto
+        distractors:
+          - Malapit lang po
+          - Dito lang po sa amin
+          - Hindi ko po alam
+      - type: translate
+        prompt_en: I will wait by the road so you can see me.
+        answer_tl: Maghihintay po ako sa tabi ng daan para makita ninyo ako.
+        extra_words:
+          - bahay, bukas, hindi
+      - type: match
+        pairs:
+          - tl: kalye
+            en: street
+          - tl: barangay
+            en: village district
+          - tl: katapat
+            en: across from
+          - tl: tabi
+            en: beside
+  - id: calling-for-help-2-review-07
+    title: On the phone - Interleaved practice
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: tumawag
+            en: to call
+          - tl: linya
+            en: line
+          - tl: numero
+            en: number
+          - tl: signal
+            en: signal
+      - audio: nasaan_po_kayo
+        audio_text: Nasaan po kayo?
+        type: choice
+        prompt: "'Nasaan po kayo?' asks..."
+        answer: Where are you?
+        distractors:
+          - Who are you?
+          - What happened?
+          - Are you hurt?
+      - type: translate
+        prompt_en: I am calling to report an accident.
+        answer_tl: Tumatawag po ako para isumbong ang aksidente.
+        extra_words:
+          - bumili, bukas, sunog
+      - type: fill_blank
+        sentence: Mahina po ang ___ dito.
+        translation: The signal is weak here.
+        answer: signal
+        options:
+          - signal
+          - linya
+          - numero
+      - type: translate
+        prompt_tl: Huwag po kayong ibaba ang telepono.
+        answer_en: Please don't hang up.
+        extra_words:
+          - answer, later, call
+      - audio: nandito_pa_po_ako
+        type: listen
+        answer_tl: Nandito pa po ako
+        extra_words:
+          - umalis, linya
+      - audio: hihintayin_ko_po_kayo_sa_linya
+        audio_text: Hihintayin ko po kayo sa linya.
+        type: choice
+        prompt: Which sentence says you'll stay on the line?
+        answer: Hihintayin ko po kayo sa linya
+        distractors:
+          - Ibababa ko na po
+          - Tatawag po ako bukas
+          - Mali po ang numero
+      - type: translate
+        prompt_en: My number is on this phone.
+        answer_tl: Ito po ang numero ko sa teleponong ito.
+        extra_words:
+          - wala, bukas, mali
+  - id: calling-for-help-1-review-07
+    title: Emergency words - Interleaved practice
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Call the fire department.
+        answer_tl: Tumawag ka sa bumbero.
+        extra_words:
+          - pulis, bukas, bahay
+      - type: match
+        pairs:
+          - tl: ambulansya
+            en: ambulance
+          - tl: bumbero
+            en: firefighter
+          - tl: sunog
+            en: fire
+          - tl: aksidente
+            en: accident
+      - audio: bumbero
+        audio_text: Bumbero.
+        type: choice
+        prompt: "'Bumbero' means..."
+        answer: Firefighter
+        distractors:
+          - Paramedic
+          - Police officer
+          - Rescuer at sea
+      - audio: may_sunog
+        audio_text: May sunog.
+        type: choice
+        prompt: "'May sunog' means..."
+        answer: There's a fire
+        distractors:
+          - There's a flood
+          - There's an accident
+          - There's a fight
+      - type: translate
+        prompt_tl: Kailangan po namin ng ambulansya.
+        answer_en: We need an ambulance.
+        extra_words:
+          - police, tomorrow, water
+      - type: fill_blank
+        sentence: May ___ po sa kanto, may nasaktan.
+        translation: There's an accident at the corner, someone is hurt.
+        answer: aksidente
+        options:
+          - aksidente
+          - sunog
+          - baha
+      - audio: tumawag_ka_ng_pulis
+        type: listen
+        answer_tl: Tumawag ka ng pulis
+        extra_words:
+          - bumbero, ambulansya
+      - audio: rescue
+        audio_text: Rescue.
+        type: choice
+        prompt: "'Rescue' teams in Filipino news are often called..."
+        answer: Rescue
+        distractors:
+          - Pulis
+          - Bumbero
+          - Barangay

@@ -1,0 +1,443 @@
+# Generated from 611-negotiating.yaml. Review pass 6 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: negotiating-review-06
+title: Negotiating - Review 6
+section: fluency
+description: "Review negotiating. Recommended interval: one month later."
+tip: Answer from memory before using choices or hints. This durable recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: negotiating-6-review-06
+    title: Pagsara ng usapan - Durable recall
+    xp: 10
+    exercises:
+      - audio: ulitin_natin_ang_napagkasunduan
+        type: translate
+        prompt_tl: Ulitin natin ang napagkasunduan para walang malito sa dulo.
+        answer_en: Let's restate what we agreed so nobody gets confused later.
+        accept:
+          - Let's go over the agreement again so there's no confusion at the end
+        extra_words:
+          - never
+          - cheaper
+          - loudly
+      - type: match
+        pairs:
+          - tl: nagkasundo tayo
+            en: we have an agreement
+          - tl: ulitin natin ang napagkasunduan
+            en: let's restate what we agreed
+          - tl: pirmahan na natin
+            en: let's sign it
+          - tl: salamat sa tiwala
+            en: thank you for the trust
+      - audio: sige_deal_ipapadala_ko_ang_kasunduan_mamaya
+        audio_text: Sige, deal — ipapadala ko ang kasunduan mamayang hapon para pirmahan.
+        type: choice
+        prompt: Which line closes an agreement cleanly?
+        answer: Sige, deal — ipapadala ko ang kasunduan mamayang hapon para pirmahan.
+        distractors:
+          - Sige, bahala na.
+          - Pag-usapan pa natin bukas.
+          - Hindi ko pa alam.
+      - audio: salamat_sa_tiwala_aasikasuhin_namin_ito
+        type: fill_blank
+        sentence: Salamat sa ___, aasikasuhin namin ito nang maayos.
+        translation: Thank you for the trust, we'll handle this properly.
+        answer: tiwala
+        options:
+          - tiwala
+          - tawad
+          - takot
+      - audio: ulitin_natin_bago_pumirma
+        audio_text: Ulitin natin bago pumirma.
+        type: choice
+        prompt: Why restate the terms out loud at the close?
+        answer: it catches misunderstandings while both sides are still present
+        distractors:
+          - it makes the deal cheaper
+          - it is required by law
+          - it delays the signing
+      - audio: nagkasundo_na_tayo
+        type: listen
+        answer_tl: Nagkasundo na tayo
+        extra_words:
+          - pirmahan
+          - tiwala
+      - type: translate
+        prompt_en: Thank you for the trust, we won't let you down.
+        answer_tl: Salamat sa tiwala, hindi namin kayo bibiguin.
+        extra_words:
+          - galit
+          - bukas
+          - malayo
+      - type: fill_blank
+        sentence: ___ na natin ang kontrata bago matapos ang araw.
+        translation: Let's sign the contract before the day ends.
+        answer: Pirmahan
+        options:
+          - Pirmahan
+          - Punitin
+          - Itago
+  - id: negotiating-1-review-06
+    title: Pwedeng tawad - Durable recall
+    xp: 10
+    exercises:
+      - audio: pwedeng_tawad_kuya
+        type: listen
+        answer_tl: Pwedeng tawad, kuya?
+        accept:
+          - Pwedeng tawad kuya
+        extra_words:
+          - huli
+          - presyo
+      - type: translate
+        prompt_en: Give me your real bottom price and I'll take it right now.
+        answer_tl: Tapatan mo na ako sa presyo at kukunin ko agad.
+        extra_words:
+          - bukas
+          - malayo
+          - hindi
+      - type: fill_blank
+        sentence: Pwede po bang ___ kahit kaunti lang?
+        translation: Could you give a discount, even a small one?
+        answer: tawad
+        options:
+          - tawad
+          - tulog
+          - takbo
+      - audio: kung_kukuha_ako_ng_tatlo_magkano_ang_huli
+        type: translate
+        prompt_tl: Kung kukuha ako ng tatlo, magkano ang huling presyo mo?
+        answer_en: If I take three, what's your final price?
+        accept:
+          - If I buy three, what's your last price?
+        extra_words:
+          - nothing
+          - tomorrow
+          - louder
+      - audio: ate_pwedeng_tawad_kukuha_ako_ng_tatlo
+        audio_text: Ate, pwedeng tawad? Kukuha ako ng tatlo.
+        type: choice
+        prompt: In a palengke, which line opens the haggling naturally?
+        answer: Ate, pwedeng tawad? Kukuha ako ng tatlo.
+        distractors:
+          - Mahal iyan, ayoko.
+          - Bigay mo na sa akin nang libre.
+          - Bakit ganoon ang presyo ninyo?
+      - type: match
+        pairs:
+          - tl: tawad
+            en: discount
+          - tl: pwedeng tawad
+            en: can you lower it
+          - tl: magkano ang huli
+            en: what's your final price
+          - tl: tapatan mo na ako
+            en: give me your real bottom price
+      - audio: magkano_ang_huling_presyo_ninyo_para_dito
+        type: fill_blank
+        sentence: ___ ang huling presyo ninyo para dito?
+        translation: What's your final price for this?
+        answer: Magkano
+        options:
+          - Magkano
+          - Sino
+          - Saan
+      - audio: sa_palengke_pwede_ang_tawad
+        audio_text: Sa palengke, pwede ang tawad.
+        type: choice
+        prompt: Where is haggling normal in Metro Manila?
+        answer: in palengkes, tiangges, and small stalls
+        distractors:
+          - in mall department stores
+          - in fast-food chains
+          - in government offices
+  - id: negotiating-2-review-06
+    title: Alok at ganti - Durable recall
+    xp: 10
+    exercises:
+      - audio: deal_ba_tayo
+        audio_text: Deal ba tayo?
+        type: choice
+        prompt: "'Deal ba tayo?' is used to..."
+        answer: check whether the agreement is settled
+        distractors:
+          - ask for a lower price
+          - complain about the price
+          - cancel the transaction
+      - audio: hatiin_na_lang_natin_sa_gitna
+        type: listen
+        answer_tl: Hatiin na lang natin sa gitna
+        extra_words:
+          - halip
+          - deal
+      - audio: kung_isasama_mo_ang_installation
+        type: translate
+        prompt_tl: Kung isasama mo ang installation, tatanggapin ko ang presyong iyan.
+        answer_en: If you include the installation, I'll accept that price.
+        accept:
+          - If installation is included, I'll take that price
+        extra_words:
+          - refuse
+          - tomorrow
+          - cheaper
+      - type: fill_blank
+        sentence: Sa ___ ng diskwento, pwede bang dagdagan mo na lang ang bilang?
+        translation: Instead of a discount, could you just add to the quantity?
+        answer: halip
+        options:
+          - halip
+          - gitna
+          - dulo
+      - type: translate
+        prompt_en: Let's meet in the middle, and we'll sign today.
+        answer_tl: Hatiin na lang natin sa gitna, at pipirma kami ngayon.
+        extra_words:
+          - bukas
+          - malayo
+          - ayaw
+      - type: match
+        pairs:
+          - tl: kung isasama mo
+            en: if you include
+          - tl: sa halip
+            en: instead
+          - tl: hatiin natin sa gitna
+            en: let's meet in the middle
+          - tl: deal ba tayo
+            en: do we have a deal
+      - audio: mataas_pa_rin_pero_kung_isasama_mo_ang_delivery
+        audio_text: Mataas pa rin, pero kung isasama mo ang delivery, kaya ko iyan.
+        type: choice
+        prompt: Which reply trades a concession instead of just refusing?
+        answer: Mataas pa rin, pero kung isasama mo ang delivery, kaya ko iyan.
+        distractors:
+          - Mahal, ayoko.
+          - Sige, kahit magkano.
+          - Wala akong pera.
+      - audio: deal_ba_tayo_o_may_gusto_ka_pang_idagdag
+        type: fill_blank
+        sentence: ___ ba tayo, o may gusto ka pang idagdag?
+        translation: Do we have a deal, or is there something you'd still like to add?
+        answer: Deal
+        options:
+          - Deal
+          - Sino
+          - Kailan
+  - id: negotiating-3-review-06
+    title: Hanggang saan kaya - Durable recall
+    xp: 10
+    exercises:
+      - audio: budget_ko_lang_kasi_ito
+        type: fill_blank
+        sentence: ___ ko lang kasi ito, hindi ako pwedeng lumagpas.
+        translation: This is all my budget allows, I can't go over.
+        answer: Budget
+        options:
+          - Budget
+          - Trabaho
+          - Bahay
+      - audio: naiintindihan_ko_baka_may_ibang_paraan
+        audio_text: Naiintindihan ko — baka may ibang paraan tayong pwedeng tingnan?
+        type: choice
+        prompt: Which line keeps the negotiation alive after a refusal?
+        answer: Naiintindihan ko — baka may ibang paraan tayong pwedeng tingnan?
+        distractors:
+          - Sige, hindi na lang.
+          - Ang kuripot ninyo naman.
+          - Tawagan ko na lang ang iba.
+      - audio: iyan_na_talaga_ang_kaya_ko
+        type: listen
+        answer_tl: Iyan na talaga ang kaya ko
+        extra_words:
+          - lugi
+          - budget
+      - type: translate
+        prompt_en: Maybe there's another way — could we pay in two parts?
+        answer_tl: Baka may ibang paraan — pwede bang hatiin sa dalawang bayad?
+        extra_words:
+          - wala
+          - malayo
+          - bukas
+      - type: fill_blank
+        sentence: ___ na ako kung ibababa ko pa, boss.
+        translation: I'd be losing money if I brought it down any further, boss.
+        answer: Lugi
+        options:
+          - Lugi
+          - Kita
+          - Tulog
+      - audio: iyan_na_po_ang_kaya_ko
+        type: translate
+        prompt_tl: Iyan na po ang kaya ko, budget ko lang kasi talaga ito.
+        answer_en: That's the most I can do, this really is all my budget allows.
+        accept:
+          - That's my limit, this is honestly all the budget I have
+        extra_words:
+          - more
+          - tomorrow
+          - refuse
+      - audio: lugi_na_ako_niyan
+        audio_text: Lugi na ako niyan.
+        type: choice
+        prompt: The seller says 'Lugi na ako niyan.' What does that mean?
+        answer: at that price they'd be losing money
+        distractors:
+          - they will gladly accept it
+          - the item is out of stock
+          - they want to buy it back
+      - type: match
+        pairs:
+          - tl: iyan na ang kaya ko
+            en: that's the most I can do
+          - tl: lugi na ako niyan
+            en: I'd be losing money at that
+          - tl: budget ko lang kasi
+            en: that's all my budget allows
+          - tl: baka may iba pang paraan
+            en: maybe there's another way
+  - id: negotiating-4-review-06
+    title: Kondisyon at kapalit - Durable recall
+    xp: 10
+    exercises:
+      - audio: papayag_ako_basta_nakasulat_ang_warranty
+        audio_text: Papayag ako basta nakasulat ang warranty sa resibo.
+        type: choice
+        prompt: Which sentence attaches a condition to an agreement?
+        answer: Papayag ako basta nakasulat ang warranty sa resibo.
+        distractors:
+          - Papayag ako.
+          - Hindi ako papayag.
+          - Ano ba ang warranty?
+      - audio: kapalit_nito_handa_kaming_pumirma
+        type: fill_blank
+        sentence: ___ nito, handa kaming pumirma ngayong linggo.
+        translation: In exchange for this, we're ready to sign this week.
+        answer: Kapalit
+        options:
+          - Kapalit
+          - Kasama
+          - Katapat
+      - audio: nakasulat_sa_kasunduan
+        audio_text: nakasulat sa kasunduan
+        type: choice
+        prompt: Why insist on 'nakasulat sa kasunduan'?
+        answer: a verbal promise is hard to enforce later
+        distractors:
+          - written words sound more formal
+          - it makes the price cheaper
+          - it shortens the negotiation
+      - audio: basta_nakasulat_sa_kasunduan
+        type: listen
+        answer_tl: Basta nakasulat sa kasunduan
+        extra_words:
+          - kondisyon
+          - kapalit
+      - type: translate
+        prompt_en: In exchange for this, we'd like a longer payment window.
+        answer_tl: Kapalit nito, gusto sana namin ng mas mahabang panahon ng bayad.
+        extra_words:
+          - maikli
+          - bukas
+          - malayo
+      - type: fill_blank
+        sentence: Papayag ako ___ nakasulat sa kontrata ang lahat.
+        translation: I'll agree as long as everything is written in the contract.
+        answer: basta
+        options:
+          - basta
+          - dahil
+          - kaya
+      - audio: sa_kondisyong_maidedeliver_bago_mag_biyernes
+        type: translate
+        prompt_tl: Sa kondisyong maidedeliver bago mag-Biyernes, tatanggapin namin ang alok.
+        answer_en: On condition that it's delivered before Friday, we'll accept the offer.
+        accept:
+          - Provided it arrives before Friday, we'll accept the offer
+        extra_words:
+          - never
+          - cheaper
+          - quietly
+      - type: match
+        pairs:
+          - tl: basta
+            en: as long as
+          - tl: sa kondisyong
+            en: on condition that
+          - tl: kapalit nito
+            en: in exchange for this
+          - tl: nakasulat sa kasunduan
+            en: written in the agreement
+  - id: negotiating-5-review-06
+    title: Kapag hindi nagkasundo - Durable recall
+    xp: 10
+    exercises:
+      - audio: hindi_tayo_nagkasundo_ngayon_pero_salamat_pa_rin
+        audio_text: Hindi tayo nagkasundo ngayon, pero salamat pa rin — bukas ang pinto.
+        type: choice
+        prompt: The deal fell through. Which exit keeps the relationship intact?
+        answer: Hindi tayo nagkasundo ngayon, pero salamat pa rin — bukas ang pinto.
+        distractors:
+          - Sayang ang oras ko sa inyo.
+          - Alam ko namang hindi kayo seryoso.
+          - Huwag na kayong tumawag ulit.
+      - type: match
+        pairs:
+          - tl: hindi tayo nagkasundo
+            en: we didn't come to terms
+          - tl: salamat pa rin
+            en: thank you all the same
+          - tl: sa susunod na lang
+            en: some other time then
+          - tl: bukas ang pinto
+            en: the door stays open
+      - audio: bukas_ang_pinto_kung_gusto_ninyong_balikan
+        type: fill_blank
+        sentence: ___ ang pinto kung gusto ninyong balikan ito.
+        translation: The door is open if you'd like to revisit this.
+        answer: Bukas
+        options:
+          - Bukas
+          - Sarado
+          - Sira
+      - audio: walang_masamang_loob
+        audio_text: Walang masamang loob.
+        type: choice
+        prompt: "'Walang masamang loob' means..."
+        answer: no hard feelings
+        distractors:
+          - there's nothing inside
+          - the mood is bad
+          - I have no opinion
+      - audio: salamat_pa_rin_sa_oras_ninyo
+        type: listen
+        answer_tl: Salamat pa rin sa oras ninyo
+        extra_words:
+          - nagkasundo
+          - pinto
+      - type: translate
+        prompt_en: The door stays open if you reconsider next quarter.
+        answer_tl: Bukas ang pinto kung magbago ang isip ninyo sa susunod na quarter.
+        extra_words:
+          - sarado
+          - kahapon
+          - mabagal
+      - type: fill_blank
+        sentence: Hindi tayo ___ sa presyo, pero walang masamang loob.
+        translation: We didn't come to terms on price, but no hard feelings.
+        answer: nagkasundo
+        options:
+          - nagkasundo
+          - nagkasakit
+          - nagkagulo
+      - audio: sa_susunod_na_lang_siguro
+        type: translate
+        prompt_tl: Sa susunod na lang siguro, baka mag-iba pa ang presyo sa isang buwan.
+        answer_en: Some other time then, the price might change in a month.
+        accept:
+          - Maybe next time, prices may be different in a month
+        extra_words:
+          - never
+          - louder
+          - cheaper

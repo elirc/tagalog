@@ -1,0 +1,262 @@
+id: friends-neighbors
+title: Friends and neighbors
+section: foundations
+description: Talk about friends, classmates, workmates, and the people next door.
+tip: >-
+  The prefix "ka-" builds words for people you share something with: "kaklase"
+  is a classmate, "katrabaho" a workmate, "kapitbahay" a neighbor. "Barkada" is
+  your group of close friends, and "tropa" is the same idea in casual street
+  speech. "Kabarkada ko siya." means He is one of my close friends.
+lessons:
+  - id: friends-neighbors-1
+    title: Friends
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: kaibigan, en: friend }
+          - { tl: matalik na kaibigan, en: best friend }
+          - { tl: barkada, en: group of friends }
+          - { tl: kakilala, en: acquaintance }
+      - type: choice
+        prompt: "'Matalik na kaibigan' means..."
+        answer: Best friend
+        distractors: [New friend, Old friend, Family friend]
+        audio: matalik_na_kaibigan
+        audio_text: Matalik na kaibigan.
+      - type: choice
+        prompt: "'Kakilala' means..."
+        answer: Someone you know a little
+        distractors: [A close friend, A relative, A stranger]
+      - type: translate
+        prompt_tl: Matalik kong kaibigan si Jun.
+        answer_en: Jun is my best friend.
+        extra_words: [cousin, neighbor, teacher]
+      - type: fill_blank
+        sentence: "Marami akong ___ sa trabaho."
+        translation: "I have many friends at work."
+        answer: kaibigan
+        options: [kaibigan, kapatid, kapitbahay]
+      - type: listen
+        audio: kaibigan_ko_siya
+        answer_tl: Kaibigan ko siya
+        extra_words: [kakilala, pinsan]
+      - type: choice
+        prompt: "Your group of close friends is your..."
+        answer: barkada
+        distractors: [angkan, pamilya, kaklase]
+        audio: barkada
+        audio_text: Barkada.
+      - type: translate
+        prompt_en: We are friends.
+        answer_tl: Magkaibigan kami.
+        extra_words: [magkapatid, sila, bago]
+  - id: friends-neighbors-2
+    title: Neighbors
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: kapitbahay, en: neighbor }
+          - { tl: katabing bahay, en: the house next door }
+          - { tl: barangay, en: village district }
+          - { tl: kanto, en: street corner }
+      - type: choice
+        prompt: "'Kapitbahay' means..."
+        answer: Neighbor
+        distractors: [Landlord, Housemate, Visitor]
+        audio: kapitbahay
+        audio_text: Kapitbahay.
+      - type: translate
+        prompt_en: Our neighbor is very kind.
+        answer_tl: Napakabait ng kapitbahay namin.
+        extra_words: [masungit, bahay, kaibigan]
+      - type: translate
+        prompt_tl: Nasa kabilang bahay ang kapitbahay ko.
+        answer_en: My neighbor is in the house across from mine.
+        extra_words: [beside, friend, corner]
+      - type: fill_blank
+        sentence: "Nakatira sila sa ___ na bahay."
+        translation: "They live in the house next door."
+        answer: katabing
+        options: [katabing, malayong, bagong]
+      - type: choice
+        prompt: "How do you greet a neighbor in the morning?"
+        answer: Magandang umaga po
+        distractors: [Magandang gabi po, Paalam po, Salamat po]
+        audio: magandang_umaga_po
+        audio_text: Magandang umaga po.
+      - type: listen
+        audio: kapitbahay_namin_sila
+        answer_tl: Kapitbahay namin sila
+        extra_words: [kaibigan, kamag-anak]
+      - type: choice
+        prompt: "'Barangay' refers to..."
+        answer: The smallest local district
+        distractors: [A whole province, The city hall office, A public market]
+  - id: friends-neighbors-3
+    title: Classmates and workmates
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: kaklase, en: classmate }
+          - { tl: katrabaho, en: workmate }
+          - { tl: kagrupo, en: groupmate }
+          - { tl: kasama, en: companion }
+      - type: choice
+        prompt: "'Katrabaho ko siya' means..."
+        answer: He is my workmate
+        distractors: [He is my boss, He is my classmate, He works for me]
+        audio: katrabaho_ko_siya
+        audio_text: Katrabaho ko siya.
+      - type: translate
+        prompt_en: She is my classmate in English.
+        answer_tl: Kaklase ko siya sa Ingles.
+        extra_words: [katrabaho, guro, matematika]
+      - type: translate
+        prompt_tl: Kasama ko sila sa opisina.
+        answer_en: They are with me at the office.
+        extra_words: [school, market, house]
+      - type: fill_blank
+        sentence: "Tatlo kaming ___ sa proyekto."
+        translation: "There are three of us groupmates on the project."
+        answer: kagrupo
+        options: [kagrupo, kaklase, kapitbahay, kaibigan]
+      - type: choice
+        prompt: "Which prefix means 'fellow' or 'co-'?"
+        answer: ka-
+        distractors: [mag-, taga-, pina-]
+      - type: listen
+        audio: kaklase_ko_siya_noon
+        answer_tl: Kaklase ko siya noon
+        extra_words: [katrabaho, ngayon]
+      - type: choice
+        prompt: "'Kasama' in 'kasama ko siya' means..."
+        answer: With me
+        distractors: [Beside me, Without me, Because of me]
+  - id: friends-neighbors-4
+    title: Getting along
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: mabait, en: kind }
+          - { tl: masungit, en: grumpy }
+          - { tl: matulungin, en: helpful }
+          - { tl: tahimik, en: quiet }
+      - type: choice
+        prompt: "'Matulungin' means..."
+        answer: Helpful
+        distractors: [Quiet, Noisy, Grumpy]
+        audio: matulungin
+        audio_text: Matulungin.
+      - type: choice
+        prompt: "How do you say 'Our neighbors are quiet'?"
+        answer: Tahimik ang mga kapitbahay namin
+        distractors: [Maingay ang mga kapitbahay namin, Mabait ang mga kaklase namin, Malayo ang mga kapitbahay namin]
+      - type: translate
+        prompt_tl: Masungit ang kapitbahay sa itaas.
+        answer_en: The neighbor upstairs is grumpy.
+        extra_words: [kind, downstairs, friend]
+      - type: translate
+        prompt_en: My friends are helpful.
+        answer_tl: Matulungin ang mga kaibigan ko.
+        extra_words: [masungit, kapitbahay, tahimik]
+      - type: fill_blank
+        sentence: "___ silang mag-asawa sa lahat."
+        translation: "The couple is kind to everyone."
+        answer: Mabait
+        options: [Mabait, Masungit, Tahimik]
+      - type: listen
+        audio: maingay_ang_kapitbahay_namin
+        answer_tl: Maingay ang kapitbahay namin
+        extra_words: [tahimik, mabait]
+      - type: choice
+        prompt: "Someone says 'Magkasundo kami.' It means..."
+        answer: We get along
+        distractors: [We argue, We are related, We live together]
+  - id: friends-neighbors-5
+    title: Seeing people
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: nagkita, en: met up }
+          - { tl: dumalaw, en: visited }
+          - { tl: tumawag, en: called }
+          - { tl: nagkuwentuhan, en: chatted }
+      - type: choice
+        prompt: "'Dumalaw' means..."
+        answer: To visit someone
+        distractors: [To call someone, To wait for someone, To meet by chance]
+        audio: dumalaw
+        audio_text: Dumalaw.
+      - type: translate
+        prompt_en: My friends visited yesterday.
+        answer_tl: Dumalaw ang mga kaibigan ko kahapon.
+        extra_words: [bukas, kapitbahay, bahay]
+      - type: translate
+        prompt_tl: Nagkuwentuhan kami buong gabi.
+        answer_en: We chatted all night.
+        extra_words: [morning, worked, alone]
+      - type: fill_blank
+        sentence: "___ kami sa kanto kahapon."
+        translation: "We met at the corner yesterday."
+        answer: Nagkita
+        options: [Nagkita, Dumalaw, Tumawag, Kumain]
+      - type: choice
+        prompt: "How do you invite a neighbor in?"
+        answer: Tuloy po kayo
+        distractors: [Alis po kayo, Sandali po kayo, Hintay po kayo]
+        audio: tuloy_po_kayo
+        audio_text: Tuloy po kayo.
+      - type: listen
+        audio: dadalaw_ako_bukas
+        answer_tl: Dadalaw ako bukas
+        extra_words: [kahapon, kaibigan]
+      - type: choice
+        prompt: "'Nagkita kami sa palengke' means..."
+        answer: We ran into each other at the market
+        distractors: [We shopped at the market, We work at the market, We live near the market]
+  - id: friends-neighbors-6
+    title: A quick chat
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "A neighbor asks 'Kumusta ang pamilya?' A natural reply is..."
+        answer: Mabuti naman po, salamat
+        distractors: [Wala po akong pamilya, Hindi ko po alam, Bukas na lang po]
+        audio: mabuti_naman_po_salamat
+        audio_text: Mabuti naman po, salamat.
+      - type: match
+        pairs:
+          - { tl: Kumusta ka na?, en: How have you been? }
+          - { tl: Ang tagal na., en: It has been a long time. }
+          - { tl: "Sige, mauna na ako.", en: "All right, I will go ahead." }
+          - { tl: Ingat ka., en: Take care. }
+      - type: translate
+        prompt_en: It has been a long time, friend.
+        answer_tl: Ang tagal na, kaibigan.
+        extra_words: [bukas, kapitbahay, maikli]
+      - type: translate
+        prompt_tl: Sige, ingat ka sa daan.
+        answer_en: All right, be careful on the way.
+        extra_words: [house, tomorrow, friend]
+      - type: fill_blank
+        sentence: "___ na ako, may pupuntahan pa ako."
+        translation: "I will go ahead, I still have somewhere to be."
+        answer: Mauna
+        options: [Mauna, Dumalaw, Tumawag, Nagkita]
+      - type: choice
+        prompt: "Which is the friendliest way to end a chat with a neighbor?"
+        answer: Sige po, ingat kayo
+        distractors: [Tapos na po, Ayoko na po, Wala na po]
+      - type: listen
+        audio: ang_tagal_na_nating_hindi_nagkita
+        answer_tl: Ang tagal na nating hindi nagkita
+        extra_words: [bukas, kaibigan]
+      - type: translate
+        prompt_en: See you again, neighbor.
+        answer_tl: Hanggang sa muli, kapitbahay.
+        extra_words: [kaibigan, bukas, salamat]

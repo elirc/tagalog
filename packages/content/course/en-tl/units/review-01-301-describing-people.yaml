@@ -1,0 +1,611 @@
+# Generated from 301-describing-people.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: describing-people-review-01
+title: Describing people - Review 1
+section: people-and-work
+description: "Review describing people. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: describing-people-1-review-01
+    title: Height and build - Recognition
+    xp: 10
+    exercises:
+      - audio: matangkad_siya
+        audio_text: Matangkad siya.
+        hint: Use "matangkad" for people; "mataas" is for buildings and prices.
+        type: choice
+        prompt: "'Matangkad siya' means..."
+        answer: He is tall
+        distractors:
+          - He is short
+          - He is thin
+          - He is heavy
+      - audio: payat_ang_kapatid_ko
+        type: translate
+        prompt_tl: Payat ang kapatid ko.
+        answer_en: My sibling is thin.
+        accept:
+          - My brother is thin
+          - My sister is thin
+        extra_words:
+          - tall
+          - heavy
+          - friend
+      - type: fill_blank
+        sentence: ___ siya, mga limang talampakan lang.
+        translation: She is short, only about five feet.
+        answer: Pandak
+        options:
+          - Pandak
+          - Matangkad
+          - Mataba
+      - type: translate
+        prompt_en: My father is tall and heavy.
+        answer_tl: Matangkad at mataba ang tatay ko.
+        extra_words:
+          - pandak
+          - payat
+          - nanay
+      - audio: matangkad_ang_kuya_ko
+        type: listen
+        answer_tl: Matangkad ang kuya ko
+        accept:
+          - Matangkad ang kuya ko.
+        extra_words:
+          - pandak
+          - ate
+      - audio: mataba
+        audio_text: Mataba
+        hint: Comments about body size can be sensitive; use this adjective with care.
+        type: choice
+        prompt: "'Mataba' means..."
+        answer: Heavy-set / chubby
+        distractors:
+          - Thin
+          - Tall
+          - Short
+      - type: fill_blank
+        sentence: Sino ang mas ___, si Ana o si Ben?
+        translation: Who is taller, Ana or Ben?
+        answer: matangkad
+        options:
+          - matangkad
+          - payat
+          - maganda
+      - type: match
+        pairs:
+          - tl: matangkad
+            en: tall (of a person)
+          - tl: pandak
+            en: short (of a person)
+          - tl: payat
+            en: thin
+  - id: describing-people-2-review-01
+    title: Hair - Recognition
+    xp: 10
+    exercises:
+      - audio: mahaba_at_itim_ang_buhok_niya
+        type: translate
+        prompt_tl: Mahaba at itim ang buhok niya.
+        answer_en: Her hair is long and black.
+        accept:
+          - His hair is long and black
+        extra_words:
+          - short
+          - brown
+          - eyes
+      - type: fill_blank
+        sentence: Maikli ang ___ ng bata.
+        translation: The child's hair is short.
+        answer: buhok
+        options:
+          - buhok
+          - mata
+          - kamay
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: He has straight hair.
+        answer_tl: May tuwid na buhok siya.
+        extra_words:
+          - kulot
+          - mahaba
+          - ako
+      - audio: mahaba_ang_buhok_niya
+        type: listen
+        answer_tl: Mahaba ang buhok niya
+        accept:
+          - Mahaba ang buhok niya.
+        extra_words:
+          - maikli
+          - mata
+      - audio: kalbo
+        audio_text: Kalbo
+        type: choice
+        prompt: "'Kalbo' describes someone who is..."
+        answer: Bald
+        distractors:
+          - Blond
+          - Bearded
+          - Grey-haired
+      - type: fill_blank
+        sentence: Puti na ang buhok ng ___ ko.
+        translation: My grandfather's hair is white now.
+        answer: lolo
+        options:
+          - lolo
+          - anak
+          - kaibigan
+        grading:
+          ng_nang: true
+      - audio: may_kulot_na_buhok_siya
+        audio_text: May kulot na buhok siya.
+        hint: 'The linker "na" joins adjective and noun: kulot na buhok.'
+        type: choice
+        prompt: "'May kulot na buhok siya' means..."
+        answer: She has curly hair
+        distractors:
+          - She has straight hair
+          - She has short hair
+          - She has no hair
+      - type: match
+        pairs:
+          - tl: buhok
+            en: hair
+          - tl: kulot
+            en: curly
+          - tl: tuwid
+            en: straight
+  - id: describing-people-3-review-01
+    title: Face and eyes - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Bilog ang ___ niya, parang bata pa.
+        translation: His face is round, he still looks like a kid.
+        answer: mukha
+        options:
+          - mukha
+          - kamay
+          - paa
+      - type: translate
+        prompt_en: She has a beautiful smile.
+        answer_tl: Maganda ang ngiti niya.
+        extra_words:
+          - pangit
+          - mata
+          - ako
+        grading:
+          ng_nang: true
+      - audio: maganda_ang_ngiti_niya
+        type: listen
+        answer_tl: Maganda ang ngiti niya
+        accept:
+          - Maganda ang ngiti niya.
+        extra_words:
+          - malaki
+          - mukha
+      - audio: kamukha_niya_ang_tatay_niya
+        audio_text: Kamukha niya ang tatay niya.
+        hint: '"ka-" + mukha = same face as, i.e. resembles.'
+        type: choice
+        prompt: "'Kamukha niya ang tatay niya' means..."
+        answer: He looks like his father
+        distractors:
+          - He is with his father
+          - He misses his father
+          - He argued with his father
+      - type: fill_blank
+        sentence: ___ ang balat niya at mahaba ang buhok niya.
+        translation: Her skin is dark and her hair is long.
+        answer: Maitim
+        options:
+          - Maitim
+          - Maputi
+          - Mainit
+      - type: match
+        pairs:
+          - tl: mukha
+            en: face
+          - tl: balat
+            en: skin
+          - tl: ngiti
+            en: smile
+      - audio: maputi_ang_balat_niya
+        audio_text: Maputi ang balat niya.
+        type: choice
+        prompt: "'Maputi ang balat niya' means..."
+        answer: Her skin is fair
+        distractors:
+          - Her skin is dark
+          - Her face is round
+          - She is wearing white
+      - audio: malaki_ang_mata_ng_bata
+        type: translate
+        prompt_tl: Malaki ang mata ng bata.
+        answer_en: The child has big eyes.
+        accept:
+          - The child's eyes are big
+        extra_words:
+          - small
+          - nose
+          - mother
+  - id: describing-people-4-review-01
+    title: Age and looks - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: He looks tired today.
+        answer_tl: Mukha siyang pagod ngayon.
+        extra_words:
+          - masaya
+          - bukas
+          - bata
+      - audio: mukha_siyang_pagod
+        type: listen
+        answer_tl: Mukha siyang pagod
+        accept:
+          - Mukha siyang pagod.
+        extra_words:
+          - masaya
+          - bata
+      - audio: dalaga_na_ang_anak_nila
+        audio_text: Dalaga na ang anak nila.
+        type: choice
+        prompt: "'Dalaga na ang anak nila' means..."
+        answer: Their daughter is a young woman now
+        distractors:
+          - Their daughter got married
+          - Their daughter is a baby
+          - They have a new daughter
+      - type: fill_blank
+        sentence: Mukhang ___ siya, parang hindi natulog.
+        translation: He looks tired, like he didn't sleep.
+        answer: pagod
+        options:
+          - pagod
+          - masaya
+          - matangkad
+      - audio: bata_pa_siya
+        audio_text: Bata pa siya.
+        type: choice
+        prompt: "'Bata pa siya' means..."
+        answer: She is still young
+        distractors:
+          - She is a child of mine
+          - She is already old
+          - She is small
+      - type: match
+        pairs:
+          - tl: matanda
+            en: old (of a person)
+          - tl: binata
+            en: young man
+          - tl: dalaga
+            en: young woman
+      - audio: mukhang_bata_pa_ang_nanay_ko
+        hint: '"mukhang" + adjective = looks / seems.'
+        type: translate
+        prompt_tl: Mukhang bata pa ang nanay ko.
+        answer_en: My mother still looks young.
+        accept:
+          - My mom looks young still
+        extra_words:
+          - old
+          - father
+          - tired
+      - type: fill_blank
+        sentence: ___ na ang lolo ko, otsenta na siya.
+        translation: My grandfather is old now, he's eighty.
+        answer: Matanda
+        options:
+          - Matanda
+          - Bata
+          - Payat
+  - id: describing-people-5-review-01
+    title: What they're wearing - Recognition
+    xp: 10
+    exercises:
+      - audio: nakasuot_siya_ng_asul
+        type: listen
+        answer_tl: Nakasuot siya ng asul
+        accept:
+          - Nakasuot siya ng asul.
+        extra_words:
+          - pula
+          - damit
+        grading:
+          ng_nang: true
+      - audio: nakasombrero_ang_matanda
+        audio_text: Nakasombrero ang matanda.
+        hint: '"naka-" + a thing = wearing it, no verb needed.'
+        type: choice
+        prompt: "'Nakasombrero ang matanda' means..."
+        answer: The old man has a hat on
+        distractors:
+          - The old man sells hats
+          - The old man lost his hat
+          - The old man is bald
+      - type: fill_blank
+        sentence: Ang babaeng may ___ ang guro namin.
+        translation: The woman with glasses is our teacher.
+        answer: salamin
+        options:
+          - salamin
+          - sombrero
+          - bag
+      - type: match
+        pairs:
+          - tl: nakasuot
+            en: wearing
+          - tl: damit
+            en: clothes
+          - tl: salamin
+            en: eyeglasses
+      - audio: nakasuot_siya_ng_pulang_damit
+        audio_text: Nakasuot siya ng pulang damit.
+        type: choice
+        prompt: "'Nakasuot siya ng pulang damit' means..."
+        answer: She is wearing a red dress
+        distractors:
+          - She bought a red dress
+          - She likes red dresses
+          - She sells red dresses
+      - audio: ang_lalaking_may_salamin_ang_kaibigan_ko
+        type: translate
+        prompt_tl: Ang lalaking may salamin ang kaibigan ko.
+        answer_en: The man with glasses is my friend.
+        accept:
+          - The guy wearing glasses is my friend
+        extra_words:
+          - woman
+          - hat
+          - brother
+      - type: fill_blank
+        sentence: ___ siya ng puting kamiseta.
+        translation: He is wearing a white shirt.
+        answer: Nakasuot
+        options:
+          - Nakasuot
+          - Bumili
+          - Naglaba
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: She is wearing a blue skirt.
+        answer_tl: Nakasuot siya ng asul na palda.
+        extra_words:
+          - pula
+          - pantalon
+          - ako
+        grading:
+          ng_nang: true
+  - id: describing-people-6-review-01
+    title: Pointing someone out - Recognition
+    xp: 10
+    exercises:
+      - audio: iyong_nakaupo_sa_tabi_ni_ana
+        audio_text: Iyong nakaupo sa tabi ni Ana.
+        type: choice
+        prompt: "'Iyong nakaupo sa tabi ni Ana' means..."
+        answer: The one sitting beside Ana
+        distractors:
+          - The one standing behind Ana
+          - Ana's older sister
+          - The one talking to Ana
+      - type: fill_blank
+        sentence: Ang ___ na nakasalamin ang nanay niya.
+        translation: The woman wearing glasses is his mother.
+        answer: babae
+        options:
+          - babae
+          - lalaki
+          - bata
+      - audio: sino_ang_matangkad_na_nakaitim
+        audio_text: Sino ang matangkad na nakaitim?
+        type: choice
+        prompt: "'Sino ang matangkad na nakaitim?' asks..."
+        answer: Who is the tall one dressed in black?
+        distractors:
+          - Who is wearing the black hat?
+          - Where is the tall man?
+          - Is the tall man in black?
+      - type: match
+        pairs:
+          - tl: iyon
+            en: that one (far)
+          - tl: kanan
+            en: right
+          - tl: kaliwa
+            en: left
+      - audio: ang_babaeng_nasa_kaliwa_ang_kapatid_ko
+        type: translate
+        prompt_tl: Ang babaeng nasa kaliwa ang kapatid ko.
+        answer_en: The woman on the left is my sister.
+        accept:
+          - The woman on the left is my sibling
+        extra_words:
+          - right
+          - man
+          - friend
+      - type: fill_blank
+        sentence: Siya iyong ___ na may kulot na buhok.
+        translation: He is the tall one with curly hair.
+        answer: matangkad
+        options:
+          - matangkad
+          - pandak
+          - mataba
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: The man in the white shirt is my boss.
+        answer_tl: Ang lalaking nakaputi ang boss ko.
+        extra_words:
+          - babae
+          - nakaitim
+          - kaibigan
+      - audio: siya_ang_nasa_kanan
+        type: listen
+        answer_tl: Siya ang nasa kanan
+        accept:
+          - Siya ang nasa kanan.
+        extra_words:
+          - kaliwa
+          - hindi
+  - id: describing-people-7-review-01
+    title: Compliments - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Ang ___ mo sa suot mo, parang artista.
+        translation: You look so handsome in your outfit, like a movie star.
+        answer: gwapo
+        options:
+          - gwapo
+          - pandak
+          - payat
+      - type: match
+        pairs:
+          - tl: gwapo
+            en: handsome
+          - tl: bagay
+            en: suits (someone)
+          - tl: presentable
+            en: presentable
+      - audio: bagay_sa_iyo_ang_kulay_na_iyan
+        audio_text: Bagay sa iyo ang kulay na iyan.
+        type: choice
+        prompt: "'Bagay sa iyo ang kulay na iyan' means..."
+        answer: That colour suits you
+        distractors:
+          - That colour is expensive
+          - I like that colour
+          - Change that colour
+      - audio: ang_gwapo_naman_ng_anak_mo
+        hint: '"Ang ... naman!" is the everyday exclamation frame.'
+        type: translate
+        prompt_tl: Ang gwapo naman ng anak mo!
+        answer_en: Your son is so handsome!
+        accept:
+          - How handsome your son is!
+        extra_words:
+          - ugly
+          - daughter
+          - tomorrow
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Ang ___ ng damit mo ngayon!
+        translation: Your dress is so beautiful today!
+        answer: ganda
+        options:
+          - ganda
+          - taba
+          - init
+        grading:
+          ng_nang: true
+      - type: translate
+        prompt_en: You look good today.
+        answer_tl: Ang ganda mo ngayon.
+        extra_words:
+          - pangit
+          - bukas
+          - siya
+      - audio: bagay_sa_iyo_iyan
+        type: listen
+        answer_tl: Bagay sa iyo iyan
+        accept:
+          - Bagay sa iyo iyan.
+        extra_words:
+          - hindi
+          - akin
+      - hint: Some speakers respond to compliments by modestly downplaying them.
+        type: choice
+        prompt: You are complimented and reply 'Naku, hindi naman.' You are being...
+        answer: Modest, deflecting the praise
+        distractors:
+          - Offended
+          - Sarcastic
+          - Confused
+  - id: describing-people-8-review-01
+    title: Putting it together - Recognition
+    xp: 15
+    exercises:
+      - audio: matangkad_payat_at_may_salamin
+        audio_text: Matangkad, payat, at may salamin.
+        type: choice
+        prompt: "'Matangkad, payat, at may salamin' describes someone who is..."
+        answer: Tall, thin, and wears glasses
+        distractors:
+          - Short, heavy, and bald
+          - Tall, heavy, and young
+          - Thin, old, and short
+      - type: match
+        pairs:
+          - tl: itsura
+            en: appearance
+          - tl: kamukha
+            en: looks like
+          - tl: mukhang
+            en: seems / looks
+      - audio: pandak_siya_pero_napakabilis_niyang_tumakbo
+        hint: '"napaka-" = very, attached straight to the root.'
+        type: translate
+        prompt_tl: Pandak siya pero napakabilis niyang tumakbo.
+        answer_en: He is short but he runs very fast.
+        accept:
+          - He's short but runs really fast
+        extra_words:
+          - tall
+          - slow
+          - walks
+      - type: fill_blank
+        sentence: Ano ang ___ ng kapatid mo?
+        translation: What does your sibling look like?
+        answer: itsura
+        options:
+          - itsura
+          - pangalan
+          - trabaho
+        grading:
+          ng_nang: true
+      - hint: '"magka-" = mutually — magkamukha, magkaibigan, magkapatid.'
+        type: translate
+        prompt_en: My mother and I look alike.
+        answer_tl: Magkamukha kami ng nanay ko.
+        extra_words:
+          - magkaiba
+          - tatay
+          - siya
+        grading:
+          ng_nang: true
+      - audio: magkamukha_kami
+        type: listen
+        answer_tl: Magkamukha kami
+        accept:
+          - Magkamukha kami.
+        extra_words:
+          - magkaiba
+          - sila
+      - audio: magkaiba_kami_ng_itsura
+        audio_text: Magkaiba kami ng itsura.
+        type: choice
+        prompt: "'Magkaiba kami ng itsura' means..."
+        answer: We look different from each other
+        distractors:
+          - We look the same
+          - We are the same age
+          - We are siblings
+      - type: translate
+        prompt_tl: Siya iyong matangkad na nakaputi kanina.
+        answer_en: He's the tall one who was in white earlier.
+        accept:
+          - He is the tall one wearing white earlier
+        extra_words:
+          - short
+          - black
+          - tomorrow
+        grading:
+          ng_nang: true

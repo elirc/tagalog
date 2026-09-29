@@ -1,0 +1,417 @@
+# Generated from 045-simple-adjectives.yaml. Review pass 9 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: simple-adjectives-review-09
+title: Simple adjectives - Review 9
+section: foundations
+description: "Review simple adjectives. Recommended interval: at the mastery checkpoint."
+tip: Answer from memory before using choices or hints. This mastery check pass changes the exercise order
+  between reviews.
+lessons:
+  - id: simple-adjectives-2-review-09
+    title: Size and shape - Mastery check
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: The road is long.
+        answer_tl: Mahaba ang daan.
+        extra_words:
+          - maikli
+          - bahay
+          - malaki
+      - type: translate
+        prompt_tl: Makapal ang libro.
+        answer_en: The book is thick.
+        extra_words:
+          - thin
+          - small
+          - heavy
+      - type: fill_blank
+        sentence: ___ ang papel na ito.
+        translation: This paper is thin.
+        answer: Manipis
+        options:
+          - Manipis
+          - Makapal
+          - Mahaba
+      - audio: mahaba_at_maikli
+        audio_text: Mahaba at maikli.
+        type: choice
+        prompt: Which pair are opposites?
+        answer: Mahaba at maikli
+        distractors:
+          - Mahaba at makapal
+          - Manipis at maikli
+          - Makapal at mahaba
+      - audio: mahaba_ang_daan
+        type: listen
+        answer_tl: Mahaba ang daan
+        extra_words:
+          - maikli
+          - bahay
+      - type: translate
+        prompt_tl: Maikli ang buhok niya.
+        answer_en: Her hair is short.
+        accept:
+          - His hair is short
+        extra_words:
+          - long
+          - thick
+          - black
+      - type: match
+        pairs:
+          - tl: mahaba
+            en: long
+          - tl: maikli
+            en: short
+          - tl: makapal
+            en: thick
+          - tl: manipis
+            en: thin
+      - audio: maikli
+        audio_text: Maikli.
+        type: choice
+        prompt: "'Maikli' means..."
+        answer: Short
+        distractors:
+          - Long
+          - Thick
+          - Wide
+  - id: simple-adjectives-1-review-09
+    title: The ma- adjectives - Mastery check
+    xp: 10
+    exercises:
+      - audio: masipag
+        audio_text: Masipag.
+        type: choice
+        prompt: "'Masipag' means..."
+        answer: Hardworking
+        distractors:
+          - Lazy
+          - Sleepy
+          - Tall
+      - audio: matalino
+        audio_text: Matalino.
+        type: choice
+        prompt: "'Matalino' means..."
+        answer: Smart
+        distractors:
+          - Kind
+          - Quiet
+          - Slow
+      - type: translate
+        prompt_tl: Mabait ang guro namin.
+        answer_en: Our teacher is kind.
+        extra_words:
+          - smart
+          - tall
+          - student
+      - type: fill_blank
+        sentence: ___ ang kapatid ko.
+        translation: My sibling is hardworking.
+        answer: Masipag
+        options:
+          - Masipag
+          - Matangkad
+          - Mabagal
+      - audio: mabait_ang_guro_namin
+        type: listen
+        answer_tl: Mabait ang guro namin
+        extra_words:
+          - masipag
+          - estudyante
+      - audio: mabait_na_guro
+        audio_text: Mabait na guro.
+        type: choice
+        prompt: How do you say 'a kind teacher'?
+        answer: Mabait na guro
+        distractors:
+          - Guro mabait ang
+          - Mabait guro
+          - Ang mabait guro
+      - type: translate
+        prompt_en: The child is smart.
+        answer_tl: Matalino ang bata.
+        extra_words:
+          - mabait
+          - guro
+          - malaki
+      - type: match
+        pairs:
+          - tl: mabait
+            en: kind
+          - tl: masipag
+            en: hardworking
+          - tl: matalino
+            en: smart
+          - tl: matangkad
+            en: tall
+  - id: simple-adjectives-6-review-09
+    title: Describing out loud - Mastery check
+    xp: 10
+    exercises:
+      - audio: medyo_maingay_dito
+        audio_text: Medyo maingay dito.
+        type: choice
+        prompt: "'Medyo maingay dito' means..."
+        answer: It is a bit noisy here
+        distractors:
+          - It is very quiet here
+          - It is very noisy here
+          - It is clean here
+      - type: translate
+        prompt_en: He is a smart and kind person.
+        answer_tl: Matalino at mabait siyang tao.
+        extra_words:
+          - tamad
+          - guro
+          - malaki
+      - audio: ang_ganda_ng_bag_mo
+        audio_text: Ang ganda ng bag mo.
+        type: choice
+        prompt: Your friend has a new bag. A natural compliment is...
+        answer: Ang ganda ng bag mo
+        distractors:
+          - Ang bag mo ay ganda ng
+          - Maganda bag mo ang
+          - Bag mo ang maganda ng
+      - type: translate
+        prompt_en: Your house is very clean.
+        answer_tl: Napakalinis ng bahay ninyo.
+        extra_words:
+          - marumi
+          - maingay
+          - bukas
+      - type: match
+        pairs:
+          - tl: Ang ganda!
+            en: How beautiful!
+          - tl: Napakabait niya.
+            en: She is very kind.
+          - tl: Medyo maingay.
+            en: A bit noisy.
+          - tl: Hindi masyadong malaki.
+            en: Not too big.
+      - type: translate
+        prompt_tl: Napakasipag ng kapatid ko.
+        answer_en: My sibling is very hardworking.
+        extra_words:
+          - kind
+          - lazy
+          - teacher
+      - type: fill_blank
+        sentence: ___ ang bahay nila, medyo malayo lang.
+        translation: Their house is beautiful, it is just a bit far.
+        answer: Maganda
+        options:
+          - Maganda
+          - Marumi
+          - Maingay
+      - audio: napakalinis_ng_bahay_ninyo
+        type: listen
+        answer_tl: Napakalinis ng bahay ninyo
+        extra_words:
+          - marumi
+          - maganda
+  - id: simple-adjectives-5-review-09
+    title: Describing places - Mastery check
+    xp: 10
+    exercises:
+      - audio: malinis_na_kusina
+        audio_text: Malinis na kusina.
+        type: choice
+        prompt: How do you say 'a clean kitchen'?
+        answer: Malinis na kusina
+        distractors:
+          - Kusina malinis ng
+          - Malinis kusina na ang
+          - Ang kusina malinis ng
+      - audio: maingay_ang_palengke
+        type: listen
+        answer_tl: Maingay ang palengke
+        extra_words:
+          - tahimik
+          - malinis
+      - type: translate
+        prompt_tl: Marumi ang daan pagkatapos ng ulan.
+        answer_en: The road is dirty after the rain.
+        extra_words:
+          - clean
+          - before
+          - sun
+      - type: match
+        pairs:
+          - tl: malinis
+            en: clean
+          - tl: marumi
+            en: dirty
+          - tl: maingay
+            en: noisy
+          - tl: tahimik
+            en: quiet
+      - audio: tahimik
+        audio_text: Tahimik.
+        type: choice
+        prompt: "'Tahimik' means..."
+        answer: Quiet
+        distractors:
+          - Noisy
+          - Clean
+          - Crowded
+      - type: translate
+        prompt_en: The room is clean.
+        answer_tl: Malinis ang kwarto.
+        extra_words:
+          - marumi
+          - bahay
+          - maingay
+      - type: translate
+        prompt_tl: Maingay ang palengke.
+        answer_en: The market is noisy.
+        extra_words:
+          - quiet
+          - clean
+          - cheap
+      - type: fill_blank
+        sentence: ___ ang simbahan tuwing umaga.
+        translation: The church is quiet every morning.
+        answer: Tahimik
+        options:
+          - Tahimik
+          - Maingay
+          - Marumi
+  - id: simple-adjectives-4-review-09
+    title: How things feel - Mastery check
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ ang upuan, masakit sa likod.
+        translation: The chair is hard, it hurts my back.
+        answer: Matigas
+        options:
+          - Matigas
+          - Malambot
+          - Magaan
+      - audio: magaan_ang_libro
+        audio_text: Magaan ang libro.
+        type: choice
+        prompt: "'Magaan ang libro' means..."
+        answer: The book is light
+        distractors:
+          - The book is heavy
+          - The book is thick
+          - The book is new
+      - audio: mabigat_ang_bag_ko
+        type: listen
+        answer_tl: Mabigat ang bag ko
+        extra_words:
+          - magaan
+          - malambot
+      - type: translate
+        prompt_tl: Malambot ang tinapay na ito.
+        answer_en: This bread is soft.
+        extra_words:
+          - hard
+          - sweet
+          - cold
+      - type: match
+        pairs:
+          - tl: malambot
+            en: soft
+          - tl: matigas
+            en: hard
+          - tl: mabigat
+            en: heavy
+          - tl: magaan
+            en: light in weight
+      - audio: mabigat
+        audio_text: Mabigat.
+        type: choice
+        prompt: "'Mabigat' means..."
+        answer: Heavy
+        distractors:
+          - Light
+          - Soft
+          - Hard
+      - type: translate
+        prompt_en: The bed is soft.
+        answer_tl: Malambot ang kama.
+        extra_words:
+          - matigas
+          - mesa
+          - mabigat
+      - type: translate
+        prompt_tl: Mabigat ang bag ko.
+        answer_en: My bag is heavy.
+        extra_words:
+          - light
+          - soft
+          - new
+  - id: simple-adjectives-3-review-09
+    title: Adjectives before nouns - Mastery check
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Mabait na tao siya.
+        answer_en: She is a kind person.
+        accept:
+          - He is a kind person
+        extra_words:
+          - smart
+          - tall
+          - teacher
+      - type: fill_blank
+        sentence: Mainit ___ kape ang gusto ko.
+        translation: I want hot coffee.
+        answer: na
+        options:
+          - na
+          - ng
+          - sa
+      - audio: matalinong_estudyante
+        audio_text: Matalinong estudyante.
+        type: choice
+        prompt: Which is correct for 'a smart student'?
+        answer: Matalinong estudyante
+        distractors:
+          - Matalino estudyante
+          - Matalino na estudyante ng
+          - Estudyanteng matalino ng
+      - audio: malaking_bahay
+        type: listen
+        answer_tl: Malaking bahay
+        extra_words:
+          - maliit
+          - mabait
+      - type: translate
+        prompt_en: A long road
+        answer_tl: Mahabang daan
+        extra_words:
+          - maikli
+          - bahay
+          - mesa
+      - type: match
+        pairs:
+          - tl: magandang araw
+            en: a beautiful day
+          - tl: malaking bahay
+            en: a big house
+          - tl: mabait na tao
+            en: a kind person
+          - tl: mainit na kape
+            en: hot coffee
+      - audio: magandang_bahay
+        audio_text: Magandang bahay.
+        type: choice
+        prompt: Which linker follows a word ending in a vowel?
+        answer: -ng attached to the adjective
+        distractors:
+          - na before the adjective
+          - ng as a separate word
+          - no linker at all
+      - type: translate
+        prompt_en: A big house
+        answer_tl: Malaking bahay
+        extra_words:
+          - maliit
+          - mabait
+          - mesa

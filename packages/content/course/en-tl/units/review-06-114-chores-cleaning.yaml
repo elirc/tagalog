@@ -1,0 +1,415 @@
+# Generated from 114-chores-cleaning.yaml. Review pass 6 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: chores-cleaning-review-06
+title: Cleaning the house - Review 6
+section: everyday
+description: "Review cleaning the house. Recommended interval: one month later."
+tip: Answer from memory before using choices or hints. This durable recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: chores-cleaning-6-review-06
+    title: A cleaning day - Durable recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: We clean the whole house every Sunday.
+        answer_tl: Naglilinis kami ng buong bahay tuwing Linggo.
+        extra_words:
+          - kusina
+          - Sabado
+          - minsan
+      - type: match
+        pairs:
+          - tl: linggu-linggo
+            en: every week
+          - tl: minsan
+            en: sometimes
+          - tl: tapos na
+            en: done
+          - tl: kalahati
+            en: half
+      - audio: nagwawalis_ako_ng_sahig
+        audio_text: Nagwawalis ako ng sahig.
+        type: choice
+        prompt: Someone asks 'Ano ang ginagawa mo?' while you sweep. Answer.
+        answer: Nagwawalis ako ng sahig
+        distractors:
+          - Kumakain ako ng hapunan
+          - Natutulog pa ako
+          - Bumibili ako ng sabon
+      - type: translate
+        prompt_en: The house is clean and it smells good.
+        answer_tl: Malinis ang bahay at mabango.
+        extra_words:
+          - marumi
+          - mabaho
+          - maliit
+      - audio: salamat_malaking_tulong_iyan
+        audio_text: Salamat, malaking tulong iyan.
+        type: choice
+        prompt: A friend offers help. What's a warm reply?
+        answer: Salamat, malaking tulong iyan
+        distractors:
+          - Huwag kang maingay
+          - Mamaya na ang hapunan
+          - Nasaan ang susi
+      - audio: tapos_na_ako_sa_banyo
+        type: listen
+        answer_tl: Tapos na ako sa banyo
+        extra_words:
+          - kusina
+          - hindi
+      - type: fill_blank
+        sentence: ___ pa akong maglinis, marami pang gawain.
+        translation: I still have to clean, there are many chores left.
+        answer: Kailangan
+        options:
+          - Kailangan
+          - Ayaw
+          - Tapos
+      - type: translate
+        prompt_tl: Tapos na ako sa banyo, ikaw naman.
+        answer_en: I'm done with the bathroom, your turn.
+        extra_words:
+          - later
+          - kitchen
+          - help
+  - id: chores-cleaning-1-review-06
+    title: Cleaning words - Durable recall
+    xp: 10
+    exercises:
+      - audio: marumi_ang_sahig
+        type: listen
+        answer_tl: Marumi ang sahig
+        extra_words:
+          - malinis
+          - mesa
+      - type: fill_blank
+        sentence: Nasaan ang ___?
+        translation: Where is the broom?
+        answer: walis
+        options:
+          - walis
+          - basahan
+          - sabon
+      - type: translate
+        prompt_tl: Naglilinis ako ng kwarto.
+        answer_en: I'm cleaning the room.
+        extra_words:
+          - kitchen
+          - sweeping
+          - washing
+      - audio: marumi
+        audio_text: Marumi.
+        type: choice
+        prompt: "'Marumi' means..."
+        answer: Dirty
+        distractors:
+          - Clean
+          - Empty
+          - Wet
+      - audio: magwalis
+        audio_text: Magwalis.
+        type: choice
+        prompt: "'Magwalis' means..."
+        answer: To sweep
+        distractors:
+          - To wipe
+          - To wash
+          - To fold
+      - type: match
+        pairs:
+          - tl: maglinis
+            en: to clean
+          - tl: magwalis
+            en: to sweep
+          - tl: magpunas
+            en: to wipe
+          - tl: walis
+            en: broom
+      - type: translate
+        prompt_en: The house is clean.
+        answer_tl: Malinis ang bahay.
+        extra_words:
+          - marumi
+          - kwarto
+          - malaki
+      - audio: basahan
+        audio_text: Basahan.
+        type: choice
+        prompt: "'Basahan' means..."
+        answer: Rag
+        distractors:
+          - Broom
+          - Bucket
+          - Soap
+  - id: chores-cleaning-2-review-06
+    title: Room by room - Durable recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Punasan mo ang mesa.
+        answer_en: Wipe the table.
+        extra_words:
+          - sweep
+          - chair
+          - floor
+      - audio: naglilinis_ako_ng_banyo
+        type: listen
+        answer_tl: Naglilinis ako ng banyo
+        extra_words:
+          - kusina
+          - nagwawalis
+      - audio: magulo_ang_kusina
+        audio_text: Magulo ang kusina.
+        type: choice
+        prompt: How do you say the kitchen is messy?
+        answer: Magulo ang kusina
+        distractors:
+          - Malinis ang kusina
+          - Malamig ang kusina
+          - Maliit ang kusina
+      - type: fill_blank
+        sentence: Basa ang ___ sa banyo.
+        translation: The floor in the bathroom is wet.
+        answer: sahig
+        options:
+          - sahig
+          - kisame
+          - pinto
+      - type: translate
+        prompt_en: I clean the bathroom every Saturday.
+        answer_tl: Naglilinis ako ng banyo tuwing Sabado.
+        extra_words:
+          - kusina
+          - Linggo
+          - nagluluto
+      - audio: nagwawalis_siya_sa_sala
+        audio_text: Nagwawalis siya sa sala.
+        type: choice
+        prompt: "'Nagwawalis siya sa sala' means..."
+        answer: He is sweeping the living room
+        distractors:
+          - He is mopping the kitchen
+          - He is cleaning the bathroom
+          - He is wiping the table
+      - type: match
+        pairs:
+          - tl: sahig
+            en: floor
+          - tl: sala
+            en: living room
+          - tl: kusina
+            en: kitchen
+          - tl: banyo
+            en: bathroom
+      - type: translate
+        prompt_tl: Maalikabok ang aparador.
+        answer_en: The cabinet is dusty.
+        extra_words:
+          - clean
+          - wet
+          - table
+  - id: chores-cleaning-3-review-06
+    title: Asking for help - Durable recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Thank you for helping.
+        answer_tl: Salamat sa tulong.
+        extra_words:
+          - pasensya
+          - maglinis
+          - ikaw
+      - type: translate
+        prompt_tl: Mamaya na lang, pagod pa ako.
+        answer_en: Later, I'm still tired.
+        accept:
+          - Let's do it later, I'm still tired
+        extra_words:
+          - now
+          - hungry
+          - clean
+      - audio: tutulong_ako_sa_iyo
+        type: listen
+        answer_tl: Tutulong ako sa iyo
+        extra_words:
+          - mamaya
+          - hindi
+      - audio: pakipunas_po_ng_bintana
+        audio_text: Pakipunas po ng bintana.
+        type: choice
+        prompt: Which is the politest way to ask someone to wipe the window?
+        answer: Pakipunas po ng bintana
+        distractors:
+          - Punasan mo ang bintana
+          - Marumi ang bintana
+          - Ako ang magpupunas
+      - type: fill_blank
+        sentence: ___ mo ako sandali.
+        translation: Help me for a moment.
+        answer: Tulungan
+        options:
+          - Tulungan
+          - Punasan
+          - Hugasan
+      - type: translate
+        prompt_en: Can you help me clean?
+        answer_tl: Pwede mo ba akong tulungan maglinis?
+        extra_words:
+          - magluto
+          - siya
+          - mamaya
+      - audio: pakiwalis_ang_sahig
+        audio_text: Pakiwalis ang sahig.
+        type: choice
+        prompt: "'Pakiwalis ang sahig' means..."
+        answer: Please sweep the floor
+        distractors:
+          - Please wipe the floor
+          - The floor is dirty
+          - I swept the floor
+      - type: match
+        pairs:
+          - tl: tumulong
+            en: to help
+          - tl: pakiusap
+            en: a request
+          - tl: sandali
+            en: a moment
+          - tl: mamaya na
+            en: later
+  - id: chores-cleaning-4-review-06
+    title: Dividing the chores - Durable recall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: gawaing bahay
+            en: household chores
+          - tl: hatiin
+            en: to divide
+          - tl: turno
+            en: turn
+          - tl: araw-araw
+            en: every day
+      - type: translate
+        prompt_tl: Sabay nating linisin ang sala.
+        answer_en: Let's clean the living room together.
+        extra_words:
+          - alone
+          - kitchen
+          - tomorrow
+      - type: translate
+        prompt_en: My brother sweeps and I wipe.
+        answer_tl: Nagwawalis ang kapatid ko at nagpupunas ako.
+        extra_words:
+          - nagluluto
+          - siya
+          - bukas
+      - audio: turno_mo_na_bukas
+        type: listen
+        answer_tl: Turno mo na bukas
+        extra_words:
+          - kahapon
+          - akin
+      - audio: naglilinis_ako_ng_bahay_araw_araw
+        audio_text: Naglilinis ako ng bahay araw-araw.
+        type: choice
+        prompt: How do you say you clean the house every day?
+        answer: Naglilinis ako ng bahay araw-araw
+        distractors:
+          - Naglilinis ako ng bahay minsan
+          - Naglinis ako ng bahay kahapon
+          - Maglilinis ako ng bahay bukas
+      - type: fill_blank
+        sentence: Ikaw ang ___ ng basura ngayon.
+        translation: You're the one taking out the trash today.
+        answer: magtatapon
+        options:
+          - magtatapon
+          - magluluto
+          - maglilinis
+      - type: translate
+        prompt_tl: Hatiin natin ang gawaing bahay.
+        answer_en: Let's divide the chores.
+        extra_words:
+          - finish
+          - forget
+          - tomorrow
+      - audio: turno_ko_ngayon
+        audio_text: Turno ko ngayon.
+        type: choice
+        prompt: "'Turno ko ngayon' means..."
+        answer: It's my turn today
+        distractors:
+          - It's your turn today
+          - I'm done for today
+          - I'm busy today
+  - id: chores-cleaning-5-review-06
+    title: Mixed practice - Durable recall
+    xp: 10
+    exercises:
+      - audio: itapon_mo_na_ang_basura
+        audio_text: Itapon mo na ang basura.
+        type: choice
+        prompt: "'Itapon mo na ang basura' means..."
+        answer: Throw out the trash now
+        distractors:
+          - Keep the trash there
+          - Sweep the floor now
+          - Wash the plates now
+      - type: match
+        pairs:
+          - tl: magtapon
+            en: to throw away
+          - tl: basura
+            en: trash
+          - tl: ayusin
+            en: to tidy
+          - tl: maalikabok
+            en: dusty
+      - type: translate
+        prompt_tl: Kailangan pang punasan ang bintana.
+        answer_en: The window still needs wiping.
+        extra_words:
+          - door
+          - swept
+          - already
+      - type: translate
+        prompt_en: I already swept the floor.
+        answer_tl: Nagwalis na ako ng sahig.
+        extra_words:
+          - bukas
+          - mesa
+          - naghugas
+      - audio: inaayos_ko_ang_kwarto
+        type: listen
+        answer_tl: Inaayos ko ang kwarto
+        extra_words:
+          - naglilinis
+          - sala
+      - audio: malinis_na_ang_bahay
+        audio_text: Malinis na ang bahay.
+        type: choice
+        prompt: Which sentence says the house is clean now?
+        answer: Malinis na ang bahay
+        distractors:
+          - Marumi pa ang bahay
+          - Maglilinis pa ako
+          - Magulo pa ang sala
+      - type: fill_blank
+        sentence: Puno na ang ___, itapon mo na.
+        translation: The trash can is full, take it out.
+        answer: basurahan
+        options:
+          - basurahan
+          - aparador
+          - banyo
+      - type: translate
+        prompt_tl: Inaayos ko ang mga libro.
+        answer_en: I'm tidying up the books.
+        extra_words:
+          - washing
+          - clothes
+          - table

@@ -1,0 +1,425 @@
+# Generated from 458-purpose-clauses.yaml. Review pass 6 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: purpose-clauses-review-06
+title: Saying what something is for - Review 6
+section: grammar-core
+description: "Review saying what something is for. Recommended interval: one month later."
+tip: Answer from memory before using choices or hints. This durable recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: purpose-clauses-6-review-06
+    title: Purpose in conversation - Durable recall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: Para saan ito?
+            en: What is this for?
+          - tl: Para sa iyo ito.
+            en: This one is for you.
+          - tl: Para hindi ka mahirapan.
+            en: So that you will not have a hard time.
+          - tl: Para makatipid kami.
+            en: So that we can save money.
+      - type: translate
+        prompt_en: I am learning Tagalog so that I can talk to my relatives.
+        answer_tl: Nag-aaral ako ng Tagalog para makausap ko ang mga kamag-anak ko.
+        extra_words:
+          - kasi
+          - bukas
+          - bahay
+        grading:
+          ng_nang: true
+      - audio: para_sa_tuition_ng_anak_ko
+        audio_text: Para sa tuition ng anak ko.
+        type: choice
+        prompt: Someone asks 'Para saan ang pera?' A fitting reply is...
+        answer: Para sa tuition ng anak ko.
+        distractors:
+          - Noong isang taon pa.
+          - Sa tabi ng mesa.
+          - Mahal ang pera.
+      - type: fill_blank
+        sentence: Nag-aral siya nang husto ___ makapasok sa unibersidad.
+        translation: He studied hard in order to get into the university.
+        answer: para
+        options:
+          - para
+          - kasi
+          - kaya
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: Which one gives a reason rather than a purpose?
+        answer: Hindi kami pumunta kasi umulan.
+        distractors:
+          - Nagdala kami ng payong para hindi kami maulanan.
+          - Umalis kami nang maaga para makarating agad.
+          - Nag-ipon kami para makabiyahe.
+      - audio: naglakad_kami_para_makatipid_sa_pamasahe
+        type: listen
+        answer_tl: Naglakad kami para makatipid sa pamasahe
+        extra_words:
+          - sumakay
+          - mahal
+      - type: fill_blank
+        sentence: Nagdala ako ng pagkain ___ hindi na tayo bumili sa labas.
+        translation: I brought food so that we would not have to buy any outside.
+        answer: para
+        options:
+          - para
+          - kaysa
+          - noong
+      - audio: naglakad_kami_para_makatipid_sa_pamasahe
+        type: translate
+        prompt_tl: Naglakad kami para makatipid sa pamasahe.
+        answer_en: We walked in order to save on fare.
+        extra_words:
+          - rode
+          - expensive
+          - tomorrow
+  - id: purpose-clauses-1-review-06
+    title: Para plus a verb - Durable recall
+    xp: 10
+    exercises:
+      - audio: nag_ipon_ako_para_makabili_ng_bagong_telepono
+        type: listen
+        answer_tl: Nag-ipon ako para makabili ng bagong telepono
+        extra_words:
+          - nagbenta
+          - bahay
+      - type: translate
+        prompt_en: I study every night in order to learn Tagalog.
+        answer_tl: Nag-aaral ako tuwing gabi para matuto ng Tagalog.
+        extra_words:
+          - kasi
+          - bukas
+          - bahay
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Nagdala ako ng tubig ___ hindi ako mauhaw.
+        translation: I brought water so that I would not get thirsty.
+        answer: para
+        options:
+          - para
+          - kasi
+          - habang
+        grading:
+          ng_nang: true
+      - audio: nag_ipon_ako_para_makabili_ng_bagong_telepono
+        type: translate
+        prompt_tl: Nag-ipon ako para makabili ng bagong telepono.
+        answer_en: I saved up in order to buy a new phone.
+        extra_words:
+          - sold
+          - yesterday
+          - house
+        grading:
+          ng_nang: true
+      - type: match
+        pairs:
+          - tl: para makabili
+            en: in order to buy
+          - tl: para matuto
+            en: in order to learn
+          - tl: para makauwi
+            en: in order to get home
+          - tl: para makatulog
+            en: in order to sleep
+      - type: choice
+        prompt: In 'Nag-ipon ako para makabili ng telepono', 'para' introduces...
+        answer: The goal of the saving
+        distractors:
+          - The time it happened
+          - The person I did it with
+          - The place I did it
+      - type: fill_blank
+        sentence: Sumakay kami ng taxi para ___ agad sa paliparan.
+        translation: We took a taxi in order to get to the airport quickly.
+        answer: makarating
+        options:
+          - makarating
+          - nakarating
+          - darating
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: After 'para', the verb appears in...
+        answer: Its basic form, like 'makabili'
+        distractors:
+          - The completed form, like 'nakabili'
+          - The ongoing form, like 'nakakabili'
+          - The command form
+  - id: purpose-clauses-2-review-06
+    title: Para sa and para kay - Durable recall
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: Before a person's name, 'para sa' becomes...
+        answer: para kay
+        distractors:
+          - para si
+          - para ni
+          - para ang
+      - audio: ang_regalong_ito_ay_para_sa_lola_ko
+        type: listen
+        answer_tl: Ang regalong ito ay para sa lola ko
+        extra_words:
+          - bumili
+          - bukas
+      - type: translate
+        prompt_en: This seat is for the elderly.
+        answer_tl: Ang upuang ito ay para sa mga matatanda.
+        extra_words:
+          - kaysa
+          - bukas
+          - bahay
+      - type: fill_blank
+        sentence: Bumili ako ng bulaklak ___ kay Ana.
+        translation: I bought flowers for Ana.
+        answer: para
+        options:
+          - para
+          - kaysa
+          - tungkol
+        grading:
+          ng_nang: true
+      - audio: ang_regalong_ito_ay_para_sa_lola_ko
+        type: translate
+        prompt_tl: Ang regalong ito ay para sa lola ko.
+        answer_en: This gift is for my grandmother.
+        extra_words:
+          - from
+          - bought
+          - tomorrow
+      - type: choice
+        prompt: "'Para kanino ito?' asks..."
+        answer: Who is this for?
+        distractors:
+          - What is this for?
+          - Where is this from?
+          - How much is this?
+      - type: match
+        pairs:
+          - tl: para sa iyo
+            en: for you
+          - tl: para kay Ana
+            en: for Ana
+          - tl: Para saan?
+            en: What for?
+          - tl: Para kanino?
+            en: For whom?
+      - type: fill_blank
+        sentence: ___ saan ang pilang ito?
+        translation: What is this line for?
+        answer: Para
+        options:
+          - Para
+          - Kaysa
+          - Tungkol
+  - id: purpose-clauses-3-review-06
+    title: Para hindi — so that it will not - Durable recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Ilagay mo sa lalagyan ___ hindi masira.
+        translation: Put it in a container so that it will not break.
+        answer: para
+        options:
+          - para
+          - kasi
+          - pero
+      - type: choice
+        prompt: Which one states a purpose rather than a reason?
+        answer: Nagmadali kami para hindi kami ma-late.
+        distractors:
+          - Na-late kami kasi nagmadali kami.
+          - Na-late kami kaya nagmadali kami.
+          - Nagmadali kami dahil na-late kami.
+      - audio: isinulat_ko_ito_para_hindi_ko_makalimutan
+        type: listen
+        answer_tl: Isinulat ko ito para hindi ko makalimutan
+        extra_words:
+          - bukas
+          - bumili
+      - type: translate
+        prompt_en: Leave early so that you will not be late.
+        answer_tl: Umalis ka nang maaga para hindi ka ma-late.
+        extra_words:
+          - kasi
+          - bukas
+          - bahay
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Tumahimik kami para hindi ___ ang bata.
+        translation: We kept quiet so that the child would not wake up.
+        answer: magising
+        options:
+          - magising
+          - nagising
+          - gigising
+        grading:
+          ng_nang: true
+      - audio: isinulat_ko_ito_para_hindi_ko_makalimutan
+        type: translate
+        prompt_tl: Isinulat ko ito para hindi ko makalimutan.
+        answer_en: I wrote this down so that I would not forget it.
+        extra_words:
+          - remember
+          - bought
+          - tomorrow
+      - type: match
+        pairs:
+          - tl: para hindi ma-late
+            en: so as not to be late
+          - tl: para hindi magalit
+            en: so that he will not get angry
+          - tl: para hindi makalimutan
+            en: so that it will not be forgotten
+          - tl: para hindi masira
+            en: so that it will not break
+      - type: choice
+        prompt: "'Para hindi siya magalit' means..."
+        answer: So that he will not get angry
+        distractors:
+          - Because he is angry
+          - Even if he gets angry
+          - Until he gets angry
+  - id: purpose-clauses-4-review-06
+    title: Purpose with maka- verbs - Durable recall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: para makapagpahinga
+            en: in order to rest
+          - tl: para makapasa
+            en: in order to pass
+          - tl: para makauwi nang maaga
+            en: in order to get home early
+          - tl: para makapaglaro
+            en: in order to get to play
+      - type: fill_blank
+        sentence: Nagmadali kami para ___ nang maaga.
+        translation: We hurried in order to get home early.
+        answer: makauwi
+        options:
+          - makauwi
+          - nakauwi
+          - uuwi
+      - type: choice
+        prompt: "'Para makapasa siya sa pagsusulit' means..."
+        answer: So that he can pass the test
+        distractors:
+          - Because he passed the test
+          - Even though he passed the test
+          - When he passes the test
+      - audio: nagpahinga_siya_para_makapagtrabaho_bukas
+        type: listen
+        answer_tl: Nagpahinga siya para makapagtrabaho bukas
+        extra_words:
+          - kahapon
+          - bahay
+      - type: translate
+        prompt_en: I am saving up so that I can travel.
+        answer_tl: Nag-iipon ako para makapaglakbay.
+        extra_words:
+          - kasi
+          - bukas
+          - bahay
+      - type: fill_blank
+        sentence: Uminom ako ng gamot para ___ ako.
+        translation: I took medicine so that I could sleep.
+        answer: makatulog
+        options:
+          - makatulog
+          - nakatulog
+          - natutulog
+        grading:
+          ng_nang: true
+      - audio: nagpahinga_siya_para_makapagtrabaho_bukas
+        type: translate
+        prompt_tl: Nagpahinga siya para makapagtrabaho bukas.
+        answer_en: She rested so that she can work tomorrow.
+        extra_words:
+          - slept
+          - yesterday
+          - house
+      - type: choice
+        prompt: Why does 'para' so often take a maka- verb?
+        answer: It says the person gets to do the thing
+        distractors:
+          - It makes the sentence past
+          - It makes the sentence polite
+          - It marks the object
+  - id: purpose-clauses-5-review-06
+    title: The formal upang - Durable recall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: upang makapasa
+            en: in order to pass
+          - tl: upang maiwasan ang aksidente
+            en: in order to avoid accidents
+          - tl: nang sa gayon
+            en: so that (formal)
+          - tl: para
+            en: in order to (everyday)
+      - type: choice
+        prompt: "'Upang' is..."
+        answer: The formal equivalent of para
+        distractors:
+          - A question word
+          - A past-time marker
+          - A polite pronoun
+      - type: fill_blank
+        sentence: Nagsanay kami araw-araw ___ manalo sa paligsahan.
+        translation: We practised every day in order to win the contest.
+        answer: upang
+        options:
+          - upang
+          - kaysa
+          - pero
+      - type: choice
+        prompt: Which sentence sounds most formal?
+        answer: Umalis siya nang maaga upang maiwasan ang trapiko.
+        distractors:
+          - Umalis siya nang maaga para iwas sa trapiko.
+          - Umalis siya nang maaga kasi trapik.
+          - Umalis siya nang maaga, ayaw niya ng trapik.
+      - audio: nag_aral_siya_nang_mabuti_upang_makapasa_sa_pagsusulit
+        type: listen
+        answer_tl: Nag-aral siya nang mabuti upang makapasa sa pagsusulit
+        extra_words:
+          - bukas
+          - naglaro
+      - type: translate
+        prompt_en: They put up a sign so that people would understand.
+        answer_tl: Naglagay sila ng karatula upang maintindihan ng mga tao.
+        extra_words:
+          - kasi
+          - bukas
+          - bahay
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Magsuot ng helmet ___ maiwasan ang aksidente.
+        translation: Wear a helmet in order to avoid accidents.
+        answer: upang
+        options:
+          - upang
+          - kaysa
+          - habang
+        grading:
+          ng_nang: true
+      - audio: nag_aral_siya_nang_mabuti_upang_makapasa_sa_pagsusulit
+        type: translate
+        prompt_tl: Nag-aral siya nang mabuti upang makapasa sa pagsusulit.
+        answer_en: He studied hard in order to pass the test.
+        extra_words:
+          - failed
+          - played
+          - tomorrow

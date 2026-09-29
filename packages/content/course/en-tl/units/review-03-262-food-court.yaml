@@ -1,0 +1,413 @@
+# Generated from 262-food-court.yaml. Review pass 3 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: food-court-review-03
+title: Food court - Review 3
+section: out-and-about
+description: "Review food court. Recommended interval: three days later."
+tip: Answer from memory before using choices or hints. This active recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: food-court-3-review-03
+    title: Ordering at a stall - Active recall
+    xp: 10
+    exercises:
+      - audio: ako_na_po_ang_oorder_para_sa_aming_dalawa
+        audio_text: Ako na po ang oorder para sa aming dalawa.
+        type: choice
+        prompt: How do you say you will order for both of you?
+        answer: Ako na po ang oorder para sa aming dalawa
+        distractors:
+          - Ikaw na po ang oorder
+          - Wala po kaming oorder
+          - Bukas na lang po kami oorder
+      - audio: ibalik_po_ang_bandeha
+        type: listen
+        answer_tl: Ibalik po ang bandeha
+        extra_words:
+          - card
+          - counter
+      - type: translate
+        prompt_en: The queue is short here.
+        answer_tl: Maikli lang po ang pila dito.
+        extra_words:
+          - mahaba
+          - mesa
+          - mamaya
+      - type: match
+        pairs:
+          - tl: card
+            en: payment card
+          - tl: buzzer
+            en: buzzer
+          - tl: bandeha
+            en: tray
+          - tl: pila
+            en: queue
+      - audio: ibalik_po_ang_card_sa_counter
+        audio_text: Ibalik po ang card sa counter.
+        type: choice
+        prompt: "'Ibalik po ang card sa counter' means..."
+        answer: Please return the card to the counter
+        distractors:
+          - Please pay at the counter
+          - Please leave the tray at the table
+          - Please wait at the counter
+      - type: translate
+        prompt_en: How much do I load on the card?
+        answer_tl: Magkano po ang ilalagay ko sa card?
+        extra_words:
+          - pila
+          - bandeha
+          - saan
+      - type: fill_blank
+        sentence: Tatawag po ang ___ kapag handa na.
+        translation: The buzzer will ring when it is ready.
+        answer: buzzer
+        options:
+          - buzzer
+          - bandeha
+          - pila
+      - type: translate
+        prompt_tl: Pumila po kayo sa kabila.
+        answer_en: Please line up on the other side.
+        extra_words:
+          - here
+          - later
+          - outside
+  - id: food-court-4-review-03
+    title: Sharing food - Active recall
+    xp: 10
+    exercises:
+      - audio: hatiin_na_lang_natin
+        type: listen
+        answer_tl: Hatiin na lang natin
+        extra_words:
+          - sabay
+          - tikim
+      - type: translate
+        prompt_en: I will pay this time.
+        answer_tl: Ako na po ang magbabayad ngayon.
+        extra_words:
+          - ikaw
+          - bukas
+          - hati
+      - type: match
+        pairs:
+          - tl: hatiin
+            en: to split
+          - tl: subukan
+            en: to try
+          - tl: sabay
+            en: together
+          - tl: tikim
+            en: a taste
+      - audio: hati_tayo_sa_bayad
+        audio_text: Hati tayo sa bayad.
+        type: choice
+        prompt: "'Hati tayo sa bayad' means..."
+        answer: Let's split the bill
+        distractors:
+          - Let's eat together
+          - Let's share one plate
+          - Let's pay tomorrow
+      - type: translate
+        prompt_en: Do you want a taste?
+        answer_tl: Gusto mo bang tumikim?
+        extra_words:
+          - bumili
+          - umuwi
+          - mamaya
+      - type: fill_blank
+        sentence: ___ na lang natin ang isang order.
+        translation: Let's just split one order.
+        answer: Hatiin
+        options:
+          - Hatiin
+          - Bilhin
+          - Iuwi
+      - type: translate
+        prompt_tl: Sabay na tayong kumain.
+        answer_en: Let's eat together.
+        extra_words:
+          - leave
+          - pay
+          - order
+      - audio: tikman_mo_ito
+        audio_text: Tikman mo ito.
+        type: choice
+        prompt: How do you offer someone some of your food?
+        answer: Tikman mo ito
+        distractors:
+          - Bilhin mo ito
+          - Itapon mo ito
+          - Ibalik mo ito
+  - id: food-court-5-review-03
+    title: Clearing up - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: We are done, we can go.
+        answer_tl: Tapos na po kami, pwede na tayong umalis.
+        extra_words:
+          - gutom
+          - kumain
+          - bayad
+      - type: match
+        pairs:
+          - tl: basurahan
+            en: trash bin
+          - tl: linisin
+            en: to clean
+          - tl: tira
+            en: leftovers
+          - tl: tubig
+            en: water
+      - audio: saan_po_ang_basurahan
+        audio_text: Saan po ang basurahan?
+        type: choice
+        prompt: "'Saan po ang basurahan?' asks..."
+        answer: Where is the trash bin?
+        distractors:
+          - Where is the restroom?
+          - Where is the counter?
+          - Where is the exit?
+      - type: translate
+        prompt_en: Please clean the table.
+        answer_tl: Pakilinis po ang mesa.
+        extra_words:
+          - bandeha
+          - mamaya
+          - bayad
+      - type: fill_blank
+        sentence: Iuuwi ko na lang po ang ___.
+        translation: I will just take the leftovers home.
+        answer: tira
+        options:
+          - tira
+          - bandeha
+          - resibo
+      - type: translate
+        prompt_tl: Libre po ba ang tubig dito?
+        answer_en: Is the water free here?
+        extra_words:
+          - expensive
+          - cold
+          - table
+      - audio: iwan_po_ninyo_ang_bandeha_dito
+        audio_text: Iwan po ninyo ang bandeha dito.
+        type: choice
+        prompt: "'Iwan po ninyo ang bandeha dito' means..."
+        answer: Leave the tray here
+        distractors:
+          - Take the tray with you
+          - Return the tray to the stall
+          - Wash the tray yourself
+      - audio: pakilinis_po_ang_mesa
+        type: listen
+        answer_tl: Pakilinis po ang mesa
+        extra_words:
+          - bandeha
+          - basurahan
+  - id: food-court-6-review-03
+    title: Lunch with friends - Active recall
+    xp: 10
+    exercises:
+      - audio: dalawang_ulam_na_lang_tayo
+        audio_text: Dalawang ulam na lang tayo, hatiin natin.
+        type: choice
+        prompt: "Your friend cannot decide. Suggest sharing two dishes:"
+        answer: Dalawang ulam na lang tayo, hatiin natin
+        distractors:
+          - Umuwi na lang tayo
+          - Isang order lang para sa iyo
+          - Wala na tayong oras
+      - type: translate
+        prompt_en: Where do you want to sit?
+        answer_tl: Saan mo gustong umupo?
+        extra_words:
+          - kumain
+          - umalis
+          - mamaya
+      - type: match
+        pairs:
+          - tl: gutom
+            en: hungry
+          - tl: busog
+            en: full
+          - tl: mamaya
+            en: later
+          - tl: bilis
+            en: quickly
+      - type: translate
+        prompt_tl: Gutom na gutom na ako.
+        answer_en: I am very hungry.
+        extra_words:
+          - full
+          - tired
+          - thirsty
+      - type: fill_blank
+        sentence: ___ tayo, may pasok pa ako.
+        translation: Let's hurry, I still have work.
+        answer: Bilisan
+        options:
+          - Bilisan
+          - Hintayin
+          - Tapusin
+      - audio: pagod_na_ako_umuwi_na_tayo
+        audio_text: Pagod na ako, umuwi na tayo.
+        type: choice
+        prompt: "'Pagod na ako, umuwi na tayo' means..."
+        answer: I am tired, let's go home
+        distractors:
+          - I am full, let's order more
+          - I am hungry, let's stay
+          - I am busy, call me later
+      - audio: gutom_na_gutom_na_ako
+        type: listen
+        answer_tl: Gutom na gutom na ako
+        extra_words:
+          - busog
+          - pagod
+      - type: translate
+        prompt_en: Next time we will try another stall.
+        answer_tl: Sa susunod susubukan natin ang ibang stall.
+        extra_words:
+          - ngayon
+          - umuwi
+          - mahal
+  - id: food-court-1-review-03
+    title: Stalls and choices - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Marami pong pagpipilian dito.
+        answer_en: There are many choices here.
+        extra_words:
+          - few
+          - expensive
+          - tables
+      - type: fill_blank
+        sentence: Tingnan po natin ang ___ muna.
+        translation: Let's look at the menu first.
+        answer: menu
+        options:
+          - menu
+          - mesa
+          - bayad
+      - audio: anong_gusto_mong_kainin
+        type: listen
+        answer_tl: Anong gusto mong kainin
+        extra_words:
+          - saan
+          - uupo
+      - audio: sabaw_at_kanin
+        audio_text: Sabaw at kanin.
+        type: choice
+        prompt: "'Sabaw at kanin' means..."
+        answer: Soup and rice
+        distractors:
+          - Noodles and bread
+          - Fish and vegetables
+          - Coffee and cake
+      - type: translate
+        prompt_en: Let's try the noodle stall.
+        answer_tl: Subukan natin ang pansitan.
+        extra_words:
+          - mamaya
+          - umuwi
+          - mahal
+      - type: match
+        pairs:
+          - tl: stall
+            en: food stall
+          - tl: pagkain
+            en: food
+          - tl: pumili
+            en: to choose
+          - tl: menu
+            en: menu
+      - audio: pumili
+        audio_text: Pumili.
+        type: choice
+        prompt: "'Pumili' means..."
+        answer: To choose
+        distractors:
+          - To pay
+          - To wait
+          - To cook
+      - audio: anong_gusto_mong_kainin
+        audio_text: Anong gusto mong kainin?
+        type: choice
+        prompt: "'Anong gusto mong kainin?' asks..."
+        answer: What do you want to eat?
+        distractors:
+          - Where do you want to sit?
+          - How much do you want to spend?
+          - When do you want to eat?
+  - id: food-court-2-review-03
+    title: Getting a table - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Ikaw muna ang maupo, ako ang oorder.
+        answer_en: You sit down first, I will order.
+        extra_words:
+          - pay
+          - wait
+          - leave
+      - audio: puno_na_po_lahat_ng_mesa
+        audio_text: Puno na po lahat ng mesa.
+        type: choice
+        prompt: "'Puno na po lahat ng mesa' means..."
+        answer: All the tables are taken
+        distractors:
+          - All the stalls are closed
+          - All the food is gone
+          - All the seats are dirty
+      - audio: bakante_po_ba_ang_upuang_ito
+        type: listen
+        answer_tl: Bakante po ba ang upuang ito
+        extra_words:
+          - mesa
+          - nakaupo
+      - type: translate
+        prompt_en: Save a table for us.
+        answer_tl: Ipagtabi mo kami ng mesa.
+        extra_words:
+          - bilhin
+          - kainin
+          - mamaya
+      - type: match
+        pairs:
+          - tl: mesa
+            en: table
+          - tl: nakaupo
+            en: seated
+          - tl: bakante
+            en: free
+          - tl: tabihan
+            en: to sit beside
+      - audio: may_nakaupo_na_po_dito
+        audio_text: May nakaupo na po dito?
+        type: choice
+        prompt: How do you ask if a seat is taken?
+        answer: May nakaupo na po dito?
+        distractors:
+          - Magkano po ang mesa?
+          - Bukas pa po ba kayo?
+          - Saan po ang counter?
+      - type: translate
+        prompt_en: This table is free.
+        answer_tl: Bakante po ang mesang ito.
+        extra_words:
+          - puno
+          - malayo
+          - upuan
+      - type: fill_blank
+        sentence: Pwede po bang ___ kayo?
+        translation: May I sit beside you?
+        answer: tabihan
+        options:
+          - tabihan
+          - bayaran
+          - tawagan

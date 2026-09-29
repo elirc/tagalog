@@ -1,0 +1,271 @@
+id: expressway-and-tolls
+title: Expressways and tolls
+section: out-and-about
+description: Drive on an expressway, pay at the toll gate, and find the right exit.
+tip: >-
+  Drivers say "ekspreswey" or simply "expressway", and the pay point is the
+  "toll gate" or "toll plaza". The lanes are split: say "Cash lane po kami" if
+  you are paying cash, otherwise you use the RFID lane and watch the sticker's
+  balance ("Kulang ang balanse ko"). An exit is a "labasan": "Sa susunod na
+  labasan tayo lalabas."
+lessons:
+  - id: expressway-and-tolls-1
+    title: Expressway words
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: ekspreswey, en: expressway }
+          - { tl: toll gate, en: toll gate }
+          - { tl: bayad sa toll, en: toll fee }
+          - { tl: labasan, en: exit }
+      - type: choice
+        prompt: "'Papasok tayo sa ekspreswey' means..."
+        answer: We are getting on the expressway
+        distractors: [We are getting off the expressway, We are stopping at the toll gate, We are looking for the next exit]
+        audio: papasok_tayo_sa_ekspreswey
+        audio_text: Papasok tayo sa ekspreswey.
+      - type: choice
+        prompt: "'Magkano po ang toll hanggang dulo?' means..."
+        answer: How much is the toll to the end?
+        distractors: [How far is the last exit?, How long is the drive to the end?, Where is the next toll gate?]
+        audio: magkano_po_ang_toll_hanggang_dulo
+        audio_text: Magkano po ang toll hanggang dulo?
+      - type: translate
+        prompt_tl: May bayad ang ekspreswey.
+        answer_en: The expressway has a toll.
+        extra_words: [free, bridge, exit]
+      - type: fill_blank
+        sentence: "Dalawang ___ pa bago tayo lumabas."
+        translation: "Two more exits before we get off."
+        answer: labasan
+        options: [labasan, pasukan, resibo]
+      - type: listen
+        audio: may_bayad_ang_ekspreswey
+        answer_tl: May bayad ang ekspreswey
+        extra_words: [libre, tulay]
+      - type: choice
+        prompt: "'Nasa ekspreswey na kami' means..."
+        answer: We are on the expressway already
+        distractors: [We are near the expressway already, We are off the expressway already, We are past the toll gate already]
+        audio: nasa_ekspreswey_na_kami
+        audio_text: Nasa ekspreswey na kami.
+      - type: translate
+        prompt_en: Where is the entrance to the expressway?
+        answer_tl: Nasaan po ang pasukan ng ekspreswey?
+        extra_words: [labasan, magkano, mamaya]
+  - id: expressway-and-tolls-2
+    title: At the toll gate
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: cash lane, en: cash lane }
+          - { tl: RFID, en: RFID sticker }
+          - { tl: resibo, en: receipt }
+          - { tl: balanse, en: balance }
+      - type: choice
+        prompt: "'Cash lane po kami' tells the attendant..."
+        answer: We are paying in cash
+        distractors: [We have an RFID sticker, We need a receipt, We are asking for change]
+        audio: cash_lane_po_kami
+        audio_text: Cash lane po kami.
+      - type: translate
+        prompt_en: Please give me a receipt.
+        answer_tl: Pahingi po ng resibo.
+        extra_words: [sukli, bayad, mamaya]
+      - type: fill_blank
+        sentence: "Kulang po ang ___ ng RFID ko."
+        translation: "My RFID balance is not enough."
+        answer: balanse
+        options: [balanse, resibo, sukli]
+      - type: translate
+        prompt_tl: Sa kanan po ang RFID lane.
+        answer_en: The RFID lane is on the right.
+        extra_words: [left, closed, slow]
+      - type: choice
+        prompt: "The attendant says 'Dalawang daan po ang toll.' This means..."
+        answer: The toll is two hundred
+        distractors: [The change is two hundred, The receipt is for two hundred, The balance is two hundred]
+        audio: dalawang_daan_po_ang_toll
+        audio_text: Dalawang daan po ang toll.
+      - type: listen
+        audio: cash_lane_po_kami
+        answer_tl: Cash lane po kami
+        extra_words: [resibo, bayad]
+      - type: translate
+        prompt_en: How much is the toll here?
+        answer_tl: Magkano po ang toll dito?
+        extra_words: [saan, kailan, resibo]
+  - id: expressway-and-tolls-3
+    title: Lanes and speed
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: bilis, en: speed }
+          - { tl: bumagal, en: to slow down }
+          - { tl: mag-overtake, en: to overtake }
+          - { tl: kanang lane, en: right lane }
+      - type: choice
+        prompt: "'Sa kaliwang lane ang mabilis' means..."
+        answer: The fast ones use the left lane
+        distractors: [The slow ones use the left lane, The left lane is closed today, The left lane is for trucks]
+        audio: sa_kaliwang_lane_ang_mabilis
+        audio_text: Sa kaliwang lane ang mabilis.
+      - type: translate
+        prompt_tl: Bumagal ka, may trapiko sa unahan.
+        answer_en: Slow down, there is traffic ahead.
+        extra_words: [faster, behind, exit]
+      - type: fill_blank
+        sentence: "___ ka, masyadong mabilis ka."
+        translation: "Slow down, you are going too fast."
+        answer: Bumagal
+        options: [Bumagal, Bumilis, Tumigil]
+      - type: translate
+        prompt_en: Move to the right lane.
+        answer_tl: Lumipat ka sa kanang lane.
+        extra_words: [kaliwa, bumagal, bukas]
+      - type: choice
+        prompt: "'Masyadong mabilis ang takbo mo' means..."
+        answer: You are driving too fast
+        distractors: [You are driving too slowly, You are too close behind, You are in the wrong lane]
+        audio: masyadong_mabilis_ang_takbo_mo
+        audio_text: Masyadong mabilis ang takbo mo.
+      - type: listen
+        audio: sa_kanang_lane_ang_mabagal
+        answer_tl: Sa kanang lane ang mabagal
+        extra_words: [kaliwa, mabilis]
+      - type: translate
+        prompt_tl: Manatili ka sa lane mo.
+        answer_en: Stay in your lane.
+        extra_words: [leave, faster, exit]
+  - id: expressway-and-tolls-4
+    title: Exits and signs
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: susunod na labasan, en: next exit }
+          - { tl: U-turn slot, en: U-turn slot }
+          - { tl: karatula, en: road sign }
+          - { tl: nalampasan, en: went past it }
+      - type: choice
+        prompt: "'Sa susunod na labasan tayo lalabas' means..."
+        answer: We will get off at the next exit
+        distractors: [We will get off at the last exit, We will stop at the next toll gate, We will turn at the next U-turn slot]
+        audio: sa_susunod_na_labasan_tayo_lalabas
+        audio_text: Sa susunod na labasan tayo lalabas.
+      - type: translate
+        prompt_en: We went past our exit.
+        answer_tl: Nalampasan namin ang labasan.
+        extra_words: [pasukan, bukas, mabilis]
+      - type: fill_blank
+        sentence: "___ tumawid ang tao sa ekspreswey."
+        translation: "People are not allowed to cross the expressway."
+        answer: Bawal
+        options: [Bawal, Pwede, Libre]
+      - type: translate
+        prompt_tl: Tatlong kilometro na lang ang labasan.
+        answer_en: The exit is only three kilometres away.
+        extra_words: [five, minutes, entrance]
+      - type: choice
+        prompt: "'May U-turn slot sa unahan' means..."
+        answer: There is a U-turn slot ahead
+        distractors: [There is a toll gate ahead, There is an exit ahead, There is a closed lane ahead]
+        audio: may_u_turn_slot_sa_unahan
+        audio_text: May U-turn slot sa unahan.
+      - type: listen
+        audio: nalampasan_namin_ang_labasan
+        answer_tl: Nalampasan namin ang labasan
+        extra_words: [pasukan, bago]
+      - type: translate
+        prompt_en: Which exit do we take?
+        answer_tl: Saang labasan tayo lalabas?
+        extra_words: [magkano, pasukan, bukas]
+  - id: expressway-and-tolls-5
+    title: Trouble on the way
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: naubusan ng balanse, en: ran out of balance }
+          - { tl: naipit sa trapiko, en: stuck in traffic }
+          - { tl: sarado ang lane, en: the lane is closed }
+          - { tl: aksidente sa unahan, en: an accident ahead }
+      - type: choice
+        prompt: "'Naubusan ako ng balanse sa RFID' means..."
+        answer: My RFID balance ran out
+        distractors: [My RFID sticker fell off, My RFID lane was closed, My RFID receipt was lost]
+        audio: naubusan_ako_ng_balanse_sa_rfid
+        audio_text: Naubusan ako ng balanse sa RFID.
+      - type: translate
+        prompt_tl: Sarado po ang RFID lane, cash na lang po.
+        answer_en: The RFID lane is closed, just pay cash.
+        extra_words: [open, receipt, later]
+      - type: fill_blank
+        sentence: "May ___ sa unahan kaya hindi tayo umaandar."
+        translation: "There is an accident ahead so we are not moving."
+        answer: aksidente
+        options: [aksidente, labasan, resibo]
+      - type: translate
+        prompt_en: We have been stuck here for an hour.
+        answer_tl: Isang oras na kaming naipit dito.
+        extra_words: [minuto, bukas, mabilis]
+      - type: choice
+        prompt: "The attendant says 'Doon po kayo sa cash lane.' You should..."
+        answer: Move over to the cash lane
+        distractors: [Back up to the last gate, Pay with your RFID sticker, Ask for a new receipt]
+        audio: doon_po_kayo_sa_cash_lane
+        audio_text: Doon po kayo sa cash lane.
+      - type: listen
+        audio: naipit_kami_sa_trapiko_sa_ekspreswey
+        answer_tl: Naipit kami sa trapiko sa ekspreswey
+        extra_words: [labasan, mabilis]
+      - type: translate
+        prompt_tl: Huli na tayo dahil sa trapiko.
+        answer_en: We are late because of the traffic.
+        extra_words: [early, rain, exit]
+  - id: expressway-and-tolls-6
+    title: A drive on the expressway
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Wala po akong RFID, cash po ako' means..."
+        answer: "I have no RFID sticker, I am paying cash"
+        distractors: ["I have no receipt, I am paying cash", "I have no change, I am paying cash", "I have no cash, I am using my sticker"]
+        audio: wala_po_akong_rfid_cash_po_ako
+        audio_text: Wala po akong RFID, cash po ako.
+      - type: translate
+        prompt_en: Let us just take the next exit.
+        answer_tl: Sa susunod na labasan na lang tayo.
+        extra_words: [pasukan, mamaya, mabilis]
+      - type: match
+        pairs:
+          - { tl: mabilis, en: fast }
+          - { tl: mabagal, en: slow }
+          - { tl: malapit na, en: almost there }
+          - { tl: huli na tayo, en: we are late }
+      - type: translate
+        prompt_tl: Malapit na tayo sa labasan.
+        answer_en: We are almost at the exit.
+        extra_words: [far, entrance, toll]
+      - type: fill_blank
+        sentence: "___ po ba ang RFID lane ngayon?"
+        translation: "Is the RFID lane open now?"
+        answer: Bukas
+        options: [Bukas, Sarado, Mahaba]
+      - type: choice
+        prompt: "'Nakalabas na tayo sa ekspreswey' means..."
+        answer: We are off the expressway now
+        distractors: [We are on the expressway now, We are at the toll gate now, We are past the U-turn now]
+        audio: nakalabas_na_tayo_sa_ekspreswey
+        audio_text: Nakalabas na tayo sa ekspreswey.
+      - type: listen
+        audio: malapit_na_tayo_sa_labasan
+        answer_tl: Malapit na tayo sa labasan
+        extra_words: [malayo, pasukan]
+      - type: translate
+        prompt_en: The toll was three hundred in total.
+        answer_tl: Tatlong daan lahat ang toll.
+        extra_words: [dalawang, resibo, labasan]

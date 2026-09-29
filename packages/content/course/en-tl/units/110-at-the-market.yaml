@@ -1,0 +1,364 @@
+id: at-the-market
+title: At the market
+section: everyday
+description: Name produce, ask for quantities, and negotiate politely at a palengke.
+tip: >-
+  "Suki" can refer to either side of a regular customer-vendor relationship.
+  "Tawad" is a requested discount; "dagdag" is an extra amount or item. When
+  bargaining is appropriate, "Tawad naman po" makes the request courteous.
+lessons:
+  - id: at-the-market-1
+    title: The palengke
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Palengke' is..."
+        answer: A wet market
+        distractors: [A mall, A restaurant, A church]
+        audio: palengke
+        audio_text: palengke
+      - type: match
+        pairs:
+          - { tl: tindera, en: female vendor }
+          - { tl: suki, en: regular customer }
+          - { tl: puwesto, en: market stall }
+      - type: translate
+        prompt_tl: Pumupunta kami sa palengke tuwing Sabado.
+        answer_en: We go to the market every Saturday.
+        extra_words: [mall, Sunday, cook]
+        audio: pumupunta_kami_sa_palengke
+      - type: fill_blank
+        sentence: "___ ako sa puwestong iyon."
+        translation: "I'm a regular at that stall."
+        answer: Suki
+        options: [Suki, Bago, Tindera]
+      - type: choice
+        prompt: "A vendor calls you 'suki'. That means..."
+        answer: You're a regular customer
+        distractors: [You're new here, You're a vendor too, You owe money]
+        hint: A suki relationship can develop through repeat business.
+      - type: translate
+        prompt_en: The market is noisy in the morning.
+        answer_tl: Maingay ang palengke sa umaga.
+        extra_words: [tahimik, gabi, mall]
+      - type: listen
+        audio: palengke
+        answer_tl: Palengke
+        extra_words: [tindera, suki]
+      - type: fill_blank
+        sentence: "Marami akong suking ___ sa palengke."
+        translation: "I have many regular vendors at the market."
+        answer: tindera
+        options: [tindera, sukli, sabon]
+  - id: at-the-market-2
+    title: Vegetables
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: kamatis, en: tomato }
+          - { tl: sibuyas, en: onion }
+          - { tl: bawang, en: garlic }
+      - type: choice
+        prompt: "'Gulay' means..."
+        answer: Vegetables
+        distractors: [Fruit, Meat, Fish]
+        audio: gulay
+        audio_text: gulay
+      - type: translate
+        prompt_en: I'm buying tomatoes and onions.
+        answer_tl: Bumibili ako ng kamatis at sibuyas.
+        extra_words: [bawang, isda, siya]
+      - type: fill_blank
+        sentence: "Kailangan ko ng ___ para sa adobo."
+        translation: "I need garlic for the adobo."
+        answer: bawang
+        options: [bawang, kamatis, talong]
+      - type: translate
+        prompt_tl: Sariwa ang gulay dito.
+        answer_en: The vegetables here are fresh.
+        extra_words: [meat, expensive, there]
+        audio: sariwa_ang_gulay_dito
+      - type: choice
+        prompt: "Which is 'talong'?"
+        answer: Eggplant
+        distractors: [Cabbage, Carrot, Squash]
+      - type: listen
+        audio: sariwa_ang_gulay_dito
+        answer_tl: Sariwa ang gulay dito
+        extra_words: [mahal, karne]
+      - type: fill_blank
+        sentence: "___ pa ba ang kamatis?"
+        translation: "Are the tomatoes still fresh?"
+        answer: Sariwa
+        options: [Sariwa, Bulok, Mahal]
+        hint: '"bulok" = rotten — the opposite of sariwa.'
+  - id: at-the-market-3
+    title: Fruit
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Prutas' means..."
+        answer: Fruit
+        distractors: [Vegetables, Rice, Spice]
+        audio: prutas
+        audio_text: prutas
+      - type: translate
+        prompt_tl: Matamis ang mangga ngayon.
+        answer_en: The mangoes are sweet right now.
+        extra_words: [sour, banana, tomorrow]
+        audio: matamis_ang_mangga_ngayon
+      - type: match
+        pairs:
+          - { tl: mangga, en: mango }
+          - { tl: saging, en: banana }
+          - { tl: pinya, en: pineapple }
+      - type: fill_blank
+        sentence: "___ ang kalamansi."
+        translation: "Calamansi is sour."
+        answer: Maasim
+        options: [Maasim, Matamis, Maalat]
+      - type: translate
+        prompt_en: I like ripe mangoes.
+        answer_tl: Gusto ko ng hinog na mangga.
+        extra_words: [saging, maasim, siya]
+        hint: '"hinog" = ripe.'
+      - type: choice
+        prompt: "A vendor says 'Hinog na hinog po ito.' That means the fruit is..."
+        answer: Very ripe
+        distractors: [Still green, Rotten, Frozen]
+      - type: listen
+        audio: matamis_ang_mangga
+        answer_tl: Matamis ang mangga
+        extra_words: [maasim, saging]
+      - type: fill_blank
+        sentence: "Bilhin natin ang ___ na saging."
+        translation: "Let's buy the ripe bananas."
+        answer: hinog
+        options: [hinog, hilaw, bulok]
+        hint: '"hilaw" = unripe or raw.'
+  - id: at-the-market-4
+    title: Meat and fish
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: karne, en: meat }
+          - { tl: baboy, en: pork }
+          - { tl: bangus, en: milkfish }
+      - type: choice
+        prompt: "'Bangus' is the Philippine national..."
+        answer: Fish
+        distractors: [Fruit, Bird, Flower]
+        audio: bangus
+        audio_text: bangus
+      - type: translate
+        prompt_en: I'm buying one kilo of pork.
+        answer_tl: Bumibili ako ng isang kilo ng baboy.
+        extra_words: [manok, sariwa, siya]
+        grading: { ng_nang: true }
+      - type: fill_blank
+        sentence: "Sariwa ba ang ___ na ito?"
+        translation: "Is this fish fresh?"
+        answer: isda
+        options: [isda, gulay, prutas]
+      - type: translate
+        prompt_tl: Wala nang manok, ubos na po.
+        answer_en: There's no more chicken, it's all gone.
+        accept: ["No more chicken, it's sold out"]
+        extra_words: [pork, fresh, cheap]
+      - type: listen
+        audio: bangus
+        answer_tl: Bangus
+        extra_words: [baboy, karne]
+      - type: choice
+        prompt: "'Ubos na' at a stall means..."
+        answer: Sold out
+        distractors: [On sale, Freshly delivered, Very expensive]
+      - type: fill_blank
+        sentence: "Pahiwa po ng ___."
+        translation: "Please slice some pork for me."
+        answer: baboy
+        options: [baboy, gulay, prutas]
+        hint: '"Pa-" plus a verb root is how you politely ask for a service.'
+  - id: at-the-market-5
+    title: Kilos and bundles
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Isang tali' of kangkong is..."
+        answer: One bundle
+        distractors: [One kilo, One piece, One sack]
+        audio: isang_tali
+        audio_text: isang tali
+      - type: translate
+        prompt_tl: Kalahating kilo lang po.
+        answer_en: Just half a kilo, please.
+        extra_words: [whole, two, bundle]
+        audio: kalahating_kilo_lang_po
+      - type: match
+        pairs:
+          - { tl: kilo, en: kilogram }
+          - { tl: tali, en: bundle }
+          - { tl: piraso, en: piece }
+      - type: fill_blank
+        sentence: "Dalawang ___ po ng kamatis."
+        translation: "Two kilos of tomatoes, please."
+        answer: kilo
+        options: [kilo, tali, piraso]
+      - type: translate
+        prompt_en: How much is one bundle?
+        answer_tl: Magkano ang isang tali?
+        extra_words: [kilo, piraso, mahal]
+      - type: choice
+        prompt: "'Tig-piso' means..."
+        answer: One peso each
+        distractors: [One peso total, Only pesos accepted, No change available]
+        hint: tig- distributes a price across items — tigsingkuwenta, tig-dalawa.
+      - type: listen
+        audio: kalahating_kilo_lang_po
+        answer_tl: Kalahating kilo lang po
+        extra_words: [dalawang, tali]
+      - type: fill_blank
+        sentence: "___ ang mangga sa puwestong iyon."
+        translation: "The mangoes are twenty each."
+        answer: Tig-dalawampu
+        options: [Tig-dalawampu, Kalahati, Isang tali]
+        grading: { hyphens: true }
+  - id: at-the-market-6
+    title: Haggling
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Tawad naman po, ate.
+        answer_en: Give me a discount, please, ate.
+        accept: ["A little discount please, ate"]
+        extra_words: [expensive, buy, thanks]
+        audio: tawad_naman_po_ate
+      - type: choice
+        prompt: "'Tumawad' means..."
+        answer: To haggle / ask for a lower price
+        distractors: [To pay in full, To refuse to buy, To complain]
+        audio: tumawad
+        audio_text: tumawad
+      - type: fill_blank
+        sentence: "Puwede pa bang ___?"
+        translation: "Can it still go lower?"
+        answer: bumaba
+        options: [bumaba, tumaas, bumili]
+        hint: Literally "can it still go down" — the polite haggle.
+      - type: match
+        pairs:
+          - { tl: tawad, en: discount }
+          - { tl: dagdag, en: extra / add-on }
+          - { tl: presyo, en: price }
+      - type: translate
+        prompt_en: Add a little extra, please.
+        answer_tl: Dagdagan mo naman po.
+        extra_words: [tawad, mura, ako]
+      - type: choice
+        prompt: "The vendor answers 'Lugi na po ako niyan.' She means..."
+        answer: I'd be losing money at that price
+        distractors: [That's a fair price, I have no stock, I'll add more]
+        hint: '"Lugi" means operating at a loss and can be used as a bargaining response.'
+      - type: listen
+        audio: tawad_naman_po_ate
+        answer_tl: Tawad naman po ate
+        accept: ["Tawad naman po, ate"]
+        extra_words: [dagdag, presyo]
+      - type: fill_blank
+        sentence: "Sige, ___ ko na sa isang daan."
+        translation: "Alright, I'll give it to you for one hundred."
+        answer: ibibigay
+        options: [ibibigay, bibilhin, tatawaran]
+  - id: at-the-market-7
+    title: Ate, kuya, manong
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "You call an older woman vendor..."
+        answer: Ate
+        distractors: [Kuya, Lolo, Anak]
+        hint: Ate and kuya are commonly used as friendly forms of address, including with some strangers.
+      - type: translate
+        prompt_tl: Kuya, magkano po ang isda?
+        answer_en: Kuya, how much is the fish?
+        extra_words: [ate, vegetables, cheap]
+        audio: kuya_magkano_po_ang_isda
+      - type: match
+        pairs:
+          - { tl: ate, en: older sister / young woman }
+          - { tl: kuya, en: older brother / young man }
+          - { tl: manong, en: older man (respectful) }
+      - type: fill_blank
+        sentence: "___ po, pabili ng bawang."
+        translation: "Ate, I'd like to buy garlic."
+        answer: Ate
+        options: [Ate, Anak, Lola]
+      - type: translate
+        prompt_en: Manang, do you have calamansi?
+        answer_tl: Manang, meron po ba kayong kalamansi?
+        extra_words: [kuya, gulay, ako]
+        hint: '"meron ba kayo" = do you have any?'
+      - type: choice
+        prompt: "'Pabili po' means..."
+        answer: I'd like to buy (please sell me)
+        distractors: [I'm selling, Please pay, Give me a discount]
+        audio: pabili_po
+        audio_text: Pabili po.
+      - type: listen
+        audio: pabili_po
+        answer_tl: Pabili po
+        extra_words: [magkano, tawad]
+      - type: fill_blank
+        sentence: "Salamat po, ___ na lang ulit."
+        translation: "Thank you, I'll come again tomorrow."
+        answer: bukas
+        options: [bukas, kahapon, ngayon]
+  - id: at-the-market-8
+    title: A full market run
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_tl: Bumili ako ng isang kilong bangus at dalawang tali ng kangkong.
+        answer_en: I bought one kilo of milkfish and two bundles of water spinach.
+        accept: ["I bought a kilo of bangus and two bundles of kangkong"]
+        extra_words: [pork, three, sold]
+        grading: { ng_nang: true }
+      - type: choice
+        prompt: "You want to check freshness before buying. Ask:"
+        answer: Sariwa po ba ito?
+        distractors: [Magkano po ito?, Nasaan po ito?, Ubos na po ba?]
+        audio: sariwa_po_ba_ito
+        audio_text: Sariwa po ba ito?
+      - type: fill_blank
+        sentence: "Nagtawad ako pero ayaw ___ ng tindera."
+        translation: "I haggled but the vendor didn't want to."
+        answer: pumayag
+        options: [pumayag, tumawad, bumili]
+        hint: '"pumayag" = to agree.'
+      - type: match
+        pairs:
+          - { tl: pabili, en: I'd like to buy }
+          - { tl: tawad, en: discount }
+          - { tl: suki, en: regular customer }
+          - { tl: ubos, en: sold out }
+      - type: translate
+        prompt_en: Everything at the market is cheap today.
+        answer_tl: Mura ang lahat sa palengke ngayon.
+        extra_words: [mahal, bukas, sila]
+      - type: listen
+        audio: kuya_magkano_po_ang_isda
+        answer_tl: Kuya magkano po ang isda
+        accept: ["Kuya, magkano po ang isda?"]
+        extra_words: [ate, gulay]
+      - type: choice
+        prompt: "The vendor hands you free spring onions and says 'Dagdag ko na po.' That is..."
+        answer: A free extra for a good customer
+        distractors: [An extra charge, A mistake, A sample to return]
+      - type: fill_blank
+        sentence: "Ang bigat ng ___ ko pauwi."
+        translation: "What I'm carrying is heavy on the way home."
+        answer: bitbit
+        options: [bitbit, sukli, tawad]
+        hint: '"bitbit" = what you are carrying by hand.'

@@ -1,0 +1,418 @@
+# Generated from 016-pronouns-ako-ikaw.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: pronouns-ako-ikaw-review-01
+title: I, you and we - Review 1
+section: foundations
+description: "Review i, you and we. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: pronouns-ako-ikaw-1-review-01
+    title: Ako, ka, siya - Recognition
+    xp: 10
+    exercises:
+      - audio: pagod_ako
+        audio_text: Pagod ako.
+        type: choice
+        prompt: Which sentence is correct?
+        answer: Pagod ako
+        distractors:
+          - Ako pagod
+          - Ko pagod
+          - Pagod ko
+      - type: translate
+        prompt_tl: Estudyante siya.
+        answer_en: She is a student.
+        accept:
+          - He is a student
+        extra_words:
+          - teacher
+          - they
+          - tired
+      - type: fill_blank
+        sentence: Guro ___ sa Maynila.
+        translation: I am a teacher in Manila.
+        answer: ako
+        options:
+          - ako
+          - ko
+          - akin
+      - audio: masaya_sila
+        type: listen
+        answer_tl: Masaya sila
+        extra_words:
+          - pagod
+          - kami
+      - audio: ikaw_ba
+        audio_text: Ikaw ba?
+        type: choice
+        prompt: "'Ikaw' is used when..."
+        answer: The word for "you" starts the sentence
+        distractors:
+          - Speaking to a group
+          - Talking about yourself
+          - Talking about the past
+      - type: translate
+        prompt_en: They are Filipino.
+        answer_tl: Pilipino sila.
+        extra_words:
+          - kami
+          - ako
+          - Amerikano
+      - type: translate
+        prompt_tl: Ikaw ang kaibigan ko.
+        answer_en: You are my friend.
+        extra_words:
+          - his
+          - teacher
+          - they
+      - type: match
+        pairs:
+          - tl: ako
+            en: I
+          - tl: ka
+            en: you
+          - tl: siya
+            en: he or she
+          - tl: sila
+            en: they
+  - id: pronouns-ako-ikaw-2-review-01
+    title: Kami and tayo - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Kain na tayo.
+        answer_en: Let's eat now.
+        extra_words:
+          - they
+          - later
+          - drink
+      - hint: '"Kami" leaves the listener out.'
+        type: fill_blank
+        sentence: Taga-Cebu ___, hindi ka kasama.
+        translation: We are from Cebu, you are not included.
+        answer: kami
+        options:
+          - kami
+          - tayo
+          - kayo
+      - audio: kain_na_tayo
+        type: listen
+        answer_tl: Kain na tayo
+        extra_words:
+          - kami
+          - bukas
+      - audio: punta_tayo_sa_palengke
+        audio_text: Punta tayo sa palengke.
+        type: choice
+        prompt: You are inviting your friend along. You say...
+        answer: Punta tayo sa palengke
+        distractors:
+          - Punta kami sa palengke
+          - Punta kayo sa palengke
+          - Punta sila sa palengke
+      - type: translate
+        prompt_en: We are hungry.
+        answer_tl: Gutom kami.
+        extra_words:
+          - tayo
+          - pagod
+          - sila
+      - type: translate
+        prompt_tl: Kayo ba ang mga bisita?
+        answer_en: Are you the guests?
+        extra_words:
+          - we
+          - they
+          - friends
+      - type: choice
+        prompt: Which 'we' includes the person you are talking to?
+        answer: tayo
+        distractors:
+          - kami
+          - kayo
+          - sila
+      - type: match
+        pairs:
+          - tl: kami
+            en: we (not you)
+          - tl: tayo
+            en: we (including you)
+          - tl: kayo
+            en: you all
+          - tl: natin
+            en: our (including you)
+  - id: pronouns-ako-ikaw-3-review-01
+    title: Ko, mo, niya - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Ano ang pangalan ___?
+        translation: What is his name?
+        answer: niya
+        options:
+          - niya
+          - mo
+          - natin
+      - audio: nasaan_ang_bag_mo
+        type: listen
+        answer_tl: Nasaan ang bag mo
+        extra_words:
+          - libro
+          - niya
+      - audio: ang_guro_natin
+        audio_text: Ang guro natin.
+        type: choice
+        prompt: Which means 'our teacher' when the listener is included?
+        answer: ang guro natin
+        distractors:
+          - ang guro namin
+          - ang guro ninyo
+          - ang guro nila
+      - type: translate
+        prompt_en: Their food is delicious.
+        answer_tl: Masarap ang pagkain nila.
+        extra_words:
+          - natin
+          - ko
+          - mura
+      - type: translate
+        prompt_tl: Kaibigan namin si Ben.
+        answer_en: Ben is our friend.
+        extra_words:
+          - your
+          - brother
+          - teacher
+      - type: match
+        pairs:
+          - tl: ko
+            en: my
+          - tl: mo
+            en: your
+          - tl: niya
+            en: his or her
+          - tl: nila
+            en: their
+      - audio: ang_bahay_nila
+        audio_text: Ang bahay nila.
+        type: choice
+        prompt: "'Ang bahay nila' means..."
+        answer: Their house
+        distractors:
+          - Our house
+          - Your house
+          - His house
+      - type: translate
+        prompt_tl: Ang libro ko ito.
+        answer_en: This is my book.
+        extra_words:
+          - your
+          - pen
+          - there
+  - id: pronouns-ako-ikaw-4-review-01
+    title: Akin, iyo, kanya - Recognition
+    xp: 10
+    exercises:
+      - audio: sa_amin_ang_bahay
+        type: listen
+        answer_tl: Sa amin ang bahay
+        extra_words:
+          - kanila
+          - kotse
+      - audio: sa_kanila_ang_bahay
+        audio_text: Sa kanila ang bahay.
+        type: choice
+        prompt: Which sentence says the house is theirs?
+        answer: Sa kanila ang bahay
+        distractors:
+          - Sa atin ang bahay
+          - Sa inyo ang bahay
+          - Sa akin ang bahay
+      - type: translate
+        prompt_en: This is ours.
+        answer_tl: Sa atin ito.
+        extra_words:
+          - akin
+          - kanya
+          - bahay
+      - type: translate
+        prompt_tl: Pumunta ka sa amin bukas.
+        answer_en: Come to our place tomorrow.
+        accept:
+          - Visit us tomorrow
+        extra_words:
+          - today
+          - theirs
+          - house
+      - type: match
+        pairs:
+          - tl: akin
+            en: mine
+          - tl: iyo
+            en: yours
+          - tl: kanya
+            en: his or hers
+          - tl: amin
+            en: ours
+      - audio: sa_akin_ito
+        audio_text: Sa akin ito.
+        type: choice
+        prompt: "'Sa akin ito' means..."
+        answer: This is mine
+        distractors:
+          - This is yours
+          - This is theirs
+          - This is ours
+      - type: translate
+        prompt_tl: Kanya ang bag na iyan.
+        answer_en: That bag is hers.
+        accept:
+          - That bag is his
+        extra_words:
+          - mine
+          - yours
+          - chair
+      - type: fill_blank
+        sentence: Sa ___ ba ang bolpen na ito?
+        translation: Is this pen yours?
+        answer: iyo
+        options:
+          - iyo
+          - akin
+          - kanila
+  - id: pronouns-ako-ikaw-5-review-01
+    title: Choosing the right one - Recognition
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: Which pronoun can never begin a sentence?
+        answer: ka
+        distractors:
+          - ikaw
+          - kayo
+          - sila
+      - type: translate
+        prompt_en: We will go tomorrow.
+        answer_tl: Pupunta kami bukas.
+        extra_words:
+          - tayo
+          - ngayon
+          - sila
+      - type: translate
+        prompt_tl: Ikaw na ang bahala.
+        answer_en: You take care of it.
+        accept:
+          - It's up to you
+        extra_words:
+          - me
+          - them
+          - later
+      - type: match
+        pairs:
+          - tl: ako
+            en: I (doer)
+          - tl: ko
+            en: my or by me
+          - tl: akin
+            en: to me
+          - tl: kami
+            en: we (not you)
+      - audio: kinain_ko_ang_kanin
+        audio_text: Kinain ko ang kanin.
+        type: choice
+        prompt: Which is correct for 'I ate the rice'?
+        answer: Kinain ko ang kanin
+        distractors:
+          - Kinain ako ang kanin
+          - Kumain ko ang kanin
+          - Kinain akin ang kanin
+      - type: translate
+        prompt_tl: Binili niya ang gatas.
+        answer_en: She bought the milk.
+        accept:
+          - He bought the milk
+        extra_words:
+          - sold
+          - bread
+          - we
+      - type: fill_blank
+        sentence: Kumain ___ sa labas kagabi.
+        translation: We ate out last night.
+        answer: kami
+        options:
+          - kami
+          - namin
+          - amin
+      - audio: nagluto_ako_ng_pansit
+        type: listen
+        answer_tl: Nagluto ako ng pansit
+        extra_words:
+          - kami
+          - kanin
+  - id: pronouns-ako-ikaw-6-review-01
+    title: Talking about people - Recognition
+    xp: 10
+    exercises:
+      - audio: uuwi_na_kami
+        audio_text: Uuwi na kami.
+        type: choice
+        prompt: Which sentence excludes the listener?
+        answer: Uuwi na kami
+        distractors:
+          - Uuwi na tayo
+          - Uuwi ka na
+          - Uuwi na tayong lahat
+      - type: translate
+        prompt_tl: Sila ang mag-aalaga sa aso namin.
+        answer_en: They will look after our dog.
+        extra_words:
+          - cat
+          - your
+          - feed
+      - audio: kasama_ko_ang_kapatid_ko
+        audio_text: Kasama ko ang kapatid ko.
+        type: choice
+        prompt: A friend asks 'Sino ang kasama mo?'. You reply...
+        answer: Kasama ko ang kapatid ko
+        distractors:
+          - Kasama mo ang kapatid ko
+          - Kasama nila ako
+          - Kasama tayo bukas
+      - type: match
+        pairs:
+          - tl: kasama
+            en: companion
+          - tl: kaming dalawa
+            en: the two of us
+          - tl: silang lahat
+            en: all of them
+          - tl: tayong lahat
+            en: all of us
+      - type: translate
+        prompt_tl: Kaming dalawa lang ang pupunta.
+        answer_en: Only the two of us are going.
+        extra_words:
+          - three
+          - they
+          - staying
+      - type: fill_blank
+        sentence: Masaya ___ lahat kagabi.
+        translation: We were all happy last night.
+        answer: tayong
+        options:
+          - tayong
+          - kaming
+          - kayong
+      - audio: kasama_namin_si_ana
+        type: listen
+        answer_tl: Kasama namin si Ana
+        extra_words:
+          - siya
+          - nila
+      - type: translate
+        prompt_en: They are all my friends.
+        answer_tl: Kaibigan ko silang lahat.
+        extra_words:
+          - kami
+          - kapatid
+          - hindi

@@ -1,0 +1,409 @@
+# Generated from 229-island-hopping.yaml. Review pass 5 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: island-hopping-review-05
+title: Island hopping - Review 5
+section: out-and-about
+description: "Review island hopping. Recommended interval: two weeks later."
+tip: Answer from memory before using choices or hints. This production pass changes the exercise order between
+  reviews.
+lessons:
+  - id: island-hopping-5-review-05
+    title: Lunch on the sand - Production
+    xp: 10
+    exercises:
+      - audio: kakain_tayo_gamit_ang_kamay
+        audio_text: Kakain tayo gamit ang kamay.
+        type: choice
+        prompt: "'Kakain tayo gamit ang kamay' means..."
+        answer: We will eat with our hands
+        distractors:
+          - We will eat on the boat
+          - We will eat later
+          - We will eat grilled fish
+      - type: translate
+        prompt_tl: Inihaw na isda at kanin ang tanghalian.
+        answer_en: Lunch is grilled fish and rice.
+        extra_words:
+          - chicken
+          - dinner
+          - sauce
+      - type: fill_blank
+        sentence: Pahingi po ng ___ para sa isda.
+        translation: May I have some dipping sauce for the fish.
+        answer: sawsawan
+        options:
+          - sawsawan
+          - kanin
+          - tubig
+      - type: translate
+        prompt_en: The food is served on a banana leaf.
+        answer_tl: Nakahain ang pagkain sa dahon ng saging.
+        extra_words:
+          - pinggan
+          - isda
+          - kamay
+      - audio: inihaw_na_isda_at_kanin
+        type: listen
+        answer_tl: Inihaw na isda at kanin
+        extra_words:
+          - manok
+          - sawsawan
+      - type: choice
+        prompt: You want to help lay out the food. You say...
+        answer: Tulong po ako sa paghain.
+        distractors:
+          - Busog na po ako.
+          - Nasunog po ako sa araw.
+          - Balik na po tayo.
+      - type: translate
+        prompt_tl: Ang sarap kumain sa tabi ng dagat.
+        answer_en: It is lovely to eat by the sea.
+        extra_words:
+          - boat
+          - later
+          - island
+      - type: match
+        pairs:
+          - tl: inihaw na isda
+            en: grilled fish
+          - tl: sawsawan
+            en: dipping sauce
+          - tl: dahon ng saging
+            en: banana leaf
+          - tl: kamay
+            en: hand
+  - id: island-hopping-6-review-05
+    title: Booking the day - Production
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Four islands, leaving at eight in the morning.
+        answer_tl: Apat na isla, alis nang alas-otso ng umaga.
+        extra_words:
+          - tatlo
+          - gabi
+          - bangka
+      - type: fill_blank
+        sentence: Kasama po ba ang ___ at ang salvavida?
+        translation: Are lunch and the life vest included?
+        answer: tanghalian
+        options:
+          - tanghalian
+          - sunblock
+          - kuweba
+      - type: translate
+        prompt_tl: Bayad na po kami, eto ang resibo.
+        answer_en: We have already paid, here is the receipt.
+        extra_words:
+          - later
+          - boat
+          - island
+      - audio: apat_na_isla_po
+        type: listen
+        answer_tl: Apat na isla po
+        extra_words:
+          - tatlo
+          - kuweba
+      - type: choice
+        prompt: The boatman asks 'Marunong po ba kayong lumangoy?' Answer honestly with...
+        answer: Hindi po, kaya salvavida na lang po ako.
+        distractors:
+          - Apat na isla po.
+          - Kasabay po kami.
+          - Bayad na po kami.
+      - type: translate
+        prompt_en: Thank you, it was a wonderful day.
+        answer_tl: Salamat po, ang gandang araw ngayon.
+        extra_words:
+          - bangka
+          - isla
+          - bukas
+      - type: match
+        pairs:
+          - tl: Ilang isla po?
+            en: How many islands?
+          - tl: Apat po, kasama ang lagoon.
+            en: Four, including the lagoon.
+          - tl: Anong oras alis?
+            en: What time do we leave?
+          - tl: Alas-otso po.
+            en: Eight o'clock.
+      - audio: ilang_isla_po_ang_kasama_at_anong_oras_tayo_babalik
+        audio_text: Ilang isla po ang kasama at anong oras tayo babalik?
+        type: choice
+        prompt: You are agreeing a tour. Ask about the stops with...
+        answer: Ilang isla po ang kasama at anong oras tayo babalik?
+        distractors:
+          - Nasunog po ako sa araw.
+          - May sawsawan po ba?
+          - Malalim po ba doon?
+  - id: island-hopping-1-review-05
+    title: Islands and stops - Production
+    xp: 10
+    exercises:
+      - audio: ilang_isla_po_ang_kasama
+        type: listen
+        answer_tl: Ilang isla po ang kasama
+        extra_words:
+          - hintuan
+          - kuweba
+      - audio: magandang_pasyalan_iyon
+        audio_text: Magandang pasyalan iyon.
+        type: choice
+        prompt: "'Magandang pasyalan iyon' means..."
+        answer: That is a lovely place to visit
+        distractors:
+          - That is a dangerous place
+          - That is a private island
+          - That is a long boat ride
+      - type: translate
+        prompt_en: Is the cave included in the tour?
+        answer_tl: Kasama po ba ang kuweba sa tour?
+        extra_words:
+          - isla
+          - bangka
+          - hindi
+      - type: match
+        pairs:
+          - tl: isla
+            en: island
+          - tl: hintuan
+            en: stop
+          - tl: pasyalan
+            en: spot to visit
+          - tl: kuweba
+            en: cave
+      - audio: ilang_isla_po_ang_kasama
+        audio_text: Ilang isla po ang kasama?
+        type: choice
+        prompt: "'Ilang isla po ang kasama?' means..."
+        answer: How many islands are included?
+        distractors:
+          - How far is the island?
+          - How long is the tour?
+          - How much is the boat?
+      - audio: kuweba
+        audio_text: Kuweba.
+        type: choice
+        prompt: "'Kuweba' means..."
+        answer: Cave
+        distractors:
+          - Cove
+          - Reef
+          - Cliff
+      - type: translate
+        prompt_tl: Tatlong isla ang pupuntahan natin.
+        answer_en: We will go to three islands.
+        extra_words:
+          - two
+          - boat
+          - cave
+      - type: fill_blank
+        sentence: Ang huling ___ ay ang lagoon.
+        translation: The last stop is the lagoon.
+        answer: hintuan
+        options:
+          - hintuan
+          - isla
+          - kuweba
+  - id: island-hopping-2-review-05
+    title: Arranging the boat - Production
+    xp: 10
+    exercises:
+      - audio: kasabay_po_kayo_ng_ibang_grupo
+        audio_text: Kasabay po kayo ng ibang grupo.
+        type: choice
+        prompt: The boatman says 'Kasabay po kayo ng ibang grupo.' It means...
+        answer: You will share the boat with another group
+        distractors:
+          - You will have your own boat
+          - You will leave after another group
+          - You will pay for another group
+      - type: translate
+        prompt_en: What time do we leave and come back?
+        answer_tl: Anong oras po tayo aalis at babalik?
+        extra_words:
+          - bangka
+          - isla
+          - presyo
+      - type: match
+        pairs:
+          - tl: buong bangka
+            en: the whole boat
+          - tl: kasabay na grupo
+            en: a shared group
+          - tl: presyo ng tour
+            en: tour price
+          - tl: kasama ang tanghalian
+            en: lunch included
+      - audio: buong_bangka_po_ba_o_kasabay
+        audio_text: Buong bangka po ba o kasabay?
+        type: choice
+        prompt: "'Buong bangka po ba o kasabay?' asks whether..."
+        answer: You want a private boat or a shared one
+        distractors:
+          - The boat is big or small
+          - The tour is long or short
+          - Lunch is included or not
+      - type: translate
+        prompt_en: We want the whole boat for our group.
+        answer_tl: Buong bangka po para sa grupo namin.
+        extra_words:
+          - kasabay
+          - presyo
+          - isla
+      - type: fill_blank
+        sentence: Kasama po ba ang ___ sa presyo?
+        translation: Is lunch included in the price?
+        answer: tanghalian
+        options:
+          - tanghalian
+          - almusal
+          - hapunan
+      - type: translate
+        prompt_tl: Anim na tao kami, magkano po?
+        answer_en: There are six of us, how much is it?
+        extra_words:
+          - four
+          - island
+          - lunch
+      - audio: buong_bangka_po_para_sa_grupo_namin
+        type: listen
+        answer_tl: Buong bangka po para sa grupo namin
+        extra_words:
+          - kasabay
+          - presyo
+  - id: island-hopping-3-review-05
+    title: On the tour - Production
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Kuhanan mo ako ng litrato sa isla.
+        answer_en: Take a photo of me on the island.
+        extra_words:
+          - later
+          - boat
+          - swim
+      - type: match
+        pairs:
+          - tl: sumisid
+            en: to dive
+          - tl: mag-snorkel
+            en: to snorkel
+          - tl: bahura
+            en: reef
+          - tl: isdang makulay
+            en: colourful fish
+      - audio: mag_snorkel_tayo_sa_bahura
+        audio_text: Mag-snorkel tayo sa bahura.
+        type: choice
+        prompt: "'Mag-snorkel tayo sa bahura' means..."
+        answer: Let us snorkel at the reef
+        distractors:
+          - Let us swim to the island
+          - Let us rest on the boat
+          - Let us eat on the beach
+      - type: translate
+        prompt_tl: Ang dami ng isdang makulay dito.
+        answer_en: There are so many colourful fish here.
+        extra_words:
+          - few
+          - boat
+          - reef
+      - type: fill_blank
+        sentence: Huwag pong hawakan ang ___ .
+        translation: Please do not touch the reef.
+        answer: bahura
+        options:
+          - bahura
+          - bangka
+          - buhangin
+      - type: translate
+        prompt_en: How long do we stay at this stop?
+        answer_tl: Gaano po katagal tayo dito?
+        extra_words:
+          - bangka
+          - isla
+          - mabilis
+      - audio: mag_snorkel_tayo_sa_bahura
+        type: listen
+        answer_tl: Mag-snorkel tayo sa bahura
+        extra_words:
+          - sumisid
+          - isda
+      - audio: balik_na_po_sa_bangka
+        audio_text: Balik na po sa bangka.
+        type: choice
+        prompt: The boatman calls 'Balik na po sa bangka.' You should...
+        answer: Return to the boat
+        distractors:
+          - Swim further out
+          - Stay on the beach
+          - Pay for the tour
+  - id: island-hopping-4-review-05
+    title: Sun and weather - Production
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: sunblock
+            en: sunscreen
+          - tl: nasunog sa araw
+            en: sunburnt
+          - tl: lilim
+            en: shade
+          - tl: dumilim
+            en: to get dark
+      - audio: nasunog_ako_sa_araw
+        audio_text: Nasunog ako sa araw.
+        type: choice
+        prompt: "'Nasunog ako sa araw' means..."
+        answer: I got sunburnt
+        distractors:
+          - I got seasick
+          - I got wet
+          - I got tired
+      - type: translate
+        prompt_en: Sit in the shade, the sun is strong.
+        answer_tl: Umupo ka sa lilim, matindi ang araw.
+        extra_words:
+          - ulan
+          - bangka
+          - dagat
+      - type: fill_blank
+        sentence: Maglagay ka ng ___ bago tayo maglayag.
+        translation: Put on sunscreen before we set off.
+        answer: sunblock
+        options:
+          - sunblock
+          - salvavida
+          - payong
+      - type: translate
+        prompt_tl: Balik tayo bago dumilim.
+        answer_en: Let us be back before dark.
+        extra_words:
+          - morning
+          - later
+          - island
+      - audio: balik_tayo_bago_dumilim
+        type: listen
+        answer_tl: Balik tayo bago dumilim
+        extra_words:
+          - umaga
+          - lilim
+      - audio: baka_umulan_mamayang_hapon
+        audio_text: Baka umulan mamayang hapon.
+        type: choice
+        prompt: "'Baka umulan mamayang hapon' means..."
+        answer: It might rain this afternoon
+        distractors:
+          - It rained this morning
+          - The sea is calm this afternoon
+          - The tour ends this afternoon
+      - type: translate
+        prompt_en: I forgot my hat on the boat.
+        answer_tl: Naiwan ko ang sombrero ko sa bangka.
+        extra_words:
+          - lilim
+          - araw
+          - isla

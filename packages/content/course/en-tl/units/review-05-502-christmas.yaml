@@ -1,0 +1,583 @@
+# Generated from 502-christmas.yaml. Review pass 5 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: christmas-review-05
+title: Pasko - Review 5
+section: culture-and-media
+description: "Review pasko. Recommended interval: two weeks later."
+tip: Answer from memory before using choices or hints. This production pass changes the exercise order between
+  reviews.
+lessons:
+  - id: christmas-5-review-05
+    title: Aguinaldo and mano - Production
+    xp: 10
+    exercises:
+      - audio: nagmano_ako_sa_ninong_ko
+        type: translate
+        prompt_tl: Nagmano ako sa ninong ko.
+        answer_en: I did mano to my godfather.
+        accept:
+          - I took my godfather's hand to my forehead
+          - I greeted my godfather with mano
+        extra_words:
+          - gave
+          - aunt
+          - never
+      - type: match
+        pairs:
+          - tl: ninong
+            en: godfather
+          - tl: ninang
+            en: godmother
+          - tl: inaanak
+            en: godchild
+      - audio: mano_po_ninang
+        type: fill_blank
+        sentence: Mano po, ___!
+        translation: Your blessing, godmother!
+        answer: Ninang
+        options:
+          - Ninang
+          - Bisita
+          - Pari
+      - type: choice
+        prompt: Which custom may accompany a Christmas visit to a godparent?
+        answer: Greeting them with mano
+        distractors:
+          - Demanding a cash gift
+          - Avoiding the family
+          - Waiting until New Year
+      - audio: nagmano_ako_sa_ninong_ko
+        type: listen
+        answer_tl: Nagmano ako sa ninong ko
+        extra_words:
+          - ninang
+          - inaanak
+      - type: translate
+        prompt_en: My godfather gave me an aguinaldo.
+        answer_tl: Binigyan ako ng aguinaldo ng ninong ko.
+        accept:
+          - Binigyan ako ng ninong ko ng aguinaldo
+        extra_words:
+          - ninang
+          - wala
+          - bukas
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Binati ko ang aking ___ at ninang noong Pasko.
+        translation: I greeted my godfather and godmother at Christmas.
+        answer: ninong
+        options:
+          - ninong
+          - inaanak
+          - bisita
+      - audio: aguinaldo
+        audio_text: Aguinaldo.
+        type: choice
+        prompt: "'Aguinaldo' at Christmas means..."
+        answer: A Christmas gift, sometimes given by an older relative or godparent
+        distractors:
+          - The Christmas Eve meal
+          - A carol
+          - A church donation
+  - id: christmas-6-review-05
+    title: Caroling - Production
+    xp: 10
+    exercises:
+      - audio: may_mangangaroling_sa_labas
+        type: fill_blank
+        sentence: May ___ sa labas ng bahay.
+        translation: There are carollers outside the house.
+        answer: mangangaroling
+        options:
+          - mangangaroling
+          - bisita
+          - pari
+      - audio: kumakanta_ng_christmas_carols_ang_mga_bata
+        type: translate
+        prompt_en: The children are singing Christmas carols.
+        answer_tl: Kumakanta ng Christmas carols ang mga bata.
+        extra_words:
+          - natutulog
+          - wala
+          - bukas
+        grading:
+          ng_nang: true
+      - audio: mangangaroling
+        type: listen
+        answer_tl: Mangangaroling
+        extra_words:
+          - parol
+          - Pasko
+      - audio: thank_you_ang_babait_ninyo
+        type: translate
+        prompt_tl: Thank you, thank you, ang babait ninyo!
+        answer_en: Thank you, thank you, you are all so kind!
+        accept:
+          - Thank you, thank you, you are so kind!
+        extra_words:
+          - bad
+          - never
+          - again
+      - audio: namamasko_po
+        audio_text: Namamasko po!
+        type: choice
+        prompt: "'Namamasko po!' during the holidays can mean..."
+        answer: We are visiting or caroling for Christmas
+        distractors:
+          - Merry Christmas to you
+          - We are lost
+          - Give us food
+      - type: fill_blank
+        sentence: Gawa sa ___ ang tambourine ng mga bata.
+        translation: The children's tambourine is made of bottle caps.
+        answer: tansan
+        options:
+          - tansan
+          - kawayan
+          - papel
+      - type: match
+        pairs:
+          - tl: mangangaroling
+            en: carollers
+          - tl: tambourine na tansan
+            en: bottle-cap tambourine
+          - tl: Ang Pasko ay Sumapit
+            en: a classic Filipino carol
+      - audio: mangangaroling
+        audio_text: Mangangaroling.
+        type: choice
+        prompt: Children caroling with tansan tambourines expect...
+        answer: A few coins from each house
+        distractors:
+          - Food only
+          - Nothing at all
+          - To be invited inside
+  - id: christmas-7-review-05
+    title: Bagong Taon - Production
+    xp: 10
+    exercises:
+      - audio: delikado_ang_paputok
+        type: fill_blank
+        sentence: Delikado ang ___ tuwing Bagong Taon.
+        translation: Firecrackers are dangerous at New Year.
+        answer: paputok
+        options:
+          - paputok
+          - torotot
+          - parol
+      - type: choice
+        prompt: Round fruits and polka dots at New Year are meant to bring...
+        answer: Money and prosperity
+        distractors:
+          - Good weather
+          - Health only
+          - A good harvest
+      - audio: manigong_bagong_taon
+        type: listen
+        answer_tl: Manigong Bagong Taon
+        extra_words:
+          - Pasko
+          - paputok
+      - type: translate
+        prompt_en: We make noise at midnight to drive away bad luck.
+        answer_tl: Nag-iingay kami sa hatinggabi para itaboy ang malas.
+        extra_words:
+          - tahimik
+          - umaga
+          - wala
+        grading:
+          hyphens: true
+      - type: fill_blank
+        sentence: Manigong ___ Taon po sa inyo!
+        translation: A prosperous New Year to you!
+        answer: Bagong
+        options:
+          - Bagong
+          - Maligayang
+          - Masayang
+      - audio: manigong_bagong_taon
+        audio_text: Manigong Bagong Taon!
+        type: choice
+        prompt: "'Manigong Bagong Taon!' means..."
+        answer: Prosperous New Year!
+        distractors:
+          - Merry Christmas!
+          - Happy birthday!
+          - Good luck tomorrow!
+      - audio: naghanda_kami_ng_labindalawang_prutas
+        type: translate
+        prompt_tl: Naghanda kami ng labindalawang bilog na prutas.
+        answer_en: We prepared twelve round fruits.
+        accept:
+          - We prepared 12 round fruits
+        extra_words:
+          - ate
+          - square
+          - never
+        grading:
+          ng_nang: true
+      - type: match
+        pairs:
+          - tl: Media Noche
+            en: New Year's Eve midnight meal
+          - tl: paputok
+            en: firecrackers
+          - tl: torotot
+            en: paper horn
+  - id: christmas-8-review-05
+    title: Christmas review - Production
+    xp: 15
+    exercises:
+      - audio: maligayang_pasko_at_manigong_bagong_taon
+        type: translate
+        prompt_en: Merry Christmas and a prosperous New Year!
+        answer_tl: Maligayang Pasko at Manigong Bagong Taon!
+        extra_words:
+          - kaarawan
+          - salamat
+          - po
+      - audio: maligayang_pasko_at_manigong_bagong_taon
+        type: listen
+        answer_tl: Maligayang Pasko at Manigong Bagong Taon
+        extra_words:
+          - kaarawan
+          - salamat
+      - type: choice
+        prompt: You are an inaanak visiting your ninang. You greet her by...
+        answer: Doing mano and saying "Mano po, Ninang."
+        distractors:
+          - Shaking her hand
+          - Asking for money first
+          - Saying "Tara!"
+      - type: fill_blank
+        sentence: Mahaba ang panahon ng pagdiriwang ng ___ sa maraming lugar sa Pilipinas.
+        translation: The Christmas celebration season is long in many places in the Philippines.
+        answer: Pasko
+        options:
+          - Pasko
+          - Undas
+          - pista
+      - audio: pagkatapos_ng_simbang_gabi
+        type: translate
+        prompt_tl: Pagkatapos ng Simbang Gabi, bumili kami ng bibingka at salabat.
+        answer_en: After Simbang Gabi we bought bibingka and ginger tea.
+        accept:
+          - After the dawn Mass we bought rice cake and ginger tea
+        extra_words:
+          - before
+          - sold
+          - never
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: "Match the pair that belongs together:"
+        answer: Noche Buena — hamon
+        distractors:
+          - Simbang Gabi — paputok
+          - Aguinaldo — belen
+          - Parol — Undas
+      - type: fill_blank
+        sentence: Siyam na Misa ang bumubuo sa ___.
+        translation: Nine Masses make up Simbang Gabi.
+        answer: Simbang Gabi
+        options:
+          - Simbang Gabi
+          - Noche Buena
+          - Media Noche
+      - type: match
+        pairs:
+          - tl: aguinaldo
+            en: godparent's Christmas gift
+          - tl: parol
+            en: star lantern
+          - tl: Media Noche
+            en: New Year midnight meal
+  - id: christmas-1-review-05
+    title: The ber months - Production
+    xp: 10
+    exercises:
+      - audio: nagsisimula_ang_kapaskuhan
+        type: listen
+        answer_tl: Nagsisimula ang Kapaskuhan
+        extra_words:
+          - Pasko
+          - Disyembre
+      - type: fill_blank
+        sentence: ___ na, kaya may parol na sa mga bahay.
+        translation: It is December, so there are lanterns on the houses.
+        answer: Disyembre
+        options:
+          - Disyembre
+          - Enero
+          - Hunyo
+      - audio: maligayang_pasko
+        audio_text: Maligayang Pasko!
+        type: choice
+        prompt: "'Maligayang Pasko!' means..."
+        answer: Merry Christmas!
+        distractors:
+          - Happy New Year!
+          - Happy birthday!
+          - Good evening!
+      - audio: ber_months
+        audio_text: Ber months.
+        type: choice
+        prompt: The phrase 'ber months' begins with...
+        answer: September starts — the first of the "ber months"
+        distractors:
+          - December begins
+          - Advent begins
+          - School ends
+      - type: match
+        pairs:
+          - tl: Pasko
+            en: Christmas
+          - tl: Kapaskuhan
+            en: the Christmas season
+          - tl: Disyembre
+            en: December
+      - audio: setyembre_pa_lang
+        type: translate
+        prompt_tl: Setyembre pa lang, may Christmas songs na.
+        answer_en: It is only September and there are already Christmas songs.
+        accept:
+          - It's only September and Christmas songs are already playing
+        extra_words:
+          - December
+          - never
+          - quiet
+      - audio: nagsisimula_ang_kapaskuhan_tuwing_setyembre
+        type: fill_blank
+        sentence: Nagsisimula ang ___ tuwing Setyembre.
+        translation: The Christmas season begins every September.
+        answer: Kapaskuhan
+        options:
+          - Kapaskuhan
+          - Undas
+          - tag-ulan
+      - audio: ang_pasko_ang_paborito_kong_panahon
+        type: translate
+        prompt_en: Christmas is my favourite season.
+        answer_tl: Ang Pasko ang paborito kong panahon.
+        extra_words:
+          - ayaw
+          - tag-init
+          - hindi
+  - id: christmas-2-review-05
+    title: Simbang Gabi - Production
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: Outside the church after Simbang Gabi you will find...
+        answer: Stalls selling bibingka and puto bumbong
+        distractors:
+          - A fireworks display
+          - A basketball game
+          - A karaoke contest
+      - type: fill_blank
+        sentence: Masarap ang ___ na may niyog at asukal.
+        translation: Puto bumbong with coconut and sugar is delicious.
+        answer: puto bumbong
+        options:
+          - puto bumbong
+          - lechon
+          - pansit
+      - type: match
+        pairs:
+          - tl: Simbang Gabi
+            en: nine dawn Masses
+          - tl: bibingka
+            en: rice cake baked in banana leaf
+          - tl: puto bumbong
+            en: purple rice steamed in bamboo
+      - audio: simbang_gabi
+        audio_text: Simbang Gabi.
+        type: choice
+        prompt: The traditional dawn schedule for Simbang Gabi runs...
+        answer: From December 16 to 24
+        distractors:
+          - Every Sunday of Advent
+          - On Christmas Eve only
+          - The whole of December
+      - audio: gigising_kami_ng_alas_kwatro
+        type: fill_blank
+        sentence: Gigising kami ng alas-kwatro para sa ___.
+        translation: We will wake at four for Simbang Gabi.
+        answer: Simbang Gabi
+        options:
+          - Simbang Gabi
+          - Noche Buena
+          - Undas
+        grading:
+          ng_nang: true
+      - audio: sabi_nila_kung_makumpleto_mo
+        type: translate
+        prompt_en: They say if you complete all nine, your wish comes true.
+        answer_tl: Sabi nila kung makumpleto mo ang siyam, matutupad ang hiling mo.
+        extra_words:
+          - hindi
+          - wala
+          - bukas
+      - audio: simbang_gabi
+        type: listen
+        answer_tl: Simbang Gabi
+        extra_words:
+          - Noche
+          - Buena
+      - audio: bumili_kami_ng_bibingka
+        type: translate
+        prompt_tl: Bumili kami ng bibingka pagkatapos ng misa.
+        answer_en: We bought bibingka after the Mass.
+        accept:
+          - We bought rice cake after Mass
+        extra_words:
+          - before
+          - sold
+          - never
+        grading:
+          ng_nang: true
+  - id: christmas-3-review-05
+    title: Parol and belen - Production
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Maaaring gawa sa kawayan at capiz ang isang ___.
+        translation: A parol may be made of bamboo and capiz shell.
+        answer: parol
+        options:
+          - parol
+          - belen
+          - karosa
+      - audio: parol
+        audio_text: Parol.
+        type: choice
+        prompt: A parol is...
+        answer: A star-shaped Christmas lantern
+        distractors:
+          - A nativity scene
+          - A carol
+          - A Christmas bonus
+      - audio: nagsabit_kami_ng_parol
+        type: translate
+        prompt_tl: Nagsabit kami ng parol sa bintana.
+        answer_en: We hung a lantern in the window.
+        accept:
+          - We hung a parol in the window
+        extra_words:
+          - took
+          - door
+          - never
+        grading:
+          ng_nang: true
+      - type: match
+        pairs:
+          - tl: parol
+            en: Christmas lantern
+          - tl: belen
+            en: nativity scene
+          - tl: Christmas tree
+            en: Christmas tree
+      - audio: may_belen_sa_harap_ng_simbahan
+        type: fill_blank
+        sentence: May ___ sa harap ng simbahan.
+        translation: There is a nativity scene in front of the church.
+        answer: belen
+        options:
+          - belen
+          - parol
+          - karosa
+        grading:
+          ng_nang: true
+      - type: choice
+        prompt: The city most famous for giant parol is...
+        answer: San Fernando, Pampanga
+        distractors:
+          - Cebu City
+          - Davao
+          - Vigan
+      - audio: parol
+        type: listen
+        answer_tl: Parol
+        extra_words:
+          - belen
+          - Pasko
+      - audio: maganda_ang_mga_parol_sa_gabi
+        type: translate
+        prompt_en: The lanterns are beautiful at night.
+        answer_tl: Maganda ang mga parol sa gabi.
+        extra_words:
+          - pangit
+          - umaga
+          - wala
+  - id: christmas-4-review-05
+    title: Noche Buena - Production
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: Noche Buena
+            en: Christmas Eve meal
+          - tl: hamon
+            en: Christmas ham
+          - tl: keso de bola
+            en: ball of Edam cheese
+      - audio: noche_buena
+        audio_text: Noche Buena.
+        type: choice
+        prompt: Noche Buena is a meal associated with...
+        answer: Christmas Eve
+        distractors:
+          - New Year's Eve
+          - All Saints' Day
+          - Independence Day
+      - audio: naghihintay_kami_ng_hatinggabi
+        type: fill_blank
+        sentence: Naghahanda kami ng pagkain para sa ___.
+        translation: We are preparing food for Noche Buena.
+        answer: Noche Buena
+        options:
+          - Noche Buena
+          - Simbang Gabi
+          - Undas
+        grading:
+          ng_nang: true
+      - audio: may_hamon_at_keso_de_bola
+        type: translate
+        prompt_en: There is ham and cheese on the table.
+        answer_tl: May hamon at keso de bola sa mesa.
+        extra_words:
+          - wala
+          - kanin
+          - bukas
+      - audio: noche_buena
+        type: listen
+        answer_tl: Noche Buena
+        extra_words:
+          - hamon
+          - Pasko
+      - audio: buong_pamilya_ang_nagsasama
+        type: translate
+        prompt_tl: Buong pamilya ang nagsasama tuwing Noche Buena.
+        answer_en: The whole family gathers for Noche Buena.
+        accept:
+          - The whole family comes together at Noche Buena
+        extra_words:
+          - alone
+          - never
+          - morning
+      - type: choice
+        prompt: Which is NOT a typical Noche Buena item?
+        answer: Halo-halo
+        distractors:
+          - Hamon
+          - Keso de bola
+          - Fruit salad
+      - type: fill_blank
+        sentence: Ang ___ ay hinahati sa hatinggabi.
+        translation: The Edam cheese is sliced at midnight.
+        answer: keso de bola
+        options:
+          - keso de bola
+          - bibingka
+          - lechon

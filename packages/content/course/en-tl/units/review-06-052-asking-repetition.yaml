@@ -1,0 +1,373 @@
+# Generated from 052-asking-repetition.yaml. Review pass 6 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: asking-repetition-review-06
+title: Asking someone to repeat - Review 6
+section: foundations
+description: "Review asking someone to repeat. Recommended interval: one month later."
+tip: Answer from memory before using choices or hints. This durable recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: asking-repetition-6-review-06
+    title: A learner's conversation - Durable recall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: Ano po ulit?
+            en: What was that again?
+          - tl: Pabagal po.
+            en: Slower, please.
+          - tl: Naintindihan ko po.
+            en: I understood it.
+          - tl: Salamat sa pasensya.
+            en: Thanks for your patience.
+      - type: translate
+        prompt_en: Can you say that in English?
+        answer_tl: Pwede po bang sabihin iyan sa Ingles?
+        extra_words:
+          - Tagalog, bukas, wala
+      - audio: nag_aaral_pa_lang_ako_ng_tagalog
+        audio_text: Pasensya po, nag-aaral pa lang ako ng Tagalog.
+        type: choice
+        prompt: You are lost in a fast conversation. The most useful line is...
+        answer: Pasensya po, nag-aaral pa lang ako ng Tagalog
+        distractors:
+          - Ayaw kong makinig sa inyo
+          - Mali ang sinasabi ninyo
+          - Huwag na kayong magsalita
+      - type: translate
+        prompt_en: Please write it down.
+        answer_tl: Pakisulat po.
+        extra_words:
+          - pakiulit, pakibasa, bukas
+      - audio: salamat_po_mas_naiintindihan_ko_na
+        audio_text: Salamat po, mas naiintindihan ko na.
+        type: choice
+        prompt: Someone speaks slowly for you. You thank them by saying...
+        answer: Salamat po, mas naiintindihan ko na
+        distractors:
+          - Masyado pong mabagal
+          - Ayoko po ng Tagalog
+          - Wala po akong narinig
+      - audio: ano_po_ulit
+        type: listen
+        answer_tl: Ano po ulit
+        extra_words:
+          - pabagal, salamat
+      - type: fill_blank
+        sentence: Pwede po bang ___ ninyo sa Ingles?
+        translation: Could you say it in English?
+        answer: sabihin
+        options:
+          - sabihin
+          - bilhin
+          - lutuin
+      - type: translate
+        prompt_tl: Salamat po sa pasensya ninyo sa akin.
+        answer_en: Thank you for your patience with me.
+        extra_words:
+          - money, help, tomorrow
+  - id: asking-repetition-1-review-06
+    title: Sorry, what - Durable recall
+    xp: 10
+    exercises:
+      - audio: pakiulit_po
+        type: listen
+        answer_tl: Pakiulit po
+        extra_words:
+          - pabagal, salamat
+      - type: fill_blank
+        sentence: ___ po, hindi ko narinig.
+        translation: Please repeat it, I didn't hear it.
+        answer: Pakiulit
+        options:
+          - Pakiulit
+          - Pakibili
+          - Pakikain
+      - type: translate
+        prompt_tl: Hindi ko po narinig.
+        answer_en: I didn't hear it.
+        extra_words:
+          - understand, see, tomorrow
+      - audio: ano_po
+        audio_text: Ano po?
+        type: choice
+        prompt: You did not hear something. The simplest polite reply is...
+        answer: Ano po?
+        distractors:
+          - Bakit po?
+          - Sino po?
+          - Magkano po?
+      - audio: pakiulit_po
+        audio_text: Pakiulit po.
+        type: choice
+        prompt: "'Pakiulit po' means..."
+        answer: Please say it again
+        distractors:
+          - Please speak louder
+          - Please write it down
+          - Please wait a moment
+      - type: match
+        pairs:
+          - tl: Ano po?
+            en: Sorry, what?
+          - tl: pakiulit
+            en: please repeat
+          - tl: hindi ko narinig
+            en: I didn't hear it
+          - tl: malakas
+            en: loud
+      - type: translate
+        prompt_en: Please repeat it.
+        answer_tl: Pakiulit po.
+        extra_words:
+          - pabagal, salamat, bukas
+      - audio: pakilakasan_po
+        audio_text: Pakilakasan po.
+        type: choice
+        prompt: "'Pakilakasan po' means..."
+        answer: Please speak louder
+        distractors:
+          - Please speak softer
+          - Please speak slower
+          - Please stop talking
+  - id: asking-repetition-2-review-06
+    title: Slow down - Durable recall
+    xp: 10
+    exercises:
+      - audio: pabagal_po_ng_salita
+        type: listen
+        answer_tl: Pabagal po ng salita
+        extra_words:
+          - pakiulit, malakas
+      - audio: pwede_po_bang_pabagalan
+        audio_text: Pwede po bang pabagalan?
+        type: choice
+        prompt: Which request asks for slower speech?
+        answer: Pwede po bang pabagalan?
+        distractors:
+          - Pwede po bang palakasan?
+          - Pwede po bang paulit?
+          - Pwede po bang pahiram?
+      - type: fill_blank
+        sentence: ___ po kayong magsalita, pakiusap.
+        translation: Please speak slowly.
+        answer: Dahan-dahan
+        options:
+          - Dahan-dahan
+          - Mabilis
+          - Malakas
+      - type: translate
+        prompt_tl: Dahan-dahan lang po, nag-aaral pa ako.
+        answer_en: Slowly, please, I am still learning.
+        extra_words:
+          - fast, finished, teacher
+      - type: translate
+        prompt_en: You speak too fast for me.
+        answer_tl: Masyado kang mabilis magsalita para sa akin.
+        extra_words:
+          - mabagal, tahimik, bukas
+      - audio: pabagal_po_ng_salita
+        audio_text: Pabagal po ng salita.
+        type: choice
+        prompt: "'Pabagal po ng salita' means..."
+        answer: Please speak more slowly
+        distractors:
+          - Please speak louder
+          - Please speak in English
+          - Please stop speaking
+      - type: match
+        pairs:
+          - tl: pabagal
+            en: more slowly
+          - tl: mabilis kang magsalita
+            en: you speak fast
+          - tl: dahan-dahan
+            en: slowly
+          - tl: unti-unti
+            en: little by little
+      - type: translate
+        prompt_tl: Unti-unti kong natututunan ang Tagalog.
+        answer_en: I am learning Tagalog little by little.
+        extra_words:
+          - quickly, forgot, teach
+  - id: asking-repetition-3-review-06
+    title: I don't understand - Durable recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Pakipaliwanag po ulit, pasensya na.
+        answer_en: Please explain it again, sorry.
+        extra_words:
+          - buy, leave, tomorrow
+      - audio: hindi_ko_po_naiintindihan
+        type: listen
+        answer_tl: Hindi ko po naiintindihan
+        extra_words:
+          - naiintindihan, salamat
+      - audio: pakipaliwanag_po
+        audio_text: Pakipaliwanag po.
+        type: choice
+        prompt: How do you ask for an explanation politely?
+        answer: Pakipaliwanag po
+        distractors:
+          - Pakibili po
+          - Pakikain po
+          - Pakitulog po
+      - type: fill_blank
+        sentence: Ano po ang ibig ___ ng salitang ito?
+        translation: What does this word mean?
+        answer: sabihin
+        options:
+          - sabihin
+          - bilhin
+          - kainin
+      - type: translate
+        prompt_tl: Naiintindihan ko na po, salamat.
+        answer_en: I understand now, thank you.
+        extra_words:
+          - forgot, again, tomorrow
+      - type: translate
+        prompt_en: What does that mean?
+        answer_tl: Ano ang ibig sabihin niyan?
+        extra_words:
+          - saan, magkano, bukas
+      - audio: hindi_ko_po_naiintindihan
+        audio_text: Hindi ko po naiintindihan.
+        type: choice
+        prompt: "'Hindi ko po naiintindihan' means..."
+        answer: I don't understand
+        distractors:
+          - I don't hear you
+          - I don't agree
+          - I don't remember
+      - type: match
+        pairs:
+          - tl: hindi ko naiintindihan
+            en: I don't understand
+          - tl: naiintindihan ko na
+            en: I understand now
+          - tl: ibig sabihin
+            en: it means
+          - tl: paliwanag
+            en: explanation
+  - id: asking-repetition-4-review-06
+    title: Checking words - Durable recall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: Ano ang tawag dito?
+            en: What is this called?
+          - tl: Paano ito binabaybay?
+            en: How is it spelled?
+          - tl: salita
+            en: word
+          - tl: sa Tagalog
+            en: in Tagalog
+      - type: translate
+        prompt_tl: Bago sa akin ang salitang iyan.
+        answer_en: That word is new to me.
+        extra_words:
+          - old, easy, buy
+      - audio: ano_ang_tawag_dito_sa_tagalog
+        type: listen
+        answer_tl: Ano ang tawag dito sa Tagalog
+        extra_words:
+          - Ingles, saan
+      - audio: paano_ito_bigkasin
+        audio_text: Paano ito bigkasin?
+        type: choice
+        prompt: "'Paano ito bigkasin?' asks..."
+        answer: How is this pronounced?
+        distractors:
+          - How is this spelled?
+          - How much is this?
+          - Where is this from?
+      - type: fill_blank
+        sentence: Ano po ang ___ ng bulaklak na ito?
+        translation: What is this flower called?
+        answer: tawag
+        options:
+          - tawag
+          - presyo
+          - kulay
+      - type: translate
+        prompt_tl: Paano po ito binabaybay?
+        answer_en: How is this spelled?
+        extra_words:
+          - pronounced, written, bought
+      - type: translate
+        prompt_en: How do you say this in Tagalog?
+        answer_tl: Paano ito sabihin sa Tagalog?
+        extra_words:
+          - Ingles, saan, magkano
+      - audio: ano_ang_tawag_dito_sa_tagalog
+        audio_text: Ano ang tawag dito sa Tagalog?
+        type: choice
+        prompt: "'Ano ang tawag dito sa Tagalog?' means..."
+        answer: What is this called in Tagalog?
+        distractors:
+          - Where is this in Tagalog?
+          - How much is this in Tagalog?
+          - Who said this in Tagalog?
+  - id: asking-repetition-5-review-06
+    title: Confirming - Durable recall
+    xp: 10
+    exercises:
+      - audio: tama_ba_ako
+        audio_text: Tama ba ako?
+        type: choice
+        prompt: "'Tama ba ako?' means..."
+        answer: Am I right?
+        distractors:
+          - Are you ready?
+          - Where am I?
+          - Who am I with?
+      - type: match
+        pairs:
+          - tl: Tama ba ako?
+            en: Am I right?
+          - tl: Ganoon ba?
+            en: Is that so?
+          - tl: Sigurado ka?
+            en: Are you sure?
+          - tl: Oo nga.
+            en: That's right.
+      - type: translate
+        prompt_tl: Mali po ba ang grammar ko?
+        answer_en: Is my grammar wrong?
+        extra_words:
+          - right, price, name
+      - audio: tama_ba_ang_sinabi_ko
+        type: listen
+        answer_tl: Tama ba ang sinabi ko
+        extra_words:
+          - mali, saan
+      - audio: ah_ganoon_pala_salamat
+        audio_text: Ah, ganoon pala, salamat.
+        type: choice
+        prompt: Someone corrects you. A good reply is...
+        answer: Ah, ganoon pala, salamat
+        distractors:
+          - Mali ka, ako ang tama
+          - Ayoko nang mag-aral
+          - Huwag mo akong kausapin
+      - type: fill_blank
+        sentence: ___ ba ang pagbigkas ko?
+        translation: Is my pronunciation correct?
+        answer: Tama
+        options:
+          - Tama
+          - Mali
+          - Mahal
+      - type: translate
+        prompt_tl: Ulitin ko po para sigurado.
+        answer_en: Let me repeat it to be sure.
+        extra_words:
+          - forget, buy, later
+      - type: translate
+        prompt_en: Did I say that correctly?
+        answer_tl: Tama ba ang sinabi ko?
+        extra_words:
+          - mali, bukas, saan

@@ -1,0 +1,408 @@
+# Generated from 078-nationalities.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: nationalities-review-01
+title: Countries and nationalities - Review 1
+section: foundations
+description: "Review countries and nationalities. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: nationalities-1-review-01
+    title: Countries - Recognition
+    xp: 10
+    exercises:
+      - audio: pilipinas
+        audio_text: Pilipinas.
+        type: choice
+        prompt: "'Pilipinas' is..."
+        answer: The Philippines
+        distractors:
+          - A Filipino person
+          - The Filipino language
+          - A city in Luzon
+      - audio: hapon_bansa
+        audio_text: Hapon.
+        type: choice
+        prompt: "'Hapon' as a country means..."
+        answer: Japan
+        distractors:
+          - Korea
+          - China
+          - Taiwan
+      - type: translate
+        prompt_tl: Nasa Pilipinas ako ngayon.
+        answer_en: I am in the Philippines now.
+        extra_words:
+          - Japan
+          - tomorrow
+          - from
+      - type: fill_blank
+        sentence: Malaki ang ___ kaysa sa Pilipinas.
+        translation: China is bigger than the Philippines.
+        answer: Tsina
+        options:
+          - Tsina
+          - Hapon
+          - Korea
+      - audio: nasa_pilipinas_ako_ngayon
+        type: listen
+        answer_tl: Nasa Pilipinas ako ngayon
+        extra_words:
+          - Hapon
+          - bukas
+      - audio: bansa
+        audio_text: Bansa.
+        type: choice
+        prompt: Which word means 'country'?
+        answer: bansa
+        distractors:
+          - lungsod
+          - bayan-bayanan
+          - probinsya
+      - type: translate
+        prompt_en: What country are you from?
+        answer_tl: Anong bansa ang pinanggalingan mo?
+        extra_words:
+          - lungsod
+          - saan
+          - Pilipinas
+      - type: match
+        pairs:
+          - tl: Pilipinas
+            en: the Philippines
+          - tl: Estados Unidos
+            en: the United States
+          - tl: Hapon
+            en: Japan
+          - tl: Tsina
+            en: China
+  - id: nationalities-2-review-01
+    title: Nationalities - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I am American.
+        answer_tl: Amerikano ako.
+        extra_words:
+          - Pilipino
+          - siya
+          - Koreano
+      - type: translate
+        prompt_tl: Koreano ang kasama ko.
+        answer_en: My companion is Korean.
+        extra_words:
+          - Japanese
+          - teacher
+          - friend
+      - type: fill_blank
+        sentence: ___ po ang asawa niya, taga-Osaka.
+        translation: Her spouse is Japanese, from Osaka.
+        answer: Hapones
+        options:
+          - Hapones
+          - Koreano
+          - Pilipino
+          - Amerikano
+      - type: choice
+        prompt: Which nationality word does NOT change for women?
+        answer: Hapon
+        distractors:
+          - Amerikano
+          - Italyano
+          - Koreano
+      - audio: pilipino_po_ako
+        type: listen
+        answer_tl: Pilipino po ako
+        extra_words:
+          - Amerikano
+          - siya
+      - type: choice
+        prompt: "'Pinay' is a casual word for..."
+        answer: A Filipina
+        distractors:
+          - A Filipino man
+          - The Philippines
+          - The Filipino language
+      - type: match
+        pairs:
+          - tl: Pilipino
+            en: Filipino
+          - tl: Amerikano
+            en: American
+          - tl: Hapones
+            en: Japanese person
+          - tl: Koreano
+            en: Korean
+      - audio: amerikana
+        audio_text: Amerikana.
+        type: choice
+        prompt: "'Amerikana' refers to..."
+        answer: An American woman
+        distractors:
+          - An American man
+          - America itself
+          - American English
+  - id: nationalities-3-review-01
+    title: Where are you from - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Taga-rito po ako, ipinanganak dito.
+        answer_en: I am from here, born here.
+        extra_words:
+          - foreigner
+          - abroad
+          - moved
+      - type: fill_blank
+        sentence: ___ po kayo?
+        translation: Where are you from?
+        answer: Taga-saan
+        options:
+          - Taga-saan
+          - Taga-rito
+          - Nasaan
+          - Kailan
+      - type: choice
+        prompt: Which is the polite version of 'Taga-saan ka?'
+        answer: Taga-saan po kayo?
+        distractors:
+          - Taga-saan po ka?
+          - Taga-saan ba ikaw?
+          - Taga-saan mo po?
+      - audio: taga_saan_po_kayo_bansa
+        type: listen
+        answer_tl: Taga-saan po kayo
+        extra_words:
+          - nasaan
+          - bansa
+      - type: choice
+        prompt: "'Nakatira ako dito pero hindi ako taga-rito' means..."
+        answer: I live here but I am not from here
+        distractors:
+          - I am from here but I live elsewhere
+          - I used to live here
+          - I am moving here soon
+      - type: match
+        pairs:
+          - tl: Taga-saan ka?
+            en: Where are you from?
+          - tl: Taga-Amerika ako.
+            en: I am from America.
+          - tl: Dayuhan siya.
+            en: He is a foreigner.
+          - tl: Dito ako lumaki.
+            en: I grew up here.
+      - audio: dayuhan
+        audio_text: Dayuhan.
+        type: choice
+        prompt: "'Dayuhan' means..."
+        answer: A foreigner
+        distractors:
+          - A tourist guide
+          - A traveler
+          - A local resident
+      - type: translate
+        prompt_en: I am from Australia.
+        answer_tl: Taga-Australia ako.
+        extra_words:
+          - Pilipinas
+          - siya
+          - dayuhan
+  - id: nationalities-4-review-01
+    title: More countries - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Nag-aral siya sa ___ ng tatlong taon.
+        translation: He studied in England for three years.
+        answer: Inglatera
+        options:
+          - Inglatera
+          - Espanya
+          - Pransya
+          - Alemanya
+      - type: choice
+        prompt: Which country name is closest to its Spanish original?
+        answer: Espanya
+        distractors:
+          - Hapon
+          - Tsina
+          - Pilipinas
+      - audio: galing_siya_sa_alemanya
+        type: listen
+        answer_tl: Galing siya sa Alemanya
+        extra_words:
+          - Pransya
+          - bukas
+      - type: choice
+        prompt: "'Kanluran' means..."
+        answer: The west
+        distractors:
+          - The east
+          - The north
+          - The south
+      - type: match
+        pairs:
+          - tl: Espanya
+            en: Spain
+          - tl: Pransya
+            en: France
+          - tl: Alemanya
+            en: Germany
+          - tl: Inglatera
+            en: England
+      - audio: pransya
+        audio_text: Pransya.
+        type: choice
+        prompt: "'Pransya' means..."
+        answer: France
+        distractors:
+          - Spain
+          - Portugal
+          - Belgium
+      - type: translate
+        prompt_tl: Galing siya sa Alemanya.
+        answer_en: He came from Germany.
+        extra_words:
+          - Spain
+          - going
+          - tomorrow
+      - type: translate
+        prompt_en: My friend is from Spain.
+        answer_tl: Taga-Espanya ang kaibigan ko.
+        extra_words:
+          - Pransya
+          - kapitbahay
+          - dayuhan
+  - id: nationalities-5-review-01
+    title: Living abroad - Recognition
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'OFW' stands for a Filipino who..."
+        answer: Works overseas
+        distractors:
+          - Studies overseas
+          - Was born overseas
+          - Married a foreigner
+      - audio: uuwi_siya_ng_pilipinas
+        type: listen
+        answer_tl: Uuwi siya ng Pilipinas
+        extra_words:
+          - bukas
+          - ibang
+      - type: choice
+        prompt: Which sentence says someone lives in Canada now?
+        answer: Nakatira siya sa Canada ngayon
+        distractors:
+          - Galing siya sa Canada
+          - Pupunta siya sa Canada
+          - Taga-Canada ang asawa niya
+      - type: match
+        pairs:
+          - tl: ibang bansa
+            en: another country
+          - tl: nasa ibayong dagat
+            en: overseas
+          - tl: umuwi
+            en: to come home
+          - tl: bumisita
+            en: to visit
+      - audio: nasa_ibang_bansa_siya
+        audio_text: Nasa ibang bansa siya.
+        type: choice
+        prompt: "'Nasa ibang bansa siya' means..."
+        answer: She is in another country
+        distractors:
+          - She is a foreigner
+          - She is coming home
+          - She is on vacation
+      - type: translate
+        prompt_en: My sibling works abroad.
+        answer_tl: Nagtatrabaho sa ibang bansa ang kapatid ko.
+        extra_words:
+          - Pilipinas
+          - bahay
+          - dayuhan
+      - type: translate
+        prompt_tl: Uuwi siya ng Pilipinas sa Disyembre.
+        answer_en: She will come home to the Philippines in December.
+        extra_words:
+          - leave
+          - June
+          - abroad
+      - type: fill_blank
+        sentence: ___ kami sa Pilipinas tuwing bakasyon.
+        translation: We visit the Philippines every vacation.
+        answer: Bumibisita
+        options:
+          - Bumibisita
+          - Umuuwi
+          - Nagtatrabaho
+          - Nakatira
+  - id: nationalities-6-review-01
+    title: Meeting people - Recognition
+    xp: 10
+    exercises:
+      - audio: dalawang_taon_na_po_ako_dito
+        type: listen
+        answer_tl: Dalawang taon na po ako dito
+        extra_words:
+          - buwan
+          - bukas
+      - type: translate
+        prompt_en: I want to learn Tagalog.
+        answer_tl: Gusto kong matuto ng Tagalog.
+        extra_words:
+          - Ingles
+          - bukas
+          - bansa
+      - audio: taga_amerika_po_ako
+        audio_text: Taga-Amerika po ako, pero nakatira ako dito ngayon.
+        type: choice
+        prompt: A stranger asks 'Taga-saan po kayo?' A complete answer is...
+        answer: Taga-Amerika po ako, pero nakatira ako dito ngayon
+        distractors:
+          - Salamat po sa tanong
+          - Hindi ko po alam
+          - Bukas po ako aalis
+      - type: match
+        pairs:
+          - tl: Taga-saan po kayo?
+            en: Where are you from?
+          - tl: Gaano na po kayo katagal dito?
+            en: How long have you been here?
+          - tl: Gusto ko po ang Pilipinas.
+            en: I like the Philippines.
+          - tl: Bumalik po kayo ulit.
+            en: Come back again.
+      - type: translate
+        prompt_en: I have been here for two years.
+        answer_tl: Dalawang taon na po ako dito.
+        extra_words:
+          - buwan
+          - bukas
+          - bansa
+      - type: translate
+        prompt_tl: Gusto ko po ang pagkain dito sa Pilipinas.
+        answer_en: I like the food here in the Philippines.
+        extra_words:
+          - people
+          - weather
+          - abroad
+      - type: fill_blank
+        sentence: ___ na po ako dito ng isang taon.
+        translation: I have been here for a year.
+        answer: Nakatira
+        options:
+          - Nakatira
+          - Bumisita
+          - Umuwi
+          - Nagtrabaho
+      - type: choice
+        prompt: Which reply is warm and natural to 'Gusto ko po ang Pilipinas'?
+        answer: Salamat po, sana bumalik kayo
+        distractors:
+          - Bakit po naman?
+          - Wala po akong masasabi
+          - Hindi po totoo iyan

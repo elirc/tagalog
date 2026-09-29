@@ -1,0 +1,363 @@
+# Generated from 178-compliments.yaml. Review pass 3 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: compliments-review-03
+title: Compliments - Review 3
+section: everyday
+description: "Review compliments. Recommended interval: three days later."
+tip: Answer from memory before using choices or hints. This active recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: compliments-3-review-03
+    title: Praising work - Active recall
+    xp: 10
+    exercises:
+      - audio: ang_galing_ng_ginawa_mo
+        type: listen
+        answer_tl: Ang galing ng ginawa mo
+        extra_words:
+          - maayos, masipag
+      - type: choice
+        prompt: Which praises effort rather than talent?
+        answer: Halata ang pinaghirapan mo
+        distractors:
+          - Madali lang naman yan
+          - Hindi ka nagsikap
+          - Ginawa mo ba talaga yan
+      - type: translate
+        prompt_en: Congratulations, you deserve it.
+        answer_tl: Congrats, karapat-dapat ka.
+        extra_words:
+          - sayang, bukas, trabaho
+      - type: match
+        pairs:
+          - tl: magaling
+            en: skilled
+          - tl: masipag
+            en: hardworking
+          - tl: maayos
+            en: neat and orderly
+          - tl: nakakabilib
+            en: impressive
+      - audio: nakakabilib_ang_ginawa_mo
+        audio_text: Nakakabilib ang ginawa mo.
+        type: choice
+        prompt: "'Nakakabilib ang ginawa mo' means..."
+        answer: What you did is impressive
+        distractors:
+          - What you did is wrong
+          - What you did is late
+          - What you did is easy
+      - type: translate
+        prompt_tl: Ang sipag mo talaga.
+        answer_en: You're really hardworking.
+        extra_words:
+          - lazy, slow, tomorrow
+      - type: translate
+        prompt_en: Your work is neat.
+        answer_tl: Maayos ang trabaho mo.
+        extra_words:
+          - magulo, bukas, magaling
+      - type: fill_blank
+        sentence: ___ ka talaga sa matematika.
+        translation: You're really good at math.
+        answer: Magaling
+        options:
+          - Magaling
+          - Mahina
+          - Mabagal
+  - id: compliments-4-review-03
+    title: Answering a compliment - Active recall
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: Which returns the compliment?
+        answer: Ikaw itong maganda
+        distractors:
+          - Alam ko naman
+          - Huwag ka nang magsalita
+          - Mali ka
+      - type: translate
+        prompt_en: You're the one who's kind.
+        answer_tl: Ikaw itong mabait.
+        extra_words:
+          - masama, salamat, bukas
+      - type: match
+        pairs:
+          - tl: hindi naman
+            en: not really
+          - tl: salamat ha
+            en: thanks
+          - tl: sinasabi mo lang
+            en: you're just saying that
+          - tl: nahihiya ako
+            en: I'm embarrassed
+      - audio: hindi_naman_salamat
+        audio_text: Hindi naman, salamat.
+        type: choice
+        prompt: Someone says 'Ang ganda mo.' Which reply is most natural?
+        answer: Hindi naman, salamat
+        distractors:
+          - Oo, alam ko
+          - Bakit mo sinabi yan
+          - Wala akong pakialam
+      - type: translate
+        prompt_tl: Sinasabi mo lang 'yan.
+        answer_en: You're just saying that.
+        extra_words:
+          - true, thanks, tomorrow
+      - type: translate
+        prompt_en: Thank you, that's kind of you.
+        answer_tl: Salamat, ang bait mo naman.
+        extra_words:
+          - pangit, bukas, hindi
+      - type: fill_blank
+        sentence: Naku, ___ ako, salamat.
+        translation: Oh, I'm embarrassed, thank you.
+        answer: nahihiya
+        options:
+          - nahihiya
+          - natutuwa
+          - nagagalit
+      - audio: hindi_naman_pero_salamat
+        type: listen
+        answer_tl: Hindi naman pero salamat
+        extra_words:
+          - nahihiya, ganda
+  - id: compliments-5-review-03
+    title: Compliments mix - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Your house is lovely and clean.
+        answer_tl: Ang ganda at ang linis ng bahay ninyo.
+        extra_words:
+          - madumi, bukas, maliit
+      - type: match
+        pairs:
+          - tl: matalino
+            en: smart
+          - tl: mabait
+            en: kind
+          - tl: matiyaga
+            en: patient and persistent
+          - tl: mapagbigay
+            en: generous
+      - type: translate
+        prompt_en: Your child is very well behaved.
+        answer_tl: Ang bait ng anak mo.
+        extra_words:
+          - makulit, bukas, matalino
+      - audio: matiyaga_ka
+        audio_text: Matiyaga ka.
+        type: choice
+        prompt: "'Matiyaga ka' praises someone for..."
+        answer: Sticking with something patiently
+        distractors:
+          - Being funny
+          - Being wealthy
+          - Being quiet
+      - type: fill_blank
+        sentence: Ang ___ mo, lagi kang tumutulong.
+        translation: You're so generous, you always help.
+        answer: bait
+        options:
+          - bait
+          - tamad
+          - galit
+      - type: translate
+        prompt_tl: Matalino ang kapatid mo, palagi siyang unang matuto.
+        answer_en: Your sibling is smart, always the first to learn.
+        extra_words:
+          - slow, last, tomorrow
+      - audio: ang_bait_mo_talaga
+        type: listen
+        answer_tl: Ang bait mo talaga
+        extra_words:
+          - matalino, matiyaga
+      - type: choice
+        prompt: Which compliment is safest with someone you just met?
+        answer: Ang ganda ng bahay ninyo
+        distractors:
+          - Ang laki mo na
+          - Ang tanda mo na
+          - Ang dami mong pera
+  - id: compliments-6-review-03
+    title: A kind word - Active recall
+    xp: 10
+    exercises:
+      - audio: salamat_sa_tulong_mo_kanina
+        audio_text: Salamat sa tulong mo kanina.
+        type: choice
+        prompt: Someone says 'Salamat sa tulong mo kanina.' What should you say?
+        answer: Walang anuman
+        distractors:
+          - Kasalanan mo
+          - Wala akong ginawa para sayo
+          - Bakit ka nagpapasalamat
+      - type: translate
+        prompt_en: It was nothing, I was happy to help.
+        answer_tl: Walang anuman, masaya akong tumulong.
+        extra_words:
+          - ayaw, bukas, salamat
+      - type: match
+        pairs:
+          - tl: walang anuman
+            en: you're welcome
+          - tl: para saan pa ang kaibigan
+            en: what are friends for
+          - tl: sabihin mo lang
+            en: just say the word
+          - tl: anytime
+            en: anytime
+      - type: translate
+        prompt_tl: Para saan pa ang magkaibigan.
+        answer_en: What are friends for.
+        extra_words:
+          - strangers, tomorrow, money
+      - type: fill_blank
+        sentence: ___ mo lang kung kailangan mo ng tulong.
+        translation: Just say the word if you need help.
+        answer: Sabihin
+        options:
+          - Sabihin
+          - Itago
+          - Kalimutan
+      - audio: walang_anuman_kaibigan
+        type: listen
+        answer_tl: Walang anuman kaibigan
+        extra_words:
+          - salamat, tulong
+      - type: choice
+        prompt: Which builds someone up after a setback?
+        answer: Kaya mo yan, kilala kita
+        distractors:
+          - Sabi ko na nga ba
+          - Wala kang kwenta
+          - Sayang ang oras mo
+      - type: translate
+        prompt_tl: Kaya mo 'yan, kilala kita, matiyaga ka.
+        answer_en: You can do it, I know you, you're persistent.
+        extra_words:
+          - lazy, tomorrow, never
+  - id: compliments-1-review-03
+    title: Praising food - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Ang sarap ng adobo mo, Tita.
+        answer_en: Your adobo is delicious, Auntie.
+        extra_words:
+          - salty, cold, tomorrow
+      - type: fill_blank
+        sentence: Turuan mo naman ako ng ___ mo.
+        translation: Teach me your recipe.
+        answer: recipe
+        options:
+          - recipe
+          - kanta
+          - laro
+      - audio: ang_sarap_ng_niluto_mo
+        type: listen
+        answer_tl: Ang sarap ng niluto mo
+        extra_words:
+          - recipe, masarap
+      - type: choice
+        prompt: Which asks for a second helping as a compliment?
+        answer: Pahingi pa nga, ang sarap kasi
+        distractors:
+          - Tama na po, busog na
+          - Hindi ko gusto
+          - Bumili na lang tayo
+      - type: translate
+        prompt_en: You're a good cook.
+        answer_tl: Magaling kang magluto.
+        extra_words:
+          - pangit, bukas, recipe
+      - type: match
+        pairs:
+          - tl: ang sarap
+            en: so delicious
+          - tl: masarap
+            en: tasty
+          - tl: luto
+            en: cooking
+          - tl: recipe
+            en: recipe
+      - audio: ang_sarap_ng_luto_mo
+        audio_text: Ang sarap ng luto mo.
+        type: choice
+        prompt: "'Ang sarap ng luto mo' means..."
+        answer: Your cooking is delicious
+        distractors:
+          - Your kitchen is clean
+          - Your food is cold
+          - Your plate is full
+      - audio: ang_sarap
+        audio_text: Ang sarap!
+        type: choice
+        prompt: "'Ang sarap!' is..."
+        answer: An exclamation about taste
+        distractors:
+          - A request for more
+          - A complaint
+          - A greeting
+  - id: compliments-2-review-03
+    title: Clothes and looks - Active recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Ang ___ ng bag mo, saan mo binili?
+        translation: Your bag is nice, where did you buy it?
+        answer: ganda
+        options:
+          - ganda
+          - pangit
+          - laki
+      - audio: bagay_na_bagay_sayo
+        type: listen
+        answer_tl: Bagay na bagay sayo
+        extra_words:
+          - maganda, damit
+      - audio: ang_ganda_ng_gupit_mo
+        audio_text: Ang ganda ng gupit mo.
+        type: choice
+        prompt: Which compliments a haircut?
+        answer: Ang ganda ng gupit mo
+        distractors:
+          - Ang haba ng pila mo
+          - Ang bigat ng bag mo
+          - Ang init ng ulo mo
+      - type: translate
+        prompt_en: You look happy, it suits you.
+        answer_tl: Mukha kang masaya, bagay sa'yo.
+        extra_words:
+          - malungkot, bukas, damit
+      - type: match
+        pairs:
+          - tl: bagay sayo
+            en: it suits you
+          - tl: gwapo
+            en: handsome
+          - tl: maganda
+            en: beautiful
+          - tl: presentable
+            en: put together
+      - audio: bagay_sayo_ang_damit_mo
+        audio_text: Bagay sa'yo ang damit mo.
+        type: choice
+        prompt: "'Bagay sa'yo ang damit mo' means..."
+        answer: Your outfit suits you
+        distractors:
+          - Your outfit is new
+          - Your outfit is expensive
+          - Your outfit is dirty
+      - type: translate
+        prompt_en: You look good today.
+        answer_tl: Ang ganda mo ngayon.
+        extra_words:
+          - pangit, bukas, damit
+      - type: translate
+        prompt_tl: Bagay sa'yo ang kulay na 'yan.
+        answer_en: That color suits you.
+        extra_words:
+          - wrong, shoes, tomorrow

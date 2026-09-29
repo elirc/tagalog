@@ -1,0 +1,269 @@
+id: months-seasons
+title: Months and seasons
+section: foundations
+description: Name the months, give a date, and talk about the two Philippine seasons.
+tip: >-
+  The months are Spanish loans and are capitalized: Enero, Pebrero, Marso and so
+  on. For a date, put the month first: "Marso otso" or "Marso 8" = March 8. The
+  Philippines has two seasons rather than four — "tag-init", the hot dry months
+  around March to May, and "tag-ulan", the rainy months from June onward. "Tag-"
+  simply means the season of something.
+lessons:
+  - id: months-seasons-1
+    title: Enero to Hunyo
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: Enero, en: January }
+          - { tl: Pebrero, en: February }
+          - { tl: Marso, en: March }
+          - { tl: Abril, en: April }
+      - type: choice
+        prompt: "'Mayo' is..."
+        answer: May
+        distractors: [March, June, July]
+        audio: mayo
+        audio_text: Mayo.
+      - type: translate
+        prompt_tl: Sa Enero ang pasukan.
+        answer_en: Classes start in January.
+        extra_words: [February, end, holiday]
+      - type: fill_blank
+        sentence: "Sa ___ ang kaarawan ni Nanay."
+        translation: "Mom's birthday is in April."
+        answer: Abril
+        options: [Abril, Enero, Hulyo]
+      - type: listen
+        audio: sa_marso
+        answer_tl: Sa Marso
+        extra_words: [Mayo, Enero]
+      - type: choice
+        prompt: "Which month comes right after Mayo?"
+        answer: Hunyo
+        distractors: [Hulyo, Abril, Agosto]
+        audio: hunyo
+        audio_text: Hunyo.
+      - type: translate
+        prompt_en: I will go home in February.
+        answer_tl: Uuwi ako sa Pebrero.
+        extra_words: [Marso, bukas, siya]
+      - type: translate
+        prompt_tl: Anong buwan ngayon?
+        answer_en: What month is it now?
+        extra_words: [day, year, time]
+  - id: months-seasons-2
+    title: Hulyo to Disyembre
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: Hulyo, en: July }
+          - { tl: Agosto, en: August }
+          - { tl: Setyembre, en: September }
+          - { tl: Oktubre, en: October }
+      - type: choice
+        prompt: "'Disyembre' is..."
+        answer: December
+        distractors: [November, October, September]
+        audio: disyembre
+        audio_text: Disyembre.
+      - type: translate
+        prompt_tl: Malamig sa Disyembre.
+        answer_en: It is cool in December.
+        extra_words: [hot, August, rainy]
+      - type: fill_blank
+        sentence: "Malakas ang ulan tuwing ___."
+        translation: "The rain is heavy every August."
+        answer: Agosto
+        options: [Agosto, Enero, Abril]
+      - type: listen
+        audio: sa_nobyembre
+        answer_tl: Sa Nobyembre
+        extra_words: [Oktubre, Disyembre]
+      - type: choice
+        prompt: "Which month is 'Setyembre'?"
+        answer: September
+        distractors: [July, August, November]
+        audio: setyembre
+        audio_text: Setyembre.
+      - type: translate
+        prompt_en: We will meet in October.
+        answer_tl: Magkikita kami sa Oktubre.
+        extra_words: [Hulyo, bukas, sila]
+      - type: translate
+        prompt_tl: Mahaba ang Pasko dito, Setyembre pa lang nagsisimula na.
+        answer_en: Christmas is long here, it already starts in September.
+        extra_words: [short, ends, December]
+  - id: months-seasons-3
+    title: Dates
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: petsa, en: date }
+          - { tl: buwan, en: month }
+          - { tl: taon, en: year }
+          - { tl: kaarawan, en: birthday }
+      - type: choice
+        prompt: "'Anong petsa ngayon?' asks..."
+        answer: What is the date today?
+        distractors: [What day is it?, What time is it?, What month is it?]
+        audio: anong_petsa_ngayon
+        audio_text: Anong petsa ngayon?
+      - type: translate
+        prompt_tl: Marso otso ang kaarawan ko.
+        answer_en: My birthday is March 8.
+        extra_words: [April, party, tomorrow]
+      - type: fill_blank
+        sentence: "Anong ___ ang kaarawan mo?"
+        translation: "What month is your birthday?"
+        answer: buwan
+        options: [buwan, taon, oras]
+      - type: listen
+        audio: anong_petsa_ngayon
+        answer_tl: Anong petsa ngayon
+        extra_words: [buwan, araw]
+      - type: choice
+        prompt: "How do you say June 1?"
+        answer: Hunyo uno
+        distractors: [Uno Hunyo, Hunyo isa ng buwan, Isang Hunyo]
+        audio: hunyo_uno
+        audio_text: Hunyo uno.
+      - type: translate
+        prompt_en: My birthday is in December.
+        answer_tl: Sa Disyembre ang kaarawan ko.
+        extra_words: [Enero, handaan, bukas]
+      - type: translate
+        prompt_tl: Dalawang buwan na lang, Pasko na.
+        answer_en: Two more months and it's Christmas.
+        accept: [In just two months it will be Christmas]
+        extra_words: [weeks, years, already]
+  - id: months-seasons-4
+    title: Tag-init and tag-ulan
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: tag-init, en: hot dry season }
+          - { tl: tag-ulan, en: rainy season }
+          - { tl: tag-lamig, en: cool season }
+          - { tl: panahon, en: weather }
+      - type: choice
+        prompt: "'Tag-ulan' runs roughly from..."
+        answer: June to November
+        distractors: [January to March, March to May, All year round]
+        audio: tag_ulan
+        audio_text: Tag-ulan.
+      - type: translate
+        prompt_tl: Napakainit tuwing Mayo.
+        answer_en: It is very hot every May.
+        extra_words: [cold, rainy, January]
+      - type: fill_blank
+        sentence: "___ na, madalas umulan sa hapon."
+        translation: "It's the rainy season, it often rains in the afternoon."
+        answer: Tag-ulan
+        options: [Tag-ulan, Tag-init, Tag-lamig]
+      - type: listen
+        audio: tag_init_na
+        answer_tl: Tag-init na
+        extra_words: [tag-ulan, mainit]
+      - type: choice
+        prompt: "What does the prefix 'tag-' mean?"
+        answer: The season of
+        distractors: [The end of, The middle of, The start of the year]
+      - type: translate
+        prompt_en: I like the cool season.
+        answer_tl: Gusto ko ang tag-lamig.
+        extra_words: [ayaw, tag-init, ulan]
+      - type: translate
+        prompt_tl: Maraming bagyo sa tag-ulan.
+        answer_en: There are many typhoons in the rainy season.
+        extra_words: [few, sunny, summer]
+  - id: months-seasons-5
+    title: Time of year
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: bakasyon, en: vacation }
+          - { tl: pasukan, en: start of school }
+          - { tl: anihan, en: harvest time }
+          - { tl: kapaskuhan, en: Christmas season }
+      - type: choice
+        prompt: "'Kapaskuhan' means..."
+        answer: The Christmas season
+        distractors: [The rainy season, The school year, The new year]
+        audio: kapaskuhan
+        audio_text: Kapaskuhan.
+      - type: translate
+        prompt_tl: Bakasyon namin tuwing Abril at Mayo.
+        answer_en: Our vacation is every April and May.
+        extra_words: [June, work, school]
+      - type: fill_blank
+        sentence: "Sa Agosto na ang ___ ngayon."
+        translation: "The school year starts in August now."
+        answer: pasukan
+        options: [pasukan, anihan, bakasyon]
+      - type: listen
+        audio: sa_kapaskuhan
+        answer_tl: Sa kapaskuhan
+        extra_words: [bakasyon, Disyembre]
+      - type: choice
+        prompt: "Which happens at the end of the year?"
+        answer: Bagong Taon
+        distractors: [Pasukan, Anihan, Tag-init]
+        audio: bagong_taon
+        audio_text: Bagong Taon.
+      - type: translate
+        prompt_en: The harvest is in October.
+        answer_tl: Sa Oktubre ang anihan.
+        extra_words: [Hunyo, bukid, tag-init]
+      - type: translate
+        prompt_tl: Umuuwi ang pamilya namin tuwing Disyembre.
+        answer_en: Our family comes home every December.
+        extra_words: [leaves, June, sometimes]
+  - id: months-seasons-6
+    title: Talking about the year
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "Someone asks 'Kailan ka babalik?'. Which answer names a month?"
+        answer: Sa Hulyo pa
+        distractors: [Sa Lunes pa, Sa hapon pa, Sa susunod na linggo pa]
+        audio: sa_hulyo_pa
+        audio_text: Sa Hulyo pa.
+      - type: match
+        pairs:
+          - { tl: noong nakaraang taon, en: last year }
+          - { tl: ngayong taon, en: this year }
+          - { tl: sa susunod na taon, en: next year }
+          - { tl: kalahating taon, en: half a year }
+      - type: translate
+        prompt_tl: Ngayong taon ako magtatapos.
+        answer_en: I graduate this year.
+        extra_words: [next, started, school]
+      - type: fill_blank
+        sentence: "Noong nakaraang ___ pa siya umalis."
+        translation: "He left last year."
+        answer: taon
+        options: [taon, buwan, linggo]
+      - type: listen
+        audio: sa_susunod_na_taon
+        answer_tl: Sa susunod na taon
+        extra_words: [ngayong, buwan]
+      - type: translate
+        prompt_en: I will visit in March next year.
+        answer_tl: Bibisita ako sa Marso sa susunod na taon.
+        extra_words: [Enero, ngayon, hindi]
+      - type: choice
+        prompt: "Which phrase means six months?"
+        answer: kalahating taon
+        distractors: [isang taon, dalawang taon, kalahating buwan]
+        audio: kalahating_taon
+        audio_text: Kalahating taon.
+      - type: translate
+        prompt_tl: Ang bilis ng taon, Disyembre na naman.
+        answer_en: The year went fast, it's December again.
+        accept: ["Time flies, it's December again"]
+        extra_words: [slow, January, already]

@@ -1,0 +1,279 @@
+id: business-trips
+title: Business trips
+section: people-and-work
+description: Travel for work — being sent, booking the trip, visiting a client, and settling the expenses.
+tip: >-
+  Offices mix Tagalog and English here: "biyahe" for the trip itself, but
+  "ticket", "hotel", "allowance" and "accounting" are usually said in English.
+  "Sagutin" is the verb for covering a cost: "Sinagot ng opisina ang hotel."
+  "Sundo" is the person who meets you, so "Susunduin ako ng kliyente" means
+  the client will pick me up.
+lessons:
+  - id: business-trips-1
+    title: Being sent
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: biyahe, en: trip }
+          - { tl: opisina, en: office }
+          - { tl: susunod na linggo, en: next week }
+          - { tl: kasama, en: companion }
+      - type: choice
+        prompt: "'Pinapunta ako ng opisina sa Cebu' means..."
+        answer: The office sent me to Cebu
+        distractors: [The office called me from Cebu, The office hired me in Cebu, The office moved me to Cebu]
+        audio: pinapunta_ako_ng_opisina_sa_cebu
+        audio_text: Pinapunta ako ng opisina sa Cebu.
+      - type: translate
+        prompt_tl: Tatlong araw ang biyahe ko sa susunod na linggo.
+        answer_en: My trip next week is three days long.
+        extra_words: [two, month, yesterday]
+      - type: fill_blank
+        sentence: "May ___ ako para sa trabaho sa susunod na buwan."
+        translation: "I have a trip for work next month."
+        answer: biyahe
+        options: [biyahe, pahinga, bahay]
+      - type: listen
+        audio: sino_ang_sasama_sa_iyo_sa_biyahe
+        answer_tl: Sino ang sasama sa iyo sa biyahe
+        extra_words: [kailan, bukas]
+      - type: choice
+        prompt: "Which tells a coworker you will be out of the office?"
+        answer: "Wala ako sa opisina mula Lunes hanggang Miyerkules"
+        distractors: ["Nasa opisina ako mula Lunes hanggang Miyerkules", "Mag-o-overtime ako mula Lunes hanggang Miyerkules", "Maaga akong papasok mula Lunes hanggang Miyerkules"]
+        audio: wala_ako_sa_opisina_mula_lunes_hanggang_miyerkules
+        audio_text: Wala ako sa opisina mula Lunes hanggang Miyerkules.
+      - type: translate
+        prompt_en: I am the one going, not Ana.
+        answer_tl: Ako ang pupunta, hindi si Ana.
+        extra_words: [bukas, siya, kahapon]
+      - type: choice
+        prompt: "'Sasama ka ba sa biyahe?' asks..."
+        answer: Will you come along on the trip?
+        distractors: [Did you go on the trip?, Do you like the trip?, Who is going on the trip?]
+        audio: sasama_ka_ba_sa_biyahe
+        audio_text: Sasama ka ba sa biyahe?
+  - id: business-trips-2
+    title: Booking the trip
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: paliparan, en: airport }
+          - { tl: iskedyul, en: schedule }
+          - { tl: reserba, en: reservation }
+          - { tl: alis, en: departure }
+      - type: choice
+        prompt: "'Ang opisina ang bumili ng ticket ko' means..."
+        answer: The office bought my ticket
+        distractors: [The office paid for my hotel, The office booked my hotel room, The office changed my flight]
+        audio: ang_opisina_ang_bumili_ng_ticket_ko
+        audio_text: Ang opisina ang bumili ng ticket ko.
+      - type: translate
+        prompt_tl: Alas-singko ng umaga ang alis ko sa Miyerkules.
+        answer_en: My departure on Wednesday is at five in the morning.
+        extra_words: [evening, Tuesday, arrival]
+      - type: fill_blank
+        sentence: "___ na ang hotel ko malapit sa opisina nila."
+        translation: "My hotel near their office is already booked."
+        answer: Nakareserba
+        options: [Nakareserba, Nakasara, Nakabukas]
+      - type: listen
+        audio: ilang_gabi_ka_sa_hotel
+        answer_tl: Ilang gabi ka sa hotel
+        extra_words: [magkano, bukas]
+      - type: choice
+        prompt: "Which asks a colleague to send you the trip schedule?"
+        answer: "Pakipadala mo sa akin ang iskedyul ng biyahe"
+        distractors: ["Pakibili mo sa akin ang ticket ng eroplano", "Pakitanong mo sa kanila ang oras ng pulong", "Pakisabi mo sa kanila na aalis na ako"]
+        audio: pakipadala_mo_sa_akin_ang_iskedyul_ng_biyahe
+        audio_text: Pakipadala mo sa akin ang iskedyul ng biyahe.
+      - type: translate
+        prompt_en: The company will shoulder the hotel.
+        answer_tl: Sasagutin ng kompanya ang hotel.
+        extra_words: [bukas, pagkain, ako]
+      - type: choice
+        prompt: "'Dalawang gabi lang ako doon' means..."
+        answer: I will only be there for two nights
+        distractors: [I have been there for two nights, I will arrive there in two nights, I stayed there for two weeks]
+        audio: dalawang_gabi_lang_ako_doon
+        audio_text: Dalawang gabi lang ako doon.
+  - id: business-trips-3
+    title: Travel day
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: maleta, en: suitcase }
+          - { tl: sundo, en: the person who fetches you }
+          - { tl: dumating, en: arrived }
+          - { tl: eroplano, en: airplane }
+      - type: choice
+        prompt: "'Maaga akong pumunta sa paliparan' means..."
+        answer: I went to the airport early
+        distractors: [I went to the airport alone, I arrived at the airport late, I waited at the airport long]
+        audio: maaga_akong_pumunta_sa_paliparan
+        audio_text: Maaga akong pumunta sa paliparan.
+      - type: translate
+        prompt_tl: Isang maleta lang ang dala ko.
+        answer_en: I am only bringing one suitcase.
+        extra_words: [two, box, tomorrow]
+      - type: fill_blank
+        sentence: "___ ako ng kliyente sa paliparan."
+        translation: "The client will pick me up at the airport."
+        answer: Susunduin
+        options: [Susunduin, Tatawagan, Bibigyan]
+      - type: listen
+        audio: nakarating_ako_nang_alas_otso_ng_gabi
+        answer_tl: Nakarating ako nang alas-otso ng gabi
+        extra_words: [umaga, bukas]
+      - type: choice
+        prompt: "Which tells the office you have arrived safely?"
+        answer: "Nasa hotel na po ako, ligtas ang biyahe"
+        distractors: ["Nasa paliparan pa po ako, naantala ang alis", "Hindi po ako makaalis, kanselado ang biyahe", "Nasa bahay pa po ako, bukas pa ang alis"]
+        audio: nasa_hotel_na_po_ako_ligtas_ang_biyahe
+        audio_text: Nasa hotel na po ako, ligtas ang biyahe.
+      - type: translate
+        prompt_en: The hotel is near their office.
+        answer_tl: Malapit ang hotel sa opisina nila.
+        extra_words: [malayo, bukas, ako]
+      - type: choice
+        prompt: "'Naantala ang eroplano ng isang oras' means..."
+        answer: The plane was delayed by one hour
+        distractors: [The plane left one hour early, The flight lasted only one hour, The plane waited for one passenger]
+        audio: naantala_ang_eroplano_ng_isang_oras
+        audio_text: Naantala ang eroplano ng isang oras.
+  - id: business-trips-4
+    title: At the client
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: kliyente, en: client }
+          - { tl: pulong, en: meeting }
+          - { tl: produkto, en: product }
+          - { tl: hapunan, en: dinner }
+      - type: choice
+        prompt: "'Nagpulong kami sa opisina ng kliyente' means..."
+        answer: "We had a meeting at the client's office"
+        distractors: ["We had lunch at the client's office", "We waited outside the client's office", "We worked all day at the client's office"]
+        audio: nagpulong_kami_sa_opisina_ng_kliyente
+        audio_text: Nagpulong kami sa opisina ng kliyente.
+      - type: translate
+        prompt_tl: Ipinakita namin ang bagong produkto sa kanila.
+        answer_en: We showed them the new product.
+        extra_words: [sold, old, tomorrow]
+      - type: fill_blank
+        sentence: "Ako ang ___ sa harap ng grupo nila."
+        translation: "I was the one who presented in front of their group."
+        answer: nagpresenta
+        options: [nagpresenta, nagluto, naglinis]
+      - type: listen
+        audio: maganda_ang_naging_usapan_namin
+        answer_tl: Maganda ang naging usapan namin
+        extra_words: [masama, bukas]
+      - type: choice
+        prompt: "Which thanks the client at the end of a visit?"
+        answer: "Salamat po sa oras ninyo ngayong umaga"
+        distractors: ["Sayang po ang oras namin ngayong umaga", "Huli po kayo sa pulong ngayong umaga", "Hindi po kami handa ngayong umaga"]
+        audio: salamat_po_sa_oras_ninyo_ngayong_umaga
+        audio_text: Salamat po sa oras ninyo ngayong umaga.
+      - type: translate
+        prompt_en: They invited us to dinner.
+        answer_tl: Inimbitahan nila kami sa hapunan.
+        extra_words: [tanghalian, bukas, siya]
+      - type: choice
+        prompt: "'Ipapadala namin ang presyo bukas' means..."
+        answer: We will send the price tomorrow
+        distractors: [We will send the report tomorrow, We will lower the price tomorrow, We will discuss the price tomorrow]
+        audio: ipapadala_namin_ang_presyo_bukas
+        audio_text: Ipapadala namin ang presyo bukas.
+  - id: business-trips-5
+    title: Receipts and expenses
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: resibo, en: receipt }
+          - { tl: pamasahe, en: fare }
+          - { tl: gastos, en: expense }
+          - { tl: kuwenta, en: bill }
+      - type: choice
+        prompt: "'Itinatabi ko ang lahat ng resibo' means..."
+        answer: I keep all the receipts
+        distractors: [I lost all of the receipts, I paid all of the bills, I print all of the receipts]
+        audio: itinatabi_ko_ang_lahat_ng_resibo
+        audio_text: Itinatabi ko ang lahat ng resibo.
+      - type: translate
+        prompt_tl: Sinagot ng opisina ang hotel at pagkain.
+        answer_en: The office paid for the hotel and the food.
+        extra_words: [refused, ticket, tomorrow]
+      - type: fill_blank
+        sentence: "Ipapasa ko ang mga ___ sa accounting pagbalik."
+        translation: "I will hand in the receipts to accounting when I get back."
+        answer: resibo
+        options: [resibo, maleta, kliyente]
+      - type: listen
+        audio: magkano_ang_allowance_mo_sa_isang_araw
+        answer_tl: Magkano ang allowance mo sa isang araw
+        extra_words: [saan, bukas]
+      - type: choice
+        prompt: "Which asks how to get a work expense back?"
+        answer: "Paano ko po mababawi ang gastos ko sa pagkain?"
+        distractors: ["Saan po ako puwedeng kumain tuwing tanghali?", "Puwede po bang dagdagan ang allowance namin?", "Sino po ang nagbayad ng hotel namin kahapon?"]
+        audio: paano_ko_po_mababawi_ang_gastos_ko_sa_pagkain
+        audio_text: Paano ko po mababawi ang gastos ko sa pagkain?
+      - type: translate
+        prompt_en: Keep the receipt for the fare.
+        answer_tl: Itabi mo ang resibo ng pamasahe.
+        extra_words: [bukas, pagkain, itapon]
+      - type: choice
+        prompt: "'Kulang ang allowance ko sa biyahe' means..."
+        answer: My allowance for the trip was not enough
+        distractors: [My allowance for the trip arrived late, My allowance for the trip was more than enough, My allowance for the trip came with the ticket]
+        audio: kulang_ang_allowance_ko_sa_biyahe
+        audio_text: Kulang ang allowance ko sa biyahe.
+  - id: business-trips-6
+    title: Back at the office
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Bumalik ako sa opisina kahapon' means..."
+        answer: I returned to the office yesterday
+        distractors: [I will return to the office tomorrow, I left the office early yesterday, I stayed at the office until late]
+        audio: bumalik_ako_sa_opisina_kahapon
+        audio_text: Bumalik ako sa opisina kahapon.
+      - type: translate
+        prompt_tl: Nag-ulat ako sa boss ko tungkol sa biyahe.
+        answer_en: I reported to my boss about the trip.
+        extra_words: [wrote, client, tomorrow]
+      - type: match
+        pairs:
+          - { tl: ulat, en: report }
+          - { tl: kontrata, en: contract }
+          - { tl: sulit, en: worth it }
+          - { tl: susunod, en: next }
+      - type: fill_blank
+        sentence: "___ ang biyahe kahit nakakapagod."
+        translation: "The trip was worth it even though it was tiring."
+        answer: Sulit
+        options: [Sulit, Mahal, Malapit]
+      - type: listen
+        audio: may_susunod_pang_biyahe_sa_davao
+        answer_tl: May susunod pang biyahe sa Davao
+        extra_words: [wala, bukas]
+      - type: choice
+        prompt: "Which reports a good result to the team?"
+        answer: "Nakuha natin ang kontrata, salamat sa lahat"
+        distractors: ["Hindi natin nakuha ang kontrata ngayon", "Wala pa silang sagot tungkol sa kontrata", "Kanselado na ang pulong tungkol sa kontrata"]
+        audio: nakuha_natin_ang_kontrata_salamat_sa_lahat
+        audio_text: Nakuha natin ang kontrata, salamat sa lahat.
+      - type: translate
+        prompt_en: I will make the report tomorrow.
+        answer_tl: Gagawin ko ang ulat bukas.
+        extra_words: [kahapon, siya, ngayon]
+      - type: translate
+        prompt_tl: Pagod ako pero marami akong natutunan.
+        answer_en: I am tired but I learned a lot.
+        extra_words: [rested, forgot, tomorrow]

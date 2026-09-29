@@ -1,0 +1,408 @@
+# Generated from 074-phone-basics.yaml. Review pass 4 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: phone-basics-review-04
+title: On the phone - Review 4
+section: foundations
+description: "Review on the phone. Recommended interval: one week later."
+tip: Answer from memory before using choices or hints. This mixed retrieval pass changes the exercise order
+  between reviews.
+lessons:
+  - id: phone-basics-4-review-04
+    title: Leaving a message - Mixed retrieval
+    xp: 10
+    exercises:
+      - audio: tatawag_ulit_ako_mamaya
+        type: listen
+        answer_tl: Tatawag ulit ako mamaya
+        extra_words:
+          - bukas
+          - text
+      - type: choice
+        prompt: "'Daw' in 'Tumawag daw ako' marks..."
+        answer: Reported speech, something to relay
+        distractors:
+          - A question
+          - A polite request
+          - A future action
+      - type: fill_blank
+        sentence: ___ na lang po sa kanya na nag-text ako.
+        translation: Please just tell him that I texted.
+        answer: Pakisabi
+        options:
+          - Pakisabi
+          - Pakiabot
+          - Pakiulit
+          - Pakihintay
+      - type: translate
+        prompt_tl: Pakisabi po na si Mario ang tumawag.
+        answer_en: Please tell him that Mario called.
+        extra_words:
+          - texted
+          - later
+          - back
+      - type: translate
+        prompt_en: I will call again later.
+        answer_tl: Tatawag ulit ako mamaya.
+        extra_words:
+          - bukas
+          - text
+          - siya
+      - audio: pakisabi_na_lang_po_na_tumawag_ako
+        audio_text: Pakisabi na lang po na tumawag ako.
+        type: choice
+        prompt: "'Pakisabi na lang po na tumawag ako' means..."
+        answer: Please just tell him that I called
+        distractors:
+          - Please call me back now
+          - Please give me his number
+          - Please say he is not here
+      - type: match
+        pairs:
+          - tl: Pakisabi na lang po.
+            en: Please just tell him.
+          - tl: Tumawag daw ako.
+            en: Say that I called.
+          - tl: Tatawag ulit ako.
+            en: I will call again.
+          - tl: Salamat po sa pagsagot.
+            en: Thank you for answering.
+      - type: choice
+        prompt: Ending a call politely, you say...
+        answer: Salamat po, paalam
+        distractors:
+          - Wala po akong sasabihin
+          - Sino po sila
+          - Tawag po ulit kayo
+  - id: phone-basics-5-review-04
+    title: Bad connection - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Tatawag na lang ako ulit mamaya' means..."
+        answer: I will just call again later
+        distractors:
+          - I will text instead
+          - I will wait for your call
+          - I will come over instead
+      - audio: hindi_ko_po_kayo_marinig
+        type: listen
+        answer_tl: Hindi ko po kayo marinig
+        extra_words:
+          - mahina
+          - signal
+      - audio: pakiulit_po_ulit
+        audio_text: Pakiulit po.
+        type: choice
+        prompt: Which asks the caller to repeat?
+        answer: Pakiulit po
+        distractors:
+          - Pakibilis po
+          - Pakihinto po
+          - Pakisara po
+      - type: fill_blank
+        sentence: ___ po ang tawag natin kanina.
+        translation: Our call got cut off earlier.
+        answer: Naputol
+        options:
+          - Naputol
+          - Natapos
+          - Nawala
+          - Nagsimula
+      - type: translate
+        prompt_en: I cannot hear you.
+        answer_tl: Hindi ko po kayo marinig.
+        extra_words:
+          - makita
+          - mabuti
+          - tawag
+      - type: translate
+        prompt_tl: Mahina po ang signal dito.
+        answer_en: The signal is weak here.
+        extra_words:
+          - strong
+          - there
+          - phone
+      - audio: putol_putol_po_ang_boses_ninyo
+        audio_text: Putol-putol po ang boses ninyo.
+        type: choice
+        prompt: "'Putol-putol po ang boses ninyo' means..."
+        answer: Your voice is breaking up
+        distractors:
+          - You are speaking too fast
+          - Your voice is too loud
+          - I cannot understand your accent
+      - type: match
+        pairs:
+          - tl: putol-putol
+            en: breaking up
+          - tl: mahina ang signal
+            en: weak signal
+          - tl: naputol
+            en: got cut off
+          - tl: hindi ko marinig
+            en: I cannot hear
+  - id: phone-basics-6-review-04
+    title: A whole call - Mixed retrieval
+    xp: 10
+    exercises:
+      - audio: nandiyan_po_ba_si_ginang_cruz
+        audio_text: Nandiyan po ba si Ginang Cruz?
+        type: choice
+        prompt: You call an office. The first thing you say after 'Hello po' is...
+        answer: Nandiyan po ba si Ginang Cruz?
+        distractors:
+          - Magkano po ang tawag?
+          - Sino po ako?
+          - Wala po akong load
+      - type: translate
+        prompt_en: My phone has no credit.
+        answer_tl: Walang load ang cellphone ko.
+        extra_words:
+          - signal
+          - bukas
+          - tawag
+      - audio: pwede_po_ba_akong_mag_iwan_ng_mensahe
+        type: listen
+        answer_tl: Pwede po ba akong mag-iwan ng mensahe
+        extra_words:
+          - tawag
+          - bukas
+      - type: choice
+        prompt: Which line closes a call warmly?
+        answer: Salamat po, ingat kayo
+        distractors:
+          - Wala po akong oras
+          - Bakit po kayo tumawag
+          - Sarado na po kami
+      - type: fill_blank
+        sentence: ___ po ba akong mag-iwan ng mensahe?
+        translation: May I leave a message?
+        answer: Pwede
+        options:
+          - Pwede
+          - Bakit
+          - Sino
+          - Kailan
+      - type: translate
+        prompt_tl: Salamat po, tatawag na lang ako bukas.
+        answer_en: Thank you, I will just call tomorrow.
+        extra_words:
+          - today
+          - message
+          - office
+      - type: translate
+        prompt_en: Please tell her that I called.
+        answer_tl: Pakisabi po sa kanya na tumawag ako.
+        extra_words:
+          - bukas
+          - text
+          - salamat
+      - type: match
+        pairs:
+          - tl: Hello po?
+            en: Hello?
+          - tl: Sandali po at tatawagin ko siya.
+            en: One moment and I will get her.
+          - tl: Wala po siya ngayon.
+            en: She is not in right now.
+          - tl: Pakisabi po na tumawag ako.
+            en: Please tell her I called.
+  - id: phone-basics-1-review-04
+    title: Phone words - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Tumawag ka sa akin mamaya.
+        answer_en: Call me later.
+        extra_words:
+          - text
+          - tomorrow
+          - him
+      - audio: nag_text_ako_sa_kanya
+        audio_text: Nag-text ako sa kanya.
+        type: choice
+        prompt: "'Nag-text ako sa kanya' means..."
+        answer: I texted him
+        distractors:
+          - I called him
+          - He texted me
+          - I will text him
+      - audio: tumawag
+        audio_text: Tumawag.
+        type: choice
+        prompt: "'Tumawag' means..."
+        answer: To call
+        distractors:
+          - To text
+          - To hang up
+          - To ring
+      - type: match
+        pairs:
+          - tl: cellphone
+            en: mobile phone
+          - tl: tumawag
+            en: to call
+          - tl: mag-text
+            en: to text
+          - tl: sagutin
+            en: to answer
+      - type: translate
+        prompt_en: I will text you later.
+        answer_tl: Ita-text kita mamaya.
+        extra_words:
+          - bukas
+          - tawag
+          - load
+      - type: choice
+        prompt: "'Walang signal' means..."
+        answer: There is no signal
+        distractors:
+          - There is no credit
+          - The phone is off
+          - The line is busy
+      - audio: tawagan_mo_ako_mamaya
+        type: listen
+        answer_tl: Tawagan mo ako mamaya
+        extra_words:
+          - bukas
+          - text
+      - type: fill_blank
+        sentence: Wala akong ___ sa cellphone.
+        translation: I have no credit on my phone.
+        answer: load
+        options:
+          - load
+          - signal
+          - tawag
+  - id: phone-basics-2-review-04
+    title: Answering - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ po sila?
+        translation: Who is calling?
+        answer: Sino
+        options:
+          - Sino
+          - Saan
+          - Kailan
+          - Bakit
+      - type: translate
+        prompt_tl: Sandali lang po, tatawagin ko siya.
+        answer_en: One moment please, I will call him.
+        extra_words:
+          - later
+          - text
+          - busy
+      - type: translate
+        prompt_en: This is Ana speaking.
+        answer_tl: Si Ana po ito.
+        extra_words:
+          - siya
+          - tawag
+          - sandali
+      - audio: sino_po_sila
+        audio_text: Sino po sila?
+        type: choice
+        prompt: "'Sino po sila?' on the phone asks..."
+        answer: Who is this?
+        distractors:
+          - Who are they?
+          - How many are you?
+          - Where are you?
+      - type: match
+        pairs:
+          - tl: Hello po?
+            en: Hello?
+          - tl: Sino po sila?
+            en: Who is calling?
+          - tl: Sandali lang po.
+            en: One moment please.
+          - tl: Ako po ito.
+            en: This is me.
+      - type: choice
+        prompt: A caller asks for you by name. You answer...
+        answer: Ako po ito
+        distractors:
+          - Wala po siya
+          - Sandali po sila
+          - Sino po ako
+      - audio: hello_po_sino_po_sila
+        type: listen
+        answer_tl: Hello po, sino po sila
+        extra_words:
+          - salamat
+          - sandali
+      - type: choice
+        prompt: Why does 'Sino po sila?' use 'sila' for one person?
+        answer: It is a respectful plural
+        distractors:
+          - It assumes many callers
+          - It is a typing error
+          - It marks the past tense
+  - id: phone-basics-3-review-04
+    title: Asking for someone - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Nasa labas po siya' means..."
+        answer: He stepped out
+        distractors:
+          - He is asleep
+          - He is on another call
+          - He does not want to talk
+      - type: fill_blank
+        sentence: ___ po ba si Ate Nena?
+        translation: Is Ate Nena there?
+        answer: Nandiyan
+        options:
+          - Nandiyan
+          - Nandito
+          - Wala
+          - Sino
+      - type: translate
+        prompt_tl: Anong oras po siya babalik?
+        answer_en: What time will he be back?
+        extra_words:
+          - leave
+          - tomorrow
+          - call
+      - type: translate
+        prompt_en: He is not here right now.
+        answer_tl: Wala po siya ngayon.
+        extra_words:
+          - nandito
+          - bukas
+          - tawag
+      - audio: nandiyan_po_ba_si_mang_ben
+        audio_text: Nandiyan po ba si Mang Ben?
+        type: choice
+        prompt: "'Nandiyan po ba si Mang Ben?' asks..."
+        answer: Is Mang Ben there?
+        distractors:
+          - Who is Mang Ben?
+          - Where does Mang Ben live?
+          - Is Mang Ben busy?
+      - type: match
+        pairs:
+          - tl: Nandiyan po ba si...?
+            en: Is ... there?
+          - tl: Wala po siya.
+            en: He is not here.
+          - tl: Nasa labas po siya.
+            en: He stepped out.
+          - tl: Anong oras siya babalik?
+            en: What time will he be back?
+      - type: choice
+        prompt: Which is the polite way to ask someone to wait?
+        answer: Sandali lang po
+        distractors:
+          - Teka nga
+          - Hintay ka
+          - Bilis po
+      - audio: wala_po_siya_ngayon
+        type: listen
+        answer_tl: Wala po siya ngayon
+        extra_words:
+          - nandito
+          - bukas

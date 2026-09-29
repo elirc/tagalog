@@ -1,0 +1,421 @@
+# Generated from 015-yes-no-basics.yaml. Review pass 8 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: yes-no-basics-review-08
+title: Yes, no and maybe - Review 8
+section: foundations
+description: "Review yes, no and maybe. Recommended interval: three months later."
+tip: Answer from memory before using choices or hints. This long-term retention pass changes the exercise
+  order between reviews.
+lessons:
+  - id: yes-no-basics-2-review-08
+    title: Hindi or wala - Long-term retention
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: Which word negates having something?
+        answer: wala
+        distractors:
+          - hindi
+          - ayaw
+          - baka
+      - type: translate
+        prompt_tl: Meron, pero konti lang.
+        answer_en: Yes, but only a little.
+        accept:
+          - We have some but only a little
+        extra_words:
+          - none
+          - money
+          - much
+      - type: translate
+        prompt_en: I don't have a car.
+        answer_tl: Wala akong kotse.
+        extra_words:
+          - may
+          - pera
+          - hindi
+      - audio: wala_po
+        audio_text: Wala po.
+        type: choice
+        prompt: You ask 'May tubig ba kayo?' and hear 'Wala po.' That means...
+        answer: They don't have any
+        distractors:
+          - They have some
+          - They are not open yet
+          - They don't want to sell
+      - audio: wala_akong_pera
+        type: listen
+        answer_tl: Wala akong pera
+        extra_words:
+          - may
+          - libro
+      - type: fill_blank
+        sentence: ___ akong kapatid.
+        translation: I have no siblings.
+        answer: Wala
+        options:
+          - Wala
+          - Hindi
+          - Ayaw
+      - type: translate
+        prompt_tl: Wala akong pera.
+        answer_en: I have no money.
+        accept:
+          - I don't have money
+        extra_words:
+          - book
+          - water
+          - tired
+      - type: match
+        pairs:
+          - tl: wala
+            en: none
+          - tl: may
+            en: there is
+          - tl: meron
+            en: there is (standalone)
+          - tl: pera
+            en: money
+  - id: yes-no-basics-3-review-08
+    title: Maybe and not yet - Long-term retention
+    xp: 10
+    exercises:
+      - audio: baka_umulan_mamaya
+        audio_text: Baka umulan mamaya.
+        type: choice
+        prompt: "'Baka umulan mamaya' means..."
+        answer: It might rain later
+        distractors:
+          - It is raining now
+          - It rained yesterday
+          - It will not rain
+      - type: match
+        pairs:
+          - tl: siguro
+            en: maybe
+          - tl: baka
+            en: might
+          - tl: hindi pa
+            en: not yet
+          - tl: oo nga
+            en: that's right
+      - type: translate
+        prompt_tl: Oo nga, tama ka.
+        answer_en: That's right, you are correct.
+        accept:
+          - Yes that's right you're right
+        extra_words:
+          - wrong
+          - maybe
+          - no
+      - type: translate
+        prompt_en: Maybe I will go.
+        answer_tl: Baka pumunta ako.
+        extra_words:
+          - hindi
+          - siguro
+          - bukas
+      - audio: hindi_pa
+        audio_text: Hindi pa.
+        type: choice
+        prompt: Which answer means 'not yet'?
+        answer: Hindi pa
+        distractors:
+          - Hindi na
+          - Oo nga
+          - Wala na
+      - audio: hindi_pa_po
+        type: listen
+        answer_tl: Hindi pa po
+        extra_words:
+          - siguro
+          - opo
+      - type: fill_blank
+        sentence: ___ pa ako kumakain.
+        translation: I haven't eaten yet.
+        answer: Hindi
+        options:
+          - Hindi
+          - Wala
+          - Ayaw
+      - type: translate
+        prompt_tl: Siguro bukas.
+        answer_en: Maybe tomorrow.
+        extra_words:
+          - today
+          - yesterday
+          - never
+  - id: yes-no-basics-4-review-08
+    title: Want and don't want - Long-term retention
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Gusto mo ba ng kape?
+        answer_en: Do you want coffee?
+        extra_words:
+          - milk
+          - have
+          - drink
+      - audio: ayaw_ko_ng_maanghang
+        audio_text: Ayaw ko ng maanghang.
+        type: choice
+        prompt: "'Ayaw ko ng maanghang' means..."
+        answer: I don't like spicy food
+        distractors:
+          - I like spicy food
+          - I can't eat now
+          - I am not hungry
+      - type: match
+        pairs:
+          - tl: gusto
+            en: want
+          - tl: ayaw
+            en: don't want
+          - tl: pwede
+            en: can
+          - tl: bawal
+            en: not allowed
+      - type: translate
+        prompt_tl: Pwede ba akong umupo dito?
+        answer_en: May I sit here?
+        extra_words:
+          - stand
+          - there
+          - eat
+      - type: translate
+        prompt_en: I don't want to go.
+        answer_tl: Ayaw kong pumunta.
+        extra_words:
+          - gusto
+          - bahay
+          - siya
+      - audio: bawal_pumasok
+        audio_text: Bawal pumasok.
+        type: choice
+        prompt: A sign says 'Bawal pumasok.' It means...
+        answer: No entry
+        distractors:
+          - Please come in
+          - Open now
+          - Exit here
+      - audio: ayaw_ko_po
+        type: listen
+        answer_tl: Ayaw ko po
+        extra_words:
+          - gusto
+          - salamat
+      - type: fill_blank
+        sentence: ___ ko po ng tubig.
+        translation: I want water.
+        answer: Gusto
+        options:
+          - Gusto
+          - Ayaw
+          - Wala
+  - id: yes-no-basics-5-review-08
+    title: Answering questions - Long-term retention
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ ka, hindi doon ang bahay nila.
+        translation: You are wrong, their house is not there.
+        answer: Mali
+        options:
+          - Mali
+          - Tama
+          - Pagod
+      - type: translate
+        prompt_tl: Sigurado ka ba?
+        answer_en: Are you sure?
+        extra_words:
+          - tired
+          - hungry
+          - ready
+      - audio: hindi_ko_alam
+        audio_text: Hindi ko alam.
+        type: choice
+        prompt: "'Hindi ko alam' means..."
+        answer: I don't know
+        distractors:
+          - I don't want
+          - I am not sure yet
+          - I don't have it
+      - type: match
+        pairs:
+          - tl: tama
+            en: correct
+          - tl: mali
+            en: wrong
+          - tl: sigurado
+            en: sure
+          - tl: ewan ko
+            en: I don't know
+      - type: translate
+        prompt_tl: Ewan ko, tanungin natin siya.
+        answer_en: I don't know, let's ask him.
+        accept:
+          - I have no idea let's ask him
+        extra_words:
+          - her
+          - sure
+          - wrong
+      - type: translate
+        prompt_en: I am not sure.
+        answer_tl: Hindi ako sigurado.
+        extra_words:
+          - tama
+          - alam
+          - pagod
+      - audio: tama_ka
+        audio_text: Tama ka.
+        type: choice
+        prompt: Which reply agrees with what was said?
+        answer: Tama ka
+        distractors:
+          - Mali ka
+          - Ewan ko
+          - Hindi pa
+      - audio: hindi_ko_alam
+        type: listen
+        answer_tl: Hindi ko alam
+        extra_words:
+          - sigurado
+          - tama
+  - id: yes-no-basics-6-review-08
+    title: Saying no kindly - Long-term retention
+    xp: 10
+    exercises:
+      - audio: sa_susunod_na_lang_po
+        type: listen
+        answer_tl: Sa susunod na lang po
+        extra_words:
+          - salamat
+          - bukas
+      - type: fill_blank
+        sentence: Pasensya na, ___ ako pwede bukas.
+        translation: Sorry, I can't tomorrow.
+        answer: hindi
+        options:
+          - hindi
+          - wala
+          - ayaw
+      - type: translate
+        prompt_tl: Sa susunod na lang po.
+        answer_en: Next time instead.
+        accept:
+          - Maybe next time
+        extra_words:
+          - today
+          - sorry
+          - thanks
+      - type: match
+        pairs:
+          - tl: sa susunod na lang
+            en: next time instead
+          - tl: baka sa ibang araw
+            en: maybe another day
+          - tl: pasensya na
+            en: sorry
+          - tl: sige
+            en: okay
+      - audio: salamat_po_busog_na_ako
+        audio_text: Salamat po, busog na ako.
+        type: choice
+        prompt: Someone offers you more rice but you are full. You say...
+        answer: Salamat po, busog na ako
+        distractors:
+          - Ayaw ko nito
+          - Hindi masarap po
+          - Wala po akong pera
+      - type: translate
+        prompt_tl: Sige, sa susunod ulit.
+        answer_en: Okay, again next time.
+        accept:
+          - Sure. Next time again
+        extra_words:
+          - never
+          - sorry
+          - maybe
+      - audio: salamat_sa_paanyaya
+        audio_text: Salamat sa paanyaya, pero may lakad na ako.
+        type: choice
+        prompt: Which is the gentlest way to decline an invitation?
+        answer: Salamat sa paanyaya, pero may lakad na ako
+        distractors:
+          - Ayaw ko
+          - Hindi ako pupunta
+          - Wala akong oras sa iyo
+      - type: translate
+        prompt_en: Maybe another day.
+        answer_tl: Baka sa ibang araw.
+        extra_words:
+          - siguro
+          - bukas
+          - hindi
+  - id: yes-no-basics-1-review-08
+    title: Oo and hindi - Long-term retention
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Hindi po ako Amerikano.
+        answer_en: I am not American.
+        extra_words:
+          - Filipino
+          - yes
+          - tired
+      - type: translate
+        prompt_en: Are you tired?
+        answer_tl: Pagod ka ba?
+        extra_words:
+          - gutom
+          - hindi
+          - siya
+      - audio: hindi_ako_pagod
+        audio_text: Hindi ako pagod.
+        type: choice
+        prompt: "'Hindi ako pagod' means..."
+        answer: I am not tired
+        distractors:
+          - I am tired
+          - I am not hungry
+          - I don't want to
+      - audio: hindi_po
+        type: listen
+        answer_tl: Hindi po
+        extra_words:
+          - opo
+          - siguro
+      - type: fill_blank
+        sentence: Gutom ka ___?
+        translation: Are you hungry?
+        answer: ba
+        options:
+          - ba
+          - na
+          - po
+      - type: translate
+        prompt_tl: Oo, gutom ako.
+        answer_en: Yes, I am hungry.
+        extra_words:
+          - thirsty
+          - no
+          - tired
+      - audio: opo
+        audio_text: Opo.
+        type: choice
+        prompt: A grandmother asks if you have eaten. You answer...
+        answer: Opo
+        distractors:
+          - Oo
+          - Hindi ba
+          - Siguro nga
+      - type: match
+        pairs:
+          - tl: oo
+            en: yes
+          - tl: hindi
+            en: no
+          - tl: opo
+            en: yes (polite)
+          - tl: ba
+            en: question particle

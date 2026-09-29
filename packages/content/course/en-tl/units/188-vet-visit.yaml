@@ -1,0 +1,281 @@
+id: vet-visit
+title: At the vet
+section: everyday
+description: Take a pet to the vet, describe its symptoms, follow the instructions, and keep its shots on schedule.
+tip: >-
+  "Beterinaryo" is the vet, though in Metro Manila many people simply say "vet".
+  Use the pa- forms when someone else does something to your pet:
+  "Magpapabakuna ako ng aso." = I will have my dog vaccinated. "Purga" is the
+  deworming dose, and "kapon" is neutering. Describe the animal with "siya",
+  the same pronoun used for people.
+lessons:
+  - id: vet-visit-1
+    title: At the clinic
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: beterinaryo, en: veterinarian }
+          - { tl: klinika, en: clinic }
+          - { tl: alaga, en: pet }
+          - { tl: sakit, en: illness }
+      - type: choice
+        prompt: "'Dadalhin ko ang aso sa beterinaryo' means..."
+        answer: I will take the dog to the vet
+        distractors:
+          - "I will take the dog to the park"
+          - "I will buy the dog food later"
+          - "I will wash the dog this afternoon"
+        audio: dadalhin_ko_ang_aso_sa_beterinaryo
+        audio_text: Dadalhin ko ang aso sa beterinaryo.
+      - type: translate
+        prompt_en: My cat is sick.
+        answer_tl: May sakit ang pusa ko.
+        extra_words: [aso, malusog, bukas]
+      - type: fill_blank
+        sentence: "Bukas ang ___ ng hayop mula alas otso."
+        translation: "The animal clinic is open from eight."
+        answer: klinika
+        options: [klinika, palengke, paaralan]
+      - type: translate
+        prompt_tl: Ilang taon na po ang alaga ninyo?
+        answer_en: How old is your pet?
+        extra_words: [name, big, sick]
+      - type: listen
+        audio: may_sakit_ang_pusa_ko
+        answer_tl: May sakit ang pusa ko
+        extra_words: [aso, malusog]
+      - type: choice
+        prompt: "Which asks what time the vet is in?"
+        answer: Anong oras po dumarating ang vet?
+        distractors:
+          - "Magkano po ang bayad sa vet?"
+          - "Nasaan po ang klinika ng vet?"
+          - "Sino po ang vet ngayon?"
+      - type: translate
+        prompt_en: We have an appointment at three.
+        answer_tl: May appointment po kami nang alas tres.
+        extra_words: [bukas, wala, hapon]
+  - id: vet-visit-2
+    title: What is wrong
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: hindi kumakain, en: not eating }
+          - { tl: nagsusuka, en: vomiting }
+          - { tl: mahina, en: weak }
+          - { tl: lagnat, en: fever }
+      - type: choice
+        prompt: "'Hindi kumakain ang aso ko' means..."
+        answer: My dog is not eating
+        distractors: [My dog is not sleeping, My dog is not drinking, My dog is not barking]
+        audio: hindi_kumakain_ang_aso_ko
+        audio_text: Hindi kumakain ang aso ko.
+      - type: translate
+        prompt_en: He vomited twice last night.
+        answer_tl: Dalawang beses siyang nagsuka kagabi.
+        extra_words: [isang, bukas, kumain]
+      - type: fill_blank
+        sentence: "___ siya mula noong Lunes."
+        translation: "He has been weak since Monday."
+        answer: Mahina
+        options: [Mahina, Masaya, Malakas]
+      - type: translate
+        prompt_tl: Tatlong araw na siyang hindi kumakain.
+        answer_en: He has not been eating for three days.
+        extra_words: [drinking, two, tomorrow]
+      - type: listen
+        audio: hindi_kumakain_ang_aso_ko
+        answer_tl: Hindi kumakain ang aso ko
+        extra_words: [pusa, kahapon]
+      - type: choice
+        prompt: "Which one describes a limp?"
+        answer: Pilay ang kanang paa niya
+        distractors:
+          - "Basa ang kanang paa niya"
+          - "Malinis ang kanang paa niya"
+          - "Maliit ang kanang paa niya"
+      - type: translate
+        prompt_en: The kitten has a fever.
+        answer_tl: May lagnat ang kuting.
+        extra_words: [tuta, wala, bukas]
+  - id: vet-visit-3
+    title: Shots and schedule
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: bakuna, en: vaccine }
+          - { tl: purga, en: deworming dose }
+          - { tl: iskedyul, en: schedule }
+          - { tl: taon-taon, en: every year }
+      - type: choice
+        prompt: "'Magpapabakuna ako ng aso' means..."
+        answer: I will have my dog vaccinated
+        distractors:
+          - "I will have my dog bathed"
+          - "I will have my dog groomed"
+          - "I will have my dog checked"
+        audio: magpapabakuna_ako_ng_aso
+        audio_text: Magpapabakuna ako ng aso.
+      - type: translate
+        prompt_en: When is the next shot?
+        answer_tl: Kailan po ang susunod na bakuna?
+        extra_words: [magkano, purga, kahapon]
+      - type: fill_blank
+        sentence: "Taon-taon po ang ___ kontra rabis."
+        translation: "The anti rabies shot is given every year."
+        answer: bakuna
+        options: [bakuna, gamot, purga]
+      - type: translate
+        prompt_tl: Nabakunahan na po siya noong Mayo.
+        answer_en: He was already vaccinated in May.
+        extra_words: [June, not, tomorrow]
+      - type: listen
+        audio: kailan_po_ang_susunod_na_bakuna
+        answer_tl: Kailan po ang susunod na bakuna
+        extra_words: [purga, gamot]
+      - type: choice
+        prompt: "Which asks about deworming?"
+        answer: Kailan po ang purga ng tuta?
+        distractors:
+          - "Kailan po ang paliligo ng tuta?"
+          - "Kailan po ang bakuna ng tuta?"
+          - "Kailan po ang gupit ng tuta?"
+      - type: translate
+        prompt_en: Please write the date on the paper.
+        answer_tl: Pakisulat po ang petsa sa papel.
+        extra_words: [bukas, gamot, oras]
+  - id: vet-visit-4
+    title: The check-up
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: timbang, en: weight }
+          - { tl: suriin, en: to examine }
+          - { tl: gamot, en: medicine }
+          - { tl: araw-araw, en: every day }
+      - type: choice
+        prompt: "The vet says 'Susuriin ko muna siya.' That means..."
+        answer: I will examine him first
+        distractors: [I will vaccinate him first, I will weigh him first, I will feed him first]
+        audio: susuriin_ko_muna_siya
+        audio_text: Susuriin ko muna siya.
+      - type: translate
+        prompt_tl: Labindalawang kilo po ang timbang niya.
+        answer_en: He weighs twelve kilos.
+        extra_words: [ten, small, tall]
+      - type: fill_blank
+        sentence: "Painumin mo siya ng ___ dalawang beses sa isang araw."
+        translation: "Give him the medicine twice a day."
+        answer: gamot
+        options: [gamot, tubig, gatas]
+      - type: translate
+        prompt_en: Give the medicine every morning.
+        answer_tl: Ibigay mo ang gamot tuwing umaga.
+        extra_words: [gabi, tubig, bukas]
+      - type: listen
+        audio: labindalawang_kilo_po_ang_timbang_niya
+        answer_tl: Labindalawang kilo po ang timbang niya
+        extra_words: [gamot, bakuna]
+      - type: choice
+        prompt: "The vet wants you back in a week. Which is it?"
+        answer: Balik po kayo sa isang linggo
+        distractors:
+          - "Balik po kayo sa isang taon"
+          - "Balik po kayo bukas ng umaga"
+          - "Balik po kayo mamayang hapon"
+      - type: translate
+        prompt_en: Do not bathe him for now.
+        answer_tl: Huwag mo muna siyang paliguan.
+        extra_words: [pakainin, bukas, tubig]
+  - id: vet-visit-5
+    title: Ticks and fleas
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: garapata, en: tick }
+          - { tl: pulgas, en: flea }
+          - { tl: kinakamot, en: is scratching it }
+          - { tl: balahibo, en: fur }
+      - type: choice
+        prompt: "'Kinakamot niya ang tainga niya' means..."
+        answer: He is scratching his ear
+        distractors: [He is wagging his tail, He is licking his paw, He is shaking his head]
+        audio: kinakamot_niya_ang_tainga_niya
+        audio_text: Kinakamot niya ang tainga niya.
+      - type: translate
+        prompt_en: The dog has a lot of ticks.
+        answer_tl: Maraming garapata ang aso.
+        extra_words: [pulgas, wala, malinis]
+      - type: fill_blank
+        sentence: "Nalalagas ang ___ ng pusa namin."
+        translation: "Our cat's fur is falling out."
+        answer: balahibo
+        options: [balahibo, ngipin, pagkain]
+      - type: translate
+        prompt_tl: May gamot po ba kontra pulgas?
+        answer_en: Is there medicine against fleas?
+        extra_words: [ticks, expensive, none]
+      - type: listen
+        audio: maraming_garapata_ang_aso
+        answer_tl: Maraming garapata ang aso
+        extra_words: [pusa, wala]
+      - type: choice
+        prompt: "Which one helps keep ticks out of the house?"
+        answer: Linisin ang tulugan ng aso
+        distractors:
+          - "Dagdagan ang pagkain ng aso"
+          - "Ilabas ang aso tuwing gabi"
+          - "Bilhan ng laruan ang aso"
+      - type: translate
+        prompt_en: We bathe him every two weeks.
+        answer_tl: Pinapaliguan namin siya kada dalawang linggo.
+        extra_words: [araw, hindi, bukas]
+  - id: vet-visit-6
+    title: Paying and coming back
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "At the counter, which asks for the total?"
+        answer: Magkano po lahat?
+        distractors: ["Kailan po ulit?", "Nasaan po siya?", "Sino po kayo?"]
+        audio: magkano_po_lahat
+        audio_text: Magkano po lahat?
+      - type: match
+        pairs:
+          - { tl: konsulta, en: consultation }
+          - { tl: resibo, en: receipt }
+          - { tl: kapon, en: neutering }
+          - { tl: susunod na bisita, en: next visit }
+      - type: translate
+        prompt_en: How much is the consultation?
+        answer_tl: Magkano po ang konsulta?
+        extra_words: [bakuna, gamot, bukas]
+      - type: fill_blank
+        sentence: "Ipapakapon namin ang pusa sa susunod na ___."
+        translation: "We will have the cat neutered next month."
+        answer: buwan
+        options: [buwan, linggo, taon]
+      - type: translate
+        prompt_tl: Mahal po ba ang gamot na ito?
+        answer_en: Is this medicine expensive?
+        extra_words: [cheap, new, small]
+      - type: listen
+        audio: magkano_po_ang_konsulta
+        answer_tl: Magkano po ang konsulta
+        extra_words: [bakuna, resibo]
+      - type: choice
+        prompt: "The pet is better now. Which says so?"
+        answer: Mas malakas na siya ngayon
+        distractors:
+          - "Mas mahina na siya ngayon"
+          - "Mas mataba na siya kahapon"
+          - "Mas maliit na siya ngayon"
+      - type: translate
+        prompt_en: Thank you, he is eating again.
+        answer_tl: Salamat po, kumakain na siya ulit.
+        extra_words: [hindi, bukas, gamot]

@@ -1,0 +1,453 @@
+# Generated from 604-agreeing-disagreeing.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: agreeing-disagreeing-review-02
+title: Agreeing and disagreeing - Review 2
+section: fluency
+description: "Review agreeing and disagreeing. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: agreeing-disagreeing-2-review-02
+    title: Pero at kaso - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I like the idea, except we don't have the budget for it this year.
+        answer_tl: Gusto ko ang ideya, kaso wala tayong budget para diyan ngayong taon.
+        extra_words:
+          - ayaw
+          - meron
+          - bukas
+      - type: match
+        pairs:
+          - tl: pero
+            en: but
+          - tl: kaso
+            en: except / the snag is
+          - tl: kahit na
+            en: even though
+          - tl: sa kabilang banda
+            en: on the other hand
+      - audio: kaso_wala_tayong_oras
+        audio_text: Kaso wala tayong oras.
+        type: choice
+        prompt: What does 'kaso' add that 'pero' does not?
+        answer: a sense that the objection is an inconvenient snag
+        distractors:
+          - a sense that the speaker is angry
+          - a formal, written-Tagalog tone
+          - a question at the end of the sentence
+      - audio: sa_kabilang_banda_marami_rin_namang_nakinabang
+        type: fill_blank
+        sentence: Sa kabilang ___, marami rin namang nakinabang sa lumang sistema.
+        translation: On the other hand, plenty of people did benefit from the old system.
+        answer: banda
+        options:
+          - banda
+          - oras
+          - tabi
+      - audio: gusto_ko_ang_ideya_kaso_wala_tayong_budget
+        type: listen
+        answer_tl: Gusto ko ang ideya, kaso wala tayong budget
+        accept:
+          - Gusto ko ang ideya kaso wala tayong budget
+        extra_words:
+          - pero
+          - taon
+      - audio: naiintindihan_kita_kaso_iba_ang_naranasan_namin
+        audio_text: Naiintindihan kita, kaso iba ang naranasan namin doon.
+        type: choice
+        prompt: Which sentence disagrees without sounding combative?
+        answer: Naiintindihan kita, kaso iba ang naranasan namin doon.
+        distractors:
+          - Mali ka na naman.
+          - Hindi mo talaga alam ang sinasabi mo.
+          - Tapusin na natin, ako ang tama.
+      - type: fill_blank
+        sentence: Kahit ___ tama ka, mahirap pa rin itong ipaliwanag sa kanila.
+        translation: Even though you're right, this is still hard to explain to them.
+        answer: na
+        options:
+          - na
+          - ba
+          - pa
+      - audio: sa_kabilang_banda_baka_mas_makatipid_tayo
+        type: translate
+        prompt_tl: Sa kabilang banda, baka mas makatipid tayo kung sabay-sabay nating bibilhin.
+        answer_en: On the other hand, we might save more if we buy them all at once.
+        accept:
+          - Then again, we might save more if we buy everything together
+        extra_words:
+          - separately
+          - slower
+          - angry
+  - id: agreeing-disagreeing-3-review-02
+    title: Sang-ayon ako sa bahagi - Guided recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Hanggang ___ lang ako — hindi ko na kayang ipangako ang iba.
+        translation: That's as far as I'd go — I can't promise the rest.
+        answer: doon
+        options:
+          - doon
+          - dito
+          - saan
+      - audio: hindi_naman_siguro_ganoon_kasimple_kasi_maraming_apektado
+        audio_text: Hindi naman siguro ganoon kasimple, kasi maraming apektado.
+        hint: '"naman siguro" together take almost all the sting out.'
+        type: choice
+        prompt: Someone oversimplifies a problem. Which reply pushes back gently?
+        answer: Hindi naman siguro ganoon kasimple, kasi maraming apektado.
+        distractors:
+          - Ang bobo naman ng sinabi mo.
+          - Tama ka, simple lang talaga.
+          - Wala akong pakialam diyan.
+      - audio: sang_ayon_ako_sa_bahagi_ng_sinabi_mo
+        type: translate
+        prompt_tl: Sang-ayon ako sa bahagi ng sinabi mo, pero hanggang doon lang ako.
+        answer_en: I agree with part of what you said, but that's as far as I'd go.
+        accept:
+          - I agree with some of what you said, but that's as far as I'll go
+        extra_words:
+          - everything
+          - never
+          - cheaper
+      - type: match
+        pairs:
+          - tl: sang-ayon ako sa bahagi
+            en: I agree in part
+          - tl: hanggang doon lang ako
+            en: that's as far as I'd go
+          - tl: nasa iyo iyan
+            en: that's up to you
+          - tl: hindi ganoon kasimple
+            en: it isn't that simple
+      - audio: sang_ayon_ako_sa_bahagi_ng_plano
+        type: fill_blank
+        sentence: Sang-ayon ako sa ___ ng plano, hindi sa buong plano.
+        translation: I agree with part of the plan, not the whole plan.
+        answer: bahagi
+        options:
+          - bahagi
+          - dulo
+          - umpisa
+      - audio: nasa_iyo_iyan
+        audio_text: Nasa iyo iyan.
+        type: choice
+        prompt: "'Nasa iyo iyan' in the middle of a debate means..."
+        answer: it's your call, I've said my piece
+        distractors:
+          - it belongs to you, physically
+          - you are wrong about it
+          - I will decide for you
+      - audio: hindi_naman_siguro_ganoon_kasimple
+        type: listen
+        answer_tl: Hindi naman siguro ganoon kasimple
+        extra_words:
+          - bahagi
+          - kaso
+          - sang-ayon
+      - type: translate
+        prompt_en: I see what you mean, but the numbers say something else.
+        answer_tl: Nakukuha ko ang punto mo, pero iba ang sinasabi ng mga numero.
+        extra_words:
+          - pareho
+          - wala
+          - mabilis
+  - id: agreeing-disagreeing-4-review-02
+    title: Totoo nga naman - Guided recall
+    xp: 10
+    exercises:
+      - audio: sa_tingin_ko_rin_kaya_nga_hindi_ako_umimik
+        type: translate
+        prompt_tl: Sa tingin ko rin, kaya nga hindi ako umimik kanina.
+        answer_en: I think so too, which is exactly why I stayed quiet earlier.
+        accept:
+          - I think so as well, that's why I didn't speak up earlier
+        extra_words:
+          - loudly
+          - tomorrow
+          - disagree
+      - hint: '"nga naman" is the sound of someone being won over mid-sentence.'
+        type: fill_blank
+        sentence: Totoo nga ___, hindi ko lang napagtuunan ng pansin.
+        translation: It really is true, I just hadn't paid attention to it.
+        answer: naman
+        options:
+          - naman
+          - lang
+          - ba
+          - pa
+      - type: translate
+        prompt_en: You're right about that, and honestly I should have noticed it earlier.
+        answer_tl: Tama ka diyan, at sa totoo lang dapat napansin ko na iyon noon.
+        extra_words:
+          - mali
+          - bukas
+          - ayaw
+      - type: match
+        pairs:
+          - tl: totoo nga naman
+            en: it really is true, come to think of it
+          - tl: tama ka diyan
+            en: you're right about that
+          - tl: ewan ko sa iyo
+            en: I honestly can't with you
+          - tl: sa tingin ko rin
+            en: I think so too
+      - audio: totoo_nga_naman_ang_sinabi_niya
+        audio_text: Totoo nga naman ang sinabi niya.
+        type: choice
+        prompt: "'Totoo nga naman ang sinabi niya' means..."
+        answer: what she said really is true, now that I think about it
+        distractors:
+          - what she said was a lie
+          - she said it again
+          - she says true things all the time
+      - audio: tama_ka_diyan_dapat_mas_maaga_tayong_nag_book
+        type: fill_blank
+        sentence: Tama ka ___, dapat mas maaga tayong nag-book.
+        translation: You're right about that, we should have booked earlier.
+        answer: diyan
+        options:
+          - diyan
+          - dito
+          - doon
+      - audio: hmm_totoo_nga_naman_hindi_ko_iyon_naisip
+        audio_text: Hmm, totoo nga naman — hindi ko iyon naisip.
+        type: choice
+        prompt: Which line signals you are being won over, not just being polite?
+        answer: Hmm, totoo nga naman — hindi ko iyon naisip.
+        distractors:
+          - Oo, oo, sige na.
+          - Basta, ganoon talaga.
+          - Pag-usapan na lang natin ito bukas.
+      - audio: totoo_nga_naman_ang_sinabi_niya
+        type: listen
+        answer_tl: Totoo nga naman ang sinabi niya
+        extra_words:
+          - tama
+          - punto
+  - id: agreeing-disagreeing-5-review-02
+    title: Halo-halong sagot - Guided recall
+    xp: 10
+    exercises:
+      - audio: hindi_ako_kumbinsido_sa_ngayon
+        type: listen
+        answer_tl: Hindi ako kumbinsido sa ngayon
+        extra_words:
+          - depende
+          - parehas
+      - type: translate
+        prompt_en: Let's say we agree on the goal but not on the timing.
+        answer_tl: Sabihin nating magkasundo tayo sa layunin pero hindi sa timing.
+        extra_words:
+          - pera
+          - malaki
+          - pareho
+      - type: fill_blank
+        sentence: Parehas tayo ___ — ayaw ko rin ng masyadong maagang meeting.
+        translation: We're the same on that — I don't like meetings that early either.
+        answer: diyan
+        options:
+          - diyan
+          - dito
+          - doon
+      - audio: hindi_pa_ako_kumbinsido_pero_handa_akong_makinig
+        type: translate
+        prompt_tl: Hindi pa ako kumbinsido, pero handa akong makinig ulit bukas.
+        answer_en: I'm not convinced yet, but I'm willing to listen again tomorrow.
+        accept:
+          - I'm still not convinced, but I'm ready to listen again tomorrow
+        extra_words:
+          - refuse
+          - loudly
+          - cheap
+      - audio: depende_sa_sitwasyon_pag_isipan_ko_muna
+        audio_text: Depende sa sitwasyon — pag-isipan ko muna.
+        type: choice
+        prompt: Which reply neither agrees nor disagrees, but keeps the door open?
+        answer: Depende sa sitwasyon — pag-isipan ko muna.
+        distractors:
+          - Sang-ayon ako, walang duda.
+          - Hindi, mali iyan.
+          - Ayoko nang pag-usapan ito.
+      - type: match
+        pairs:
+          - tl: depende sa sitwasyon
+            en: it depends on the situation
+          - tl: parehas tayo diyan
+            en: we're the same on that
+          - tl: hindi ako kumbinsido
+            en: I'm not convinced
+          - tl: pag-isipan ko muna
+            en: let me think about it first
+      - audio: hindi_ako_kumbinsido_sa_datos
+        type: fill_blank
+        sentence: Hindi ako ___ sa datos, masyadong kaunti ang sample.
+        translation: I'm not convinced by the data, the sample is too small.
+        answer: kumbinsido
+        options:
+          - kumbinsido
+          - sang-ayon
+          - sigurado
+      - audio: pag_isipan_ko_muna
+        audio_text: Pag-isipan ko muna.
+        type: choice
+        prompt: "'Pag-isipan ko muna' politely signals that you..."
+        answer: are not saying yes yet and want time
+        distractors:
+          - have already decided yes
+          - are refusing outright
+          - did not understand the offer
+  - id: agreeing-disagreeing-6-review-02
+    title: Usapan sa opisina - Guided recall
+    xp: 10
+    exercises:
+      - audio: may_reklamo_ako_sa_proseso_hindi_sa_tao
+        audio_text: May reklamo ako sa proseso, hindi sa tao.
+        type: choice
+        prompt: "'May reklamo ako sa proseso, hindi sa tao' draws which distinction?"
+        answer: the objection is about how it's done, not about anyone personally
+        distractors:
+          - the speaker dislikes a specific person
+          - the speaker is quitting
+          - the speaker agrees completely
+      - audio: pagbotohan_na_lang_natin_para_matapos
+        type: listen
+        answer_tl: Pagbotohan na lang natin para matapos
+        extra_words:
+          - reklamo
+          - karamihan
+      - type: translate
+        prompt_en: If nobody objects, let's move on to the next item.
+        answer_tl: Kung walang tutol, dumiretso na tayo sa susunod na usapin.
+        extra_words:
+          - meron
+          - mabagal
+          - kahapon
+      - type: fill_blank
+        sentence: Sumasang-ayon ako sa layunin, ___ hindi sa paraan.
+        translation: I agree with the goal, just not with the method.
+        answer: pero
+        options:
+          - pero
+          - kaya
+          - dahil
+      - audio: pabor_ang_karamihan_pero_gusto_kong_marinig_muna
+        type: translate
+        prompt_tl: Pabor ang karamihan, pero gusto kong marinig muna ang mga hindi sang-ayon.
+        answer_en: The majority is in favor, but I'd like to hear from those who disagree first.
+        accept:
+          - Most are in favor, but I want to hear the people who disagree first
+        extra_words:
+          - nobody
+          - later
+          - louder
+      - type: match
+        pairs:
+          - tl: sumasang-ayon ako
+            en: I'm in agreement
+          - tl: may reklamo ako
+            en: I have an objection
+          - tl: pabor ang karamihan
+            en: the majority is in favor
+          - tl: pagbotohan na natin
+            en: let's just put it to a vote
+      - audio: kaya_natin_siguro_kaso_baka_masakripisyo_ang_kalidad
+        audio_text: Kaya natin siguro, kaso baka masakripisyo ang kalidad — pwede bang isang linggo pa?
+        type: choice
+        prompt: A teammate proposes a rushed deadline. Which reply disagrees professionally?
+        answer: Kaya natin siguro, kaso baka masakripisyo ang kalidad — pwede bang isang linggo pa?
+        distractors:
+          - Imposible iyan, ayoko.
+          - Sige, bahala na.
+          - Hindi ko problema iyan.
+      - audio: kung_walang_tutol_ituloy_na_natin_ang_plano
+        type: fill_blank
+        sentence: Kung walang ___, ituloy na natin ang plano.
+        translation: If there's no objection, let's go ahead with the plan.
+        answer: tutol
+        options:
+          - tutol
+          - tanong
+          - oras
+  - id: agreeing-disagreeing-1-review-02
+    title: Oo nga, ano - Guided recall
+    xp: 10
+    exercises:
+      - audio: oo_nga_ano_dati_isang_oras_lang_ako
+        audio_text: Oo nga, ano — dati isang oras lang ako, ngayon halos dalawa na.
+        hint: '"ano" at the end of a sentence invites the other person to nod along.'
+        type: choice
+        prompt: Your friend says the traffic has gotten worse. Which reply agrees and adds something?
+        answer: Oo nga, ano — dati isang oras lang ako, ngayon halos dalawa na.
+        distractors:
+          - Talaga? Hindi ko alam iyan.
+          - Baka naman ikaw lang ang late umalis.
+          - Wala akong masabi diyan.
+      - type: match
+        pairs:
+          - tl: oo nga
+            en: yes, exactly
+          - tl: iyon din ang tingin ko
+            en: that's how I see it too
+          - tl: may punto ka
+            en: you have a point
+          - tl: hindi ko masasabi iyon
+            en: I wouldn't go that far
+      - audio: may_punto_ka_kaso_hindi_ganoon_kadali
+        type: fill_blank
+        sentence: May ___ ka, kaso hindi ganoon kadali sa amin dito.
+        translation: You have a point, except it isn't that easy on our end.
+        answer: punto
+        options:
+          - punto
+          - oras
+          - tanong
+      - audio: hindi_ko_masasabi_iyon
+        audio_text: Hindi ko masasabi iyon.
+        type: choice
+        prompt: "'Hindi ko masasabi iyon' is used when you..."
+        answer: partly agree but think the claim is too strong
+        distractors:
+          - completely agree with the claim
+          - did not hear what was said
+          - are refusing to speak at all
+      - audio: oo_nga_iyon_din_ang_tingin_ko
+        type: listen
+        answer_tl: Oo nga, iyon din ang tingin ko
+        accept:
+          - Oo nga iyon din ang tingin ko
+        extra_words:
+          - punto
+          - hindi
+          - naman
+      - type: translate
+        prompt_en: I agree with most of it, but not with the last part.
+        answer_tl: Sang-ayon ako sa halos lahat, pero hindi sa huling bahagi.
+        extra_words:
+          - una
+          - kontra
+          - bukas
+      - hint: '"nga" turns a plain "oo" into a confirmation.'
+        type: fill_blank
+        sentence: Oo ___, iyon din mismo ang sasabihin ko sana.
+        translation: Yes, exactly — that's the very thing I was about to say.
+        answer: nga
+        options:
+          - nga
+          - ba
+          - pa
+          - lang
+      - audio: may_punto_ka_doon_pero_may_isa_pang_paraan
+        type: translate
+        prompt_tl: May punto ka doon, pero sa tingin ko may isa pang paraan na hindi natin natingnan.
+        answer_en: You have a point there, but I think there's another way we haven't looked at.
+        accept:
+          - You've got a point there, but I think there's another approach we haven't considered
+        extra_words:
+          - wrong
+          - yesterday
+          - expensive

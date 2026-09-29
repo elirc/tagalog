@@ -1,0 +1,288 @@
+id: focus-benefactive
+title: Benefactive focus
+section: grammar-core
+description: Say who an action was done for, using i- verbs and para sa.
+tip: >-
+  Benefactive focus uses the i- prefix and puts the person the action was done
+  for into the "ang" slot. "Ipinagluto ko si Nanay ng adobo" is "I cooked adobo
+  for Mom". When you would rather keep the sentence in actor or object focus,
+  add "para sa" instead: "Nagluto ako ng adobo para kay Nanay". Both are
+  natural; the i- form simply makes the beneficiary the topic.
+lessons:
+  - id: focus-benefactive-1
+    title: Doing something for someone
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: para sa akin, en: for me }
+          - { tl: para sa iyo, en: for you }
+          - { tl: para kay Ana, en: for Ana }
+          - { tl: para sa amin, en: for us }
+      - type: choice
+        prompt: "'Nagluto ako ng pansit para kay Ana.' Who eats the pansit?"
+        answer: Ana
+        distractors: ["I do", "nobody", "the cook"]
+        audio: nagluto_ako_ng_pansit_para_kay_ana
+        audio_text: Nagluto ako ng pansit para kay Ana.
+      - type: translate
+        prompt_tl: Bumili ako ng regalo para sa kapatid ko.
+        answer_en: I bought a gift for my sibling.
+        extra_words: ["sold", "teacher", "tomorrow"]
+        audio: bumili_ako_ng_regalo_para_sa_kapatid_ko
+        grading: { ng_nang: true }
+      - type: fill_blank
+        sentence: "Nagdala siya ng pagkain ___ sa amin."
+        translation: "She brought food for us."
+        answer: para
+        options: ["para", "sa", "ng"]
+        grading: { ng_nang: true }
+      - type: translate
+        prompt_en: This is for you.
+        answer_tl: Para sa iyo ito.
+        extra_words: ["ako", "ng", "bahay"]
+        grading: { ng_nang: true }
+      - type: listen
+        audio: para_sa_iyo_ito
+        answer_tl: Para sa iyo ito
+        extra_words: ["amin", "bahay"]
+      - type: choice
+        prompt: "Before a person's name, 'para sa' becomes..."
+        answer: para kay
+        distractors: ["para ni", "para si", "para ng"]
+        hint: The "sa" in the phrase turns into "kay" before a name.
+      - type: fill_blank
+        sentence: "Ang bulaklak na ito ay para ___ Nanay."
+        translation: "These flowers are for Mom."
+        answer: kay
+        options: ["kay", "ni", "si"]
+  - id: focus-benefactive-2
+    title: The i- and ipag- forms
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Ipinagluto ko siya ng hapunan' means..."
+        answer: I cooked dinner for him
+        distractors: ["He cooked dinner for me", "I ate his dinner", "He gave me dinner"]
+        hint: The ipag- form marks the beneficiary as the topic.
+      - type: match
+        pairs:
+          - { tl: ipagluto, en: cook for someone }
+          - { tl: ibili, en: buy for someone }
+          - { tl: ikuha, en: get for someone }
+          - { tl: igawa, en: make for someone }
+      - type: translate
+        prompt_tl: Ibinili ko si Ben ng bagong sapatos.
+        answer_en: I bought Ben new shoes.
+        extra_words: ["cooked", "shirt", "sister"]
+        audio: ibinili_ko_si_ben_ng_bagong_sapatos
+        grading: { ng_nang: true }
+      - type: fill_blank
+        sentence: "Ipinagluto ___ ng sopas ang may sakit na bata."
+        translation: "We cooked soup for the sick child."
+        answer: namin
+        options: ["namin", "kami", "amin"]
+        grading: { ng_nang: true }
+      - type: translate
+        prompt_en: Get me some water, please.
+        answer_tl: Ikuha mo naman ako ng tubig.
+        extra_words: ["siya", "ang", "kanin"]
+        grading: { ng_nang: true }
+      - type: listen
+        audio: ibinili_ko_si_ben_ng_bagong_sapatos
+        answer_tl: Ibinili ko si Ben ng bagong sapatos
+        extra_words: ["damit", "ipinagluto"]
+        grading: { ng_nang: true }
+      - type: choice
+        prompt: "Which one focuses on the person helped?"
+        answer: Ipinagluto ko si Nanay.
+        distractors: ["Nagluto ako ng ulam.", "Niluto ko ang ulam.", "Nilutuan ko ang kaldero."]
+      - type: fill_blank
+        sentence: "Igawa mo naman ___ ng kape."
+        translation: "Make me some coffee, please."
+        answer: ako
+        options: ["ako", "ko", "akin"]
+        grading: { ng_nang: true }
+  - id: focus-benefactive-3
+    title: para sa versus para kay
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: para sa guro, en: for the teacher }
+          - { tl: para kay Ben, en: for Ben }
+          - { tl: para sa mga bata, en: for the children }
+          - { tl: para kina Ana, en: for Ana and company }
+      - type: choice
+        prompt: "'Para ___ mga bisita ang pagkain.' Which fits?"
+        answer: sa
+        distractors: ["kay", "ni", "ng"]
+      - type: translate
+        prompt_tl: Nag-ipon ako ng pera para sa pamilya ko.
+        answer_en: I saved money for my family.
+        extra_words: ["spent", "friend", "tomorrow"]
+        audio: nag_ipon_ako_ng_pera_para_sa_pamilya_ko
+        grading: { ng_nang: true }
+      - type: fill_blank
+        sentence: "May sulat ako para ___ Tita Rosa."
+        translation: "I have a letter for Aunt Rosa."
+        answer: kay
+        options: ["kay", "sa", "ni"]
+      - type: translate
+        prompt_en: The cake is for the children.
+        answer_tl: Para sa mga bata ang cake.
+        extra_words: ["kay", "ni", "guro"]
+        grading: { ng_nang: true }
+      - type: listen
+        audio: para_sa_mga_bata_ang_cake
+        answer_tl: Para sa mga bata ang cake
+        extra_words: ["guro", "tinapay"]
+      - type: choice
+        prompt: "Which is wrong?"
+        answer: Para sa Ana ang regalo.
+        distractors: ["Para kay Ana ang regalo.", "Para sa guro ang regalo.", "Para sa kaniya ang regalo."]
+        hint: A bare personal name never takes "sa" — it takes "kay".
+      - type: fill_blank
+        sentence: "Ang mga upuan na ito ay para ___ matatanda."
+        translation: "These seats are for the elderly."
+        answer: sa
+        options: ["sa", "kay", "ng"]
+        grading: { ng_nang: true }
+  - id: focus-benefactive-4
+    title: Offering and doing favors
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "You want to offer to buy something for a friend. Say..."
+        answer: Ibibili kita.
+        distractors: ["Bibilhin kita.", "Bibili kita.", "Bibilhan kita."]
+        hint: '"kita" packs "I ... you" into one word.'
+      - type: translate
+        prompt_en: I will cook for you tomorrow.
+        answer_tl: Ipagluluto kita bukas.
+        extra_words: ["ako", "ng", "kahapon"]
+        grading: { ng_nang: true }
+      - type: match
+        pairs:
+          - { tl: Ibibili kita., en: I will buy it for you. }
+          - { tl: Ikukuha kita., en: I will get it for you. }
+          - { tl: Ipagluluto kita., en: I will cook for you. }
+          - { tl: Igagawa kita., en: I will make it for you. }
+      - type: fill_blank
+        sentence: "Huwag ka nang mag-abala, ___ ko na lang."
+        translation: "Do not trouble yourself, I will just do it."
+        answer: gagawin
+        options: ["gagawin", "ginawa", "ginagawa"]
+        grading: { ng_nang: true }
+      - type: translate
+        prompt_tl: Ipinagdala ko siya ng meryenda sa opisina.
+        answer_en: I brought him a snack at the office.
+        extra_words: ["cooked", "market", "teacher"]
+        audio: ipinagdala_ko_siya_ng_meryenda
+        grading: { ng_nang: true }
+      - type: listen
+        audio: ipagluluto_kita_bukas
+        answer_tl: Ipagluluto kita bukas
+        extra_words: ["ibibili", "mamaya"]
+        grading: { ng_nang: true }
+      - type: choice
+        prompt: "'Ikukuha kita ng tubig' is best said when..."
+        answer: you are offering to fetch water for the other person
+        distractors: ["you want water yourself", "you are refusing", "you are asking a question"]
+      - type: fill_blank
+        sentence: "Salamat, ___ mo na ang pagkain ko."
+        translation: "Thanks, you already brought my food."
+        answer: dinala
+        options: ["dinala", "dadalhin", "nagdadala"]
+        grading: { ng_nang: true }
+  - id: focus-benefactive-5
+    title: Mixed practice
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: Nagluto ako para sa kanila., en: I cooked for them. }
+          - { tl: Ipinagluto ko sila., en: I cooked for them (they are the topic). }
+          - { tl: Niluto ko ang ulam., en: I cooked the dish. }
+          - { tl: Nilutuan ko ang kaldero., en: I cooked in the pot. }
+      - type: choice
+        prompt: "Which sentence does NOT mention a beneficiary?"
+        answer: Niluto ko ang adobo.
+        distractors: ["Ipinagluto ko si Nanay.", "Nagluto ako para kay Nanay.", "Ibinili ko si Nanay ng gulay."]
+      - type: translate
+        prompt_tl: Ibinukas ko ang pinto para sa kanila.
+        answer_en: I opened the door for them.
+        extra_words: ["closed", "window", "tomorrow"]
+        audio: ibinukas_ko_ang_pinto_para_sa_kanila
+        grading: { ng_nang: true }
+      - type: fill_blank
+        sentence: "Ipinagtimpla ko ___ ng kape ang bisita."
+        translation: "I made the guest a cup of coffee."
+        answer: ng
+        options: ["ng", "sa", "ang"]
+        grading: { ng_nang: true }
+      - type: translate
+        prompt_en: She saved a seat for me.
+        answer_tl: Ipinagtabi niya ako ng upuan.
+        extra_words: ["siya", "sa", "mesa"]
+        grading: { ng_nang: true }
+      - type: listen
+        audio: ibinukas_ko_ang_pinto_para_sa_kanila
+        answer_tl: Ibinukas ko ang pinto para sa kanila
+        extra_words: ["bintana", "sinara"]
+        grading: { ng_nang: true }
+      - type: choice
+        prompt: "'para sa akin' can be shortened in speech to..."
+        answer: para sa akin stays, but 'sa akin' alone is common
+        distractors: ["para ko", "para ako", "para ni akin"]
+      - type: fill_blank
+        sentence: "Ito ang regalo ___ sa iyo galing kay Lola."
+        translation: "This is the gift for you from Grandma."
+        answer: para
+        options: ["para", "kay", "ng"]
+        grading: { ng_nang: true }
+  - id: focus-benefactive-6
+    title: Small kindnesses
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "Someone brings you lunch. A warm reply is..."
+        answer: Naku, salamat, ang bait mo naman.
+        distractors: ["Naku, para sa akin ba iyan hindi.", "Salamat ng ako.", "Bait ko naman salamat."]
+      - type: translate
+        prompt_en: Thank you for cooking for us.
+        answer_tl: Salamat sa pagluluto mo para sa amin.
+        extra_words: ["ako", "ng", "kahapon"]
+        grading: { ng_nang: true }
+      - type: match
+        pairs:
+          - { tl: Ang bait mo naman., en: That is so kind of you. }
+          - { tl: Walang anuman., en: You are welcome. }
+          - { tl: Nakakahiya naman., en: I feel bad putting you out. }
+          - { tl: Salamat talaga., en: "Thank you, really." }
+      - type: fill_blank
+        sentence: "Ipinagluto ka ni Nanay ___ paborito mong ulam."
+        translation: "Mom cooked your favorite dish for you."
+        answer: ng
+        options: ["ng", "ang", "sa"]
+        grading: { ng_nang: true }
+      - type: translate
+        prompt_tl: Nag-iwan ako ng pagkain para sa iyo sa mesa.
+        answer_en: I left food for you on the table.
+        extra_words: ["bought", "chair", "tomorrow"]
+        audio: nag_iwan_ako_ng_pagkain_para_sa_iyo
+        grading: { ng_nang: true }
+      - type: listen
+        audio: salamat_sa_pagluluto_mo
+        answer_tl: Salamat sa pagluluto mo
+        extra_words: ["amin", "kahapon"]
+      - type: choice
+        prompt: "Which sentence offers help politely?"
+        answer: Ikukuha ko na lang po kayo ng tubig.
+        distractors: ["Kukunin mo ang tubig po.", "Tubig po ako.", "Ikukuha po ng tubig ako mo."]
+      - type: fill_blank
+        sentence: "Nakakahiya naman, nag-abala ___ kayo."
+        translation: "I feel bad, you even went to the trouble."
+        answer: pa
+        options: ["pa", "na", "ba"]
+        grading: { ng_nang: true }

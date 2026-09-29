@@ -1,0 +1,415 @@
+# Generated from 356-exams-and-grades.yaml. Review pass 4 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: exams-and-grades-review-04
+title: Exams and grades - Review 4
+section: people-and-work
+description: "Review exams and grades. Recommended interval: one week later."
+tip: Answer from memory before using choices or hints. This mixed retrieval pass changes the exercise order
+  between reviews.
+lessons:
+  - id: exams-and-grades-4-review-04
+    title: Report cards - Mixed retrieval
+    xp: 10
+    exercises:
+      - audio: bumaba_ang_grado_ko
+        audio_text: Bumaba ang grado ko.
+        type: choice
+        prompt: "'Bumaba ang grado ko' means..."
+        answer: My grade went down
+        distractors:
+          - My grade went up
+          - I got the highest grade
+          - I lost my report card
+      - audio: tumaas_ang_grado_ko
+        type: listen
+        answer_tl: Tumaas ang grado ko
+        extra_words:
+          - bumaba
+          - ngayon
+      - type: translate
+        prompt_en: My grades went up this quarter.
+        answer_tl: Tumaas ang mga grado ko ngayong markahan.
+        extra_words:
+          - bumaba
+          - kard
+          - guro
+      - type: fill_blank
+        sentence: Ikatlong ___ na ngayon.
+        translation: It's the third grading period now.
+        answer: markahan
+        options:
+          - markahan
+          - kard
+          - grado
+      - type: translate
+        prompt_tl: Kailangan ng pirma ng magulang sa kard.
+        answer_en: The report card needs a parent's signature.
+        extra_words:
+          - teacher
+          - grade
+          - tomorrow
+      - audio: markahan
+        audio_text: Markahan.
+        type: choice
+        prompt: "'Markahan' means..."
+        answer: Grading period
+        distractors:
+          - Marker
+          - Mark on the wall
+          - Market day
+      - type: match
+        pairs:
+          - tl: kard
+            en: report card
+          - tl: markahan
+            en: grading period
+          - tl: pirma ng magulang
+            en: parent's signature
+          - tl: pinakamataas
+            en: highest
+      - type: translate
+        prompt_tl: Siya ang may pinakamataas na grado sa klase.
+        answer_en: She has the highest grade in the class.
+        accept:
+          - He has the highest grade in the class
+        extra_words:
+          - lowest
+          - school
+          - teacher
+  - id: exams-and-grades-5-review-04
+    title: Mixed practice - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Ayos lang, may susunod pang pagkakataon.
+        answer_en: It's okay, there's still a next chance.
+        extra_words:
+          - none
+          - grade
+          - first
+      - audio: kaya_mo_yan
+        audio_text: Kaya mo yan.
+        type: choice
+        prompt: Which encourages a nervous classmate?
+        answer: Kaya mo yan, nag-aral ka naman
+        distractors:
+          - Bagsak ka sigurado
+          - Wala kang alam
+          - Huwag ka nang pumasok
+      - audio: kailan_lalabas_ang_resulta
+        type: listen
+        answer_tl: Kailan lalabas ang resulta
+        extra_words:
+          - saan
+          - grado
+      - type: translate
+        prompt_en: I'm nervous about the results.
+        answer_tl: Kinakabahan ako sa resulta.
+        extra_words:
+          - masaya
+          - grado
+          - bukas
+      - type: fill_blank
+        sentence: Kukuha ako ng pagsusulit nang ___.
+        translation: I'll take the test again.
+        answer: ulit
+        options:
+          - ulit
+          - bukas
+          - mabuti
+      - type: translate
+        prompt_tl: Kailan lalabas ang resulta?
+        answer_en: When will the results come out?
+        extra_words:
+          - where
+          - grade
+          - teacher
+      - audio: kinakabahan_ako
+        audio_text: Kinakabahan ako.
+        type: choice
+        prompt: "'Kinakabahan ako' means..."
+        answer: I'm nervous
+        distractors:
+          - I'm confident
+          - I'm sleepy
+          - I'm late
+      - type: match
+        pairs:
+          - tl: kinakabahan
+            en: nervous
+          - tl: resulta
+            en: result
+          - tl: ulit
+            en: again
+          - tl: kumuha
+            en: to take
+  - id: exams-and-grades-6-review-04
+    title: After the test - Mixed retrieval
+    xp: 10
+    exercises:
+      - audio: mahirap_pero_natapos_ko_naman
+        audio_text: Mahirap, pero natapos ko naman.
+        type: choice
+        prompt: "Friend: 'Kumusta ang pagsusulit?' Best reply..."
+        answer: Mahirap, pero natapos ko naman
+        distractors:
+          - Bukas pa ang klase
+          - Wala akong guro
+          - Salamat sa reviewer
+      - type: translate
+        prompt_tl: Mag-aaral akong mabuti para sa susunod.
+        answer_en: I'll study hard for the next one.
+        extra_words:
+          - played
+          - yesterday
+          - teacher
+      - audio: hindi_ko_masyadong_nagawa
+        audio_text: Hindi ko masyadong nagawa.
+        type: choice
+        prompt: Which admits you did badly, politely?
+        answer: Hindi ko masyadong nagawa ang pagsusulit
+        distractors:
+          - Perpekto ang iskor ko
+          - Madali lang ang lahat
+          - Wala akong pagsusulit
+      - type: translate
+        prompt_en: I got a perfect score.
+        answer_tl: Perpekto ang iskor ko.
+        extra_words:
+          - mali
+          - mababa
+          - bukas
+      - audio: dalawa_lang_ang_mali_ko
+        type: listen
+        answer_tl: Dalawa lang ang mali ko
+        extra_words:
+          - tama
+          - marami
+      - type: fill_blank
+        sentence: Apatnapu ang ___ ko sa singkuwenta.
+        translation: My score is forty out of fifty.
+        answer: iskor
+        options:
+          - iskor
+          - mali
+          - kard
+      - type: match
+        pairs:
+          - tl: mali
+            en: wrong
+          - tl: tama
+            en: correct
+          - tl: iskor
+            en: score
+          - tl: perpekto
+            en: perfect
+      - type: translate
+        prompt_tl: Ilan ang mali mo sa pagsusulit?
+        answer_en: How many did you get wrong on the test?
+        extra_words:
+          - right
+          - when
+          - teacher
+  - id: exams-and-grades-1-review-04
+    title: Test words - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: May pagsusulit kami bukas.
+        answer_en: We have a test tomorrow.
+        extra_words:
+          - yesterday
+          - homework
+          - they
+      - audio: grado
+        audio_text: Grado.
+        type: choice
+        prompt: "'Grado' means..."
+        answer: Grade
+        distractors:
+          - Group
+          - Guard
+          - Ground
+      - audio: pagsusulit
+        audio_text: Pagsusulit.
+        type: choice
+        prompt: "'Pagsusulit' means..."
+        answer: Test
+        distractors:
+          - Homework
+          - Recess
+          - Report card
+      - type: match
+        pairs:
+          - tl: pagsusulit
+            en: test
+          - tl: grado
+            en: grade
+          - tl: sagutan
+            en: answer sheet
+          - tl: mag-review
+            en: to review
+      - type: translate
+        prompt_en: The test is hard.
+        answer_tl: Mahirap ang pagsusulit.
+        extra_words:
+          - madali
+          - grado
+          - bukas
+      - audio: sagutan
+        audio_text: Sagutan.
+        type: choice
+        prompt: "'Sagutan' means..."
+        answer: Answer sheet
+        distractors:
+          - Question
+          - Teacher
+          - Pencil
+      - audio: may_pagsusulit_kami_bukas
+        type: listen
+        answer_tl: May pagsusulit kami bukas
+        extra_words:
+          - wala
+          - kahapon
+      - type: fill_blank
+        sentence: Mag-___ ako mamayang gabi.
+        translation: I'll review tonight.
+        answer: review
+        options:
+          - review
+          - laro
+          - tulog
+  - id: exams-and-grades-2-review-04
+    title: Reviewing - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Let's study together.
+        answer_tl: Mag-aral tayong magkasama.
+        extra_words:
+          - maglaro
+          - bukas
+          - sila
+      - type: fill_blank
+        sentence: ___ ko na ang lahat ng petsa.
+        translation: I've memorized all the dates.
+        answer: Kabisado
+        options:
+          - Kabisado
+          - Puyat
+          - Mahirap
+      - type: translate
+        prompt_tl: Buong gabi akong nag-aral.
+        answer_en: I studied all night.
+        extra_words:
+          - morning
+          - slept
+          - will
+      - audio: puyat_ako
+        audio_text: Puyat ako.
+        type: choice
+        prompt: "'Puyat ako' means..."
+        answer: I didn't get enough sleep
+        distractors:
+          - I'm hungry
+          - I'm early
+          - I'm ready
+      - type: match
+        pairs:
+          - tl: mag-aral
+            en: to study
+          - tl: puyat
+            en: sleep-deprived
+          - tl: reviewer
+            en: study notes
+          - tl: kabisado
+            en: memorized
+      - type: translate
+        prompt_tl: Hindi pa ako handa sa pagsusulit.
+        answer_en: I'm not ready for the test yet.
+        extra_words:
+          - already
+          - teacher
+          - sleep
+      - audio: pahiram_naman_ng_reviewer_mo
+        audio_text: Pahiram naman ng reviewer mo.
+        type: choice
+        prompt: Which asks a classmate for study notes?
+        answer: Pahiram naman ng reviewer mo
+        distractors:
+          - Bigyan kita ng reviewer
+          - Wala akong reviewer
+          - Reviewer ang guro namin
+      - audio: nag_aral_ako_buong_gabi
+        type: listen
+        answer_tl: Nag-aral ako buong gabi
+        extra_words:
+          - natulog
+          - umaga
+  - id: exams-and-grades-3-review-04
+    title: Passing and failing - Mixed retrieval
+    xp: 10
+    exercises:
+      - audio: pumasa_ako_sa_lahat
+        type: listen
+        answer_tl: Pumasa ako sa lahat
+        extra_words:
+          - bumagsak
+          - wala
+      - type: translate
+        prompt_en: I passed all my subjects.
+        answer_tl: Pumasa ako sa lahat ng asignatura ko.
+        extra_words:
+          - bumagsak
+          - isang
+          - guro
+      - type: fill_blank
+        sentence: ___ ang grado ko sa Filipino.
+        translation: My grade in Filipino is high.
+        answer: Mataas
+        options:
+          - Mataas
+          - Mababa
+          - Mahirap
+      - type: translate
+        prompt_tl: Bumagsak ako sa Math noong isang taon.
+        answer_en: I failed Math last year.
+        extra_words:
+          - passed
+          - month
+          - English
+      - audio: pumasa_ako
+        audio_text: Pumasa ako.
+        type: choice
+        prompt: "'Pumasa ako' means..."
+        answer: I passed
+        distractors:
+          - I failed
+          - I forgot
+          - I was absent
+      - type: match
+        pairs:
+          - tl: pumasa
+            en: to pass
+          - tl: bumagsak
+            en: to fail
+          - tl: nakalimutan
+            en: forgot
+          - tl: mataas
+            en: high
+      - type: translate
+        prompt_tl: Mababa ang grado ko pero hindi ako bumagsak.
+        answer_en: My grade is low but I didn't fail.
+        extra_words:
+          - high
+          - passed
+          - teacher
+      - audio: nakalimutan_ko_ang_sagot
+        audio_text: Nakalimutan ko ang sagot.
+        type: choice
+        prompt: "'Nakalimutan ko ang sagot' means..."
+        answer: I forgot the answer
+        distractors:
+          - I know the answer
+          - I wrote the answer
+          - I asked for the answer

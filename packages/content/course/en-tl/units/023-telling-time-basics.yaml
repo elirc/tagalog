@@ -1,0 +1,272 @@
+id: telling-time-basics
+title: Telling the time
+section: foundations
+description: Ask for the time, say the hour, and set a time to meet.
+tip: >-
+  Clock hours use Spanish numbers after "alas-": "alas-dos" = two o'clock. One
+  o'clock is the odd one, "ala-una". Add "y medya" for half past and "kinse" for
+  a quarter: "alas-otso y medya" = 8:30. Then say which part of the day it is
+  with "ng umaga", "ng tanghali", "ng hapon" or "ng gabi" — "alas-siyete ng
+  gabi" = 7 p.m.
+lessons:
+  - id: telling-time-basics-1
+    title: Anong oras na?
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: oras, en: hour }
+          - { tl: minuto, en: minute }
+          - { tl: anong oras, en: what time }
+          - { tl: relo, en: clock }
+      - type: choice
+        prompt: "'Anong oras na?' means..."
+        answer: What time is it?
+        distractors: [What day is it?, How long is it?, When are you leaving?]
+        audio: anong_oras_na
+        audio_text: Anong oras na?
+      - type: translate
+        prompt_tl: Alas-dos na.
+        answer_en: It is two o'clock.
+        extra_words: [three, minutes, early]
+      - type: fill_blank
+        sentence: "___ oras na po?"
+        translation: "What time is it?"
+        answer: Anong
+        options: [Anong, Ilang, Saan]
+      - type: listen
+        audio: anong_oras_na_po
+        answer_tl: Anong oras na po
+        extra_words: [alas, kailan]
+      - type: choice
+        prompt: "How do you say one o'clock?"
+        answer: ala-una
+        distractors: [alas-una, alas-uno, ala-uno]
+        audio: ala_una
+        audio_text: Ala-una.
+      - type: translate
+        prompt_en: It is five o'clock.
+        answer_tl: Alas-singko na.
+        extra_words: [ala-una, oras, hindi]
+      - type: translate
+        prompt_tl: Alas-nuwebe pa lang.
+        answer_en: It is only nine o'clock.
+        extra_words: [ten, already, late]
+  - id: telling-time-basics-2
+    title: The hours
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: alas-tres, en: three o'clock }
+          - { tl: alas-kwatro, en: four o'clock }
+          - { tl: alas-sais, en: six o'clock }
+          - { tl: alas-dose, en: twelve o'clock }
+      - type: choice
+        prompt: "'Alas-otso' is..."
+        answer: Eight o'clock
+        distractors: [Ten o'clock, Two o'clock, Eighteen minutes]
+        audio: alas_otso
+        audio_text: Alas-otso.
+      - type: translate
+        prompt_tl: Alas-sais ako gumigising.
+        answer_en: I wake up at six.
+        extra_words: [seven, sleep, night]
+      - type: fill_blank
+        sentence: "Nagsisimula ang klase nang ___."
+        translation: "Class starts at seven."
+        answer: alas-siyete
+        options: [alas-siyete, alas-dose, ala-una]
+      - type: listen
+        audio: alas_diyes_ng_gabi
+        answer_tl: Alas-diyes ng gabi
+        extra_words: [umaga, alas-otso]
+      - type: choice
+        prompt: "Which is eleven o'clock?"
+        answer: alas-onse
+        distractors: [alas-dose, alas-diyes, alas-nuwebe]
+        audio: alas_onse
+        audio_text: Alas-onse.
+      - type: translate
+        prompt_en: The store opens at nine.
+        answer_tl: Nagbubukas ang tindahan nang alas-nuwebe.
+        extra_words: [sarado, alas-dose, bahay]
+      - type: translate
+        prompt_tl: Alas-dose ng tanghali ang pahinga namin.
+        answer_en: Our break is at twelve noon.
+        extra_words: [night, dinner, six]
+  - id: telling-time-basics-3
+    title: Halves and quarters
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: y medya, en: half past }
+          - { tl: kinse, en: fifteen }
+          - { tl: kalahating oras, en: half an hour }
+          - { tl: eksakto, en: exactly }
+      - type: choice
+        prompt: "'Alas-otso y medya' is..."
+        answer: "8:30"
+        distractors: ["8:15", "7:30", "8:45"]
+        audio: alas_otso_y_medya
+        audio_text: Alas-otso y medya.
+      - type: translate
+        prompt_tl: Alas-singko y medya ng hapon.
+        answer_en: Half past five in the afternoon.
+        extra_words: [morning, six, sharp]
+      - type: fill_blank
+        sentence: "Alas-tres ___ ang meeting."
+        translation: "The meeting is at half past three."
+        answer: y medya
+        options: [y medya, kinse, eksakto]
+      - type: listen
+        audio: alas_kwatro_y_medya
+        answer_tl: Alas-kwatro y medya
+        extra_words: [alas-tres, kinse]
+      - type: choice
+        prompt: "How do you say 'exactly two o'clock'?"
+        answer: alas-dos eksakto
+        distractors: [alas-dos y medya, alas-dos kinse, ala-una eksakto]
+        audio: alas_dos_eksakto
+        audio_text: Alas-dos eksakto.
+      - type: translate
+        prompt_en: Wait half an hour.
+        answer_tl: Maghintay ka ng kalahating oras.
+        extra_words: [minuto, alas-dos, umalis]
+      - type: translate
+        prompt_tl: Kinse minutos na lang.
+        answer_en: Only fifteen minutes left.
+        accept: [Just fifteen more minutes]
+        extra_words: [thirty, hours, early]
+  - id: telling-time-basics-4
+    title: Parts of the day
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: madaling araw, en: very early morning }
+          - { tl: umaga, en: morning }
+          - { tl: tanghali, en: noon }
+          - { tl: gabi, en: night }
+      - type: choice
+        prompt: "'Alas-tres ng madaling araw' is..."
+        answer: 3 a.m.
+        distractors: [3 p.m., Noon, Midnight]
+        audio: alas_tres_ng_madaling_araw
+        audio_text: Alas-tres ng madaling araw.
+      - type: translate
+        prompt_tl: Alas-sais ng umaga ako umaalis.
+        answer_en: I leave at six in the morning.
+        extra_words: [evening, arrive, seven]
+      - type: fill_blank
+        sentence: "Alas-otso ng ___ ang hapunan namin."
+        translation: "Our dinner is at eight in the evening."
+        answer: gabi
+        options: [gabi, umaga, tanghali]
+      - type: listen
+        audio: alas_dose_ng_tanghali
+        answer_tl: Alas-dose ng tanghali
+        extra_words: [gabi, alas-otso]
+      - type: choice
+        prompt: "Which part of the day is 'hapon'?"
+        answer: Afternoon
+        distractors: [Morning, Midnight, Dawn]
+        audio: hapon
+        audio_text: Hapon.
+      - type: translate
+        prompt_en: I sleep at ten at night.
+        answer_tl: Natutulog ako nang alas-diyes ng gabi.
+        extra_words: [umaga, gumigising, alas-sais]
+      - type: translate
+        prompt_tl: Tanghali na, kumain na tayo.
+        answer_en: It is noon, let's eat.
+        extra_words: [night, sleep, early]
+  - id: telling-time-basics-5
+    title: Early and late
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: maaga, en: early }
+          - { tl: huli, en: late }
+          - { tl: mamaya, en: later }
+          - { tl: kanina, en: earlier }
+      - type: choice
+        prompt: "'Nahuli ako sa trabaho' means..."
+        answer: I was late for work
+        distractors: [I left work early, I was caught at work, I finished work]
+        audio: nahuli_ako_sa_trabaho
+        audio_text: Nahuli ako sa trabaho.
+      - type: translate
+        prompt_tl: Maaga akong gumising kanina.
+        answer_en: I woke up early a while ago.
+        accept: [I got up early this morning]
+        extra_words: [late, tomorrow, slept]
+      - type: fill_blank
+        sentence: "___ na lang tayo mag-usap."
+        translation: "Let's talk later."
+        answer: Mamaya
+        options: [Mamaya, Kanina, Maaga]
+      - type: listen
+        audio: mamaya_na_lang
+        answer_tl: Mamaya na lang
+        extra_words: [kanina, ngayon]
+      - type: choice
+        prompt: "Which word points to a time already past today?"
+        answer: kanina
+        distractors: [mamaya, bukas, maya-maya]
+        audio: kanina
+        audio_text: Kanina.
+      - type: translate
+        prompt_en: Please come early.
+        answer_tl: Maaga ka sanang dumating.
+        accept: [Sana maaga ka dumating]
+        extra_words: [huli, mamaya, salamat]
+      - type: translate
+        prompt_tl: Sandali lang, maya-maya lang siya.
+        answer_en: Just a moment, he will be here shortly.
+        extra_words: [tomorrow, never, early]
+  - id: telling-time-basics-6
+    title: Setting a time
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "You want to meet at 3 p.m. You say..."
+        answer: Alas-tres ng hapon tayo magkita
+        distractors: [Alas-tres ng umaga tayo magkita, Alas-tres ng gabi tayo magkita, Alas-tres ng madaling araw tayo magkita]
+        audio: alas_tres_ng_hapon_tayo_magkita
+        audio_text: Alas-tres ng hapon tayo magkita.
+      - type: match
+        pairs:
+          - { tl: magkita, en: to meet }
+          - { tl: dating, en: arrival }
+          - { tl: simula, en: start }
+          - { tl: tapos, en: finished }
+      - type: translate
+        prompt_tl: Anong oras ka darating?
+        answer_en: What time will you arrive?
+        extra_words: [leave, where, who]
+      - type: fill_blank
+        sentence: "Anong oras ang ___ ng pelikula?"
+        translation: "What time does the movie start?"
+        answer: simula
+        options: [simula, tapos, dating]
+      - type: listen
+        audio: anong_oras_ka_darating
+        answer_tl: Anong oras ka darating
+        extra_words: [aalis, saan]
+      - type: translate
+        prompt_en: I will arrive at six thirty.
+        answer_tl: Darating ako nang alas-sais y medya.
+        extra_words: [aalis, umaga, alas-otso]
+      - type: choice
+        prompt: "A friend says 'Maya-maya lang, papunta na ako.' They are..."
+        answer: On the way and arriving soon
+        distractors: [Not coming at all, Already at home, Waiting for you to arrive]
+        audio: maya_maya_lang_papunta_na_ako
+        audio_text: Maya-maya lang, papunta na ako.
+      - type: translate
+        prompt_tl: Sige, hihintayin kita nang alas-kwatro.
+        answer_en: Okay, I will wait for you at four.
+        extra_words: [five, leave, tomorrow]

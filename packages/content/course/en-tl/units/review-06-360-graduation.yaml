@@ -1,0 +1,415 @@
+# Generated from 360-graduation.yaml. Review pass 6 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: graduation-review-06
+title: Graduation - Review 6
+section: people-and-work
+description: "Review graduation. Recommended interval: one month later."
+tip: Answer from memory before using choices or hints. This durable recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: graduation-6-review-06
+    title: What comes next - Durable recall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: kolehiyo
+            en: college
+          - tl: magtrabaho
+            en: to work
+          - tl: plano
+            en: plan
+          - tl: pangarap
+            en: dream
+      - type: translate
+        prompt_tl: Magtatrabaho muna ako bago mag-kolehiyo.
+        answer_en: I'll work first before going to college.
+        extra_words:
+          - after
+          - study
+          - yesterday
+      - audio: mag_aaral_po_ako_ng_kolehiyo
+        audio_text: Mag-aaral po ako ng kolehiyo.
+        type: choice
+        prompt: "Relative: 'Ano na ang plano mo pagkatapos?' Best reply..."
+        answer: Mag-aaral po ako ng kolehiyo sa Maynila
+        distractors:
+          - Wala po akong pangalan
+          - Bukas po ang seremonya
+          - Guro po ang nanay ko
+      - type: translate
+        prompt_tl: Salamat po sa lahat ng tulong ninyo sa akin.
+        answer_en: Thank you for all your help to me.
+        extra_words:
+          - sorry
+          - none
+          - tomorrow
+      - audio: magpapahinga_muna_ako
+        audio_text: Magpapahinga muna ako.
+        type: choice
+        prompt: Which answer says you're taking a break first?
+        answer: Magpapahinga muna ako ng ilang buwan
+        distractors:
+          - Mag-e-enroll ako bukas
+          - Nagtapos ako kahapon
+          - Wala akong pangarap
+      - type: translate
+        prompt_en: I don't have a plan yet.
+        answer_tl: Wala pa akong plano.
+        extra_words:
+          - meron
+          - bukas
+          - siya
+      - audio: magtatrabaho_muna_ako
+        type: listen
+        answer_tl: Magtatrabaho muna ako
+        extra_words:
+          - mag-aaral
+          - bukas
+      - type: fill_blank
+        sentence: ___ kong maging inhinyero.
+        translation: My dream is to be an engineer.
+        answer: Pangarap
+        options:
+          - Pangarap
+          - Plano
+          - Trabaho
+  - id: graduation-1-review-06
+    title: Graduating - Durable recall
+    xp: 10
+    exercises:
+      - audio: magtatapos_ako_sa_marso
+        type: listen
+        answer_tl: Magtatapos ako sa Marso
+        extra_words:
+          - Hunyo
+          - bukas
+      - type: fill_blank
+        sentence: Nasa akin na ang ___ ko.
+        translation: I already have my diploma.
+        answer: diploma
+        options:
+          - diploma
+          - uniporme
+          - kuwaderno
+      - type: translate
+        prompt_tl: Magtatapos ako sa Marso.
+        answer_en: I'll graduate in March.
+        extra_words:
+          - June
+          - enrolled
+          - they
+      - audio: diploma
+        audio_text: Diploma.
+        type: choice
+        prompt: "'Diploma' means..."
+        answer: Diploma
+        distractors:
+          - Uniform
+          - Report card
+          - Certificate of enrollment
+      - audio: magtapos
+        audio_text: Magtapos.
+        type: choice
+        prompt: "'Magtapos' means..."
+        answer: To graduate
+        distractors:
+          - To enroll
+          - To repeat
+          - To transfer
+      - type: match
+        pairs:
+          - tl: magtapos
+            en: to graduate
+          - tl: pagtatapos
+            en: graduation
+          - tl: nagtapos
+            en: graduated
+          - tl: diploma
+            en: diploma
+      - type: translate
+        prompt_en: My sister is graduating.
+        answer_tl: Magtatapos ang kapatid kong babae.
+        extra_words:
+          - lalaki
+          - nagtapos
+          - bukas
+      - audio: nagtapos_siya_noong_isang_taon
+        audio_text: Nagtapos siya noong isang taon.
+        type: choice
+        prompt: "'Nagtapos siya noong isang taon' means..."
+        answer: She graduated last year
+        distractors:
+          - She will graduate next year
+          - She is graduating now
+          - She stopped studying last year
+  - id: graduation-2-review-06
+    title: The ceremony - Durable recall
+    xp: 10
+    exercises:
+      - audio: saan_po_kami_uupo_sa_seremonya
+        audio_text: Saan po kami uupo sa seremonya?
+        type: choice
+        prompt: Which asks where to sit at the ceremony?
+        answer: Saan po kami uupo sa seremonya?
+        distractors:
+          - Kailan po ang seremonya?
+          - Sino po ang nagtapos?
+          - Bakit po may toga?
+      - audio: mahaba_ang_seremonya
+        type: listen
+        answer_tl: Mahaba ang seremonya
+        extra_words:
+          - maikli
+          - bukas
+      - type: translate
+        prompt_en: The ceremony starts at nine.
+        answer_tl: Magsisimula ang seremonya nang alas-nuwebe.
+        extra_words:
+          - matatapos
+          - toga
+          - bukas
+      - type: fill_blank
+        sentence: May ___ ang pinakamataas na nagtapos.
+        translation: The top graduate has a speech.
+        answer: talumpati
+        options:
+          - talumpati
+          - toga
+          - diploma
+      - type: translate
+        prompt_tl: Umakyat siya sa entablado para kunin ang diploma.
+        answer_en: She went up the stage to get her diploma.
+        accept:
+          - He went up the stage to get his diploma
+        extra_words:
+          - down
+          - speech
+          - tomorrow
+      - audio: toga
+        audio_text: Toga.
+        type: choice
+        prompt: "'Toga' means..."
+        answer: Graduation gown
+        distractors:
+          - Ribbon
+          - Photograph
+          - Chair
+      - type: match
+        pairs:
+          - tl: seremonya
+            en: ceremony
+          - tl: toga
+            en: gown
+          - tl: entablado
+            en: stage
+          - tl: talumpati
+            en: speech
+      - type: translate
+        prompt_tl: Maganda ang talumpati ng punong-guro.
+        answer_en: The principal's speech was good.
+        extra_words:
+          - boring
+          - teacher
+          - stage
+  - id: graduation-3-review-06
+    title: Honors - Durable recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Walang parangal pero natapos ko naman.
+        answer_en: No honors, but at least I finished.
+        extra_words:
+          - medal
+          - stage
+          - tomorrow
+      - audio: congrats_ipinagmamalaki_ka_namin
+        audio_text: Congrats, ipinagmamalaki ka namin.
+        type: choice
+        prompt: Which is the warmest congratulation?
+        answer: Congrats, ipinagmamalaki ka namin
+        distractors:
+          - Wala kang parangal
+          - Bakit ka nagtapos
+          - Huli ka sa seremonya
+      - audio: tumanggap_ako_ng_medalya
+        type: listen
+        answer_tl: Tumanggap ako ng medalya
+        extra_words:
+          - parangal
+          - bukas
+      - type: translate
+        prompt_en: I worked hard for this.
+        answer_tl: Pinagbutihan ko ito.
+        extra_words:
+          - tinapos
+          - medalya
+          - bukas
+      - type: fill_blank
+        sentence: ___ ko ang anak ko.
+        translation: I'm proud of my child.
+        answer: Ipinagmamalaki
+        options:
+          - Ipinagmamalaki
+          - Ipinagbawal
+          - Ipinasa
+      - type: translate
+        prompt_tl: Tumanggap ako ng medalya sa Math.
+        answer_en: I received a medal in Math.
+        extra_words:
+          - gave
+          - English
+          - tomorrow
+      - audio: may_parangal_siya
+        audio_text: May parangal siya.
+        type: choice
+        prompt: "'May parangal siya' means..."
+        answer: She graduated with honors
+        distractors:
+          - She has a new uniform
+          - She is the adviser
+          - She missed the ceremony
+      - type: match
+        pairs:
+          - tl: parangal
+            en: honor
+          - tl: medalya
+            en: medal
+          - tl: pinagbutihan
+            en: worked hard at
+          - tl: ipinagmamalaki
+            en: proud of
+  - id: graduation-4-review-06
+    title: Family and photos - Durable recall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: magulang
+            en: parents
+          - tl: larawan
+            en: photograph
+          - tl: bulaklak
+            en: flowers
+          - tl: handaan
+            en: celebration meal
+      - type: translate
+        prompt_tl: Dumating ang buong pamilya namin sa pagtatapos.
+        answer_en: Our whole family came to the graduation.
+        extra_words:
+          - nobody
+          - photos
+          - tomorrow
+      - audio: punta_kayo_sa_bahay_mamaya
+        audio_text: Punta kayo sa bahay mamaya.
+        type: choice
+        prompt: Which invites relatives to the celebration?
+        answer: Punta kayo sa bahay mamaya, may handaan kami
+        distractors:
+          - Wala kaming handaan
+          - Bawal kayo sa seremonya
+          - Umuwi na kayo agad
+      - audio: kumuha_tayo_ng_larawan
+        type: listen
+        answer_tl: Kumuha tayo ng larawan
+        extra_words:
+          - bulaklak
+          - bukas
+      - type: translate
+        prompt_en: There's a celebration at home after.
+        answer_tl: May handaan sa bahay pagkatapos.
+        extra_words:
+          - wala
+          - bago
+          - sila
+      - type: fill_blank
+        sentence: Kumuha tayo ng ___ sa entablado.
+        translation: Let's take a photo on the stage.
+        answer: larawan
+        options:
+          - larawan
+          - bulaklak
+          - toga
+      - type: translate
+        prompt_tl: Nagdala ng bulaklak ang nanay ko.
+        answer_en: My mother brought flowers.
+        extra_words:
+          - father
+          - took
+          - tomorrow
+      - audio: handaan
+        audio_text: Handaan.
+        type: choice
+        prompt: "'Handaan' means..."
+        answer: A celebration with food
+        distractors:
+          - A ceremony
+          - A photograph
+          - A speech
+  - id: graduation-5-review-06
+    title: Mixed practice - Durable recall
+    xp: 10
+    exercises:
+      - audio: mangungulila_ako_sa_inyo
+        audio_text: Mangungulila ako sa inyo.
+        type: choice
+        prompt: "'Mangungulila ako sa inyo' means..."
+        answer: I'll miss you all
+        distractors:
+          - I'll see you tomorrow
+          - I'll write to you
+          - I'll wait for you
+      - type: match
+        pairs:
+          - tl: alaala
+            en: memory
+          - tl: kaklase
+            en: classmate
+          - tl: magkakahiwalay
+            en: to go separate ways
+          - tl: mangungulila
+            en: will miss
+      - type: translate
+        prompt_tl: Magkita-kita tayo ulit balang-araw.
+        answer_en: Let's see each other again someday.
+        extra_words:
+          - never
+          - yesterday
+          - school
+      - audio: salamat_sa_apat_na_taon
+        audio_text: Salamat sa apat na taon.
+        type: choice
+        prompt: Which fits a farewell message to classmates?
+        answer: Salamat sa apat na taon, hindi ko ito makakalimutan
+        distractors:
+          - Bukas ang enrollment ko
+          - Wala akong kaklase
+          - Mahaba ang assignment natin
+      - audio: mangungulila_ako_sa_klase_natin
+        type: listen
+        answer_tl: Mangungulila ako sa klase natin
+        extra_words:
+          - masaya
+          - bukas
+      - type: translate
+        prompt_en: My classmates are my friends.
+        answer_tl: Magkakaibigan kami ng mga kaklase ko.
+        extra_words:
+          - guro
+          - alaala
+          - bukas
+      - type: fill_blank
+        sentence: Maraming magandang ___ sa paaralang ito.
+        translation: There are many good memories in this school.
+        answer: alaala
+        options:
+          - alaala
+          - kaklase
+          - larawan
+      - type: translate
+        prompt_tl: Magkakahiwalay na tayo pagkatapos nito.
+        answer_en: We'll go our separate ways after this.
+        extra_words:
+          - together
+          - tomorrow
+          - teacher

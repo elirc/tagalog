@@ -1,0 +1,416 @@
+# Generated from 049-greetings-time-of-day.yaml. Review pass 3 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: greetings-time-of-day-review-03
+title: Greetings through the day - Review 3
+section: foundations
+description: "Review greetings through the day. Recommended interval: three days later."
+tip: Answer from memory before using choices or hints. This active recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: greetings-time-of-day-3-review-03
+    title: How are you - Active recall
+    xp: 10
+    exercises:
+      - audio: okay_lang_medyo_pagod
+        audio_text: Okay lang, medyo pagod.
+        type: choice
+        prompt: "'Okay lang, medyo pagod' means..."
+        answer: I'm okay, a bit tired
+        distractors:
+          - I'm great, very energetic
+          - I'm sick today
+          - I'm busy right now
+      - audio: mabuti_naman_ikaw
+        type: listen
+        answer_tl: Mabuti naman ikaw
+        extra_words:
+          - ayos
+          - salamat
+      - type: translate
+        prompt_tl: Kumusta ang pamilya ninyo?
+        answer_en: How is your family?
+        extra_words:
+          - work
+          - house
+          - where
+      - type: match
+        pairs:
+          - tl: Kumusta ka?
+            en: How are you?
+          - tl: Kumusta po kayo?
+            en: How are you, sir or ma'am?
+          - tl: Mabuti naman.
+            en: I'm fine.
+          - tl: Ayos lang.
+            en: I'm okay.
+      - audio: kumusta_po_kayo
+        audio_text: Kumusta po kayo?
+        type: choice
+        prompt: Which greeting is the polite form for an elder?
+        answer: Kumusta po kayo?
+        distractors:
+          - Kumusta ka?
+          - Kumusta sila?
+          - Kumusta tayo?
+      - type: translate
+        prompt_en: I'm fine, how about you?
+        answer_tl: Mabuti naman, ikaw?
+        extra_words:
+          - masama
+          - salamat
+          - bukas
+      - type: translate
+        prompt_tl: Ayos lang po ako, salamat.
+        answer_en: I'm okay, thank you.
+        extra_words:
+          - tired
+          - sorry
+          - goodbye
+      - type: fill_blank
+        sentence: ___ po kayo ngayong umaga?
+        translation: How are you this morning?
+        answer: Kumusta
+        options:
+          - Kumusta
+          - Magkano
+          - Nasaan
+  - id: greetings-time-of-day-4-review-03
+    title: Meeting someone - Active recall
+    xp: 10
+    exercises:
+      - audio: taga_saan_ka
+        type: listen
+        answer_tl: Taga-saan ka
+        extra_words:
+          - sino
+          - kailan
+      - type: translate
+        prompt_tl: Taga-Cebu po ako.
+        answer_en: I am from Cebu.
+        extra_words:
+          - Manila
+          - going
+          - tomorrow
+      - type: match
+        pairs:
+          - tl: Ikinagagalak kong makilala ka.
+            en: Nice to meet you.
+          - tl: Ano ang pangalan mo?
+            en: What is your name?
+          - tl: Ako si
+            en: I am
+          - tl: taga-saan
+            en: from where
+      - audio: ikinagagalak_kong_makilala_ka
+        audio_text: Ikinagagalak kong makilala ka.
+        type: choice
+        prompt: "'Ikinagagalak kong makilala ka' means..."
+        answer: Nice to meet you
+        distractors:
+          - See you tomorrow
+          - Thank you very much
+          - Please come in
+      - type: translate
+        prompt_en: I am Ana, nice to meet you.
+        answer_tl: Ako si Ana, ikinagagalak kong makilala ka.
+        extra_words:
+          - paalam
+          - saan
+          - salamat
+      - type: translate
+        prompt_tl: Taga-saan ka?
+        answer_en: Where are you from?
+        extra_words:
+          - who
+          - when
+          - going
+      - type: fill_blank
+        sentence: Ako ___ Ben, taga-Maynila.
+        translation: I am Ben, from Manila.
+        answer: si
+        options:
+          - si
+          - ang
+          - sa
+      - audio: ano_po_ang_pangalan_ninyo
+        audio_text: Ano po ang pangalan ninyo?
+        type: choice
+        prompt: How do you ask a stranger's name politely?
+        answer: Ano po ang pangalan ninyo?
+        distractors:
+          - Sino ka ba talaga?
+          - Nasaan ang pangalan mo?
+          - Magkano ang pangalan mo?
+  - id: greetings-time-of-day-5-review-03
+    title: Greeting through the day - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Umuwi siya nang madaling-araw.
+        answer_en: He went home at dawn.
+        extra_words:
+          - noon
+          - left
+          - worked
+      - type: match
+        pairs:
+          - tl: madaling-araw
+            en: dawn
+          - tl: hatinggabi
+            en: midnight
+          - tl: buong araw
+            en: all day
+          - tl: araw-araw
+            en: every day
+      - audio: madaling_araw
+        audio_text: Madaling-araw.
+        type: choice
+        prompt: "'Madaling-araw' means..."
+        answer: The very early hours before sunrise
+        distractors:
+          - Late afternoon
+          - Right after lunch
+          - Just before dinner
+      - type: translate
+        prompt_en: I greet my neighbors every day.
+        answer_tl: Binabati ko ang mga kapitbahay ko araw-araw.
+        extra_words:
+          - minsan
+          - bukas
+          - wala
+      - type: translate
+        prompt_tl: Gising pa ako nang hatinggabi.
+        answer_en: I was still awake at midnight.
+        extra_words:
+          - morning
+          - asleep
+          - tired
+      - type: fill_blank
+        sentence: Nagtatrabaho siya ng ___ araw.
+        translation: She works the whole day.
+        answer: buong
+        options:
+          - buong
+          - isang
+          - walang
+      - audio: magandang_gabi
+        audio_text: Magandang gabi.
+        type: choice
+        prompt: Which greeting fits at 11 in the evening?
+        answer: Magandang gabi
+        distractors:
+          - Magandang umaga
+          - Magandang tanghali
+          - Magandang hapon
+      - audio: gising_pa_ako_nang_hatinggabi
+        type: listen
+        answer_tl: Gising pa ako nang hatinggabi
+        extra_words:
+          - umaga
+          - tulog
+  - id: greetings-time-of-day-6-review-03
+    title: A short exchange - Active recall
+    xp: 10
+    exercises:
+      - audio: magandang_hapon_po_lola
+        audio_text: Magandang hapon po, Lola.
+        type: choice
+        prompt: You pass an elderly neighbor in the afternoon. The best greeting is...
+        answer: Magandang hapon po, Lola
+        distractors:
+          - Uy, kumusta ka
+          - Hoy Lola
+          - Lola, saan ka pupunta
+      - type: translate
+        prompt_en: Good evening, I am your new neighbor.
+        answer_tl: Magandang gabi po, ako po ang bagong kapitbahay ninyo.
+        extra_words:
+          - luma
+          - paalam
+          - bukas
+      - type: match
+        pairs:
+          - tl: Magandang umaga po.
+            en: Good morning.
+          - tl: Kumusta po kayo?
+            en: How are you?
+          - tl: Mabuti po naman.
+            en: I'm well.
+          - tl: Sige po, mauna na ako.
+            en: Alright, I'll go ahead.
+      - type: translate
+        prompt_tl: Sige po, mauna na ako.
+        answer_en: Alright, I'll go ahead.
+        accept:
+          - Okay
+          - I'll go on ahead
+        extra_words:
+          - wait
+          - arrive
+          - tomorrow
+      - type: fill_blank
+        sentence: Magandang gabi po, ___ po kayo?
+        translation: Good evening, how are you?
+        answer: kumusta
+        options:
+          - kumusta
+          - magkano
+          - nasaan
+      - audio: magandang_hapon_po_lola
+        type: listen
+        answer_tl: Magandang hapon po Lola
+        extra_words:
+          - umaga
+          - gabi
+      - audio: mabuti_po_naman_kayo_po
+        audio_text: Mabuti po naman, kayo po?
+        type: choice
+        prompt: A polite reply to 'Kumusta po kayo?' from an elder is...
+        answer: Mabuti po naman, kayo po?
+        distractors:
+          - Wala akong sagot
+          - Bakit mo tinatanong
+          - Huwag na po tayong mag-usap
+      - type: translate
+        prompt_en: Good morning, may I ask something?
+        answer_tl: Magandang umaga po, pwede po bang magtanong?
+        extra_words:
+          - gabi
+          - paalam
+          - salamat
+  - id: greetings-time-of-day-1-review-03
+    title: Morning and noon - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Magandang umaga po sa inyo.
+        answer_en: Good morning to you.
+        extra_words:
+          - evening
+          - afternoon
+          - goodbye
+      - type: fill_blank
+        sentence: Magandang ___ po, kumusta kayo?
+        translation: Good morning, how are you?
+        answer: umaga
+        options:
+          - umaga
+          - gabi
+          - hapon
+      - audio: magandang_umaga_po
+        type: listen
+        answer_tl: Magandang umaga po
+        extra_words:
+          - hapon
+          - gabi
+      - audio: magandang_umaga_rin_po
+        audio_text: Magandang umaga rin po.
+        type: choice
+        prompt: Someone says 'Magandang umaga po.' You reply...
+        answer: Magandang umaga rin po
+        distractors:
+          - Paalam na po
+          - Salamat sa pagkain
+          - Nasaan po kayo
+      - type: translate
+        prompt_en: Good midday, sir.
+        answer_tl: Magandang tanghali po.
+        extra_words:
+          - umaga
+          - gabi
+          - paalam
+      - type: match
+        pairs:
+          - tl: magandang umaga
+            en: good morning
+          - tl: magandang tanghali
+            en: good midday
+          - tl: umaga
+            en: morning
+          - tl: tanghali
+            en: noon
+      - audio: magandang_umaga_po
+        audio_text: Magandang umaga po.
+        type: choice
+        prompt: You greet a neighbor at 8 in the morning. You say...
+        answer: Magandang umaga po
+        distractors:
+          - Magandang gabi po
+          - Magandang hapon po
+          - Paalam po
+      - audio: tanghali
+        audio_text: Tanghali.
+        type: choice
+        prompt: "'Tanghali' means..."
+        answer: Noon or midday
+        distractors:
+          - Midnight
+          - Evening
+          - Dawn
+  - id: greetings-time-of-day-2-review-03
+    title: Afternoon and evening - Active recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Magandang ___ po, kadarating ko lang.
+        translation: Good evening, I just arrived.
+        answer: gabi
+        options:
+          - gabi
+          - umaga
+          - tanghali
+      - audio: magandang_hapon
+        audio_text: Magandang hapon.
+        type: choice
+        prompt: At 3 in the afternoon you would say...
+        answer: Magandang hapon
+        distractors:
+          - Magandang umaga
+          - Magandang gabi
+          - Magandang tanghali
+      - audio: magandang_gabi_po
+        type: listen
+        answer_tl: Magandang gabi po
+        extra_words:
+          - hapon
+          - umaga
+      - type: translate
+        prompt_tl: Magandang hapon po, pasok po kayo.
+        answer_en: Good afternoon, please come in.
+        extra_words:
+          - leave
+          - night
+          - thanks
+      - type: match
+        pairs:
+          - tl: magandang hapon
+            en: good afternoon
+          - tl: magandang gabi
+            en: good evening
+          - tl: hapon
+            en: afternoon
+          - tl: gabi
+            en: night
+      - audio: magandang_gabi_po
+        audio_text: Magandang gabi po.
+        type: choice
+        prompt: You arrive at 7 in the evening. You greet with...
+        answer: Magandang gabi po
+        distractors:
+          - Magandang umaga po
+          - Magandang tanghali po
+          - Magandang hapon po
+      - type: translate
+        prompt_en: Good afternoon, everyone.
+        answer_tl: Magandang hapon po sa inyong lahat.
+        extra_words:
+          - umaga
+          - paalam
+          - salamat
+      - type: translate
+        prompt_tl: Magandang gabi rin po.
+        answer_en: Good evening to you too.
+        extra_words:
+          - morning
+          - thank
+          - goodbye

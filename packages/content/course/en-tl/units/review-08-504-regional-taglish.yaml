@@ -1,0 +1,584 @@
+# Generated from 504-regional-taglish.yaml. Review pass 8 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: regional-taglish-review-08
+title: Regions & Taglish - Review 8
+section: culture-and-media
+description: "Review regions & taglish. Recommended interval: three months later."
+tip: Answer from memory before using choices or hints. This long-term retention pass changes the exercise
+  order between reviews.
+lessons:
+  - id: regional-taglish-8-review-08
+    title: Isang bansa, maraming dila - Long-term retention
+    xp: 15
+    exercises:
+      - type: choice
+        prompt: Which statement is true about Filipino and Tagalog?
+        answer: Filipino is based on Tagalog but officially open to other languages
+        distractors:
+          - They are two completely unrelated languages
+          - Filipino is older than Tagalog
+          - Only Filipino is spoken in Manila
+      - audio: taglish
+        type: listen
+        answer_tl: Taglish
+        extra_words:
+          - Filipino
+          - wika
+      - type: translate
+        prompt_en: I understand a little Cebuano, but I answer in Tagalog.
+        answer_tl: Nakakaintindi ako ng konting Sebwano, pero sumasagot ako sa Tagalog.
+        extra_words:
+          - Ingles
+          - hindi
+          - mabilis
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: Isang bansa, maraming ___.
+        translation: One country, many tongues.
+        answer: dila
+        options:
+          - dila
+          - bahay
+          - isla
+      - audio: higit_sa_isandaang_wika_ang_sinasalita
+        type: translate
+        prompt_tl: Higit sa isandaang wika ang sinasalita sa buong bansa.
+        answer_en: More than a hundred languages are spoken across the country.
+        accept:
+          - Over a hundred languages are spoken in the whole country
+        extra_words:
+          - written
+          - city
+          - ten
+      - type: match
+        pairs:
+          - tl: rehiyon
+            en: region
+          - tl: bansa
+            en: country
+          - tl: dila
+            en: tongue
+      - audio: hindi_po_tagalog_po_ako_pero_natututo_ako
+        audio_text: Hindi po, Tagalog po ako, pero natututo ako.
+        type: choice
+        prompt: "Someone from Manila visiting Cebu says 'Bisaya ka ba?' — the polite reply if you aren't:"
+        answer: Hindi po, Tagalog po ako, pero natututo ako.
+        distractors:
+          - Hindi ko alam iyan.
+          - Bakit mo tinatanong?
+          - Ayoko ng Bisaya.
+      - audio: nakabase_sa_tagalog_ang_filipino
+        type: fill_blank
+        sentence: Nakabase sa Tagalog ang Filipino, pero bukas ito sa ibang ___.
+        translation: Filipino is based on Tagalog, but it is open to other languages.
+        answer: wika
+        options:
+          - wika
+          - bansa
+          - tao
+  - id: regional-taglish-1-review-08
+    title: Mga wika ng Pilipinas - Long-term retention
+    xp: 10
+    exercises:
+      - audio: ibat_iba_ang_wika_sa_bawat_rehiyon
+        type: fill_blank
+        sentence: Iba't iba ang ___ sa bawat rehiyon ng bansa.
+        translation: The language is different in each region of the country.
+        answer: wika
+        options:
+          - wika
+          - pagkain
+          - panahon
+      - type: choice
+        prompt: "'Ano ang tawag ninyo dito sa inyo?' is asking..."
+        answer: What word do you use for it where you're from?
+        distractors:
+          - What did you say to them?
+          - Where are you going?
+          - Who taught you Tagalog?
+      - audio: filipino
+        type: listen
+        answer_tl: Filipino
+        extra_words:
+          - Tagalog
+          - Ingles
+      - type: translate
+        prompt_en: I speak Tagalog and a little Cebuano.
+        answer_tl: Nagsasalita ako ng Tagalog at konting Sebwano.
+        extra_words:
+          - Ilokano
+          - marami
+          - hindi
+        grading:
+          ng_nang: true
+      - type: fill_blank
+        sentence: ___ ang pangunahing wika sa Cebu.
+        translation: Cebuano is the main language in Cebu.
+        answer: Sebwano
+        options:
+          - Sebwano
+          - Ilokano
+          - Bikolano
+      - audio: ilang_wika_ang_sinasalita_sa_pilipinas
+        type: translate
+        prompt_tl: Ilang wika ang sinasalita sa Pilipinas?
+        answer_en: How many languages are spoken in the Philippines?
+        accept:
+          - How many languages do they speak in the Philippines?
+        extra_words:
+          - people
+          - city
+          - write
+      - audio: filipino
+        audio_text: Filipino
+        type: choice
+        prompt: The national language of the Philippines is officially called...
+        answer: Filipino
+        distractors:
+          - Tagalog
+          - Sebwano
+          - Ingles
+      - type: match
+        pairs:
+          - tl: wika
+            en: language
+          - tl: Sebwano
+            en: Cebuano
+          - tl: Ilokano
+            en: Ilocano
+  - id: regional-taglish-2-review-08
+    title: Sebwano at Bisaya - Long-term retention
+    xp: 10
+    exercises:
+      - audio: maayong_buntag
+        audio_text: Maayong buntag
+        type: choice
+        prompt: Which Cebuano phrase means 'good morning'?
+        answer: Maayong buntag
+        distractors:
+          - Naimbag nga bigat
+          - Marhay na aga
+          - Magandang umaga
+      - type: fill_blank
+        sentence: ___ ka ba? Parang Bisaya ang punto mo.
+        translation: Are you from Cebu? Your accent sounds Bisaya.
+        answer: Taga-Cebu
+        options:
+          - Taga-Cebu
+          - Taga-Maynila
+          - Taga-Ilocos
+        grading:
+          hyphens: true
+      - audio: wala_ko_kasabot
+        type: listen
+        answer_tl: Wala ko kasabot
+        extra_words:
+          - hindi
+          - maintindihan
+      - audio: marami_sa_mga_kaibigan_ko_sa_davao
+        type: translate
+        prompt_tl: Marami sa mga kaibigan ko sa Davao ay Bisaya ang unang wika.
+        answer_en: For many of my friends in Davao, Bisaya is their first language.
+        accept:
+          - Many of my friends in Davao have Bisaya as their first language
+        extra_words:
+          - second
+          - Manila
+          - city
+      - type: fill_blank
+        sentence: Hindi ko maintindihan ang ___, Tagalog lang ang alam ko.
+        translation: I don't understand Cebuano, I only know Tagalog.
+        answer: Sebwano
+        options:
+          - Sebwano
+          - Tagalog
+          - Ingles
+      - audio: wala_ko_kasabot
+        audio_text: Wala ko kasabot.
+        type: choice
+        prompt: "A Bisaya speaker says 'Wala ko kasabot.' They mean:"
+        answer: I don't understand.
+        distractors:
+          - I'm not going.
+          - There is nothing.
+          - I don't have it.
+      - type: translate
+        prompt_en: My mother is from Cebu, so she speaks Cebuano.
+        answer_tl: Taga-Cebu ang nanay ko, kaya Sebwano ang salita niya.
+        extra_words:
+          - Ilokano
+          - ama
+          - hindi
+      - type: match
+        pairs:
+          - tl: salamat (Tagalog)
+            en: thank you
+          - tl: salamat (Sebwano)
+            en: thank you — same word
+          - tl: maayong buntag
+            en: good morning (Cebuano)
+  - id: regional-taglish-3-review-08
+    title: Ilokano at Bikol - Long-term retention
+    xp: 10
+    exercises:
+      - audio: hilaga_ng_luzon
+        audio_text: hilaga ng Luzon
+        type: choice
+        prompt: "'Ilocano' speakers are mostly from..."
+        answer: The north of Luzon
+        distractors:
+          - The Visayas
+          - Mindanao
+          - Metro Manila
+      - type: match
+        pairs:
+          - tl: naimbag nga bigat
+            en: good morning (Ilocano)
+          - tl: marhay na aga
+            en: good morning (Bikol)
+          - tl: punto
+            en: accent
+      - type: fill_blank
+        sentence: Sa Ilocos, ___ nga bigat ang bati sa umaga.
+        translation: In Ilocos, the morning greeting is naimbag nga bigat.
+        answer: naimbag
+        options:
+          - naimbag
+          - marhay
+          - maayong
+      - audio: marhay_na_aga
+        audio_text: Marhay na aga
+        type: choice
+        prompt: Which greeting is Bikol?
+        answer: Marhay na aga
+        distractors:
+          - Naimbag nga bigat
+          - Maayong buntag
+          - Magandang umaga
+      - audio: hilaga_ng_luzon
+        type: listen
+        answer_tl: hilaga ng Luzon
+        extra_words:
+          - timog
+          - Visayas
+      - type: translate
+        prompt_en: How do you say "water" in Ilocano?
+        answer_tl: Paano sabihin ang "tubig" sa Ilokano?
+        accept:
+          - Paano mo sasabihin ang "tubig" sa Ilokano?
+        extra_words:
+          - Sebwano
+          - ano
+          - saan
+      - type: fill_blank
+        sentence: Ang ___ ay ang paraan ng pagbigkas ng isang lugar.
+        translation: An accent is the way a place pronounces things.
+        answer: punto
+        options:
+          - punto
+          - wika
+          - salita
+      - audio: may_kakaibang_punto_siya
+        type: translate
+        prompt_tl: May kakaibang punto siya dahil taga-Bikol ang tatay niya.
+        answer_en: He has a distinct accent because his father is from Bikol.
+        accept:
+          - She has a distinct accent because her father is from Bikol
+          - He has an unusual accent because his dad is from Bikol
+        extra_words:
+          - mother
+          - city
+          - sings
+  - id: regional-taglish-4-review-08
+    title: Ano ang Taglish? - Long-term retention
+    xp: 10
+    exercises:
+      - audio: nag_download_ako_ng_file_kagabi
+        type: translate
+        prompt_tl: Nag-download ako ng file kagabi pero na-corrupt.
+        answer_en: I downloaded a file last night but it got corrupted.
+        accept:
+          - I downloaded the file last night but it got corrupted
+        extra_words:
+          - tomorrow
+          - sent
+          - phone
+        grading:
+          ng_nang: true
+      - type: match
+        pairs:
+          - tl: nag-download
+            en: downloaded
+          - tl: mag-book
+            en: to book (a ticket)
+          - tl: na-stress
+            en: got stressed
+      - audio: taglish
+        audio_text: Taglish
+        type: choice
+        prompt: "'Taglish' is..."
+        answer: Tagalog and English mixed in one sentence
+        distractors:
+          - Tagalog written in English letters
+          - A dialect spoken only in Cebu
+          - Old-fashioned formal Tagalog
+      - type: fill_blank
+        sentence: Sobrang ___ ako sa trabaho ngayong linggo.
+        translation: I'm so stressed at work this week.
+        answer: na-stress
+        options:
+          - na-stress
+          - nag-stress
+          - stress
+        grading:
+          hyphens: true
+      - audio: taglish
+        type: listen
+        answer_tl: Taglish
+        extra_words:
+          - Tagalog
+          - Ingles
+      - type: translate
+        prompt_en: I'll text you later.
+        answer_tl: Ite-text kita mamaya.
+        accept:
+          - Magte-text ako sa iyo mamaya
+        extra_words:
+          - kahapon
+          - tinawagan
+          - bukas
+      - type: fill_blank
+        sentence: ___-meeting kami mamayang alas-tres.
+        translation: We have a meeting at three later.
+        answer: Mag
+        options:
+          - Mag
+          - Nag
+          - Ma
+      - audio: na_late_ako_kasi_traffic_sa_edsa
+        audio_text: Na-late ako kasi traffic sa EDSA.
+        type: choice
+        prompt: Which is natural Manila Taglish?
+        answer: Na-late ako kasi traffic sa EDSA.
+        distractors:
+          - Ako ay naantala dahil sa kasikipan ng daan.
+          - I was late because traffic sa EDSA it was.
+          - Late ako dahil sa trapik ng EDSA ay.
+  - id: regional-taglish-5-review-08
+    title: Malalim na Tagalog - Long-term retention
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Sa paaralan, ___ na Tagalog ang ginagamit sa mga aklat.
+        translation: At school, deep Tagalog is used in the books.
+        answer: malalim
+        options:
+          - malalim
+          - mabilis
+          - mababaw
+      - type: translate
+        prompt_en: That word is rarely used in everyday conversation.
+        answer_tl: Bihirang gamitin ang salitang iyon sa pang-araw-araw na usapan.
+        extra_words:
+          - lahat
+          - madalas
+          - Ingles
+        grading:
+          ng_nang: true
+          hyphens: true
+      - audio: ang_lalim_ng_tagalog_mo
+        audio_text: Ang lalim ng Tagalog mo!
+        type: choice
+        prompt: "Someone says 'Ang lalim ng Tagalog mo!' They mean:"
+        answer: Your Tagalog is very formal / old-school
+        distractors:
+          - Your Tagalog is wrong
+          - You speak too fast
+          - You sound foreign
+      - type: match
+        pairs:
+          - tl: salumpuwit
+            en: chair (deep Tagalog, jokingly)
+          - tl: sipnayan
+            en: mathematics (deep Tagalog)
+          - tl: malalim
+            en: deep
+      - type: fill_blank
+        sentence: Purong Tagalog ang tula, kaya medyo ___ intindihin.
+        translation: The poem is pure Tagalog, so it's a bit hard to understand.
+        answer: mahirap
+        options:
+          - mahirap
+          - madali
+          - mabilis
+      - audio: kompyuter
+        audio_text: kompyuter
+        type: choice
+        prompt: Which is a common everyday word for 'computer'?
+        answer: kompyuter
+        distractors:
+          - makinang pambilang
+          - sipnayan
+          - salumpuwit
+      - audio: ang_lalim_ng_tagalog_mo
+        type: listen
+        answer_tl: Ang lalim ng Tagalog mo
+        extra_words:
+          - bilis
+          - salita
+        grading:
+          ng_nang: true
+      - audio: mas_natural_kung_sasabihin_mong_upuan
+        type: translate
+        prompt_tl: Mas natural kung sasabihin mong "upuan" kaysa "salumpuwit".
+        answer_en: It's more natural if you say "upuan" than "salumpuwit".
+        accept:
+          - It is more natural to say "upuan" than "salumpuwit"
+        extra_words:
+          - wrong
+          - faster
+          - school
+  - id: regional-taglish-6-review-08
+    title: Kailan mag-Ingles - Long-term retention
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Can we speak in Tagalog instead?
+        answer_tl: Pwede bang sa Tagalog na lang tayo?
+        accept:
+          - Pwede ba tayong mag-Tagalog na lang?
+        extra_words:
+          - Ingles
+          - hindi
+          - bukas
+      - type: fill_blank
+        sentence: Piliin ang wikang komportable para sa ___ mo.
+        translation: Choose a language that is comfortable for the person you are speaking with.
+        answer: kausap
+        options:
+          - kausap
+          - upuan
+          - pagkain
+      - audio: sa_opisina_ingles_kami_sa_bahay_purong_tagalog
+        type: translate
+        prompt_tl: Sa opisina, Ingles kami; sa bahay, purong Tagalog.
+        answer_en: At the office we speak English; at home, pure Tagalog.
+        accept:
+          - In the office we use English; at home, pure Tagalog
+        extra_words:
+          - school
+          - never
+          - Cebuano
+      - type: match
+        pairs:
+          - tl: pormal
+            en: formal
+          - tl: pabalang
+            en: rude / blunt
+          - tl: magalang
+            en: respectful
+      - type: choice
+        prompt: What usually guides language choice in a presentation?
+        answer: The audience, setting, and speakers' shared language
+        distractors:
+          - Deep Tagalog only
+          - Cebuano only
+          - Spanish
+      - audio: nahihiya_akong_mag_ingles
+        type: fill_blank
+        sentence: Nahihiya akong mag-Ingles kasi baka ___ ang tingin nila sa akin.
+        translation: I'm shy about speaking English because they might think I'm showing off.
+        answer: mayabang
+        options:
+          - mayabang
+          - mahiyain
+          - tahimik
+      - type: choice
+        prompt: Which approach best respects another person's language preference?
+        answer: Use the language they understand and prefer when possible
+        distractors:
+          - Always use English
+          - Always use Tagalog
+          - Correct their accent first
+      - audio: sa_opisina_ingles_kami_sa_bahay_purong_tagalog
+        type: listen
+        answer_tl: Sa opisina, Ingles kami; sa bahay, purong Tagalog
+        accept:
+          - Sa opisina Ingles kami sa bahay purong Tagalog
+        extra_words:
+          - paaralan
+          - kaibigan
+  - id: regional-taglish-7-review-08
+    title: Paglipat ng wika - Long-term retention
+    xp: 10
+    exercises:
+      - audio: nag_code_switch_siya
+        type: listen
+        answer_tl: Nag-code-switch siya sa gitna ng sentence
+        accept:
+          - Nag code switch siya sa gitna ng sentence
+        extra_words:
+          - wika
+          - salita
+        grading:
+          hyphens: true
+      - audio: kapag_may_kasamang_bata_tagalog_kami
+        type: translate
+        prompt_tl: Kapag may kasamang bata, Tagalog kami; kapag trabaho, Ingles.
+        answer_en: When there's a child with us we use Tagalog; for work, English.
+        accept:
+          - When a child is with us we speak Tagalog; at work, English
+        extra_words:
+          - never
+          - market
+          - sings
+      - type: fill_blank
+        sentence: Depende sa ___ ko kung mag-Ingles ako o hindi.
+        translation: Whether I speak English depends on who I'm talking to.
+        answer: kausap
+        options:
+          - kausap
+          - kaibigan
+          - kapatid
+      - type: translate
+        prompt_en: I switch to Tagalog when I'm angry.
+        answer_tl: Lumilipat ako sa Tagalog kapag galit ako.
+        extra_words:
+          - masaya
+          - Ingles
+          - bukas
+      - audio: nag_code_switch_siya
+        audio_text: Nag-code-switch siya sa gitna ng sentence.
+        type: choice
+        prompt: "'Nag-code-switch siya sa gitna ng sentence.' This means..."
+        answer: They changed language mid-sentence
+        distractors:
+          - They stopped talking
+          - They repeated the sentence
+          - They corrected their grammar
+      - type: match
+        pairs:
+          - tl: paglipat ng wika
+            en: code-switching
+          - tl: gamitin
+            en: to use
+          - tl: kausap
+            en: the person you're talking to
+      - type: fill_blank
+        sentence: ___ mo ang wikang komportable ka, walang mali doon.
+        translation: Use the language you're comfortable in; there's nothing wrong with that.
+        answer: Gamitin
+        options:
+          - Gamitin
+          - Kalimutan
+          - Itago
+      - audio: na_approve_na_ang_request_ko_kahapon
+        audio_text: Na-approve na ang request ko kahapon.
+        type: choice
+        prompt: Which sentence keeps Tagalog grammar while borrowing English words?
+        answer: Na-approve na ang request ko kahapon.
+        distractors:
+          - My request approved was yesterday.
+          - Approve na my request kahapon ay.
+          - Kahapon request ko approve.

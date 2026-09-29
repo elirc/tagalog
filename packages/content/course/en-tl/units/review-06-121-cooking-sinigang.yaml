@@ -1,0 +1,413 @@
+# Generated from 121-cooking-sinigang.yaml. Review pass 6 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: cooking-sinigang-review-06
+title: Cooking sinigang - Review 6
+section: everyday
+description: "Review cooking sinigang. Recommended interval: one month later."
+tip: Answer from memory before using choices or hints. This durable recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: cooking-sinigang-6-review-06
+    title: At the table - Durable recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Pass me the ladle, please.
+        answer_tl: Pakiabot ng sandok.
+        extra_words:
+          - mangkok
+          - salamat
+          - kutsara
+      - type: match
+        pairs:
+          - tl: mangkok
+            en: bowl
+          - tl: sandok
+            en: ladle
+          - tl: sawsawan
+            en: dipping sauce
+          - tl: siling labuyo
+            en: bird's eye chili
+      - audio: sinigang_na_baboy_po
+        audio_text: Sinigang na baboy po.
+        type: choice
+        prompt: Someone asks 'Ano ang ulam?' and it is sinigang. Answer.
+        answer: Sinigang na baboy po
+        distractors:
+          - Adobong manok po
+          - Wala pa pong ulam
+          - Bukas na po
+      - type: translate
+        prompt_en: Sinigang with rice is the best on a rainy day.
+        answer_tl: Sinigang na may kanin ang pinakamasarap kapag umuulan.
+        extra_words:
+          - adobo
+          - mainit
+          - bukas
+      - audio: sige_po_marami_pa_sa_kaldero
+        audio_text: Sige po, marami pa sa kaldero.
+        type: choice
+        prompt: A guest asks for more soup. What do you say?
+        answer: Sige po, marami pa sa kaldero
+        distractors:
+          - Ubos na po ang sabaw
+          - Malamig na po ang sabaw
+          - Wala po kaming mangkok
+      - audio: pakiabot_ng_sandok
+        type: listen
+        answer_tl: Pakiabot ng sandok
+        extra_words:
+          - mangkok
+          - salamat
+      - type: fill_blank
+        sentence: Mainit pa ang sabaw, ___ ka.
+        translation: The soup is still hot, be careful.
+        answer: mag-ingat
+        options:
+          - mag-ingat
+          - magmadali
+          - matulog
+      - type: translate
+        prompt_tl: Maglagay ka ng sili sa sawsawan.
+        answer_en: Put some chili in the dipping sauce.
+        extra_words:
+          - bowl
+          - soup
+          - salt
+  - id: cooking-sinigang-1-review-06
+    title: Sour soup words - Durable recall
+    xp: 10
+    exercises:
+      - audio: maasim_ang_sabaw
+        type: listen
+        answer_tl: Maasim ang sabaw
+        extra_words:
+          - matamis
+          - malamig
+      - type: fill_blank
+        sentence: Sampalok ang ___ ko sa sinigang.
+        translation: Tamarind is my souring agent for sinigang.
+        answer: pampaasim
+        options:
+          - pampaasim
+          - pampalasa
+          - pampatamis
+      - type: translate
+        prompt_tl: Maasim ang sabaw ng sinigang.
+        answer_en: The sinigang broth is sour.
+        extra_words:
+          - sweet
+          - salty
+          - cold
+      - audio: sampalok
+        audio_text: Sampalok.
+        type: choice
+        prompt: "'Sampalok' means..."
+        answer: Tamarind
+        distractors:
+          - Tomato
+          - Onion
+          - Radish
+      - audio: maasim
+        audio_text: Maasim.
+        type: choice
+        prompt: "'Maasim' means..."
+        answer: Sour
+        distractors:
+          - Salty
+          - Sweet
+          - Bitter
+      - type: match
+        pairs:
+          - tl: sabaw
+            en: soup
+          - tl: asim
+            en: sourness
+          - tl: sampalok
+            en: tamarind
+          - tl: pampaasim
+            en: souring agent
+      - type: translate
+        prompt_en: I like sinigang when it's very sour.
+        answer_tl: Gusto ko ang sinigang kapag sobrang asim.
+        extra_words:
+          - tamis
+          - ayaw
+          - malamig
+      - audio: kamias
+        audio_text: Kamias.
+        type: choice
+        prompt: "'Kamias' is used for..."
+        answer: Making the soup sour
+        distractors:
+          - Making the soup sweet
+          - Thickening the soup
+          - Coloring the soup
+  - id: cooking-sinigang-2-review-06
+    title: The vegetables - Durable recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Malata na ang gulay.
+        answer_en: The vegetables have gone soft.
+        extra_words:
+          - firm
+          - raw
+          - sour
+      - audio: ilagay_mo_muna_ang_labanos
+        type: listen
+        answer_tl: Ilagay mo muna ang labanos
+        extra_words:
+          - kangkong
+          - mamaya
+      - audio: labanos_sitaw_at_kangkong
+        audio_text: Labanos, sitaw, at kangkong.
+        type: choice
+        prompt: Which vegetables usually go in sinigang?
+        answer: Labanos, sitaw, at kangkong
+        distractors:
+          - Patatas, karot, at repolyo
+          - Bawang, sibuyas, at luya
+          - Mais, sayote, at kalabasa
+      - type: fill_blank
+        sentence: Huling ilagay ang ___ para hindi malata.
+        translation: Put the water spinach in last so it doesn't go limp.
+        answer: kangkong
+        options:
+          - kangkong
+          - labanos
+          - sampalok
+      - type: translate
+        prompt_en: Add the radish first.
+        answer_tl: Ilagay mo muna ang labanos.
+        extra_words:
+          - kangkong
+          - mamaya
+          - alisin
+      - audio: kangkong
+        audio_text: Kangkong.
+        type: choice
+        prompt: "'Kangkong' means..."
+        answer: Water spinach
+        distractors:
+          - Radish
+          - String beans
+          - Eggplant
+      - type: match
+        pairs:
+          - tl: kangkong
+            en: water spinach
+          - tl: labanos
+            en: radish
+          - tl: sitaw
+            en: string beans
+          - tl: talong
+            en: eggplant
+      - type: translate
+        prompt_tl: Hiwain mo ang talong nang pahaba.
+        answer_en: Slice the eggplant lengthwise.
+        extra_words:
+          - radish
+          - boil
+          - small
+  - id: cooking-sinigang-3-review-06
+    title: The meat or fish - Durable recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Milkfish sinigang is my favorite.
+        answer_tl: Paborito ko ang sinigang na bangus.
+        extra_words:
+          - baboy
+          - ayaw
+          - bukas
+      - type: translate
+        prompt_tl: Mabilis lutuin ang hipon.
+        answer_en: Shrimp cooks quickly.
+        extra_words:
+          - pork
+          - slowly
+          - tender
+      - audio: pakuluan_mo_ang_baboy
+        type: listen
+        answer_tl: Pakuluan mo ang baboy
+        extra_words:
+          - hipon
+          - mamaya
+      - audio: matigas_pa_ang_baboy
+        audio_text: Matigas pa ang baboy.
+        type: choice
+        prompt: How do you say the pork isn't tender yet?
+        answer: Matigas pa ang baboy
+        distractors:
+          - Malambot na ang baboy
+          - Maasim pa ang sabaw
+          - Kulang pa ang gulay
+      - type: fill_blank
+        sentence: Alisin mo ang ___ sa ibabaw ng sabaw.
+        translation: Skim off the scum on top of the broth.
+        answer: bula
+        options:
+          - bula
+          - gulay
+          - asin
+      - type: translate
+        prompt_en: Boil the pork until it's tender.
+        answer_tl: Pakuluan mo ang baboy hanggang lumambot.
+        extra_words:
+          - hipon
+          - mamaya
+          - alisin
+      - audio: sinigang_na_hipon
+        audio_text: Sinigang na hipon.
+        type: choice
+        prompt: "'Sinigang na hipon' means..."
+        answer: Shrimp sinigang
+        distractors:
+          - Pork sinigang
+          - Fish sinigang
+          - Beef sinigang
+      - type: match
+        pairs:
+          - tl: baboy
+            en: pork
+          - tl: hipon
+            en: shrimp
+          - tl: bangus
+            en: milkfish
+          - tl: buto-buto
+            en: bony cut
+  - id: cooking-sinigang-4-review-06
+    title: Adjusting the taste - Durable recall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: sakto
+            en: just right
+          - tl: dagdagan
+            en: to add more
+          - tl: bawasan
+            en: to reduce
+          - tl: patis
+            en: fish sauce
+      - type: translate
+        prompt_tl: Huwag mo nang dagdagan, sakto na.
+        answer_en: Don't add any more, it's just right.
+        extra_words:
+          - salty
+          - cold
+          - taste
+      - type: translate
+        prompt_en: Taste it and add fish sauce if needed.
+        answer_tl: Tikman mo at lagyan ng patis kung kailangan.
+        extra_words:
+          - asukal
+          - bukas
+          - alisin
+      - audio: sakto_na_ang_asim
+        type: listen
+        answer_tl: Sakto na ang asim
+        extra_words:
+          - kulang
+          - tubig
+      - audio: dagdagan_mo_ng_tubig
+        audio_text: Dagdagan mo ng tubig.
+        type: choice
+        prompt: The soup is too sour. What do you do?
+        answer: Dagdagan mo ng tubig
+        distractors:
+          - Dagdagan mo ng sampalok
+          - Dagdagan mo ng kamias
+          - Dagdagan mo ng pampaasim
+      - type: fill_blank
+        sentence: Lagyan mo ng ___ para maalat.
+        translation: Add fish sauce to make it salty.
+        answer: patis
+        options:
+          - patis
+          - asukal
+          - suka
+      - type: translate
+        prompt_tl: Kulang sa asim, dagdagan mo pa.
+        answer_en: It needs more sour, add some more.
+        extra_words:
+          - salt
+          - enough
+          - remove
+      - audio: sakto_na_ang_asim
+        audio_text: Sakto na ang asim.
+        type: choice
+        prompt: "'Sakto na ang asim' means..."
+        answer: The sourness is just right
+        distractors:
+          - It needs more sour
+          - It's too sour
+          - The soup is cold
+  - id: cooking-sinigang-5-review-06
+    title: The whole pot - Durable recall
+    xp: 10
+    exercises:
+      - audio: pakuluan_ang_tubig_ilagay_ang_karne
+        audio_text: Pakuluan ang tubig, ilagay ang karne, tapos ang gulay.
+        type: choice
+        prompt: Which order is right for sinigang?
+        answer: Pakuluan ang tubig, ilagay ang karne, tapos ang gulay
+        distractors:
+          - Ilagay ang gulay, tapos ang tubig
+          - Ilagay ang kangkong, tapos pakuluan
+          - Tikman muna bago pakuluan
+      - type: match
+        pairs:
+          - tl: kaldero
+            en: pot
+          - tl: kumukulo
+            en: boiling
+          - tl: mantsa ng mantika
+            en: oil on the surface
+          - tl: mainit na sabaw
+            en: hot broth
+      - type: translate
+        prompt_tl: Isandok mo ang sabaw sa mangkok.
+        answer_en: Ladle the soup into the bowl.
+        extra_words:
+          - plate
+          - pour
+          - cut
+      - type: translate
+        prompt_en: The soup is ready, let's eat.
+        answer_tl: Luto na ang sabaw, kain na tayo.
+        extra_words:
+          - bukas
+          - hilaw
+          - mamaya
+      - audio: kumukulo_na_ang_sabaw
+        type: listen
+        answer_tl: Kumukulo na ang sabaw
+        extra_words:
+          - malamig
+          - gulay
+      - audio: bagay_ang_sinigang_kapag_malamig_ang_panahon
+        audio_text: Bagay ang sinigang kapag malamig ang panahon.
+        type: choice
+        prompt: How do you say sinigang is good on a cold day?
+        answer: Bagay ang sinigang kapag malamig ang panahon
+        distractors:
+          - Bagay ang sinigang kapag mainit ang panahon
+          - Ayaw ko ng sinigang kapag umuulan
+          - Mahal ang sinigang kapag tag-ulan
+      - type: fill_blank
+        sentence: Malaki ang ___ kasi marami kaming kakain.
+        translation: The pot is big because a lot of us will eat.
+        answer: kaldero
+        options:
+          - kaldero
+          - kutsara
+          - pinggan
+      - type: translate
+        prompt_tl: Kumukulo na ang sabaw.
+        answer_en: The broth is boiling.
+        extra_words:
+          - cold
+          - sour
+          - ready

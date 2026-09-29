@@ -1,0 +1,407 @@
+# Generated from 213-airport-checkin.yaml. Review pass 7 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: airport-checkin-review-07
+title: At the airport - Review 7
+section: out-and-about
+description: "Review at the airport. Recommended interval: six weeks later."
+tip: Answer from memory before using choices or hints. This interleaved practice pass changes the exercise
+  order between reviews.
+lessons:
+  - id: airport-checkin-6-review-07
+    title: A check-in conversation - Interleaved practice
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Alas-onse po ang boarding, gate otso.
+        answer_en: Boarding is at eleven, gate eight.
+        extra_words:
+          - ten
+          - arrival
+          - counter
+      - audio: gate_otso_po_kayo
+        type: listen
+        answer_tl: Gate otso po kayo
+        extra_words:
+          - singko
+          - boarding
+      - type: choice
+        prompt: You are done at the counter. What do you say?
+        answer: Salamat po, aakyat na ako.
+        distractors:
+          - Lumagpas po ng dalawang kilo.
+          - Bawal po ang tubig.
+          - Wala po akong pasaporte.
+      - type: translate
+        prompt_en: Thank you, I will go up to the gate now.
+        answer_tl: Salamat po, aakyat na ako sa gate.
+        extra_words:
+          - bababa
+          - maleta
+          - counter
+      - type: match
+        pairs:
+          - tl: Pasaporte po.
+            en: Your passport, please.
+          - tl: Isang bagahe lang po.
+            en: Just one bag.
+          - tl: Gate otso po kayo.
+            en: You are at gate eight.
+          - tl: Salamat po, paalam.
+            en: Thank you, goodbye.
+      - audio: pasaporte_at_boarding_pass_po
+        audio_text: Pasaporte at boarding pass po.
+        type: choice
+        prompt: The agent opens with 'Pasaporte at boarding pass po.' You should...
+        answer: Hand over both documents
+        distractors:
+          - Put your bag on the belt
+          - Go straight to the gate
+          - Pay the excess fee
+      - type: translate
+        prompt_en: One checked bag and one carry-on.
+        answer_tl: Isang check-in at isang hand-carry po.
+        extra_words:
+          - dalawa
+          - wala
+          - maleta
+      - type: fill_blank
+        sentence: ___ po ba ang flight ko?
+        translation: Is my flight delayed?
+        answer: Naantala
+        options:
+          - Naantala
+          - Puno
+          - Mura
+  - id: airport-checkin-5-review-07
+    title: Finding the gate - Interleaved practice
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Maghintay muna tayo sa ___ .
+        translation: Let us wait in the waiting area first.
+        answer: hintayan
+        options:
+          - hintayan
+          - bulsa
+          - counter
+      - type: translate
+        prompt_tl: Hindi ko narinig ang anunsiyo.
+        answer_en: I did not hear the announcement.
+        extra_words:
+          - gate
+          - ticket
+          - waited
+      - audio: nasaan_po_ang_gate_singko
+        type: listen
+        answer_tl: Nasaan po ang gate singko
+        extra_words:
+          - hintayan
+          - upuan
+      - type: choice
+        prompt: You want to check the time of boarding. You ask...
+        answer: Anong oras po ang boarding?
+        distractors:
+          - Ilan po ang bagahe?
+          - Bawal po ba ang tubig?
+          - Magkano po ang sobra?
+      - type: translate
+        prompt_en: I will eat first before boarding.
+        answer_tl: Kakain muna ako bago mag-boarding.
+        extra_words:
+          - hintayan
+          - gate
+          - uminom
+      - type: match
+        pairs:
+          - tl: pre-departure
+            en: departure area
+          - tl: hintayan
+            en: waiting area
+          - tl: tanghali
+            en: noon
+          - tl: anunsiyo
+            en: announcement
+      - audio: nasa_itaas_po_ang_pre_departure_area
+        audio_text: Nasa itaas po ang pre-departure area.
+        type: choice
+        prompt: "'Nasa itaas po ang pre-departure area' means..."
+        answer: The departure area is upstairs
+        distractors:
+          - The departure area is closed
+          - The departure area is outside
+          - The departure area is on the left
+      - type: translate
+        prompt_en: Where is gate five?
+        answer_tl: Nasaan po ang gate singko?
+        extra_words:
+          - hintayan
+          - upuan
+          - bagahe
+  - id: airport-checkin-4-review-07
+    title: Security - Interleaved practice
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Hubarin niyo po ang sinturon at relo.
+        answer_en: Please take off your belt and watch.
+        extra_words:
+          - shoes
+          - bag
+          - ticket
+      - type: fill_blank
+        sentence: Walang laman ang ___ ko.
+        translation: My pocket is empty.
+        answer: bulsa
+        options:
+          - bulsa
+          - bag
+          - maleta
+      - type: translate
+        prompt_en: Where do I put my laptop?
+        answer_tl: Saan ko po ilalagay ang laptop ko?
+        extra_words:
+          - bulsa
+          - bawal
+          - gate
+      - audio: bawal_po_ang_tubig
+        type: listen
+        answer_tl: Bawal po ang tubig
+        extra_words:
+          - pwede
+          - bulsa
+      - audio: ilabas_po_ang_laptop
+        audio_text: Ilabas po ang laptop.
+        type: choice
+        prompt: The guard says 'Ilabas po ang laptop.' He means...
+        answer: Take out the laptop
+        distractors:
+          - Turn off the laptop
+          - Leave the laptop here
+          - Open the laptop
+      - type: translate
+        prompt_tl: Wala po akong dalang matalas.
+        answer_en: I am not carrying anything sharp.
+        extra_words:
+          - liquid
+          - heavy
+          - empty
+      - type: match
+        pairs:
+          - tl: seguridad
+            en: security
+          - tl: hubarin
+            en: to take off
+          - tl: bulsa
+            en: pocket
+          - tl: bawal
+            en: not allowed
+      - audio: bawal_po_ang_tubig
+        audio_text: Bawal po ang tubig.
+        type: choice
+        prompt: "'Bawal po ang tubig' means..."
+        answer: Water is not allowed
+        distractors:
+          - Water is free
+          - Water is for sale
+          - Water is over there
+  - id: airport-checkin-3-review-07
+    title: Boarding pass and seats - Interleaved practice
+    xp: 10
+    exercises:
+      - audio: pwede_po_bang_magkatabi_kami
+        audio_text: Pwede po bang magkatabi kami?
+        type: choice
+        prompt: "'Pwede po bang magkatabi kami?' means..."
+        answer: Can we sit together?
+        distractors:
+          - Can we board first?
+          - Can we change flights?
+          - Can we check in later?
+      - type: translate
+        prompt_tl: Sa tabi po ng bintana kung pwede.
+        answer_en: By the window if possible.
+        extra_words:
+          - aisle
+          - later
+          - gate
+      - type: fill_blank
+        sentence: Ano po ang numero ng ___ ko?
+        translation: What is my seat number?
+        answer: upuan
+        options:
+          - upuan
+          - gate
+          - maleta
+      - type: translate
+        prompt_en: Here is my boarding pass.
+        answer_tl: Eto po ang boarding pass ko.
+        extra_words:
+          - pasaporte
+          - maleta
+          - gate
+      - audio: eto_po_ang_boarding_pass_ko
+        type: listen
+        answer_tl: Eto po ang boarding pass ko
+        extra_words:
+          - pasaporte
+          - upuan
+      - audio: nasa_labing_apat_a_po_kayo
+        audio_text: Nasa 14A po kayo.
+        type: choice
+        prompt: The agent says 'Nasa 14A po kayo.' That is...
+        answer: Your seat
+        distractors:
+          - Your gate
+          - Your bag tag
+          - Your flight number
+      - type: translate
+        prompt_en: We are three, all together please.
+        answer_tl: Tatlo po kami, magkakatabi sana.
+        extra_words:
+          - dalawa
+          - upuan
+          - gate
+      - type: match
+        pairs:
+          - tl: boarding pass
+            en: boarding pass
+          - tl: numero ng upuan
+            en: seat number
+          - tl: tabi ng bintana
+            en: window side
+          - tl: magkatabi
+            en: seated together
+  - id: airport-checkin-2-review-07
+    title: Weighing the bag - Interleaved practice
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: kilo
+            en: kilo
+          - tl: lumagpas
+            en: to exceed
+          - tl: mabigat
+            en: heavy
+          - tl: magaan
+            en: light
+      - audio: lumagpas_po_ng_dalawang_kilo
+        audio_text: Lumagpas po ng dalawang kilo.
+        type: choice
+        prompt: "'Lumagpas po ng dalawang kilo' means..."
+        answer: It is two kilos over
+        distractors:
+          - It weighs two kilos
+          - It costs two hundred
+          - It is two bags
+      - type: translate
+        prompt_en: My bag is too heavy.
+        answer_tl: Sobrang bigat ng bag ko.
+        extra_words:
+          - magaan
+          - kilo
+          - maleta
+      - type: fill_blank
+        sentence: Pitong ___ lang po ang hand-carry.
+        translation: The hand-carry is only seven kilos.
+        answer: kilo
+        options:
+          - kilo
+          - piso
+          - oras
+      - type: translate
+        prompt_tl: Magkano po ang bayad sa sobra?
+        answer_en: How much is the charge for the excess?
+        extra_words:
+          - ticket
+          - bag
+          - gate
+      - audio: sobrang_bigat_ng_bag_ko
+        type: listen
+        answer_tl: Sobrang bigat ng bag ko
+        extra_words:
+          - magaan
+          - kilo
+      - type: choice
+        prompt: You want to move something to your carry-on. You say...
+        answer: Ililipat ko na lang po sa hand-carry.
+        distractors:
+          - Iiwan ko na lang po ang bag.
+          - Wala po akong pasaporte.
+          - Nasaan po ang gate?
+      - type: translate
+        prompt_en: Can I take out something heavy?
+        answer_tl: Pwede po bang maglabas ng mabigat?
+        extra_words:
+          - magaan
+          - kilo
+          - maleta
+  - id: airport-checkin-1-review-07
+    title: At the counter - Interleaved practice
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: This is my only bag.
+        answer_tl: Ito lang po ang bag ko.
+        extra_words:
+          - maleta
+          - dalawa
+          - wala
+      - type: match
+        pairs:
+          - tl: counter
+            en: check-in counter
+          - tl: pasaporte
+            en: passport
+          - tl: maleta
+            en: suitcase
+          - tl: timbang
+            en: weight
+      - audio: pasaporte
+        audio_text: Pasaporte.
+        type: choice
+        prompt: "'Pasaporte' means..."
+        answer: Passport
+        distractors:
+          - Boarding pass
+          - Suitcase
+          - Ticket counter
+      - audio: ilan_pong_bagahe
+        audio_text: Ilan pong bagahe?
+        type: choice
+        prompt: "'Ilan pong bagahe?' means..."
+        answer: How many bags?
+        distractors:
+          - Where is your bag?
+          - How heavy is your bag?
+          - Is this your bag?
+      - type: translate
+        prompt_tl: Isang maleta lang po.
+        answer_en: Just one suitcase.
+        extra_words:
+          - two
+          - passport
+          - counter
+      - type: fill_blank
+        sentence: Nasa akin po ang ___ ko.
+        translation: I have my passport with me.
+        answer: pasaporte
+        options:
+          - pasaporte
+          - maleta
+          - timbang
+      - audio: isang_maleta_lang_po
+        type: listen
+        answer_tl: Isang maleta lang po
+        extra_words:
+          - dalawa
+          - bagahe
+      - audio: nasaan_po_ang_counter
+        audio_text: Nasaan po ang counter?
+        type: choice
+        prompt: "'Nasaan po ang counter ng Cebu Pacific?' asks for..."
+        answer: The check-in counter location
+        distractors:
+          - The flight schedule
+          - The baggage weight limit
+          - The gate number

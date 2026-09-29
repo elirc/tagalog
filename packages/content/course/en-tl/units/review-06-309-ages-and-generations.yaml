@@ -1,0 +1,415 @@
+# Generated from 309-ages-and-generations.yaml. Review pass 6 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: ages-and-generations-review-06
+title: Ages and generations - Review 6
+section: people-and-work
+description: "Review ages and generations. Recommended interval: one month later."
+tip: Answer from memory before using choices or hints. This durable recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: ages-and-generations-6-review-06
+    title: Small talk about age - Durable recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Hindi halata, mukha ka pang ___.
+        translation: It doesn't show, you still look young.
+        answer: bata
+        options:
+          - bata
+          - matanda
+          - pagod
+      - audio: hindi_na_po_trenta_na_ako
+        audio_text: Hindi na po, trenta na ako.
+        type: choice
+        prompt: Someone says 'Bata ka pa.' A modest reply is...
+        answer: Hindi na po, trenta na ako
+        distractors:
+          - Opo sanggol pa ako
+          - Wala akong edad
+          - Bukas na lang po
+      - type: translate
+        prompt_tl: Ilang taon na po ang anak ninyo?
+        answer_en: How old is your child?
+        extra_words:
+          - house
+          - name
+          - work
+      - type: translate
+        prompt_tl: Magkaklase kami noon kaya magkasing-edad kami.
+        answer_en: We were classmates, so we're the same age.
+        accept:
+          - We used to be classmates so we are the same age
+        extra_words:
+          - neighbors
+          - older
+          - tomorrow
+      - audio: mas_bata_siya_sa_akin_ng_tatlong_taon
+        audio_text: Mas bata siya sa akin ng tatlong taon.
+        type: choice
+        prompt: "'Mas bata siya sa akin ng tatlong taon' means..."
+        answer: She is three years younger than me
+        distractors:
+          - She is three years older than me
+          - We are three years apart in school
+          - She has three children
+      - audio: mas_matanda_ako_sa_kanya_ng_dalawang_taon
+        type: listen
+        answer_tl: Mas matanda ako sa kanya ng dalawang taon
+        extra_words:
+          - bata
+          - tatlong
+      - type: match
+        pairs:
+          - tl: halata
+            en: obvious
+          - tl: edad
+            en: age
+          - tl: mukhang
+            en: looks like
+          - tl: magkasing-edad
+            en: the same age
+      - type: translate
+        prompt_en: We are the same age.
+        answer_tl: Magkasing-edad tayo.
+        extra_words:
+          - magkaiba
+          - sila
+          - bata
+  - id: ages-and-generations-1-review-06
+    title: Asking someone's age - Durable recall
+    xp: 10
+    exercises:
+      - audio: kailan_ang_kaarawan_mo
+        type: listen
+        answer_tl: Kailan ang kaarawan mo
+        extra_words:
+          - saan
+          - bahay
+      - type: translate
+        prompt_tl: Sampung taong gulang ang anak ko.
+        answer_en: My child is ten years old.
+        extra_words:
+          - twenty
+          - brother
+          - birthday
+      - type: fill_blank
+        sentence: Ilang taon na ___ kayo?
+        translation: How old are you, sir?
+        answer: po
+        options:
+          - po
+          - ba
+          - na
+      - type: translate
+        prompt_en: I am twenty-five years old.
+        answer_tl: Beinte-singko anyos na ako.
+        extra_words:
+          - trenta
+          - siya
+          - kaarawan
+      - audio: ilang_taon_ka_na
+        audio_text: Ilang taon ka na?
+        type: choice
+        prompt: "'Ilang taon ka na?' means..."
+        answer: How old are you?
+        distractors:
+          - When is your birthday?
+          - What year is it?
+          - How many siblings?
+      - type: match
+        pairs:
+          - tl: taon
+            en: year
+          - tl: gulang
+            en: age
+          - tl: ilan
+            en: how many
+          - tl: kaarawan
+            en: birthday
+      - type: translate
+        prompt_en: My birthday is in June.
+        answer_tl: Sa Hunyo ang kaarawan ko.
+        extra_words:
+          - Enero
+          - bukas
+          - siya
+      - audio: bata_pa_po_kayo
+        audio_text: Bata pa po kayo.
+        type: choice
+        prompt: Which politely avoids asking an older woman's exact age?
+        answer: Bata pa po kayo
+        distractors:
+          - Ilang taon na po kayo?
+          - Matanda na po kayo
+          - Anong taon po kayo pinanganak?
+  - id: ages-and-generations-2-review-06
+    title: Life stages - Durable recall
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Nasa hustong gulang na siya' means..."
+        answer: He is of legal age now
+        distractors:
+          - He is retired now
+          - He is still a minor
+          - He is in school
+      - audio: nasa_hustong_gulang_na_siya
+        type: listen
+        answer_tl: Nasa hustong gulang na siya
+        extra_words:
+          - bata
+          - pa
+      - type: translate
+        prompt_en: The children are still small.
+        answer_tl: Maliliit pa ang mga bata.
+        extra_words:
+          - malaki
+          - matanda
+          - sila
+      - type: fill_blank
+        sentence: ___ na po ang lola ko, otsenta na siya.
+        translation: My grandmother is elderly now, she's eighty.
+        answer: Matanda
+        options:
+          - Matanda
+          - Bata
+          - Sanggol
+      - type: translate
+        prompt_tl: Teenager pa siya noon.
+        answer_en: She was still a teenager then.
+        accept:
+          - He was still a teenager back then
+        extra_words:
+          - child
+          - tomorrow
+          - tall
+      - audio: sanggol
+        audio_text: Sanggol.
+        type: choice
+        prompt: "'Sanggol' means..."
+        answer: Baby
+        distractors:
+          - Teenager
+          - Grandparent
+          - Toddler who walks
+      - type: match
+        pairs:
+          - tl: sanggol
+            en: baby
+          - tl: bata
+            en: child
+          - tl: kabataan
+            en: youth
+          - tl: matanda
+            en: elderly
+      - type: translate
+        prompt_tl: Menor de edad pa ang kapatid ko.
+        answer_en: My sibling is still a minor.
+        extra_words:
+          - adult
+          - teacher
+          - married
+  - id: ages-and-generations-3-review-06
+    title: Family address terms - Durable recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: My grandmother lives with us.
+        answer_tl: Kasama namin ang lola ko.
+        extra_words:
+          - lolo
+          - malayo
+          - siya
+      - audio: panganay
+        audio_text: Panganay.
+        type: choice
+        prompt: "'Panganay' means..."
+        answer: Eldest child
+        distractors:
+          - Youngest child
+          - Middle child
+          - Only child
+      - audio: panganay_siya_sa_tatlo
+        type: listen
+        answer_tl: Panganay siya sa tatlo
+        extra_words:
+          - bunso
+          - apat
+      - type: translate
+        prompt_tl: Bunso ako sa amin.
+        answer_en: I'm the youngest in my family.
+        accept:
+          - I am the youngest of us
+        extra_words:
+          - oldest
+          - cousin
+          - friend
+      - type: fill_blank
+        sentence: ___ po, pwede po bang magtanong?
+        translation: Excuse me, sir, may I ask something?
+        answer: Kuya
+        options:
+          - Kuya
+          - Ate
+          - Lola
+      - type: translate
+        prompt_en: Thank you, older sister.
+        answer_tl: Salamat, ate.
+        extra_words:
+          - kuya
+          - lolo
+          - paalam
+      - audio: tita
+        audio_text: Tita.
+        type: choice
+        prompt: You meet a woman your mother's age. You call her...
+        answer: Tita
+        distractors:
+          - Ate
+          - Lola
+          - Bunso
+      - type: match
+        pairs:
+          - tl: kuya
+            en: older brother
+          - tl: ate
+            en: older sister
+          - tl: tito
+            en: uncle
+          - tl: lolo
+            en: grandfather
+  - id: ages-and-generations-4-review-06
+    title: Then and now - Durable recall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: noon
+            en: back then
+          - tl: ngayon
+            en: now
+          - tl: dati
+            en: formerly
+          - tl: henerasyon
+            en: generation
+      - type: translate
+        prompt_tl: Mas mabilis matuto ang mga bata ngayon.
+        answer_en: Children learn faster nowadays.
+        extra_words:
+          - slower
+          - older
+          - yesterday
+      - audio: sanay_na_sila_sa_teknolohiya
+        audio_text: Sanay na sila sa teknolohiya.
+        type: choice
+        prompt: "'Sanay na sila sa teknolohiya' describes people who are..."
+        answer: Used to technology
+        distractors:
+          - Afraid of technology
+          - Selling technology
+          - Studying abroad
+      - audio: mas_masaya_noon
+        type: listen
+        answer_tl: Mas masaya noon
+        extra_words:
+          - ngayon
+          - malungkot
+      - type: translate
+        prompt_en: Our generation is different.
+        answer_tl: Iba ang henerasyon namin.
+        extra_words:
+          - pareho
+          - kanila
+          - bata
+      - type: fill_blank
+        sentence: ___ akong nakatira sa probinsya.
+        translation: I used to live in the province.
+        answer: Dati
+        options:
+          - Dati
+          - Bukas
+          - Ngayon
+      - type: translate
+        prompt_tl: Noong bata pa ako, walang cellphone.
+        answer_en: When I was a child, there were no cellphones.
+        extra_words:
+          - tomorrow
+          - expensive
+          - school
+      - audio: iba_na_ang_panahon_ngayon
+        audio_text: Iba na ang panahon ngayon.
+        type: choice
+        prompt: "'Iba na ang panahon ngayon' means..."
+        answer: Times are different now
+        distractors:
+          - The weather changed
+          - We are late again
+          - The place is far now
+  - id: ages-and-generations-5-review-06
+    title: Milestones - Durable recall
+    xp: 10
+    exercises:
+      - audio: nagretiro_na_ang_tatay_ko
+        audio_text: Nagretiro na ang tatay ko.
+        type: choice
+        prompt: "'Nagretiro na ang tatay ko' means..."
+        answer: My father has retired
+        distractors:
+          - My father is still working
+          - My father moved away
+          - My father is sick
+      - type: match
+        pairs:
+          - tl: nagtapos
+            en: graduated
+          - tl: nagtrabaho
+            en: worked
+          - tl: nagretiro
+            en: retired
+          - tl: nag-asawa
+            en: got married
+      - type: translate
+        prompt_en: My grandfather is turning eighty.
+        answer_tl: Mag-o-otsenta na ang lolo ko.
+        extra_words:
+          - sisenta
+          - lola
+          - ako
+      - type: choice
+        prompt: How do you say 'I've been here for ten years'?
+        answer: Sampung taon na ako dito
+        distractors:
+          - Sampung taon pa ako dito
+          - Sampung taon ako doon bukas
+          - Sampung araw na ako dito
+      - audio: sampung_taon_na_ako_dito
+        type: listen
+        answer_tl: Sampung taon na ako dito
+        extra_words:
+          - limang
+          - doon
+      - type: translate
+        prompt_tl: Nag-asawa siya nang maaga.
+        answer_en: She got married young.
+        accept:
+          - He married early
+        extra_words:
+          - late
+          - studied
+          - moved
+      - type: fill_blank
+        sentence: Sa susunod na taon, ___ na ako ng trenta.
+        translation: Next year I'll turn thirty.
+        answer: magiging
+        options:
+          - magiging
+          - ginawa
+          - kumain
+      - type: translate
+        prompt_en: I graduated at twenty-one.
+        answer_tl: Nagtapos ako sa edad na beinte-uno.
+        extra_words:
+          - nagsimula
+          - trenta
+          - siya

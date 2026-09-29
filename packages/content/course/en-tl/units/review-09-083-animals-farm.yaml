@@ -1,0 +1,406 @@
+# Generated from 083-animals-farm.yaml. Review pass 9 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: animals-farm-review-09
+title: Farm animals - Review 9
+section: foundations
+description: "Review farm animals. Recommended interval: at the mastery checkpoint."
+tip: Answer from memory before using choices or hints. This mastery check pass changes the exercise order
+  between reviews.
+lessons:
+  - id: animals-farm-2-review-09
+    title: Chickens - Mastery check
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: The hen has five chicks.
+        answer_tl: May limang sisiw ang inahin.
+        extra_words:
+          - tandang
+          - itlog
+          - tatlo
+      - type: translate
+        prompt_tl: Tumitilaok ang tandang tuwing madaling-araw.
+        answer_en: The rooster crows at dawn.
+        extra_words:
+          - evening
+          - hen
+          - sleeps
+      - type: fill_blank
+        sentence: Nangingitlog ang ___ araw-araw.
+        translation: The hen lays eggs every day.
+        answer: inahin
+        options:
+          - inahin
+          - tandang
+          - sisiw
+          - baboy
+      - type: choice
+        prompt: Which chicken word would you use for the meat you buy?
+        answer: manok
+        distractors:
+          - tandang
+          - inahin
+          - sisiw
+      - audio: may_limang_sisiw_ang_inahin
+        type: listen
+        answer_tl: May limang sisiw ang inahin
+        extra_words:
+          - tandang
+          - itlog
+      - type: choice
+        prompt: "'Tumitilaok' describes the sound of..."
+        answer: A rooster
+        distractors:
+          - A pig
+          - A carabao
+          - A dog
+      - type: match
+        pairs:
+          - tl: manok
+            en: chicken
+          - tl: tandang
+            en: rooster
+          - tl: inahin
+            en: hen
+          - tl: sisiw
+            en: chick
+      - audio: sisiw
+        audio_text: Sisiw.
+        type: choice
+        prompt: "'Sisiw' means..."
+        answer: A chick
+        distractors:
+          - A hen
+          - A rooster
+          - An egg
+  - id: animals-farm-1-review-09
+    title: On the farm - Mastery check
+    xp: 10
+    exercises:
+      - audio: bukid
+        audio_text: Bukid.
+        type: choice
+        prompt: "'Bukid' means..."
+        answer: A farm field
+        distractors:
+          - A barn
+          - A garden
+          - A market
+      - audio: kambing
+        audio_text: Kambing.
+        type: choice
+        prompt: "'Kambing' means..."
+        answer: Goat
+        distractors:
+          - Sheep
+          - Cow
+          - Deer
+      - type: translate
+        prompt_tl: May baka kami sa bukid.
+        answer_en: We have a cow on the farm.
+        extra_words:
+          - goat
+          - pig
+          - market
+      - type: fill_blank
+        sentence: Malaki ang ___ nila, sampung ektarya.
+        translation: Their farm is big, ten hectares.
+        answer: bukid
+        options:
+          - bukid
+          - bahay
+          - palengke
+      - audio: may_baka_kami_sa_bukid
+        type: listen
+        answer_tl: May baka kami sa bukid
+        extra_words:
+          - kambing
+          - bahay
+      - type: choice
+        prompt: Which animal gives us pork?
+        answer: baboy
+        distractors:
+          - baka
+          - kambing
+          - manok
+      - type: translate
+        prompt_en: There are two goats behind the house.
+        answer_tl: May dalawang kambing sa likod ng bahay.
+        extra_words:
+          - baboy
+          - harap
+          - tatlo
+      - type: match
+        pairs:
+          - tl: bukid
+            en: farm field
+          - tl: baka
+            en: cow
+          - tl: kambing
+            en: goat
+          - tl: baboy
+            en: pig
+  - id: animals-farm-6-review-09
+    title: Visiting the farm - Mastery check
+    xp: 10
+    exercises:
+      - audio: ilang_baboy_ang_meron_kayo
+        type: listen
+        answer_tl: Ilang baboy ang meron kayo
+        extra_words:
+          - manok
+          - bukid
+      - type: translate
+        prompt_en: I want to visit a farm someday.
+        answer_tl: Gusto kong bumisita sa bukid balang-araw.
+        extra_words:
+          - palengke
+          - kahapon
+          - baka
+      - audio: kalabaw_iyan_tumutulong_sa_bukid
+        audio_text: Kalabaw iyan, tumutulong sa bukid.
+        type: choice
+        prompt: A child at the farm asks what the big grey animal is. You say...
+        answer: Kalabaw iyan, tumutulong sa bukid
+        distractors:
+          - Baboy iyan, kinakain natin
+          - Aso iyan, alaga namin
+          - Manok iyan, nangingitlog
+      - type: match
+        pairs:
+          - tl: Ano iyan?
+            en: What is that?
+          - tl: Ilan ang alaga ninyo?
+            en: How many animals do you keep?
+          - tl: Pwede bang hawakan?
+            en: May I touch it?
+          - tl: Mabait ba siya?
+            en: Is it gentle?
+      - type: translate
+        prompt_en: How many pigs do you have?
+        answer_tl: Ilang baboy ang meron kayo?
+        extra_words:
+          - manok
+          - saan
+          - bukid
+      - type: translate
+        prompt_tl: Mabait ang kalabaw, huwag kang matakot.
+        answer_en: The carabao is gentle, do not be afraid.
+        extra_words:
+          - wild
+          - run
+          - hungry
+      - type: fill_blank
+        sentence: Pwede po bang ___ ang sisiw?
+        translation: May I hold the chick?
+        answer: hawakan
+        options:
+          - hawakan
+          - kainin
+          - bilhin
+          - itapon
+      - type: choice
+        prompt: Which is the safest thing to say near a rooster?
+        answer: Huwag mo siyang guluhin
+        distractors:
+          - Habulin natin siya
+          - Sipain mo siya
+          - Kunin mo ang tandang
+  - id: animals-farm-5-review-09
+    title: Farm life - Mastery check
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: What is the difference between 'palay' and 'bigas'?
+        answer: Palay is unhusked, bigas is milled
+        distractors:
+          - Palay is cooked rice
+          - Bigas is the plant
+          - They are the same word
+      - audio: maaga_gumigising_ang_magsasaka
+        type: listen
+        answer_tl: Maaga gumigising ang magsasaka
+        extra_words:
+          - gabi
+          - natutulog
+      - type: choice
+        prompt: "'Anihan' is the season for..."
+        answer: Harvesting
+        distractors:
+          - Planting
+          - Flooding
+          - Resting
+      - type: match
+        pairs:
+          - tl: magsasaka
+            en: farmer
+          - tl: kulungan
+            en: pen or coop
+          - tl: palay
+            en: rice plant
+          - tl: ani
+            en: harvest
+      - audio: ani
+        audio_text: Ani.
+        type: choice
+        prompt: "'Ani' means..."
+        answer: Harvest
+        distractors:
+          - Planting
+          - Plowing
+          - Watering
+      - type: translate
+        prompt_tl: Maaga gumigising ang magsasaka.
+        answer_en: The farmer wakes up early.
+        extra_words:
+          - late
+          - sleeps
+          - harvest
+      - type: translate
+        prompt_en: The chickens are in the coop.
+        answer_tl: Nasa kulungan ang mga manok.
+        extra_words:
+          - bukid
+          - baboy
+          - bahay
+      - type: fill_blank
+        sentence: Malago ang ___ sa bukid ngayong taon.
+        translation: The rice plants are lush in the field this year.
+        answer: palay
+        options:
+          - palay
+          - ani
+          - kulungan
+          - damo
+  - id: animals-farm-4-review-09
+    title: Sounds and habits - Mastery check
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ ang kambing kapag nagugutom.
+        translation: The goat bleats when it is hungry.
+        answer: Umiiyak
+        options:
+          - Umiiyak
+          - Tumatahol
+          - Umuungol
+          - Lumilipad
+      - type: choice
+        prompt: "'Kumakain ng damo' describes..."
+        answer: A grazing animal
+        distractors:
+          - A hunting animal
+          - A flying animal
+          - A swimming animal
+      - audio: kumakain_ng_damo_ang_kalabaw
+        type: listen
+        answer_tl: Kumakain ng damo ang kalabaw
+        extra_words:
+          - baboy
+          - bigas
+      - type: choice
+        prompt: Which is NOT a farm sound?
+        answer: lumalangoy
+        distractors:
+          - tumatahol
+          - umuungol
+          - tumitilaok
+      - type: match
+        pairs:
+          - tl: tumatahol
+            en: barks
+          - tl: umuungol
+            en: grunts
+          - tl: umiiyak
+            en: bleats or cries
+          - tl: kumakain ng damo
+            en: eats grass
+      - audio: umuungol
+        audio_text: Umuungol.
+        type: choice
+        prompt: Which animal 'umuungol'?
+        answer: baboy
+        distractors:
+          - manok
+          - kalabaw
+          - sisiw
+      - type: translate
+        prompt_tl: Kumakain ng damo ang kalabaw.
+        answer_en: The carabao eats grass.
+        extra_words:
+          - rice
+          - drinks
+          - pig
+      - type: translate
+        prompt_en: The dog barks at strangers.
+        answer_tl: Tumatahol ang aso sa mga estranghero.
+        extra_words:
+          - pusa
+          - gabi
+          - damo
+  - id: animals-farm-3-review-09
+    title: What they give - Mastery check
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: We sell milk and eggs.
+        answer_tl: Nagtitinda kami ng gatas at itlog.
+        extra_words:
+          - karne
+          - bukid
+          - bumibili
+      - type: fill_blank
+        sentence: Mahal ang ___ ng baka sa palengke.
+        translation: Beef is expensive at the market.
+        answer: karne
+        options:
+          - karne
+          - gatas
+          - itlog
+          - balahibo
+      - type: choice
+        prompt: "'Balahibo' refers to..."
+        answer: Feathers or fur
+        distractors:
+          - Skin
+          - Horns
+          - Hooves
+      - audio: sariwa_ang_itlog_mula_sa_bukid
+        type: listen
+        answer_tl: Sariwa ang itlog mula sa bukid
+        extra_words:
+          - gatas
+          - palengke
+      - type: choice
+        prompt: Which product does a carabao famously give in the Philippines?
+        answer: gatas ng kalabaw
+        distractors:
+          - itlog
+          - balahibo
+          - karne ng manok
+      - type: match
+        pairs:
+          - tl: itlog
+            en: egg
+          - tl: gatas
+            en: milk
+          - tl: karne
+            en: meat
+          - tl: balahibo
+            en: feathers or fur
+      - audio: gatas
+        audio_text: Gatas.
+        type: choice
+        prompt: "'Gatas' comes from which animal here?"
+        answer: baka
+        distractors:
+          - manok
+          - baboy
+          - kambing
+      - type: translate
+        prompt_tl: Sariwa ang itlog mula sa bukid.
+        answer_en: The eggs from the farm are fresh.
+        extra_words:
+          - milk
+          - spoiled
+          - market

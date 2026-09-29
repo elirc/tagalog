@@ -1,0 +1,413 @@
+# Generated from 231-hiking.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: hiking-review-01
+title: Hiking - Review 1
+section: out-and-about
+description: "Review hiking. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: hiking-1-review-01
+    title: Mountain words - Recognition
+    xp: 10
+    exercises:
+      - audio: bundok
+        audio_text: Bundok.
+        type: choice
+        prompt: "'Bundok' means..."
+        answer: Mountain
+        distractors:
+          - River
+          - Forest
+          - Valley
+      - audio: umakyat
+        audio_text: Umakyat.
+        type: choice
+        prompt: "'Umakyat' means..."
+        answer: To climb up
+        distractors:
+          - To go down
+          - To rest
+          - To turn back
+      - type: translate
+        prompt_tl: Aakyat kami ng bundok bukas.
+        answer_en: We will climb the mountain tomorrow.
+        extra_words:
+          - river
+          - yesterday
+          - swim
+      - type: fill_blank
+        sentence: Matarik ang ___ pataas.
+        translation: The trail up is steep.
+        answer: daan
+        options:
+          - daan
+          - tuktok
+          - bundok
+      - audio: mataas_ang_bundok
+        type: listen
+        answer_tl: Mataas ang bundok
+        extra_words:
+          - mababa
+          - burol
+      - audio: tuktok
+        audio_text: Tuktok.
+        type: choice
+        prompt: "'Tuktok' means..."
+        answer: Summit
+        distractors:
+          - Base camp
+          - Trailhead
+          - Ridge
+      - type: translate
+        prompt_en: The hill is low.
+        answer_tl: Mababa ang burol.
+        extra_words:
+          - mataas
+          - bundok
+          - malayo
+      - type: match
+        pairs:
+          - tl: bundok
+            en: mountain
+          - tl: burol
+            en: hill
+          - tl: daan
+            en: trail
+          - tl: tuktok
+            en: summit
+  - id: hiking-2-review-01
+    title: Going up and down - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Bumaba tayo bago dumilim.
+        answer_en: Let's go down before it gets dark.
+        extra_words:
+          - climb
+          - morning
+          - rain
+      - type: translate
+        prompt_en: I am tired already.
+        answer_tl: Pagod na ako.
+        extra_words:
+          - gutom
+          - uhaw
+          - hindi
+      - type: fill_blank
+        sentence: ___ ang daan, mag-ingat ka.
+        translation: The trail is steep, be careful.
+        answer: Matarik
+        options:
+          - Matarik
+          - Malapad
+          - Maikli
+      - audio: madulas_ang_baba
+        audio_text: Madulas ang baba.
+        type: choice
+        prompt: How do you say the descent is slippery?
+        answer: Madulas ang baba
+        distractors:
+          - Madulas ang akyat
+          - Matarik ang baba
+          - Malayo ang akyat
+      - audio: mabagal_lang_tayo
+        type: listen
+        answer_tl: Mabagal lang tayo
+        extra_words:
+          - mabilis
+          - akyat
+      - type: translate
+        prompt_tl: Hawak ka sa lubid pag matarik.
+        answer_en: Hold on to the rope when it's steep.
+        extra_words:
+          - rest
+          - water
+          - walk
+      - type: match
+        pairs:
+          - tl: bumaba
+            en: to go down
+          - tl: matarik
+            en: steep
+          - tl: madulas
+            en: slippery
+          - tl: pagod
+            en: tired
+      - audio: madulas_ang_bato
+        audio_text: Madulas ang bato.
+        type: choice
+        prompt: "'Madulas ang bato' means..."
+        answer: The rock is slippery
+        distractors:
+          - The rock is hot
+          - The rock is big
+          - The rock is far
+  - id: hiking-3-review-01
+    title: Gear and pace - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Magsuot ka ng matibay na ___.
+        translation: Wear sturdy shoes.
+        answer: sapatos
+        options:
+          - sapatos
+          - sombrero
+          - bag
+      - type: translate
+        prompt_tl: Mabigat ang bag ko.
+        answer_en: My backpack is heavy.
+        extra_words:
+          - light
+          - wet
+          - small
+      - audio: magpahinga_muna_tayo
+        type: listen
+        answer_tl: Magpahinga muna tayo
+        extra_words:
+          - umakyat
+          - bilis
+      - audio: puwede_bang_magpahinga_sandali
+        audio_text: Puwede bang magpahinga sandali?
+        type: choice
+        prompt: Which sentence asks for a short break?
+        answer: Puwede bang magpahinga sandali?
+        distractors:
+          - Puwede bang umakyat agad?
+          - Malayo pa ba?
+          - Ano ang oras?
+      - type: translate
+        prompt_en: Don't walk too fast.
+        answer_tl: Huwag kang maglakad nang sobrang bilis.
+        extra_words:
+          - mabagal
+          - umupo
+          - dahan
+      - type: match
+        pairs:
+          - tl: bag
+            en: backpack
+          - tl: sapatos
+            en: shoes
+          - tl: tubig
+            en: water
+          - tl: baon
+            en: packed food
+      - audio: baon
+        audio_text: Baon.
+        type: choice
+        prompt: "'Baon' means..."
+        answer: Food you bring along
+        distractors:
+          - A walking stick
+          - A raincoat
+          - A campsite
+      - type: translate
+        prompt_en: Bring two bottles of water.
+        answer_tl: Magdala ka ng dalawang bote ng tubig.
+        extra_words:
+          - isa
+          - pagkain
+          - bukas
+  - id: hiking-4-review-01
+    title: Asking the guide - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Where can we get water?
+        answer_tl: Saan po tayo puwedeng kumuha ng tubig?
+        extra_words:
+          - kailan
+          - pagkain
+          - bundok
+      - audio: malapit_na_po_tayo
+        type: listen
+        answer_tl: Malapit na po tayo
+        extra_words:
+          - malayo
+          - tuktok
+      - audio: isang_oras_na_lang
+        audio_text: Isang oras na lang.
+        type: choice
+        prompt: The guide says 'Isang oras na lang.' She means...
+        answer: Only one more hour
+        distractors:
+          - One hour has passed
+          - One hour ago
+          - In one hour we start
+      - type: translate
+        prompt_tl: Dito po ba ang daan pababa?
+        answer_en: Is this the way down?
+        extra_words:
+          - up
+          - camp
+          - water
+      - type: match
+        pairs:
+          - tl: gabay
+            en: guide
+          - tl: gaano kalayo
+            en: how far
+          - tl: gaano katagal
+            en: how long
+          - tl: kampo
+            en: camp
+      - audio: gaano_pa_kalayo
+        audio_text: Gaano pa kalayo?
+        type: choice
+        prompt: "'Gaano pa kalayo?' means..."
+        answer: How much farther is it?
+        distractors:
+          - How long have we walked?
+          - Where is the camp?
+          - Is it steep?
+      - type: translate
+        prompt_tl: Dalawang oras pa po ba?
+        answer_en: Is it still two more hours?
+        extra_words:
+          - minutes
+          - far
+          - camp
+      - type: fill_blank
+        sentence: Gaano ___ ang akyat papuntang tuktok?
+        translation: How long is the climb to the summit?
+        answer: katagal
+        options:
+          - katagal
+          - kalayo
+          - kalaki
+  - id: hiking-5-review-01
+    title: The view - Recognition
+    xp: 10
+    exercises:
+      - audio: kita_ang_dagat_mula_dito
+        type: listen
+        answer_tl: Kita ang dagat mula dito
+        extra_words:
+          - bundok
+          - malayo
+      - audio: sulit_ang_pagsikat_ng_araw
+        audio_text: Sulit ang pagsikat ng araw.
+        type: choice
+        prompt: Which sentence says the sunrise is worth it?
+        answer: Sulit ang pagsikat ng araw
+        distractors:
+          - Mahal ang pagsikat ng araw
+          - Malayo ang pagsikat ng araw
+          - Bawal ang pagsikat ng araw
+      - type: translate
+        prompt_tl: Kumuha tayo ng litrato dito.
+        answer_en: Let's take a photo here.
+        extra_words:
+          - rest
+          - walk
+          - tomorrow
+      - type: match
+        pairs:
+          - tl: tanawin
+            en: view
+          - tl: ulap
+            en: cloud
+          - tl: hangin
+            en: wind
+          - tl: lamig
+            en: cold
+      - audio: ang_ganda_ng_tanawin
+        audio_text: Ang ganda ng tanawin.
+        type: choice
+        prompt: "'Ang ganda ng tanawin' means..."
+        answer: The view is beautiful
+        distractors:
+          - The trail is long
+          - The wind is strong
+          - The clouds are low
+      - type: translate
+        prompt_tl: Nasa ibaba namin ang mga ulap.
+        answer_en: The clouds are below us.
+        extra_words:
+          - above
+          - rain
+          - mountain
+      - type: fill_blank
+        sentence: Malakas ang ___ sa tuktok.
+        translation: The wind is strong at the summit.
+        answer: hangin
+        options:
+          - hangin
+          - ulan
+          - araw
+      - type: translate
+        prompt_en: It is very cold up here.
+        answer_tl: Sobrang lamig dito sa taas.
+        extra_words:
+          - mainit
+          - ibaba
+          - hangin
+  - id: hiking-6-review-01
+    title: On the trail together - Recognition
+    xp: 10
+    exercises:
+      - audio: nauna_na_sila_sa_tuktok
+        audio_text: Nauna na sila sa tuktok.
+        type: choice
+        prompt: "'Nauna na sila sa tuktok' means..."
+        answer: They went ahead to the summit
+        distractors:
+          - They stayed at the camp
+          - They turned back
+          - They are resting here
+      - type: translate
+        prompt_en: Thank you for guiding us.
+        answer_tl: Salamat po sa paggabay sa amin.
+        extra_words:
+          - bukas
+          - bundok
+          - tubig
+      - audio: salamat_kuya
+        audio_text: Salamat, kuya.
+        type: choice
+        prompt: A hiker passes you and says 'Konti na lang.' You reply...
+        answer: Salamat, kuya
+        distractors:
+          - Bawal po dito
+          - Wala akong tubig
+          - Saan ang palengke?
+      - type: translate
+        prompt_en: Let's stay together on the trail.
+        answer_tl: Magsama-sama tayo sa daan.
+        extra_words:
+          - mag-isa
+          - bundok
+          - bukas
+      - type: match
+        pairs:
+          - tl: kasama
+            en: companion
+          - tl: nauna
+            en: went ahead
+          - tl: naiwan
+            en: got left behind
+          - tl: hintayin
+            en: to wait for
+      - type: translate
+        prompt_tl: Naiwan si Ana sa likod.
+        answer_en: Ana got left behind.
+        extra_words:
+          - ahead
+          - camp
+          - tired
+      - type: fill_blank
+        sentence: ___ natin sila sa may bato.
+        translation: Let's wait for them by the rock.
+        answer: Hintayin
+        options:
+          - Hintayin
+          - Iwanan
+          - Akyatin
+      - audio: may_naiwan_ba_sa_likod
+        type: listen
+        answer_tl: May naiwan ba sa likod
+        extra_words:
+          - nauna
+          - kampo

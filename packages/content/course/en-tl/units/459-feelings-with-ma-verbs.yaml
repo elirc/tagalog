@@ -1,0 +1,280 @@
+id: feelings-with-ma-verbs
+title: Feelings and states with ma- verbs
+section: grammar-core
+description: Say that someone got hungry, tired, angry, or scared with ma- verbs, and move them through the three aspects.
+tip: >-
+  Many feelings and bodily states are verbs built with ma- on a root: gutom
+  gives "magutom" (to get hungry), galit gives "magalit", takot gives "matakot".
+  They move through aspect like any other verb — completed "nagutom", ongoing
+  "nagugutom", contemplated "magugutom" — with the first syllable of the root
+  doubled in the ongoing and contemplated forms. The person who feels it is the
+  ang phrase ("Nagugutom na ako"), and what caused the feeling takes "sa" or
+  "kay" ("Nagalit siya sa akin"). The same na-/ma- shapes also show ability and
+  accidents, but here the root is a feeling or a state, not an action.
+lessons:
+  - id: feelings-with-ma-verbs-1
+    title: Hungry, thirsty, tired
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Nagugutom na ako' means..."
+        answer: I am hungry now
+        distractors: ["I have eaten already", "I am thirsty now", "I will cook now"]
+        audio: nagugutom_na_ako
+        audio_text: Nagugutom na ako.
+      - type: match
+        pairs:
+          - { tl: nagugutom, en: is hungry }
+          - { tl: nauuhaw, en: is thirsty }
+          - { tl: napapagod, en: is getting tired }
+          - { tl: nagutom, en: got hungry }
+      - type: translate
+        prompt_tl: Nagugutom na ako, kain na tayo.
+        answer_en: I am hungry now, let's eat.
+        extra_words: ["thirsty", "tomorrow", "sleep"]
+        audio: nagugutom_na_ako_kain_na_tayo
+      - type: fill_blank
+        sentence: "___ na ang mga bata, bigyan mo sila ng tubig."
+        translation: "The children are thirsty now, give them water."
+        answer: Nauuhaw
+        options: ["Nauuhaw", "Mauuhaw", "Uminom"]
+        hint: '"Mauuhaw na" would mean they are going to get thirsty.'
+      - type: translate
+        prompt_en: I got tired from the long trip.
+        answer_tl: Napagod ako sa mahabang biyahe.
+        extra_words: ["nagutom", "bukas", "maikli"]
+      - type: listen
+        audio: nagugutom_na_ako_kain_na_tayo
+        answer_tl: Nagugutom na ako kain na tayo
+        extra_words: ["nauuhaw", "bukas"]
+      - type: choice
+        prompt: "Which form says you will get tired later?"
+        answer: Mapapagod ako.
+        distractors: ["Napagod ako.", "Napapagod ako.", "Pagod ako."]
+        hint: The contemplated form keeps ma- and doubles the first syllable of the root.
+      - type: fill_blank
+        sentence: "Kumain ka muna, baka ___ ka mamaya."
+        translation: "Eat first, you might get hungry later."
+        answer: magutom
+        options: ["magutom", "nagutom", "nagugutom"]
+        hint: '"Baka" plus the basic form warns about something that has not happened yet.'
+  - id: feelings-with-ma-verbs-2
+    title: Angry, scared, embarrassed
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: nagalit, en: got angry }
+          - { tl: natakot, en: got scared }
+          - { tl: nahiya, en: felt embarrassed }
+          - { tl: nainis, en: got annoyed }
+      - type: choice
+        prompt: "'Nagalit siya sa akin' means..."
+        answer: She got angry at me
+        distractors: ["She got scared of me", "She apologized to me", "She laughed at me"]
+        audio: nagalit_siya_sa_akin
+        audio_text: Nagalit siya sa akin.
+      - type: translate
+        prompt_tl: Natakot ang bata sa malaking aso.
+        answer_en: The child got scared of the big dog.
+        extra_words: ["cat", "laughed", "small"]
+        audio: natakot_ang_bata_sa_malaking_aso
+      - type: fill_blank
+        sentence: "Huwag kang ___, biro lang iyon."
+        translation: "Don't get angry, that was just a joke."
+        answer: magalit
+        options: ["magalit", "nagalit", "nagagalit"]
+      - type: translate
+        prompt_en: I was embarrassed in front of my classmates.
+        answer_tl: Nahiya ako sa harap ng mga kaklase ko.
+        extra_words: ["nagalit", "bahay", "guro"]
+        grading: { ng_nang: true }
+      - type: listen
+        audio: natakot_ang_bata_sa_malaking_aso
+        answer_tl: Natakot ang bata sa malaking aso
+        extra_words: ["pusa", "maliit"]
+      - type: choice
+        prompt: "In 'Natakot ako sa aso', the thing that caused the fear is marked with..."
+        answer: sa
+        distractors: ["ang", "ng", "ni"]
+      - type: fill_blank
+        sentence: "___ ako sa ingay ng kapitbahay."
+        translation: "I am annoyed by the neighbour's noise."
+        answer: Naiinis
+        options: ["Naiinis", "Mainis", "Maiinis"]
+        grading: { ng_nang: true }
+  - id: feelings-with-ma-verbs-3
+    title: Three aspects
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "The ongoing form of 'matakot' is..."
+        answer: natatakot
+        distractors: ["natakot", "matatakot", "takot"]
+      - type: match
+        pairs:
+          - { tl: magalit, en: to get angry }
+          - { tl: nagalit, en: got angry }
+          - { tl: nagagalit, en: is angry }
+          - { tl: magagalit, en: will get angry }
+      - type: translate
+        prompt_tl: Magagalit ang nanay ko kapag nalaman niya.
+        answer_en: My mother will get angry when she finds out.
+        extra_words: ["father", "laughed", "yesterday"]
+        audio: magagalit_ang_nanay_ko_kapag_nalaman_niya
+      - type: fill_blank
+        sentence: "Bakit ka ___ pa rin? Tapos na ang problema."
+        translation: "Why are you still sad? The problem is over."
+        answer: nalulungkot
+        options: ["nalulungkot", "malulungkot", "nalungkot"]
+      - type: translate
+        prompt_en: Are you still scared of the dark?
+        answer_tl: Natatakot ka pa rin ba sa dilim?
+        extra_words: ["natakot", "aso", "hindi"]
+      - type: listen
+        audio: magagalit_ang_nanay_ko_kapag_nalaman_niya
+        answer_tl: Magagalit ang nanay ko kapag nalaman niya
+        extra_words: ["tatay", "tumawa"]
+      - type: choice
+        prompt: "Which sentence says the anger is over and done with?"
+        answer: Nagalit siya kahapon.
+        distractors: ["Nagagalit siya ngayon.", "Magagalit siya bukas.", "Huwag kang magalit."]
+      - type: fill_blank
+        sentence: "Tuwing umuulan, ___ ang aso namin."
+        translation: "Whenever it rains, our dog gets scared."
+        answer: natatakot
+        options: ["natatakot", "natakot", "matakot"]
+        hint: After "tuwing" the verb takes the ongoing form.
+  - id: feelings-with-ma-verbs-4
+    title: Saying what caused it
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: sa akin, en: at me }
+          - { tl: sa balita, en: at the news }
+          - { tl: kay Ana, en: at Ana }
+          - { tl: sa dilim, en: of the dark }
+      - type: choice
+        prompt: "'Natuwa ang mga bata sa regalo' means..."
+        answer: The children were delighted with the gift
+        distractors: ["The children were scared of the gift", "The children forgot about the gift", "The children argued about the gift"]
+      - type: translate
+        prompt_tl: Nagalit si Ana sa akin dahil na-late ako.
+        answer_en: Ana got angry at me because I was late.
+        extra_words: ["laughed", "early", "happy"]
+        audio: nagalit_si_ana_sa_akin_dahil_na_late_ako
+      - type: fill_blank
+        sentence: "Natakot ang mga bata ___ kulog."
+        translation: "The children got scared of the thunder."
+        answer: sa
+        options: ["sa", "ng", "ang"]
+      - type: translate
+        prompt_en: I got annoyed at the slow internet.
+        answer_tl: Nainis ako sa mabagal na internet.
+        extra_words: ["natuwa", "mabilis", "ng"]
+      - type: listen
+        audio: nagalit_si_ana_sa_akin_dahil_na_late_ako
+        answer_tl: Nagalit si Ana sa akin dahil na-late ako
+        extra_words: ["tumawa", "maaga"]
+      - type: choice
+        prompt: "To name the person you are angry at, use..."
+        answer: sa or kay before the person
+        distractors: ["ang or si before the person", "ng or ni before the person", "para before the person"]
+      - type: fill_blank
+        sentence: "Natuwa kami ___ balita tungkol sa promotion mo."
+        translation: "We were delighted at the news about your promotion."
+        answer: sa
+        options: ["sa", "ang", "ni"]
+  - id: feelings-with-ma-verbs-5
+    title: Commands and wishes
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Huwag kang mahiya' tells someone..."
+        answer: Don't be shy
+        distractors: ["Don't be late", "Don't be angry", "Don't be loud"]
+        audio: huwag_kang_mahiya
+        audio_text: Huwag kang mahiya.
+      - type: match
+        pairs:
+          - { tl: Huwag kang matakot., en: Don't be scared. }
+          - { tl: Matulog ka na., en: Go to sleep now. }
+          - { tl: Maligo ka muna., en: Take a bath first. }
+          - { tl: Huwag kang magalit., en: Don't get angry. }
+      - type: translate
+        prompt_tl: Gusto kong matulog nang maaga ngayong gabi.
+        answer_en: I want to sleep early tonight.
+        extra_words: ["eat", "late", "tomorrow"]
+        audio: gusto_kong_matulog_nang_maaga_ngayong_gabi
+        grading: { ng_nang: true }
+      - type: fill_blank
+        sentence: "Uminom ka ng tubig para hindi ka ___."
+        translation: "Drink water so that you won't get thirsty."
+        answer: mauhaw
+        options: ["mauhaw", "nauhaw", "nauuhaw"]
+        grading: { ng_nang: true }
+      - type: translate
+        prompt_en: Don't be embarrassed, just ask.
+        answer_tl: Huwag kang mahiya, magtanong ka lang.
+        extra_words: ["nahiya", "matakot", "bukas"]
+      - type: listen
+        audio: gusto_kong_matulog_nang_maaga_ngayong_gabi
+        answer_tl: Gusto kong matulog nang maaga ngayong gabi
+        extra_words: ["kumain", "bukas"]
+        grading: { ng_nang: true }
+      - type: choice
+        prompt: "After 'huwag kang', 'gusto kong' and 'para hindi', a ma- verb appears in..."
+        answer: Its basic form, like 'magalit'
+        distractors: ["The completed form, like 'nagalit'", "The ongoing form, like 'nagagalit'", "The contemplated form, like 'magagalit'"]
+      - type: fill_blank
+        sentence: "Sana ___ ka sa regalo ko."
+        translation: "I hope you will be pleased with my gift."
+        answer: matuwa
+        options: ["matuwa", "natuwa", "natutuwa"]
+        hint: '"Sana natuwa ka" would look back at a gift already given.'
+  - id: feelings-with-ma-verbs-6
+    title: Mixed practice
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: natutuwa, en: is pleased }
+          - { tl: nahihiya, en: is embarrassed }
+          - { tl: naiinis, en: is annoyed }
+          - { tl: nalulungkot, en: is sad }
+      - type: choice
+        prompt: "Which sentence uses a feeling verb rather than a plain adjective?"
+        answer: Nalulungkot ako.
+        distractors: ["Malungkot ako.", "Malungkot ang kanta.", "Malungkot na araw."]
+      - type: translate
+        prompt_tl: Napagod kami pero natuwa kami sa biyahe.
+        answer_en: We got tired but we enjoyed the trip.
+        accept: ["We got tired but we were happy with the trip."]
+        extra_words: ["hungry", "angry", "tomorrow"]
+        audio: napagod_kami_pero_natuwa_kami_sa_biyahe
+      - type: fill_blank
+        sentence: "Hindi ako ___ sa iyo, nag-aalala lang ako."
+        translation: "I am not angry at you, I am just worried."
+        answer: nagagalit
+        options: ["nagagalit", "magalit", "nagalit"]
+      - type: translate
+        prompt_en: The children get hungry easily after class.
+        answer_tl: Madaling magutom ang mga bata pagkatapos ng klase.
+        extra_words: ["nagutom", "mahirap", "bago"]
+        grading: { ng_nang: true }
+      - type: listen
+        audio: napagod_kami_pero_natuwa_kami_sa_biyahe
+        answer_tl: Napagod kami pero natuwa kami sa biyahe
+        extra_words: ["nagutom", "bukas"]
+      - type: choice
+        prompt: "'Nagugutom ka na ba?' is asking..."
+        answer: Are you hungry now?
+        distractors: ["Have you eaten already?", "Are you tired now?", "Did you cook already?"]
+        audio: nagugutom_ka_na_ba
+        audio_text: Nagugutom ka na ba?
+      - type: fill_blank
+        sentence: "Tuwing Lunes, ___ ako sa trapiko."
+        translation: "Every Monday, I get annoyed by the traffic."
+        answer: naiinis
+        options: ["naiinis", "nainis", "mainis"]

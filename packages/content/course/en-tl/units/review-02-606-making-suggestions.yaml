@@ -1,0 +1,451 @@
+# Generated from 606-making-suggestions.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: making-suggestions-review-02
+title: Making suggestions - Review 2
+section: fluency
+description: "Review making suggestions. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: making-suggestions-2-review-02
+    title: Mungkahi sa grupo - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I have a suggestion, but tell me if there's a better idea.
+        answer_tl: May mungkahi ako, pero sabihin mo kung may mas magandang ideya.
+        extra_words:
+          - wala
+          - pangit
+          - bukas
+      - type: match
+        pairs:
+          - tl: may mungkahi ako
+            en: I have a suggestion
+          - tl: ano sa palagay ninyo
+            en: what do you all think
+          - tl: pwede rin naman
+            en: that could work too
+          - tl: sang-ayon ba kayo
+            en: are you all in agreement
+      - audio: may_mungkahi_ako_pero_sabihin_ninyo
+        audio_text: May mungkahi ako — pero sabihin ninyo kung may mas magandang ideya.
+        type: choice
+        prompt: You want the group's input, not just a yes. Which line does that?
+        answer: May mungkahi ako — pero sabihin ninyo kung may mas magandang ideya.
+        distractors:
+          - Ito ang gagawin natin.
+          - Wala akong maisip.
+          - Bahala na kayo.
+      - audio: may_mungkahi_ako_kung_papayag_kayong_pakinggan
+        type: fill_blank
+        sentence: May ___ ako kung papayag kayong pakinggan.
+        translation: I have a suggestion if you're willing to hear it.
+        answer: mungkahi
+        options:
+          - mungkahi
+          - reklamo
+          - tanong
+      - audio: pwede_rin_naman
+        audio_text: Pwede rin naman.
+        type: choice
+        prompt: "'Pwede rin naman' as a reply to someone's idea means..."
+        answer: that's a workable alternative
+        distractors:
+          - that is impossible
+          - I have already done it
+          - please repeat that
+      - audio: may_mungkahi_ako_kung_ayos_lang
+        type: listen
+        answer_tl: May mungkahi ako kung ayos lang
+        extra_words:
+          - palagay
+          - hatiin
+      - audio: pwede_rin_namang_hatiin_natin_ang_trabaho
+        type: translate
+        prompt_tl: Pwede rin namang hatiin natin ang trabaho para matapos agad.
+        answer_en: We could also split the work so it gets done quickly.
+        accept:
+          - We could just divide the work so it finishes faster
+        extra_words:
+          - slowly
+          - refuse
+          - later
+      - type: fill_blank
+        sentence: Ano sa ___ ninyo, tuloy ba tayo o sa isang linggo na lang?
+        translation: What do you all think, do we push through or wait a week?
+        answer: palagay
+        options:
+          - palagay
+          - pangalan
+          - panahon
+  - id: making-suggestions-3-review-02
+    title: Tara na - Guided recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ na tayo para hindi tayo maabutan ng traffic.
+        translation: Let's go now so the traffic doesn't catch us.
+        answer: Tara
+        options:
+          - Tara
+          - Sige
+          - Teka
+      - type: translate
+        prompt_en: Come on, let's go — we'll be late if we wait for them.
+        answer_tl: Tara na, ma-late tayo kapag hinintay pa natin sila.
+        extra_words:
+          - maaga
+          - umupo
+          - bukas
+      - audio: game_ka_ba
+        audio_text: Game ka ba?
+        hint: Everyday Manila Taglish — "game" is used as an adjective here.
+        type: choice
+        prompt: "'Game ka ba?' between friends means..."
+        answer: are you up for it?
+        distractors:
+          - do you play games?
+          - are you angry?
+          - did you win?
+      - type: match
+        pairs:
+          - tl: tara na
+            en: come on, let's go
+          - tl: sige na
+            en: go on, do it
+          - tl: game ka ba
+            en: are you up for it
+          - tl: sabay na tayo
+            en: let's go together
+      - audio: game_ka_ba_sa_hiking_sa_linggo
+        type: fill_blank
+        sentence: ___ ka ba sa hiking sa Linggo?
+        translation: Are you up for hiking on Sunday?
+        answer: Game
+        options:
+          - Game
+          - Galit
+          - Gutom
+      - audio: sige_na_isang_kanta_lang
+        audio_text: Sige na, isang kanta lang.
+        type: choice
+        prompt: Which is a friendly nudge, not an order?
+        answer: Sige na, isang kanta lang.
+        distractors:
+          - Kumanta ka na ngayon din.
+          - Ayoko sa kanta mo.
+          - Hindi ka pwedeng kumanta.
+      - audio: tara_na_baka_ma_late_tayo
+        type: listen
+        answer_tl: Tara na, baka ma-late tayo
+        accept:
+          - Tara na baka ma late tayo
+        extra_words:
+          - sabay
+          - sige
+        grading:
+          hyphens: true
+      - audio: sabay_na_tayo_isa_lang_naman_ang_daan_natin
+        type: translate
+        prompt_tl: Sabay na tayo, isa lang naman ang daan natin.
+        answer_en: Let's go together, we're taking the same route anyway.
+        accept:
+          - Let's just go together, we're going the same way anyway
+        extra_words:
+          - separately
+          - tomorrow
+          - refuse
+  - id: making-suggestions-4-review-02
+    title: Kung ayaw mo naman - Guided recall
+    xp: 10
+    exercises:
+      - audio: huwag_mong_pilitin_ang_sarili_mo
+        type: translate
+        prompt_tl: Huwag mong pilitin ang sarili mo, sa susunod na lang kung mas ayos.
+        answer_en: Don't force yourself, next time instead if that works better.
+        accept:
+          - Don't push yourself, let's do it next time if that's easier
+        extra_words:
+          - angry
+          - cheaper
+          - loudly
+      - type: fill_blank
+        sentence: Kung busy ka, sa ibang ___ na lang natin ito.
+        translation: If you're busy, let's do this some other day.
+        answer: araw
+        options:
+          - araw
+          - tao
+          - lugar
+      - type: translate
+        prompt_en: No pressure, just say the word if you can't make it.
+        answer_tl: Walang pressure, sabihin mo lang kung hindi ka makakapunta.
+        extra_words:
+          - dapat
+          - malayo
+          - bukas
+      - type: match
+        pairs:
+          - tl: kung ayaw mo naman
+            en: if you'd rather not
+          - tl: walang pressure
+            en: no pressure
+          - tl: sabihin mo lang
+            en: just say the word
+          - tl: sa ibang araw na lang
+            en: some other day then
+      - audio: kung_ayaw_mo_naman_ayos_lang
+        audio_text: Kung ayaw mo naman, ayos lang — pwede naman sa ibang araw.
+        type: choice
+        prompt: Which suggestion leaves the other person an easy way out?
+        answer: Kung ayaw mo naman, ayos lang — pwede naman sa ibang araw.
+        distractors:
+          - Kailangan mong sumama.
+          - Bakit ba lagi kang tumatanggi?
+          - Wala kang choice.
+      - audio: kung_ayaw_mo_naman_huwag_mo_nang_isipin_pa
+        type: fill_blank
+        sentence: Kung ___ mo naman, huwag mo nang isipin pa.
+        translation: If you'd rather not, don't think about it any further.
+        answer: ayaw
+        options:
+          - ayaw
+          - gusto
+          - kaya
+      - audio: sabihin_mo_lang
+        audio_text: Sabihin mo lang.
+        type: choice
+        prompt: "'Sabihin mo lang' at the end of an invitation signals..."
+        answer: the door stays open, tell me either way
+        distractors:
+          - you must answer immediately
+          - the plan is cancelled
+          - the speaker is annoyed
+      - audio: walang_pressure_sabihin_mo_lang
+        type: listen
+        answer_tl: Walang pressure, sabihin mo lang
+        accept:
+          - Walang pressure sabihin mo lang
+        extra_words:
+          - ayaw
+          - araw
+  - id: making-suggestions-5-review-02
+    title: Pagpili ng petsa - Guided recall
+    xp: 10
+    exercises:
+      - audio: kailan_kayo_pwede_sa_susunod_na_linggo
+        type: listen
+        answer_tl: Kailan kayo pwede sa susunod na linggo
+        extra_words:
+          - bakante
+          - alas-dos
+      - type: translate
+        prompt_en: Let's settle the details in the chat so nobody gets left out.
+        answer_tl: Sa chat na lang natin ayusin ang detalye para walang maiwan.
+        extra_words:
+          - bukas
+          - malaki
+          - tumakbo
+      - type: fill_blank
+        sentence: ___ kayo pwede, sa umaga o sa hapon?
+        translation: When are you free, in the morning or the afternoon?
+        answer: Kailan
+        options:
+          - Kailan
+          - Saan
+          - Sino
+      - audio: bakante_ako_sa_sabado_pero_mahirap_ang_lunes
+        type: translate
+        prompt_tl: Bakante ako sa Sabado pero mahirap sa akin ang Lunes dahil may pasok ako.
+        answer_en: I'm free on Saturday but Monday is hard for me because I have work.
+        accept:
+          - I'm open Saturday, but Monday is difficult for me since I have work
+        extra_words:
+          - easy
+          - never
+          - cheaper
+      - audio: sabado_kaya_mga_alas_dos
+        audio_text: Sabado kaya, mga alas-dos? Sabihin ninyo kung masyadong maaga.
+        type: choice
+        prompt: Which line proposes a time and still invites correction?
+        answer: Sabado kaya, mga alas-dos? Sabihin ninyo kung masyadong maaga.
+        distractors:
+          - Sabado, alas-dos. Tapos.
+          - Wala akong pakialam sa oras.
+          - Bakit ang hirap ninyong pagkasunduin?
+      - type: match
+        pairs:
+          - tl: kailan kayo pwede
+            en: when are you all free
+          - tl: bakante ako sa Sabado
+            en: I'm free on Saturday
+          - tl: mahirap sa akin ang Lunes
+            en: Monday is hard for me
+          - tl: pag-usapan natin sa chat
+            en: let's settle it in the chat
+      - audio: bakante_ako_sa_sabado_pero_puno_ang_linggo_ko
+        type: fill_blank
+        sentence: ___ ako sa Sabado, pero puno na ang Linggo ko.
+        translation: I'm free on Saturday, but my Sunday is full.
+        answer: Bakante
+        options:
+          - Bakante
+          - Pagod
+          - Malayo
+      - audio: mga_alas_dos
+        audio_text: mga alas-dos
+        hint: '"mga" before a time makes it an estimate.'
+        type: choice
+        prompt: "'Mga alas-dos' rather than 'alas-dos' signals..."
+        answer: approximately two o'clock
+        distractors:
+          - exactly two o'clock
+          - two different times
+          - two people
+  - id: making-suggestions-6-review-02
+    title: Plano ng barkada - Guided recall
+    xp: 10
+    exercises:
+      - audio: ako_na_ang_magbo_book
+        audio_text: Ako na ang magbo-book.
+        type: choice
+        prompt: "'Ako na ang magbo-book' offers to..."
+        answer: take care of the booking yourself
+        distractors:
+          - cancel the booking
+          - ask someone else to book
+          - pay for everyone
+      - audio: buhayin_natin_ang_plano_natin
+        type: listen
+        answer_tl: Buhayin natin ang plano natin
+        extra_words:
+          - hatian
+          - kasama
+      - type: translate
+        prompt_en: Let's just split it, that way nobody carries the whole cost.
+        answer_tl: Hatian na lang natin para walang mabigatan sa gastos.
+        extra_words:
+          - isa
+          - mahal
+          - bukas
+      - type: fill_blank
+        sentence: ___ ang kasama sa Sabado? Mag-listahan tayo.
+        translation: Who's coming on Saturday? Let's make a list.
+        answer: Sino
+        options:
+          - Sino
+          - Ano
+          - Bakit
+      - audio: ako_na_ang_magbo_book_hatian_na_lang_natin
+        type: translate
+        prompt_tl: Ako na ang magbo-book, hatian na lang natin ang bayad pagkatapos.
+        answer_en: I'll do the booking, we can just split the payment afterwards.
+        accept:
+          - I'll book it, and we'll just split the cost later
+        extra_words:
+          - refuse
+          - yesterday
+          - alone
+      - type: match
+        pairs:
+          - tl: buhayin natin ang plano
+            en: let's revive the plan
+          - tl: sino ang kasama
+            en: who's coming
+          - tl: hatian na lang natin
+            en: let's just split it
+          - tl: ako na ang magbo-book
+            en: I'll do the booking
+      - audio: guys_buhayin_natin_ito_sabado_pa_rin_ba
+        audio_text: Guys, buhayin natin ito — Sabado pa rin ba o gusto ninyong ilipat?
+        type: choice
+        prompt: The group chat has gone quiet. Which message revives the plan best?
+        answer: Guys, buhayin natin ito — Sabado pa rin ba o gusto ninyong ilipat?
+        distractors:
+          - Wala na palang pakialam ang lahat.
+          - Sige, kanselado na.
+          - Ayoko na, bahala kayo.
+      - audio: hatian_na_lang_natin_ang_bayad_para_patas
+        type: fill_blank
+        sentence: ___ na lang natin ang bayad para patas.
+        translation: Let's just split the bill so it's fair.
+        answer: Hatian
+        options:
+          - Hatian
+          - Kalimutan
+          - Itago
+  - id: making-suggestions-1-review-02
+    title: Kumain kaya tayo - Guided recall
+    xp: 10
+    exercises:
+      - audio: kumain_kaya_tayo_sa_labas_mamaya
+        audio_text: Kumain kaya tayo sa labas mamaya?
+        hint: '"kaya" is what turns the sentence into a floated idea.'
+        type: choice
+        prompt: Which sentence suggests rather than instructs?
+        answer: Kumain kaya tayo sa labas mamaya?
+        distractors:
+          - Kumain tayo sa labas mamaya.
+          - Kakain ako sa labas mamaya.
+          - Hindi tayo kakain sa labas.
+      - type: match
+        pairs:
+          - tl: kaya tayo
+            en: how about we
+          - tl: gusto mo bang
+            en: would you like to
+          - tl: ayos lang ba kung
+            en: is it all right if
+          - tl: bakit hindi natin
+            en: why don't we
+      - audio: bakit_hindi_natin_tanungin_muna_ang_iba
+        type: fill_blank
+        sentence: ___ hindi natin tanungin muna ang iba bago tayo mag-book?
+        translation: Why don't we ask the others first before we book?
+        answer: Bakit
+        options:
+          - Bakit
+          - Sino
+          - Kailan
+      - audio: ayos_lang_ba_kung_mamaya_na_lang_tayo
+        audio_text: Ayos lang ba kung mamaya na lang tayo?
+        type: choice
+        prompt: "'Ayos lang ba kung mamaya na lang tayo?' is checking..."
+        answer: whether the other person is fine with the change
+        distractors:
+          - what time it is right now
+          - whether the place is still open
+          - who is paying for it
+      - audio: kumain_kaya_tayo_sa_labas_mamaya
+        type: listen
+        answer_tl: Kumain kaya tayo sa labas mamaya
+        extra_words:
+          - gusto
+          - bukas
+          - sine
+      - type: translate
+        prompt_en: Would you like to join us for dinner tomorrow night?
+        answer_tl: Gusto mo bang sumama sa amin sa hapunan bukas ng gabi?
+        extra_words:
+          - umaga
+          - ayaw
+          - malayo
+      - type: fill_blank
+        sentence: Manood ___ tayo ng sine ngayong Sabado?
+        translation: How about we watch a movie this Saturday?
+        answer: kaya
+        options:
+          - kaya
+          - lang
+          - ba
+      - audio: bakit_hindi_natin_subukan_ang_bagong_lugar
+        type: translate
+        prompt_tl: Bakit hindi natin subukan ang bagong lugar sa kanto bago tayo bumalik doon?
+        answer_en: Why don't we try the new place on the corner before we go back there?
+        accept:
+          - Why not try the new spot on the corner before going back there?
+        extra_words:
+          - never
+          - expensive
+          - yesterday

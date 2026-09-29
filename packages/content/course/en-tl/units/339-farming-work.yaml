@@ -1,0 +1,271 @@
+id: farming-work
+title: Farming
+section: people-and-work
+description: Talk about farm work — planting, harvest, weather, land, animals and selling the crop.
+tip: >-
+  Farm talk revolves around two verbs: "magtanim" (to plant) and "mag-ani" (to
+  harvest). Both take "ng" for what is planted or harvested: "Nagtanim kami ng
+  palay." = We planted rice. Note the three words for rice — "palay" in the
+  field, "bigas" once milled, "kanin" once cooked. Mixing them up is the most
+  common learner mistake.
+lessons:
+  - id: farming-work-1
+    title: The farm
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: bukid, en: farm }
+          - { tl: magsasaka, en: farmer }
+          - { tl: lupa, en: land }
+          - { tl: palay, en: rice plant }
+      - type: choice
+        prompt: "'Magsasaka' means..."
+        answer: Farmer
+        distractors: [Fisherman, Merchant, Carpenter]
+        audio: magsasaka
+        audio_text: Magsasaka.
+      - type: choice
+        prompt: "'Palay' refers to rice that is..."
+        answer: Still in the field
+        distractors: [Already cooked, Already milled, Already sold]
+        audio: palay
+        audio_text: Palay.
+      - type: translate
+        prompt_tl: Magsasaka ang tatay ko.
+        answer_en: My father is a farmer.
+        extra_words: [mother, fisherman, teacher]
+      - type: fill_blank
+        sentence: "Malawak ang ___ namin sa probinsya."
+        translation: "Our land in the province is wide."
+        answer: lupa
+        options: [lupa, bahay, tubig]
+      - type: listen
+        audio: magsasaka_ang_tatay_ko
+        answer_tl: Magsasaka ang tatay ko
+        extra_words: [nanay, wala]
+      - type: choice
+        prompt: "'Bukid' means..."
+        answer: Farm field
+        distractors: [Market, Barn, River]
+        audio: bukid
+        audio_text: Bukid.
+      - type: translate
+        prompt_en: We live near the farm.
+        answer_tl: Malapit kami sa bukid.
+        extra_words: [malayo, ayoko, palay]
+  - id: farming-work-2
+    title: Planting
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: magtanim, en: to plant }
+          - { tl: binhi, en: seed }
+          - { tl: abono, en: fertilizer }
+          - { tl: tanim, en: crop }
+      - type: choice
+        prompt: "'Nagtanim kami ng palay' means..."
+        answer: We planted rice
+        distractors: [We harvested rice, We sold rice, We cooked rice]
+        audio: nagtanim_kami_ng_palay
+        audio_text: Nagtanim kami ng palay.
+      - type: translate
+        prompt_en: We plant in June.
+        answer_tl: Nagtatanim kami tuwing Hunyo.
+        extra_words: [Disyembre, wala, ani]
+      - type: fill_blank
+        sentence: "Bibili kami ng ___ sa susunod na linggo."
+        translation: "We'll buy seeds next week."
+        answer: binhi
+        options: [binhi, kanin, bangka]
+      - type: translate
+        prompt_tl: Naglagay ako ng abono sa tanim.
+        answer_en: I put fertilizer on the crop.
+        extra_words: [water, seed, sold]
+      - type: listen
+        audio: nagtanim_kami_ng_palay
+        answer_tl: Nagtanim kami ng palay
+        extra_words: [nag-ani, mais]
+      - type: choice
+        prompt: "'Mais' means..."
+        answer: Corn
+        distractors: [Rice, Sugarcane, Coconut]
+        audio: mais
+        audio_text: Mais.
+      - type: translate
+        prompt_en: The plants are growing well.
+        answer_tl: Maganda ang tubo ng mga tanim.
+        extra_words: [pangit, wala, binhi]
+  - id: farming-work-3
+    title: Harvest
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: ani, en: harvest }
+          - { tl: mag-ani, en: to harvest }
+          - { tl: bigas, en: milled rice }
+          - { tl: kariton, en: cart }
+      - type: choice
+        prompt: "'Malaki ang ani namin' means..."
+        answer: Our harvest is big
+        distractors: [Our farm is big, Our debt is big, Our family is big]
+        audio: malaki_ang_ani_namin
+        audio_text: Malaki ang ani namin.
+      - type: translate
+        prompt_en: We harvest in October.
+        answer_tl: Nag-aani kami tuwing Oktubre.
+        extra_words: [Hunyo, wala, binhi]
+      - type: fill_blank
+        sentence: "Dinala namin ang ___ sa kiskisan."
+        translation: "We brought the rice to the mill."
+        answer: palay
+        options: [palay, kanin, abono]
+      - type: translate
+        prompt_tl: Kulang ang ani namin ngayong taon.
+        answer_en: Our harvest is short this year.
+        extra_words: [big, last, plant]
+      - type: listen
+        audio: malaki_ang_ani_namin
+        answer_tl: Malaki ang ani namin
+        extra_words: [maliit, bukas]
+      - type: choice
+        prompt: "'Bigas' is rice that is..."
+        answer: Milled but uncooked
+        distractors: [Still growing, Already cooked, Still a seed]
+        audio: bigas
+        audio_text: Bigas.
+      - type: translate
+        prompt_en: Everyone helps during harvest.
+        answer_tl: Lahat ay tumutulong tuwing anihan.
+        extra_words: [walang, bukas, binhi]
+  - id: farming-work-4
+    title: Weather and worries
+    xp: 15
+    exercises:
+      - type: match
+        pairs:
+          - { tl: tagtuyot, en: drought }
+          - { tl: bagyo, en: typhoon }
+          - { tl: peste, en: pest }
+          - { tl: baha, en: flood }
+      - type: choice
+        prompt: "'Nasira ng bagyo ang tanim' means..."
+        answer: The typhoon destroyed the crop
+        distractors: [The typhoon missed the crop, The rain helped the crop, The pest ate the crop]
+        audio: nasira_ng_bagyo_ang_tanim
+        audio_text: Nasira ng bagyo ang tanim.
+      - type: translate
+        prompt_en: There is no rain this season.
+        answer_tl: Walang ulan ngayong panahon.
+        extra_words: [marami, bukas, ani]
+      - type: fill_blank
+        sentence: "Marami ang ___ sa mais ngayon."
+        translation: "There are many pests on the corn now."
+        answer: peste
+        options: [peste, binhi, kariton]
+      - type: translate
+        prompt_tl: Binaha ang bukid kagabi.
+        answer_en: The field flooded last night.
+        extra_words: [dried, tomorrow, harvest]
+      - type: listen
+        audio: walang_ulan_ngayong_panahon
+        answer_tl: Walang ulan ngayong panahon
+        extra_words: [marami, bukas]
+      - type: choice
+        prompt: "Which describes a drought?"
+        answer: Tuyot ang lupa at walang tubig
+        distractors: [Basa ang lupa at may baha, Malamig ang gabi at may hamog, Maganda ang ani ngayon]
+        audio: tuyot_ang_lupa_at_walang_tubig
+        audio_text: Tuyot ang lupa at walang tubig.
+      - type: translate
+        prompt_en: We hope next year is better.
+        answer_tl: Sana mas maganda ang susunod na taon.
+        extra_words: [nakaraan, ayoko, peste]
+  - id: farming-work-5
+    title: Animals and land
+    xp: 15
+    exercises:
+      - type: match
+        pairs:
+          - { tl: kalabaw, en: carabao }
+          - { tl: baka, en: cow }
+          - { tl: kural, en: pen }
+          - { tl: pastulan, en: pasture }
+      - type: choice
+        prompt: "'Kalabaw' is used on a farm for..."
+        answer: Pulling the plow
+        distractors: [Guarding the house, Carrying passengers, Producing eggs]
+        audio: kalabaw
+        audio_text: Kalabaw.
+      - type: translate
+        prompt_en: We have two carabaos.
+        answer_tl: May dalawang kalabaw kami.
+        extra_words: [wala, tatlo, baka]
+      - type: fill_blank
+        sentence: "Nasa ___ ang mga baka ngayon."
+        translation: "The cows are in the pasture now."
+        answer: pastulan
+        options: [pastulan, kiskisan, palengke]
+      - type: translate
+        prompt_tl: Inuupahan lang namin ang lupa.
+        answer_en: We only rent the land.
+        extra_words: [own, sell, harvest]
+      - type: listen
+        audio: may_dalawang_kalabaw_kami
+        answer_tl: May dalawang kalabaw kami
+        extra_words: [wala, baka]
+      - type: choice
+        prompt: "'May-ari ng lupa' means..."
+        answer: Landowner
+        distractors: [Tenant farmer, Land buyer, Land measurer]
+        audio: may_ari_ng_lupa
+        audio_text: May-ari ng lupa.
+      - type: translate
+        prompt_en: Half of the harvest goes to the owner.
+        answer_tl: Kalahati ng ani ang napupunta sa may-ari.
+        extra_words: [lahat, wala, bukid]
+  - id: farming-work-6
+    title: Selling the crop
+    xp: 15
+    exercises:
+      - type: choice
+        prompt: "Which is a natural line when selling at the buying station?"
+        answer: "Magkano po ang kilo ng palay ngayon?"
+        distractors: ["Ayoko pong magbenta.", "Wala po akong ani.", "Bukas na lang po ako."]
+        audio: magkano_po_ang_kilo_ng_palay_ngayon
+        audio_text: "Magkano po ang kilo ng palay ngayon?"
+      - type: match
+        pairs:
+          - { tl: presyo, en: price }
+          - { tl: kilo, en: kilo }
+          - { tl: mamimili, en: buyer }
+          - { tl: sako, en: sack }
+      - type: translate
+        prompt_en: The price is low this year.
+        answer_tl: Mababa ang presyo ngayong taon.
+        extra_words: [mataas, ayoko, sako]
+      - type: translate
+        prompt_tl: Limampung sako ang naani namin.
+        answer_en: We harvested fifty sacks.
+        extra_words: [bought, twenty, kilos]
+      - type: fill_blank
+        sentence: "Darating ang ___ bukas ng umaga."
+        translation: "The buyer will come tomorrow morning."
+        answer: mamimili
+        options: [mamimili, kalabaw, binhi]
+      - type: listen
+        audio: mababa_ang_presyo_ngayong_taon
+        answer_tl: Mababa ang presyo ngayong taon
+        extra_words: [mataas, bukas]
+      - type: choice
+        prompt: "'Pwede pong itaas ang presyo?' means..."
+        answer: Could you raise the price?
+        distractors: [Could you lower the price?, Could you pay tomorrow?, Could you take more sacks?]
+        audio: pwede_pong_itaas_ang_presyo
+        audio_text: Pwede pong itaas ang presyo?
+      - type: translate
+        prompt_en: Thank you, until next harvest.
+        answer_tl: Salamat po, hanggang sa susunod na anihan.
+        extra_words: [ayoko, kahapon, presyo]

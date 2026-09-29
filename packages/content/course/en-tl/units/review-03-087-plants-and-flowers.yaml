@@ -1,0 +1,400 @@
+# Generated from 087-plants-and-flowers.yaml. Review pass 3 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: plants-and-flowers-review-03
+title: Plants and flowers - Review 3
+section: foundations
+description: "Review plants and flowers. Recommended interval: three days later."
+tip: Answer from memory before using choices or hints. This active recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: plants-and-flowers-3-review-03
+    title: Flowers - Active recall
+    xp: 10
+    exercises:
+      - audio: mabango_ang_mga_bulaklak_sa_hardin
+        type: listen
+        answer_tl: Mabango ang mga bulaklak sa hardin
+        extra_words:
+          - makulay
+          - bahay
+      - type: choice
+        prompt: The sampaguita is...
+        answer: The national flower of the Philippines
+        distractors:
+          - The national tree of the Philippines
+          - A common fruit in the Philippines
+          - A festival held in the Philippines
+      - type: choice
+        prompt: "'Gumamela' is a kind of..."
+        answer: Flower
+        distractors:
+          - Tree
+          - Vegetable
+          - Fruit
+      - type: match
+        pairs:
+          - tl: bulaklak
+            en: flower
+          - tl: rosas
+            en: rose
+          - tl: sampaguita
+            en: sampaguita
+          - tl: mabango
+            en: fragrant
+      - audio: mabango_ang_sampaguita
+        audio_text: Mabango ang sampaguita.
+        type: choice
+        prompt: "'Mabango ang sampaguita' means..."
+        answer: The sampaguita is fragrant
+        distractors:
+          - The sampaguita is colorful
+          - The sampaguita is expensive
+          - The rose is fragrant
+      - type: translate
+        prompt_tl: Pula ang bulaklak na ito.
+        answer_en: This flower is red.
+        extra_words:
+          - white
+          - leaf
+          - that
+      - type: translate
+        prompt_en: The flowers in the garden are colorful.
+        answer_tl: Makulay ang mga bulaklak sa hardin.
+        extra_words:
+          - mabango
+          - halaman
+          - bahay
+      - type: fill_blank
+        sentence: Bumili siya ng ___ para sa nanay niya.
+        translation: He bought flowers for his mother.
+        answer: bulaklak
+        options:
+          - bulaklak
+          - gulay
+          - damo
+  - id: plants-and-flowers-4-review-03
+    title: Trees - Active recall
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Lilim' means..."
+        answer: Shade
+        distractors:
+          - Sunlight
+          - Rainwater
+          - Wind
+      - type: choice
+        prompt: Which tree gives coconuts?
+        answer: puno ng niyog
+        distractors:
+          - puno ng mangga
+          - puno ng saging
+          - puno ng kape
+      - type: match
+        pairs:
+          - tl: puno
+            en: tree
+          - tl: lilim
+            en: shade
+          - tl: mataas
+            en: tall
+          - tl: niyog
+            en: coconut
+      - audio: mataas_ang_puno_ng_niyog
+        audio_text: Mataas ang puno ng niyog.
+        type: choice
+        prompt: "'Mataas ang puno ng niyog' means..."
+        answer: The coconut tree is tall
+        distractors:
+          - The coconut tree is old
+          - The mango tree is tall
+          - The coconut tree is short
+      - type: translate
+        prompt_tl: Nasa ilalim kami ng puno.
+        answer_en: We are under the tree.
+        extra_words:
+          - beside
+          - house
+          - they
+      - type: translate
+        prompt_en: There is a mango tree in our yard.
+        answer_tl: May puno ng mangga sa bakuran namin.
+        extra_words:
+          - niyog
+          - hardin
+          - malaki
+      - type: fill_blank
+        sentence: Malamig sa ___ ng puno.
+        translation: It is cool in the shade of the tree.
+        answer: lilim
+        options:
+          - lilim
+          - ugat
+          - sanga
+      - audio: may_puno_ng_mangga_sa_likod_ng_bahay
+        type: listen
+        answer_tl: May puno ng mangga sa likod ng bahay
+        extra_words:
+          - niyog
+          - harap
+  - id: plants-and-flowers-5-review-03
+    title: Watering and growing - Active recall
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Magtanim' means..."
+        answer: To plant
+        distractors:
+          - To water
+          - To pick
+          - To sell
+      - type: match
+        pairs:
+          - tl: magdilig
+            en: to water
+          - tl: magtanim
+            en: to plant
+          - tl: lumalaki
+            en: growing
+          - tl: lupa
+            en: soil
+      - audio: nagdidilig_ako_ng_halaman_tuwing_umaga
+        audio_text: Nagdidilig ako ng halaman tuwing umaga.
+        type: choice
+        prompt: "'Nagdidilig ako ng halaman tuwing umaga' means..."
+        answer: I water the plants every morning
+        distractors:
+          - I plant seeds every morning
+          - I water the plants every evening
+          - I clean the yard every morning
+      - type: translate
+        prompt_tl: Dinidiligan niya ang mga rosas.
+        answer_en: She waters the roses.
+        extra_words:
+          - plants
+          - sells
+          - buys
+      - type: translate
+        prompt_en: We plant vegetables in the yard.
+        answer_tl: Nagtatanim kami ng gulay sa bakuran.
+        extra_words:
+          - bulaklak
+          - hardin
+          - bumibili
+      - type: fill_blank
+        sentence: ___ ang halaman kapag may tubig at araw.
+        translation: A plant grows when there is water and sun.
+        answer: Lumalaki
+        options:
+          - Lumalaki
+          - Natutulog
+          - Tumatakbo
+      - audio: nagtatanim_kami_ng_gulay
+        type: listen
+        answer_tl: Nagtatanim kami ng gulay
+        extra_words:
+          - bulaklak
+          - sila
+      - type: choice
+        prompt: What does a plant need?
+        answer: tubig at araw
+        distractors:
+          - gatas at asukal
+          - papel at lapis
+          - yelo at asin
+  - id: plants-and-flowers-6-review-03
+    title: Talking about your garden - Active recall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: May hardin ka ba?
+            en: Do you have a garden?
+          - tl: Ano ang tanim mo?
+            en: What are you growing?
+          - tl: Namumulaklak na ito.
+            en: It is in bloom now.
+          - tl: Nalanta ang bulaklak.
+            en: The flower wilted.
+      - audio: namumulaklak_na_ang_halaman
+        audio_text: Namumulaklak na ang halaman.
+        type: choice
+        prompt: "'Namumulaklak na ang halaman' means..."
+        answer: The plant is in bloom now
+        distractors:
+          - The plant has new leaves
+          - The plant is drying up now
+          - The plant is getting taller
+      - type: translate
+        prompt_tl: Mahilig magtanim ang lola ko.
+        answer_en: My grandmother loves planting.
+        extra_words:
+          - cooking
+          - mother
+          - hates
+      - type: translate
+        prompt_en: My plants in the garden are growing now.
+        answer_tl: Lumalaki na ang mga halaman ko sa hardin.
+        extra_words:
+          - bulaklak
+          - maliit
+          - bakuran
+      - type: fill_blank
+        sentence: ___ na ang rosas sa paso.
+        translation: The rose in the pot is in bloom now.
+        answer: Namumulaklak
+        options:
+          - Namumulaklak
+          - Nagdidilig
+          - Nagtatanim
+      - audio: may_hardin_kami_sa_likod_ng_bahay
+        type: listen
+        answer_tl: May hardin kami sa likod ng bahay
+        extra_words:
+          - harap
+          - bakuran
+      - type: choice
+        prompt: Someone asks 'Ano ang tanim mo?'. A good answer is...
+        answer: Kamatis at sili
+        distractors:
+          - Aso at pusa
+          - Mesa at silya
+          - Ulan at hangin
+      - type: choice
+        prompt: "'Nalanta ang bulaklak' means..."
+        answer: The flower wilted
+        distractors:
+          - The flower bloomed
+          - The flower is fragrant
+          - The flower is new
+  - id: plants-and-flowers-1-review-03
+    title: Plants at home - Active recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: The plant is in a small pot.
+        answer_tl: Nasa maliit na paso ang halaman.
+        extra_words:
+          - malaki
+          - bulaklak
+          - bahay
+      - type: fill_blank
+        sentence: Marami kaming ___ sa hardin.
+        translation: We have many plants in the garden.
+        answer: halaman
+        options:
+          - halaman
+          - hayop
+          - damit
+      - audio: maganda_ang_hardin_nila
+        type: listen
+        answer_tl: Maganda ang hardin nila
+        extra_words:
+          - bahay
+          - malaki
+      - type: choice
+        prompt: "'Paso' is used for..."
+        answer: Holding a plant and soil
+        distractors:
+          - Holding water for drinking
+          - Cutting leaves and branches
+          - Carrying fruit from a tree
+      - type: choice
+        prompt: Which word means 'garden'?
+        answer: hardin
+        distractors:
+          - kusina
+          - bintana
+          - bubong
+      - type: match
+        pairs:
+          - tl: halaman
+            en: plant
+          - tl: paso
+            en: plant pot
+          - tl: hardin
+            en: garden
+          - tl: bakuran
+            en: yard
+      - audio: maraming_halaman_sa_bakuran_namin
+        audio_text: Maraming halaman sa bakuran namin.
+        type: choice
+        prompt: "'Maraming halaman sa bakuran namin' means..."
+        answer: There are many plants in our yard
+        distractors:
+          - There are many flowers in our yard
+          - There are many plants in our house
+          - There are two plants in our yard
+      - type: translate
+        prompt_tl: May halaman sa loob ng bahay.
+        answer_en: There is a plant inside the house.
+        extra_words:
+          - flower
+          - outside
+          - tree
+  - id: plants-and-flowers-2-review-03
+    title: Parts of a plant - Active recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Tuyo na ang mga ___ sa lupa.
+        translation: The leaves on the ground are dry now.
+        answer: dahon
+        options:
+          - dahon
+          - ugat
+          - bulaklak
+      - audio: maliit_ang_buto_ng_halaman
+        hint: '"Buto" is also the word for a bone and for a fruit pit.'
+        type: listen
+        answer_tl: Maliit ang buto ng halaman
+        extra_words:
+          - malaki
+          - dahon
+      - type: choice
+        prompt: "'Sanga' means..."
+        answer: Branch
+        distractors:
+          - Root
+          - Leaf
+          - Seed
+      - type: choice
+        prompt: Which part of a plant is under the ground?
+        answer: ugat
+        distractors:
+          - dahon
+          - sanga
+          - bulaklak
+      - type: match
+        pairs:
+          - tl: dahon
+            en: leaf
+          - tl: ugat
+            en: root
+          - tl: sanga
+            en: branch
+          - tl: buto
+            en: seed
+      - audio: berde_ang_mga_dahon_ng_halaman
+        audio_text: Berde ang mga dahon ng halaman.
+        type: choice
+        prompt: "'Berde ang mga dahon ng halaman' means..."
+        answer: The leaves of the plant are green
+        distractors:
+          - The flowers of the plant are green
+          - The leaves of the plant are dry
+          - The leaves of the tree are green
+      - type: translate
+        prompt_tl: Mahaba ang ugat ng puno.
+        answer_en: The root of the tree is long.
+        extra_words:
+          - leaf
+          - short
+          - flower
+      - type: translate
+        prompt_en: The branch of the tree is big.
+        answer_tl: Malaki ang sanga ng puno.
+        extra_words:
+          - maliit
+          - dahon
+          - bulaklak

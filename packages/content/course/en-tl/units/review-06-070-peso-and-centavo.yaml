@@ -1,0 +1,410 @@
+# Generated from 070-peso-and-centavo.yaml. Review pass 6 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: peso-and-centavo-review-06
+title: Peso and centavo - Review 6
+section: foundations
+description: "Review peso and centavo. Recommended interval: one month later."
+tip: Answer from memory before using choices or hints. This durable recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: peso-and-centavo-6-review-06
+    title: Paying up - Durable recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: How much is everything?
+        answer_tl: Magkano po lahat?
+        extra_words:
+          - sukli
+          - isa
+          - mahal
+      - type: match
+        pairs:
+          - tl: Magkano po lahat?
+            en: How much for everything?
+          - tl: Heto po ang bayad.
+            en: Here is my payment.
+          - tl: Sukli ko po?
+            en: May I have my change?
+          - tl: Salamat po.
+            en: Thank you.
+      - audio: limang_daan_lang_ang_meron_ako
+        audio_text: Pasensya po, limang daan lang ang meron ako.
+        type: choice
+        prompt: You want to pay with a 500 bill for a 60 peso item. You say...
+        answer: Pasensya po, limang daan lang ang meron ako
+        distractors:
+          - Wala po akong pera
+          - Bayad na po ako
+          - Sukli po ninyo
+      - type: translate
+        prompt_en: I will pay in cash.
+        answer_tl: Cash po ang bayad ko.
+        extra_words:
+          - sukli
+          - barya
+          - bukas
+      - audio: heto_po_ang_bayad_ko
+        type: listen
+        answer_tl: Heto po ang bayad ko
+        extra_words:
+          - sukli
+          - salamat
+      - audio: pwede_po_bang_tawaran
+        audio_text: Pwede po bang tawaran?
+        type: choice
+        prompt: Which sentence asks for a discount politely?
+        answer: Pwede po bang tawaran?
+        distractors:
+          - Mahal po kayo
+          - Ayoko po nito
+          - Bukas na lang po
+      - type: fill_blank
+        sentence: Pakibilang po ulit ang ___ ko.
+        translation: Please count my change again.
+        answer: sukli
+        options:
+          - sukli
+          - bayad
+          - barya
+          - presyo
+      - type: translate
+        prompt_tl: Salamat po, tama na ang sukli.
+        answer_en: Thank you, the change is correct.
+        extra_words:
+          - payment
+          - wrong
+          - coins
+  - id: peso-and-centavo-1-review-06
+    title: Money words - Durable recall
+    xp: 10
+    exercises:
+      - audio: wala_po_akong_barya
+        type: listen
+        answer_tl: Wala po akong barya
+        extra_words:
+          - papel
+          - sukli
+      - type: fill_blank
+        sentence: Limampung ___ po ito.
+        translation: This is fifty pesos.
+        answer: piso
+        options:
+          - piso
+          - sentimo
+          - barya
+      - type: translate
+        prompt_tl: Wala akong barya.
+        answer_en: I have no coins.
+        extra_words:
+          - bills
+          - change
+          - money
+      - audio: barya
+        audio_text: Barya.
+        type: choice
+        prompt: "'Barya' means..."
+        answer: Loose coins
+        distractors:
+          - Paper money
+          - A wallet
+          - A price tag
+      - audio: sentimo
+        audio_text: Sentimo.
+        type: choice
+        prompt: "'Sentimo' means..."
+        answer: Centavo
+        distractors:
+          - Peso
+          - Coin
+          - Bill
+      - type: match
+        pairs:
+          - tl: piso
+            en: peso
+          - tl: sentimo
+            en: centavo
+          - tl: barya
+            en: coins
+          - tl: papel
+            en: paper bill
+      - type: translate
+        prompt_en: I only have paper bills.
+        answer_tl: Papel lang ang meron ako.
+        extra_words:
+          - barya
+          - sentimo
+          - wala
+      - type: choice
+        prompt: A one hundred peso bill is a...
+        answer: papel
+        distractors:
+          - barya
+          - sentimo
+          - sukli
+  - id: peso-and-centavo-2-review-06
+    title: Prices out loud - Durable recall
+    xp: 10
+    exercises:
+      - audio: sandaan_po_lahat
+        type: listen
+        answer_tl: Sandaan po lahat
+        extra_words:
+          - bente
+          - piso
+      - audio: bente_singko
+        audio_text: Bente singko.
+        type: choice
+        prompt: How would a vendor say 25 pesos?
+        answer: bente singko
+        distractors:
+          - bente singkwenta
+          - singko bente
+          - singkwenta singko
+      - type: fill_blank
+        sentence: ___ piso ang isang kilo ng bigas.
+        translation: One kilo of rice is fifty pesos.
+        answer: Singkwenta
+        options:
+          - Singkwenta
+          - Bente
+          - Sandaan
+          - Singko
+      - type: translate
+        prompt_tl: Sandaan po lahat.
+        answer_en: It is one hundred in total.
+        extra_words:
+          - fifty
+          - each
+          - change
+      - type: translate
+        prompt_en: It is twenty pesos.
+        answer_tl: Bente piso po.
+        extra_words:
+          - singkwenta
+          - sandaan
+          - barya
+      - audio: singkwenta
+        audio_text: Singkwenta.
+        type: choice
+        prompt: "'Singkwenta' means..."
+        answer: Fifty
+        distractors:
+          - Fifteen
+          - Five
+          - Five hundred
+      - type: match
+        pairs:
+          - tl: bente
+            en: twenty
+          - tl: singkwenta
+            en: fifty
+          - tl: sandaan
+            en: one hundred
+          - tl: singko
+            en: five
+      - type: choice
+        prompt: Which is the native Tagalog word for fifty?
+        answer: limampu
+        distractors:
+          - singkwenta
+          - apatnapu
+          - animnapu
+  - id: peso-and-centavo-3-review-06
+    title: How much - Durable recall
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: Which reply gives a price?
+        answer: Kwarenta po
+        distractors:
+          - Bukas po
+          - Doon po
+          - Marami po
+      - audio: magkano_po_ito
+        type: listen
+        answer_tl: Magkano po ito
+        extra_words:
+          - lahat
+          - mahal
+      - type: choice
+        prompt: Someone says 'Ang mahal naman.' They think it is...
+        answer: Too expensive
+        distractors:
+          - A good deal
+          - Very cheap
+          - Just right
+      - type: fill_blank
+        sentence: ___ po ba ito o mahal?
+        translation: Is this cheap or expensive?
+        answer: Mura
+        options:
+          - Mura
+          - Mahal
+          - Bago
+          - Maliit
+      - type: translate
+        prompt_en: How much is one kilo?
+        answer_tl: Magkano po ang isang kilo?
+        extra_words:
+          - lahat
+          - mura
+          - barya
+      - type: translate
+        prompt_tl: Mahal po iyan.
+        answer_en: That is expensive.
+        extra_words:
+          - cheap
+          - heavy
+          - small
+      - audio: magkano_po_lahat
+        audio_text: Magkano po lahat?
+        type: choice
+        prompt: "'Magkano po lahat?' asks..."
+        answer: How much is everything?
+        distractors:
+          - How much is one?
+          - How many are there?
+          - Which one is cheaper?
+      - type: match
+        pairs:
+          - tl: Magkano po?
+            en: How much is it?
+          - tl: Magkano lahat?
+            en: How much in total?
+          - tl: mahal
+            en: expensive
+          - tl: mura
+            en: cheap
+  - id: peso-and-centavo-4-review-06
+    title: Change and payment - Durable recall
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: sukli
+            en: change
+          - tl: bayad
+            en: payment
+          - tl: kulang
+            en: not enough
+          - tl: sobra
+            en: too much
+      - type: choice
+        prompt: "'Sobra ang binigay ko' means..."
+        answer: I gave too much
+        distractors:
+          - I gave too little
+          - I gave exact change
+          - I forgot to pay
+      - audio: kulang_pa_po_ng_sampung_piso
+        type: listen
+        answer_tl: Kulang pa po ng sampung piso
+        extra_words:
+          - sobra
+          - sukli
+      - type: choice
+        prompt: A vendor says 'Wala po akong sukli.' You could reply...
+        answer: May barya po ako
+        distractors:
+          - Salamat po sa sukli
+          - Mahal po ito
+          - Bukas na lang po ako
+      - type: fill_blank
+        sentence: ___ po ang sukli ninyo.
+        translation: Here is your change.
+        answer: Heto
+        options:
+          - Heto
+          - Wala
+          - Kulang
+          - Sobra
+      - type: translate
+        prompt_tl: Sukli po ninyo, dalawampung piso.
+        answer_en: Here is your change, twenty pesos.
+        extra_words:
+          - payment
+          - coins
+          - fifty
+      - type: translate
+        prompt_en: Here is my payment.
+        answer_tl: Heto po ang bayad ko.
+        extra_words:
+          - sukli
+          - barya
+          - salamat
+      - audio: kulang_po_ang_bayad
+        audio_text: Kulang po ang bayad.
+        type: choice
+        prompt: "'Kulang po ang bayad' means..."
+        answer: The payment is short
+        distractors:
+          - The payment is too much
+          - The payment is exact
+          - The payment is late
+  - id: peso-and-centavo-5-review-06
+    title: Numbers in the wild - Durable recall
+    xp: 10
+    exercises:
+      - audio: otsenta
+        audio_text: Otsenta.
+        type: choice
+        prompt: "'Otsenta' means..."
+        answer: Eighty
+        distractors:
+          - Eighteen
+          - Sixty
+          - Seventy
+      - type: match
+        pairs:
+          - tl: kwarenta
+            en: forty
+          - tl: sisenta
+            en: sixty
+          - tl: otsenta
+            en: eighty
+          - tl: nobenta
+            en: ninety
+      - type: choice
+        prompt: "'Dos por singkwenta' at a market stall means..."
+        answer: Two for fifty
+        distractors:
+          - Fifty each
+          - Two hundred fifty
+          - Half of fifty
+      - audio: nobenta_piso_po_lahat
+        type: listen
+        answer_tl: Nobenta piso po lahat
+        extra_words:
+          - otsenta
+          - sukli
+      - type: choice
+        prompt: Which price is the cheapest?
+        answer: bente
+        distractors:
+          - kwarenta
+          - sisenta
+          - otsenta
+      - type: fill_blank
+        sentence: ___ piso ang isang dosenang itlog.
+        translation: A dozen eggs is sixty pesos.
+        answer: Sisenta
+        options:
+          - Sisenta
+          - Kwarenta
+          - Otsenta
+          - Nobenta
+      - type: translate
+        prompt_en: Ninety pesos, please.
+        answer_tl: Nobenta piso po.
+        extra_words:
+          - otsenta
+          - sukli
+          - lahat
+      - type: translate
+        prompt_tl: Kwarenta singko po ang kilo.
+        answer_en: It is forty five pesos a kilo.
+        extra_words:
+          - sixty
+          - dozen
+          - total

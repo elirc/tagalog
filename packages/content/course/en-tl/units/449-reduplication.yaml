@@ -1,0 +1,264 @@
+id: reduplication
+title: Reduplication
+section: grammar-core
+description: Recognise what repeating a syllable or a whole word does — plurality, intensity, repetition, and diminutives.
+tip: >-
+  Tagalog repeats sounds for meaning. Repeating a whole word can mean "every" or
+  "only, merely": "araw-araw" (every day), "bata-bata" (childish). Repeating the
+  first syllable of a verb root marks the incomplete and contemplated aspects:
+  kain → kumakain, kakain. With adjectives, repetition softens or intensifies
+  depending on the word: "maliit-liit" (rather small), "dahan-dahan" (slowly).
+lessons:
+  - id: reduplication-1
+    title: Whole-word repeats
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: araw-araw, en: every day }
+          - { tl: gabi-gabi, en: every night }
+          - { tl: taon-taon, en: every year }
+          - { tl: linggo-linggo, en: every week }
+      - type: choice
+        prompt: "What does repeating 'araw' give you?"
+        answer: Every day
+        distractors: [Two days, Yesterday, A long day]
+      - type: translate
+        prompt_tl: Araw-araw akong naglalakad.
+        answer_en: I walk every day.
+        extra_words: [yesterday, sleeping, market]
+        audio: araw_araw_akong_naglalakad
+      - type: fill_blank
+        sentence: "___ kaming nagsisimba."
+        translation: "We go to church every week."
+        answer: Linggo-linggo
+        options: [Linggo-linggo, Kahapon, Bukas]
+      - type: translate
+        prompt_en: She calls her mother every night.
+        answer_tl: Gabi-gabi niyang tinatawagan ang nanay niya.
+        extra_words: [kahapon, bahay, wala]
+      - type: listen
+        audio: araw_araw_akong_naglalakad
+        answer_tl: Araw-araw akong naglalakad
+        extra_words: [kahapon, natutulog]
+      - type: choice
+        prompt: "'Buwan-buwan' means..."
+        answer: Every month
+        distractors: [Two moons, Last month, A whole month]
+      - type: fill_blank
+        sentence: "___ silang nagkikita tuwing Pasko."
+        translation: "They see each other every year at Christmas."
+        answer: Taon-taon
+        options: [Taon-taon, Kanina, Mamaya]
+  - id: reduplication-2
+    title: Verb aspect
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "In 'kumakain', which part is the reduplication?"
+        answer: The repeated ka
+        distractors: [The um infix, The final n, The whole word]
+      - type: match
+        pairs:
+          - { tl: kumain, en: ate }
+          - { tl: kumakain, en: is eating }
+          - { tl: kakain, en: will eat }
+          - { tl: kain, en: eat (root) }
+      - type: translate
+        prompt_tl: Kumakain pa siya ngayon.
+        answer_en: She is still eating now.
+        extra_words: [ate, tomorrow, sleeping]
+        audio: kumakain_pa_siya_ngayon
+      - type: fill_blank
+        sentence: "___ kami bukas sa labas."
+        translation: "We will eat out tomorrow."
+        answer: Kakain
+        options: [Kakain, Kumain, Kumakain]
+      - type: translate
+        prompt_en: They are reading a book.
+        answer_tl: Nagbabasa sila ng libro.
+        extra_words: [kahapon, bahay, wala]
+        grading: { ng_nang: true }
+      - type: listen
+        audio: kumakain_pa_siya_ngayon
+        answer_tl: Kumakain pa siya ngayon
+        extra_words: [kumain, bukas]
+      - type: choice
+        prompt: "Which aspects use reduplication?"
+        answer: Incomplete and contemplated
+        distractors: [Only the completed, Only commands, None of them]
+      - type: fill_blank
+        sentence: "___ ako ng tubig, uhaw na uhaw ako."
+        translation: "I am drinking water, I am very thirsty."
+        answer: Umiinom
+        options: [Umiinom, Uminom, Iinom]
+        grading: { ng_nang: true }
+  - id: reduplication-3
+    title: Intensity — X na X
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: uhaw na uhaw, en: very thirsty }
+          - { tl: gutom na gutom, en: starving }
+          - { tl: pagod na pagod, en: exhausted }
+          - { tl: masaya na masaya, en: overjoyed }
+      - type: choice
+        prompt: "'Pagod na pagod' is stronger than 'pagod' because..."
+        answer: The word is repeated with na between
+        distractors: [It has po, It is plural, It is past]
+      - type: translate
+        prompt_tl: Pagod na pagod ako kagabi.
+        answer_en: I was exhausted last night.
+        extra_words: [rested, tomorrow, hungry]
+        audio: pagod_na_pagod_ako_kagabi
+      - type: fill_blank
+        sentence: "Gutom na ___ na ako, kumain na tayo."
+        translation: "I am starving, let us eat now."
+        answer: gutom
+        options: [gutom, busog, pagod]
+      - type: translate
+        prompt_en: The children were overjoyed.
+        answer_tl: Masaya na masaya ang mga bata.
+        extra_words: [malungkot, bukas, wala]
+      - type: listen
+        audio: pagod_na_pagod_ako_kagabi
+        answer_tl: Pagod na pagod ako kagabi
+        extra_words: [gutom, bukas]
+      - type: choice
+        prompt: "Which is the strongest?"
+        answer: uhaw na uhaw
+        distractors: [medyo uhaw, uhaw, hindi uhaw]
+      - type: fill_blank
+        sentence: "Ganda na ___ ang tanawin sa itaas."
+        translation: "The view from up there is so beautiful."
+        answer: ganda
+        options: [ganda, pangit, layo]
+  - id: reduplication-4
+    title: Softening and manner
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Dahan-dahan' means..."
+        answer: Slowly, carefully
+        distractors: [Very fast, Twice, Not at all]
+        audio: dahan_dahan
+        audio_text: dahan-dahan
+      - type: match
+        pairs:
+          - { tl: dahan-dahan, en: slowly }
+          - { tl: unti-unti, en: little by little }
+          - { tl: bigla-bigla, en: all of a sudden }
+          - { tl: minsan-minsan, en: once in a while }
+      - type: translate
+        prompt_tl: Dahan-dahan lang, huwag kang magmadali.
+        answer_en: Take it slowly, do not rush.
+        extra_words: [fast, tomorrow, tired]
+        audio: dahan_dahan_lang_huwag_kang_magmadali
+      - type: fill_blank
+        sentence: "___ siyang gumaling pagkatapos ng operasyon."
+        translation: "He got better little by little after the operation."
+        answer: Unti-unti
+        options: [Unti-unti, Bigla-bigla, Araw-araw]
+      - type: translate
+        prompt_en: We see each other once in a while.
+        answer_tl: Minsan-minsan kaming nagkikita.
+        extra_words: [araw-araw, bahay, wala]
+      - type: listen
+        audio: dahan_dahan_lang_huwag_kang_magmadali
+        answer_tl: Dahan-dahan lang huwag kang magmadali
+        extra_words: [mabilis, bukas]
+      - type: choice
+        prompt: "'Maliit-liit' suggests..."
+        answer: Rather small, smallish
+        distractors: [Enormous, Exactly small, Not small]
+      - type: fill_blank
+        sentence: "___ lang ang pagbabago, hindi malaki."
+        translation: "The change is only gradual, not big."
+        answer: Unti-unti
+        options: [Unti-unti, Bigla, Araw-araw]
+  - id: reduplication-5
+    title: Mixed practice
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: araw-araw, en: every day }
+          - { tl: pagod na pagod, en: exhausted }
+          - { tl: dahan-dahan, en: slowly }
+          - { tl: kumakain, en: is eating }
+      - type: choice
+        prompt: "Which reduplication marks verb aspect, not meaning like 'every'?"
+        answer: nagluluto
+        distractors: [gabi-gabi, dahan-dahan, taon-taon]
+      - type: translate
+        prompt_tl: Araw-araw siyang nagluluto para sa pamilya.
+        answer_en: She cooks for the family every day.
+        extra_words: [yesterday, sleep, market]
+        audio: araw_araw_siyang_nagluluto_para_sa_pamilya
+      - type: fill_blank
+        sentence: "Uhaw na ___ ako, may tubig ka ba?"
+        translation: "I am very thirsty, do you have water?"
+        answer: uhaw
+        options: [uhaw, gutom, pagod]
+      - type: translate
+        prompt_en: Little by little we are learning Tagalog.
+        answer_tl: Unti-unti kaming natututo ng Tagalog.
+        extra_words: [bigla, bukas, wala]
+        grading: { ng_nang: true }
+      - type: listen
+        audio: araw_araw_siyang_nagluluto_para_sa_pamilya
+        answer_tl: Araw-araw siyang nagluluto para sa pamilya
+        extra_words: [kahapon, matulog]
+      - type: choice
+        prompt: "Which one is NOT a reduplication?"
+        answer: mabilis
+        distractors: [dahan-dahan, araw-araw, kumakain]
+      - type: fill_blank
+        sentence: "___ na masaya ang mga bata sa parke."
+        translation: "The children were so happy at the park."
+        answer: Masaya
+        options: [Masaya, Malungkot, Pagod]
+  - id: reduplication-6
+    title: Reduplication in real speech
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "A friend is carrying something fragile. What do you say?"
+        answer: Dahan-dahan, baka mabasag.
+        distractors: ["Araw-araw, baka mabasag.", "Pagod na pagod, baka mabasag.", "Unti-unti ka bukas."]
+        audio: dahan_dahan_baka_mabasag
+        audio_text: Dahan-dahan, baka mabasag.
+      - type: translate
+        prompt_en: I am exhausted, I worked every day this week.
+        answer_tl: Pagod na pagod ako, araw-araw akong nagtrabaho ngayong linggo.
+        extra_words: [bukas, wala, masaya]
+      - type: match
+        pairs:
+          - { tl: Konti-konti lang., en: Just a little at a time. }
+          - { tl: Sabay-sabay tayo., en: Let us all go together. }
+          - { tl: Iba-iba ang gusto nila., en: They each want something different. }
+          - { tl: Balik-balikan mo., en: Keep coming back. }
+      - type: translate
+        prompt_tl: Sabay-sabay tayong kumain mamaya.
+        answer_en: Let us all eat together later.
+        extra_words: [yesterday, alone, market]
+        audio: sabay_sabay_tayong_kumain_mamaya
+      - type: fill_blank
+        sentence: "___ ang paborito ng bawat isa sa amin."
+        translation: "Each of us has a different favourite."
+        answer: Iba-iba
+        options: [Iba-iba, Pareho, Araw-araw]
+      - type: listen
+        audio: sabay_sabay_tayong_kumain_mamaya
+        answer_tl: Sabay-sabay tayong kumain mamaya
+        extra_words: [kahapon, mag-isa]
+      - type: choice
+        prompt: "'Konti-konti lang' advises you to..."
+        answer: Take it a little at a time
+        distractors: [Take all of it, Take nothing, Take it quickly]
+      - type: fill_blank
+        sentence: "___ ka lang dito, lagi kang welcome."
+        translation: "Keep coming back here, you are always welcome."
+        answer: Balik-balik
+        options: [Balik-balik, Dahan-dahan, Iba-iba]

@@ -1,0 +1,271 @@
+id: construction-work
+title: Construction work
+section: people-and-work
+description: Talk about building sites — tools, materials, daily wages, safety and site instructions.
+tip: >-
+  On a Philippine construction site the foreman gives short imperative
+  instructions with the "-in" or "i-" verb forms: "Dalhin mo ang buhangin." =
+  Bring the sand. "Ihalo mo ang semento." = Mix the cement. Workers are paid by
+  the day, so "arawan" (daily) and "kada araw" come up constantly: "Anim na
+  daan kada araw ang sahod." = The wage is six hundred a day.
+lessons:
+  - id: construction-work-1
+    title: On the site
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: konstruksyon, en: construction }
+          - { tl: gusali, en: building }
+          - { tl: manggagawa, en: worker }
+          - { tl: kapatas, en: foreman }
+      - type: choice
+        prompt: "'Kapatas' means..."
+        answer: Foreman
+        distractors: [Engineer, Laborer, Owner]
+        audio: kapatas
+        audio_text: Kapatas.
+      - type: choice
+        prompt: "'Manggagawa' means..."
+        answer: Worker
+        distractors: [Machine, Building, Wage]
+        audio: manggagawa
+        audio_text: Manggagawa.
+      - type: translate
+        prompt_tl: Nagtatrabaho ako sa konstruksyon.
+        answer_en: I work in construction.
+        extra_words: [school, market, drive]
+      - type: fill_blank
+        sentence: "Malaki ang ___ na ginagawa namin."
+        translation: "The building we are making is big."
+        answer: gusali
+        options: [gusali, kotse, bakod]
+      - type: listen
+        audio: nagtatrabaho_ako_sa_konstruksyon
+        answer_tl: Nagtatrabaho ako sa konstruksyon
+        extra_words: [bahay, wala]
+      - type: choice
+        prompt: "'Site' on a Philippine job is usually called..."
+        answer: Site
+        distractors: [Tindahan, Opisina, Paaralan]
+        audio: site
+        audio_text: Site.
+      - type: translate
+        prompt_en: The foreman is over there.
+        answer_tl: Nandoon ang kapatas.
+        extra_words: [dito, wala, gusali]
+  - id: construction-work-2
+    title: Tools and materials
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: martilyo, en: hammer }
+          - { tl: semento, en: cement }
+          - { tl: buhangin, en: sand }
+          - { tl: kahoy, en: wood }
+      - type: choice
+        prompt: "'Martilyo' means..."
+        answer: Hammer
+        distractors: [Saw, Nail, Shovel]
+        audio: martilyo
+        audio_text: Martilyo.
+      - type: translate
+        prompt_en: We need more cement.
+        answer_tl: Kailangan namin ng mas maraming semento.
+        extra_words: [konti, kahoy, wala]
+      - type: fill_blank
+        sentence: "Ihalo mo ang semento sa ___."
+        translation: "Mix the cement with sand."
+        answer: buhangin
+        options: [buhangin, kahoy, pako]
+      - type: translate
+        prompt_tl: Nasaan ang mga pako?
+        answer_en: Where are the nails?
+        extra_words: [hammer, wood, when]
+      - type: listen
+        audio: kailangan_namin_ng_semento
+        answer_tl: Kailangan namin ng semento
+        extra_words: [wala, kahoy]
+      - type: choice
+        prompt: "'Bakal' means..."
+        answer: Steel
+        distractors: [Sand, Paint, Glass]
+        audio: bakal
+        audio_text: Bakal.
+      - type: translate
+        prompt_en: Bring the wood here.
+        answer_tl: Dalhin mo ang kahoy dito.
+        extra_words: [doon, semento, ayoko]
+  - id: construction-work-3
+    title: Instructions
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: buhatin, en: to lift }
+          - { tl: hukayin, en: to dig }
+          - { tl: ilagay, en: to put }
+          - { tl: linisin, en: to clean }
+      - type: choice
+        prompt: "'Buhatin mo ito' means..."
+        answer: Lift this
+        distractors: [Clean this, Buy this, Break this]
+        audio: buhatin_mo_ito
+        audio_text: Buhatin mo ito.
+      - type: translate
+        prompt_en: Put the bricks over there.
+        answer_tl: Ilagay mo ang mga ladrilyo doon.
+        extra_words: [dito, kahoy, ayoko]
+      - type: fill_blank
+        sentence: "___ ninyo ang lupa bago maghapon."
+        translation: "Dig the ground before noon."
+        answer: Hukayin
+        options: [Hukayin, Linisin, Bilhin]
+      - type: translate
+        prompt_tl: Linisin mo muna ang lugar.
+        answer_en: Clean the area first.
+        extra_words: [later, buy, wall]
+      - type: listen
+        audio: buhatin_mo_ito
+        answer_tl: Buhatin mo ito
+        extra_words: [linisin, doon]
+      - type: choice
+        prompt: "Which tells someone to be careful?"
+        answer: Mag-ingat ka sa taas
+        distractors: [Magmadali ka sa taas, Matulog ka sa taas, Kumain ka sa taas]
+        audio: mag_ingat_ka_sa_taas
+        audio_text: Mag-ingat ka sa taas.
+      - type: translate
+        prompt_en: Hold this for a moment.
+        answer_tl: Hawakan mo muna ito.
+        extra_words: [bitawan, bukas, kahoy]
+  - id: construction-work-4
+    title: Safety
+    xp: 15
+    exercises:
+      - type: match
+        pairs:
+          - { tl: helmet, en: helmet }
+          - { tl: delikado, en: dangerous }
+          - { tl: aksidente, en: accident }
+          - { tl: nahulog, en: fell }
+      - type: choice
+        prompt: "'Delikado dito' means..."
+        answer: It's dangerous here
+        distractors: [It's quiet here, It's clean here, It's easy here]
+        audio: delikado_dito
+        audio_text: Delikado dito.
+      - type: translate
+        prompt_en: Wear your helmet.
+        answer_tl: Isuot mo ang helmet mo.
+        extra_words: [tanggalin, bukas, kahoy]
+      - type: fill_blank
+        sentence: "May ___ kahapon sa site."
+        translation: "There was an accident at the site yesterday."
+        answer: aksidente
+        options: [aksidente, pahinga, sahod]
+      - type: translate
+        prompt_tl: Nahulog ang kahoy mula sa taas.
+        answer_en: The wood fell from above.
+        extra_words: [below, worker, tomorrow]
+      - type: listen
+        audio: isuot_mo_ang_helmet_mo
+        answer_tl: Isuot mo ang helmet mo
+        extra_words: [tanggalin, bukas]
+      - type: choice
+        prompt: "'Huwag kang tumayo diyan' means..."
+        answer: Don't stand there
+        distractors: [Don't work there, Don't sleep there, Don't eat there]
+        audio: huwag_kang_tumayo_diyan
+        audio_text: Huwag kang tumayo diyan.
+      - type: translate
+        prompt_en: Nobody was hurt.
+        answer_tl: Walang nasaktan.
+        extra_words: [marami, bukas, aksidente]
+  - id: construction-work-5
+    title: Pay and hours
+    xp: 15
+    exercises:
+      - type: match
+        pairs:
+          - { tl: arawan, en: daily wage }
+          - { tl: kontraktor, en: contractor }
+          - { tl: tapos, en: finished }
+          - { tl: sweldo, en: pay }
+      - type: choice
+        prompt: "'Arawan ang sahod namin' means..."
+        answer: We are paid daily
+        distractors: [We are paid monthly, We are not paid, We are paid per project]
+        audio: arawan_ang_sahod_namin
+        audio_text: Arawan ang sahod namin.
+      - type: translate
+        prompt_en: The wage is six hundred a day.
+        answer_tl: Anim na daan kada araw ang sahod.
+        extra_words: [libo, buwan, wala]
+      - type: fill_blank
+        sentence: "Tuwing Sabado ang ___ namin."
+        translation: "Our pay is every Saturday."
+        answer: sweldo
+        options: [sweldo, pahinga, gusali]
+      - type: translate
+        prompt_tl: Kailan matatapos ang proyekto?
+        answer_en: When will the project be finished?
+        extra_words: [who, started, wage]
+      - type: listen
+        audio: arawan_ang_sahod_namin
+        answer_tl: Arawan ang sahod namin
+        extra_words: [buwanan, wala]
+      - type: choice
+        prompt: "'Walang pasok kapag umuulan' means..."
+        answer: There's no work when it rains
+        distractors: [There's more work when it rains, We get paid more when it rains, We start early when it rains]
+        audio: walang_pasok_kapag_umuulan
+        audio_text: Walang pasok kapag umuulan.
+      - type: translate
+        prompt_en: We start at seven in the morning.
+        answer_tl: Nagsisimula kami nang alas-siyete ng umaga.
+        extra_words: [gabi, tapos, wala]
+  - id: construction-work-6
+    title: A day at work
+    xp: 15
+    exercises:
+      - type: choice
+        prompt: "Which is a natural greeting between workers at the gate?"
+        answer: "Pare, maaga ka ngayon ah."
+        distractors: ["Pare, wala akong trabaho.", "Pare, uwi na tayo.", "Pare, bayad na ako."]
+        audio: pare_maaga_ka_ngayon_ah
+        audio_text: "Pare, maaga ka ngayon ah."
+      - type: match
+        pairs:
+          - { tl: baon, en: packed lunch }
+          - { tl: tanghalian, en: lunch }
+          - { tl: init, en: heat }
+          - { tl: lilim, en: shade }
+      - type: translate
+        prompt_en: Let's rest in the shade.
+        answer_tl: Magpahinga tayo sa lilim.
+        extra_words: [araw, ayoko, trabaho]
+      - type: translate
+        prompt_tl: Sobrang init ngayong tanghali.
+        answer_en: It's extremely hot this noon.
+        extra_words: [cold, night, rain]
+      - type: fill_blank
+        sentence: "May dala akong ___ para sa tanghalian."
+        translation: "I brought a packed lunch for noon."
+        answer: baon
+        options: [baon, martilyo, helmet]
+      - type: listen
+        audio: magpahinga_tayo_sa_lilim
+        answer_tl: Magpahinga tayo sa lilim
+        extra_words: [araw, bukas]
+      - type: choice
+        prompt: "'Tapos na ang trabaho para ngayon' means..."
+        answer: Work is done for today
+        distractors: [Work starts today, Work is hard today, Work is paid today]
+        audio: tapos_na_ang_trabaho_para_ngayon
+        audio_text: Tapos na ang trabaho para ngayon.
+      - type: translate
+        prompt_en: See you tomorrow, be careful going home.
+        answer_tl: Kita tayo bukas, mag-ingat kayo sa uwi.
+        extra_words: [kahapon, ayoko, kapatas]

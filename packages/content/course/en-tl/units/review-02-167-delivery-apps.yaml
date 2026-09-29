@@ -1,0 +1,405 @@
+# Generated from 167-delivery-apps.yaml. Review pass 2 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: delivery-apps-review-02
+title: Food delivery - Review 2
+section: everyday
+description: "Review food delivery. Recommended interval: the next day."
+tip: Answer from memory before using choices or hints. This guided recall pass changes the exercise order
+  between reviews.
+lessons:
+  - id: delivery-apps-2-review-02
+    title: Address and landmarks - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Turn at the corner, then go straight.
+        answer_tl: Liko po sa kanto, tapos diretso.
+        extra_words:
+          - kaliwa
+          - bahay
+          - bukas
+      - audio: katapat_po_ng_sari_sari_store
+        audio_text: Katapat po ng sari-sari store.
+        type: choice
+        prompt: "'Katapat po ng sari-sari store' means..."
+        answer: Across from the sari-sari store
+        distractors:
+          - Behind the sari-sari store
+          - Inside the sari-sari store
+          - Next to the church
+      - type: match
+        pairs:
+          - tl: katapat
+            en: across from
+          - tl: kanto
+            en: corner
+          - tl: gate
+            en: gate
+          - tl: eskinita
+            en: narrow alley
+      - type: translate
+        prompt_en: The house is beside the bakery.
+        answer_tl: Katabi po ng panaderya ang bahay.
+        extra_words:
+          - katapat
+          - kanto
+          - bukas
+      - audio: asul_po_ang_gate_namin
+        audio_text: Asul po ang gate namin.
+        type: choice
+        prompt: Which describes a blue gate as a landmark?
+        answer: Asul po ang gate namin
+        distractors:
+          - Mabilis po ang gate namin
+          - Bago po ang pagkain namin
+          - Malayo po ang palengke
+      - audio: nasa_gate_na_po_ako
+        type: listen
+        answer_tl: Nasa gate na po ako
+        extra_words:
+          - kanto
+          - eskinita
+      - type: fill_blank
+        sentence: Nasa ___ na po ako, lumabas na kayo.
+        translation: I'm at the gate already, come out.
+        answer: gate
+        options:
+          - gate
+          - kusina
+          - palengke
+      - type: translate
+        prompt_tl: Pasok po kayo sa eskinita, pangalawang bahay.
+        answer_en: Go into the alley, second house.
+        extra_words:
+          - first
+          - corner
+          - gate
+  - id: delivery-apps-3-review-02
+    title: The rider calls - Guided recall
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I'm coming down now.
+        answer_tl: Bumababa na po ako.
+        extra_words:
+          - umaakyat
+          - mamaya
+          - bukas
+      - type: translate
+        prompt_tl: Hintayin niyo po ako sa labas.
+        answer_en: Please wait for me outside.
+        extra_words:
+          - inside
+          - tomorrow
+          - call
+      - audio: bababa_po_ako_sandali
+        audio_text: Bababa po ako sandali.
+        type: choice
+        prompt: "'Bababa po ako sandali' means..."
+        answer: I'll come down in a moment
+        distractors:
+          - I'll call you later
+          - I'll pay tomorrow
+          - I'll cancel the order
+      - type: match
+        pairs:
+          - tl: tumawag
+            en: to call
+          - tl: hintayin
+            en: to wait for
+          - tl: bumaba
+            en: to come down
+          - tl: sandali po
+            en: one moment
+      - type: translate
+        prompt_tl: Pasensya na po, matagal akong bumaba.
+        answer_en: Sorry, I took a while to come down.
+        extra_words:
+          - fast
+          - tomorrow
+          - gate
+      - type: choice
+        prompt: Which thanks the rider for waiting?
+        answer: Salamat po sa paghihintay
+        distractors:
+          - Bakit po kayo nandito
+          - Ayaw ko po ng pagkain
+          - Mali po ang address ninyo
+      - audio: sandali_po_lalabas_na_ako
+        type: listen
+        answer_tl: Sandali po lalabas na ako
+        extra_words:
+          - bumaba
+          - hintayin
+      - type: fill_blank
+        sentence: Tumawag po kayo pag ___ na kayo.
+        translation: Please call when you're here already.
+        answer: nandiyan
+        options:
+          - nandiyan
+          - malayo
+          - bukas
+  - id: delivery-apps-4-review-02
+    title: Checking the order - Guided recall
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Wala pong kasamang ___ sa order ko.
+        translation: There was no sauce with my order.
+        answer: sarsa
+        options:
+          - sarsa
+          - kanin
+          - tubig
+      - type: translate
+        prompt_tl: Malamig na po ang pagkain.
+        answer_en: The food is already cold.
+        extra_words:
+          - hot
+          - missing
+          - tomorrow
+      - type: translate
+        prompt_en: The soup leaked in the bag.
+        answer_tl: Tumagas po ang sabaw sa bag.
+        extra_words:
+          - malamig
+          - kanin
+          - bukas
+      - audio: kulang_po_ang_kanin
+        audio_text: Kulang po ang kanin.
+        type: choice
+        prompt: "'Kulang po ang kanin' means..."
+        answer: The rice is short
+        distractors:
+          - The rice is cold
+          - The rice is extra
+          - The rice is spicy
+      - type: match
+        pairs:
+          - tl: kulang
+            en: missing or short
+          - tl: sobra
+            en: extra
+          - tl: malamig
+            en: cold
+          - tl: tumagas
+            en: leaked
+      - type: translate
+        prompt_en: Please send the missing item.
+        answer_tl: Pakipadala po ang kulang na item.
+        extra_words:
+          - sobra
+          - bukas
+          - bayad
+      - type: choice
+        prompt: Which reports a problem politely?
+        answer: Pasensya po, may problema sa order ko
+        distractors:
+          - Ang pangit ng serbisyo niyo
+          - Hindi na ako uulit
+          - Bahala kayo diyan
+      - audio: kulang_po_ang_natanggap_namin
+        type: listen
+        answer_tl: Kulang po ang natanggap namin
+        extra_words:
+          - sobra
+          - malamig
+  - id: delivery-apps-5-review-02
+    title: Delivery mix - Guided recall
+    xp: 10
+    exercises:
+      - audio: may_sukli_po_ba_kayo
+        type: listen
+        answer_tl: May sukli po ba kayo
+        extra_words:
+          - barya
+          - bayad
+      - type: translate
+        prompt_tl: Wala po akong barya, GCash na lang.
+        answer_en: I have no coins, let's do GCash instead.
+        extra_words:
+          - cash
+          - change
+          - tomorrow
+      - type: fill_blank
+        sentence: Kailangan ko pong ___ ang order, pasensya na.
+        translation: I need to cancel the order, sorry.
+        answer: kanselahin
+        options:
+          - kanselahin
+          - bayaran
+          - kainin
+      - audio: sa_inyo_na_po_ang_sukli
+        audio_text: Sa inyo na po ang sukli.
+        type: choice
+        prompt: "'Sa inyo na po ang sukli' means..."
+        answer: Keep the change
+        distractors:
+          - Give me the change
+          - I have no change
+          - The change is wrong
+      - type: translate
+        prompt_en: Do you have change for a thousand?
+        answer_tl: May sukli po ba kayo sa isang libo?
+        extra_words:
+          - barya
+          - bukas
+          - bayad
+      - type: match
+        pairs:
+          - tl: tip
+            en: tip
+          - tl: sukli
+            en: change
+          - tl: barya
+            en: coins
+          - tl: kanselahin
+            en: to cancel
+      - type: translate
+        prompt_en: Thank you, ride safely.
+        answer_tl: Salamat po, ingat po sa daan.
+        extra_words:
+          - bilis
+          - bukas
+          - sukli
+      - type: choice
+        prompt: Which gives the rider a tip?
+        answer: Eto po, pang-tip niyo
+        distractors:
+          - Eto po, bayad ko lang
+          - Wala po akong pera
+          - Bukas na lang po
+  - id: delivery-apps-6-review-02
+    title: Order to doorstep - Guided recall
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: Which rates a rider well in the app?
+        answer: Mabilis at magalang ang rider
+        distractors:
+          - Ang bagal at bastos
+          - Hindi dumating ang order
+          - Mali ang address ko
+      - audio: kumpleto_na_po_salamat
+        type: listen
+        answer_tl: Kumpleto na po salamat
+        extra_words:
+          - kulang
+          - order
+      - type: fill_blank
+        sentence: ___ na po ang order, salamat.
+        translation: The order is complete, thank you.
+        answer: Kumpleto
+        options:
+          - Kumpleto
+          - Kulang
+          - Malamig
+      - type: translate
+        prompt_tl: Nakaabang po ako sa harap ng bahay.
+        answer_en: I'm waiting in front of the house.
+        extra_words:
+          - behind
+          - corner
+          - later
+      - type: match
+        pairs:
+          - tl: papunta na
+            en: on the way
+          - tl: nandito na
+            en: already here
+          - tl: nakaabang
+            en: waiting outside
+          - tl: tapos na
+            en: all done
+      - type: translate
+        prompt_en: Wait there, I'm walking over.
+        answer_tl: Hintay lang po kayo, papunta na ako.
+        extra_words:
+          - bukas
+          - sakay
+          - malayo
+      - audio: boss_nasa_kanto_na_po_ako
+        audio_text: Boss, nasa kanto na po ako.
+        type: choice
+        prompt: A rider texts 'Boss, nasa kanto na po ako.' What should you do?
+        answer: Meet him at the corner
+        distractors:
+          - Cancel the order
+          - Pay online
+          - Wait for tomorrow
+      - type: translate
+        prompt_tl: Mabilis po kayo, salamat, five stars.
+        answer_en: You were fast, thanks, five stars.
+        extra_words:
+          - slow
+          - tomorrow
+          - food
+  - id: delivery-apps-1-review-02
+    title: Placing an order - Guided recall
+    xp: 10
+    exercises:
+      - audio: nag_order_ako_ng_pagkain
+        audio_text: Nag-order ako ng pagkain.
+        type: choice
+        prompt: "'Nag-order ako ng pagkain' means..."
+        answer: I ordered food
+        distractors:
+          - I cooked food
+          - I bought a phone
+          - I paid the rider
+      - type: match
+        pairs:
+          - tl: pagkain
+            en: food
+          - tl: baon
+            en: packed meal
+          - tl: rider
+            en: delivery rider
+          - tl: bayad
+            en: payment
+      - type: translate
+        prompt_en: Add one more drink.
+        answer_tl: Dagdagan mo ng isang inumin.
+        extra_words:
+          - bawasan
+          - kanin
+          - bukas
+      - audio: gaano_po_katagal_ang_delivery
+        audio_text: Gaano po katagal ang delivery?
+        type: choice
+        prompt: How do you ask how long delivery takes?
+        answer: Gaano po katagal ang delivery?
+        distractors:
+          - Magkano po ang delivery?
+          - Sino po ang rider?
+          - Saan po galing?
+      - audio: mag_order_na_tayo_ng_hapunan
+        type: listen
+        answer_tl: Mag-order na tayo ng hapunan
+        extra_words:
+          - almusal
+          - pagkain
+      - type: fill_blank
+        sentence: Dalawang order po ng ___ at isang kanin.
+        translation: Two orders of adobo and one rice.
+        answer: adobo
+        options:
+          - adobo
+          - tubig
+          - tinapay
+      - type: translate
+        prompt_tl: Gutom na ako, mag-o-order na tayo.
+        answer_en: I'm hungry, let's order now.
+        extra_words:
+          - full
+          - tomorrow
+          - cook
+      - audio: rider
+        audio_text: Rider.
+        type: choice
+        prompt: "'Rider' in an app order refers to..."
+        answer: The delivery person
+        distractors:
+          - The cook
+          - The cashier
+          - The customer

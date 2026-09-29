@@ -1,0 +1,415 @@
+# Generated from 270-pharmacy-errands.yaml. Review pass 7 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: pharmacy-errands-review-07
+title: Pharmacy errands - Review 7
+section: out-and-about
+description: "Review pharmacy errands. Recommended interval: six weeks later."
+tip: Answer from memory before using choices or hints. This interleaved practice pass changes the exercise
+  order between reviews.
+lessons:
+  - id: pharmacy-errands-6-review-07
+    title: A pharmacy run - Interleaved practice
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Magkano po ang ___ ng lahat?
+        translation: What is the total for everything?
+        answer: kabuuan
+        options:
+          - kabuuan
+          - dosis
+          - reseta
+      - audio: kung_hindi_gumaling_sa_tatlong_araw
+        audio_text: Kung hindi gumaling sa tatlong araw, magpadoktor po kayo.
+        type: choice
+        prompt: "'Kung hindi gumaling sa tatlong araw, magpadoktor po kayo' means..."
+        answer: If it does not improve in three days, see a doctor
+        distractors:
+          - Take it for three days only
+          - Come back in three days for more
+          - The medicine lasts three days
+      - audio: pahingi_rin_po_ng_bitamina
+        type: listen
+        answer_tl: Pahingi rin po ng bitamina
+        extra_words:
+          - gamot
+          - tableta
+      - type: translate
+        prompt_en: Thank you for explaining.
+        answer_tl: Salamat po sa paliwanag.
+        extra_words:
+          - bayad
+          - gamot
+          - mamaya
+      - audio: sampung_tableta_po_ng_paracetamol
+        audio_text: Sampung tableta po ng paracetamol.
+        type: choice
+        prompt: "You want ten tablets of paracetamol. Say:"
+        answer: Sampung tableta po ng paracetamol
+        distractors:
+          - Sampung bote po ng paracetamol
+          - Sampung kilo po ng paracetamol
+          - Sampung kahon po ng paracetamol
+      - type: translate
+        prompt_en: Please also give me vitamins.
+        answer_tl: Pahingi rin po ng bitamina.
+        extra_words:
+          - gamot
+          - reseta
+          - mamaya
+      - type: match
+        pairs:
+          - tl: bitamina
+            en: vitamins
+          - tl: expired
+            en: expired
+          - tl: bumili
+            en: to buy
+          - tl: kabuuan
+            en: total
+      - type: translate
+        prompt_tl: Pakitingnan po kung hindi pa expired.
+        answer_en: Please check that it is not expired.
+        extra_words:
+          - cheap
+          - generic
+          - tomorrow
+  - id: pharmacy-errands-5-review-07
+    title: Buying for someone else - Interleaved practice
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: Kailangan po ng ___ para sa diskwento.
+        translation: An ID is needed for the discount.
+        answer: ID
+        options:
+          - ID
+          - reseta
+          - resibo
+      - type: translate
+        prompt_tl: Nasa akin po ang reseta ng doktor niya.
+        answer_en: I have her doctor's prescription with me.
+        extra_words:
+          - receipt
+          - card
+          - tomorrow
+      - audio: pirmahan_po_ninyo_ang_logbook
+        audio_text: Pirmahan po ninyo ang logbook.
+        type: choice
+        prompt: "'Pirmahan po ninyo ang logbook' means..."
+        answer: Please sign the logbook
+        distractors:
+          - Please show your receipt
+          - Please pay at the counter
+          - Please wait outside
+      - audio: para_po_sa_nanay_ko
+        type: listen
+        answer_tl: Para po sa nanay ko
+        extra_words:
+          - reseta
+          - ID
+      - type: translate
+        prompt_en: The prescription is under her name.
+        answer_tl: Nasa pangalan po niya ang reseta.
+        extra_words:
+          - akin
+          - gamot
+          - bayad
+      - type: match
+        pairs:
+          - tl: para kay
+            en: for someone
+          - tl: nanay
+            en: mother
+          - tl: senior citizen
+            en: senior citizen
+          - tl: ID
+            en: identification card
+      - audio: para_po_sa_nanay_ko_ito
+        audio_text: Para po sa nanay ko ito.
+        type: choice
+        prompt: "'Para po sa nanay ko ito' means..."
+        answer: This is for my mother
+        distractors:
+          - This is for me
+          - This is from my mother
+          - My mother sent me
+      - type: translate
+        prompt_en: May I use my mother's senior discount?
+        answer_tl: Pwede po bang gamitin ang senior discount ng nanay ko?
+        extra_words:
+          - resibo
+          - gamot
+          - mamaya
+  - id: pharmacy-errands-4-review-07
+    title: Brands and generics - Interleaved practice
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: The generic is cheaper.
+        answer_tl: Mas mura po ang generic.
+        extra_words:
+          - branded
+          - mahal
+          - gamot
+      - type: fill_blank
+        sentence: ___ po ang sangkap, iba lang ang tatak.
+        translation: The ingredient is the same, only the brand is different.
+        answer: Kapareho
+        options:
+          - Kapareho
+          - Kakaiba
+          - Kulang
+      - type: translate
+        prompt_tl: Iisa lang po ang bisa nila.
+        answer_en: They have the same effect.
+        extra_words:
+          - different
+          - stronger
+          - weaker
+      - audio: alin_po_ang_mairerekomenda_ninyo
+        audio_text: Alin po ang mairerekomenda ninyo?
+        type: choice
+        prompt: How do you ask which one the pharmacist suggests?
+        answer: Alin po ang mairerekomenda ninyo?
+        distractors:
+          - Magkano po ang mairerekomenda ninyo?
+          - Kailan po ang mairerekomenda ninyo?
+          - Saan po ang mairerekomenda ninyo?
+      - audio: mas_mura_po_ang_generic
+        type: listen
+        answer_tl: Mas mura po ang generic
+        extra_words:
+          - branded
+          - gamot
+      - type: translate
+        prompt_en: I will take the generic one.
+        answer_tl: Yung generic na lang po.
+        extra_words:
+          - branded
+          - mamaya
+          - tableta
+      - type: match
+        pairs:
+          - tl: generic
+            en: generic
+          - tl: branded
+            en: branded
+          - tl: kapareho
+            en: the same
+          - tl: mas mura
+            en: cheaper
+      - audio: meron_po_bang_generic_nito
+        audio_text: Meron po bang generic nito?
+        type: choice
+        prompt: "'Meron po bang generic nito?' asks..."
+        answer: Is there a generic version of this?
+        distractors:
+          - Is this expired?
+          - Is this imported?
+          - Is this the last box?
+  - id: pharmacy-errands-3-review-07
+    title: How many and how often - Interleaved practice
+    xp: 10
+    exercises:
+      - audio: ilang_beses_po_sa_isang_araw
+        audio_text: Ilang beses po sa isang araw?
+        type: choice
+        prompt: "'Ilang beses po sa isang araw?' asks..."
+        answer: How many times a day?
+        distractors:
+          - How many tablets in a box?
+          - How many days will it last?
+          - How much does it cost?
+      - type: translate
+        prompt_tl: Tatlong beses po sa isang araw, pagkatapos kumain.
+        answer_en: Three times a day, after meals.
+        extra_words:
+          - before
+          - twice
+          - week
+      - type: translate
+        prompt_en: One tablet every eight hours.
+        answer_tl: Isang tableta kada walong oras.
+        extra_words:
+          - dalawang
+          - araw
+          - gamot
+      - type: fill_blank
+        sentence: Inumin po ninyo ___ kumain.
+        translation: Take it after eating.
+        answer: pagkatapos
+        options:
+          - pagkatapos
+          - bago
+          - habang
+      - audio: huwag_pong_lalagpas_sa_apat_na_tableta
+        audio_text: Huwag pong lalagpas sa apat na tableta.
+        type: choice
+        prompt: "'Huwag pong lalagpas sa apat na tableta' means..."
+        answer: Do not take more than four tablets
+        distractors:
+          - Take at least four tablets
+          - Take four tablets at once
+          - Buy four boxes
+      - audio: tatlong_beses_po_sa_isang_araw
+        type: listen
+        answer_tl: Tatlong beses po sa isang araw
+        extra_words:
+          - dalawang
+          - tableta
+      - type: translate
+        prompt_en: Take it before sleeping.
+        answer_tl: Inumin po bago matulog.
+        extra_words:
+          - pagkatapos
+          - kumain
+          - umaga
+      - type: match
+        pairs:
+          - tl: beses
+            en: times
+          - tl: bawat
+            en: each
+          - tl: pagkatapos kumain
+            en: after eating
+          - tl: dosis
+            en: dose
+  - id: pharmacy-errands-2-review-07
+    title: Symptoms and medicine - Interleaved practice
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - tl: lagnat
+            en: fever
+          - tl: sipon
+            en: colds
+          - tl: sakit ng ulo
+            en: headache
+          - tl: pananakit ng tiyan
+            en: stomach ache
+      - audio: may_lagnat_po_ang_anak_ko
+        audio_text: May lagnat po ang anak ko.
+        type: choice
+        prompt: "'May lagnat po ang anak ko' means..."
+        answer: My child has a fever
+        distractors:
+          - My child has a cough
+          - My child is sleeping
+          - My child needs vitamins
+      - type: translate
+        prompt_en: I have a headache.
+        answer_tl: Sumasakit po ang ulo ko.
+        extra_words:
+          - tiyan
+          - lagnat
+          - gamot
+      - type: fill_blank
+        sentence: Meron po ba kayong gamot sa ___?
+        translation: Do you have medicine for colds?
+        answer: sipon
+        options:
+          - sipon
+          - reseta
+          - tableta
+      - type: translate
+        prompt_tl: Dalawang araw na pong may lagnat.
+        answer_en: The fever has lasted two days.
+        accept:
+          - He has had a fever for two days
+        extra_words:
+          - week
+          - hour
+          - none
+      - audio: ano_po_ang_mainam_sa_sakit_ng_tiyan
+        audio_text: Ano po ang mainam sa sakit ng tiyan?
+        type: choice
+        prompt: How do you ask what is good for a stomach ache?
+        answer: Ano po ang mainam sa sakit ng tiyan?
+        distractors:
+          - Magkano po ang sakit ng tiyan?
+          - Saan po ang sakit ng tiyan?
+          - Kailan po ang sakit ng tiyan?
+      - audio: sumasakit_po_ang_ulo_ko
+        type: listen
+        answer_tl: Sumasakit po ang ulo ko
+        extra_words:
+          - tiyan
+          - lagnat
+      - type: translate
+        prompt_en: It is for an adult, not a child.
+        answer_tl: Para po sa matanda, hindi sa bata.
+        extra_words:
+          - gamot
+          - bukas
+          - tableta
+  - id: pharmacy-errands-1-review-07
+    title: At the pharmacy - Interleaved practice
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Where is the nearest pharmacy?
+        answer_tl: Saan po ang pinakamalapit na botika?
+        extra_words:
+          - ospital
+          - magkano
+          - mamaya
+      - type: match
+        pairs:
+          - tl: botika
+            en: pharmacy
+          - tl: gamot
+            en: medicine
+          - tl: reseta
+            en: prescription
+          - tl: tableta
+            en: tablet
+      - audio: botika
+        audio_text: Botika.
+        type: choice
+        prompt: "'Botika' means..."
+        answer: Pharmacy
+        distractors:
+          - Clinic
+          - Hospital
+          - Laboratory
+      - audio: reseta
+        audio_text: Reseta.
+        type: choice
+        prompt: "'Reseta' means..."
+        answer: Prescription
+        distractors:
+          - Receipt
+          - Recipe
+          - Label
+      - type: translate
+        prompt_tl: Bibili po ako ng gamot sa ubo.
+        answer_en: I am going to buy cough medicine.
+        extra_words:
+          - fever
+          - selling
+          - later
+      - type: fill_blank
+        sentence: Kailangan po ba ng ___ nito?
+        translation: Does this need a prescription?
+        answer: reseta
+        options:
+          - reseta
+          - resibo
+          - tableta
+      - audio: gamot_po_sa_ubo
+        type: listen
+        answer_tl: Gamot po sa ubo
+        extra_words:
+          - lagnat
+          - reseta
+      - audio: parmasyutiko
+        audio_text: Parmasyutiko.
+        type: choice
+        prompt: "'Parmasyutiko' is..."
+        answer: The pharmacist
+        distractors:
+          - The doctor
+          - The nurse
+          - The cashier

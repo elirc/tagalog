@@ -1,0 +1,281 @@
+id: naka-and-nakaka
+title: Naka- states and nakaka- feelings
+section: grammar-core
+description: Describe positions, clothes, and switched-on things with naka-, and say what is scary, tiring, or annoying with nakaka-.
+tip: >-
+  Naka- plus a root describes the state something is in, with no action
+  involved: "nakaupo" is seated, "nakatayo" is standing, "nakabukas" is open or
+  switched on. With a garment or a colour it means wearing it: "nakasalamin"
+  (wearing glasses), "naka-itim" (in black). Nakaka- plus a feeling root
+  describes what causes the feeling: "nakakatakot" is scary, "nakakapagod" is
+  tiring. Keep it apart from the feeling verb itself: "Natatakot ako" is I am
+  scared, "Nakakatakot ang pelikula" is the film is scary. In formal writing you
+  will also meet "nakatatakot"; everyday speech uses the nakaka- shape.
+lessons:
+  - id: naka-and-nakaka-1
+    title: Positions with naka-
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: nakaupo, en: seated }
+          - { tl: nakatayo, en: standing }
+          - { tl: nakahiga, en: lying down }
+          - { tl: nakangiti, en: smiling }
+      - type: choice
+        prompt: "'Nakaupo siya sa tabi ng bintana' means..."
+        answer: She is sitting by the window
+        distractors: ["She sat down by the window", "She is standing by the window", "She opened the window"]
+        audio: nakaupo_siya_sa_tabi_ng_bintana
+        audio_text: Nakaupo siya sa tabi ng bintana.
+      - type: translate
+        prompt_tl: Nakatayo ang mga estudyante sa labas ng silid.
+        answer_en: The students are standing outside the room.
+        extra_words: ["sitting", "inside", "teacher"]
+        audio: nakatayo_ang_mga_estudyante_sa_labas_ng_silid
+        grading: { ng_nang: true }
+      - type: fill_blank
+        sentence: "___ lang ang lolo sa sofa buong hapon."
+        translation: "Grandpa was just sitting on the sofa all afternoon."
+        answer: Nakaupo
+        options: ["Nakaupo", "Uupo", "Upuan"]
+      - type: translate
+        prompt_en: The baby is lying down on the bed.
+        answer_tl: Nakahiga ang sanggol sa kama.
+        extra_words: ["nakaupo", "humiga", "mesa"]
+      - type: listen
+        audio: nakatayo_ang_mga_estudyante_sa_labas_ng_silid
+        answer_tl: Nakatayo ang mga estudyante sa labas ng silid
+        extra_words: ["nakaupo", "loob"]
+        grading: { ng_nang: true }
+      - type: choice
+        prompt: "How does 'nakaupo siya' differ from 'umupo siya'?"
+        answer: nakaupo is the state, umupo is the act of sitting down
+        distractors: ["nakaupo is polite, umupo is rude", "nakaupo is plural, umupo is singular", "nakaupo is future, umupo is past"]
+      - type: fill_blank
+        sentence: "Bakit ka ___ diyan? Umupo ka na."
+        translation: "Why are you standing there? Sit down."
+        answer: nakatayo
+        options: ["nakatayo", "tumayo", "tatayo"]
+  - id: naka-and-nakaka-2
+    title: Wearing with naka-
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Naka-itim siya kahapon' means..."
+        answer: He wore black yesterday
+        distractors: ["He was tired yesterday", "He wore white yesterday", "He was absent yesterday"]
+        audio: naka_itim_siya_kahapon
+        audio_text: Naka-itim siya kahapon.
+      - type: match
+        pairs:
+          - { tl: nakasalamin, en: wearing glasses }
+          - { tl: nakasumbrero, en: wearing a hat }
+          - { tl: naka-uniporme, en: in uniform }
+          - { tl: naka-tsinelas, en: in slippers }
+      - type: translate
+        prompt_tl: Nakasalamin ang lalaking nakaupo sa harap.
+        answer_en: The man sitting in front is wearing glasses.
+        accept: ["The man seated in front is wearing glasses."]
+        extra_words: ["hat", "standing", "back"]
+        audio: nakasalamin_ang_lalaking_nakaupo_sa_harap
+      - type: fill_blank
+        sentence: "Sino ang ___ ng pula sa larawan?"
+        translation: "Who is wearing red in the picture?"
+        answer: nakasuot
+        options: ["nakasuot", "isuot", "suotin"]
+        grading: { ng_nang: true }
+      - type: translate
+        prompt_en: My older sister is wearing a hat because it is hot.
+        answer_tl: Nakasumbrero ang ate ko kasi mainit.
+        extra_words: ["nakasalamin", "malamig", "kuya"]
+      - type: listen
+        audio: nakasalamin_ang_lalaking_nakaupo_sa_harap
+        answer_tl: Nakasalamin ang lalaking nakaupo sa harap
+        extra_words: ["nakasumbrero", "likod"]
+      - type: choice
+        prompt: "'Naka-' before a garment or a colour means..."
+        answer: Wearing it
+        distractors: ["Buying it", "Washing it", "Owning it"]
+      - type: fill_blank
+        sentence: "Lagi siyang ___ kapag nagmamaneho."
+        translation: "He always wears glasses when driving."
+        answer: nakasalamin
+        options: ["nakasalamin", "salamin", "sinalamin"]
+  - id: naka-and-nakaka-3
+    title: Switched on, open, locked
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: nakabukas, en: open or switched on }
+          - { tl: nakasara, en: closed }
+          - { tl: nakapatay, en: switched off }
+          - { tl: nakakandado, en: locked }
+      - type: choice
+        prompt: "'Nakabukas ang ilaw sa kusina' means..."
+        answer: The kitchen light is on
+        distractors: ["The kitchen light is off", "The kitchen door is locked", "The kitchen is being cleaned"]
+        audio: nakabukas_ang_ilaw_sa_kusina
+        audio_text: Nakabukas ang ilaw sa kusina.
+      - type: translate
+        prompt_tl: Nakakandado ang pinto kaya hindi ako makapasok.
+        answer_en: The door is locked so I cannot get in.
+        extra_words: ["open", "window", "leave"]
+        audio: nakakandado_ang_pinto_kaya_hindi_ako_makapasok
+      - type: fill_blank
+        sentence: "___ pa ba ang tindahan o nakasara na?"
+        translation: "Is the store still open or already closed?"
+        answer: Nakabukas
+        options: ["Nakabukas", "Bumukas", "Buksan"]
+      - type: translate
+        prompt_en: The aircon is off because it is cold.
+        answer_tl: Nakapatay ang aircon kasi malamig.
+        extra_words: ["nakabukas", "mainit", "ilaw"]
+      - type: listen
+        audio: nakakandado_ang_pinto_kaya_hindi_ako_makapasok
+        answer_tl: Nakakandado ang pinto kaya hindi ako makapasok
+        extra_words: ["nakabukas", "bintana"]
+      - type: choice
+        prompt: "Which sentence describes a state, not an action?"
+        answer: Nakasara ang bintana.
+        distractors: ["Isinara ko ang bintana.", "Sasara ang bintana.", "Isara mo ang bintana."]
+      - type: fill_blank
+        sentence: "Siguraduhin mong ___ ang pinto bago ka umalis."
+        translation: "Make sure the door is locked before you leave."
+        answer: nakakandado
+        options: ["nakakandado", "kandado", "magkandado"]
+  - id: naka-and-nakaka-4
+    title: Feelings caused with nakaka-
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "'Nakakatakot ang pelikula' means..."
+        answer: The film is scary
+        distractors: ["The film is funny", "The film is boring", "The film is long"]
+        audio: nakakatakot_ang_pelikula
+        audio_text: Nakakatakot ang pelikula.
+      - type: match
+        pairs:
+          - { tl: nakakatakot, en: scary }
+          - { tl: nakakapagod, en: tiring }
+          - { tl: nakakatuwa, en: delightful }
+          - { tl: nakakahiya, en: embarrassing }
+      - type: translate
+        prompt_tl: Nakakapagod ang biyahe papuntang Baguio.
+        answer_en: The trip to Baguio is tiring.
+        extra_words: ["fun", "from", "short"]
+        audio: nakakapagod_ang_biyahe_papuntang_baguio
+      - type: fill_blank
+        sentence: "___ ang amoy ng lutong ulam."
+        translation: "The smell of the cooked dish makes you hungry."
+        answer: Nakakagutom
+        options: ["Nakakagutom", "Nagugutom", "Gutom"]
+        grading: { ng_nang: true }
+      - type: translate
+        prompt_en: The movie last night was really scary.
+        answer_tl: Nakakatakot talaga ang pelikula kagabi.
+        extra_words: ["nakakatawa", "natakot", "bukas"]
+      - type: listen
+        audio: nakakapagod_ang_biyahe_papuntang_baguio
+        answer_tl: Nakakapagod ang biyahe papuntang Baguio
+        extra_words: ["nakakatuwa", "galing"]
+      - type: choice
+        prompt: "Which one says the person feels the fear?"
+        answer: Natatakot ako.
+        distractors: ["Nakakatakot ako.", "Nakakatakot ito.", "Nakakatakot dito."]
+        hint: '"Nakakatakot ako" would mean I am scary.'
+      - type: fill_blank
+        sentence: "___ ang balita tungkol sa baha."
+        translation: "The news about the flood is saddening."
+        answer: Nakakalungkot
+        options: ["Nakakalungkot", "Nalulungkot", "Malulungkot"]
+  - id: naka-and-nakaka-5
+    title: Nakaka- in sentences
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: Nakakainis!, en: How annoying! }
+          - { tl: Nakakatuwa naman!, en: How nice! }
+          - { tl: Nakakahiya naman!, en: How embarrassing! }
+          - { tl: Nakakatawa!, en: That's funny! }
+      - type: choice
+        prompt: "A friend tells you a heart-warming story. You say..."
+        answer: Nakakatuwa naman!
+        distractors: ["Nakakainis naman!", "Nakakatakot naman!", "Nakakapagod naman!"]
+        audio: nakakatuwa_naman
+        audio_text: Nakakatuwa naman!
+      - type: translate
+        prompt_tl: Nakakainis ang trapiko tuwing umaga.
+        answer_en: The traffic every morning is annoying.
+        accept: ["The traffic is annoying every morning."]
+        extra_words: ["evening", "fun", "bus"]
+        audio: nakakainis_ang_trapiko_tuwing_umaga
+      - type: fill_blank
+        sentence: "Nanood kami ng ___ na pelikula kagabi."
+        translation: "We watched a scary movie last night."
+        answer: nakakatakot
+        options: ["nakakatakot", "natatakot", "takot"]
+        grading: { ng_nang: true }
+      - type: translate
+        prompt_en: You are really annoying today.
+        answer_tl: Nakakainis ka talaga ngayon.
+        extra_words: ["nakakatuwa", "kahapon", "siya"]
+      - type: listen
+        audio: nakakainis_ang_trapiko_tuwing_umaga
+        answer_tl: Nakakainis ang trapiko tuwing umaga
+        extra_words: ["gabi", "bus"]
+      - type: choice
+        prompt: "To attach 'nakakapagod' to 'araw', you say..."
+        answer: nakakapagod na araw
+        distractors: ["nakakapagod araw", "nakakapagod ng araw", "nakakapagod sa araw"]
+        hint: Nakaka- words end in a consonant, so the linker is the separate word "na".
+      - type: fill_blank
+        sentence: "Sobrang ___ ang klase kanina, muntik na akong makatulog."
+        translation: "The class earlier was so boring, I almost fell asleep."
+        answer: nakakaantok
+        options: ["nakakaantok", "inaantok", "naantok"]
+        hint: '"Nakakaantok" literally means it makes you sleepy.'
+  - id: naka-and-nakaka-6
+    title: Naka- or nakaka-?
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "Which one describes a state, not a feeling something causes?"
+        answer: nakaupo
+        distractors: ["nakakatuwa", "nakakainis", "nakakatakot"]
+      - type: match
+        pairs:
+          - { tl: nakahiga, en: lying down }
+          - { tl: nakakaantok, en: makes you sleepy }
+          - { tl: nakabukas, en: switched on }
+          - { tl: nakakagutom, en: makes you hungry }
+      - type: translate
+        prompt_tl: Nakahiga siya buong araw kasi nakakapagod ang trabaho niya.
+        answer_en: He was lying down all day because his work is tiring.
+        extra_words: ["standing", "boring", "night"]
+        audio: nakahiga_siya_buong_araw_kasi_nakakapagod_ang_trabaho_niya
+      - type: fill_blank
+        sentence: "___ pa rin ang TV, patayin mo na."
+        translation: "The TV is still on, turn it off now."
+        answer: Nakabukas
+        options: ["Nakabukas", "Nakakabukas", "Magbukas"]
+      - type: translate
+        prompt_en: The line at the bank is really tiring.
+        answer_tl: Nakakapagod talaga ang pila sa bangko.
+        extra_words: ["nakaupo", "nakakainis", "tindahan"]
+      - type: listen
+        audio: nakahiga_siya_buong_araw_kasi_nakakapagod_ang_trabaho_niya
+        answer_tl: Nakahiga siya buong araw kasi nakakapagod ang trabaho niya
+        extra_words: ["nakaupo", "gabi"]
+      - type: choice
+        prompt: "'Nakakahiya' and 'nahihiya' differ in that..."
+        answer: nakakahiya is about the situation, nahihiya is about the person
+        distractors: ["nakakahiya is past, nahihiya is present", "nakakahiya is polite, nahihiya is rude", "nakakahiya is plural, nahihiya is singular"]
+      - type: fill_blank
+        sentence: "___ ang guro sa harap ng klase at nagpapaliwanag."
+        translation: "The teacher is standing in front of the class explaining."
+        answer: Nakatayo
+        options: ["Nakatayo", "Nakakatayo", "Tatayo"]
+        grading: { ng_nang: true }

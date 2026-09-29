@@ -1,0 +1,373 @@
+# Generated from 346-permits-and-taxes.yaml. Review pass 5 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: permits-and-taxes-review-05
+title: Permits and taxes - Review 5
+section: people-and-work
+description: "Review permits and taxes. Recommended interval: two weeks later."
+tip: Answer from memory before using choices or hints. This production pass changes the exercise order between
+  reviews.
+lessons:
+  - id: permits-and-taxes-5-review-05
+    title: Deadlines and renewals - Production
+    xp: 15
+    exercises:
+      - audio: tuwing_enero_ang_renewal
+        audio_text: Tuwing Enero ang renewal.
+        type: choice
+        prompt: "'Tuwing Enero ang renewal' means..."
+        answer: Renewal is every January
+        distractors:
+          - Renewal is every year-end
+          - Renewal is optional
+          - Renewal takes a month
+      - type: translate
+        prompt_en: My permit expired last month.
+        answer_tl: Nag-expire ang permiso ko noong isang buwan.
+        extra_words:
+          - bukas, bago, buwis
+      - type: fill_blank
+        sentence: Sa Enero trenta ang ___ ng bayad.
+        translation: The due date for payment is January thirty.
+        answer: takdang petsa
+        options:
+          - takdang petsa
+          - resibo
+          - pila
+      - type: translate
+        prompt_tl: Huwag kalimutan ang deadline.
+        answer_en: Don't forget the deadline.
+        extra_words:
+          - remember, receipt, tomorrow
+      - audio: tuwing_enero_ang_renewal
+        type: listen
+        answer_tl: Tuwing Enero ang renewal
+        extra_words:
+          - Disyembre, wala
+      - audio: gaano_po_katagal_ang_proseso
+        audio_text: Gaano po katagal ang proseso?
+        type: choice
+        prompt: Which asks how long processing takes?
+        answer: Gaano po katagal ang proseso?
+        distractors:
+          - Magkano po ang proseso?
+          - Sino po ang gagawa nito?
+          - Saan po ang pila?
+      - type: translate
+        prompt_en: I renewed it early this year.
+        answer_tl: Maaga akong nag-renew ngayong taon.
+        extra_words:
+          - huli, ayoko, multa
+      - type: match
+        pairs:
+          - tl: takdang petsa
+            en: due date
+          - tl: renewal
+            en: renewal
+          - tl: expired
+            en: expired
+          - tl: paalala
+            en: reminder
+  - id: permits-and-taxes-6-review-05
+    title: At the counter - Production
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_en: Which window is for permits?
+        answer_tl: Aling bintana po ang para sa permiso?
+        extra_words:
+          - kailan, ayoko, buwis
+      - type: translate
+        prompt_tl: Kumuha po kayo ng numero sa pintuan.
+        answer_en: Get a number at the door.
+        extra_words:
+          - receipt, pay, tomorrow
+      - type: fill_blank
+        sentence: ___ po ba ako sa pila?
+        translation: Am I next in line?
+        answer: Susunod
+        options:
+          - Susunod
+          - Huli
+          - Una
+      - audio: aling_bintana_po_ang_para_sa_permiso
+        type: listen
+        answer_tl: Aling bintana po ang para sa permiso
+        extra_words:
+          - kailan, wala
+      - audio: balik_na_lang_po_kayo_sa_hapon
+        audio_text: Balik na lang po kayo sa hapon.
+        type: choice
+        prompt: "'Balik na lang po kayo sa hapon' means..."
+        answer: Just come back in the afternoon
+        distractors:
+          - Just wait outside
+          - Just pay online
+          - Just sign here
+      - type: translate
+        prompt_en: Thank you for your help.
+        answer_tl: Salamat po sa tulong ninyo.
+        extra_words:
+          - ayoko, bukas, multa
+      - audio: magandang_umaga_po_tatanong_lang_po_sana_ako
+        audio_text: Magandang umaga po, tatanong lang po sana ako.
+        type: choice
+        prompt: Which opens politely at a government counter?
+        answer: Magandang umaga po, tatanong lang po sana ako.
+        distractors:
+          - Bilisan ninyo po.
+          - Mali po ang sistema ninyo.
+          - Ayaw ko pong pumila.
+      - type: match
+        pairs:
+          - tl: bintana
+            en: window
+          - tl: numero
+            en: number
+          - tl: susunod
+            en: next
+          - tl: proseso
+            en: process
+  - id: permits-and-taxes-1-review-05
+    title: Offices and papers - Production
+    xp: 10
+    exercises:
+      - audio: pupunta_ako_sa_barangay_bukas
+        type: listen
+        answer_tl: Pupunta ako sa barangay bukas
+        extra_words:
+          - kahapon, wala
+      - audio: clearance
+        audio_text: Clearance.
+        type: choice
+        prompt: "'Clearance' from the barangay is..."
+        answer: A certificate that you have no issues there
+        distractors:
+          - A tax payment
+          - A business loan
+          - A market stall
+      - type: translate
+        prompt_en: Where is the business permit office?
+        answer_tl: Nasaan po ang opisina ng permiso sa negosyo?
+        extra_words:
+          - kailan, ayoko, buwis
+      - type: match
+        pairs:
+          - tl: permiso
+            en: permit
+          - tl: barangay
+            en: barangay
+          - tl: munisipyo
+            en: municipal hall
+          - tl: dokumento
+            en: document
+      - audio: permiso_sa_negosyo
+        audio_text: Permiso sa negosyo.
+        type: choice
+        prompt: "'Permiso sa negosyo' means..."
+        answer: Business permit
+        distractors:
+          - Business loan
+          - Business plan
+          - Business card
+      - audio: munisipyo
+        audio_text: Munisipyo.
+        type: choice
+        prompt: "'Munisipyo' means..."
+        answer: The municipal hall
+        distractors:
+          - The police station
+          - The market
+          - The bank
+      - type: translate
+        prompt_tl: Pupunta ako sa barangay bukas.
+        answer_en: I'm going to the barangay tomorrow.
+        extra_words:
+          - bank, yesterday, market
+      - type: fill_blank
+        sentence: Kailangan ko ng ___ para sa tindahan ko.
+        translation: I need a permit for my shop.
+        answer: permiso
+        options:
+          - permiso
+          - sukli
+          - kahon
+  - id: permits-and-taxes-2-review-05
+    title: Requirements - Production
+    xp: 10
+    exercises:
+      - audio: saan_po_ipapasa_ito
+        audio_text: Saan po ipapasa ito?
+        type: choice
+        prompt: Which asks where to submit?
+        answer: Saan po ipapasa ito?
+        distractors:
+          - Magkano po ito?
+          - Sino po kayo?
+          - Kailan po kayo sarado?
+      - type: translate
+        prompt_en: I forgot one document.
+        answer_tl: Nakalimutan ko ang isang dokumento.
+        extra_words:
+          - ayoko, bukas, kopya
+      - type: match
+        pairs:
+          - tl: kailangan
+            en: requirement
+          - tl: kopya
+            en: copy
+          - tl: ID
+            en: ID
+          - tl: pormularyo
+            en: form
+      - audio: ano_pong_mga_requirements
+        audio_text: Ano pong mga requirements?
+        type: choice
+        prompt: "'Ano pong mga requirements?' means..."
+        answer: What are the requirements?
+        distractors:
+          - Where do I pay?
+          - When does it open?
+          - Who is in charge?
+      - type: translate
+        prompt_en: I brought two copies.
+        answer_tl: May dala akong dalawang kopya.
+        extra_words:
+          - wala, isa, buwis
+      - type: fill_blank
+        sentence: Punan po ninyo ang ___ na ito.
+        translation: Please fill out this form.
+        answer: pormularyo
+        options:
+          - pormularyo
+          - kopya
+          - resibo
+      - type: translate
+        prompt_tl: Kailangan ng valid ID at kontrata ng upa.
+        answer_en: A valid ID and a lease contract are needed.
+        extra_words:
+          - receipt, none, tomorrow
+      - audio: ano_pong_mga_requirements
+        type: listen
+        answer_tl: Ano pong mga requirements
+        extra_words:
+          - saan, kailan
+  - id: permits-and-taxes-3-review-05
+    title: Paying fees - Production
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Can I pay in cash?
+        answer_tl: Pwede po bang cash ang bayad?
+        extra_words:
+          - ayoko, tseke, bukas
+      - type: match
+        pairs:
+          - tl: bayarin
+            en: fee
+          - tl: kahera
+            en: cashier
+          - tl: resibo
+            en: receipt
+          - tl: pila
+            en: queue
+      - audio: magkano_po_ang_bayarin
+        audio_text: Magkano po ang bayarin?
+        type: choice
+        prompt: "'Magkano po ang bayarin?' means..."
+        answer: How much is the fee?
+        distractors:
+          - Where is the cashier?
+          - When is the deadline?
+          - Who signs this?
+      - type: translate
+        prompt_en: Please keep the receipt.
+        answer_tl: Itago po ninyo ang resibo.
+        extra_words:
+          - itapon, ayoko, bukas
+      - type: fill_blank
+        sentence: Doon po sa ___ ang bayad.
+        translation: The payment is over there at the cashier.
+        answer: kahera
+        options:
+          - kahera
+          - pila
+          - pormularyo
+      - type: translate
+        prompt_tl: Mahaba ang pila sa city hall.
+        answer_en: The line at the city hall is long.
+        extra_words:
+          - short, market, tomorrow
+      - audio: magkano_po_ang_bayarin
+        type: listen
+        answer_tl: Magkano po ang bayarin
+        extra_words:
+          - saan, kailan
+      - audio: bayad_na_po_ako_heto_ang_resibo
+        audio_text: Bayad na po ako, heto ang resibo.
+        type: choice
+        prompt: "'Bayad na po ako, heto ang resibo' means..."
+        answer: I already paid, here's the receipt
+        distractors:
+          - I'll pay tomorrow, here's my ID
+          - I lost my receipt, sorry
+          - I need a new form, please
+  - id: permits-and-taxes-4-review-05
+    title: Taxes - Production
+    xp: 15
+    exercises:
+      - type: match
+        pairs:
+          - tl: buwis
+            en: tax
+          - tl: BIR
+            en: tax bureau
+          - tl: taunan
+            en: annual
+          - tl: multa
+            en: penalty
+      - audio: buwis
+        audio_text: Buwis.
+        type: choice
+        prompt: "'Buwis' means..."
+        answer: Tax
+        distractors:
+          - Fee
+          - Loan
+          - Rent
+      - type: translate
+        prompt_en: I pay my taxes every quarter.
+        answer_tl: Nagbabayad ako ng buwis kada quarter.
+        extra_words:
+          - ayoko, taon, multa
+      - type: fill_blank
+        sentence: May ___ kapag huli ang bayad.
+        translation: There is a penalty when the payment is late.
+        answer: multa
+        options:
+          - multa
+          - resibo
+          - kopya
+      - type: translate
+        prompt_tl: Nagparehistro ako sa BIR noong isang taon.
+        answer_en: I registered with the BIR last year.
+        extra_words:
+          - tomorrow, closed, penalty
+      - audio: nagbabayad_ako_ng_buwis
+        type: listen
+        answer_tl: Nagbabayad ako ng buwis
+        extra_words:
+          - ayoko, multa
+      - audio: opisyal_na_resibo
+        audio_text: Opisyal na resibo.
+        type: choice
+        prompt: "'Opisyal na resibo' means..."
+        answer: Official receipt
+        distractors:
+          - Sales report
+          - Tax return
+          - Permit copy
+      - type: translate
+        prompt_en: I need an accountant.
+        answer_tl: Kailangan ko ng akawntant.
+        extra_words:
+          - ayoko, bukas, buwis

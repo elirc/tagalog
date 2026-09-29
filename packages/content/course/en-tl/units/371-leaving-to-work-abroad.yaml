@@ -1,0 +1,270 @@
+id: leaving-to-work-abroad
+title: Leaving to work abroad
+section: people-and-work
+description: Handle the departure — agencies, contracts, requirements, and saying goodbye at the airport.
+tip: >-
+  An overseas worker is an "OFW" and the recruitment office is an "ahensiya".
+  Departure day is "alis": "Bukas na ang alis ko." = My departure is tomorrow.
+  Filipino goodbyes at the airport avoid the word "paalam", which sounds final;
+  people say "Ingat ka" or "Balik ka agad" instead.
+lessons:
+  - id: leaving-to-work-abroad-1
+    title: Deciding to go
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: mangibang-bansa, en: to go overseas }
+          - { tl: ahensiya, en: agency }
+          - { tl: kontrata, en: contract }
+          - { tl: desisyon, en: decision }
+      - type: choice
+        prompt: "'Mangibang-bansa' means..."
+        answer: To go work in another country
+        distractors: [To move to another city, To change jobs here, To study locally]
+        audio: mangibang_bansa
+        audio_text: Mangibang-bansa.
+      - type: choice
+        prompt: "'Ahensiya' means..."
+        answer: Recruitment agency
+        distractors: [Airline, Embassy, Bank]
+        audio: ahensiya
+        audio_text: Ahensiya.
+      - type: translate
+        prompt_tl: Mahirap ang desisyon na umalis.
+        answer_en: The decision to leave is hard.
+        extra_words: [easy, stay, tomorrow]
+      - type: fill_blank
+        sentence: "Dalawang taon ang ___ ko sa ibang bansa."
+        translation: "My contract abroad is two years."
+        answer: kontrata
+        options: [kontrata, ahensiya, desisyon]
+      - type: listen
+        audio: mangingibang_bansa_ako
+        answer_tl: Mangingibang-bansa ako
+        extra_words: [mananatili, bukas]
+      - type: choice
+        prompt: "'Para sa pamilya ko ito' means..."
+        answer: This is for my family
+        distractors: [This is my family, My family is here, I miss my family]
+        audio: para_sa_pamilya_ko_ito
+        audio_text: Para sa pamilya ko ito.
+      - type: translate
+        prompt_en: I'm going to work in Dubai.
+        answer_tl: Magtatrabaho ako sa Dubai.
+        extra_words: [mag-aaral, bukas, sila]
+  - id: leaving-to-work-abroad-2
+    title: Papers and processing
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: medikal, en: medical exam }
+          - { tl: seminar, en: seminar }
+          - { tl: bayarin, en: fees }
+          - { tl: proseso, en: processing }
+      - type: choice
+        prompt: "'Pumasa ako sa medikal' means..."
+        answer: I passed the medical exam
+        distractors: [I paid the fees, I got my visa, I signed the contract]
+        audio: pumasa_ako_sa_medikal
+        audio_text: Pumasa ako sa medikal.
+      - type: translate
+        prompt_tl: Marami pang bayarin bago ang alis.
+        answer_en: There are still many fees before departure.
+        extra_words: [few, arrival, agency]
+      - type: fill_blank
+        sentence: "May dalawang araw na ___ bago umalis."
+        translation: "There's a two-day seminar before leaving."
+        answer: seminar
+        options: [seminar, medikal, kontrata]
+      - type: translate
+        prompt_en: The processing is slow.
+        answer_tl: Mabagal ang proseso.
+        extra_words: [mabilis, bayarin, sila]
+      - type: listen
+        audio: marami_pang_bayarin
+        answer_tl: Marami pang bayarin
+        extra_words: [kaunti, bukas]
+      - type: choice
+        prompt: "Which is a sensible question to ask an agency?"
+        answer: Ano po lahat ng babayaran ko at may resibo po ba?
+        distractors: [Bayad na po ba kayo sa akin?, Wala po akong tanong, Kailan po ako matutulog?]
+        audio: ano_po_lahat_ng_babayaran_ko
+        audio_text: Ano po lahat ng babayaran ko?
+      - type: translate
+        prompt_tl: Basahin mong mabuti ang kontrata bago pumirma.
+        answer_en: Read the contract carefully before signing.
+        extra_words: [after, quickly, agency]
+  - id: leaving-to-work-abroad-3
+    title: Preparing to leave
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: mag-empake, en: to pack }
+          - { tl: pasalubong, en: homecoming gift }
+          - { tl: tiket, en: ticket }
+          - { tl: petsa ng alis, en: departure date }
+      - type: choice
+        prompt: "'Nag-eempake na ako' means..."
+        answer: I'm packing already
+        distractors: [I'm unpacking, I'm arriving, I'm resting]
+        audio: nag_eempake_na_ako
+        audio_text: Nag-eempake na ako.
+      - type: translate
+        prompt_tl: Sa ikalabing-lima ang petsa ng alis ko.
+        answer_en: My departure date is the fifteenth.
+        extra_words: [tenth, arrival, ticket]
+      - type: fill_blank
+        sentence: "Nasa akin na ang ___ ko sa eroplano."
+        translation: "I already have my plane ticket."
+        answer: tiket
+        options: [tiket, maleta, kontrata]
+      - type: translate
+        prompt_en: My suitcase is already full.
+        answer_tl: Puno na ang maleta ko.
+        extra_words: [walang, laman, bukas]
+      - type: listen
+        audio: puno_na_ang_maleta_ko
+        answer_tl: Puno na ang maleta ko
+        extra_words: [walang, bukas]
+      - type: choice
+        prompt: "Which sentence sounds like the night before leaving?"
+        answer: Hindi ako makatulog, bukas na ang alis ko
+        distractors: [Bukas pa ang enrollment ko, Kararating ko lang kahapon, Wala akong maleta]
+        audio: hindi_ako_makatulog_bukas_na_ang_alis_ko
+        audio_text: Hindi ako makatulog, bukas na ang alis ko.
+      - type: translate
+        prompt_tl: Nag-iwan ako ng sulat para sa mga anak ko.
+        answer_en: I left a letter for my children.
+        extra_words: [took, parents, ticket]
+  - id: leaving-to-work-abroad-4
+    title: At the airport
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: maghatid, en: to see off }
+          - { tl: yakap, en: hug }
+          - { tl: luha, en: tears }
+          - { tl: ingat, en: take care }
+      - type: choice
+        prompt: "Which is the natural airport farewell?"
+        answer: Ingat ka, tawagan mo kami pagdating mo
+        distractors: ["Paalam na, hindi na tayo magkikita", "Bakit ka pa umalis", "Huwag ka nang bumalik"]
+        audio: ingat_ka_tawagan_mo_kami
+        audio_text: Ingat ka, tawagan mo kami.
+      - type: translate
+        prompt_tl: Inihatid ako ng buong pamilya sa paliparan.
+        answer_en: My whole family saw me off at the airport.
+        extra_words: [nobody, station, tomorrow]
+      - type: fill_blank
+        sentence: "Puno ng ___ ang mga mata ng nanay ko."
+        translation: "My mother's eyes were full of tears."
+        answer: luha
+        options: [luha, yakap, ingat]
+      - type: translate
+        prompt_en: Take care of yourselves there.
+        answer_tl: Mag-ingat kayo diyan.
+        extra_words: [dito, umalis, bukas]
+      - type: listen
+        audio: mag_ingat_ka_lagi
+        answer_tl: Mag-ingat ka lagi
+        extra_words: [tumawag, bukas]
+      - type: choice
+        prompt: "A child says goodbye to a leaving parent. Which fits?"
+        answer: Uwi ka agad, Papa, hihintayin ka namin
+        distractors: [Huwag ka nang umuwi, Wala akong pakialam, Bayad na ba ang tiket]
+        audio: uwi_ka_agad_papa
+        audio_text: Uwi ka agad, Papa.
+      - type: translate
+        prompt_tl: Mahirap ang huling yakap bago pumasok sa gate.
+        answer_en: The last hug before going through the gate is hard.
+        extra_words: [easy, first, ticket]
+  - id: leaving-to-work-abroad-5
+    title: Mixed practice
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: sakripisyo, en: sacrifice }
+          - { tl: pag-asa, en: hope }
+          - { tl: kita, en: earnings }
+          - { tl: pamasahe, en: fare }
+      - type: choice
+        prompt: "'Malaking sakripisyo ito' means..."
+        answer: This is a big sacrifice
+        distractors: [This is a big salary, This is a big house, This is a big mistake]
+        audio: malaking_sakripisyo_ito
+        audio_text: Malaking sakripisyo ito.
+      - type: translate
+        prompt_tl: Mas malaki ang kita doon kaysa dito.
+        answer_en: The earnings there are bigger than here.
+        extra_words: [smaller, family, tomorrow]
+      - type: fill_blank
+        sentence: "May ___ pa akong natitira sa puso."
+        translation: "I still have hope left in my heart."
+        answer: pag-asa
+        options: [pag-asa, sakripisyo, pamasahe]
+      - type: translate
+        prompt_en: I'll send money every month.
+        answer_tl: Magpapadala ako ng pera buwan-buwan.
+        extra_words: [taon, kita, sila]
+      - type: listen
+        audio: magpapadala_ako_ng_pera
+        answer_tl: Magpapadala ako ng pera
+        extra_words: [uuwi, bukas]
+      - type: choice
+        prompt: "Which is honest about the trade-off?"
+        answer: Malaki ang kita pero malayo ako sa pamilya ko
+        distractors: [Walang mawawala sa akin, Madali lang ang lahat, Hindi ko sila namimiss kahit kailan]
+        audio: malaki_ang_kita_pero_malayo_ako
+        audio_text: Malaki ang kita pero malayo ako.
+      - type: translate
+        prompt_tl: Tatlong taon lang, tapos uuwi na ako.
+        answer_en: Just three years, then I'll come home.
+        extra_words: [five, leave, hope]
+  - id: leaving-to-work-abroad-6
+    title: The last conversation
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "Spouse: 'Sigurado ka ba talaga dito?' Best reply..."
+        answer: Oo, mahirap pero ito ang tama para sa atin
+        distractors: [Hindi ko alam kung sino ka, Bukas na ang klase ko, Wala akong pamilya]
+        audio: mahirap_pero_ito_ang_tama_para_sa_atin
+        audio_text: Mahirap pero ito ang tama para sa atin.
+      - type: translate
+        prompt_tl: Pangako, tatawag ako tuwing gabi.
+        answer_en: I promise, I'll call every night.
+        extra_words: [morning, wrote, ticket]
+      - type: match
+        pairs:
+          - { tl: pangako, en: promise }
+          - { tl: alagaan, en: to look after }
+          - { tl: maghintay, en: to wait }
+          - { tl: magtiwala, en: to trust }
+      - type: fill_blank
+        sentence: "___ mo ang mga bata habang wala ako."
+        translation: "Look after the children while I'm away."
+        answer: Alagaan
+        options: [Alagaan, Hintayin, Tawagan]
+      - type: listen
+        audio: pangako_tatawag_ako
+        answer_tl: Pangako tatawag ako
+        extra_words: [susulat, bukas]
+      - type: translate
+        prompt_en: We'll wait for you here.
+        answer_tl: Hihintayin ka namin dito.
+        extra_words: [doon, aalis, sila]
+      - type: choice
+        prompt: "Which is the steadiest thing to say at the gate?"
+        answer: Magtiwala tayo sa isa't isa, magkikita rin tayo
+        distractors: [Baka hindi na tayo magkita, Kalimutan mo na ako, Huwag ka nang tumawag]
+        audio: magtiwala_tayo_sa_isat_isa
+        audio_text: Magtiwala tayo sa isa't isa.
+      - type: translate
+        prompt_tl: Salamat sa pang-unawa mo, mahal kita.
+        answer_en: Thank you for understanding, I love you.
+        extra_words: [sorry, goodbye, wait]

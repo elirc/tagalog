@@ -1,0 +1,270 @@
+id: passport-appointment
+title: Passport appointment
+section: out-and-about
+description: Book an online passport appointment, bring the right documents, and get through the interview and release.
+tip: >-
+  Passport slots are booked online, so "Nakapag-book na po ako ng slot" is the
+  first thing you say. Bring the "confirmed appointment" printout and your
+  birth certificate. Inside, staff will direct you by counter number:
+  "Pumunta po kayo sa counter dose" — go to counter twelve.
+lessons:
+  - id: passport-appointment-1
+    title: Booking a slot
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: pasaporte, en: passport }
+          - { tl: appointment, en: appointment }
+          - { tl: slot, en: slot }
+          - { tl: online, en: online }
+      - type: choice
+        prompt: "'Nakapag-book na po ako ng slot' means..."
+        answer: I have already booked a slot
+        distractors: [I want to book a slot, I cancelled my slot, I missed my slot]
+        audio: nakapag_book_na_po_ako_ng_slot
+        audio_text: Nakapag-book na po ako ng slot.
+      - type: choice
+        prompt: "'Pasaporte' means..."
+        answer: Passport
+        distractors: [Visa, Ticket, Boarding pass]
+        audio: pasaporte
+        audio_text: Pasaporte.
+      - type: translate
+        prompt_tl: Online lang po ang booking ng appointment.
+        answer_en: Appointments are booked online only.
+        extra_words: [phone, walk-in, free]
+      - type: fill_blank
+        sentence: "Wala na pong bakanteng ___ sa Enero."
+        translation: "There are no free slots in January."
+        answer: slot
+        options: [slot, papeles, bayad]
+      - type: listen
+        audio: nakapag_book_na_po_ako
+        answer_tl: Nakapag-book na po ako
+        extra_words: [slot, appointment]
+      - type: choice
+        prompt: "'Renewal' of a passport in Tagalog conversation is..."
+        answer: Pagpapa-renew ng pasaporte
+        distractors: [Pagbili ng pasaporte, Paghiram ng pasaporte, Pagbalik ng pasaporte]
+        audio: pagpapa_renew_ng_pasaporte
+        audio_text: Pagpapa-renew ng pasaporte.
+      - type: translate
+        prompt_en: My appointment is on Monday.
+        answer_tl: Sa Lunes po ang appointment ko.
+        extra_words: [Biyernes, mamaya, bukas]
+  - id: passport-appointment-2
+    title: What to bring
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: birth certificate, en: birth certificate }
+          - { tl: valid ID, en: valid ID }
+          - { tl: printout, en: printout }
+          - { tl: dalhin, en: to bring }
+      - type: choice
+        prompt: "'Anong dadalhin ko po?' asks..."
+        answer: What should I bring?
+        distractors: [Where should I go?, When should I arrive?, How much should I pay?]
+        audio: anong_dadalhin_ko_po
+        audio_text: Anong dadalhin ko po?
+      - type: translate
+        prompt_en: Bring the printout of the appointment.
+        answer_tl: Dalhin po ninyo ang printout ng appointment.
+        extra_words: [pasaporte, bayad, mamaya]
+      - type: fill_blank
+        sentence: "Kailangan po ng orihinal na ___."
+        translation: "The original birth certificate is required."
+        answer: birth certificate
+        options: [birth certificate, valid ID, printout]
+      - type: translate
+        prompt_tl: Dalawang valid ID po ang kailangan.
+        answer_en: Two valid IDs are required.
+        extra_words: [one, photos, none]
+      - type: choice
+        prompt: "'Hindi po tinatanggap ang photocopy lang' means..."
+        answer: A photocopy alone is not accepted
+        distractors: [Photocopies are cheaper, Photocopies are made here, Photocopies are enough]
+        audio: hindi_po_tinatanggap_ang_photocopy_lang
+        audio_text: Hindi po tinatanggap ang photocopy lang.
+      - type: listen
+        audio: dalhin_po_ninyo_ang_printout
+        answer_tl: Dalhin po ninyo ang printout
+        extra_words: [ID, "birth certificate"]
+      - type: translate
+        prompt_en: I forgot my ID at home.
+        answer_tl: Nakalimutan ko po ang ID ko sa bahay.
+        extra_words: [pasaporte, bukas, dalhin]
+  - id: passport-appointment-3
+    title: Arriving on the day
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: maaga, en: early }
+          - { tl: huli, en: late }
+          - { tl: pasukan, en: entrance }
+          - { tl: guwardiya, en: guard }
+      - type: choice
+        prompt: "'Pumunta po kayo isang oras bago ang appointment' means..."
+        answer: Come one hour before your appointment
+        distractors: [Come one hour after your appointment, Wait one hour at the entrance, The appointment lasts one hour]
+        audio: pumunta_po_kayo_isang_oras_bago
+        audio_text: Pumunta po kayo isang oras bago ang appointment.
+      - type: translate
+        prompt_en: I arrived early.
+        answer_tl: Maaga po akong dumating.
+        extra_words: [huli, bukas, umuwi]
+      - type: fill_blank
+        sentence: "Ipakita po ang printout sa ___."
+        translation: "Show the printout to the guard."
+        answer: guwardiya
+        options: [guwardiya, kahera, kapitan]
+      - type: translate
+        prompt_tl: Bawal po pumasok ang kasama ninyo.
+        answer_en: Your companion is not allowed inside.
+        extra_words: [allowed, early, later]
+      - type: choice
+        prompt: "How do you explain you are late because of traffic?"
+        answer: "Pasensya na po, na-traffic ako"
+        distractors: ["Pasensya na po, wala akong pera", "Pasensya na po, nakalimutan ko", "Pasensya na po, mali ang araw"]
+        audio: pasensya_na_po_na_traffic_ako
+        audio_text: Pasensya na po, na-traffic ako.
+      - type: listen
+        audio: maaga_po_akong_dumating
+        answer_tl: Maaga po akong dumating
+        extra_words: [huli, pasukan]
+      - type: translate
+        prompt_en: What time does the office open?
+        answer_tl: Anong oras po nagbubukas ang opisina?
+        extra_words: [nagsasara, magkano, saan]
+  - id: passport-appointment-4
+    title: Counters and steps
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: counter, en: counter }
+          - { tl: numero, en: number }
+          - { tl: susunod, en: next }
+          - { tl: tawagin, en: to be called }
+      - type: choice
+        prompt: "'Pumunta po kayo sa counter dose' means..."
+        answer: Go to counter twelve
+        distractors: [Go to counter two, Wait for twelve minutes, Take number twelve]
+        audio: pumunta_po_kayo_sa_counter_dose
+        audio_text: Pumunta po kayo sa counter dose.
+      - type: translate
+        prompt_en: Wait until your number is called.
+        answer_tl: Maghintay po kayo hanggang tawagin ang numero ninyo.
+        extra_words: [counter, bayad, mamaya]
+      - type: fill_blank
+        sentence: "Anong ___ po ang susunod?"
+        translation: "Which counter is next?"
+        answer: counter
+        options: [counter, oras, papel]
+      - type: translate
+        prompt_tl: Doon po ang picture taking at fingerprint.
+        answer_en: The photo and fingerprints are taken over there.
+        extra_words: [payment, exit, tomorrow]
+      - type: choice
+        prompt: "How do you ask if you are in the right line?"
+        answer: Tama po ba akong pila dito?
+        distractors: [Mahal po ba ang pila dito?, Bukas pa po ba ang pila?, Sino po ang pila dito?]
+        audio: tama_po_ba_akong_pila_dito
+        audio_text: Tama po ba akong pila dito?
+      - type: listen
+        audio: pumunta_po_kayo_sa_counter_dose
+        answer_tl: Pumunta po kayo sa counter dose
+        extra_words: [numero, pila]
+      - type: translate
+        prompt_en: My number has not been called yet.
+        answer_tl: Hindi pa po natatawag ang numero ko.
+        extra_words: [counter, bukas, bayad]
+  - id: passport-appointment-5
+    title: The interview
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: panayam, en: interview }
+          - { tl: tanong, en: question }
+          - { tl: sagot, en: answer }
+          - { tl: totoo, en: "true" }
+      - type: choice
+        prompt: "'Kailan po kayo ipinanganak?' asks..."
+        answer: When were you born?
+        distractors: [Where do you live?, When are you travelling?, Who is with you?]
+        audio: kailan_po_kayo_ipinanganak
+        audio_text: Kailan po kayo ipinanganak?
+      - type: translate
+        prompt_en: I was born in Quezon City.
+        answer_tl: Ipinanganak po ako sa Quezon City.
+        extra_words: [nakatira, bukas, biyahe]
+      - type: fill_blank
+        sentence: "___ po lahat ng sinabi ko."
+        translation: "Everything I said is true."
+        answer: Totoo
+        options: [Totoo, Mali, Kulang]
+      - type: translate
+        prompt_tl: Ano po ang trabaho ninyo?
+        answer_en: What is your job?
+        extra_words: [address, age, purpose]
+      - type: choice
+        prompt: "How do you ask them to repeat a question?"
+        answer: Pakiulit po ng tanong
+        distractors: [Pakisulat po ang tanong, Pakikansela po ang tanong, Pakibayaran po ang tanong]
+        audio: pakiulit_po_ng_tanong
+        audio_text: Pakiulit po ng tanong.
+      - type: listen
+        audio: ipinanganak_po_ako_sa_quezon_city
+        answer_tl: Ipinanganak po ako sa Quezon City
+        extra_words: [nakatira, trabaho]
+      - type: translate
+        prompt_en: I do not understand the question.
+        answer_tl: Hindi ko po naiintindihan ang tanong.
+        extra_words: [sagot, mamaya, ulit]
+  - id: passport-appointment-6
+    title: Payment and release
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "You want your passport delivered to your home. Say:"
+        answer: Ipadala na lang po sa bahay ang pasaporte
+        distractors: [Kukunin ko po mismo sa opisina, Hindi ko na po kailangan, Bukas ko na lang po babayaran]
+        audio: ipadala_na_lang_po_sa_bahay_ang_pasaporte
+        audio_text: Ipadala na lang po sa bahay ang pasaporte.
+      - type: translate
+        prompt_en: How much is the express processing?
+        answer_tl: Magkano po ang express processing?
+        extra_words: [regular, kailan, saan]
+      - type: match
+        pairs:
+          - { tl: bayarin, en: fee }
+          - { tl: express, en: express }
+          - { tl: regular, en: regular }
+          - { tl: delivery, en: delivery }
+      - type: translate
+        prompt_tl: Pitong araw po ang express, labindalawa ang regular.
+        answer_en: Express takes seven days, regular takes twelve.
+        extra_words: [three, weeks, months]
+      - type: fill_blank
+        sentence: "Dalhin po ninyo ang resibo sa ___ ng pasaporte."
+        translation: "Bring the receipt to the passport release."
+        answer: releasing
+        options: [releasing, pila, opisina]
+      - type: choice
+        prompt: "'Itago po ninyo ang resibo, kailangan sa releasing' means..."
+        answer: "Keep the receipt, it is needed at release"
+        distractors: ["Pay the receipt, it is not yet settled", "Show the receipt now, we will keep it", "Copy the receipt, we need one"]
+        audio: itago_po_ninyo_ang_resibo_kailangan_sa_releasing
+        audio_text: Itago po ninyo ang resibo, kailangan sa releasing.
+      - type: listen
+        audio: magkano_po_ang_express_processing
+        answer_tl: Magkano po ang express processing
+        extra_words: [regular, bayarin]
+      - type: translate
+        prompt_en: Thank you, everything went smoothly.
+        answer_tl: Salamat po, maayos ang lahat.
+        extra_words: [mali, matagal, bukas]

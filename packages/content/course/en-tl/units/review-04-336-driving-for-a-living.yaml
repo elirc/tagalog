@@ -1,0 +1,415 @@
+# Generated from 336-driving-for-a-living.yaml. Review pass 4 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: driving-for-a-living-review-04
+title: Driving for a living - Review 4
+section: people-and-work
+description: "Review driving for a living. Recommended interval: one week later."
+tip: Answer from memory before using choices or hints. This mixed retrieval pass changes the exercise order
+  between reviews.
+lessons:
+  - id: driving-for-a-living-4-review-04
+    title: Fuel and money - Mixed retrieval
+    xp: 15
+    exercises:
+      - audio: maganda_ang_kita_ngayong_araw
+        audio_text: Maganda ang kita ngayong araw.
+        type: choice
+        prompt: Which says the day was good?
+        answer: Maganda ang kita ngayong araw
+        distractors:
+          - Kulang ang kita ngayong araw
+          - Walang pasahero ngayong araw
+          - Sira ang jeep ngayong araw
+      - audio: mahal_na_naman_ang_gasolina
+        type: listen
+        answer_tl: Mahal na naman ang gasolina
+        extra_words:
+          - mura
+          - wala
+      - type: translate
+        prompt_tl: Magkano ang kita mo kahapon?
+        answer_en: How much did you earn yesterday?
+        extra_words:
+          - tomorrow
+          - spend
+          - fare
+      - type: fill_blank
+        sentence: Malaki ang ___ ko sa gasolina kada araw.
+        translation: My expense on gasoline every day is big.
+        answer: gastos
+        options:
+          - gastos
+          - kita
+          - ruta
+      - type: translate
+        prompt_en: Gasoline is expensive again.
+        answer_tl: Mahal na naman ang gasolina.
+        extra_words:
+          - mura
+          - wala
+          - kita
+      - audio: kulang_ang_kita_ko_sa_boundary
+        audio_text: Kulang ang kita ko sa boundary.
+        type: choice
+        prompt: "'Kulang ang kita ko sa boundary' means..."
+        answer: My earnings fell short of the boundary
+        distractors:
+          - My earnings beat the boundary
+          - I paid the boundary early
+          - I have no boundary today
+      - type: match
+        pairs:
+          - tl: gasolina
+            en: gasoline
+          - tl: boundary
+            en: daily rental
+          - tl: kita
+            en: earnings
+          - tl: gastos
+            en: expenses
+      - type: translate
+        prompt_en: I'll fill up first.
+        answer_tl: Magpapakarga muna ako ng gasolina.
+        extra_words:
+          - ayoko
+          - mamaya
+          - sukli
+  - id: driving-for-a-living-5-review-04
+    title: Vehicle trouble - Mixed retrieval
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_en: I can't work today.
+        answer_tl: Hindi ako makakapasok ngayon.
+        extra_words:
+          - bukas
+          - ayoko
+          - gulong
+      - audio: magkano_ang_pagkukumpuni
+        audio_text: Magkano ang pagkukumpuni?
+        type: choice
+        prompt: "'Magkano ang pagkukumpuni?' means..."
+        answer: How much is the repair?
+        distractors:
+          - When is the repair?
+          - Who will repair it?
+          - Where is the shop?
+      - audio: ayaw_umandar_ng_makina
+        type: listen
+        answer_tl: Ayaw umandar ng makina
+        extra_words:
+          - mabilis
+          - bukas
+      - type: translate
+        prompt_tl: Sira ang preno.
+        answer_en: The brakes are broken.
+        extra_words:
+          - engine
+          - new
+          - fast
+      - type: fill_blank
+        sentence: Dinala ko ang jeep sa ___ kahapon.
+        translation: I took the jeep to the repair shop yesterday.
+        answer: talyer
+        options:
+          - talyer
+          - palengke
+          - simbahan
+      - type: translate
+        prompt_en: The engine won't start.
+        answer_tl: Ayaw umandar ng makina.
+        extra_words:
+          - mabilis
+          - gulong
+          - bukas
+      - audio: sumabog_ang_gulong_ko
+        audio_text: Sumabog ang gulong ko.
+        type: choice
+        prompt: "'Sumabog ang gulong ko' means..."
+        answer: My tire blew out
+        distractors:
+          - My engine died
+          - My brakes failed
+          - My lights broke
+      - type: match
+        pairs:
+          - tl: sira
+            en: broken
+          - tl: gulong
+            en: tire
+          - tl: makina
+            en: engine
+          - tl: talyer
+            en: repair shop
+  - id: driving-for-a-living-6-review-04
+    title: On the road - Mixed retrieval
+    xp: 15
+    exercises:
+      - audio: sakay_na_po_cubao
+        audio_text: Sakay na po, Cubao!
+        type: choice
+        prompt: Which is what a driver calls out to fill the jeep?
+        answer: Sakay na po, Cubao!
+        distractors:
+          - Bayad na po, Cubao!
+          - Tapos na po, Cubao!
+          - Sira na po, Cubao!
+      - type: translate
+        prompt_en: Thank you, take care.
+        answer_tl: Salamat po, mag-ingat kayo.
+        extra_words:
+          - ayoko
+          - bukas
+          - bayad
+      - audio: usog_po_kayo_sa_likod
+        audio_text: Usog po kayo sa likod.
+        type: choice
+        prompt: "'Usog po kayo sa likod' means..."
+        answer: Please move toward the back
+        distractors:
+          - Please get off at the back
+          - Please pay at the back
+          - Please wait at the back
+      - audio: puno_na_ang_jeep
+        type: listen
+        answer_tl: Puno na ang jeep
+        extra_words:
+          - wala
+          - bukas
+      - type: fill_blank
+        sentence: Sa susunod na ___ po ako bababa.
+        translation: I'll get off at the next stop.
+        answer: hintuan
+        options:
+          - hintuan
+          - gulong
+          - sukli
+      - type: translate
+        prompt_tl: Saan po kayo bababa?
+        answer_en: Where will you get off?
+        extra_words:
+          - board
+          - when
+          - fare
+      - type: translate
+        prompt_en: The jeep is full already.
+        answer_tl: Puno na ang jeep.
+        extra_words:
+          - wala
+          - bukas
+          - ruta
+      - type: match
+        pairs:
+          - tl: sakay
+            en: to board
+          - tl: baba
+            en: to get off
+          - tl: hintuan
+            en: stop
+          - tl: puno
+            en: full
+  - id: driving-for-a-living-1-review-04
+    title: Driver words - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: Marami akong pasahero ngayon.
+        answer_en: I have a lot of passengers today.
+        extra_words:
+          - few
+          - fuel
+          - tomorrow
+      - audio: pamasahe
+        audio_text: Pamasahe.
+        type: choice
+        prompt: "'Pamasahe' means..."
+        answer: Fare
+        distractors:
+          - Route
+          - Passenger
+          - Fuel
+      - audio: drayber_ako_ng_jeep
+        audio_text: Drayber ako ng jeep.
+        type: choice
+        prompt: "'Drayber ako ng jeep' means..."
+        answer: I'm a jeepney driver
+        distractors:
+          - I ride the jeepney
+          - I own a jeepney
+          - I fix jeepneys
+      - type: match
+        pairs:
+          - tl: drayber
+            en: driver
+          - tl: pasahero
+            en: passenger
+          - tl: ruta
+            en: route
+          - tl: pamasahe
+            en: fare
+      - type: translate
+        prompt_en: I drive a taxi at night.
+        answer_tl: Nagmamaneho ako ng taxi sa gabi.
+        extra_words:
+          - umaga
+          - ayoko
+          - jeep
+      - audio: traysikel
+        audio_text: Traysikel.
+        type: choice
+        prompt: "'Traysikel' means..."
+        answer: Tricycle
+        distractors:
+          - Truck
+          - Taxi
+          - Bus
+      - audio: drayber_ako_ng_jeep
+        type: listen
+        answer_tl: Drayber ako ng jeep
+        extra_words:
+          - guro
+          - wala
+      - type: fill_blank
+        sentence: Iba ang ___ ko ngayong araw.
+        translation: My route is different today.
+        answer: ruta
+        options:
+          - ruta
+          - sahod
+          - bahay
+  - id: driving-for-a-living-2-review-04
+    title: Fares and passengers - Mixed retrieval
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_tl: May diskwento ang estudyante.
+        answer_en: Students get a discount.
+        accept:
+          - A student gets a discount
+        extra_words:
+          - driver
+          - none
+          - fuel
+      - type: fill_blank
+        sentence: Wala po akong ___ sa sanlibo.
+        translation: I have no change for a thousand.
+        answer: sukli
+        options:
+          - sukli
+          - ruta
+          - gasolina
+      - type: translate
+        prompt_en: Here is your change.
+        answer_tl: Heto po ang sukli ninyo.
+        extra_words:
+          - wala
+          - bukas
+          - bayad
+      - audio: bayad_po
+        audio_text: Bayad po.
+        type: choice
+        prompt: "'Bayad po' is what a passenger says when..."
+        answer: Handing over the fare
+        distractors:
+          - Getting off
+          - Getting on
+          - Asking for a receipt
+      - type: match
+        pairs:
+          - tl: bayad
+            en: payment
+          - tl: sukli
+            en: change
+          - tl: barya
+            en: coins
+          - tl: diskwento
+            en: discount
+      - type: translate
+        prompt_en: Do you have coins?
+        answer_tl: May barya ka ba?
+        extra_words:
+          - wala
+          - sukli
+          - bukas
+      - audio: para_po
+        audio_text: Para po!
+        type: choice
+        prompt: "'Para po!' means..."
+        answer: Please stop here
+        distractors:
+          - Please go faster
+          - Please wait for me
+          - Please open the door
+      - audio: heto_po_ang_sukli_ninyo
+        type: listen
+        answer_tl: Heto po ang sukli ninyo
+        extra_words:
+          - wala
+          - bukas
+  - id: driving-for-a-living-3-review-04
+    title: Traffic and routes - Mixed retrieval
+    xp: 10
+    exercises:
+      - audio: sobrang_trapik_ngayon
+        type: listen
+        answer_tl: Sobrang trapik ngayon
+        extra_words:
+          - maluwag
+          - bukas
+      - type: translate
+        prompt_tl: Iniiwasan ko ang Kalye Espanya tuwing umaga.
+        answer_en: I avoid Espanya Street every morning.
+        extra_words:
+          - evening
+          - take
+          - fare
+      - type: fill_blank
+        sentence: Sa ___ na lang po ako bababa.
+        translation: I'll just get off at the corner.
+        answer: kanto
+        options:
+          - kanto
+          - bahay
+          - palengke
+      - type: translate
+        prompt_en: I'll take another road.
+        answer_tl: Dadaan ako sa ibang daan.
+        extra_words:
+          - pareho
+          - ayoko
+          - trapik
+      - audio: sobrang_trapik_sa_edsa
+        audio_text: Sobrang trapik sa EDSA.
+        type: choice
+        prompt: "'Sobrang trapik sa EDSA' means..."
+        answer: The traffic on EDSA is terrible
+        distractors:
+          - EDSA is closed
+          - EDSA is clear
+          - EDSA is far
+      - type: match
+        pairs:
+          - tl: trapik
+            en: traffic
+          - tl: kanto
+            en: corner
+          - tl: iwas
+            en: to avoid
+          - tl: daan
+            en: road
+      - type: translate
+        prompt_en: It takes two hours from here.
+        answer_tl: Dalawang oras mula dito.
+        extra_words:
+          - minuto
+          - doon
+          - wala
+      - audio: maluwag_ang_daan
+        audio_text: Maluwag ang daan.
+        type: choice
+        prompt: "'Maluwag ang daan' means..."
+        answer: The road is clear
+        distractors:
+          - The road is closed
+          - The road is narrow
+          - The road is wet

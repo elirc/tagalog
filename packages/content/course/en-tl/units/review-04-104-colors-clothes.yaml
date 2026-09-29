@@ -1,0 +1,319 @@
+# Generated from 104-colors-clothes.yaml. Review pass 4 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: colors-clothes-review-04
+title: Colors & clothing - Review 4
+section: everyday
+description: "Review colors & clothing. Recommended interval: one week later."
+tip: Answer from memory before using choices or hints. This mixed retrieval pass changes the exercise order
+  between reviews.
+lessons:
+  - id: colors-4-review-04
+    title: What are you wearing? - Mixed retrieval
+    xp: 15
+    exercises:
+      - type: translate
+        prompt_en: He is wearing black shoes.
+        answer_tl: Nakasuot siya ng itim na sapatos.
+        extra_words:
+          - pula
+          - damit
+          - medyas
+      - audio: rosas_na_palda
+        type: listen
+        answer_tl: Rosas na palda
+        extra_words:
+          - pula
+          - bestida
+      - audio: ano_ang_suot_mo
+        audio_text: Ano ang suot mo?
+        type: choice
+        prompt: "Ask someone what they are wearing:"
+        answer: Ano ang suot mo?
+        distractors:
+          - Anong kulay ito?
+          - Nasaan ka?
+          - Magkano ito?
+      - type: fill_blank
+        sentence: ___ ako ng puting kamiseta.
+        translation: I am wearing a white shirt.
+        answer: Nakasuot
+        options:
+          - Nakasuot
+          - Gusto
+          - May
+      - audio: nakasuot_siya_ng_pulang_damit
+        type: translate
+        prompt_tl: Nakasuot siya ng pulang damit.
+        answer_en: She is wearing a red dress.
+        accept:
+          - He is wearing a red dress
+        extra_words:
+          - white
+          - shoes
+          - hat
+      - audio: nakasuot
+        audio_text: Nakasuot
+        type: choice
+        prompt: "'Nakasuot' means..."
+        answer: Wearing
+        distractors:
+          - Buying
+          - Washing
+          - Cooking
+      - type: match
+        pairs:
+          - tl: rosas
+            en: pink
+          - tl: kahel
+            en: orange
+          - tl: palda
+            en: skirt
+          - tl: kamiseta
+            en: shirt
+      - type: translate
+        prompt_tl: Anong kulay ang bestida mo?
+        answer_en: What color is your dress?
+        extra_words:
+          - where
+          - shoes
+          - who
+      - type: fill_blank
+        sentence: Nakasuot ang babae ng ___ na sombrero.
+        translation: The woman is wearing a yellow hat.
+        answer: dilaw
+        options:
+          - dilaw
+          - berde
+          - itim
+  - id: colors-1-review-04
+    title: Colors - Mixed retrieval
+    xp: 10
+    exercises:
+      - audio: anong_kulay_ito
+        type: translate
+        prompt_tl: Anong kulay ito?
+        answer_en: What color is this?
+        extra_words:
+          - where
+          - who
+          - how
+      - audio: berde
+        audio_text: Berde
+        type: choice
+        prompt: "'Berde' means..."
+        answer: Green
+        distractors:
+          - Blue
+          - Yellow
+          - Black
+      - audio: dilaw
+        audio_text: Dilaw
+        type: choice
+        prompt: "'Dilaw' means..."
+        answer: Yellow
+        distractors:
+          - Green
+          - Red
+          - White
+      - type: match
+        pairs:
+          - tl: pula
+            en: red
+          - tl: puti
+            en: white
+          - tl: itim
+            en: black
+          - tl: asul
+            en: blue
+      - type: translate
+        prompt_tl: Asul ang langit.
+        answer_en: The sky is blue.
+        extra_words:
+          - green
+          - black
+          - sea
+      - audio: puti
+        audio_text: Puti
+        type: choice
+        prompt: "'Puti' means..."
+        answer: White
+        distractors:
+          - Black
+          - Blue
+          - Yellow
+      - type: fill_blank
+        sentence: Anong ___ ito?
+        translation: What color is this?
+        answer: kulay
+        options:
+          - kulay
+          - pula
+          - itim
+      - type: translate
+        prompt_en: The flower is red.
+        answer_tl: Pula ang bulaklak.
+        extra_words:
+          - puti
+          - dilaw
+          - langit
+      - audio: pula
+        type: listen
+        answer_tl: Pula
+        extra_words:
+          - puti
+          - itim
+  - id: colors-2-review-04
+    title: Clothes - Mixed retrieval
+    xp: 10
+    exercises:
+      - audio: ano_ang_suot_mo
+        audio_text: Ano ang suot mo?
+        type: choice
+        prompt: "'Ano ang suot mo?' means..."
+        answer: What are you wearing?
+        distractors:
+          - What is your name?
+          - Where are your clothes?
+          - What color is it?
+      - type: fill_blank
+        sentence: Ano ang ___ mo?
+        translation: What are you wearing?
+        answer: suot
+        options:
+          - suot
+          - damit
+          - kulay
+      - type: translate
+        prompt_tl: Maganda ang damit mo.
+        answer_en: Your clothes are beautiful.
+        accept:
+          - Your dress is beautiful
+        extra_words:
+          - shoes
+          - hat
+          - socks
+      - audio: pantalon
+        audio_text: Pantalon
+        type: choice
+        prompt: "'Pantalon' means..."
+        answer: Pants
+        distractors:
+          - Shirt
+          - Shoes
+          - Hat
+      - type: match
+        pairs:
+          - tl: damit
+            en: clothes
+          - tl: sapatos
+            en: shoes
+          - tl: sombrero
+            en: hat
+          - tl: medyas
+            en: socks
+      - audio: medyas
+        audio_text: Medyas
+        type: choice
+        prompt: "'Medyas' means..."
+        answer: Socks
+        distractors:
+          - Shoes
+          - Hat
+          - Pants
+      - type: translate
+        prompt_tl: Suot ko ang sombrero.
+        answer_en: I am wearing the hat.
+        extra_words:
+          - shoes
+          - socks
+          - pants
+      - type: translate
+        prompt_en: The shoes are expensive.
+        answer_tl: Mahal ang sapatos.
+        extra_words:
+          - mura
+          - damit
+          - medyas
+      - audio: sapatos
+        type: listen
+        answer_tl: Sapatos
+        extra_words:
+          - medyas
+          - damit
+  - id: colors-3-review-04
+    title: Describing clothes - Mixed retrieval
+    xp: 10
+    exercises:
+      - audio: itim_na_pantalon
+        type: listen
+        answer_tl: Itim na pantalon
+        extra_words:
+          - asul
+          - puti
+      - type: fill_blank
+        sentence: Gusto ko ng ___ damit.
+        translation: I want a red dress.
+        answer: pulang
+        options:
+          - pulang
+          - pula
+          - pula na
+      - type: translate
+        prompt_tl: Maganda ang berdeng bestida.
+        answer_en: The green dress is beautiful.
+        extra_words:
+          - black
+          - shoes
+          - red
+      - audio: asul_na_medyas
+        audio_text: Asul na medyas
+        type: choice
+        prompt: How do you say 'blue socks'?
+        answer: Asul na medyas
+        distractors:
+          - Asulng medyas
+          - Asul medyas
+          - Asuling medyas
+      - audio: pulang_sapatos
+        audio_text: Pulang sapatos
+        type: choice
+        prompt: How do you say 'red shoes'?
+        answer: Pulang sapatos
+        distractors:
+          - Pula sapatos
+          - Sapatos pula
+          - Pula na sapatos
+      - type: match
+        pairs:
+          - tl: pulang damit
+            en: red dress
+          - tl: puting sapatos
+            en: white shoes
+          - tl: itim na pantalon
+            en: black pants
+          - tl: asul na sombrero
+            en: blue hat
+      - audio: dilaw_na_bestida
+        audio_text: Dilaw na bestida
+        type: choice
+        prompt: "'Dilaw na bestida' means..."
+        answer: Yellow dress
+        distractors:
+          - Green dress
+          - Yellow shoes
+          - Yellow hat
+      - type: fill_blank
+        sentence: Gusto niya ang asul ___ sapatos.
+        translation: She likes the blue shoes.
+        answer: na
+        options:
+          - na
+          - ng
+          - ang
+      - type: translate
+        prompt_en: I have white socks.
+        answer_tl: May puting medyas ako.
+        extra_words:
+          - pula
+          - sapatos
+          - wala

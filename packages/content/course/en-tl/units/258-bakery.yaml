@@ -1,0 +1,271 @@
+id: bakery
+title: At the bakery
+section: out-and-about
+description: Order bread at a neighbourhood bakery, count pieces, and ask what is freshly baked.
+tip: >-
+  Bread is counted with "piraso" (piece): "Anim na piraso ng pandesal po."
+  Bakery staff often quote the total with "lahat", so "Trenta pesos lahat po"
+  means thirty pesos for everything. "Bagong luto" means freshly baked; ask
+  "Bagong luto po ba ito?" before you buy.
+lessons:
+  - id: bakery-1
+    title: Kinds of bread
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: tinapay, en: bread }
+          - { tl: pandesal, en: pandesal }
+          - { tl: ensaymada, en: ensaymada }
+          - { tl: panaderya, en: bakery }
+      - type: choice
+        prompt: "'Panaderya' means..."
+        answer: Bakery
+        distractors: [Butcher shop, Coffee shop, Grocery]
+        audio: panaderya
+        audio_text: Panaderya.
+      - type: choice
+        prompt: "'Pandesal' is..."
+        answer: A small soft bread roll
+        distractors: [A sweet layered pastry, A flat cracker, A rice cake]
+        audio: pandesal
+        audio_text: Pandesal.
+      - type: translate
+        prompt_tl: Bumili ako ng tinapay sa panaderya.
+        answer_en: I bought bread at the bakery.
+        extra_words: [store, rice, sold]
+      - type: fill_blank
+        sentence: "Masarap po ang ___ dito."
+        translation: "The ensaymada here is delicious."
+        answer: ensaymada
+        options: [ensaymada, pandesal, kape]
+      - type: listen
+        audio: mainit_pa_ang_pandesal
+        answer_tl: Mainit pa ang pandesal
+        extra_words: [malamig, tinapay]
+      - type: choice
+        prompt: "'Tinapay' means..."
+        answer: Bread
+        distractors: [Flour, Oven, Baker]
+        audio: tinapay
+        audio_text: Tinapay.
+      - type: translate
+        prompt_en: The bakery opens early.
+        answer_tl: Maagang nagbubukas ang panaderya.
+        extra_words: [gabi, sarado, tindahan]
+  - id: bakery-2
+    title: Counting pieces
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: piraso, en: piece }
+          - { tl: anim, en: six }
+          - { tl: sampu, en: ten }
+          - { tl: kalahati, en: half }
+      - type: choice
+        prompt: "How do you ask for six pieces of pandesal?"
+        answer: Anim na piraso ng pandesal po
+        distractors: [Anim na kilo ng pandesal po, Anim na bote ng pandesal po, Anim na pakete ng pandesal po]
+        audio: anim_na_piraso_ng_pandesal_po
+        audio_text: Anim na piraso ng pandesal po.
+      - type: translate
+        prompt_tl: Sampung piraso po sana.
+        answer_en: Ten pieces, please.
+        extra_words: [five, kilos, bottles]
+      - type: translate
+        prompt_en: Three pieces of ensaymada, please.
+        answer_tl: Tatlong piraso ng ensaymada po.
+        extra_words: [apat, tinapay, kilo]
+      - type: fill_blank
+        sentence: "Ilang ___ po ang gusto ninyo?"
+        translation: "How many pieces would you like?"
+        answer: piraso
+        options: [piraso, kilo, bote]
+      - type: choice
+        prompt: "'Trenta pesos lahat po' means..."
+        answer: Thirty pesos for everything
+        distractors: [Thirty pesos each, Thirty pieces in total, Thirteen pesos for everything]
+        audio: trenta_pesos_lahat_po
+        audio_text: Trenta pesos lahat po.
+      - type: listen
+        audio: lima_na_lang_po
+        answer_tl: Lima na lang po
+        extra_words: [anim, piraso]
+      - type: translate
+        prompt_tl: Piso lang po ang isang piraso.
+        answer_en: One piece is only one peso.
+        extra_words: [two, kilo, expensive]
+  - id: bakery-3
+    title: Fresh from the oven
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: bagong luto, en: freshly baked }
+          - { tl: hurno, en: oven }
+          - { tl: malutong, en: crisp }
+          - { tl: malambot, en: soft }
+      - type: choice
+        prompt: "'Bagong luto po ba ito?' asks..."
+        answer: Is this freshly baked?
+        distractors: [Is this on sale?, Is this the last one?, Is this sweet?]
+        audio: bagong_luto_po_ba_ito
+        audio_text: Bagong luto po ba ito?
+      - type: translate
+        prompt_en: The bread is still warm.
+        answer_tl: Mainit pa ang tinapay.
+        extra_words: [malamig, malutong, bukas]
+      - type: fill_blank
+        sentence: "___ pa po ang pandesal, kalalabas lang sa hurno."
+        translation: "The pandesal is still soft, it just came out of the oven."
+        answer: Malambot
+        options: [Malambot, Matigas, Mahal]
+      - type: translate
+        prompt_tl: Alas-singko pa po ang susunod na batch.
+        answer_en: The next batch is at five.
+        extra_words: [six, ready, sold]
+      - type: choice
+        prompt: "'Matigas na po ito' means..."
+        answer: This one has gone hard
+        distractors: [This one is still warm, This one is sweet, This one is the biggest]
+        audio: matigas_na_po_ito
+        audio_text: Matigas na po ito.
+      - type: listen
+        audio: kalalabas_lang_sa_hurno
+        answer_tl: Kalalabas lang sa hurno
+        extra_words: [mainit, tinapay]
+      - type: translate
+        prompt_en: I want the crisp one.
+        answer_tl: Gusto ko po yung malutong.
+        extra_words: [malambot, matigas, tinapay]
+  - id: bakery-4
+    title: Sweet and savoury
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: matamis, en: sweet }
+          - { tl: maalat, en: salty }
+          - { tl: palaman, en: filling }
+          - { tl: keso, en: cheese }
+      - type: choice
+        prompt: "'Anong palaman po?' asks..."
+        answer: What filling would you like?
+        distractors: [How many pieces?, Is it for here?, Do you want a bag?]
+        audio: anong_palaman_po
+        audio_text: Anong palaman po?
+      - type: translate
+        prompt_tl: Masyadong matamis po para sa akin.
+        answer_en: It is too sweet for me.
+        extra_words: [salty, cheap, small]
+      - type: translate
+        prompt_en: I want the one with cheese.
+        answer_tl: Gusto ko po yung may keso.
+        extra_words: [matamis, palaman, wala]
+      - type: fill_blank
+        sentence: "Wala pong ___ ang tinapay na ito."
+        translation: "This bread has no filling."
+        answer: palaman
+        options: [palaman, presyo, hurno]
+      - type: choice
+        prompt: "How do you say you prefer something less sweet?"
+        answer: Yung hindi masyadong matamis po
+        distractors: [Yung pinakamatamis po, Yung pinakamalaki po, Yung pinakamura po]
+        audio: yung_hindi_masyadong_matamis_po
+        audio_text: Yung hindi masyadong matamis po.
+      - type: listen
+        audio: may_keso_at_asukal
+        answer_tl: May keso at asukal
+        extra_words: [palaman, matamis]
+      - type: translate
+        prompt_tl: Maalat po ang cheese bread nila.
+        answer_en: Their cheese bread is salty.
+        extra_words: [sweet, soft, cold]
+  - id: bakery-5
+    title: Ordering and paying
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: order, en: order }
+          - { tl: supot, en: paper bag }
+          - { tl: bayad, en: payment }
+          - { tl: sukli, en: change }
+      - type: choice
+        prompt: "'Ihiwalay po ninyo' means..."
+        answer: Please put them in separate bags
+        distractors: [Please heat them up, Please slice them, Please keep them for me]
+        audio: ihiwalay_po_ninyo
+        audio_text: Ihiwalay po ninyo.
+      - type: translate
+        prompt_en: Please put it in a paper bag.
+        answer_tl: Pakilagay po sa supot.
+        extra_words: [plastic, mamaya, bayad]
+      - type: fill_blank
+        sentence: "Heto po ang ___, isang daan."
+        translation: "Here is my payment, one hundred."
+        answer: bayad
+        options: [bayad, sukli, supot]
+      - type: translate
+        prompt_tl: Wala po kaming sukli sa isang libo.
+        answer_en: We have no change for a thousand.
+        extra_words: [hundred, receipt, later]
+      - type: choice
+        prompt: "How do you ask them to add one more?"
+        answer: Dagdagan po ninyo ng isa
+        distractors: [Bawasan po ninyo ng isa, Ibalik po ninyo ang isa, Itago po ninyo ang isa]
+        audio: dagdagan_po_ninyo_ng_isa
+        audio_text: Dagdagan po ninyo ng isa.
+      - type: listen
+        audio: pakilagay_po_sa_supot
+        answer_tl: Pakilagay po sa supot
+        extra_words: [plastic, bayad]
+      - type: translate
+        prompt_en: How much is everything?
+        answer_tl: Magkano po lahat?
+        extra_words: [isa, sukli, saan]
+  - id: bakery-6
+    title: Morning bread run
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: "You arrive at six in the morning and want warm pandesal. Say:"
+        answer: Meron pa po ba kayong mainit na pandesal?
+        distractors: [Sarado na po ba kayo?, Magkano po ang kape?, Saan po ang hurno?]
+        audio: meron_pa_po_ba_kayong_mainit_na_pandesal
+        audio_text: Meron pa po ba kayong mainit na pandesal?
+      - type: translate
+        prompt_en: I buy bread here every morning.
+        answer_tl: Bumibili ako ng tinapay dito tuwing umaga.
+        extra_words: [gabi, minsan, panaderya]
+      - type: match
+        pairs:
+          - { tl: tuwing umaga, en: every morning }
+          - { tl: suki, en: regular customer }
+          - { tl: ubos na, en: all gone }
+          - { tl: maghintay, en: to wait }
+      - type: translate
+        prompt_tl: Ubos na po, maghintay kayo ng sampung minuto.
+        answer_en: They are all gone, wait ten minutes.
+        accept: ["It is sold out, please wait ten minutes"]
+        extra_words: [tomorrow, hour, fresh]
+      - type: fill_blank
+        sentence: "___ po ako dito, araw-araw ako bumibili."
+        translation: "I am a regular here, I buy every day."
+        answer: Suki
+        options: [Suki, Bago, Malayo]
+      - type: choice
+        prompt: "'Itabi mo na lang po para sa akin' means..."
+        answer: Please set some aside for me
+        distractors: [Please sell it cheaper, Please heat it for me, Please deliver it to me]
+        audio: itabi_mo_na_lang_po_para_sa_akin
+        audio_text: Itabi mo na lang po para sa akin.
+      - type: listen
+        audio: ubos_na_po_ang_pandesal
+        answer_tl: Ubos na po ang pandesal
+        extra_words: [mainit, maghintay]
+      - type: translate
+        prompt_en: I will come back at five.
+        answer_tl: Babalik po ako ng alas-singko.
+        extra_words: [bukas, tinapay, bumili]

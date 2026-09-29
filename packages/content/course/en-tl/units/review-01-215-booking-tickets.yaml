@@ -1,0 +1,407 @@
+# Generated from 215-booking-tickets.yaml. Review pass 1 of 9.
+# Regenerate with packages/content/scripts/generate-spaced-reviews.mjs.
+id: booking-tickets-review-01
+title: Booking tickets - Review 1
+section: out-and-about
+description: "Review booking tickets. Recommended interval: later the same day."
+tip: Answer from memory before using choices or hints. This recognition pass changes the exercise order
+  between reviews.
+lessons:
+  - id: booking-tickets-1-review-01
+    title: Reserving - Recognition
+    xp: 10
+    exercises:
+      - audio: magpapareserba_po_ako
+        audio_text: Magpapareserba po ako.
+        type: choice
+        prompt: "'Magpapareserba po ako' means..."
+        answer: I would like to make a reservation
+        distractors:
+          - I would like to cancel
+          - I already paid
+          - I am waiting in line
+      - audio: kumpirmado_na_po_ba
+        audio_text: Kumpirmado na po ba?
+        type: choice
+        prompt: "'Kumpirmado na po ba?' means..."
+        answer: Is it confirmed already?
+        distractors:
+          - Is it cancelled already?
+          - Is it paid already?
+          - Is it full already?
+      - type: translate
+        prompt_tl: May reserba po ako sa pangalang Cruz.
+        answer_en: I have a reservation under the name Cruz.
+        extra_words:
+          - ticket
+          - cancel
+          - later
+      - type: fill_blank
+        sentence: ___ pa po ba sa Sabado?
+        translation: Are there still seats available on Saturday?
+        answer: Bakante
+        options:
+          - Bakante
+          - Puno
+          - Sarado
+      - audio: may_reserba_po_ako
+        type: listen
+        answer_tl: May reserba po ako
+        extra_words:
+          - wala
+          - bakante
+      - audio: puno_na_po_ang_sabado
+        audio_text: Puno na po ang Sabado.
+        type: choice
+        prompt: The clerk says 'Puno na po ang Sabado.' You should...
+        answer: Ask for another day
+        distractors:
+          - Pay immediately
+          - Wait at the gate
+          - Show your passport
+      - type: translate
+        prompt_en: I want to reserve two seats.
+        answer_tl: Gusto kong magreserba ng dalawang upuan.
+        extra_words:
+          - isa
+          - kumpirmado
+          - bakante
+      - type: match
+        pairs:
+          - tl: reserba
+            en: reservation
+          - tl: bakante
+            en: available
+          - tl: kumpirmado
+            en: confirmed
+          - tl: bayaran
+            en: to pay for
+  - id: booking-tickets-2-review-01
+    title: Dates and times - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: I want the morning trip on Saturday.
+        answer_tl: Sa umaga po sana ng Sabado.
+        extra_words:
+          - gabi
+          - Linggo
+          - reserba
+      - type: fill_blank
+        sentence: Sa isang ___ pa po ang gusto ko.
+        translation: I want it a week from now.
+        answer: linggo
+        options:
+          - linggo
+          - oras
+          - taon
+      - type: translate
+        prompt_tl: Wala pong biyahe tuwing Martes.
+        answer_en: There is no trip on Tuesdays.
+        extra_words:
+          - Monday
+          - morning
+          - ticket
+      - audio: sa_umaga_po_sana
+        type: listen
+        answer_tl: Sa umaga po sana
+        extra_words:
+          - gabi
+          - hapon
+      - type: choice
+        prompt: You want the earliest one. You say...
+        answer: Ang pinakamaaga po sana.
+        distractors:
+          - Ang pinakamahal po sana.
+          - Ang pinakahuli po sana.
+          - Ang pinakamalayo po sana.
+      - type: translate
+        prompt_en: Two seats for Sunday morning, please.
+        answer_tl: Dalawang upuan po sa Linggo ng umaga.
+        extra_words:
+          - Sabado
+          - gabi
+          - reserba
+      - type: match
+        pairs:
+          - tl: sa Sabado
+            en: on Saturday
+          - tl: sa umaga
+            en: in the morning
+          - tl: mamayang gabi
+            en: later tonight
+          - tl: sa isang linggo
+            en: in a week
+      - audio: meron_po_bang_biyahe_mamayang_gabi
+        audio_text: Meron po bang biyahe mamayang gabi?
+        type: choice
+        prompt: "'Meron po bang biyahe mamayang gabi?' means..."
+        answer: Is there a trip later tonight?
+        distractors:
+          - Was there a trip last night?
+          - Is the trip long tonight?
+          - Do trips run every night?
+  - id: booking-tickets-3-review-01
+    title: Paying online - Recognition
+    xp: 10
+    exercises:
+      - type: fill_blank
+        sentence: ___ po ba kayo ng GCash?
+        translation: Do you accept GCash?
+        answer: Tumatanggap
+        options:
+          - Tumatanggap
+          - Nagbabayad
+          - Nagrereserba
+      - type: translate
+        prompt_tl: Hanggang bukas lang po ang bayad.
+        answer_en: Payment is only until tomorrow.
+        extra_words:
+          - yesterday
+          - free
+          - seat
+      - audio: nagbayad_na_po_ako
+        type: listen
+        answer_tl: Nagbayad na po ako
+        extra_words:
+          - reserba
+          - patunay
+      - audio: kailangan_ng_deposito
+        audio_text: Kailangan ng deposito.
+        type: choice
+        prompt: The clerk says 'Kailangan ng deposito.' She wants...
+        answer: A deposit
+        distractors:
+          - Your passport
+          - A phone number
+          - A signature
+      - type: translate
+        prompt_en: Can I pay when I arrive?
+        answer_tl: Pwede po bang magbayad pagdating ko?
+        extra_words:
+          - online
+          - reserba
+          - kahapon
+      - type: match
+        pairs:
+          - tl: magbayad
+            en: to pay
+          - tl: online
+            en: online
+          - tl: patunay
+            en: proof
+          - tl: deposito
+            en: deposit
+      - audio: nagbayad_na_po_ako_online
+        audio_text: Nagbayad na po ako online.
+        type: choice
+        prompt: "'Nagbayad na po ako online' means..."
+        answer: I already paid online
+        distractors:
+          - I will pay at the counter
+          - I want to pay in cash
+          - I cannot pay online
+      - type: translate
+        prompt_en: I will send the proof of payment.
+        answer_tl: Ipapadala ko po ang patunay ng bayad.
+        extra_words:
+          - reserba
+          - kanselado
+          - upuan
+  - id: booking-tickets-4-review-01
+    title: Changing and cancelling - Recognition
+    xp: 10
+    exercises:
+      - type: translate
+        prompt_en: Is there a refund if I cancel?
+        answer_tl: May refund po ba kapag nag-cancel?
+        extra_words:
+          - multa
+          - upuan
+          - reserba
+      - audio: gusto_ko_pong_magpalit
+        type: listen
+        answer_tl: Gusto ko pong magpalit
+        extra_words:
+          - kanselahin
+          - reserba
+      - audio: walang_refund_pero_pwedeng_ilipat
+        audio_text: Walang refund pero pwedeng ilipat.
+        type: choice
+        prompt: The clerk says 'Walang refund pero pwedeng ilipat.' It means...
+        answer: No refund, but you can move the date
+        distractors:
+          - Refund only, no change of date
+          - Neither refund nor change is allowed
+          - Both a refund and a change are allowed
+      - type: translate
+        prompt_tl: Ilipat na lang po natin sa Lunes.
+        answer_en: Let us just move it to Monday.
+        extra_words:
+          - cancel
+          - refund
+          - pay
+      - type: match
+        pairs:
+          - tl: magpalit
+            en: to change
+          - tl: mag-cancel
+            en: to cancel
+          - tl: refund
+            en: refund
+          - tl: multa
+            en: penalty
+      - audio: pwede_po_bang_magpalit_ng_schedule
+        audio_text: Pwede po bang magpalit ng schedule?
+        type: choice
+        prompt: "'Pwede po bang magpalit ng schedule?' means..."
+        answer: Can I change the schedule?
+        distractors:
+          - Can I cancel the booking?
+          - Can I get a refund?
+          - Can I add a passenger?
+      - type: translate
+        prompt_tl: May multa po ba kapag nagpalit?
+        answer_en: Is there a penalty if I change it?
+        extra_words:
+          - refund
+          - ticket
+          - later
+      - type: fill_blank
+        sentence: Gusto ko pong ___ ang booking ko.
+        translation: I want to cancel my booking.
+        answer: kanselahin
+        options:
+          - kanselahin
+          - bayaran
+          - ulitin
+  - id: booking-tickets-5-review-01
+    title: Sorting out details - Recognition
+    xp: 10
+    exercises:
+      - audio: mali_po_ang_petsa
+        type: listen
+        answer_tl: Mali po ang petsa
+        extra_words:
+          - tama
+          - pangalan
+      - type: choice
+        prompt: You are asked to spell your surname. You begin...
+        answer: Baybayin ko po.
+        distractors:
+          - Kanselahin ko po.
+          - Bayaran ko po.
+          - Ilipat ko po.
+      - type: translate
+        prompt_en: Please check my booking again.
+        answer_tl: Pakitingnan po ulit ang booking ko.
+        extra_words:
+          - mali
+          - petsa
+          - kanselahin
+      - type: match
+        pairs:
+          - tl: pangalan sa tiket
+            en: name on the ticket
+          - tl: numero ng booking
+            en: booking number
+          - tl: baybay
+            en: spelling
+          - tl: maling petsa
+            en: wrong date
+      - audio: mali_po_ang_baybay_ng_pangalan_ko
+        audio_text: Mali po ang baybay ng pangalan ko.
+        type: choice
+        prompt: "'Mali po ang baybay ng pangalan ko' means..."
+        answer: My name is spelled wrong
+        distractors:
+          - My name is not on the list
+          - My date is wrong
+          - My seat is taken
+      - type: translate
+        prompt_en: My booking number is here.
+        answer_tl: Nandito po ang numero ng booking ko.
+        extra_words:
+          - pangalan
+          - mali
+          - petsa
+      - type: fill_blank
+        sentence: Mali po ang ___ , dapat Lunes.
+        translation: The date is wrong, it should be Monday.
+        answer: petsa
+        options:
+          - petsa
+          - pangalan
+          - upuan
+      - type: translate
+        prompt_tl: Pwede po bang itama ang pangalan?
+        answer_en: Can the name be corrected?
+        extra_words:
+          - cancel
+          - refund
+          - ticket
+  - id: booking-tickets-6-review-01
+    title: Booking by phone - Recognition
+    xp: 10
+    exercises:
+      - type: choice
+        prompt: The clerk ends with 'Kumpirmado na po.' You reply...
+        answer: Salamat po, makikita ko sa text.
+        distractors:
+          - Puno na po ba?
+          - Mali po ang pangalan.
+          - May multa po ba?
+      - type: translate
+        prompt_en: Thank you, I will pay today.
+        answer_tl: Salamat po, magbabayad ako ngayon.
+        extra_words:
+          - bukas
+          - reserba
+          - kanselahin
+      - type: match
+        pairs:
+          - tl: Magpapareserba po ako.
+            en: I would like to book.
+          - tl: Para kailan po?
+            en: For when?
+          - tl: Sa Sabado ng umaga.
+            en: Saturday morning.
+          - tl: Kumpirmado na po.
+            en: It is confirmed.
+      - audio: magandang_umaga_po_magpapareserba_po_ako
+        audio_text: Magandang umaga po, magpapareserba po ako.
+        type: choice
+        prompt: You call to book. Your opening line is...
+        answer: Magandang umaga po, magpapareserba po ako.
+        distractors:
+          - Mali po ang petsa ko.
+          - Nagbayad na po ako.
+          - Kanselahin ko na lang po.
+      - type: translate
+        prompt_en: Two adults for Saturday morning.
+        answer_tl: Dalawang matanda po sa Sabado ng umaga.
+        extra_words:
+          - bata
+          - gabi
+          - Linggo
+      - type: fill_blank
+        sentence: Ano po ang ___ ng booking ko?
+        translation: What is my booking number?
+        answer: numero
+        options:
+          - numero
+          - pangalan
+          - petsa
+      - type: translate
+        prompt_tl: Ipapadala ko po ang kumpirmasyon sa text.
+        answer_en: I will send the confirmation by text.
+        extra_words:
+          - email
+          - cancel
+          - tomorrow
+      - audio: para_kailan_po
+        type: listen
+        answer_tl: Para kailan po
+        extra_words:
+          - ilan
+          - magkano

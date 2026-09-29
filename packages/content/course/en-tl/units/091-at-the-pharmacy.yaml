@@ -1,0 +1,261 @@
+id: at-the-pharmacy
+title: At the pharmacy
+section: foundations
+description: Say what is wrong, buy medicine at the botika, and understand how to take it.
+tip: >-
+  Name what a medicine is for with "gamot sa" plus the ailment: "gamot sa ubo",
+  "gamot sa lagnat". To buy it, "Pabili po ng gamot sa ubo." Dosage lines use
+  "tuwing" for every and "beses" for times: "Isang tableta tuwing umaga.",
+  "Tatlong beses sa isang araw." Note that "reseta" is a doctor's prescription;
+  a cooking recipe is "resipe".
+lessons:
+  - id: at-the-pharmacy-1
+    title: The pharmacy
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: botika, en: pharmacy }
+          - { tl: gamot, en: medicine }
+          - { tl: reseta, en: prescription }
+          - { tl: bitamina, en: vitamin }
+      - type: choice
+        prompt: "'Pupunta ako sa botika' means..."
+        answer: I am going to the pharmacy
+        distractors: [I am going to the market, I am going to the clinic, I am going to the hospital]
+        audio: pupunta_ako_sa_botika
+        audio_text: Pupunta ako sa botika.
+      - type: translate
+        prompt_tl: May bagong botika sa kanto.
+        answer_en: There is a new pharmacy on the corner.
+        extra_words: [old, store, hospital]
+      - type: translate
+        prompt_en: I am buying medicine.
+        answer_tl: Bumibili ako ng gamot.
+        extra_words: [tubig, kumakain]
+      - type: fill_blank
+        sentence: "Bumili ako ng ___ sa botika."
+        translation: "I bought medicine at the pharmacy."
+        answer: gamot
+        options: [gamot, tinapay, sapatos]
+      - type: listen
+        audio: sarado_na_ang_botika
+        answer_tl: Sarado na ang botika
+        extra_words: [tindahan, malayo]
+      - type: choice
+        prompt: "'Reseta' means..."
+        answer: Prescription
+        distractors: [Receipt, Recipe, Reservation]
+        hint: A cooking recipe is "resipe".
+      - type: choice
+        prompt: "Where do you buy medicine?"
+        answer: Sa botika
+        distractors: [Sa palengke, Sa paaralan, Sa simbahan]
+  - id: at-the-pharmacy-2
+    title: Saying what is wrong
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: ubo, en: cough }
+          - { tl: sipon, en: cold }
+          - { tl: lagnat, en: fever }
+          - { tl: sakit ng ulo, en: headache }
+      - type: choice
+        prompt: "'May lagnat ako' means..."
+        answer: I have a fever
+        distractors: [I have a cough, I have a cold, I have a wound]
+        audio: may_lagnat_ako
+        audio_text: May lagnat ako.
+      - type: translate
+        prompt_tl: Masakit ang ulo ko.
+        answer_en: My head hurts.
+        extra_words: [stomach, tooth]
+      - type: translate
+        prompt_en: I have a cough and a cold.
+        answer_tl: May ubo at sipon ako.
+        extra_words: [lagnat, wala]
+      - type: fill_blank
+        sentence: "May ___ ako kaya hindi ako pumasok."
+        translation: "I have a fever so I did not go to work."
+        answer: lagnat
+        options: [lagnat, pera, kotse]
+      - type: listen
+        audio: masakit_ang_lalamunan_ko
+        answer_tl: Masakit ang lalamunan ko
+        extra_words: [tiyan, ngipin]
+      - type: choice
+        prompt: "'Sinisipon ako' means..."
+        answer: I have a cold
+        distractors: [I am coughing, I am dizzy, I am sweating]
+      - type: choice
+        prompt: "You are sick and a friend asks how you are. You say..."
+        answer: "Masama ang pakiramdam ko"
+        distractors: ["Mabuti ang pakiramdam ko", "Malakas ang pakiramdam ko", "Masaya ang pakiramdam ko"]
+  - id: at-the-pharmacy-3
+    title: Buying medicine
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: "Pabili po ng gamot.", en: "I would like to buy medicine." }
+          - { tl: "Meron po ba kayong bitamina?", en: "Do you have vitamins?" }
+          - { tl: "Magkano po ito?", en: "How much is this?" }
+          - { tl: "Ubos na po.", en: "It has run out." }
+      - type: choice
+        prompt: "'Pabili po ng gamot sa ubo' means..."
+        answer: I would like to buy cough medicine
+        distractors:
+          - I would like to buy cold medicine
+          - I would like to buy fever medicine
+          - I would like to buy a bottle of water
+        audio: pabili_po_ng_gamot_sa_ubo
+        audio_text: Pabili po ng gamot sa ubo.
+      - type: translate
+        prompt_tl: Meron po ba kayong gamot sa lagnat?
+        answer_en: Do you have fever medicine?
+        extra_words: [cough, cheap]
+      - type: translate
+        prompt_en: How much is one tablet?
+        answer_tl: Magkano po ang isang tableta?
+        extra_words: [ilan, gamot]
+      - type: fill_blank
+        sentence: "___ po ng dalawang tableta."
+        translation: "I would like to buy two tablets."
+        answer: Pabili
+        options: [Pabili, Sarado, Marami]
+      - type: listen
+        audio: kailangan_po_ba_ng_reseta
+        answer_tl: Kailangan po ba ng reseta
+        extra_words: [gamot, magkano]
+      - type: choice
+        prompt: "'Ubos na po ang gamot na iyan' means..."
+        answer: That medicine has run out
+        distractors: [That medicine is expensive, That medicine is new here, That medicine is very strong]
+      - type: choice
+        prompt: "Which line asks the price?"
+        answer: "Magkano po ito?"
+        distractors: ["Ano po ito?", "Saan po ito?", "Ilan po ito?"]
+  - id: at-the-pharmacy-4
+    title: How to take it
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: tableta, en: tablet }
+          - { tl: inumin, en: drink it }
+          - { tl: pagkatapos kumain, en: after eating }
+          - { tl: tatlong beses, en: three times }
+      - type: choice
+        prompt: "'Inumin mo ito pagkatapos kumain' means..."
+        answer: Take this after eating
+        distractors: [Take this before eating, Take this with cold water, Take this only at night]
+        audio: inumin_mo_ito_pagkatapos_kumain
+        audio_text: Inumin mo ito pagkatapos kumain.
+      - type: translate
+        prompt_tl: Isang tableta tuwing umaga.
+        answer_en: One tablet every morning.
+        extra_words: [night, two]
+      - type: translate
+        prompt_en: Drink it three times a day.
+        answer_tl: Inumin mo ito tatlong beses sa isang araw.
+        extra_words: [gabi, kape]
+      - type: fill_blank
+        sentence: "Inumin mo ang gamot ___ kumain."
+        translation: "Take the medicine after eating."
+        answer: pagkatapos
+        options: [pagkatapos, bago, tuwing]
+      - type: listen
+        audio: huwag_mong_kalimutan_ang_gamot_mo
+        answer_tl: Huwag mong kalimutan ang gamot mo
+        extra_words: [inumin, bukas]
+      - type: choice
+        prompt: "'Dalawang beses sa isang araw' means..."
+        answer: Twice a day
+        distractors: [Once a day, Three times a day, Every two days]
+      - type: choice
+        prompt: "The label says 'Bago matulog'. When do you take it?"
+        answer: Before sleeping
+        distractors: [After waking up, During breakfast, In the afternoon]
+  - id: at-the-pharmacy-5
+    title: Other things you buy
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: alkohol, en: rubbing alcohol }
+          - { tl: termometro, en: thermometer }
+          - { tl: bulak, en: cotton }
+          - { tl: sabon, en: soap }
+      - type: choice
+        prompt: "'Bumili ako ng bitamina para sa anak ko' means..."
+        answer: I bought vitamins for my child
+        distractors: [I bought medicine for my child, I bought soap for my child, I bought juice for my child]
+        audio: bumili_ako_ng_bitamina_para_sa_anak_ko
+        audio_text: Bumili ako ng bitamina para sa anak ko.
+      - type: translate
+        prompt_tl: May termometro po ba kayo?
+        answer_en: Do you have a thermometer?
+        extra_words: [soap, cheap]
+      - type: translate
+        prompt_en: I need cotton and alcohol.
+        answer_tl: Kailangan ko ng bulak at alkohol.
+        extra_words: [sabon, bitamina]
+      - type: fill_blank
+        sentence: "Umiinom ako ng ___ tuwing umaga."
+        translation: "I take a vitamin every morning."
+        answer: bitamina
+        options: [bitamina, alkohol, sabon]
+      - type: listen
+        audio: wala_po_ba_kayong_bulak
+        answer_tl: Wala po ba kayong bulak
+        extra_words: [alkohol, gamot]
+      - type: choice
+        prompt: "At a botika, 'alkohol' usually means..."
+        answer: Rubbing alcohol
+        distractors: [A cold drink, A kind of soap, A cough syrup]
+      - type: choice
+        prompt: "Which one do you use to check a fever?"
+        answer: Termometro
+        distractors: [Alkohol, Bitamina, Sabon]
+  - id: at-the-pharmacy-6
+    title: Getting better
+    xp: 10
+    exercises:
+      - type: match
+        pairs:
+          - { tl: gumaling, en: to get better }
+          - { tl: magpahinga, en: to rest }
+          - { tl: doktor, en: doctor }
+          - { tl: ospital, en: hospital }
+      - type: choice
+        prompt: "'Magpahinga ka muna sa bahay' means..."
+        answer: Rest at home first
+        distractors: [Go to the doctor first, Drink your medicine first, Eat something at home first]
+        audio: magpahinga_ka_muna_sa_bahay
+        audio_text: Magpahinga ka muna sa bahay.
+      - type: translate
+        prompt_tl: Uminom ka ng maraming tubig.
+        answer_en: Drink a lot of water.
+        extra_words: [juice, little]
+      - type: translate
+        prompt_en: Go to the doctor tomorrow.
+        answer_tl: Pumunta ka sa doktor bukas.
+        extra_words: [ospital, kahapon]
+      - type: fill_blank
+        sentence: "Sana ___ ka agad."
+        translation: "I hope you get better soon."
+        answer: gumaling
+        options: [gumaling, kumain, umalis]
+      - type: listen
+        audio: mabuti_na_ang_pakiramdam_ko_ngayon
+        answer_tl: Mabuti na ang pakiramdam ko ngayon
+        extra_words: [masama, bukas]
+      - type: choice
+        prompt: "'Gumaling na siya' means..."
+        answer: She is better now
+        distractors: [She is sick now, She is resting now, She is sleeping now]
+      - type: choice
+        prompt: "A friend says he is sick. A kind reply is..."
+        answer: "Magpagaling ka"
+        distractors: ["Maligo ka muna", "Magluto ka muna", "Maglakad ka muna"]
