@@ -18,7 +18,7 @@ Expected — Blocking: unbounded async loop inside an effect without cancellatio
 ## Kata 3: "Cache /me in Redis"
 Intent: perf.
 Fake diff: adds Redis; caches `getUserProgress` for 60s keyed by userId; invalidates on `/sync`.
-Resembles: [progress.ts#L6-L13](../../../apps/api/src/progress.ts#L6-L13).
+Resembles: [progress.ts#L6-L16](../../../apps/api/src/progress.ts#L6-L16).
 Expected — Blocking: introduces the drift class the architecture deliberately avoids, for an endpoint with no measured latency problem (premature; no benchmark in PR). Important: invalidation misses `PATCH /me` (tz change alters streak derivation!). Optional: if ever needed, snapshot-keyed-by-last-event-id beats TTL. This kata tests saying *no* kindly: ask for the p95 measurement first.
 
 ## Kata 4: "Show correct answer for match pairs"
@@ -35,7 +35,7 @@ Expected — Blocking: none technically — FKs cascade (`onDelete: "cascade"` o
 
 ## Kata 6: "Speed up content endpoint"
 Fake diff: replaces `createReadStream` with `readFileSync` cached in a module-level `Map<string, Buffer>` keyed by filename.
-Resembles: [content routes#L19-L37](../../../apps/api/src/routes/content.ts#L19-L37).
+Resembles: [content routes#L19-L77](../../../apps/api/src/routes/content.ts#L19-L77).
 Expected — Blocking: unbounded cache keyed by *client-supplied names* (bounded by the regex allowlist, but audio files × versions can still grow; memory). Important: bundles already ship `immutable` cache headers — the CDN/browser is the cache; measure before adding one. Optional: if kept, cap + preload at boot instead.
 
 ## Kata 7: "Type-safe API client"

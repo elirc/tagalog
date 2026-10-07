@@ -51,7 +51,7 @@ export async function testApp() {
 }
 ```
 
-Key facts making this cheap: `buildApp` already accepts a URL ([app.ts#L16-L19](../../../apps/api/src/app.ts#L16-L19)); Fastify ships `app.inject()`; a test DB is one more database in the existing docker Postgres. Isolation strategy: truncate tables between tests (3 tables, trivial) — simpler than transactions here.
+Key facts making this cheap: `buildApp` already accepts a URL ([app.ts#L18-L26](../../../apps/api/src/app.ts#L18-L26)); Fastify ships `app.inject()`; a test DB is one more database in the existing docker Postgres. Isolation strategy: truncate tables between tests (3 tables, trivial) — simpler than transactions here.
 
 ## Recipe 5: Happy path + validation failure (register)
 
@@ -69,7 +69,7 @@ it("rejects short passwords", async () => { /* expect 400, assert error mentions
 
 ## Recipe 6: Permission failure — the missing-auth test
 
-Every protected route must 401 without a token. One table-driven test over `["/sync","/me"]` hitting [requireAuth](../../../apps/api/src/auth.ts#L36-L50). Cheap, catches "forgot the preHandler on a new route" forever — the class of bug that ships silently otherwise. (This repo's version of a cross-tenant test: single-owner scoping means the check is "no token, no data.")
+Every protected route must 401 without a token. One table-driven test over `["/sync","/me"]` hitting [requireAuth](../../../apps/api/src/auth.ts#L36-L46). Cheap, catches "forgot the preHandler on a new route" forever — the class of bug that ships silently otherwise. (This repo's version of a cross-tenant test: single-owner scoping means the check is "no token, no data.")
 
 ## Recipe 7: Idempotency golden test (the most valuable test this repo doesn't have)
 
@@ -84,7 +84,7 @@ it("replayed sync batches change nothing", async () => {
 });
 ```
 
-This pins the composite-PK + `onConflictDoNothing` behavior ([sync.ts#L60](../../../apps/api/src/routes/sync.ts#L60), [schema.ts#L57](../../../packages/db/src/schema.ts#L57)) — the system's central promise, currently guarded by nothing but a curl transcript.
+This pins the composite-PK + `onConflictDoNothing` behavior ([sync.ts#L117](../../../apps/api/src/routes/sync.ts#L117), [schema.ts#L57](../../../packages/db/src/schema.ts#L57)) — the system's central promise, currently guarded by nothing but a curl transcript.
 
 ## Recipe 8: Web store test without a browser
 

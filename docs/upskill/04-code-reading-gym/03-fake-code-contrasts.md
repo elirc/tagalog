@@ -28,7 +28,7 @@ app.post("/sync", async (req) => {
   await db.insert(progressEvents).values(events.map(e => ({ ...e, userId })));
 });
 ```
-Better = the real code: `userId: req.userId` from the verified token, id never read from the body ([sync.ts#L52](../../../apps/api/src/routes/sync.ts#L52)). Rule: identity comes from credentials, never from payloads.
+Better = the real code: `userId: req.userId` from the verified token, id never read from the body ([sync.ts#L110](../../../apps/api/src/routes/sync.ts#L110)). Rule: identity comes from credentials, never from payloads.
 
 ## 3. N+1 derive
 
@@ -39,7 +39,7 @@ for (const lesson of lessons) {
   const done = await db.query("SELECT 1 FROM progress_events WHERE user_id=$1 AND payload->>'lessonId'=$2", [uid, lesson.id]);
 }
 ```
-Better = real: fetch the user's events once, reduce in memory ([progress.ts#L6-L13](../../../apps/api/src/progress.ts#L6-L13)). N+1 isn't only an ORM disease — any per-item await against I/O counts.
+Better = real: fetch the user's events once, reduce in memory ([progress.ts#L6-L16](../../../apps/api/src/progress.ts#L6-L16)). N+1 isn't only an ORM disease — any per-item await against I/O counts.
 
 ## 4. Timer-driven regeneration
 
@@ -60,7 +60,7 @@ Better = real: derive from `{hearts, updatedAt}` at read time ([hearts.ts#L18-L2
 await insertEvent(ev);
 await redis.incrby(`xp:${userId}`, ev.xp);   // crash between = drift forever
 ```
-Better = real: no cached total exists; totals derive from the log ([events.ts#L49-L86](../../../packages/core/src/events.ts#L49-L86)). If you must cache: key it to `lastEventId` so staleness is detectable and rebuild is safe.
+Better = real: no cached total exists; totals derive from the log ([events.ts#L71-L149](../../../packages/core/src/events.ts#L71-L149)). If you must cache: key it to `lastEventId` so staleness is detectable and rebuild is safe.
 
 ## 6. Side effect in an unreliable place
 
@@ -99,7 +99,7 @@ Better = real: plain-data discriminated union + one `grade()` switching exhausti
 // BAD: "rename for clarity" on a stored event
 type ProgressEvent = { kind: "lesson_completed"; points: number /* was xp */ }
 ```
-Why it burns *here specifically*: old events with `xp` live in Postgres jsonb, web localStorage, and mobile SQLite forever; old app versions keep emitting them. The reducer would silently read `undefined`. Better: additive field + reducer reads both + eventual backfill. Real anchor for the stakes: [events.ts#L13-L31](../../../packages/core/src/events.ts#L13-L31) is consumed in three storage systems.
+Why it burns *here specifically*: old events with `xp` live in Postgres jsonb, web localStorage, and mobile SQLite forever; old app versions keep emitting them. The reducer would silently read `undefined`. Better: additive field + reducer reads both + eventual backfill. Real anchor for the stakes: [events.ts#L13-L38](../../../packages/core/src/events.ts#L13-L38) is consumed in three storage systems.
 
 ---
 

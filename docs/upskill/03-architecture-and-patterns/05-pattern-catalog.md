@@ -7,7 +7,7 @@
 ## Pattern 1: Event Sourcing (lite)
 Problem it solves: syncing mutable state across offline devices without conflict resolution hell.
 General shape: store immutable facts; derive state by folding; never update in place.
-Real example: [events.ts#L13-L86](../../../packages/core/src/events.ts#L13-L86); storage at [db schema.ts#L41-L59](../../../packages/db/src/schema.ts#L41-L59).
+Real example: [events.ts#L13-L149](../../../packages/core/src/events.ts#L13-L149); storage at [db schema.ts#L41-L59](../../../packages/db/src/schema.ts#L41-L59).
 Second example: migrations directory is append-only for the same reason ([packages/db/migrations](../../../packages/db/migrations)).
 Why this implementation works: one reducer shared by server and clients — semantic convergence by construction.
 Failure modes: unbounded growth (no snapshots yet); event schema becomes eternal contract; reducers must stay order-independent.
@@ -18,7 +18,7 @@ Drill: write the `UserProgress` you'd get from: lose 2 hearts, complete lesson (
 ## Pattern 2: Idempotency Key
 Problem it solves: retries and replays must not double-apply.
 General shape: caller generates a unique operation id; receiver upserts/ignores on conflict.
-Real example: client UUID + composite PK + [`onConflictDoNothing`](../../../apps/api/src/routes/sync.ts#L60); key uniqueness scoped per user ([schema.ts#L57](../../../packages/db/src/schema.ts#L57)).
+Real example: client UUID + composite PK + [`onConflictDoNothing`](../../../apps/api/src/routes/sync.ts#L117); key uniqueness scoped per user ([schema.ts#L57](../../../packages/db/src/schema.ts#L57)).
 Second example: `INSERT OR IGNORE` in the mobile outbox ([storage.ts#L45-L50](../../../apps/mobile/src/lib/storage.ts#L45-L50)) — same idea, device-local.
 Why it works: the *database* enforces it; app code can't forget.
 Failure modes: key generated per-attempt instead of per-operation (breaks the whole point); global instead of per-tenant keys (cross-user denial).
@@ -29,7 +29,7 @@ Drill: find the bug — an API that generates the idempotency key *server-side* 
 ## Pattern 3: Derive, Don't Store
 Problem it solves: cached aggregates (xp totals, streaks) drifting from their source.
 General shape: keep the source of truth minimal; compute views on read.
-Real example: `/me` derives everything per request ([progress.ts#L6-L13](../../../apps/api/src/progress.ts#L6-L13)); no `user_state` table exists.
+Real example: `/me` derives everything per request ([progress.ts#L6-L16](../../../apps/api/src/progress.ts#L6-L16)); no `user_state` table exists.
 Second example: hearts computed from `{hearts, updatedAt}` + now ([hearts.ts#L18-L27](../../../packages/core/src/hearts.ts#L18-L27)) — no scheduled ticks.
 Why it works: derivation is pure and cheap at this scale; staleness is impossible.
 Failure modes: O(history) reads at scale; hot-path recomputation. Escalation: materialize a snapshot **keyed to last event id** so it's verifiably rebuildable.
@@ -40,7 +40,7 @@ Drill: estimate events/user/year for a daily learner (~15/day ≈ 5.5k/year). At
 ## Pattern 4: Pure Core, Imperative Shell
 Problem it solves: business rules tangled with I/O are untestable and unportable.
 General shape: rules as pure functions in a dependency-free package; apps adapt I/O to/from it.
-Real example: all of [packages/core](../../../packages/core/src) (note `now` as parameter, [events.ts#L49-L54](../../../packages/core/src/events.ts#L49-L54)); three shells consume it.
+Real example: all of [packages/core](../../../packages/core/src) (note `now` as parameter, [events.ts#L71-L80](../../../packages/core/src/events.ts#L71-L80)); three shells consume it.
 Second example: content compiler is a pure transform between two file reads ([compile.ts#L108-L166](../../../packages/content/src/compile.ts#L108-L166)).
 Failure modes: the shell grows logic anyway (watch clients' store files — policy is creeping there); core sprouts a sneaky host dependency.
 Use when: logic used by >1 surface or needing dense tests. Avoid when: one-off glue.
@@ -59,7 +59,7 @@ Drill: enumerate crash points and outcomes (done in [Flow 5](../01-codebase-cart
 ## Pattern 6: Baseline + Delta Overlay
 Problem it solves: client can't hold the full event history but must show correct state including unsynced work.
 General shape: server returns authoritative snapshot; client folds only local deltas on top.
-Real example: `reduceEvents(outbox, tz, now, baseline)` — the `initial` param ([events.ts#L49-L56](../../../packages/core/src/events.ts#L49-L56)); adopted after each sync ([web #L91-L96](../../../apps/web/src/lib/progress.tsx#L91-L96)).
+Real example: `reduceEvents(outbox, tz, now, baseline)` — the `initial` param ([events.ts#L71-L80](../../../packages/core/src/events.ts#L71-L80)); adopted after each sync ([web #L91-L96](../../../apps/web/src/lib/progress.tsx#L91-L96)).
 Second example: [mobile progress.tsx#L52-L55](../../../apps/mobile/src/lib/progress.tsx#L52-L55).
 Why it works: snapshot+delta = same result as full fold, proven by the baseline test ([events.test.ts#L49-L62](../../../packages/core/src/events.test.ts#L49-L62)).
 Failure modes: overlaying deltas already contained in the baseline (double count) — prevented by clearing outbox exactly when baseline is adopted, atomically-ish. Spot that coupling; it's subtle and untested on the failure path.
@@ -69,7 +69,7 @@ Drill: describe the bug if the outbox clear at [web #L94-L95](../../../apps/web/
 ## Pattern 7: Discriminated Union Contract
 Problem: many message/exercise kinds flowing through one channel, each with different fields.
 Shape: `{ type: "a", ... } | { type: "b", ... }` + exhaustive switch.
-Real: exercises ([types.ts#L108-L114](../../../packages/core/src/types.ts#L108-L114)); events ([events.ts#L13-L31](../../../packages/core/src/events.ts#L13-L31)); mirrored in zod `discriminatedUnion` ([sync.ts#L8](../../../apps/api/src/routes/sync.ts#L8), [content schema.ts](../../../packages/content/src/schema.ts)).
+Real: exercises ([types.ts#L108-L114](../../../packages/core/src/types.ts#L108-L114)); events ([events.ts#L13-L38](../../../packages/core/src/events.ts#L13-L38)); mirrored in zod `discriminatedUnion` ([sync.ts#L35](../../../apps/api/src/routes/sync.ts#L35), [content schema.ts](../../../packages/content/src/schema.ts)).
 Failure modes: forgetting the runtime mirror (types erase!); non-exhaustive default cases that swallow new variants silently.
 Interview angle: "model a webhook payload with several event types."
 Drill: from [fake-code contrasts #8](../04-code-reading-gym/03-fake-code-contrasts.md), refactor the class-hierarchy version into a union.
@@ -86,7 +86,7 @@ Drill: add a compiler lint (on paper): every `listen` exercise's `answer_tl` wor
 ## Pattern 9: Immutable Versioned Artifacts
 Problem: caches and clients you can't force-refresh.
 Shape: content-addressed/versioned names; `cache-control: immutable`; updates are new names.
-Real: `course_en_tl_v1.json` + [immutable headers](../../../apps/api/src/routes/content.ts#L26-L27); mobile version comparison ([mobile content.ts#L21-L27](../../../apps/mobile/src/lib/content.ts#L21-L27)).
+Real: `course_en_tl_v1.json` + [immutable headers](../../../apps/api/src/routes/content.ts#L33); mobile version comparison ([mobile content.ts#L21-L27](../../../apps/mobile/src/lib/content.ts#L21-L27)).
 Failure modes: mutating a published version (cache poisoning-by-yourself); forgetting to bump ([course.yaml](../../../packages/content/course/en-tl/course.yaml) version is manual).
 Interview angle: CDN/cache-busting questions; also app-store constraint stories.
 Drill: what exactly breaks if you edit `course_en_tl_v1.json` in place after clients cached it? Walk both web and mobile.
@@ -94,7 +94,7 @@ Drill: what exactly breaks if you edit `course_en_tl_v1.json` in place after cli
 ## Pattern 10: Token Pair with Rotation
 Problem: long sessions without long-lived bearer secrets.
 Shape: short access JWT + long random refresh token, hashed at rest, single-use.
-Real: [auth.ts#L13-L33](../../../apps/api/src/auth.ts#L13-L33), rotation at [routes/auth.ts#L45-L58](../../../apps/api/src/routes/auth.ts#L45-L58).
+Real: [auth.ts#L13-L33](../../../apps/api/src/auth.ts#L13-L33), rotation at [routes/auth.ts#L48-L61](../../../apps/api/src/routes/auth.ts#L48-L61).
 Failure modes: no reuse-detection (a stolen-then-used token isn't flagged when victim's copy fails); tokens in XSS-readable storage (web).
 Interview angle: "JWT session design" — always mention rotation + hashed storage.
 Drill: write the SQL you'd run to force-logout one user everywhere. (`DELETE FROM refresh_tokens WHERE user_id = $1` — and note access tokens survive ≤15min.)

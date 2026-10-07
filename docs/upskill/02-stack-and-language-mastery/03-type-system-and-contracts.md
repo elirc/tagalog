@@ -10,13 +10,13 @@ The `Exercise` union ([types.ts#L108-L114](../../../packages/core/src/types.ts#L
 - [LessonPlayer.tsx#L123-L136](../../../apps/web/src/components/LessonPlayer.tsx#L123-L136) — the same narrowing picks a component per variant.
 - Exhaustiveness: if you add a `"speaking"` exercise type, every switch missing a case fails to compile (in `grade` via the return-type check). This is the *point* of unions over class hierarchies for data: adding a variant produces a to-do list from the compiler.
 
-The event union works the same way ([events.ts#L13-L31](../../../packages/core/src/events.ts#L13-L31)), and the reducer's `switch` ([L64-L77](../../../packages/core/src/events.ts#L64-L77)) is the exhaustive consumer.
+The event union works the same way ([events.ts#L13-L38](../../../packages/core/src/events.ts#L13-L38)), and the reducer's `switch` ([L64-L77](../../../packages/core/src/events.ts#L64-L77)) is the exhaustive consumer.
 
 ## Runtime validation at every boundary — map it
 
 | Boundary | Validator | Anchor |
 | --- | --- | --- |
-| HTTP request bodies | zod per route | [sync.ts#L8-L33](../../../apps/api/src/routes/sync.ts#L8-L33), [auth routes#L7-L12](../../../apps/api/src/routes/auth.ts#L7-L12) |
+| HTTP request bodies | zod per route | [sync.ts#L35-L66](../../../apps/api/src/routes/sync.ts#L35-L66), [auth routes#L7-L12](../../../apps/api/src/routes/auth.ts#L7-L12) |
 | Authored YAML | zod strict schemas | [content schema.ts](../../../packages/content/src/schema.ts) — `.strict()` rejects typo'd keys |
 | localStorage | `try { JSON.parse }` + trust | [web progress.tsx#L23-L31](../../../apps/web/src/lib/progress.tsx#L23-L31) — parsed but **not schema-validated**; a hand-edited outbox entry reaches the reducer typed as `ProgressEvent` while being garbage. Possible risk: client-side only, self-inflicted — but worth knowing it's a hole. |
 | SQLite payloads (mobile) | same pattern | [storage.ts#L55-L59](../../../apps/mobile/src/lib/storage.ts#L55-L59) |
@@ -26,7 +26,7 @@ The important point in the last row is that `request<T>(...): Promise<T>` looks 
 
 ## Type/validator duplication — a real drift risk here
 
-`ProgressEvent` is defined twice: as TS types in core ([events.ts#L13-L31](../../../packages/core/src/events.ts#L13-L31)) and as zod schemas in the API ([sync.ts#L8-L32](../../../apps/api/src/routes/sync.ts#L8-L32)). They agree today by discipline only. Alternatives: define zod in core and `z.infer` the types (single source), or codegen. Ticket material — and a great "what would you improve" interview answer because the fix is concrete and cheap.
+`ProgressEvent` is defined twice: as TS types in core ([events.ts#L13-L38](../../../packages/core/src/events.ts#L13-L38)) and as zod schemas in the API ([sync.ts#L35-L64](../../../apps/api/src/routes/sync.ts#L35-L64)). They agree today by discipline only. Alternatives: define zod in core and `z.infer` the types (single source), or codegen. Ticket material — and a great "what would you improve" interview answer because the fix is concrete and cheap.
 
 ## Idioms used here worth owning
 

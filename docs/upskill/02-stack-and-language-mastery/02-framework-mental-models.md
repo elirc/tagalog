@@ -27,7 +27,7 @@ The web app uses Next minimally: file-system routes (`app/page.tsx`, `app/lesson
 
 ## Fastify mental model
 
-Plugins + decorators + hooks. This repo: one `buildApp()` factory ([app.ts#L16-L28](../../../apps/api/src/app.ts#L16-L28)) that registers CORS, decorates `app.db` (dependency injection Fastify-style — handlers reach `app.db`, tests could inject another), and mounts route groups as plain functions. Auth is a **preHandler hook** per route ([sync.ts#L41](../../../apps/api/src/routes/sync.ts#L41)) rather than global middleware — explicit allowlisting of protected routes; the opposite default (protect-all, opt out) is safer at scale. Worth saying in interviews.
+Plugins + decorators + hooks. This repo: one `buildApp()` factory ([app.ts#L18-L48](../../../apps/api/src/app.ts#L18-L48)) that registers CORS, decorates `app.db` (dependency injection Fastify-style — handlers reach `app.db`, tests could inject another), and mounts route groups as plain functions. Auth is a **preHandler hook** per route ([sync.ts#L80](../../../apps/api/src/routes/sync.ts#L80)) rather than global middleware — explicit allowlisting of protected routes; the opposite default (protect-all, opt out) is safer at scale. Worth saying in interviews.
 
 ## Drills
 

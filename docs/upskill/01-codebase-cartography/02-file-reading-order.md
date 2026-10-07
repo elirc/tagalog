@@ -13,26 +13,26 @@
 | 5 | [packages/core/src/session.ts](../../../packages/core/src/session.ts#L25-L84) | queue of indices; wrong answers re-queued at the back | — |
 | 6 | [packages/core/src/hearts.ts](../../../packages/core/src/hearts.ts#L13-L49) | time-based regen with no timers; `updatedAt` bookkeeping | — |
 | 7 | [packages/core/src/streak.ts](../../../packages/core/src/streak.ts#L14-L47) | day-key strings via `Intl`; why not `Date.getDate()` | — |
-| 8 | [packages/core/src/events.ts](../../../packages/core/src/events.ts#L13-L86) | event union; reducer; the `initial` baseline param | — |
+| 8 | [packages/core/src/events.ts](../../../packages/core/src/events.ts#L13-L149) | event union; reducer; the `initial` baseline param | — |
 | 9 | [packages/core/src/session.test.ts](../../../packages/core/src/session.test.ts) | how pure logic is tested without React | — |
 | 10 | [apps/web/src/lib/content.ts](../../../apps/web/src/lib/content.ts#L2-L33) | build-time bundle import; unlock rule | — |
 | 11 | [apps/web/src/lib/progress.tsx](../../../apps/web/src/lib/progress.tsx#L21-L161) | outbox/baseline/auth keys; the 3 `useEffect`s | render details |
 | 12 | [apps/web/src/components/LessonPlayer.tsx](../../../apps/web/src/components/LessonPlayer.tsx#L33-L172) | phase state; `completionSent` ref; practice rules | CSS classes |
 | 13 | [apps/web/src/app/page.tsx](../../../apps/web/src/app/page.tsx#L13-L40) | `nextFound` unlock walk | markup |
-| 14 | [packages/content/course/en-tl/units/01-greetings.yaml](../../../packages/content/course/en-tl/units/01-greetings.yaml) | authoring format vs runtime format | Tagalog itself (unless curious) |
+| 14 | [packages/content/course/en-tl/units/001-greetings.yaml](../../../packages/content/course/en-tl/units/001-greetings.yaml) | authoring format vs runtime format | Tagalog itself (unless curious) |
 
 ## Mid path (modify safely)
 
 | # | File | Look for |
 | --- | --- | --- |
 | 15 | [packages/db/src/schema.ts](../../../packages/db/src/schema.ts#L14-L59) | composite PK `(userId, id)` on events — the idempotency key |
-| 16 | [apps/api/src/app.ts](../../../apps/api/src/app.ts#L16-L28) | how routes/db are wired; `origin: true` CORS |
-| 17 | [apps/api/src/auth.ts](../../../apps/api/src/auth.ts#L9-L50) | JWT vs hashed refresh token split; `requireAuth` preHandler |
-| 18 | [apps/api/src/routes/auth.ts](../../../apps/api/src/routes/auth.ts#L14-L74) | rotation (delete-then-issue); email lowercasing |
-| 19 | [apps/api/src/routes/sync.ts](../../../apps/api/src/routes/sync.ts#L8-L67) | zod event schema duplicated from core types; clamp; `onConflictDoNothing` |
-| 20 | [apps/api/src/progress.ts](../../../apps/api/src/progress.ts#L6-L13) | server reuses the client's reducer — the payoff of shared core |
+| 16 | [apps/api/src/app.ts](../../../apps/api/src/app.ts#L18-L48) | how routes/db are wired; env-driven CORS, rate limiting, `/health` vs `/ready`, routes in a child context |
+| 17 | [apps/api/src/auth.ts](../../../apps/api/src/auth.ts#L9-L46) | JWT vs hashed refresh token split; `requireAuth` preHandler |
+| 18 | [apps/api/src/routes/auth.ts](../../../apps/api/src/routes/auth.ts#L17-L77) | rotation (delete-then-issue); email lowercasing |
+| 19 | [apps/api/src/routes/sync.ts](../../../apps/api/src/routes/sync.ts#L35-L123) | zod event schema duplicated from core types; clamp; `onConflictDoNothing` |
+| 20 | [apps/api/src/progress.ts](../../../apps/api/src/progress.ts#L6-L16) | server reuses the client's reducer — the payoff of shared core |
 | 21 | [packages/content/src/compile.ts](../../../packages/content/src/compile.ts#L31-L166) | deterministic shuffle; auto word banks; audio manifest |
-| 22 | [apps/api/src/routes/content.ts](../../../apps/api/src/routes/content.ts#L11-L38) | filename allowlist regexes; immutable cache headers |
+| 22 | [apps/api/src/routes/content.ts](../../../apps/api/src/routes/content.ts#L19-L77) | filename allowlist regexes; immutable cache headers |
 
 ## Senior path (critique & design)
 

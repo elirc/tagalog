@@ -33,7 +33,7 @@ That last row matters: today *nothing* runs tests automatically. First infrastru
 ## Why core tests are this fast and stable — steal these properties
 
 1. **No mocks anywhere.** Verified: `rg "vi\.(mock|fn|spyOn)" packages/core` → no hits. Achieved by design (pure functions), not testing skill. When you need lots of mocks, that's the code telling you where the boundary should have been.
-2. **Time is a parameter.** `reduceEvents(events, tz, now)` ([events.ts#L49-L54](../../../packages/core/src/events.ts#L49-L54)); tests pin `now` to constants ([events.test.ts#L5-L6](../../../packages/core/src/events.test.ts#L5-L6)). No fake timers, no flake. Same trick for randomness: the content shuffle is seeded ([compile.ts#L31-L47](../../../packages/content/src/compile.ts#L31-L47)) — deterministic outputs, snapshot-diffable.
+2. **Time is a parameter.** `reduceEvents(events, tz, now)` ([events.ts#L71-L80](../../../packages/core/src/events.ts#L71-L80)); tests pin `now` to constants ([events.test.ts#L5-L6](../../../packages/core/src/events.test.ts#L5-L6)). No fake timers, no flake. Same trick for randomness: the content shuffle is seeded ([compile.ts#L31-L47](../../../packages/content/src/compile.ts#L31-L47)) — deterministic outputs, snapshot-diffable.
 3. **Tests state invariants, not implementations.** [hearts.test.ts#L38-L41](../../../packages/core/src/hearts.test.ts#L38-L41) asserts "no regeneration when time goes backwards" — a property that survives refactors. Compare with brittle style: asserting internal `updatedAt` arithmetic on every step.
 4. **Fixtures are builders, minimal:** lesson literals inline in [session.test.ts#L7-L15](../../../packages/core/src/session.test.ts#L7-L15) — small enough to read, no shared mega-fixture coupling tests together.
 

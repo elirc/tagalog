@@ -7,9 +7,11 @@ Every page teaches two things at once:
 1. **This codebase** — where things live, how its real flows work, with exact file/line anchors.
 2. **Transferable skill** — why the pattern exists, its alternatives and failure modes, and how to talk about it in an interview.
 
+> **Written against the 2026-07-09 baseline; re-checked 2026-10-07.** The codebase has moved on since: a 5,344-unit course, a chunked content tree (PERF-01), rate limiting, `/ready`, per-event `/sync`, XP clamping and CI. Several "find the weakness" exercises are therefore now "read the shipped fix and write the missing test" exercises. Start with [09-reference/risk-register.md](09-reference/risk-register.md) (status per risk) and the re-check section of [09-reference/verification-log.md](09-reference/verification-log.md) (what was re-mapped and what wasn't).
+
 ## What this repo is (the 6-sentence version)
 
-Aral is a Duolingo-style app teaching Tagalog to English speakers: a **pnpm + Turborepo monorepo** with a pure-TypeScript game engine ([packages/core](../../packages/core)), a YAML→JSON content compiler ([packages/content](../../packages/content)), a Postgres schema ([packages/db](../../packages/db)), a Fastify REST API ([apps/api](../../apps/api)), a Next.js web client ([apps/web](../../apps/web)), and an Expo mobile client ([apps/mobile](../../apps/mobile)). Its defining design decision is that **all user progress is an append-only event log**. Clients, including logged-out guests, record events locally, derive XP, streaks, and hearts by folding the log with [`reduceEvents`](../../packages/core/src/events.ts#L49), and sync batches to a single idempotent `POST /sync` endpoint. The server derives the same state with the same shared function. The tradeoffs of that decision are the organizing theme of this curriculum.
+Aral is a Duolingo-style app teaching Tagalog to English speakers: a **pnpm + Turborepo monorepo** with a pure-TypeScript game engine ([packages/core](../../packages/core)), a YAML→JSON content compiler ([packages/content](../../packages/content)), a Postgres schema ([packages/db](../../packages/db)), a Fastify REST API ([apps/api](../../apps/api)), a Next.js web client ([apps/web](../../apps/web)), and an Expo mobile client ([apps/mobile](../../apps/mobile)). Its defining design decision is that **all user progress is an append-only event log**. Clients, including logged-out guests, record events locally, derive XP, streaks, and hearts by folding the log with [`reduceEvents`](../../packages/core/src/events.ts#L71), and sync batches to a single idempotent `POST /sync` endpoint. The server derives the same state with the same shared function. The tradeoffs of that decision are the organizing theme of this curriculum.
 
 ## Learning tracks
 
@@ -35,7 +37,7 @@ Aral is a Duolingo-style app teaching Tagalog to English speakers: a **pnpm + Tu
 
 ## Conventions
 
-- **Anchors:** Links such as [`events.ts`](../../packages/core/src/events.ts#L49) point at real code. Line numbers were verified against the working tree on 2026-07-09 (see [verification log](09-reference/verification-log.md)). If the repo has moved on, trust the symbol name over the line number.
+- **Anchors:** Links such as [`events.ts`](../../packages/core/src/events.ts#L71) point at real code. Line numbers were verified against the working tree on 2026-07-09 (see [verification log](09-reference/verification-log.md)). If the repo has moved on, trust the symbol name over the line number.
 - **Fake code** is always labeled `// Illustrative fake code: not from this repo.` Everything unlabeled is real.
 - **Drills** end with self-grading criteria (Basic / Solid / Strong). Grade yourself honestly; the gap between Solid and Strong is exactly the junior→mid gap.
 - **"Investigate" / "possible risk"** labels mean the author suspects but did not prove an issue. Confirmed behavior is stated plainly.

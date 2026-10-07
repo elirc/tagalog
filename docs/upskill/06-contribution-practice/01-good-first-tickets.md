@@ -7,7 +7,8 @@
 ## Ticket 1: CI workflow for tests + typecheck + content build
 Difficulty: Easy — 2h. Skills: CI, monorepo scripts.
 Story: As a maintainer, I want every push checked so regressions can't land silently.
-Why good: the repo has tests but **no CI at all**, so this adds high value without changing product behavior.
+**Status: shipped since this ticket was written.** Read [.github/workflows/ci.yml](../../../.github/workflows/ci.yml) as the reference solution, and note its content-build cache keyed on course sources (L27-L35). The remaining gap is that no API tests exist for it to run (risk-register R16).
+Why good: the repo had tests but **no CI at all**, so this added high value without changing product behavior.
 Acceptance: - [ ] GitHub Actions workflow runs `pnpm install`, `pnpm content:build`, `pnpm -r typecheck`, `pnpm test` on push/PR - [ ] fails on any red step.
 Read first: [package.json scripts](../../../package.json), [verification log](../09-reference/verification-log.md) for the verified command list.
 Files touched: `.github/workflows/ci.yml` (new only).
@@ -27,7 +28,8 @@ Interview story: "closing an unbounded-latency hole at a single boundary."
 ## Ticket 3: Deep health check
 Difficulty: Easy — 1h. Skills: operational thinking.
 Story: As an operator, `/health` should fail when Postgres is unreachable.
-Why good: current check lies ([app.ts#L21](../../../apps/api/src/app.ts#L21)); fix is a `SELECT 1`.
+**Status: shipped** as a separate `/ready` route ([app.ts#L29-L37](../../../apps/api/src/app.ts#L29-L37)); `/health` stays a liveness ping. **Check:** argue why splitting the two is better than making `/health` deep, then write the `app.inject` test for both.
+Why good: the old check lied; the fix is a `SELECT 1`.
 Acceptance: - [ ] `/health` 200 with db up, 503 with db down (test by stopping docker) - [ ] response stays fast (<50ms) via short query timeout.
 Follows pattern: existing route style in [app.ts](../../../apps/api/src/app.ts).
 Rejection risk: making it *too* deep (checking content files, etc.) — health checks must stay cheap; discuss shallow-vs-deep in the PR ([observability notes](../05-quality-engineering/06-observability-and-operations.md)).
@@ -61,7 +63,8 @@ Interview story: "irreversible operations need stronger auth than the session."
 ## Ticket 7: Per-event rejection in /sync instead of whole-batch 400
 Difficulty: Medium — 3h. Skills: API semantics, poison messages.
 Story: As a mobile user with one corrupted event, my other progress should still sync.
-Read first: [sync.ts#L42-L44](../../../apps/api/src/routes/sync.ts#L42-L44) (batch-rejecting zod), scenario 2 in [debugging](../05-quality-engineering/03-systematic-debugging.md).
+**Status: shipped.** `/sync` now parses events one by one and returns invalid ids in `rejected` ([sync.ts#L68-L103](../../../apps/api/src/routes/sync.ts#L68-L103)); the shipped contract is `rejected: string[]` (ids), not `{index, reason}`. **Check:** find the one input the shipped version drops without reporting it (L100-L101), and decide whether that matters.
+Read first: scenario 2 in [debugging](../05-quality-engineering/03-systematic-debugging.md).
 Acceptance: - [ ] valid events accepted, invalid listed in response `rejected: [{index, reason}]` - [ ] client quarantines rejects (web minimal: drop with warn).
 What could go wrong: silently dropping user data — the response contract must make rejects visible; document it.
 Interview story: "poison-message handling in a sync pipeline."
@@ -76,7 +79,8 @@ Interview story: "moved a runtime failure to a build failure."
 ## Ticket 9: Rate limiting on auth routes
 Difficulty: Medium — 3h. Skills: abuse prevention, Fastify plugins.
 Story: As an operator, login/register/refresh should resist brute force.
-Read first: [app.ts#L16-L28](../../../apps/api/src/app.ts#L16-L28); `@fastify/rate-limit` docs (follows existing `@fastify/cors` plugin pattern).
+**Status: shipped**: global limiter ([app.ts#L22-L25](../../../apps/api/src/app.ts#L22-L25)) plus a per-route 10/min config ([routes/auth.ts#L14-L15](../../../apps/api/src/routes/auth.ts#L14-L15)). The subtle part is [app.ts#L38-L46](../../../apps/api/src/app.ts#L38-L46): routes registered directly on the root would load before the plugin, and the per-route limits would never attach. **Check:** explain that encapsulation rule from the comment alone, then write the 429 test.
+Read first: [app.ts#L18-L48](../../../apps/api/src/app.ts#L18-L48); `@fastify/rate-limit` docs.
 Acceptance: - [ ] e.g. 10/min/IP on the three auth routes - [ ] 429 with retry-after - [ ] `/sync` unaffected.
 Rejection risk: global limiter breaking sync bursts; per-route config required.
 Interview story: "layered defense for credential endpoints."
@@ -91,19 +95,19 @@ Interview story: tiny, but perfect review-comment material — "found an implici
 ## Ticket 11: `tz` update on login
 Difficulty: Easy-Medium — 2h. Skills: cross-layer data flow.
 Story: As a traveling user, my streak day boundary should follow my current device tz.
-Read first: register sends tz ([AuthForm.tsx#L24-L26](../../../apps/web/src/components/AuthForm.tsx#L24-L26)) but login doesn't; server streaks derive from `users.tz` ([progress.ts#L6-L13](../../../apps/api/src/progress.ts#L6-L13), [me.ts PATCH](../../../apps/api/src/routes/me.ts#L19-L27)).
+Read first: register sends tz ([AuthForm.tsx#L24-L26](../../../apps/web/src/components/AuthForm.tsx#L24-L26)) but login doesn't; server streaks derive from `users.tz` ([progress.ts#L6-L16](../../../apps/api/src/progress.ts#L6-L16), [me.ts PATCH](../../../apps/api/src/routes/me.ts#L19-L27)).
 Acceptance: - [ ] after login, client PATCHes tz if different - [ ] debate captured in PR: should it be automatic? (see review [kata 8](../04-code-reading-gym/04-review-katas.md) for why this is subtle).
 Interview story: "timezone as *stored user data* vs device property."
 
 ## Ticket 12: Register returns 409 under race (TOCTOU fix)
 Difficulty: Medium — 2h. Skills: DB constraints as source of truth.
-Story: from [debugging scenario 3](../05-quality-engineering/03-systematic-debugging.md) — catch Postgres `23505`, return the same 409 as the pre-check path ([routes/auth.ts#L20-L23](../../../apps/api/src/routes/auth.ts#L20-L23)).
+Story: from [debugging scenario 3](../05-quality-engineering/03-systematic-debugging.md) — catch Postgres `23505`, return the same 409 as the pre-check path ([routes/auth.ts#L23-L26](../../../apps/api/src/routes/auth.ts#L23-L26)).
 Acceptance: - [ ] concurrent duplicate registers → one 201, one 409, zero 500s (repro script in PR).
 Interview story: "check-then-act races and constraint-backed fixes."
 
 ## Ticket 13: Chunk client pushes to respect the 500-event cap
 Difficulty: Easy-Medium — 2h. Skills: pagination-in-reverse.
-Read first: [sync.ts#L33](../../../apps/api/src/routes/sync.ts#L33) cap vs unchunked pushes ([web #L88-L96](../../../apps/web/src/lib/progress.tsx#L88-L96), [mobile #L62-L69](../../../apps/mobile/src/lib/progress.tsx#L62-L69)).
+**Status: shipped**: both clients send `slice(0, 500)` and flush leftovers on the next debounce ([web #L94-L96](../../../apps/web/src/lib/progress.tsx#L94-L96), [mobile #L63-L64](../../../apps/mobile/src/lib/progress.tsx#L63-L64)) against the server cap ([sync.ts#L66](../../../apps/api/src/routes/sync.ts#L66)). Note that the shipped version sends one batch per debounce, not "each ack'd before the next" in a loop.
 Acceptance: - [ ] outboxes >500 sync in batches, each ack'd before the next - [ ] partial failure keeps remaining events.
 Interview story: "found a latent limit mismatch between client and server before it hit."
 

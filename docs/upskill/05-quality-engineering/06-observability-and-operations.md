@@ -4,8 +4,8 @@
 
 ## What exists
 
-- **Structured request logs:** Fastify's pino, enabled at [app.ts#L17](../../../apps/api/src/app.ts#L17) — method, path, status, latency per request, JSON format. That's real observability for free; many CRUD apps ship with less.
-- **Health check:** [`GET /health`](../../../apps/api/src/app.ts#L21) — suitable for a load balancer/uptime ping.
+- **Structured request logs:** Fastify's pino, configured at [app.ts#L19](../../../apps/api/src/app.ts#L19), logs method, path, status and latency per request as JSON. **Caveat:** the level comes from `env.logLevel`, which defaults to `"warn"` outside development ([env.ts#L29-L30](../../../apps/api/src/env.ts#L29-L30)). Fastify logs requests at `info`, so a production deploy emits no per-request lines unless `LOG_LEVEL=info` is set. **Check:** decide whether that default is a cost/noise trade-off worth keeping, and what you would alert on if only warnings and errors reach the logs.
+- **Health checks:** [`GET /health`](../../../apps/api/src/app.ts#L28) is a liveness ping. [`GET /ready`](../../../apps/api/src/app.ts#L29-L37) runs `select 1` and returns 503 when Postgres is unreachable, so it is the readiness check to point a deploy platform at.
 - **Fail-fast config guard:** default JWT secret kills prod boot ([env.ts#L18-L20](../../../apps/api/src/env.ts#L18-L20)) — misconfiguration surfaces at deploy, not at incident.
 - **Client error surfacing:** auth forms show errors ([AuthForm.tsx#L28-L33](../../../apps/web/src/components/AuthForm.tsx#L28-L33)); Next.js provides a default error boundary.
 
@@ -18,7 +18,7 @@
 | Auth | brute-force wave / refresh loops | pino lines exist but nothing aggregates | log-based alert on 401-rate; add `userId` to log context after `requireAuth` |
 | Content serving | 404 storms after a bad deploy (missing bundle file) | pino 404 lines | alert on 404-rate for `/content/*`; deploy check: curl manifest post-deploy |
 | Audio | all clips failing | *designed* silence ([audio.ts#L8-L14](../../../apps/web/src/lib/audio.ts#L8-L14)) | a counter (even console.count in dev) — fail-silent features need a heartbeat somewhere |
-| DB | connection pool exhaustion | request errors in pino | health check that touches the DB (current `/health` doesn't — it returns ok with Postgres down; **verified by reading** [app.ts#L21](../../../apps/api/src/app.ts#L21). Classic gotcha: shallow health checks lie) |
+| DB | connection pool exhaustion | request errors in pino | health check that touches the DB. This was a gap when the curriculum was written; `/ready` now does it ([app.ts#L29-L37](../../../apps/api/src/app.ts#L29-L37)), while `/health` stays shallow on purpose (liveness vs readiness) |
 
 That `/health`-lies observation is interview-grade: shallow vs deep health checks, and why LBs want shallow (fast, no cascading failure) while deploy gates want deep.
 

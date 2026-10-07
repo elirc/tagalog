@@ -32,7 +32,7 @@
 | Domain/game logic | [packages/core/src](../../../packages/core/src) | [index.ts](../../../packages/core/src/index.ts) re-exports everything |
 | Content pipeline | [packages/content](../../../packages/content) | [compile.ts](../../../packages/content/src/compile.ts), YAML under `course/en-tl/` |
 | Persistence schema | [packages/db/src/schema.ts](../../../packages/db/src/schema.ts) | 3 tables + migrations dir |
-| HTTP API | [apps/api/src](../../../apps/api/src) | [app.ts](../../../apps/api/src/app.ts#L16-L28) wires routes |
+| HTTP API | [apps/api/src](../../../apps/api/src) | [app.ts](../../../apps/api/src/app.ts#L18-L48) wires routes |
 | Web UI | [apps/web/src](../../../apps/web/src) | `app/` routes, `lib/progress.tsx` store |
 | Mobile UI | [apps/mobile](../../../apps/mobile) | `app/` (expo-router), `src/lib/` |
 | Design tokens | [packages/ui/src/index.ts](../../../packages/ui/src/index.ts) | consumed by mobile styles; mirrored in web CSS |
@@ -41,13 +41,13 @@
 ## Public interfaces vs private internals
 
 **Public (a contract — changing it breaks someone else):**
-- REST surface: `POST /auth/register|login|refresh`, `GET /content/courses/:id/manifest`, `GET /content/bundles/:name`, `GET /content/audio/:file`, `POST /sync`, `GET|PATCH /me` — all registered in [app.ts#L21-L26](../../../apps/api/src/app.ts#L21-L26).
-- The `ProgressEvent` union ([events.ts#L13-L31](../../../packages/core/src/events.ts#L13-L31)) — serialized into client storage **and** the DB (`payload` jsonb). This is the least obvious and most dangerous contract in the repo: old events live forever, so every change must be backward-compatible.
+- REST surface: `POST /auth/register|login|refresh`, `GET /content/courses/:id/manifest`, `GET /content/bundles/:name`, `GET /content/audio/:file`, `POST /sync`, `GET|PATCH /me` — all registered in [app.ts#L41-L46](../../../apps/api/src/app.ts#L41-L46).
+- The `ProgressEvent` union ([events.ts#L13-L38](../../../packages/core/src/events.ts#L13-L38)) — serialized into client storage **and** the DB (`payload` jsonb). This is the least obvious and most dangerous contract in the repo: old events live forever, so every change must be backward-compatible.
 - The `CourseBundle` JSON shape ([types.ts#L8-L20](../../../packages/core/src/types.ts#L8-L20)) — downloaded by mobile, imported by web.
 
 **Private (safe to refactor):** component internals, route handler bodies, the compiler's internals (as long as output shape holds), CSS.
 
-Senior noticing: the repo has *three* persistence surfaces for the same events — Postgres `progress_events`, web localStorage, mobile SQLite — and one shared reducer keeping them semantically identical. The reducer ([reduceEvents](../../../packages/core/src/events.ts#L49-L86)) is therefore the highest-blast-radius function in the codebase: a bug there corrupts state everywhere at once. **Blast radius** = how much of the system a change can break; interviewers love candidates who rank code by it.
+Senior noticing: the repo has *three* persistence surfaces for the same events — Postgres `progress_events`, web localStorage, mobile SQLite — and one shared reducer keeping them semantically identical. The reducer ([reduceEvents](../../../packages/core/src/events.ts#L71-L149)) is therefore the highest-blast-radius function in the codebase: a bug there corrupts state everywhere at once. **Blast radius** = how much of the system a change can break; interviewers love candidates who rank code by it.
 
 ## Drill
 

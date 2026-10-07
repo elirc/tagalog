@@ -12,7 +12,7 @@ Interview story potential: "I introduced the first integration suite; the idempo
 
 ## M2: Single-source event schemas (zod in core)
 Difficulty: Medium — 1 day + M1 recommended first. Skills: contract ownership, type inference.
-Story: As a maintainer, event shape must be defined once. Today: TS in [events.ts#L13-L31](../../../packages/core/src/events.ts#L13-L31), zod duplicated in [sync.ts#L8-L32](../../../apps/api/src/routes/sync.ts#L8-L32).
+Story: As a maintainer, event shape must be defined once. Today: TS in [events.ts#L13-L38](../../../packages/core/src/events.ts#L13-L38), zod duplicated in [sync.ts#L35-L64](../../../apps/api/src/routes/sync.ts#L35-L64).
 Design note must cover: zod becomes a core dependency (bundle-size impact on clients — measure; zod is ~13kb gzip — acceptable? state it), types via `z.infer`, API imports schemas.
 Risk: subtle validation drift during swap. Rollback: revert; no data shape changes.
 Test: existing zod bounds re-asserted via M1 suite; typecheck proves inference parity.
@@ -29,7 +29,7 @@ Interview story: "measure-then-enforce rollout of a trust-boundary change."
 ## M4: Streak freeze item
 Difficulty: Medium-Hard — 3 days. Skills: event modeling, derived state, product logic.
 Story: As a user, I can earn/spend a streak freeze that preserves a missed day.
-Design note: new event types (`freeze_earned`, or derive earning from streak milestones — *chose which and defend it*); reducer changes in [events.ts](../../../packages/core/src/events.ts#L49-L86) + [streak.ts](../../../packages/core/src/streak.ts#L30-L37); back-compat: old clients ignore unknown event kinds? **They don't** — [zod would reject on sync](../../../apps/api/src/routes/sync.ts#L8-L32) and old clients' reducers would break on unknown types in *their* storage only if written by new clients on shared account. This ticket forces you through real event-versioning pain — that's why it's here.
+Design note: new event types (`freeze_earned`, or derive earning from streak milestones — *chose which and defend it*); reducer changes in [events.ts](../../../packages/core/src/events.ts#L71-L149) + [streak.ts](../../../packages/core/src/streak.ts#L30-L37); back-compat: old clients ignore unknown event kinds? **They don't** — [zod would reject on sync](../../../apps/api/src/routes/sync.ts#L35-L64) and old clients' reducers would break on unknown types in *their* storage only if written by new clients on shared account. This ticket forces you through real event-versioning pain — that's why it's here.
 Risk: cross-version event compatibility. Rollback: stop emitting; old events remain inert.
 Test: core unit tests (gap coverage: freeze covering exactly one missed day; expiry).
 Interview story: "evolved an event-sourced schema with old clients in the field."
@@ -58,7 +58,7 @@ Interview story: "the feature that forced trust + aggregation + privacy decision
 ## M8: Refresh-token reuse detection
 Difficulty: Medium — 2 days. Skills: auth hardening.
 Story: from [trace 3](../04-code-reading-gym/02-trace-tables.md) — detect stolen-token use.
-Design: keep rotated rows with `rotatedAt` + `familyId` instead of deleting ([routes/auth.ts#L54-L55](../../../apps/api/src/routes/auth.ts#L54-L55)); use of a rotated token revokes the family. Migration: additive columns; expiry-based cleanup.
+Design: keep rotated rows with `rotatedAt` + `familyId` instead of deleting ([routes/auth.ts#L57-L58](../../../apps/api/src/routes/auth.ts#L57-L58)); use of a rotated token revokes the family. Migration: additive columns; expiry-based cleanup.
 Test: M1 suite — reuse scenario asserting family revocation.
 Interview story: textbook auth-hardening narrative with a schema migration.
 

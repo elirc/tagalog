@@ -12,7 +12,7 @@ Say: functional — play lessons, earn XP, keep streaks, lose/regain hearts, wor
 
 ## Step 2 — API sketch (5 min)
 
-Propose few endpoints: auth trio, content manifest/bundles, one batch `POST /sync`, `GET /me`. What the repo chose — identical ([app.ts#L21-L26](../../../apps/api/src/app.ts#L21-L26)), with `/sync` as the *only* progress write path (API-01).
+Propose few endpoints: auth trio, content manifest/bundles, one batch `POST /sync`, `GET /me`. What the repo chose — identical ([app.ts#L41-L46](../../../apps/api/src/app.ts#L41-L46)), with `/sync` as the *only* progress write path (API-01).
 
 - Junior: REST per resource (`POST /lesson-completions`, `PUT /hearts`) — now every endpoint needs offline handling.
 - Mid: consolidates writes into `/sync`, mentions idempotency.
@@ -22,7 +22,7 @@ Propose few endpoints: auth trio, content manifest/bundles, one batch `POST /syn
 
 Propose: `users`, `refresh_tokens`, `progress_events(user_id, id, type, payload, occurred_at)` with PK `(user_id, id)`. Content as versioned immutable artifacts, not rows. Derived state computed by a shared reducer.
 
-Repo evidence: [schema.ts](../../../packages/db/src/schema.ts#L41-L59), [reduceEvents](../../../packages/core/src/events.ts#L49-L86), [compile.ts](../../../packages/content/src/compile.ts).
+Repo evidence: [schema.ts](../../../packages/db/src/schema.ts#L41-L59), [reduceEvents](../../../packages/core/src/events.ts#L71-L149), [compile.ts](../../../packages/content/src/compile.ts).
 
 - Junior: `users.xp`, `users.hearts` columns updated in place — then offline sync becomes conflict resolution on mutable state (hard mode).
 - Mid: event log + idempotency key; can explain replay safety.
@@ -32,7 +32,7 @@ Repo evidence: [schema.ts](../../../packages/db/src/schema.ts#L41-L59), [reduceE
 
 Propose: pure rules engine shared across platforms; thin UIs; outbox for offline writes; baseline+delta overlay for display.
 
-Repo evidence: [packages/core](../../../packages/core/src), outboxes ([web](../../../apps/web/src/lib/progress.tsx#L80-L124) / [mobile](../../../apps/mobile/src/lib/storage.ts#L42-L66)), overlay param ([events.ts#L49-L56](../../../packages/core/src/events.ts#L49-L56)).
+Repo evidence: [packages/core](../../../packages/core/src), outboxes ([web](../../../apps/web/src/lib/progress.tsx#L80-L124) / [mobile](../../../apps/mobile/src/lib/storage.ts#L42-L66)), overlay param ([events.ts#L71-L80](../../../packages/core/src/events.ts#L71-L80)).
 
 - Junior: fetch-on-render, spinner-driven.
 - Mid: local-first reads, queued writes, background sync triggers.
@@ -43,7 +43,7 @@ Repo evidence: [packages/core](../../../packages/core/src), outboxes ([web](../.
 | Poke | The answer this repo embodies |
 | --- | --- |
 | "Streaks across timezones?" | store IANA tz per user; day = local day of *event time*; device timestamps, not server receipt ([streak.ts#L14-L21](../../../packages/core/src/streak.ts#L14-L21), GAM-02) |
-| "Clock tampering?" | server clamps future timestamps ([sync.ts#L56-L57](../../../apps/api/src/routes/sync.ts#L56-L57)); backdating remains — acknowledge honestly, gate on social features |
+| "Clock tampering?" | server clamps future timestamps ([sync.ts#L113-L114](../../../apps/api/src/routes/sync.ts#L113-L114)); backdating remains — acknowledge honestly, gate on social features |
 | "Lives regen without cron?" | lazy derivation from timestamps ([hearts.ts#L18-L27](../../../packages/core/src/hearts.ts#L18-L27)) |
 | "Two devices, same user, both offline?" | both logs merge; dedupe by event id; fold converges — demo with the [order-independence test](../../../packages/core/src/events.test.ts#L23-L29) |
 | "Cheating?" | client-trusted today (bounded by zod); server-derived XP plan staged log-only→enforce ([critique #3](../03-architecture-and-patterns/06-architecture-critique.md)) |

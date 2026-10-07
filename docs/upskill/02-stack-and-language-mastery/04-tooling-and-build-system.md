@@ -29,5 +29,5 @@ Self-grade — Strong: for any build failure you can classify it as graph-edge /
 ## Interview angle
 
 - "Tell me about a gnarly build/tooling issue" → incident 1 (duplicate types) is a complete STAR story: symptom, diagnosis method, fix, prevention. → [behavioral stories](../08-interview-prep/06-behavioral-star-stories.md)
-- "Monorepo vs polyrepo?" → answer with the shared-core payoff ([progress.ts#L6-L13](../../../apps/api/src/progress.ts#L6-L13) reusing the client reducer) *and* the costs you personally hit (transpilation config, type duplication).
+- "Monorepo vs polyrepo?" → answer with the shared-core payoff ([progress.ts#L6-L16](../../../apps/api/src/progress.ts#L6-L16) reusing the client reducer) *and* the costs you personally hit (transpilation config, type duplication).
 - "How do database migrations fit CI/CD?" → generate-diff-commit-apply flow here, plus append-only rule.

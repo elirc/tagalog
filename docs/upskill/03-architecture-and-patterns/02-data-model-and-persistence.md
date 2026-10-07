@@ -12,8 +12,8 @@ Three tables — [schema.ts](../../../packages/db/src/schema.ts):
 
 What's deliberately *absent* (vs. the original spec) and why — the repo's biggest data-modeling decision:
 
-1. **No content tables.** Courses/lessons live in immutable bundle files served from disk ([routes/content.ts#L5-L10](../../../apps/api/src/routes/content.ts#L5-L10)). The DB holds only what's per-user and mutable. Fewer sync problems, no seed pipeline. Cost: no server-side queries over content (e.g., "hardest exercise" analytics) without loading JSON.
-2. **No derived-state tables** (`user_state`, xp totals). Progress is recomputed from events per request ([progress.ts#L6-L13](../../../apps/api/src/progress.ts#L6-L13)). **Consistency** consequence: derived values cannot drift from the stored log. Cost: O(events per user) reads; the likely migration path is a rebuildable `user_state` cache keyed by the last event ID.
+1. **No content tables.** Courses/lessons live in immutable bundle files served from disk ([routes/content.ts#L14-L18](../../../apps/api/src/routes/content.ts#L14-L18)). The DB holds only what's per-user and mutable. Fewer sync problems, no seed pipeline. Cost: no server-side queries over content (e.g., "hardest exercise" analytics) without loading JSON.
+2. **No derived-state tables** (`user_state`, xp totals). Progress is recomputed from events per request ([progress.ts#L6-L16](../../../apps/api/src/progress.ts#L6-L16)). **Consistency** consequence: derived values cannot drift from the stored log. Cost: O(events per user) reads; the likely migration path is a rebuildable `user_state` cache keyed by the last event ID.
 
 ## Event-sourced-lite, precisely
 
@@ -25,7 +25,7 @@ This is *not* full event sourcing (no versioned aggregates, no projections infra
 
 ## Transactions and consistency expectations
 
-- `/sync`'s multi-row insert is a single statement → atomic per batch ([sync.ts#L47-L60](../../../apps/api/src/routes/sync.ts#L47-L60)). No explicit `db.transaction` anywhere in the API — verified by `rg "transaction" apps/api` (no hits). Acceptable because every write path is single-statement; the moment refresh rotation (delete + insert, [routes/auth.ts#L54-L58](../../../apps/api/src/routes/auth.ts#L54-L58)) or multi-step writes appear, that assumption should be revisited. It's fail-closed today (crash = user re-logs-in).
+- `/sync`'s multi-row insert is a single statement → atomic per batch ([sync.ts#L104-L118](../../../apps/api/src/routes/sync.ts#L104-L118)). No explicit `db.transaction` anywhere in the API — verified by `rg "transaction" apps/api` (no hits). Acceptable because every write path is single-statement; the moment refresh rotation (delete + insert, [routes/auth.ts#L57-L61](../../../apps/api/src/routes/auth.ts#L57-L61)) or multi-step writes appear, that assumption should be revisited. It's fail-closed today (crash = user re-logs-in).
 - Client↔server consistency is **eventual**: local outbox now, server later; convergence is guaranteed by idempotent replay + order-independent reduction (tested: [events.test.ts#L23-L29](../../../packages/core/src/events.test.ts#L23-L29)).
 
 ## How to change the schema safely here

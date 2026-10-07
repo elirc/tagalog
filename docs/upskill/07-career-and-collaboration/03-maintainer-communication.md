@@ -22,7 +22,7 @@ Why it works: 30-second read, decision-ready, shows the code was actually read.
 **Repro:** `for i in 1 2; do curl -s -X POST :3001/auth/register -d '{...}' & done`
 — ~1 in 3 runs.
 **Evidence:** pino log shows Postgres 23505 unique violation.
-**Suspected cause:** check-then-insert race at apps/api/src/routes/auth.ts#L20-L31.
+**Suspected cause:** check-then-insert race at apps/api/src/routes/auth.ts#L23-L34.
 **Proposed fix:** catch 23505 → 409 (constraint as source of truth). Happy to PR.
 ```
 

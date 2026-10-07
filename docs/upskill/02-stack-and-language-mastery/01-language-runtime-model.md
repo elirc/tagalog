@@ -25,7 +25,7 @@ JavaScript runs one call stack. I/O (fetch, DB queries, timers) is delegated to 
 | Crypto | `node:crypto` ([auth.ts#L22-L27](../../../apps/api/src/auth.ts#L22-L27)) | `crypto.randomUUID` w/ fallback ([progress.tsx#L155-L160](../../../apps/web/src/lib/progress.tsx#L155-L160)) | same fallback pattern ([mobile progress.tsx#L146-L153](../../../apps/mobile/src/lib/progress.tsx)) |
 | Time/tz | server must NOT trust its own tz for streaks | `Intl` for tz ([streak.ts#L14-L21](../../../packages/core/src/streak.ts#L14-L21)) | same — `Intl` availability on Hermes is why the try/catch exists ([mobile progress.tsx#L22-L28](../../../apps/mobile/src/lib/progress.tsx#L22-L28)) |
 
-`packages/core` works on all three because it touches none of the host APIs — the **isomorphic core** discipline. The reducer takes `now: number` as a parameter ([events.ts#L49-L54](../../../packages/core/src/events.ts#L49-L54)) instead of calling `Date.now()`: that's not style, it's what makes time-dependent logic testable ([events.test.ts#L41-L47](../../../packages/core/src/events.test.ts#L41-L47) tests "future" clocks deterministically).
+`packages/core` works on all three because it touches none of the host APIs — the **isomorphic core** discipline. The reducer takes `now: number` as a parameter ([events.ts#L71-L80](../../../packages/core/src/events.ts#L71-L80)) instead of calling `Date.now()`: that's not style, it's what makes time-dependent logic testable ([events.test.ts#L41-L47](../../../packages/core/src/events.test.ts#L41-L47) tests "future" clocks deterministically).
 
 ## Drills
 

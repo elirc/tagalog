@@ -20,7 +20,7 @@ Note the unusual choice: workspace packages export **raw TypeScript** (`"main": 
 
 | Surface | Runtime | State it may touch |
 | --- | --- | --- |
-| `packages/core` | *any* (isomorphic) | none — pure functions; `Date.now()` is passed in, not called (see [reduceEvents signature](../../../packages/core/src/events.ts#L49-L55)) |
+| `packages/core` | *any* (isomorphic) | none — pure functions; `Date.now()` is passed in, not called (see [reduceEvents signature](../../../packages/core/src/events.ts#L71-L80)) |
 | `apps/api` | Node 20+ | Postgres, content files on disk |
 | `apps/web` | browser (all pages are `"use client"`) + Node for SSR shell | localStorage, fetch |
 | `apps/mobile` | Hermes (React Native) | SQLite, filesystem, fetch |

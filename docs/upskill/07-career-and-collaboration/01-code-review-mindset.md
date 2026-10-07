@@ -12,8 +12,8 @@ Block on 1–3. Discuss 4. Suggest 5. Mixing these levels (blocking on naming wh
 
 ## Repo-specific review checklist
 
-- Events: any new/changed `ProgressEvent` field is additive & optional; the reducer handles absence ([events.ts#L13-L31](../../../packages/core/src/events.ts#L13-L31) is a forever-contract).
-- Core purity: nothing in `packages/core` imports platform APIs or calls `Date.now()` (time is a parameter — [events.ts#L49-L54](../../../packages/core/src/events.ts#L49-L54)).
+- Events: any new/changed `ProgressEvent` field is additive & optional; the reducer handles absence ([events.ts#L13-L38](../../../packages/core/src/events.ts#L13-L38) is a forever-contract).
+- Core purity: nothing in `packages/core` imports platform APIs or calls `Date.now()` (time is a parameter — [events.ts#L71-L80](../../../packages/core/src/events.ts#L71-L80)).
 - API: new routes have `requireAuth` or a written exemption; new inputs zod-bounded; ids from token not body ([security checklist](../05-quality-engineering/05-security-checklist.md)).
 - Clients: outbox invariants preserved (clear only after ack; reducer input = unsynced only).
 - Content: compiler still passes; version bumped if artifacts changed.

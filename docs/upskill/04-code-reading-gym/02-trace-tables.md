@@ -9,9 +9,9 @@ Start state: guest with 3 events in localStorage outbox.
 | Step | File | Value shape | Owner | Transformation | Risk |
 | --- | --- | --- | --- | --- | --- |
 | 1 | [AuthForm.tsx#L20-L31](../../../apps/web/src/components/AuthForm.tsx#L20-L31) | `{email, password, tz}` | UI | form → `api.register` | client-only validation is UX |
-| 2 | [routes/auth.ts#L15-L33](../../../apps/api/src/routes/auth.ts#L15-L33) | user row + token pair | API | zod → argon2 → insert | duplicate-email race → 500 |
+| 2 | [routes/auth.ts#L18-L36](../../../apps/api/src/routes/auth.ts#L18-L36) | user row + token pair | API | zod → argon2 → insert | duplicate-email race → 500 |
 | 3 | [progress.tsx#L117-L124](../../../apps/web/src/lib/progress.tsx#L117-L124) | tokens persisted; `syncWith(tokens, outbox)` | store | guest events pushed under new identity | outbox held if network dies (safe) |
-| 4 | [sync.ts#L47-L60](../../../apps/api/src/routes/sync.ts#L47-L60) | 3 rows keyed (newUserId, eventId) | DB | insert-ignore | — |
+| 4 | [sync.ts#L104-L118](../../../apps/api/src/routes/sync.ts#L104-L118) | 3 rows keyed (newUserId, eventId) | DB | insert-ignore | — |
 | 5 | [progress.tsx#L91-L96](../../../apps/web/src/lib/progress.tsx#L91-L96) | baseline=server progress; outbox=[] | store | adoption | double-count if ordering flipped |
 
 Pause-and-predict before step 4: the guest events carry `occurredAt` from *before* the account existed. Does anything reject them? (No — and that's correct product behavior: pre-signup streak survives. Notice you just derived a product requirement from code.)
@@ -22,8 +22,8 @@ Pause-and-predict before step 4: the guest events carry `occurredAt` from *befor
 | --- | --- | --- | --- |
 | 1 | [LessonPlayer.tsx#L48-L58](../../../apps/web/src/components/LessonPlayer.tsx#L48-L58) | `{id, type:"lesson_completed", lessonId, occurredAt, perfect:true, xp:15}` | core `lessonXp(lesson,true)` = 10+5 |
 | 2 | [api.ts#L46-L51](../../../apps/web/src/lib/api.ts#L46-L51) | `{events:[...]}` JSON | serialize |
-| 3 | [sync.ts#L42-L60](../../../apps/api/src/routes/sync.ts#L42-L60) | row: payload jsonb, occurred_at bigint | zod parse + clamp |
-| 4 | [progress.ts#L6-L13](../../../apps/api/src/progress.ts#L6-L13) | `UserProgress{xpTotal:15,...}` | reduce |
+| 3 | [sync.ts#L81-L118](../../../apps/api/src/routes/sync.ts#L81-L118) | row: payload jsonb, occurred_at bigint | zod parse + clamp |
+| 4 | [progress.ts#L6-L16](../../../apps/api/src/progress.ts#L6-L16) | `UserProgress{xpTotal:15,...}` | reduce |
 | 5 | [me.ts#L9-L16](../../../apps/api/src/routes/me.ts#L9-L16) | same, JSON | serve |
 
 Risk column exercise: at which single step could `xp:15` become `xp:9999`? (Step 1 — client computes it; step 3 bounds at 100 but doesn't verify against the lesson. You've re-derived risk-register R3 from a trace.)
@@ -34,7 +34,7 @@ Attacker stole refresh token R1; victim still holds R1 too.
 
 | Step | Actor | File | Outcome |
 | --- | --- | --- | --- |
-| 1 | attacker | [routes/auth.ts#L45-L58](../../../apps/api/src/routes/auth.ts#L45-L58) | R1 row deleted; attacker gets (A2,R2) |
+| 1 | attacker | [routes/auth.ts#L48-L61](../../../apps/api/src/routes/auth.ts#L48-L61) | R1 row deleted; attacker gets (A2,R2) |
 | 2 | victim | same | R1 lookup fails → 401 |
 | 3 | victim client | [progress.tsx#L97-L106](../../../apps/web/src/lib/progress.tsx#L97-L106) | refresh attempt fails → throw → swallowed; user effectively logged out on next auth-needed action |
 | 4 | — | — | **nothing alerts anyone** — rotation limits damage but doesn't detect theft |
@@ -58,7 +58,7 @@ The user experience: perfect. The operator experience: zero signal. Write the on
 
 | Step | File | Note |
 | --- | --- | --- |
-| 1 | edit YAML | [units/01-greetings.yaml](../../../packages/content/course/en-tl/units/01-greetings.yaml) |
+| 1 | edit YAML | [units/001-greetings.yaml](../../../packages/content/course/en-tl/units/001-greetings.yaml) |
 | 2 | bump version | [course.yaml](../../../packages/content/course/en-tl/course.yaml) — *manual; forget it and clients never refresh* |
 | 3 | `pnpm content:build` | new `course_en_tl_v2.json` + manifest v2 |
 | 4 | web | picks it up **at next deploy/build** ([content.ts#L2-L9](../../../apps/web/src/lib/content.ts#L2-L9)) |

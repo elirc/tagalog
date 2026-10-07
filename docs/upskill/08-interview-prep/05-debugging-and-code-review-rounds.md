@@ -15,7 +15,7 @@ Rubric adds: distinguished expected-eventual-consistency from stuck-pipe /10.
 
 ## Debugging sim 3 (20 min): "Load test shows 500s on register"
 
-From [scenario 3](../05-quality-engineering/03-systematic-debugging.md). This one you should *drive to a fix live* — the race is readable at [routes/auth.ts#L20-L31](../../../apps/api/src/routes/auth.ts#L20-L31).
+From [scenario 3](../05-quality-engineering/03-systematic-debugging.md). This one you should *drive to a fix live* — the race is readable at [routes/auth.ts#L23-L34](../../../apps/api/src/routes/auth.ts#L23-L34).
 Follow-ups: "Why not a mutex?" · "Which Postgres error code?" (23505 — knowing it exists matters more than memorizing it) · "Same bug shape elsewhere in this codebase?" (any future check-then-act; refresh rotation is delete-then-issue — safe because delete is the serialization point; explaining *why it's safe* is senior).
 
 ## Debugging sim 4 (15 min): "No audio, no errors"

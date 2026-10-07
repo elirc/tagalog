@@ -8,13 +8,13 @@ Answer key: I: `HeartsState`, `now` ms. O: new `HeartsState` (input never mutate
 ## Drill 2 — [`submitAnswer`](../../../packages/core/src/session.ts#L45-L84)
 Key: I: state, answer, matchMistakes. O: `{state', correct, correctAnswer}`. D: `grade`. INV: `queue` holds valid indices; done ⇔ queue empty; solved counts *distinct* exercises (wrong answers re-queue without incrementing). SE: none. F: submit after done → unchanged-state echo (defensive no-op); match_pairs bypasses grading entirely — an asymmetry worth noticing.
 
-## Drill 3 — [`reduceEvents`](../../../packages/core/src/events.ts#L49-L86)
+## Drill 3 — [`reduceEvents`](../../../packages/core/src/events.ts#L71-L149)
 Key: INV: output independent of input order (sort by `occurredAt`); timestamps clamped ≤ now; practice completions don't enter `completedLessonIds` but *do* extend streak and refill a heart. F: two events with identical `occurredAt` → sort is stable-by-insertion, not deterministic across arrays with different original order. **Possible risk** (unproven consequence — hearts arithmetic is commutative for same-ms events in practice). This is drill-worthy precision: you found a theoretical hole *and* bounded its impact.
 
-## Drill 4 — [`requireAuth`](../../../apps/api/src/auth.ts#L36-L50)
+## Drill 4 — [`requireAuth`](../../../apps/api/src/auth.ts#L36-L46)
 Key: I: request headers. O: sets `req.userId` or replies 401 (reply-as-return is Fastify's short-circuit idiom — the handler never runs). D: jose, shared secret. INV: after it passes, `userId` is a verified subject. F: expired token, malformed header, empty sub — all one generic 401 (no oracle for attackers; also no distinction for clients to trigger refresh vs re-login… they treat all 401s as refresh triggers, [web api/progress](../../../apps/web/src/lib/progress.tsx#L97-L106)).
 
-## Drill 5 — [`issueTokens`](../../../apps/api/src/routes/auth.ts#L62-L74)
+## Drill 5 — [`issueTokens`](../../../apps/api/src/routes/auth.ts#L65-L77)
 Key: SE: inserts a refresh row *per issue* — old rows accumulate for login-heavy users until expiry (no cleanup job; minor). INV: response is the only place the raw refresh token ever exists.
 
 ## Drill 6 — [web `syncWith`](../../../apps/web/src/lib/progress.tsx#L88-L112)

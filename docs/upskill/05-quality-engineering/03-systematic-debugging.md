@@ -2,7 +2,7 @@
 
 The method: **reproduce → narrow (binary-split the system) → hypothesize → test the hypothesis cheaply → fix the root cause → add regression coverage.** The discipline is refusing to "try things" before you can reproduce, and refusing to close without a regression test.
 
-Tools actually available in this repo: browser devtools (Network/Application tabs — localStorage keys `aral.*`), Fastify's built-in pino logging (already on: [app.ts#L17](../../../apps/api/src/app.ts#L17)), `psql`/any client against localhost:5433, vitest watch mode, `console.log` in the reducer (it's pure — log-and-rerun is deterministic), React DevTools.
+Tools actually available in this repo: browser devtools (Network/Application tabs — localStorage keys `aral.*`), Fastify's built-in pino logging (already on: [app.ts#L19](../../../apps/api/src/app.ts#L19)), `psql`/any client against localhost:5433, vitest watch mode, `console.log` in the reducer (it's pure — log-and-rerun is deterministic), React DevTools.
 
 ---
 
@@ -10,7 +10,7 @@ Tools actually available in this repo: browser devtools (Network/Application tab
 
 Reproduction: user in tz `Asia/Manila`, completed a lesson 2026-07-08 23:50 local; today shows streak 0.
 First question: is the bug in *event data* (wrong `occurredAt`) or *derivation* (wrong day-key math)?
-Narrowing path: 1. Pull the user's events (`SELECT occurred_at, payload FROM progress_events WHERE user_id=...`). 2. Compute `localDayKey(occurredAt, tz)` by hand for the suspect event. 3. If the key says 07-08, derivation is suspect → unit-test [applyCompletionDay](../../../packages/core/src/streak.ts#L30-L37) with those exact values. 4. If the key says 07-09, the *client clock or tz* wrote a wrong timestamp → check device tz vs stored `users.tz` ([me PATCH](../../../apps/api/src/routes/me.ts#L19-L27) — was it ever set, or defaulted to UTC at [register](../../../apps/api/src/routes/auth.ts#L28)?).
+Narrowing path: 1. Pull the user's events (`SELECT occurred_at, payload FROM progress_events WHERE user_id=...`). 2. Compute `localDayKey(occurredAt, tz)` by hand for the suspect event. 3. If the key says 07-08, derivation is suspect → unit-test [applyCompletionDay](../../../packages/core/src/streak.ts#L30-L37) with those exact values. 4. If the key says 07-09, the *client clock or tz* wrote a wrong timestamp → check device tz vs stored `users.tz` ([me PATCH](../../../apps/api/src/routes/me.ts#L19-L27) — was it ever set, or defaulted to UTC at [register](../../../apps/api/src/routes/auth.ts#L31)?).
 Useful probe: call `reduceEvents` from a scratch Vitest file with the user's event JSON. Pure functions make production data reproducible locally.
 Likely root causes: `tz` defaulted to UTC at registration (web sends it — [AuthForm→register](../../../apps/web/src/components/AuthForm.tsx#L24-L26) — but a client that omits it silently gets UTC).
 Regression test to add: streak test with a 23:50+08:00 completion and tz UTC vs Manila, asserting different day keys ([streak.test.ts](../../../packages/core/src/streak.test.ts) pattern exists at [#L5-L12](../../../packages/core/src/streak.test.ts#L5-L12)).
@@ -22,7 +22,7 @@ Interview version: narrate the binary split — "data or derivation" — then th
 Reproduction: same account, both online.
 First question: which one agrees with the server (`GET /me`)?
 Narrowing: 1. curl `/me` → say it returns 30. 2. Phone shows 45 ⇒ phone has 15 xp of *unsynced local events* (baseline 30 + outbox overlay — by design! [mobile progress.tsx#L52-L55](../../../apps/mobile/src/lib/progress.tsx#L52-L55)) or a stuck outbox. 3. Inspect outbox: unsynced rows present? → why didn't sync fire: offline? 401 loop? server rejecting the batch (zod)? 4. Check API logs for the POST — pino logs every request.
-Likely root causes: (a) legitimately pending sync — not a bug, a *product-communication* gap; (b) a poisoned outbox event failing zod forever → the whole batch 400s eternally ([sync.ts#L42-L44](../../../apps/api/src/routes/sync.ts#L42-L44) rejects the entire batch — **real design weakness found via debugging**: one bad event blocks all).
+Likely root causes: (a) legitimately pending sync — not a bug, a *product-communication* gap; (b) a poisoned outbox event failing zod forever → the whole batch 400s eternally. That was true when this scenario was written, and it is a **real design weakness found via debugging**. It has since been fixed: `/sync` validates per event and reports `rejected` ids ([sync.ts#L68-L103](../../../apps/api/src/routes/sync.ts#L68-L103)), so today the hypothesis to test first is (a) or an expired refresh token, which now raises `needsRelogin` ([web progress.tsx#L119-L123](../../../apps/web/src/lib/progress.tsx#L119-L123)).
 Fix root cause for (b): server accepts valid events and reports rejects per-event, or client quarantines poison events.
 Regression: integration test posting a batch with one invalid event, asserting partial acceptance (after the fix defines semantics).
 Senior lesson: "displays disagree" in an eventually-consistent system is *expected state or stuck pipe* — instrument the pipe (outbox depth) before touching math.
@@ -32,7 +32,7 @@ Interview version: this is a distributed-systems question wearing a UI costume; 
 
 Reproduction: 50 parallel registrations of the same email; a few 500s among 409s.
 First question: app logic or DB constraint race?
-Narrowing: 1. API logs show unique-violation from Postgres. 2. Read [routes/auth.ts#L20-L23](../../../apps/api/src/routes/auth.ts#L20-L23): check-then-insert — two requests pass the check, one insert loses. TOCTOU (time-of-check/time-of-use).
+Narrowing: 1. API logs show unique-violation from Postgres. 2. Read [routes/auth.ts#L23-L26](../../../apps/api/src/routes/auth.ts#L23-L26): check-then-insert — two requests pass the check, one insert loses. TOCTOU (time-of-check/time-of-use).
 Cheap hypothesis test: two concurrent curls in a shell loop.
 Fix root cause: rely on the DB constraint as the source of truth — catch the unique-violation error code (`23505`) and return 409. The pre-check becomes an optimization, not the guard.
 Regression: integration test with `Promise.all` of two registers; assert exactly one 201 and one 409, never 500.
@@ -61,4 +61,4 @@ Interview version: perfect "walk me through a hard bug" story — it has a non-o
 ---
 
 Drill: pick scenario 3, actually build the two-concurrent-registers repro against your local stack, observe the 500, write the fix on a branch, and the regression test (needs recipe-4 harness or assert via curl). Timebox 90 minutes.
-Self-grade — Strong: your fix catches the Postgres error code specifically (not a blanket try/catch) and the 409 body matches the existing duplicate-email response shape ([routes/auth.ts#L22](../../../apps/api/src/routes/auth.ts#L22)).
+Self-grade — Strong: your fix catches the Postgres error code specifically (not a blanket try/catch) and the 409 body matches the existing duplicate-email response shape ([routes/auth.ts#L24](../../../apps/api/src/routes/auth.ts#L24)).

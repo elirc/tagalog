@@ -5,7 +5,7 @@ Six projects, 2 days–4 weeks. Each needs a written design *before* code and ho
 ---
 
 ## P1: Progress snapshot/cache layer (2–4 days)
-Problem: per-request full-history reduce ([progress.ts#L6-L13](../../../apps/api/src/progress.ts#L6-L13)) is the known scaling debt.
+Problem: per-request full-history reduce ([progress.ts#L6-L16](../../../apps/api/src/progress.ts#L6-L16)) is the known scaling debt.
 Product value: keeps `/me` and `/sync` fast as users age.
 Architecture decisions: snapshot table `user_state(user_id, last_event_key, progress jsonb)` where `last_event_key = (occurredAt, id)` of the last folded event; on read, fold only newer events on top (the [baseline-overlay pattern](../03-architecture-and-patterns/05-pattern-catalog.md) — the codebase already proved it client-side, reuse `reduceEvents(events, tz, now, initial)`).
 Migration plan: additive table; shadow mode first (compute both, log divergence), then serve from snapshot.
@@ -34,7 +34,7 @@ Open questions: mock audio 404s or accept them silently (they're silent by desig
 Interview story: "stood up pragmatic E2E: four journeys, five minutes, zero flake tolerance."
 
 ## P4: Multi-course support — es→tl (2–3 weeks)
-Problem: schema says multi-course (CNT-01, [`Course keyed by (base,target)`](../../../packages/core/src/types.ts#L8-L20)); every client hardcodes `en-tl` ([web content.ts#L2-L9](../../../apps/web/src/lib/content.ts#L2-L9), [manifest route](../../../apps/api/src/routes/content.ts#L12-L17), [mobile content.ts](../../../apps/mobile/src/lib/content.ts)).
+Problem: schema says multi-course (CNT-01, [`Course keyed by (base,target)`](../../../packages/core/src/types.ts#L8-L20)); every client hardcodes `en-tl` ([web content.ts#L2-L9](../../../apps/web/src/lib/content.ts#L2-L9), [manifest route](../../../apps/api/src/routes/content.ts#L19-L25), [mobile content.ts](../../../apps/mobile/src/lib/content.ts)).
 Product value: the spec's stated extension path — proves the abstraction before a real second course exists.
 Architecture decisions: course selection state (user setting? URL?); progress events need a course dimension? (No — lesson ids are globally unique per bundle… *are they*? [compiler duplicate check](../../../packages/content/src/compile.ts#L253-L267) is per-bundle only. Found it: cross-course id collision is unguarded. Your design must fix id namespacing, e.g. `en-tl/greetings-1`, with a back-compat mapping for existing events.)
 Migration plan: the event back-compat mapping is the hard part — write it first.
